@@ -576,3 +576,38 @@ func TestBackendStartupPreservesCompletedRuntimeCause(t *testing.T) {
 		}
 	}
 }
+
+// Isolate each terminal notification to force its select arm. In a running
+// Backend these notifications can all be ready together; none may hide failure.
+func TestRPCTerminalNotificationsPreserveFailure(t *testing.T) {
+	for _, notification := range []string{"failed", "read_done", "execution_done"} {
+		t.Run(notification, func(t *testing.T) {
+			cause := errors.New("shutdown_mode_failed: exit 21")
+			input, output := newBytePipe()
+			defer input.Close()
+			defer output.Close()
+			b := &Backend{
+				epoch: 1, failure: cause,
+				writeSem: make(chan struct{}, 1),
+				pending:  map[uint32]chan frame{}, opening: map[uint32]*session{},
+				guestIn: input, in: output,
+			}
+			ready := make(chan struct{})
+			close(ready)
+			switch notification {
+			case "failed":
+				b.failed = ready
+			case "read_done":
+				b.readDone = ready
+			case "execution_done":
+				b.executionDone = ready
+			}
+			ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+			defer cancel()
+			_, err := b.rpcContext(ctx, frame{kind: kindCaptureStop})
+			if !errors.Is(err, cause) {
+				t.Fatalf("terminal RPC lost recorded cause: %v", err)
+			}
+		})
+	}
+}

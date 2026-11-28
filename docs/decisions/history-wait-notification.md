@@ -58,3 +58,40 @@ Prior candidate/evidence recipe:
 `benchmarks/wait-notify-candidate/README.md`. The baseline is
 `e00b3ec41f9c5d4ca3f85db4ff73198dbf3613e9`; the guest hash is
 `e6d0570841d79b82cfee1a87070080febeb08da6dba1727c5341e53ae6463c9b`.
+
+## Canonical acceptance failure and RPC correction (2026-11-29)
+
+[CI46163742536](https://github.com/masahitojp/mariamem/actions/runs/46163742536)
+at source_commit `54f05ae7770ffe6d771c927b777d48cf995b06d0` passed the two
+independent guest builds and macOS arm64 acceptance. Ubuntu24.04 passed Go
+regeneration, build/negative guards and daily checks, then failed the injected
+Runner shutdown-mode Snapshot test at `internal/nativewire/phase2_test.go:677`.
+The expected shutdown_mode_failed/exit21 cause became a generic owner-closed
+error. Later Ubuntu integration and attribution were not reached.
+
+The RPC execution-completion select arm returned ErrClosed even when the native
+failure had already been recorded. Its supervisor records completion errors and
+drains the control reader before closing executionDone. Failure and completion
+notifications can therefore be ready together, making the error depend on which
+arm Go selects. The correction reads the recorded failure on executionDone,
+matching the existing failure/reader-end handling. No capture approval, ownership,
+cleanup wait, failure oracle or generated guest input changes.
+
+The regression isolates each of the three terminal notifications by disabling
+the others in a minimal RPC fixture. Before the correction its execution_done
+case reproduces the generic error; the other two retain the cause. This tests
+branch handling independently of natural scheduling frequency. Repeating the
+original test alone did not reproduce locally (500 default /1000 single-P runs),
+so those passes are not evidence against the recorded CI failure.
+
+Local Linux amd64 /Go1.26.11 validation passed: the new regression plus the
+original shutdown-mode test each repeated1000 times with `-race`; complete race
+tests for nativewire, host, snapshot, control, live and prepared; and nativewire
+`go vet`. These are focused host-boundary checks, not a replacement for the
+remaining supported-platform acceptance.
+
+The Human requested this focused repair. The previous heavy-CI allowance remains
+consumed (2/2); no further heavy run or main integration is included. Local
+validation and its exact source are retained under
+`build/experiment-work/shutdown-error-fix-20261129/evidence`. Supported-platform
+acceptance of the amended host is still required; prior CI remains bound to54f05ae7.

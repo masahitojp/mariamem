@@ -547,6 +547,11 @@ func (r *Backend) rpcContext(ctx context.Context, f frame, initial ...*session) 
 		}
 		return frame{}, fmt.Errorf("native execution ended: %w", ErrClosed)
 	case <-r.executionDone:
+		// Completion can win the select even when failed is also ready.
+		// supervise records the cause before closing executionDone.
+		if e := r.Failure(); e != nil {
+			return frame{}, e
+		}
 		return frame{}, fmt.Errorf("native execution ended: %w", ErrClosed)
 	case <-ctx.Done():
 		return frame{}, ctx.Err()

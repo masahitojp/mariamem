@@ -8,6 +8,17 @@ Version themes and candidate adoption do not authorize a release.
 
 ## History wait notification adoption (2026-11-29)
 
+Canonical acceptance at54f05ae7770ffe6d771c927b777d48cf995b06d0 passed fresh double
+guest builds and macOS arm64, but Ubuntu failed the fake-Runner Snapshot shutdown
+error test after regeneration/guards/daily passed. A focused repair retains the
+recorded native failure when the RPC execution-completion notification wins over
+the failure notification. The new branch-isolation regression fails before that
+repair. Go1.26.11 focused regression/shutdown tests passed1000 -race repetitions; all six
+affected host packages passed complete race tests, and nativewire vet passed.
+Guest inputs and disposal/failure contracts are unchanged. Supported-
+platform acceptance of the amended host remains outstanding; no main merge or
+new heavy CI submission. See the ADR's [failure and correction](decisions/history-wait-notification.md#canonical-acceptance-failure-and-rpc-correction-2026-11-29).
+
 The Human approved canonical integration and acceptance of the narrow native
 `history_size` wait notification. The candidate uses the supported C++ pool and
 reader-lock APIs, with ownership, nesting and exception guards. Experimental
