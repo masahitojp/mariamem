@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"strings"
 
 	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
@@ -257,6 +258,9 @@ func (m *manager) claim(r Request, export bool) (*reservation, error) {
 	return a, nil
 }
 func (m *manager) fork(ctx context.Context, r Request) (map[string]any, error) {
+	if trimmed := strings.TrimSpace(string(r.SQLMode)); trimmed != "" && trimmed != "null" {
+		return invalid("fork_options", errors.New("sql_mode cannot be set on fork"))
+	}
 	var a *reservation
 	var err error
 	waitctx := ctx

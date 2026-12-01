@@ -481,6 +481,14 @@ shutdown remain outside the guarantee; detailed resource characterization is def
 - [Fixture options, Fork limits and cleanup failures](python-reference.md)
 - [SQL, driver exceptions and wire limits](compatibility.md)
 
+### Startup `sql_mode`
+
+Pass `sql_mode=` to `mariamem.start(...)`, `mariamem.Database(...)`, or via the
+pytest `mariamem_options` fixture (`return {"sql_mode": "..."}`) when a test
+suite needs stricter MySQL 8.0 or more permissive MySQL 5.6 rules. See the
+[startup `sql_mode` reference](python-reference.md#startup-sql_mode) for
+inheritance and rejected modes.
+
 ### Process-local initialization image (v0.7.0)
 
 The initial memory image is reused within the process. See the

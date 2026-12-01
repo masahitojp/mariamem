@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"github.com/masahitojp/mariamem/internal/prepared"
+	"io"
 	"net"
 	"os"
 	"path/filepath"
@@ -1328,4 +1329,103 @@ func TestSnapshotFailureRetainsParentLeaseUntilDisposal(t *testing.T) {
 	if err := next.Close(); err != nil {
 		t.Fatal(err)
 	}
+}
+
+func TestOptionsSQLModeClonedAndValidated(t *testing.T) {
+	raw := "NO_ENGINE_SUBSTITUTION"
+	opts, err := (Options{SQLMode: &raw}).defaults()
+	if err != nil {
+		t.Fatalf("defaults: %v", err)
+	}
+	raw = "MUTATED"
+	if opts.SQLMode == nil || *opts.SQLMode != "NO_ENGINE_SUBSTITUTION" {
+		t.Fatalf("expected cloned SQLMode, got %v", opts.SQLMode)
+	}
+
+	_, err = Start(context.Background(), Options{SQLMode: SQLMode("ANSI_QUOTES")})
+	var detail *HostError
+	if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" || detail.Closed {
+		t.Fatalf("expected invalid_options/sql_mode closed=false, got %v", err)
+	}
+}
+
+func TestStartLeasedSQLModeInvalidCompletedVsPendingCleanup(t *testing.T) {
+	orig := startGeneratedHost
+	defer func() { startGeneratedHost = orig }()
+
+	t.Run("completed-cleanup", func(t *testing.T) {
+		startGeneratedHost = func(context.Context, *stored.Owned, time.Duration, io.Writer, host.StartOptions) (host.Service, error) {
+			return nil, diagnostic.Wrap("invalid_options", "sql_mode", errors.New("errno 1231"))
+		}
+		pool, err := forklimit.New(1)
+		if err != nil {
+			t.Fatal(err)
+		}
+		lease, err := pool.Acquire(context.Background())
+		if err != nil {
+			t.Fatal(err)
+		}
+		if err := lease.Activate(); err != nil {
+			t.Fatal(err)
+		}
+		_, err = startLeased(context.Background(), Options{SQLMode: SQLMode("NOT_A_REAL_SQL_MODE")}, nil, lease)
+		var detail *HostError
+		if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" || detail.Closed {
+			t.Fatalf("expected invalid_options/sql_mode closed=false, got %v", err)
+		}
+		// Lease must be released immediately on completed cleanup.
+		next, err := pool.TryAcquire(false)
+		if err != nil {
+			t.Fatalf("expected lease released immediately, got %v", err)
+		}
+		next.Cancel()
+	})
+
+	t.Run("pending-cleanup", func(t *testing.T) {
+		guestDone := make(chan struct{})
+		releaseGuest := sync.OnceFunc(func() { close(guestDone) })
+		defer releaseGuest()
+		owner := disposal.New(func(ctx context.Context) error { return disposal.Wait(ctx, guestDone) })
+		startGeneratedHost = func(context.Context, *stored.Owned, time.Duration, io.Writer, host.StartOptions) (host.Service, error) {
+			cause := diagnostic.Wrap("invalid_options", "sql_mode", errors.New("errno 1231"))
+			return nil, disposal.Retain(cause, disposal.ErrPending, owner)
+		}
+		pool, err := forklimit.New(1)
+		if err != nil {
+			t.Fatal(err)
+		}
+		lease, err := pool.Acquire(context.Background())
+		if err != nil {
+			t.Fatal(err)
+		}
+		if err := lease.Activate(); err != nil {
+			t.Fatal(err)
+		}
+		_, err = startLeased(context.Background(), Options{SQLMode: SQLMode("NOT_A_REAL_SQL_MODE")}, nil, lease)
+		var detail *HostError
+		if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" || !detail.Closed {
+			t.Fatalf("expected invalid_options/sql_mode closed=true when cleanup pending, got %v", err)
+		}
+		if _, err := pool.TryAcquire(false); !errors.Is(err, forklimit.ErrCleanup) {
+			t.Fatalf("expected ErrCleanup while cleanup pending, got %v", err)
+		}
+		releaseGuest()
+		select {
+		case <-owner.Done():
+		case <-time.After(2 * time.Second):
+			t.Fatal("disposal owner did not finish")
+		}
+		deadline := time.Now().Add(2 * time.Second)
+		for {
+			next, err := pool.TryAcquire(true)
+			if err == nil {
+				next.Cancel()
+				break
+			}
+			if time.Now().After(deadline) {
+				t.Fatalf("expected recovery acquire to succeed after guest stops, got %v", err)
+			}
+			time.Sleep(5 * time.Millisecond)
+		}
+	})
 }

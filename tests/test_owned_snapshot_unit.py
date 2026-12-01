@@ -426,3 +426,89 @@ def test_interrupt_existing_requests_reclaims_once_and_preserves_sibling(fake_ho
         session.release()
     assert session._process.poll() == 0 and not session.root.exists()
     assert not session._reader.is_alive()
+
+
+@pytest.mark.parametrize("value", [123, True, ["STRICT_TRANS_TABLES"], {"a": 1}])
+def test_sql_mode_rejects_non_string_without_host_launch(value):
+    with pytest.raises(TypeError, match="sql_mode"):
+        mariamem.start(sql_mode=value)
+
+
+@pytest.mark.parametrize("value", [
+    " ",
+    ",",
+    ",NO_ENGINE_SUBSTITUTION",
+    "NO_ENGINE_SUBSTITUTION,",
+    "STRICT_TRANS_TABLES,,NO_ZERO_DATE",
+    "STRICT_TRANS_TABLES\n",
+    "4",
+    "ANSI_QUOTES",
+    "ansi_quotes",
+    "NO_BACKSLASH_ESCAPES",
+    "ORACLE",
+    "EMPTY_STRING_IS_NULL",
+    "ANSI",
+    "POSTGRESQL",
+    "MSSQL",
+    "DB2",
+    "MAXDB",
+    "A" * 4097,
+])
+def test_sql_mode_invalid_or_forbidden_rejected_without_host_launch(value):
+    with pytest.raises(mariamem.HostError) as err:
+        mariamem.start(sql_mode=value)
+    assert err.value.code == "invalid_options"
+    assert err.value.stage == "sql_mode"
+    assert err.value.closed is False
+
+
+def test_sql_mode_unsupported_host_capability_on_start_and_cross_binary_fork(fake_host, tmp_path):
+    # 1. Ordinary start against host lacking sql-mode-v1 fails cleanly with no leaked session.
+    with pytest.raises(mariamem.HostError) as err:
+        mariamem.start(host_binary=fake_host, sql_mode="")
+    assert err.value.code == "unsupported"
+    assert err.value.stage == "start_options"
+    assert err.value.closed is False
+
+    # 2. Cross-binary fork from sql_mode snapshot onto older host lacking sql-mode-v1
+    #    must fail BEFORE handoff and release reservation via fork_cancel.
+    new_host = tmp_path / "new-host"
+    new_host.write_text(fake_host.read_text().replace(
+        "'capabilities':['fork-limit-v1']", "'capabilities':['fork-limit-v1','sql-mode-v1']"))
+    new_host.chmod(0o755)
+    with mariamem.start(host_binary=new_host, sql_mode="no_engine_substitution") as root:
+        assert root._sql_mode == "NO_ENGINE_SUBSTITUTION"
+        with root.snapshot(max_forks=1) as baseline:
+            assert baseline._sql_mode == "NO_ENGINE_SUBSTITUTION"
+            # Overriding sql_mode on fork/Database(snapshot=...) is rejected.
+            with pytest.raises(ValueError, match="Snapshot"):
+                baseline.fork(sql_mode="")
+            with pytest.raises(ValueError, match="Snapshot"):
+                baseline.fork(sql_mode=None)
+            with pytest.raises(ValueError, match="Snapshot"):
+                mariamem.Database(snapshot=baseline, sql_mode="")
+
+            with pytest.raises(mariamem.HostError) as err:
+                baseline.fork(host_binary=fake_host)
+            assert err.value.code == "unsupported"
+            assert err.value.stage == "start_options"
+            assert err.value.closed is False
+            stats = baseline._session.request("stats")
+            assert stats["reservations"] == 0
+            assert not list(baseline._session.root.glob("handoff-*"))
+
+
+@pytest.mark.parametrize("closed_flag", [False, True])
+def test_sql_mode_host_invalid_options_preserves_closed_state(fake_host, closed_flag):
+    source = fake_host.read_text().replace(
+        "'capabilities':['fork-limit-v1']", "'capabilities':['fork-limit-v1','sql-mode-v1']"
+    ).replace(
+        "if op in ('start','fork','late_database'):",
+        f"if op=='start' and r.get('sql_mode')=='NOT_A_REAL_SQL_MODE':\n  out['ok']=False;out['closed']={closed_flag!r};out['error']={{'code':'invalid_options','stage':'sql_mode','message':'errno 1231'}}\n elif op in ('start','fork','late_database'):",
+    )
+    fake_host.write_text(source)
+    with pytest.raises(mariamem.HostError) as err:
+        mariamem.start(host_binary=fake_host, sql_mode="NOT_A_REAL_SQL_MODE")
+    assert err.value.code == "invalid_options"
+    assert err.value.stage == "sql_mode"
+    assert err.value.closed is closed_flag

@@ -16,6 +16,7 @@ class Snapshot:
         self._session = session
         self._handle = handle
         self._options = options.copy()
+        self._sql_mode = None
         self._closed = False
         self._close_done = threading.Event()
         self._close_error = None
@@ -34,6 +35,8 @@ class Snapshot:
         from . import Database
         if "fork_timeout" in options:
             raise TypeError("Snapshot.fork uses timeout; fork_timeout belongs to Database(snapshot=...)")
+        if "sql_mode" in options:
+            raise ValueError("sql_mode cannot be set when starting from a Snapshot")
         return Database(**{**self._options, **options, "snapshot": self, "fork_timeout": timeout})
 
     def _reserve(self, session, handle, timeout):

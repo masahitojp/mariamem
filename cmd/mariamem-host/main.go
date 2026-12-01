@@ -37,20 +37,40 @@ type incoming struct {
 }
 
 func run() error {
-	shared := flag.Bool("shared", false, "automatically managed multi-DB host")
-	restore := flag.String("snapshot", "", "cold snapshot to import")
-	preparedFD := flag.Int("prepared-fd", -1, "internal owned descriptor handoff")
-	snapshotInfo := flag.Bool("snapshot-info", false, "compiled snapshot compatibility identity")
-	queryTimeout := flag.Duration("query-timeout", 30*time.Second, "query/session timeout")
-	startupTimeout := flag.Duration("startup-timeout", 120*time.Second, "startup timeout")
-	shutdownTimeout := flag.Duration("shutdown-timeout", 30*time.Second, "shutdown timeout")
-	flag.Parse()
+	return runArgs(os.Args[1:])
+}
+
+func runArgs(args []string) error {
+	fs := flag.NewFlagSet("mariamem-host", flag.ContinueOnError)
+	shared := fs.Bool("shared", false, "automatically managed multi-DB host")
+	restore := fs.String("snapshot", "", "cold snapshot to import")
+	preparedFD := fs.Int("prepared-fd", -1, "internal owned descriptor handoff")
+	snapshotInfo := fs.Bool("snapshot-info", false, "compiled snapshot compatibility identity")
+	queryTimeout := fs.Duration("query-timeout", 30*time.Second, "query/session timeout")
+	startupTimeout := fs.Duration("startup-timeout", 120*time.Second, "startup timeout")
+	shutdownTimeout := fs.Duration("shutdown-timeout", 30*time.Second, "shutdown timeout")
+	sqlModeFlag := fs.String("sql-mode", "", "initial GLOBAL sql_mode")
+	if err := fs.Parse(args); err != nil {
+		return err
+	}
+	sqlModeSet := false
+	fs.Visit(func(f *flag.Flag) {
+		if f.Name == "sql-mode" {
+			sqlModeSet = true
+		}
+	})
 	if *shared {
+		if sqlModeSet {
+			return errors.New("--sql-mode cannot be combined with --shared")
+		}
 		ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 		defer stop()
 		return control.Run(ctx, os.Stdin, os.Stdout)
 	}
 	if *snapshotInfo {
+		if sqlModeSet {
+			return errors.New("--sql-mode cannot be combined with --snapshot-info")
+		}
 		return json.NewEncoder(os.Stdout).Encode(map[string]any{"wasm_sha256": runtimekind.GuestSHA256, "snapshot_version": 1})
 	}
 	if *queryTimeout <= 0 || *startupTimeout <= 0 || *shutdownTimeout <= 0 {
@@ -84,7 +104,12 @@ func run() error {
 	if err != nil {
 		return err
 	}
-	s, err := host.StartGenerated(ctx, backing, *queryTimeout, os.Stderr)
+	var sqlMode *string
+	if sqlModeSet {
+		v := *sqlModeFlag
+		sqlMode = &v
+	}
+	s, err := host.StartGeneratedWithOptions(ctx, backing, *queryTimeout, os.Stderr, host.StartOptions{SQLMode: sqlMode})
 	err = errors.Join(err, backing.Close())
 	cancel()
 	if err != nil {

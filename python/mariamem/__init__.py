@@ -1,6 +1,7 @@
 """Disposable independent MariaDB instances and process-local prepared baselines."""
 import math
 from pathlib import Path
+import re
 import threading
 import time
 import uuid
@@ -34,10 +35,48 @@ def _positive(value):
     return value
 
 
+_MAX_SQL_MODE_BYTES = 4096
+_SQL_MODE_IDENT = re.compile(r"[A-Za-z][A-Za-z0-9_]*")
+_FORBIDDEN_INPUT_SQL_MODES = frozenset({
+    "ANSI_QUOTES",
+    "NO_BACKSLASH_ESCAPES",
+    "ORACLE",
+    "EMPTY_STRING_IS_NULL",
+    "ANSI",
+    "POSTGRESQL",
+    "MSSQL",
+    "DB2",
+    "MAXDB",
+})
+
+
+def _validate_sql_mode(raw):
+    if len(raw.encode("utf-8")) > _MAX_SQL_MODE_BYTES:
+        raise HostError(f"sql_mode exceeds {_MAX_SQL_MODE_BYTES} bytes",
+                        code="invalid_options", stage="sql_mode", closed=False)
+    if raw == "":
+        return ""
+    tokens = []
+    for part in raw.split(","):
+        tok = part.strip(" \t")
+        if not tok:
+            raise HostError("sql_mode contains an empty flag",
+                            code="invalid_options", stage="sql_mode", closed=False)
+        if not _SQL_MODE_IDENT.fullmatch(tok):
+            raise HostError(f"invalid sql_mode flag {tok!r}",
+                            code="invalid_options", stage="sql_mode", closed=False)
+        upper = tok.upper()
+        if upper in _FORBIDDEN_INPUT_SQL_MODES:
+            raise HostError(f"unsupported sql_mode flag {upper!r}",
+                            code="invalid_options", stage="sql_mode", closed=False)
+        tokens.append(upper)
+    return ",".join(tokens)
+
+
 class Database:
     def __init__(self, *, host_binary=None, runtime=None, module=None, log_path=None,
                  wasmer_dir=None, query_timeout=30, startup_timeout=120,
-                 shutdown_timeout=30, snapshot=None, fork_timeout=None):
+                 shutdown_timeout=30, snapshot=None, fork_timeout=None, sql_mode=None):
         if wasmer_dir is not None:
             raise ValueError("wasmer_dir is retired; generated-Go requires no Wasmer cache")
         for v in (query_timeout, startup_timeout, shutdown_timeout):
@@ -45,6 +84,11 @@ class Database:
         requested_log = Path(log_path).absolute() if log_path is not None else None
         if snapshot is not None and not isinstance(snapshot, Snapshot):
             raise TypeError("snapshot must be a live Snapshot handle; saved snapshots are no longer supported")
+        if snapshot is not None and sql_mode is not None:
+            raise ValueError("sql_mode cannot be set when starting from a Snapshot")
+        if sql_mode is not None and not isinstance(sql_mode, str):
+            raise TypeError("sql_mode must be a str or None")
+        canonical_sql_mode = None if sql_mode is None else _validate_sql_mode(sql_mode)
         from ._forklimit import wait_nanoseconds
         wait_nanoseconds(fork_timeout)
         if snapshot is None and fork_timeout is not None:
@@ -56,6 +100,7 @@ class Database:
                             stage="platform" if exc.code == "unsupported_platform" else "artifact_validation") from exc
         self._options = dict(host_binary=resolved["host_binary"], query_timeout=query_timeout,
                              startup_timeout=startup_timeout, shutdown_timeout=shutdown_timeout)
+        self._sql_mode = snapshot._sql_mode if snapshot is not None else canonical_sql_mode
         self._shutdown_timeout = shutdown_timeout
         self._lock = threading.RLock()
         self._closed = False
@@ -76,6 +121,10 @@ class Database:
             except BaseException:
                 session._finish(force=True)
                 raise
+            if canonical_sql_mode is not None and "sql-mode-v1" not in session.capabilities:
+                session.release()
+                raise HostError("Host lacks sql-mode-v1; use the matching new host binary/wheel",
+                                code="unsupported", stage="start_options", closed=False)
         else:
             # Only copy immutable input and retain under the parent lock.
             # Capacity/transfer waits and releases must not exclude Close.
@@ -101,6 +150,9 @@ class Database:
                             raise HostError("Snapshot guest identity mismatch", code="snapshot_failed", closed=False)
                         if "fork-limit-v1" not in session.capabilities:
                             raise HostError("Target host lacks fork-limit-v1", code="unsupported", stage="fork_capability")
+                        if snapshot._sql_mode is not None and "sql-mode-v1" not in session.capabilities:
+                            raise HostError("Host lacks sql-mode-v1; use the matching new host binary/wheel",
+                                            code="unsupported", stage="start_options", closed=False)
                         transfer = source_session.root / ("handoff-" + uuid.uuid4().hex)
                         from ._handoff import RemoteLease
                         self._remote = RemoteLease(snapshot, source_session, source_handle, reservation, transfer, session)
@@ -136,6 +188,8 @@ class Database:
             if snapshot is None or transfer is not None:
                 if transfer is not None:
                     fields["transfer_path"] = str(transfer)
+                if self._sql_mode is not None:
+                    fields["sql_mode"] = self._sql_mode
                 target_request_started = True
                 reply = session.request("start", response_timeout=startup_timeout+_STARTUP_REPLY_MARGIN,
                                         _cleanup=None if self._remote is None else self._remote.late_start, **fields)
@@ -284,6 +338,7 @@ class Database:
             baseline = None
             try:
                 baseline = Snapshot._from_host(self._session, reply["snapshot"], self._options, reply["max_forks"])
+                baseline._sql_mode = self._sql_mode
                 if closed and self._remote is not None:
                     self._remote.finish(reply)
             except BaseException:

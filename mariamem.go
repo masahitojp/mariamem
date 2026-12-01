@@ -31,9 +31,11 @@ import (
 	"time"
 
 	"github.com/masahitojp/mariamem/internal/artifacts"
+	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/forklimit"
 	"github.com/masahitojp/mariamem/internal/host"
+	"github.com/masahitojp/mariamem/internal/nativewire"
 	"github.com/masahitojp/mariamem/internal/runtimekind"
 	stored "github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
@@ -45,7 +47,11 @@ type Options struct {
 	StartupTimeout  time.Duration // Zero defaults to 120 seconds.
 	ShutdownTimeout time.Duration // Zero defaults to 30 seconds.
 	QueryTimeout    time.Duration // Zero defaults to 30 seconds; expiry invalidates this instance.
+	SQLMode         *string       // Nil preserves MariaDB's default; "" clears all modes.
 }
+
+// SQLMode returns a fresh string pointer for Options.SQLMode.
+func SQLMode(mode string) *string { return &mode }
 
 func (o Options) defaults() (Options, error) {
 	for _, field := range []struct {
@@ -58,6 +64,10 @@ func (o Options) defaults() (Options, error) {
 		if *field.p == 0 {
 			*field.p = field.fallback
 		}
+	}
+	if o.SQLMode != nil {
+		v := *o.SQLMode
+		o.SQLMode = &v
 	}
 	return o, nil
 }
@@ -96,6 +106,13 @@ func start(ctx context.Context, opts Options, restore *stored.Owned) (*Database,
 	return startLeased(ctx, opts, restore, nil)
 }
 
+var startGeneratedHost = host.StartGeneratedWithOptions
+
+func isSQLModeInvalid(err error) bool {
+	var detail *diagnostic.Error
+	return errors.As(err, &detail) && detail.Code == "invalid_options" && detail.Stage == "sql_mode"
+}
+
 func startLeased(ctx context.Context, opts Options, restore *stored.Owned, lease *forklimit.Lease) (_ *Database, err error) {
 	defer func() {
 		if lease != nil && err != nil {
@@ -113,6 +130,11 @@ func startLeased(ctx context.Context, opts Options, restore *stored.Owned, lease
 		return nil, err
 	}
 	timing.Mark(ctx, "options_ready")
+	if opts.SQLMode != nil {
+		if _, err = nativewire.ValidateSQLMode(*opts.SQLMode); err != nil {
+			return nil, &HostError{Code: "invalid_options", Stage: "sql_mode", Closed: false, Err: err}
+		}
+	}
 	if err = rejectLegacyRuntime(opts.NativeDir); err != nil {
 		return nil, hostError(err, "artifacts", false)
 	}
@@ -123,9 +145,10 @@ func startLeased(ctx context.Context, opts Options, restore *stored.Owned, lease
 	startup, cancel := context.WithTimeout(ctx, opts.StartupTimeout)
 	defer cancel()
 	timing.Mark(ctx, "host_starting")
-	s, err := host.StartGenerated(startup, restore, opts.QueryTimeout, &db.logs)
+	s, err := startGeneratedHost(startup, restore, opts.QueryTimeout, &db.logs, host.StartOptions{SQLMode: opts.SQLMode})
 	if err != nil {
-		return nil, hostError(err, "start", true)
+		closed := !(isSQLModeInvalid(err) && !cleanupPending(err))
+		return nil, hostError(err, "start", closed)
 	}
 	timing.Mark(ctx, "host_returned")
 	db.server = s

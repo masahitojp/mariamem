@@ -14,6 +14,7 @@ import (
 	"testing"
 
 	"github.com/go-sql-driver/mysql"
+	"github.com/masahitojp/mariamem"
 	"github.com/masahitojp/mariamem/mariamemtest"
 )
 
@@ -139,4 +140,77 @@ func TestFixturePrepareSQLError(t *testing.T) {
 	if f != nil || !errors.As(err, &sqlErr) || sqlErr.Number != 1146 || string(sqlErr.SQLState[:]) != "42S02" || !errors.As(err, &detail) || detail.Stage != "prepare" || detail.CleanupState != "completed" {
 		t.Fatalf("original SQL failure/cleanup: fixture=%v error=%v", f, err)
 	}
+}
+
+func TestFixtureSQLModePreparedAndInProcess(t *testing.T) {
+	t.Run("strict-mysql80", func(t *testing.T) {
+		var prepareMode string
+		f, err := mariamemtest.New(t.Context(), mariamemtest.Options{
+			InProcess:       true,
+			MaxForks:        2,
+			DatabaseOptions: mariamem.Options{SQLMode: mariamem.SQLMode(mysql80DefaultSQLMode)},
+			Prepare: func(ctx context.Context, pool *sql.DB, dsn string) error {
+				// Exercise both the helper pool and the TCP migration DSN during Prepare.
+				tcpPool, err := sql.Open("mysql", dsn)
+				if err != nil {
+					return err
+				}
+				defer tcpPool.Close()
+				if err := tcpPool.QueryRowContext(ctx, "SELECT @@SESSION.sql_mode").Scan(&prepareMode); err != nil {
+					return err
+				}
+				_, err = pool.ExecContext(ctx, "CREATE TABLE fixture_sqlmode (d DATE NOT NULL, grp INT, val INT)")
+				return err
+			},
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+		t.Cleanup(func() {
+			if err := f.Close(); err != nil {
+				t.Error(err)
+			}
+		})
+		if prepareMode != mysql80DefaultSQLMode {
+			t.Fatalf("Prepare TCP sql_mode = %q, want %q", prepareMode, mysql80DefaultSQLMode)
+		}
+		childPool := f.DB(t)
+		if got := querySessionSQLMode(t, t.Context(), childPool); got != mysql80DefaultSQLMode {
+			t.Fatalf("InProcess child sql_mode = %q, want %q", got, mysql80DefaultSQLMode)
+		}
+		if _, err := childPool.ExecContext(t.Context(), "INSERT INTO fixture_sqlmode VALUES ('0000-00-00', 1, 1)"); err == nil {
+			t.Fatal("expected zero date error in strict fixture child")
+		}
+	})
+
+	t.Run("relaxed-empty", func(t *testing.T) {
+		f, err := mariamemtest.New(t.Context(), mariamemtest.Options{
+			InProcess:       true,
+			MaxForks:        2,
+			DatabaseOptions: mariamem.Options{SQLMode: mariamem.SQLMode("")},
+			Prepare: func(ctx context.Context, pool *sql.DB, _ string) error {
+				if _, err := pool.ExecContext(ctx, "CREATE TABLE fixture_relaxed (d DATE NOT NULL, grp INT, val INT)"); err != nil {
+					return err
+				}
+				_, err := pool.ExecContext(ctx, "INSERT INTO fixture_relaxed VALUES ('0000-00-00', 1, 1/0)")
+				return err
+			},
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+		t.Cleanup(func() {
+			if err := f.Close(); err != nil {
+				t.Error(err)
+			}
+		})
+		childPool := f.DB(t)
+		if got := querySessionSQLMode(t, t.Context(), childPool); got != "" {
+			t.Fatalf("InProcess relaxed child sql_mode = %q, want empty", got)
+		}
+		var val sql.NullInt64
+		if err := childPool.QueryRowContext(t.Context(), "SELECT val FROM fixture_relaxed GROUP BY grp LIMIT 1").Scan(&val); err != nil {
+			t.Fatalf("relaxed GROUP BY in fixture child failed: %v", err)
+		}
+	})
 }
