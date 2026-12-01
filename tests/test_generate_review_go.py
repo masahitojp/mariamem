@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import development_scope
 import generate_review_go as review
 from common import digest
+from layout import GENERATED
 
 
 @pytest.fixture
@@ -56,7 +57,7 @@ def test_existing_and_canonical_output_paths_are_protected(inputs):
     with pytest.raises(ValueError, match="output must be fresh"):
         review.generate(inputs)
     assert original.read_text() == "keep"
-    inputs.output = review.ROOT / "internal/generatedgo/unoccupied"
+    inputs.output = review.ROOT / GENERATED / "unoccupied"
     with pytest.raises(ValueError, match="outside the canonical generation paths"):
         review.generate(inputs)
     assert not inputs.output.exists()
