@@ -1,0 +1,23 @@
+package main
+
+import (
+	"fmt"
+	"strconv"
+	"strings"
+)
+
+func parseMap(b []byte, functionCount uint64) (map[uint32]string, error) {
+	names := make(map[uint32]string)
+	for _, line := range strings.Split(strings.TrimSuffix(string(b), "\n"), "\n") {
+		number, name, ok := strings.Cut(line, ":")
+		index, err := strconv.ParseUint(number, 10, 32)
+		if !ok || err != nil || index >= functionCount || name == "" {
+			return nil, fmt.Errorf("invalid function map record %q", line)
+		}
+		if _, exists := names[uint32(index)]; exists {
+			return nil, fmt.Errorf("duplicate function index %d", index)
+		}
+		names[uint32(index)] = name
+	}
+	return names, nil
+}
