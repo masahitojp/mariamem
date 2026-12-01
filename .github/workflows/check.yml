@@ -51,7 +51,8 @@ jobs:
         timeout-minutes: 2
         shell: bash
         env:
-          TLC_SHA256: 67f9575c3b9ef7a0787b1bded34812862ffe79d711298e5a75b1a77720b19928
+          # Official v1.8.0 release asset 819078360.
+          TLC_SHA256: 71c10e61d3ffe3b55549a9915142f5e2da106449d83119ee5418524ac719aae7
         run: |
           jar="$RUNNER_TEMP/tla2tools.jar"
           curl --fail --silent --show-error --location --max-time 45 \

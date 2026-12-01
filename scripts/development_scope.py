@@ -85,6 +85,7 @@ TOOLING = {
     'release/baselines/v0.6.2.json',  # immutable publication identity; no runtime build input
     'scripts/ci_release_summary.py', 'scripts/check_release.py',
     'scripts/distribution_licenses.py', 'scripts/audit_generated_licenses.py',
+    'scripts/generate_review_go.py', 'scripts/review_go_symbol_map.go.txt',
     'scripts/update_evidence_records.py', 'release/attribution-tolerance.json',
     'scripts/consumer_module.py', 'scripts/consumer_acceptance.py',
     '.agents/skills/release/SKILL.md',
@@ -97,6 +98,7 @@ TOOLING = {
 # unknown until deliberately assigned a responsibility, even if named .py.
 PURE_TESTS = {
     "tests/test_benchmark_evidence.py",
+    "tests/test_generate_review_go.py",
     "tests/test_layout.py", "tests/test_evidence_retention.py",
     "tests/test_static_image_workflow.py", "tests/test_canonical_toolchain_pins.py",
 
