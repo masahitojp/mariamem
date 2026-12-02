@@ -4,5 +4,6 @@
   "arms": "Ubuntu GOAMD64=v1 and v2 each with simd off/on, eight balanced blocks. Mac GOARM64=v8.0 simd off/on six adjacent pairs. Compare flags within each host before comparing medians across hosts.",
   "table": "Host and arm, P1 process wall, suite trace wall, process CPU, stock wall ms/100, sample and fork, paired deltas and pair directions, repeat spread and fixture oracles. Record compiled Go flags, source commit, CPU and actual selected SIMD implementation.",
   "exit": "Explain whether differences plausibly account for a reported 2x overall gap using observed magnitudes. Distinguish threshold-level noise, architecture and hosted-runner limits. If one host cannot complete after a routine bounded recovery, retain completed host results and report the gap.",
-  "budget": "120m active, 30m tooling, one GitHub benchmark dispatch with one Mac job, no release or product change, 8 GiB owned scratch, 16 GiB Ubuntu and 8 GiB macOS free reserve."
+  "budget": "120m active, 30m tooling, at most two GitHub jobs including the single allowed runner-path recovery, no release or product change, 8 GiB owned scratch, 16 GiB Ubuntu and 8 GiB macOS free reserve.",
+  "recovery": "First Mac job built both arms, then the timer inferred its workspace from the CI tooling path. Read the runner-provided temp and evidence paths instead. Same measurement scope and pins."
 }

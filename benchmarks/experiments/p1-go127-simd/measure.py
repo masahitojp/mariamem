@@ -11,8 +11,8 @@ import subprocess
 import time
 import sys
 
-evidence = Path(__file__).resolve().parent
-scratch = evidence.parent / "temp"
+evidence = Path(os.environ["MARIAMEM_EXPERIMENT_EVIDENCE"])
+scratch = Path(os.environ["MARIAMEM_EXPERIMENT_TEMP"])
 suite = "^Test(ListOrders|GetOrder|TopProducts|SearchProducts|RevenueByCategory|CreateOrder|CancelOrder|ShipOrder|DeleteUser|ApplyDiscount)$"
 arms = tuple(sys.argv[1:])
 assert arms in (("v1-off", "v1-on", "v2-off", "v2-on"), ("arm-off", "arm-on"))
