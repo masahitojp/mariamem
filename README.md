@@ -10,12 +10,14 @@ Version documented here: Python `0.7.1` / Go `v0.7.1` ([release notes](release/N
 
 ## Installation
 
-Python **0.7.1** targets Python **3.11+** on **macOS 15+ arm64**, **Linux
-x86_64 / aarch64** (glibc 2.28+ or musl 1.2+), and **Windows build 22000+
-x86_64 / arm64**. Go **v0.7.1** targets **macOS 15+ arm64** and **Ubuntu 24.04
-x86_64** and requires Go **1.26.0+**.
+Release CI runs the Go backend on macOS (arm64), Linux (x86_64 and arm64),
+and Windows (x86_64 and arm64).
 
 ### Python
+
+The Python package bundles the Go backend and requires **Python 3.11+**.
+Wheels are available for macOS 15+ (arm64), Linux (x86_64 and aarch64,
+glibc 2.28+ or musl 1.2+), and Windows build 22000+ (x86_64 and arm64).
 
 ```sh
 python3 -m venv .venv
@@ -57,6 +59,8 @@ for the test; the `with` block closes its SQL connection before fixture cleanup.
 Next: [prepare migrations and seed once](docs/python.md#pytest-fixtures).
 
 ### Go
+
+The `mariamem` module requires **Go 1.26.0 or later**.
 
 In a new directory:
 

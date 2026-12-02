@@ -849,6 +849,34 @@ validator, native AOT compilation or external runtime is used in that path.
 `guest/source.patch` stays canonical. Temporary source changes belong only to
 `guest/experimental.patch` on experiment branches and cannot pass release provenance.
 
+### Review generated Go by function name
+
+Use the optional review command when comparing a known MariaDB function across
+two guest versions. It uses the current pinned wasm2go and generates a separate
+Go module with named functions and fixed package placement. Run it from the
+repository root with the optimized Wasm and the symbol map produced by the
+same Binaryen `--symbolmap` invocation. Set both SHA-256 values from the
+build that produced those files.
+
+```sh
+python3 scripts/generate_review_go.py \
+  --wasm "$wasm" --wasm-sha256 "$wasm_sha" \
+  --symbol-map "$symbol_map" --symbol-map-sha256 "$map_sha" \
+  --chunks 9 --output "$review_dir"
+```
+
+Choose a fresh destination for each version and keep the chunk count fixed.
+The command downloads the checksum-pinned converter and layout patches, or
+takes local copies via `--converter-archive` and `--fork-patches`. Name the
+local patch files `<first 12 characters of the fork commit>.patch` using the
+pins in [the command](../scripts/generate_review_go.py).
+
+Search or diff the `generated/` subdirectories. `review-manifest.json`
+records the input, converter, and output hashes for an exact comparison.
+For the canonical Wasm, the command also checks the symbol map against the
+release audit. Broad updates can still change many files through static-data
+relocation. [MariaDB 12.3.3 → 12.3.4 comparison](https://github.com/masahitojp/mariamem/issues/275)
+
 ## Packaging / release dry runs
 
 ```sh
