@@ -25,10 +25,10 @@ LAYOUT_PATCH_DIR = ROOT / BENCHMARKS / "spikes/wasm2go/named-layout"
 NAMED_CHUNKS = 9
 
 FORK_PATCHES = {
-    "d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d": "b596abf5838251d77798ab84dc52ee5d301c3dda5bdb3ce533dc782bc6606ddf",
-    "73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8": "6430c9934140b176e86e2a5281f073c6c3ab17c46ae2842acbd291d3fe6a9e33",
-    "fd02ee4700e71737852a1ef2c6a71e13bdab7e15": "be4a7185882dc0d0dd3eb03da854ea0fc98393cd150736115813108e632638c6",
-    "721c2fb192abde7f0daf122daa00fd6e50b9ef21": "c2d5cd12af3a33e95d658f7a5164310f56c5e8092b93679861299c5240270679",
+    "d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d": "39484d3a1472823c07353d8985f60f75408e8fc7d02012c50b783a1d78fa04a6",
+    "73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8": "aec34cd047ef45c6d0bdc03ce3e185b6bf086c6ce0599c779fcb18e5f9e60c8e",
+    "fd02ee4700e71737852a1ef2c6a71e13bdab7e15": "347f3ca08c54da3a74c50e800ad967ddd4e0500b8d732b8f5c56523280aaa3f4",
+    "721c2fb192abde7f0daf122daa00fd6e50b9ef21": "203278515fa9a8e3283f7449195a1c7c999c42c1be145c5019c9993812d6fd62",
 }
 
 
@@ -47,13 +47,6 @@ def layout_diff(path, commit):
     diff = path.read_text()
     if not diff.startswith(f"From {commit} "):
         raise ValueError(f"{path}: unexpected fork source identity")
-    if commit == next(iter(FORK_PATCHES)):
-        # The canonical patches already handle colliding export names.
-        hunks = re.split(r"(?=^diff --git |^@@ )", diff, flags=re.M)
-        overlaps = [h for h in hunks if h.startswith("@@") and "emitExportWrappers()" in h.splitlines()[0]]
-        if len(overlaps) != 1:
-            raise ValueError(f"{path}: expected one export-wrapper hunk")
-        diff = "".join(h for h in hunks if h != overlaps[0])
     return diff
 
 

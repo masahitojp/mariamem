@@ -1,102 +1,7 @@
 From 73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8 Mon Sep 17 00:00:00 2001
-From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
- <yoshiki@shibu.jp>
-Date: Sat, 12 Sep 2026 12:18:00 +0900
-Subject: [PATCH] codegen: -group-files, one file per subject inside each chunk
- package
 
-With -symbol-names a chunk package is still one 13-21 MB pN.go that diff
-viewers will not render. -group-files spreads the function bodies over
-files named after what the functions operate on (heap.go, relation.go,
-pg_stat.go); pN.go keeps the constant table and the element-segment
-initializers.
-
-The group is the first non-verb token of the symbol name (get_relation_info
-and RelationGetRelid both go to relation.go), single letters glued to the
-next token; the verb list is built in and replaceable with -group-verbs.
-Sizes are judged module-wide so a group keeps one file name across
-packages: groups under -group-min functions pool into misc_<letters>.go,
-deepened a letter at a time; a group over -group-max-bytes per package is
-split by its next token, then by letters; a function over -group-huge-bytes
-gets <group>_<name>.go alone. Every split derives from names, never from
-hashing or numbering, so a rebuild keeps every file it does not touch.
-
-Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
----
- README_ABOUT_FORK.md                   |  43 +++-
- cmd/wasm2go/main.go                    |  22 ++
- internal/codegen/groupfiles.go         | 323 +++++++++++++++++++++++++
- internal/codegen/groupfiles_test.go    | 159 ++++++++++++
- internal/codegen/symnames_test.go      |  55 +++++
- internal/codegen/translate.go          |  28 +++
- internal/codegen/translate_linkname.go | 115 +++++++++
- 7 files changed, 744 insertions(+), 1 deletion(-)
- create mode 100644 internal/codegen/groupfiles.go
- create mode 100644 internal/codegen/groupfiles_test.go
-
-diff --git a/README_ABOUT_FORK.md b/README_ABOUT_FORK.md
-index 941a8792..59e9313f 100644
---- a/README_ABOUT_FORK.md
-+++ b/README_ABOUT_FORK.md
-@@ -80,6 +80,47 @@ wasm2go -pure -symbol-names -chunks 6 -i module.wasm -out-dir gen \
-   -pkg gen -import example.com/proj/gen
- ```
- 
-+### `-group-files`: one file per subject instead of one per package
-+
-+`-symbol-names` alone still writes each chunk package as a single
-+`pN.go` of 13-21 MB, which diff viewers refuse to render and editors
-+struggle with. `-group-files` spreads the function bodies of a package
-+over files named after what the functions operate on; `pN.go` keeps the
-+constant table and the element-segment initializers.
-+
-+The group of a function is the first token of its symbol name that is
-+not a verb — `get_relation_info` and `RelationGetRelid` both file under
-+`relation.go` — lower-cased; a single-letter token is glued to its
-+successor (`x_log`). Tokens come from underscores, or from camel-case
-+boundaries when the name has none. The built-in verb list (get, set,
-+new, free, is, has, check, make, ...) can be replaced with
-+`-group-verbs a,b,c` (`NONE` skips nothing).
-+
-+Sizes are judged over the whole module so a group has the same file
-+name in every package it touches:
-+
-+- a group with fewer than `-group-min` functions (8) goes to the misc
-+  pool, `misc_<leading letters of the name>.go`, deepened one letter at
-+  a time until each file fits;
-+- a group whose source per package exceeds `-group-max-bytes` (512 KiB)
-+  is split by its next token (`pg_stat.go`, `pg_finfo.go`; sub-groups
-+  below the minimum stay with the parent), then by leading letters;
-+- a single function above `-group-huge-bytes` (128 KiB) gets
-+  `<group>_<name>.go` to itself.
-+
-+Every split is derived from names — there is no hashing or numbering —
-+so a rebuilt module keeps every file it does not touch; only a group
-+that crosses a threshold changes shape. File names are sanitized so the
-+go tool reads them as plain package source (no `_test`, GOOS or GOARCH
-+suffixes, no leading underscore).
-+
-+Usage (with the same `-pure -symbol-names` prerequisites):
-+
-+```
-+wasm2go -pure -symbol-names -chunks 6 -group-files -i module.wasm \
-+  -out-dir gen -pkg gen -import example.com/proj/gen
-+```
-+
- ### Export method name collisions
- 
- Two exports can mangle to the same Go method (`relation_close` and
-@@ -109,7 +150,7 @@ time and fails without it. The fork's own tests avoid that:
- 
- ```
- go test ./internal/wasm -run 'NameSection|CustomSection'
--go test ./internal/codegen -run 'SymbolNames|SymbolFuncNames'
-+go test ./internal/codegen -run 'SymbolNames|SymbolFuncNames|Group'
- go test ./internal/gcasm -run Align
- ```
- 
 diff --git a/cmd/wasm2go/main.go b/cmd/wasm2go/main.go
-index 5cb0b224..f49951ba 100644
+index 46305ff4f8c89c1da0d7626680318108222a150c..6fea0ff75380b0148e2ba678f5dfe582c039080d 100644
 --- a/cmd/wasm2go/main.go
 +++ b/cmd/wasm2go/main.go
 @@ -48,6 +48,11 @@ func main() {
@@ -111,7 +16,7 @@ index 5cb0b224..f49951ba 100644
  	directAsm := flag.String("direct-asm", "", "comma-separated function names (FnN / outlined FnNlH) to emit via the direct-asm backend instead of the gc-listing transform; unsupported functions fall back per function")
  	flag.Parse()
  
-@@ -111,6 +116,11 @@ func main() {
+@@ -121,6 +126,11 @@ func main() {
  		DirectAsmFuncs:      splitCommaList(*directAsm),
  		SymbolNames:         *symbolNames,
  		Chunks:              *chunks,
@@ -123,7 +28,7 @@ index 5cb0b224..f49951ba 100644
  	}
  
  	if wantsMulti {
-@@ -305,3 +315,15 @@ func printSummary(w io.Writer, m *wasm.Module) error {
+@@ -316,3 +326,15 @@ func printSummary(w io.Writer, m *wasm.Module) error {
  	}
  	return ew.err
  }
@@ -141,7 +46,7 @@ index 5cb0b224..f49951ba 100644
 +}
 diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
 new file mode 100644
-index 00000000..21a374e4
+index 0000000000000000000000000000000000000000..21a374e42ab73c88f293214445868dc4e6f7b602
 --- /dev/null
 +++ b/internal/codegen/groupfiles.go
 @@ -0,0 +1,323 @@
@@ -470,7 +375,7 @@ index 00000000..21a374e4
 +}
 diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
 new file mode 100644
-index 00000000..5a9663e8
+index 0000000000000000000000000000000000000000..5a9663e8d540e8b53212bfdbab0bd3ea62c863ce
 --- /dev/null
 +++ b/internal/codegen/groupfiles_test.go
 @@ -0,0 +1,159 @@
@@ -634,7 +539,7 @@ index 00000000..5a9663e8
 +	}
 +}
 diff --git a/internal/codegen/symnames_test.go b/internal/codegen/symnames_test.go
-index ddb72882..df5cd0f2 100644
+index ddb72882d86786a923de79e18d3076ebc23dab3a..df5cd0f2f349c9cecd2df572ef702e3dac1044af 100644
 --- a/internal/codegen/symnames_test.go
 +++ b/internal/codegen/symnames_test.go
 @@ -126,3 +126,58 @@ func keys(m map[string]string) []string {
@@ -697,10 +602,10 @@ index ddb72882..df5cd0f2 100644
 +	return out
 +}
 diff --git a/internal/codegen/translate.go b/internal/codegen/translate.go
-index 13ac03dc..d14d45e0 100644
+index 4248effa7a877389178fd1b6439521300bed4993..a24c2ac08a0631604db9b4c5e784583e557cc03d 100644
 --- a/internal/codegen/translate.go
 +++ b/internal/codegen/translate.go
-@@ -199,6 +199,31 @@ type Options struct {
+@@ -204,6 +204,31 @@ type Options struct {
  	// module that grows across a derived boundary does not reshuffle
  	// every function into a new package.
  	Chunks int
@@ -732,7 +637,7 @@ index 13ac03dc..d14d45e0 100644
  }
  
  // DirectAsmFn is a function retained for direct-asm emission: its
-@@ -326,6 +351,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+@@ -331,6 +356,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
  	if opts.Chunks < 0 {
  		return Result{}, fmt.Errorf("wasm2go: Options.Chunks must not be negative")
  	}
@@ -743,7 +648,7 @@ index 13ac03dc..d14d45e0 100644
  	t := &translator{
  		mod:          m,
 diff --git a/internal/codegen/translate_linkname.go b/internal/codegen/translate_linkname.go
-index 17fbc4bd..4c2ad4cf 100644
+index 56e8450264d5abc059a1517abc332dce952a5d48..fbe921d68781ce903abd1f8163c12685b011f9be 100644
 --- a/internal/codegen/translate_linkname.go
 +++ b/internal/codegen/translate_linkname.go
 @@ -7,7 +7,9 @@ import (
@@ -756,7 +661,7 @@ index 17fbc4bd..4c2ad4cf 100644
  
  	"github.com/goccy/wasm2go/internal/asmgen"
  	"github.com/goccy/wasm2go/internal/wasm"
-@@ -76,6 +78,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+@@ -78,6 +80,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  
  	// Step 1: compile all chunk bodies (no serialization yet).
  	chunkBodies := make(map[int][]ast.Decl, len(plan.Chunks))
@@ -770,7 +675,7 @@ index 17fbc4bd..4c2ad4cf 100644
  	for chunkIdx, chunk := range plan.Chunks {
  		t.currentChunk = chunkIdx
  		var bodies []ast.Decl
-@@ -85,9 +94,51 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+@@ -87,9 +96,51 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  				return Result{}, err
  			}
  			bodies = append(bodies, decls...)
@@ -820,9 +725,9 @@ index 17fbc4bd..4c2ad4cf 100644
 +		}
 +	}
  
- 	// Step 2: emit helpers (adds helpers' stdlib imports to t.imports).
- 	helpers, err := t.emitHelpers()
-@@ -141,6 +192,12 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 	// The helper serving an internally handled import may be referenced only
+ 	// by an export or an element slot, which the main pass (Step 4) emits
+@@ -155,6 +206,12 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  		t.currentChunk = chunkIdx
  		pkgFile := &ast.File{Name: newID(fmt.Sprintf("p%d", chunkIdx))}
  		bodies := chunkBodies[chunkIdx]
@@ -835,7 +740,7 @@ index 17fbc4bd..4c2ad4cf 100644
  		if extras := t.chunkExtraDecls[chunkIdx]; len(extras) > 0 {
  			bodies = append(bodies, extras...)
  		}
-@@ -178,6 +235,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+@@ -192,6 +249,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  		if decl := t.emitLargeConstsDecl(chunkIdx); decl != nil {
  			pkgFile.Decls = append(pkgFile.Decls, decl)
  		}
@@ -849,7 +754,7 @@ index 17fbc4bd..4c2ad4cf 100644
  		pkgFile.Decls = append(pkgFile.Decls, bodies...)
  
  		path := fmt.Sprintf("p%d/p%d.go", chunkIdx, chunkIdx)
-@@ -187,6 +251,57 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+@@ -201,6 +265,57 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  		}
  		files[path] = buf.Bytes()
  
