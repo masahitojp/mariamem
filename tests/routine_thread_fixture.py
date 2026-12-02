@@ -16,7 +16,6 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 import runtime_thread_lifetime as binding
-from named_go_functions import FILE as LOCATIONS, function_body, load_locations, restore_numeric_names
 
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def normalized(text):return re.sub(r'\s+','',text)
@@ -31,31 +30,22 @@ def main():
     runtime=ROOT/GENERATED;provenance=json.loads((runtime/'provenance.json').read_text())
     layout=json.loads((ROOT/(FIXTURES / 'routine-thread-layout.json')).read_text())
     assert provenance['guest_sha256']==layout['guest_sha256']==binding.GUEST_SHA256
-    locations=load_locations(runtime/'code'/LOCATIONS)
-
-    def translated(index):
-        entry=locations[str(index)]
-        relative='code/'+entry['file']
-        source=runtime/relative
-        assert sha(source)==provenance['files_sha256'][relative]
-        body=function_body(source.read_text(), entry['go_name'])
-        return source, restore_numeric_names(body, locations)
-
     baseline=json.loads((ROOT/(FIXTURES / 'routine-j1-baseline.json')).read_text())
     mapping={int(k):int(v) for k,v in layout['function_map'].items()}
     entries={row['old_function']:row for row in layout['functions']}
     closure={70,82,83,88,89,97,131,135,150,151,152,153,158,217,221}
     module=out/'module';module.mkdir();(module/'go.mod').write_text('module github.com/masahitojp/mariamem\n\ngo 1.26.0\n')
     copied={}
-    for relative in ('internal/generatedgo/code/base','internal/disposal','internal/prepared','internal/timing'):
+    for relative in ('internal/generatedgo/code/base','internal/prepared','internal/timing'):
         target=module/relative;target.mkdir(parents=True)
         for source in (ROOT/relative).iterdir():
             if source.suffix in ('.go','.s') and not source.name.endswith('_test.go'):
                 shutil.copy2(source,target/source.name);copied[str(source.relative_to(ROOT))]=sha(source)
     definitions=[];identities={};literal=re.compile(r'(?<![A-Za-z_0-9])\d+\b')
     for old in sorted(closure):
-        info=entries[old]
-        source,body=translated(mapping[old])
+        info=entries[old];relative='code/'+info['file'];source=runtime/relative
+        assert sha(source)==provenance['files_sha256'][relative]
+        body=binding.function(source.read_text(),'Fn'+str(mapping[old]))
         raw=body
         if old==153:
             hook='\tif base.DeferThreadAllocationFree(m, l0) {\n\t\treturn\n\t}\n'
@@ -83,7 +73,7 @@ def main():
     (probe/'host.go').write_text('package probe\nimport("encoding/binary";"github.com/masahitojp/mariamem/internal/generatedgo/code/base")\ntype host struct{*base.WasiStubs;hook func(*base.Module,int32)}\n'+'\n'.join(methods+unused))
     data=data_file(runtime/'code/generated.go');assert hashlib.sha256(data).hexdigest()==layout['data_sha256']
     (probe/'data.bin').write_bytes(data)
-    _,init=translated(67)
+    init=binding.function((runtime/'code/p7/p7_pure.go').read_text(),'Fn67')
     segments=layout['data_segments'];first=segments[0]['end'];second=segments[1]['end'];third=segments[2]['end']
     for text in (f'base.MemoryInit(m, 0, int32(8388608), v7, int32({first}))',f'base.MemoryInit(m, 1, int32({segments[1]["offset"]}), v7, int32(642620))',f'v14 = int32({segments[2]["offset"]})',f'base.MemoryInit(m, 2, v14, v7, int32({third-second}))'):
         assert text in init,text
