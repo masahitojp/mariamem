@@ -153,6 +153,7 @@ type sqlModeFakeGuest struct {
 	stallHandshake   bool
 	stallQuery       bool
 	holdRetired      bool
+	failOnQuit       bool
 	failOnStop       bool
 	holdStop         chan struct{}
 	gotQuit          bool
@@ -224,7 +225,13 @@ func (g *sqlModeFakeGuest) run(x Execution) <-chan error {
 					case 0x01: // COM_QUIT
 						g.mu.Lock()
 						g.gotQuit = true
+						failQuit := g.failOnQuit
 						g.mu.Unlock()
+						if failQuit {
+							exitErr = errors.New("guest failed immediately on COM_QUIT")
+							x.Failure(exitErr)
+							return
+						}
 					case 0x03: // COM_QUERY
 						sql := string(pkt[1:])
 						g.mu.Lock()
@@ -441,4 +448,46 @@ func TestConfigureSQLModeErrno1231PreservedOnImmediateGuestExitAfterStop(t *test
 			t.Fatalf("expected invalid_options/sql_mode preserved on immediate exit, got %v", err)
 		}
 	}
+}
+
+func TestConfigureSQLModeErrno1231PreservedOnGuestFailureDuringCOMQuit(t *testing.T) {
+	mode := "NOT_A_REAL_SQL_MODE"
+
+	t.Run("completed-cleanup", func(t *testing.T) {
+		g := &sqlModeFakeGuest{setErr: true, failOnQuit: true}
+		ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
+		defer cancel()
+		b, err := Start(ctx, Config{Runner: g.run, Build: "fake-guest", QueryTimeout: time.Second, SQLMode: &mode})
+		if b != nil {
+			_ = b.Close(context.Background())
+			t.Fatal("expected nil backend")
+		}
+		var detail *diagnostic.Error
+		if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" {
+			t.Fatalf("expected invalid_options/sql_mode preserved on COM_QUIT failure, got %v", err)
+		}
+		if len(disposal.Owners(err)) != 0 {
+			t.Fatalf("expected completed cleanup, got %d pending owners", len(disposal.Owners(err)))
+		}
+	})
+
+	t.Run("pending-cleanup", func(t *testing.T) {
+		hold := make(chan struct{})
+		defer close(hold)
+		g := &sqlModeFakeGuest{setErr: true, failOnQuit: true, holdStop: hold}
+		ctx, cancel := context.WithTimeout(context.Background(), 200*time.Millisecond)
+		defer cancel()
+		b, err := Start(ctx, Config{Runner: g.run, Build: "fake-guest", QueryTimeout: time.Second, SQLMode: &mode})
+		if b != nil {
+			_ = b.Close(context.Background())
+			t.Fatal("expected nil backend")
+		}
+		var detail *diagnostic.Error
+		if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" {
+			t.Fatalf("expected invalid_options/sql_mode preserved on COM_QUIT failure with pending cleanup, got %v", err)
+		}
+		if !errors.Is(err, disposal.ErrPending) || disposal.PendingOwner(err) == nil {
+			t.Fatalf("expected pending disposal owner, got %v", err)
+		}
+	})
 }

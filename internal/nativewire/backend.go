@@ -264,11 +264,20 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 	}
 }
 
+func isSQLModeRejection(err error) bool {
+	var detail *diagnostic.Error
+	return errors.As(err, &detail) && detail.Code == "invalid_options" && detail.Stage == "sql_mode"
+}
+
 func (r *Backend) startFailure(ctx context.Context, cause error) error {
 	r.fail(cause)
 	// Completion/ctx and the early-failure channel can become ready together.
-	// Returning a generic startup branch must not hide the first runtime cause.
-	cause = r.Failure()
+	// Returning a generic startup branch must not hide the first runtime cause,
+	// unless MariaDB already returned an explicit sql_mode rejection before
+	// graceful session close / shutdown raced with a guest failure.
+	if !isSQLModeRejection(cause) {
+		cause = r.Failure()
+	}
 	var disposeErr error
 	if ctx.Err() == nil {
 		grace, cancel := context.WithTimeout(ctx, 2*time.Second)

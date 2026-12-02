@@ -8,6 +8,7 @@ from pathlib import Path
 import resource
 import shutil
 import subprocess
+import sys
 import threading
 import time
 
@@ -534,3 +535,33 @@ def test_startup_sql_mode_inheritance_live_resnapshot_transfer_and_unknown_rejec
         assert healthy._session._process.poll() is None
         assert not bad_log.exists()
         assert sql(healthy, "SELECT @@SESSION.sql_mode") == (("NO_ENGINE_SUBSTITUTION",),)
+
+
+def test_pytest_mariamem_options_sql_mode(tmp_path):
+    mysql80 = "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
+    (tmp_path / "conftest.py").write_text(
+        f"import pytest\n"
+        f"@pytest.fixture(scope='session')\n"
+        f"def mariamem_options():\n"
+        f"    return {{'host_binary': {str(HOST)!r}, 'sql_mode': {mysql80!r}}}\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "test_suite.py").write_text(
+        "import pymysql\n"
+        "def test_sql_mode_from_options(mariamem_fork):\n"
+        "    with pymysql.connect(**mariamem_fork.connection_info(), autocommit=True) as conn:\n"
+        "        with conn.cursor() as cur:\n"
+        "            cur.execute('SELECT @@SESSION.sql_mode')\n"
+        f"            assert cur.fetchone() == ({mysql80!r},)\n",
+        encoding="utf-8",
+    )
+    env = dict(os.environ, PYTHONPATH=str(Path(__file__).resolve().parents[1] / "python"))
+    result = subprocess.run(
+        [sys.executable, "-m", "pytest", "-p", "mariamem.pytest_plugin", str(tmp_path / "test_suite.py"), "-q"],
+        cwd=tmp_path,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
