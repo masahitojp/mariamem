@@ -64,6 +64,9 @@ func TestAllocationContracts(t *testing.T) {
 					if err != nil {
 						t.Fatal(err)
 					}
+					if closer, ok := hfs.(interface{ Close() error }); ok {
+						defer closer.Close()
+					}
 					fs = hfs
 					verify = func() ([]byte, int64) {
 						b, _ := os.ReadFile(dir + "/f")
@@ -103,6 +106,9 @@ func TestAllocationReadonlyAndInvalid(t *testing.T) {
 				hfs, err := HostFS(dir)
 				if err != nil {
 					t.Fatal(err)
+				}
+				if closer, ok := hfs.(interface{ Close() error }); ok {
+					defer closer.Close()
 				}
 				fs = hfs
 			}
@@ -144,6 +150,9 @@ func TestAllocationConcurrentHandles(t *testing.T) {
 				hfs, err := HostFS(dir)
 				if err != nil {
 					t.Fatal(err)
+				}
+				if closer, ok := hfs.(interface{ Close() error }); ok {
+					defer closer.Close()
 				}
 				fs = hfs
 				verify = func() ([]byte, int64) {
