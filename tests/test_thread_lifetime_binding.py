@@ -77,7 +77,7 @@ def test_duplicate_module_hook_is_rejected():
 
 
 def test_late_yield_contract_change_is_rejected():
-    text = preimage('code/base/base.go').replace('return _wasiESUCCESS\n}\n\n// Poll_oneoff', 'return _wasiEIO\n}\n\n// Poll_oneoff', 1)
+    text = preimage('code/base/base.go').replace('runtime.Gosched()\n\treturn _wasiESUCCESS\n}', 'runtime.Gosched()\n\treturn _wasiEIO\n}', 1)
     with pytest.raises(ValueError, match='memory-free host yield'):
         binding.apply('code/base/base.go', text)
 

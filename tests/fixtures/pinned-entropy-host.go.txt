@@ -10,12 +10,12 @@ func (f entropyFS) OpenFile(name string, flags int, mode os.FileMode) (base.File
 		}
 		return os.Open("/" + strings.TrimPrefix(name, "/"))
 	}
-	return f.MemFS.OpenFile(name, flags, mode)
+	return f.BlockMemFS.OpenFile(name, flags, mode)
 }
 
 func (f entropyFS) Stat(name string) (os.FileInfo, error) {
 	if entropyPath(name) {
 		return os.Stat("/" + strings.TrimPrefix(name, "/"))
 	}
-	return f.MemFS.Stat(name)
+	return f.BlockMemFS.Stat(name)
 }
