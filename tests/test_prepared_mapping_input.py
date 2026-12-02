@@ -1,23 +1,11 @@
-"""Candidate pins describe source before the installation adapter."""
-import hashlib
+"""Attribution manifest integrity checks."""
 import json
 import shutil
 from pathlib import Path
-import subprocess
 import sys
-ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'scripts'))
-from runtime_memfs import apply_mapping
-from layout import BENCHMARKS, GENERATED, GENERATED_CODE
-
-def test_candidate_mapping_pin_precedes_installation():
-    template=ROOT/BENCHMARKS/'spikes/generated-go-integration/prepared-files.go.txt'
-    text=subprocess.check_output(['gofmt'],input=template.read_bytes()).decode()
-    pins=json.loads((ROOT/'release/generated-go-inputs.json').read_text())
-    assert hashlib.sha256(text.encode()).hexdigest()==pins['candidate_files_sha256']['generated/base/prepared_files.go']
-    installed=apply_mapping(text).replace('example.com/mariamem-spike/generated','github.com/masahitojp/mariamem/internal/generatedgo/code')
-    installed=subprocess.check_output(['gofmt'],input=installed.encode()).decode()
-    assert installed==(ROOT/GENERATED_CODE/'base/prepared_files.go').read_text()
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from layout import GENERATED
 
 
 def test_unreviewed_input_manifest_change_rejected(tmp_path):

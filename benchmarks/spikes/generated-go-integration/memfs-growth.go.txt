@@ -1,7 +1,7 @@
 package base
 
 // resizeMemData changes logical file length while amortizing allocation/copy.
-// Caller owns the node's storage and holds MemFS.mu. Storage can be either a Go
+// Caller owns the node's storage and holds BlockMemFS.mu. Storage can be either a Go
 // byte slice or a child-owned MAP_PRIVATE view; no base/sibling slice is shared.
 func resizeMemData(data []byte, size int64) []byte {
 	oldLen := len(data)

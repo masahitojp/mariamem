@@ -1,21 +1,20 @@
 package base
 
 import (
+	"context"
 	"errors"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/disposal"
 	"os"
 	"path/filepath"
-	"syscall"
- "context"
- "github.com/masahitojp/mariamem/internal/disposal"
 )
 
 // Each child owns its tree, descriptors, offsets and private writable views.
-// Mappings outlive every memFile/node that could still reference their storage.
+// Mappings outlive every blockMemFile/node that could still reference their storage.
 // Close only after guest shutdown and joining ALL generated workers.
 type PreparedFiles struct{ mappings [][]byte }
 
-func MapPreparedFiles(fsys *MemFS, dir, prefix string) (*PreparedFiles, error) {
+func MapPreparedFiles(fsys *BlockMemFS, dir, prefix string) (*PreparedFiles, error) {
 	p := &PreparedFiles{}
 	err := filepath.WalkDir(dir, func(name string, d os.DirEntry, err error) error {
 		if err != nil {
@@ -46,7 +45,7 @@ func MapPreparedFiles(fsys *MemFS, dir, prefix string) (*PreparedFiles, error) {
 		}
 		var data []byte
 		if st.Size() > 0 {
-			data, err = syscall.Mmap(int(f.Fd()), 0, int(st.Size()), syscall.PROT_READ|syscall.PROT_WRITE, syscall.MAP_PRIVATE)
+			data, err = mapPreparedMemory(int(f.Fd()), int(st.Size()), false)
 			if err != nil {
 				return err
 			}
@@ -60,7 +59,7 @@ func MapPreparedFiles(fsys *MemFS, dir, prefix string) (*PreparedFiles, error) {
 		fsys.mu.Lock()
 		node, err := fsys.lookup(dest)
 		if err == nil {
-			node.data = data
+			fsys.installMappedStorage(node, data)
 		}
 		fsys.mu.Unlock()
 		return err
@@ -74,26 +73,26 @@ func (p *PreparedFiles) Close() error {
 	if p == nil {
 		return nil
 	}
-	return p.closeWith(syscall.Munmap)
+	return p.closeWith(unmapPreparedMemory)
 }
 func (p *PreparedFiles) closeWith(unmap func([]byte) error) error {
- var result error
+	var result error
 	remaining := p.mappings[:0]
- for _, data := range p.mappings {
-  if err := unmap(data); err != nil {
-   result = errors.Join(result, err)
-   remaining = append(remaining, data)
-  }
- }
- // Keep only failed mappings for a serialized explicit retry.
- p.mappings = remaining
+	for _, data := range p.mappings {
+		if err := unmap(data); err != nil {
+			result = errors.Join(result, err)
+			remaining = append(remaining, data)
+		}
+	}
+	// Keep only failed mappings for a serialized explicit retry.
+	p.mappings = remaining
 	return result
 }
 
 func (p *PreparedFiles) closeOwned() error {
- if err := p.Close(); err != nil {
-  owner := disposal.New(func(context.Context) error { return p.Close() })
-  return disposal.Retain(nil, err, owner)
- }
- return nil
+	if err := p.Close(); err != nil {
+		owner := disposal.New(func(context.Context) error { return p.Close() })
+		return disposal.Retain(nil, err, owner)
+	}
+	return nil
 }

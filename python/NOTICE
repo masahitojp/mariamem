@@ -34,7 +34,7 @@ before public distribution. See docs/releasing.md and THIRD_PARTY_LICENSES.
 The default runtime direct-links generated Go in Go consumers and
 links it into the host-only Python wheel. WASM is a build intermediate; normal
 execution does not include Wasmer/AOT runtime assets. It uses goccy/wasm2go commit
-730057c146463f663e8774587bc96fb2bea91af8 with thirteen mariamem-managed patches.
+00aa9c706bd201543ed977474c4ad419be9f3809 with eleven mariamem-managed patches.
 Selected compatibility changes derive from shibukawa/wasm2go-fork commit
 ac98bcf00c17d8531f0c071a9836d0b50975e7ff; the fork is no longer a build input.
 Its preserved MIT notice is in licenses/wasm2go-MIT.txt (Masaaki Goshima).

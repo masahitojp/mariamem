@@ -4,6 +4,10 @@ func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int
 		return 1
 	}
 	m.Threads.parkMu.Lock()
+	if end := m.Threads.end; end != nil {
+		m.Threads.parkMu.Unlock()
+		panic(end)
+	}
 	if !stillEqual() {
 		m.Threads.parkMu.Unlock()
 		return 1
@@ -14,6 +18,9 @@ func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int
 	}
 	m.Threads.parked[ea] = append(m.Threads.parked[ea], ch)
 	m.Threads.parkMu.Unlock()
+	if hook := m.Threads.parkedHook; hook != nil {
+		hook <- ea
+	}
 
 	unpark := func() {
 		m.Threads.parkMu.Lock()
@@ -37,6 +44,7 @@ func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int
 			Wasm_trap_atomic_wait_forever()
 		}
 		<-ch
+		m.Threads.endIfStopped()
 		return 0
 	}
 	// +1ms: a guest measures its own wait with millisecond-granularity clocks
@@ -56,6 +64,7 @@ func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int
 	defer timer.Stop()
 	select {
 	case <-ch:
+		m.Threads.endIfStopped()
 		return 0
 	case <-timer.C:
 		unpark()
@@ -63,6 +72,19 @@ func AtomicWait(m *Module, ea uint64, timeout int64, stillEqual func() bool) int
 	}
 }
 
+// stopAgents ends the waits of m's agents on its memory with end, the end of
+// the instance (threadPool.stop). The WASI host calls it when the instance
+// ends.
+func StopAgents(m *Module, end any) { m.Threads.stop(end) }
+
+// onAgentEnd has ended told of each agent of m's instance whose goroutine has
+// returned, with the agent's module, once it has: the WASI host forgets the
+// thread then. The last call's ended is the one.
+func OnAgentEnd(m *Module, ended func(agent *Module)) {
+	m.Threads.parkMu.Lock()
+	defer m.Threads.parkMu.Unlock()
+	m.Threads.ended = ended
+}
 
 func ThreadLaunch(m *Module, body func(child *Module, tid int32)) int32 {
 	// wasi.thread-spawn reserves zero and the upper three ID bits. Reject
@@ -88,9 +110,14 @@ func ThreadLaunch(m *Module, body func(child *Module, tid int32)) int32 {
 	go func() {
 		defer m.Threads.wg.Done()
 		defer SpinAgentsAdd(-1)
+		defer m.Threads.agentEnded(child)
 
 		defer func() {
 			if r := recover(); r != nil {
+				if _, ended := r.(interface{ endsInstance() }); ended {
+
+					return
+				}
 				m.Threads.trapMu.Lock()
 				if m.Threads.trap == nil {
 					m.Threads.trap = r
@@ -103,7 +130,6 @@ func ThreadLaunch(m *Module, body func(child *Module, tid int32)) int32 {
 	return tid
 }
 
-
 type ThreadPool struct {
 	nextTID atomic.Int32
 	wg      sync.WaitGroup
@@ -113,4 +139,14 @@ type ThreadPool struct {
 
 	parkMu sync.Mutex
 	parked map[uint64][]chan struct{}
+	// end is what the instance ended with once it has (stop): the waits on
+	// its memory end with it. Guarded by parkMu.
+	end any
+	// ended is told of each agent whose goroutine has returned
+	// (onAgentEnd). Guarded by parkMu.
+	ended func(agent *Module)
+	// parkedHook, when not nil, is told the address of each wait once it is
+	// parked: a test's notice that a waiter is there to be released.
+	parkedHook chan<- uint64
 }
+
