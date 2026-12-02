@@ -127,6 +127,7 @@ def main():
         identity = source_identity(ROOT)
     pins = json.loads(PIN.read_text())
     expected = json.loads((ROOT/'release/generated-go-inputs.json').read_text())['guest_sha256']
+    expected_map = json.loads((ROOT/'release/generated-go-build.json').read_text())['symbol_map_sha256']
     work = Path('/work')
     sdk = Path('/root/.wasixcc')
     if ((work.exists() and any(work.iterdir())) or sdk.exists() or
@@ -204,17 +205,22 @@ def main():
         observed_run(['bash', shell, 'build-no-postopt'], env=env, check=True,
                      phase=f'guest:compile-link:{trial}', inputs=[PIN, shell, ROOT/'build/prepared-source.json'],
                      outputs=[linked], tools=toolchain['versions'])
-        observed_run(['bash', shell, 'postopt'], env=env, check=True,
+        observed_run(['bash', shell, 'postopt', 'symbolmap'], env=env, check=True,
                      phase=f'guest:wasm-postopt:{trial}', inputs=[linked, shell, sdk/'binaryen/bin/wasm-opt',
                      sdk/'binaryen/lib/libbinaryen.so'],
-                     outputs=[guest], tools=toolchain['versions'])
-        result = {'linked_sha256':digest(linked),'guest_sha256':digest(guest)}
+                     outputs=[guest, guest.with_name('function.map')], tools=toolchain['versions'])
+        symbol_map = guest.with_name('function.map')
+        result = {'linked_sha256':digest(linked), 'guest_sha256':digest(guest),
+                  'symbol_map_sha256':digest(symbol_map)}
+        if not development and result['symbol_map_sha256'] != expected_map:
+            raise ValueError('canonical symbol map differs; never adopt new map bytes silently')
         if not development and result['guest_sha256'] != expected:
             raise ValueError('canonical WASM differs; never adopt new guest bytes silently: '+str(result))
         if results and result != results[0]:
             raise ValueError('independent source rebuild differs')
         results.append(result)
         shutil.copy2(guest,out/'mariamem.wasm')
+        shutil.copy2(symbol_map,out/'function.map')
         if development:
             shutil.copy2(linked,out/'linked.wasm')
         for name in ('link.txt','flags.make','CMakeCache.txt'):
@@ -223,6 +229,7 @@ def main():
     commit = subprocess.check_output(['git','-c','safe.directory='+str(ROOT),'rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     record = {'contract':'generated-go-v1','source_commit':commit,'guest_sha256':expected,
               'guest_bytes':(out/'mariamem.wasm').stat().st_size,'repetitions':results,
+              'symbol_map_sha256':results[0]['symbol_map_sha256'],
               'prepared_source':prepared,'toolchain':toolchain,
               'canonical_build_sha256':digest(ROOT/'release/generated-go-build.json')}
     if development:

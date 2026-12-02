@@ -1,5 +1,6 @@
 """Exact guest/body/data boundary for the dictionary contention regression."""
-from layout import FIXTURES
+from layout import FIXTURES, GENERATED_CODE
+from named_go_functions import FILE as LOCATIONS, function_body, load_locations, restore_numeric_names
 import hashlib
 import json
 from pathlib import Path
@@ -8,13 +9,15 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def body(text, name):
-    matches = list(re.finditer(r'^func '+name+r'\(', text, re.M))
-    if len(matches) != 1:
-        raise ValueError('missing/duplicate dictionary fixture function: '+name)
-    tail = text[matches[0].start():]
-    end = re.search(r'\nfunc ', tail)
-    return tail[:end.start()] if end else tail
+def bound_body(root, locations, name, files):
+    index = name.removeprefix('Fn')
+    entry = locations.get(index)
+    if entry is None:
+        raise ValueError('missing dictionary fixture function: '+name)
+    path = root/GENERATED_CODE/entry['file']
+    if path not in files:
+        files[path] = path.read_text()
+    return restore_numeric_names(function_body(files[path], entry['go_name']), locations)
 
 
 def validate_body(text, expected):
@@ -30,11 +33,10 @@ def validate(root=ROOT):
     if (guest['guest_sha256'] != pins['guest_sha256'] or
             guest['data_sha256'] != pins['data_sha256']):
         raise ValueError('dictionary fixture guest/data changed')
+    locations = load_locations(root/GENERATED_CODE/LOCATIONS)
     files = {}
     for name, entry in pins['functions'].items():
-        if entry['file'] not in files:
-            files[entry['file']] = (root/entry['file']).read_text()
-        validate_body(body(files[entry['file']], name), entry['normalized_sha256'])
+        validate_body(bound_body(root, locations, name, files), entry['normalized_sha256'])
     return pins
 
 

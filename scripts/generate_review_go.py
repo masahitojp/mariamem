@@ -10,13 +10,19 @@ import subprocess
 import tempfile
 import urllib.request
 
+from named_go_functions import write_locations
+
 from common import ROOT, digest, extract
 from layout import BENCHMARKS, GENERATED
 
 GO_VERSION = "go1.26.11"
 MODULE = "mariamem.review/guest"
 SYMBOL_MAP_ADAPTER = Path(__file__).with_name("review_go_symbol_map.go.txt")
+SYMBOL_NAMES_ADAPTER = Path(__file__).with_name("named_go_symbols.go.txt")
 
+
+LAYOUT_PATCH_DIR = ROOT / BENCHMARKS / "spikes/wasm2go/named-layout"
+NAMED_CHUNKS = 9
 
 FORK_PATCHES = {
     "d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d": "b596abf5838251d77798ab84dc52ee5d301c3dda5bdb3ce533dc782bc6606ddf",
@@ -67,6 +73,10 @@ def prepare_converter(archive, patches, destination, translation):
         verify(patch, checksum)
         subprocess.run(["git", "apply", "--exclude=README.md", "--exclude=README_ABOUT_FORK.md", "-"],
                        cwd=source, env=env, text=True, input=layout_diff(patch, commit), check=True)
+    for key, adapter in (("symbol_map_adapter_sha256", SYMBOL_MAP_ADAPTER),
+                         ("symbol_names_adapter_sha256", SYMBOL_NAMES_ADAPTER)):
+        if key in translation:
+            verify(adapter, translation[key])
     add_map_input(source)
     return source
 
@@ -80,7 +90,8 @@ def add_map_input(source):
     multi_anchor = "\twantsMulti := total > multiFileThreshold"
     if any(text.count(anchor) != 1 for anchor in (flag_anchor, map_anchor, multi_anchor)):
         raise ValueError("unexpected pinned wasm2go CLI")
-    text = text.replace(flag_anchor, '''\tmapPath := flag.String("review-symbol-map", "", "function names for review output")
+    text = text.replace(flag_anchor, '''\tmapPath := flag.String("review-symbol-map", "", "Binaryen function symbol map")
+\tlocationsPath := flag.String("function-names-out", "", "write resolved function names as JSON")
 \tflag.Parse()''')
     text = text.replace(map_anchor, '''\tif *mapPath != "" {
 \t\tdata, err := os.ReadFile(*mapPath)
@@ -91,6 +102,11 @@ def add_map_input(source):
 \t\tif err != nil {
 \t\t\tfail("parse symbol map: %v", err)
 \t\t}
+\t\tif *locationsPath != "" {
+\t\t\tif err := writeFunctionNames(*locationsPath, mod); err != nil {
+\t\t\t\tfail("record function names: %v", err)
+\t\t\t}
+\t\t}
 \t\t// Keep the layout strategy unchanged even for a small module.
 \t\tdefer transpile.SetMultiPackageThreshold(0)()
 \t}
@@ -99,6 +115,13 @@ def add_map_input(source):
     text = text.replace(multi_anchor, "\twantsMulti := *mapPath != \"\" || total > multiFileThreshold")
     entry.write_text(text)
     shutil.copyfile(SYMBOL_MAP_ADAPTER, command / "function_map.go")
+    shutil.copyfile(SYMBOL_NAMES_ADAPTER,
+                    source / "internal/codegen/mariamem_symbols.go")
+
+
+def named_flags(symbol_map, names, chunks):
+    return ["-symbol-names", "-group-files", "-chunks", str(chunks),
+            "-review-symbol-map", str(symbol_map), "-function-names-out", str(names)]
 
 
 def generate(args):
@@ -135,12 +158,7 @@ def generate(args):
             download(pin["url"], archive)
         patches = args.fork_patches
         if patches is None:
-            patches = scratch / "patches"
-            patches.mkdir()
-            for commit in FORK_PATCHES:
-                short = commit[:12]
-                download(f"https://github.com/shibukawa/wasm2go-fork/commit/{short}.patch",
-                         patches / f"{short}.patch")
+            patches = LAYOUT_PATCH_DIR
         source = prepare_converter(archive, patches, scratch / "source", translation)
         binary = scratch / "wasm2go"
         subprocess.run(["go", "build", "-mod=readonly", "-trimpath", "-buildvcs=false",
@@ -149,11 +167,12 @@ def generate(args):
         module = scratch / "module"
         module.mkdir()
         (module / "go.mod").write_text(f"module {MODULE}\n\ngo 1.26.0\n")
-        subprocess.run([str(binary), "-pure", "-symbol-names", "-group-files", "-chunks", str(args.chunks),
-                        "-review-symbol-map", str(symbols), "-i", str(wasm), "-out-dir", str(module / "generated"),
+        names = scratch / "function-names.json"
+        subprocess.run([str(binary), "-pure", *named_flags(symbols, names, args.chunks), "-i", str(wasm), "-out-dir", str(module / "generated"),
                         "-pkg", "generated", "-import", f"{MODULE}/generated"], check=True)
         if not (module / "generated/generated.go").is_file():
             raise ValueError("converter did not emit the root generated Go package")
+        write_locations(module / "generated", names)
         manifest = {
             "format": "mariamem-review-go-v1",
             "wasm_sha256": args.wasm_sha256,
@@ -163,6 +182,7 @@ def generate(args):
             "mariamem_patches_sha256": translation["patches_sha256"],
             "layout_patches_sha256": FORK_PATCHES,
             "function_map_adapter_sha256": digest(SYMBOL_MAP_ADAPTER),
+            "symbol_names_adapter_sha256": digest(SYMBOL_NAMES_ADAPTER),
             "generator_sha256": digest(Path(__file__)),
             "go_toolchain": GO_VERSION,
             "chunks": args.chunks,
@@ -186,7 +206,7 @@ def main():
     parser.add_argument("--wasm-sha256", required=True)
     parser.add_argument("--symbol-map", required=True, type=Path)
     parser.add_argument("--symbol-map-sha256", required=True)
-    parser.add_argument("--chunks", type=int, default=9, help="fixed package count across generations (default 9)")
+    parser.add_argument("--chunks", type=int, default=NAMED_CHUNKS, help="fixed package count across generations (default 9)")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--converter-archive", type=Path, help="use a local copy of the pinned archive")
     parser.add_argument("--fork-patches", type=Path, help="use a local directory of the four pinned .patch files")

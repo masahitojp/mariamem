@@ -1,0 +1,909 @@
+From 73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
+ <yoshiki@shibu.jp>
+Date: Sat, 12 Sep 2026 12:18:00 +0900
+Subject: [PATCH] codegen: -group-files, one file per subject inside each chunk
+ package
+
+With -symbol-names a chunk package is still one 13-21 MB pN.go that diff
+viewers will not render. -group-files spreads the function bodies over
+files named after what the functions operate on (heap.go, relation.go,
+pg_stat.go); pN.go keeps the constant table and the element-segment
+initializers.
+
+The group is the first non-verb token of the symbol name (get_relation_info
+and RelationGetRelid both go to relation.go), single letters glued to the
+next token; the verb list is built in and replaceable with -group-verbs.
+Sizes are judged module-wide so a group keeps one file name across
+packages: groups under -group-min functions pool into misc_<letters>.go,
+deepened a letter at a time; a group over -group-max-bytes per package is
+split by its next token, then by letters; a function over -group-huge-bytes
+gets <group>_<name>.go alone. Every split derives from names, never from
+hashing or numbering, so a rebuild keeps every file it does not touch.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+---
+ README_ABOUT_FORK.md                   |  43 +++-
+ cmd/wasm2go/main.go                    |  22 ++
+ internal/codegen/groupfiles.go         | 323 +++++++++++++++++++++++++
+ internal/codegen/groupfiles_test.go    | 159 ++++++++++++
+ internal/codegen/symnames_test.go      |  55 +++++
+ internal/codegen/translate.go          |  28 +++
+ internal/codegen/translate_linkname.go | 115 +++++++++
+ 7 files changed, 744 insertions(+), 1 deletion(-)
+ create mode 100644 internal/codegen/groupfiles.go
+ create mode 100644 internal/codegen/groupfiles_test.go
+
+diff --git a/README_ABOUT_FORK.md b/README_ABOUT_FORK.md
+index 941a8792..59e9313f 100644
+--- a/README_ABOUT_FORK.md
++++ b/README_ABOUT_FORK.md
+@@ -80,6 +80,47 @@ wasm2go -pure -symbol-names -chunks 6 -i module.wasm -out-dir gen \
+   -pkg gen -import example.com/proj/gen
+ ```
+ 
++### `-group-files`: one file per subject instead of one per package
++
++`-symbol-names` alone still writes each chunk package as a single
++`pN.go` of 13-21 MB, which diff viewers refuse to render and editors
++struggle with. `-group-files` spreads the function bodies of a package
++over files named after what the functions operate on; `pN.go` keeps the
++constant table and the element-segment initializers.
++
++The group of a function is the first token of its symbol name that is
++not a verb — `get_relation_info` and `RelationGetRelid` both file under
++`relation.go` — lower-cased; a single-letter token is glued to its
++successor (`x_log`). Tokens come from underscores, or from camel-case
++boundaries when the name has none. The built-in verb list (get, set,
++new, free, is, has, check, make, ...) can be replaced with
++`-group-verbs a,b,c` (`NONE` skips nothing).
++
++Sizes are judged over the whole module so a group has the same file
++name in every package it touches:
++
++- a group with fewer than `-group-min` functions (8) goes to the misc
++  pool, `misc_<leading letters of the name>.go`, deepened one letter at
++  a time until each file fits;
++- a group whose source per package exceeds `-group-max-bytes` (512 KiB)
++  is split by its next token (`pg_stat.go`, `pg_finfo.go`; sub-groups
++  below the minimum stay with the parent), then by leading letters;
++- a single function above `-group-huge-bytes` (128 KiB) gets
++  `<group>_<name>.go` to itself.
++
++Every split is derived from names — there is no hashing or numbering —
++so a rebuilt module keeps every file it does not touch; only a group
++that crosses a threshold changes shape. File names are sanitized so the
++go tool reads them as plain package source (no `_test`, GOOS or GOARCH
++suffixes, no leading underscore).
++
++Usage (with the same `-pure -symbol-names` prerequisites):
++
++```
++wasm2go -pure -symbol-names -chunks 6 -group-files -i module.wasm \
++  -out-dir gen -pkg gen -import example.com/proj/gen
++```
++
+ ### Export method name collisions
+ 
+ Two exports can mangle to the same Go method (`relation_close` and
+@@ -109,7 +150,7 @@ time and fails without it. The fork's own tests avoid that:
+ 
+ ```
+ go test ./internal/wasm -run 'NameSection|CustomSection'
+-go test ./internal/codegen -run 'SymbolNames|SymbolFuncNames'
++go test ./internal/codegen -run 'SymbolNames|SymbolFuncNames|Group'
+ go test ./internal/gcasm -run Align
+ ```
+ 
+diff --git a/cmd/wasm2go/main.go b/cmd/wasm2go/main.go
+index 5cb0b224..f49951ba 100644
+--- a/cmd/wasm2go/main.go
++++ b/cmd/wasm2go/main.go
+@@ -48,6 +48,11 @@ func main() {
+ 	fuseDebug := flag.Bool("fuse-debug", false, "print SIMD fusion diagnostics (failed window trials and loop-upgrade rejections) to stderr")
+ 	symbolNames := flag.Bool("symbol-names", false, "name generated functions after the wasm name section (F_<symbol>) instead of Fn<index>, and place them in chunk packages by name hash, so rebuilding the wasm from slightly changed sources leaves unrelated generated code untouched; requires -pure")
+ 	chunks := flag.Int("chunks", 0, "with -symbol-names: fixed number of chunk packages (0 = derive from the module size); pin it so the layout survives module growth")
++	groupFiles := flag.Bool("group-files", false, "with -symbol-names: write each chunk package's function bodies to files named after the functions' subject (heap.go, relation.go, pg_stat.go; leading verbs such as get/set/new are skipped) instead of one pN.go per package")
++	groupVerbs := flag.String("group-verbs", "", "with -group-files: comma-separated list of leading tokens to skip when naming a group (replaces the built-in verb list; \"NONE\" skips nothing)")
++	groupMin := flag.Int("group-min", 0, "with -group-files: groups with fewer functions share misc_<letter>.go (0 = 8)")
++	groupMaxBytes := flag.Int("group-max-bytes", 0, "with -group-files: a group whose source per package exceeds this many bytes is split by its next token, then by leading letters (0 = 524288)")
++	groupHugeBytes := flag.Int("group-huge-bytes", 0, "with -group-files: a single function larger than this gets <group>_<name>.go to itself (0 = 131072)")
+ 	directAsm := flag.String("direct-asm", "", "comma-separated function names (FnN / outlined FnNlH) to emit via the direct-asm backend instead of the gc-listing transform; unsupported functions fall back per function")
+ 	flag.Parse()
+ 
+@@ -111,6 +116,11 @@ func main() {
+ 		DirectAsmFuncs:      splitCommaList(*directAsm),
+ 		SymbolNames:         *symbolNames,
+ 		Chunks:              *chunks,
++		GroupFiles:          *groupFiles,
++		GroupVerbs:          parseGroupVerbs(*groupVerbs),
++		GroupMin:            *groupMin,
++		GroupMaxBytes:       *groupMaxBytes,
++		GroupHugeBytes:      *groupHugeBytes,
+ 	}
+ 
+ 	if wantsMulti {
+@@ -305,3 +315,15 @@ func printSummary(w io.Writer, m *wasm.Module) error {
+ 	}
+ 	return ew.err
+ }
++
++// parseGroupVerbs turns the -group-verbs value into Options.GroupVerbs:
++// "" keeps the built-in list (nil), "NONE" skips nothing (empty slice).
++func parseGroupVerbs(v string) []string {
++	if v == "" {
++		return nil
++	}
++	if v == "NONE" {
++		return []string{}
++	}
++	return splitCommaList(v)
++}
+diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
+new file mode 100644
+index 00000000..21a374e4
+--- /dev/null
++++ b/internal/codegen/groupfiles.go
+@@ -0,0 +1,323 @@
++package codegen
++
++import (
++	"sort"
++	"strings"
++	"unicode"
++)
++
++// File grouping for the symbol-named multi-package layout
++// (Options.GroupFiles). A chunk package's function bodies are spread
++// over files named after what the functions operate on: heap.go,
++// relation.go, pg_stat.go. The key is the first token of the symbol
++// name that is not a verb (get_relation_info → relation), a single
++// letter glued to its successor (x_foo → x_foo), lower-cased. Groups
++// below GroupMin functions share the misc_* files, split by the
++// leading letters of their key; a group whose source exceeds
++// GroupMaxBytes is split by its next token (pg_stat.go), then by
++// letters; a function above GroupHugeBytes gets <group>_<name>.go
++// alone. Every split is derived from names, so a rebuilt module keeps
++// the files it does not touch.
++
++// defaultGroupVerbs are the leading tokens skipped when choosing a
++// group: the module's most frequent verbs plus the usual suspects.
++// Options.GroupVerbs replaces the list.
++var defaultGroupVerbs = []string{
++	"get", "set", "new", "free", "is", "has", "check", "make", "find", "add",
++	"assign", "init", "create", "build", "remove", "drop", "reset", "fetch",
++	"count", "transform", "alloc", "release", "mark", "clear", "do", "try",
++	"can", "put", "push", "pop", "read", "write", "load", "store", "copy",
++	"compare", "cmp", "parse", "print", "show", "format", "dump", "convert",
++	"validate", "verify", "apply", "process", "handle", "register", "lookup",
++	"search", "insert", "delete", "update", "open", "close", "start", "end",
++	"begin", "finish", "run", "fill", "flush", "emit", "append", "extract",
++	"expand", "compute", "calc", "estimate", "generate", "gen", "prepare",
++	"setup", "cleanup", "destroy", "reserve", "ensure", "report", "record",
++	"send", "recv", "receive", "scan", "walk", "visit", "next", "skip",
++	"advance", "sort", "merge", "split", "pack", "unpack", "encode", "decode",
++	"serialize", "deserialize", "match", "eval", "evaluate", "test", "want",
++	"need", "should", "equal", "equals", "fix", "fixup", "adjust", "resolve",
++	"select", "choose", "pick", "collect", "gather", "accumulate", "commit",
++	"abort", "rollback", "restore", "save", "recover", "replace", "rewrite",
++	"substitute", "strip", "trim", "enforce", "deconstruct", "construct",
++	"use", "wait", "notify", "signal", "lock", "unlock", "acquire", "pin",
++	"unpin", "attach", "detach", "map", "unmap", "bind", "unbind", "enable",
++	"disable", "activate", "deactivate", "error", "warn", "raise", "throw",
++	"cast", "coerce", "simplify", "optimize", "preprocess", "postprocess",
++	"plan", "rebuild", "recheck", "revalidate", "cost", "flatten", "pull",
++	"swap", "exec", "execute", "call", "invoke", "dispatch", "emit", "assert",
++	"require", "expect", "grow", "shrink", "extend", "truncate", "reserve",
++	"allocate", "deallocate", "install", "uninstall", "define", "undefine",
++	"declare", "compile", "link", "resolve", "finalize", "initialize", "reinit",
++	"reinitialize", "refresh", "reload", "recompute", "recalc", "recalculate",
++}
++
++const (
++	defaultGroupMin       = 8
++	defaultGroupMaxBytes  = 512 << 10
++	defaultGroupHugeBytes = 128 << 10
++)
++
++// groupNameTokens splits a symbol name into lower-cased tokens: on
++// underscores when it has any, otherwise on camel-case boundaries
++// (RelationGetRelid → relation, get, relid; XMLParse → xml, parse).
++func groupNameTokens(name string) []string {
++	name = strings.TrimLeft(name, "_")
++	if name == "" {
++		return nil
++	}
++	var toks []string
++	if strings.Contains(name, "_") {
++		for _, t := range strings.Split(name, "_") {
++			if t != "" {
++				toks = append(toks, strings.ToLower(t))
++			}
++		}
++		return toks
++	}
++	rs := []rune(name)
++	start := 0
++	for i := 1; i < len(rs); i++ {
++		prevUpper := unicode.IsUpper(rs[i-1])
++		curUpper := unicode.IsUpper(rs[i])
++		nextLower := i+1 < len(rs) && unicode.IsLower(rs[i+1])
++		// boundary: lower/digit → Upper, or Upper Upper lower (end of
++		// an acronym)
++		if curUpper && (!prevUpper || nextLower) && i > start {
++			toks = append(toks, strings.ToLower(string(rs[start:i])))
++			start = i
++		}
++	}
++	toks = append(toks, strings.ToLower(string(rs[start:])))
++	return toks
++}
++
++// groupKey picks the group of a symbol: the first token that is not a
++// verb; a single-letter token (x_, r_) is glued to the one after it,
++// while two-letter ones (pg_, bt_, ts_) are subsystems of their own.
++// The returned rest holds the tokens after the key token with verbs
++// removed, for splitting oversized groups the same way. Nameless
++// functions (Fn<index>) group under "fn".
++func groupKey(name string, verbs map[string]bool) (key string, rest []string) {
++	toks := groupNameTokens(name)
++	if len(toks) == 0 {
++		return "fn", nil
++	}
++	i := 0
++	for i < len(toks)-1 && verbs[toks[i]] {
++		i++
++	}
++	if len(toks[i]) == 1 && i < len(toks)-1 {
++		key = toks[i] + "_" + toks[i+1]
++		i += 2
++	} else {
++		key = toks[i]
++		i++
++	}
++	for _, tok := range toks[i:] {
++		if !verbs[tok] {
++			rest = append(rest, tok)
++		}
++	}
++	return key, rest
++}
++
++// groupFunc is one function to place: its generated name (sort key),
++// the symbol its group derives from, and the size of its rendered
++// source.
++type groupFunc struct {
++	name   string
++	symbol string
++	size   int
++}
++
++// groupFiles assigns every function of the module to a file stem (no
++// directory, no .go). It runs over all packages at once so a group's
++// size is judged globally and its members share one file name in
++// every package they land in; the caller partitions the result by
++// package. Sizes are judged against maxBytes as a module-wide total
++// (the caller scales the per-file limit by the package count), and a
++// single function above hugeBytes gets a file of its own. Every
++// split is derived from names — next token, then leading letters —
++// so a rebuild keeps the files it does not touch.
++func groupFiles(funcs []groupFunc, verbs map[string]bool, min, maxBytes, hugeBytes int) map[string][]groupFunc {
++	if min <= 0 {
++		min = defaultGroupMin
++	}
++	if maxBytes <= 0 {
++		maxBytes = defaultGroupMaxBytes
++	}
++	if hugeBytes <= 0 {
++		hugeBytes = defaultGroupHugeBytes
++	}
++	type entry struct {
++		f    groupFunc
++		rest []string // tokens after the key, for token splits
++		disc string   // token to refine by letters when tokens run out
++	}
++	out := map[string][]groupFunc{}
++	emit := func(stem string, es []entry) {
++		for _, e := range es {
++			out[stem] = append(out[stem], e.f)
++		}
++	}
++	total := func(es []entry) int {
++		n := 0
++		for _, e := range es {
++			n += e.f.size
++		}
++		return n
++	}
++	// refine splits es by the first k letters of each entry's disc,
++	// deepening where a part is still too big. An entry whose disc is
++	// exhausted goes to the file named by its whole disc, and so does
++	// a part left with a single entry; a level that would cut right
++	// after an underscore is skipped.
++	var refine func(stem string, es []entry, k int)
++	refine = func(stem string, es []entry, k int) {
++		parts := map[string][]entry{}
++		for _, e := range es {
++			d := e.disc
++			if len(d) <= k {
++				emit(stem+"_"+d, []entry{e})
++				continue
++			}
++			parts[d[:k]] = append(parts[d[:k]], e)
++		}
++		for prefix, pes := range parts {
++			switch {
++			case len(pes) == 1:
++				emit(stem+"_"+pes[0].disc, pes)
++			case strings.HasSuffix(prefix, "_"):
++				refine(stem, pes, k+1)
++			case total(pes) <= maxBytes:
++				emit(stem+"_"+prefix, pes)
++			default:
++				refine(stem, pes, k+1)
++			}
++		}
++	}
++	// place emits a group: huge members alone, the rest together when
++	// they fit, otherwise split by the next token (sub-groups too
++	// small for a file of their own stay with the parent) and finally
++	// by letters.
++	var place func(stem string, es []entry)
++	place = func(stem string, es []entry) {
++		var kept []entry
++		for _, e := range es {
++			if e.f.size > hugeBytes {
++				emit(stem+"_"+strings.ToLower(strings.TrimLeft(e.f.symbol, "_")), []entry{e})
++				continue
++			}
++			kept = append(kept, e)
++		}
++		es = kept
++		if total(es) <= maxBytes || len(es) < 2 {
++			emit(stem, es)
++			return
++		}
++		sub := map[string][]entry{}
++		var remainder []entry
++		for _, e := range es {
++			if len(e.rest) == 0 {
++				remainder = append(remainder, e)
++				continue
++			}
++			sub[e.rest[0]] = append(sub[e.rest[0]], entry{e.f, e.rest[1:], e.rest[0]})
++		}
++		for tok, ses := range sub {
++			if len(ses) < min {
++				remainder = append(remainder, ses...)
++				continue
++			}
++			place(stem+"_"+tok, ses)
++		}
++		if total(remainder) <= maxBytes || len(remainder) < 2 {
++			emit(stem, remainder)
++			return
++		}
++		refine(stem, remainder, 1)
++	}
++	groups := map[string][]entry{}
++	var misc []entry
++	for _, f := range funcs {
++		k, rest := groupKey(f.symbol, verbs)
++		groups[k] = append(groups[k], entry{f, rest, k})
++	}
++	for k, es := range groups {
++		if len(es) < min {
++			// Too small for a file of its own: the misc pool, split
++			// by the leading letters of the whole symbol name.
++			for _, e := range es {
++				misc = append(misc, entry{e.f, nil, strings.ToLower(strings.TrimLeft(e.f.symbol, "_"))})
++			}
++			continue
++		}
++		place(k, es)
++	}
++	if len(misc) > 0 {
++		var kept []entry
++		for _, e := range misc {
++			if e.f.size > hugeBytes {
++				emit("misc_"+strings.ToLower(strings.TrimLeft(e.f.symbol, "_")), []entry{e})
++				continue
++			}
++			kept = append(kept, e)
++		}
++		refine("misc", kept, 1)
++	}
++	for stem := range out {
++		sort.Slice(out[stem], func(a, b int) bool { return out[stem][a].name < out[stem][b].name })
++	}
++	return out
++}
++
++// goosGoarch lists the suffixes the go tool treats as build
++// constraints in file names; a group file must not end in one.
++var goosGoarch = map[string]bool{
++	"aix": true, "android": true, "darwin": true, "dragonfly": true, "freebsd": true,
++	"hurd": true, "illumos": true, "ios": true, "js": true, "linux": true, "nacl": true,
++	"netbsd": true, "openbsd": true, "plan9": true, "solaris": true, "wasip1": true,
++	"windows": true, "zos": true,
++	"386": true, "amd64": true, "amd64p32": true, "arm": true, "armbe": true, "arm64": true,
++	"arm64be": true, "loong64": true, "mips": true, "mipsle": true, "mips64": true,
++	"mips64le": true, "mips64p32": true, "mips64p32le": true, "ppc": true, "ppc64": true,
++	"ppc64le": true, "riscv": true, "riscv64": true, "s390": true, "s390x": true,
++	"sparc": true, "sparc64": true, "wasm": true,
++	"test": true,
++}
++
++// groupFileName turns a stem into a file name the go tool reads as
++// plain package source: only [a-z0-9_], not starting with '_' (such
++// files are ignored), no GOOS/GOARCH/_test suffix, and not one of the
++// names the layout already uses.
++func groupFileName(stem string, reserved map[string]bool) string {
++	var b strings.Builder
++	for _, r := range stem {
++		switch {
++		case r >= 'a' && r <= 'z', r >= '0' && r <= '9', r == '_':
++			b.WriteRune(r)
++		case r >= 'A' && r <= 'Z':
++			b.WriteRune(unicode.ToLower(r))
++		default:
++			b.WriteByte('_')
++		}
++	}
++	s := strings.TrimLeft(b.String(), "_")
++	if s == "" {
++		s = "x"
++	}
++	parts := strings.Split(s, "_")
++	for len(parts) > 1 && goosGoarch[parts[len(parts)-1]] {
++		s += "_"
++		parts = parts[:len(parts)-1]
++		if len(parts) > 1 && goosGoarch[parts[len(parts)-1]] {
++			continue
++		}
++		break
++	}
++	if reserved[s] {
++		s += "_"
++	}
++	return s + ".go"
++}
+diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
+new file mode 100644
+index 00000000..5a9663e8
+--- /dev/null
++++ b/internal/codegen/groupfiles_test.go
+@@ -0,0 +1,159 @@
++package codegen
++
++import (
++	"fmt"
++	"reflect"
++	"sort"
++	"testing"
++)
++
++func TestGroupNameTokens(t *testing.T) {
++	cases := map[string][]string{
++		"heap_insert":        {"heap", "insert"},
++		"_bt_insert":         {"bt", "insert"},
++		"RelationGetRelid":   {"relation", "get", "relid"},
++		"XMLParse":           {"xml", "parse"},
++		"ExecInitNode":       {"exec", "init", "node"},
++		"cleanup":            {"cleanup"},
++		"pg_stat_get_xact_1": {"pg", "stat", "get", "xact", "1"},
++	}
++	for name, want := range cases {
++		if got := groupNameTokens(name); !reflect.DeepEqual(got, want) {
++			t.Errorf("%s: got %v, want %v", name, got, want)
++		}
++	}
++}
++
++func TestGroupKey(t *testing.T) {
++	verbs := map[string]bool{"get": true, "set": true, "is": true}
++	cases := map[string][2]string{
++		"heap_insert":        {"heap", "insert"},
++		"get_relation_info":  {"relation", "info"},
++		"get_set_x":          {"x", ""}, // all verbs: the last token stands
++		"IsTransactionBlock": {"transaction", "block"},
++		"x_foo_bar":          {"x_foo", "bar"},
++		"pg_get_viewdef":     {"pg", "viewdef"},
++		"Fn123":              {"fn123", ""},
++		"":                   {"fn", ""},
++		"get_x":              {"x", ""},
++	}
++	for name, want := range cases {
++		key, rest := groupKey(name, verbs)
++		restStr := ""
++		for i, r := range rest {
++			if i > 0 {
++				restStr += " "
++			}
++			restStr += r
++		}
++		if key != want[0] || restStr != want[1] {
++			t.Errorf("%s: got (%q, %q), want (%q, %q)", name, key, restStr, want[0], want[1])
++		}
++	}
++}
++
++func TestGroupFilesRules(t *testing.T) {
++	var funcs []groupFunc
++	add := func(sym string, size int) {
++		funcs = append(funcs, groupFunc{name: "F_" + sym, symbol: sym, size: size})
++	}
++	// 3 heap functions: below min → misc pool, split by letter
++	add("heap_insert", 10)
++	add("heap_delete", 10)
++	add("heap_update", 10)
++	add("hash_x", 10) // another h: same misc file as long as it fits
++	// 5 relation functions incl. a verb-led one: their own file
++	for _, s := range []string{"relation_open", "relation_close", "get_relation_info", "RelationGetRelid", "relation_x"} {
++		add(s, 10)
++	}
++	// pg: 20 stat + 20 finfo + 3 others at 10 bytes each = 430 > max 250
++	// → split by next token; the 3 leftovers stay in pg
++	for i := 0; i < 20; i++ {
++		add(fmt.Sprintf("pg_stat_%d", i), 10)
++		add(fmt.Sprintf("pg_finfo_%d", i), 10)
++	}
++	add("pg_a", 10)
++	add("pg_b", 10)
++	add("pg_c", 10)
++	// out: one huge node printer plus small ones that fit
++	add("_outNode", 1000)
++	for i := 0; i < 8; i++ {
++		add(fmt.Sprintf("_outPlan%d", i), 10)
++	}
++	// jsonb_<i>: no sub-group reaches min, too big together → letters
++	// of the rest token
++	for i := 0; i < 25; i++ {
++		add(fmt.Sprintf("jsonb_%c%d", 'a'+i%3, i), 20)
++	}
++	verbs := map[string]bool{"get": true}
++	got := groupFiles(funcs, verbs, 4, 250, 500)
++	sizes := map[string]int{}
++	for stem, fs := range got {
++		sizes[stem] = len(fs)
++	}
++	want := map[string]int{
++		"misc_h": 4, "relation": 5, "pg": 3, "pg_stat": 20, "pg_finfo": 20,
++		"out_outnode": 1, "out": 8,
++		"jsonb_a": 9, "jsonb_b": 8, "jsonb_c": 8,
++	}
++	for stem, n := range want {
++		if sizes[stem] != n {
++			t.Errorf("%s: %d functions, want %d (all: %v)", stem, sizes[stem], n, sizes)
++		}
++	}
++	if len(sizes) != len(want) {
++		t.Errorf("unexpected files: %v", sizes)
++	}
++	rel := got["relation"]
++	if !sort.SliceIsSorted(rel, func(a, b int) bool { return rel[a].name < rel[b].name }) {
++		t.Errorf("relation.go not sorted: %v", rel)
++	}
++}
++
++func TestGroupFilesLettersDeepen(t *testing.T) {
++	var funcs []groupFunc
++	for _, s := range []string{"sort_a", "sort_b", "sort_c", "sort_d", "sort_e", "sortie", "so_x", "st_y", "sub_z"} {
++		funcs = append(funcs, groupFunc{name: "F_" + s, symbol: s, size: 30})
++	}
++	got := groupFiles(funcs, map[string]bool{}, 100, 100, 1000)
++	names := map[string]int{}
++	for stem, fs := range got {
++		names[stem] = len(fs)
++	}
++	// all singletons → misc (270 bytes > 100) → s (270) → so (210),
++	// st_y and sub_z alone → sor (180) and so_x alone → sort (180) →
++	// sorti alone, sort_ skipped → sort_a..e alone
++	want := map[string]int{"misc_st_y": 1, "misc_sub_z": 1, "misc_so_x": 1, "misc_sortie": 1,
++		"misc_sort_a": 1, "misc_sort_b": 1, "misc_sort_c": 1, "misc_sort_d": 1, "misc_sort_e": 1}
++	if !reflect.DeepEqual(names, want) {
++		t.Errorf("letters split: got %v, want %v", names, want)
++	}
++	total := 0
++	for _, n := range names {
++		total += n
++	}
++	if total != 9 {
++		t.Errorf("lost functions: %v", names)
++	}
++}
++
++func TestGroupFileName(t *testing.T) {
++	reserved := map[string]bool{"p2": true, "alias": true}
++	cases := map[string]string{
++		"heap":            "heap.go",
++		"pg_wasm":         "pg_wasm_.go",
++		"port_linux":      "port_linux_.go",
++		"foo_linux_amd64": "foo_linux_amd64__.go",
++		"regress_test":    "regress_test_.go",
++		"alias":           "alias_.go",
++		"p2":              "p2_.go",
++		"linux":           "linux.go",
++		"_x":              "x.go",
++		"Pg.Stat":         "pg_stat.go",
++	}
++	for stem, want := range cases {
++		if got := groupFileName(stem, reserved); got != want {
++			t.Errorf("%s: got %s, want %s", stem, got, want)
++		}
++	}
++}
+diff --git a/internal/codegen/symnames_test.go b/internal/codegen/symnames_test.go
+index ddb72882..df5cd0f2 100644
+--- a/internal/codegen/symnames_test.go
++++ b/internal/codegen/symnames_test.go
+@@ -126,3 +126,58 @@ func keys(m map[string]string) []string {
+ 	sort.Strings(out)
+ 	return out
+ }
++
++// With GroupFiles every function body lands in a file named after its
++// group; pN.go keeps only the shared declarations, and the tree still
++// builds.
++func TestGroupFilesLayoutBuilds(t *testing.T) {
++	restore := codegen.SetMultiPackageThreshold(0)
++	defer restore()
++	res, err := codegen.Translate(nil, readPrebuilt(t, "symnames.wasm"), codegen.Options{
++		Package: "wmod", OutputImportPath: "gentest/wmod",
++		PureOnly: true, SymbolNames: true, Chunks: 1,
++		GroupFiles: true, GroupMin: 1, GroupVerbs: []string{"sum", "store"},
++	})
++	if err != nil {
++		t.Fatalf("translate: %v", err)
++	}
++	for _, want := range []string{"p0/square.go", "p0/twice.go", "p0/report.go", "p0/of.go", "p0/at.go", "p0/p0.go"} {
++		if _, ok := res.Files[want]; !ok {
++			t.Errorf("missing %s (have %v)", want, keys(fileNames(res.Files)))
++		}
++	}
++	if funcDeclRe.Match(res.Files["p0/p0.go"]) {
++		t.Errorf("p0/p0.go still holds function bodies")
++	}
++	dir := t.TempDir()
++	if err := os.WriteFile(filepath.Join(dir, "go.mod"), []byte("module gentest\n\ngo 1.25.0\n"), 0644); err != nil {
++		t.Fatal(err)
++	}
++	for rel, data := range res.Files {
++		p := filepath.Join(dir, "wmod", rel)
++		if err := os.MkdirAll(filepath.Dir(p), 0755); err != nil {
++			t.Fatal(err)
++		}
++		if err := os.WriteFile(p, data, 0644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	for name, data := range res.Sidecars {
++		if err := os.WriteFile(filepath.Join(dir, "wmod", name), data, 0644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	cmd := exec.Command("go", "build", "./...")
++	cmd.Dir = dir
++	if out, err := cmd.CombinedOutput(); err != nil {
++		t.Fatalf("go build failed: %v\n%s", err, out)
++	}
++}
++
++func fileNames(files map[string][]byte) map[string]string {
++	out := map[string]string{}
++	for k := range files {
++		out[k] = ""
++	}
++	return out
++}
+diff --git a/internal/codegen/translate.go b/internal/codegen/translate.go
+index 13ac03dc..d14d45e0 100644
+--- a/internal/codegen/translate.go
++++ b/internal/codegen/translate.go
+@@ -199,6 +199,31 @@ type Options struct {
+ 	// module that grows across a derived boundary does not reshuffle
+ 	// every function into a new package.
+ 	Chunks int
++	// GroupFiles spreads each chunk package's function bodies over
++	// files named after the functions' subject (heap.go, relation.go,
++	// pg_stat.go) instead of one pN.go per package: the first token
++	// of the symbol name that is not a verb, lower-cased. Groups
++	// smaller than GroupMin share misc_<letter>.go; groups larger than
++	// GroupMax are split by the next token, then by name hash. pN.go
++	// keeps the constant table and the element-segment initializers.
++	// Requires SymbolNames. See groupfiles.go.
++	GroupFiles bool
++	// GroupVerbs replaces the built-in list of leading tokens that are
++	// skipped when choosing a group (get, set, new, free, is, ...).
++	// nil keeps the default; an empty, non-nil slice skips nothing.
++	GroupVerbs []string
++	// GroupMin is the smallest group that gets a file of its own
++	// (0 = 8 functions); smaller ones pool into misc_*.
++	GroupMin int
++	// GroupMaxBytes caps a group file's size per package: a group
++	// whose source (module-wide, divided by the package count) would
++	// exceed it is split by its next token, then by leading letters.
++	// 0 = 512 KiB.
++	GroupMaxBytes int
++	// GroupHugeBytes is the size above which a single function
++	// (conversion tables, node printers) gets <group>_<name>.go to
++	// itself. 0 = 128 KiB.
++	GroupHugeBytes int
+ }
+ 
+ // DirectAsmFn is a function retained for direct-asm emission: its
+@@ -326,6 +351,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+ 	if opts.Chunks < 0 {
+ 		return Result{}, fmt.Errorf("wasm2go: Options.Chunks must not be negative")
+ 	}
++	if opts.GroupFiles && !opts.SymbolNames {
++		return Result{}, fmt.Errorf("wasm2go: Options.GroupFiles requires Options.SymbolNames (files are grouped by symbol name)")
++	}
+ 
+ 	t := &translator{
+ 		mod:          m,
+diff --git a/internal/codegen/translate_linkname.go b/internal/codegen/translate_linkname.go
+index 17fbc4bd..4c2ad4cf 100644
+--- a/internal/codegen/translate_linkname.go
++++ b/internal/codegen/translate_linkname.go
+@@ -7,7 +7,9 @@ import (
+ 	"go/format"
+ 	"go/token"
+ 	"path"
++	"sort"
+ 	"strconv"
++	"strings"
+ 
+ 	"github.com/goccy/wasm2go/internal/asmgen"
+ 	"github.com/goccy/wasm2go/internal/wasm"
+@@ -76,6 +78,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 
+ 	// Step 1: compile all chunk bodies (no serialization yet).
+ 	chunkBodies := make(map[int][]ast.Decl, len(plan.Chunks))
++	// chunkFuncs keeps each function's decls (its body plus outlined
++	// loops) apart so GroupFiles can route them to separate files.
++	type chunkFunc struct {
++		idx   uint32
++		decls []ast.Decl
++	}
++	chunkFuncs := make(map[int][]chunkFunc, len(plan.Chunks))
+ 	for chunkIdx, chunk := range plan.Chunks {
+ 		t.currentChunk = chunkIdx
+ 		var bodies []ast.Decl
+@@ -85,9 +94,51 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 				return Result{}, err
+ 			}
+ 			bodies = append(bodies, decls...)
++			chunkFuncs[chunkIdx] = append(chunkFuncs[chunkIdx], chunkFunc{fIdx, decls})
+ 		}
+ 		chunkBodies[chunkIdx] = bodies
+ 	}
++	// groupStem maps a generated function name to its group file stem
++	// (GroupFiles). Groups are sized over the whole module, so a file
++	// stem recurs in every package holding members of that group; the
++	// per-file maximum is therefore scaled by the package count.
++	var groupStem map[string]string
++	if t.opts.GroupFiles {
++		verbs := map[string]bool{}
++		list := t.opts.GroupVerbs
++		if list == nil {
++			list = defaultGroupVerbs
++		}
++		for _, v := range list {
++			verbs[strings.ToLower(v)] = true
++		}
++		// Sizes come from rendering each function once; the same
++		// rendering happens again per file below, which is cheaper than
++		// guessing sizes from the AST.
++		var all []groupFunc
++		for chunkIdx := range plan.Chunks {
++			for _, cf := range chunkFuncs[chunkIdx] {
++				buf := &bytes.Buffer{}
++				for _, d := range cf.decls {
++					if err := format.Node(buf, t.fset, d); err != nil {
++						return Result{}, fmt.Errorf("size %s: %w", t.funcName(cf.idx), err)
++					}
++					buf.WriteByte('\n')
++				}
++				all = append(all, groupFunc{name: t.funcName(cf.idx), symbol: t.mod.FuncNames[cf.idx], size: buf.Len()})
++			}
++		}
++		maxBytes := t.opts.GroupMaxBytes
++		if maxBytes <= 0 {
++			maxBytes = defaultGroupMaxBytes
++		}
++		groupStem = map[string]string{}
++		for stem, members := range groupFiles(all, verbs, t.opts.GroupMin, maxBytes*len(plan.Chunks), t.opts.GroupHugeBytes) {
++			for _, m := range members {
++				groupStem[m.name] = stem
++			}
++		}
++	}
+ 
+ 	// Step 2: emit helpers (adds helpers' stdlib imports to t.imports).
+ 	helpers, err := t.emitHelpers()
+@@ -141,6 +192,12 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 		t.currentChunk = chunkIdx
+ 		pkgFile := &ast.File{Name: newID(fmt.Sprintf("p%d", chunkIdx))}
+ 		bodies := chunkBodies[chunkIdx]
++		if t.opts.GroupFiles {
++			// The function bodies go to the group files below; pN.go
++			// keeps the constant table, the element-segment
++			// initializers and the compile-order chain.
++			bodies = nil
++		}
+ 		if extras := t.chunkExtraDecls[chunkIdx]; len(extras) > 0 {
+ 			bodies = append(bodies, extras...)
+ 		}
+@@ -178,6 +235,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 		if decl := t.emitLargeConstsDecl(chunkIdx); decl != nil {
+ 			pkgFile.Decls = append(pkgFile.Decls, decl)
+ 		}
++		if t.opts.GroupFiles {
++			// Nothing left in pN.go may mention base; keep its import
++			// alive so the file compiles whatever the extras are.
++			pkgFile.Decls = append(pkgFile.Decls, &ast.GenDecl{Tok: token.VAR, Specs: []ast.Spec{
++				&ast.ValueSpec{Names: []*ast.Ident{newID("_")}, Type: &ast.StarExpr{X: &ast.SelectorExpr{X: newID("base"), Sel: newID("Module")}}},
++			}})
++		}
+ 		pkgFile.Decls = append(pkgFile.Decls, bodies...)
+ 
+ 		path := fmt.Sprintf("p%d/p%d.go", chunkIdx, chunkIdx)
+@@ -187,6 +251,57 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 		}
+ 		files[path] = buf.Bytes()
+ 
++		if t.opts.GroupFiles {
++			pkg := fmt.Sprintf("p%d", chunkIdx)
++			byName := map[string][]ast.Decl{}
++			members := map[string][]string{} // stem -> names, sorted below
++			for _, cf := range chunkFuncs[chunkIdx] {
++				name := t.funcName(cf.idx)
++				byName[name] = cf.decls
++				members[groupStem[name]] = append(members[groupStem[name]], name)
++			}
++			reserved := map[string]bool{pkg: true, "alias": true, pkg + "_pure": true, "base": true}
++			render := func(names []string) ([]byte, error) {
++				gf := &ast.File{Name: newID(pkg)}
++				var decls []ast.Decl
++				for _, name := range names {
++					decls = append(decls, byName[name]...)
++				}
++				gimports := []*ast.ImportSpec{{
++					Name: newID("base"),
++					Path: &ast.BasicLit{Kind: token.STRING, Value: strconv.Quote(t.opts.OutputImportPath + "/base")},
++				}}
++				for _, p := range scanStdlibRefs(decls) {
++					gimports = append(gimports, &ast.ImportSpec{Path: &ast.BasicLit{Kind: token.STRING, Value: strconv.Quote(p)}})
++				}
++				gf.Decls = append(gf.Decls, &ast.GenDecl{Tok: token.IMPORT, Specs: importsAsSpecs(gimports)})
++				gf.Decls = append(gf.Decls, decls...)
++				buf := &bytes.Buffer{}
++				if err := format.Node(buf, t.fset, gf); err != nil {
++					return nil, err
++				}
++				return buf.Bytes(), nil
++			}
++			put := func(stem string, content []byte) error {
++				rel := pkg + "/" + groupFileName(stem, reserved)
++				if _, dup := files[rel]; dup {
++					return fmt.Errorf("group file %s emitted twice", rel)
++				}
++				files[rel] = content
++				return nil
++			}
++			for stem, names := range members {
++				sort.Strings(names)
++				content, err := render(names)
++				if err != nil {
++					return Result{}, fmt.Errorf("format %s/%s: %w", pkg, stem, err)
++				}
++				if err := put(stem, content); err != nil {
++					return Result{}, err
++				}
++			}
++		}
++
+ 		// Per-chunk alias files — see emitChunkAliasFiles for the
+ 		// per-arch split (wrapper-pair on amd64/arm64, bare alias on
+ 		// pure-Go). The trampoline source shape lives next to the

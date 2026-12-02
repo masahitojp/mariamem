@@ -868,6 +868,12 @@ qualification and publication remain separate.
 
 ## Current work tracking
 
+- **Reviewable canonical generated Go** — [#280](https://github.com/masahitojp/mariamem/issues/280)
+  adopts the existing pinned wasm2go with symbol names, nine name-hashed packages,
+  and grouped files. Canonical regeneration binds the Binaryen symbol map to the
+  unchanged MariaDB 12.3.4 Wasm and retains the existing runtime and provenance
+  checks. Converter upgrades and Go distribution changes have separate scopes.
+
 Checked against GitHub Issues on 2026-11-05 after v0.6.2 publication. Issues own
 live checklists; this is a direction summary, not a second acceptance ledger.
 

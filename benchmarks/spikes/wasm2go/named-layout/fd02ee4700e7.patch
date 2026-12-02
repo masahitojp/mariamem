@@ -1,0 +1,62 @@
+From fd02ee4700e71737852a1ef2c6a71e13bdab7e15 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
+ <yoshiki@shibu.jp>
+Date: Mon, 14 Sep 2026 20:30:02 +0900
+Subject: [PATCH] codegen: -group-files avoids Windows device names (aux.go
+ cannot be checked out there)
+
+---
+ internal/codegen/groupfiles.go      | 16 +++++++++++++---
+ internal/codegen/groupfiles_test.go |  3 +++
+ 2 files changed, 16 insertions(+), 3 deletions(-)
+
+diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
+index 21a374e4..4a111fe4 100644
+--- a/internal/codegen/groupfiles.go
++++ b/internal/codegen/groupfiles.go
+@@ -287,10 +287,20 @@ var goosGoarch = map[string]bool{
+ 	"test": true,
+ }
+ 
++// windowsDevices are the names Windows refuses as a file's base name
++// whatever the extension (aux.go cannot be checked out there).
++var windowsDevices = map[string]bool{
++	"con": true, "prn": true, "aux": true, "nul": true,
++	"com1": true, "com2": true, "com3": true, "com4": true, "com5": true,
++	"com6": true, "com7": true, "com8": true, "com9": true,
++	"lpt1": true, "lpt2": true, "lpt3": true, "lpt4": true, "lpt5": true,
++	"lpt6": true, "lpt7": true, "lpt8": true, "lpt9": true,
++}
++
+ // groupFileName turns a stem into a file name the go tool reads as
+ // plain package source: only [a-z0-9_], not starting with '_' (such
+-// files are ignored), no GOOS/GOARCH/_test suffix, and not one of the
+-// names the layout already uses.
++// files are ignored), no GOOS/GOARCH/_test suffix, not one of the
++// names the layout already uses, and not a Windows device name.
+ func groupFileName(stem string, reserved map[string]bool) string {
+ 	var b strings.Builder
+ 	for _, r := range stem {
+@@ -316,7 +326,7 @@ func groupFileName(stem string, reserved map[string]bool) string {
+ 		}
+ 		break
+ 	}
+-	if reserved[s] {
++	if reserved[s] || windowsDevices[s] {
+ 		s += "_"
+ 	}
+ 	return s + ".go"
+diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
+index 5a9663e8..3eeeb4cb 100644
+--- a/internal/codegen/groupfiles_test.go
++++ b/internal/codegen/groupfiles_test.go
+@@ -150,6 +150,9 @@ func TestGroupFileName(t *testing.T) {
+ 		"linux":           "linux.go",
+ 		"_x":              "x.go",
+ 		"Pg.Stat":         "pg_stat.go",
++		"aux":             "aux_.go", // Windows device name
++		"COM1":            "com1_.go",
++		"auxiliary":       "auxiliary.go",
+ 	}
+ 	for stem, want := range cases {
+ 		if got := groupFileName(stem, reserved); got != want {

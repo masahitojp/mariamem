@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify canonical generated source, pinned inputs and guest identity."""
 from layout import GENERATED
+from named_go_functions import FILE as LOCATIONS
 import hashlib
 import json
 from pathlib import Path
@@ -40,7 +41,11 @@ def main():
     changed = sorted(n for n in set(inventory) | set(expected) if inventory.get(n) != expected.get(n))
     require(not changed, 'generated source inventory changed: ' + ', '.join(changed) +
             '; edit the canonical generator/adapter, then regenerate; do not refresh provenance to bless an unexplained edit')
-    require(record['guest_sha256'] == json.loads(pins.read_text())['guest_sha256'], 'guest identity changed')
+    inputs = json.loads(pins.read_text())
+    require(record['guest_sha256'] == inputs['guest_sha256'], 'guest identity changed')
+    if 'function_locations_sha256' in inputs:
+        require(digest(source/'code'/LOCATIONS) == inputs['function_locations_sha256'],
+                'function locations differ from translation inputs')
     verify_sources(source)
     print('PASS: generated source inventory, pinned inputs and guest identity')
 

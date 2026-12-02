@@ -1,0 +1,26 @@
+package codegen
+
+import (
+	"fmt"
+
+	"github.com/goccy/wasm2go/internal/wasm"
+)
+
+type mariamemFunctionName struct {
+	Symbol string `json:"symbol"`
+	GoName string `json:"go_name"`
+}
+
+func MariamemFunctionNames(mod *wasm.Module) map[uint32]mariamemFunctionName {
+	names := symbolFuncNames(mod, true)
+	resolved := make(map[uint32]mariamemFunctionName, len(mod.Functions))
+	for i := range mod.Functions {
+		index := mod.NumImportedFuncs + uint32(i)
+		name := names[index]
+		if name == "" {
+			name = fmt.Sprintf("Fn%d", index)
+		}
+		resolved[index] = mariamemFunctionName{mod.FuncNames[index], name}
+	}
+	return resolved
+}

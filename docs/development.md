@@ -840,8 +840,10 @@ Canonical commands:
 
 - `scripts/build_generated_guest.py`: two independent source-to-WASM builds on
   a fresh Linux arm64 builder; this is a build platform, not the Ubuntu product.
-- `scripts/regenerate_release_guest.py`: regenerate all checked-in translated
-  source and compare every byte, including pure-memory32 regression fixtures.
+- `scripts/regenerate_release_guest.py`: verify the Binaryen function map bound to
+  the optimized Wasm, regenerate the named pure-Go runtime and compare every
+  byte, including pure-memory32 regression fixtures. The translator records the
+  source symbol and actual Go definition for each generated Wasm function.
 - `scripts/verify_generated_runtime.py`: cheap committed translation identity.
 
 Use the exact-source Release CI for fresh guest/source acceptance. No Wasmer
@@ -852,8 +854,8 @@ validator, native AOT compilation or external runtime is used in that path.
 ### Review generated Go by function name
 
 Use the optional review command when comparing a known MariaDB function across
-two guest versions. It uses the current pinned wasm2go and generates a separate
-Go module with named functions and fixed package placement. Run it from the
+two guest versions. It uses the same pinned wasm2go and layout patches as canonical regeneration.
+It generates a separate module with named functions and fixed package placement. Run it from the
 repository root with the optimized Wasm and the symbol map produced by the
 same Binaryen `--symbolmap` invocation. Set both SHA-256 values from the
 build that produced those files.
@@ -866,8 +868,9 @@ python3 scripts/generate_review_go.py \
 ```
 
 Choose a fresh destination for each version and keep the chunk count fixed.
-The command downloads the checksum-pinned converter and layout patches, or
-takes local copies via `--converter-archive` and `--fork-patches`. Name the
+The command uses the layout patches included in corresponding source and
+downloads the checksum-pinned converter. Supply local copies with
+`--converter-archive` and `--fork-patches`. Name the
 local patch files `<first 12 characters of the fork commit>.patch` using the
 pins in [the command](../scripts/generate_review_go.py).
 

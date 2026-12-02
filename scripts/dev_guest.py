@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 from common import digest
+from named_go_functions import FILE as LOCATIONS
 
 CONTRACT = 'development-unqualified-v1'
 
@@ -100,13 +101,16 @@ def verify_guest(root, directory):
     require(record['guest_sha256'] == digest(directory/'mariamem.wasm') and
             record['guest_bytes'] == (directory/'mariamem.wasm').stat().st_size,
             'dev Wasm identity mismatch')
-    require(len(record['repetitions']) == 1 and record['repetitions'][0] == {
-        'guest_sha256': record['guest_sha256'], 'linked_sha256': digest(directory/'linked.wasm')},
+    expected = {'guest_sha256': record['guest_sha256'], 'linked_sha256': digest(directory/'linked.wasm')}
+    if 'symbol_map_sha256' in record:
+        expected['symbol_map_sha256'] = digest(directory/'function.map')
+        require(record['symbol_map_sha256'] == expected['symbol_map_sha256'], 'dev symbol map identity mismatch')
+    require(len(record['repetitions']) == 1 and record['repetitions'][0] == expected,
         'dev linked/build identity mismatch')
     return record
 
 
-def verify_translation(root, out, guest_sha):
+def verify_translation(root, out, guest_sha, symbol_map_sha=None):
     raw = json.loads((out/'input-manifest.json').read_text())
     tools = json.loads((root/'release/generated-go-toolchain.json').read_text())
     patches = root/(BENCHMARKS / 'spikes/wasm2go')
@@ -119,6 +123,12 @@ def verify_translation(root, out, guest_sha):
             set(raw['patches_sha256']) == set(json.loads((root/'release/generated-go-translation.json').read_text())['patches_sha256']),
             'translation tool/patch identity mismatch')
     require(raw['files_sha256'] == inventory(out/'module/generated'), 'stale/mixed generated translation')
+    require(raw.get('symbol_map_sha256') == symbol_map_sha, 'translation symbol map identity mismatch')
+    if symbol_map_sha is not None:
+        from generate_review_go import FORK_PATCHES, NAMED_CHUNKS
+        require(digest(out/'function.map') == symbol_map_sha and
+                raw['layout_patches_sha256'] == FORK_PATCHES and raw['chunks'] == NAMED_CHUNKS,
+                'translation layout inputs differ')
     return raw
 
 
@@ -132,7 +142,7 @@ def install_inputs(record, module, root=None):
         actual = verify_guest(root, guest)
         require(digest(guest/'guest.json') == record['guest_record_sha256'] and
                 actual['guest_sha256'] == record['guest_sha256'], 'dev acquisition provenance mismatch')
-        verify_translation(root, translation, record['guest_sha256'])
+        verify_translation(root, translation, record['guest_sha256'], actual.get('symbol_map_sha256'))
         require(digest(translation/'input-manifest.json') == record['translation_record_sha256'],
                 'dev translation provenance mismatch')
     require(record['source_inventory'] == inventory(module), 'dev candidate source identity mismatch')
@@ -157,11 +167,13 @@ def regenerate_development(root, guest, output):
         converter = download(tools['archives']['converter'], out/'downloads')
         spike = root/(BENCHMARKS / 'spikes/generated-go-integration')
         translation = out/'translation'
+        map_sha = record.get('symbol_map_sha256')
+        named = ['--symbol-map', str(guest/'function.map'), '--symbol-map-sha256', map_sha] if map_sha else []
         run([sys.executable, str(spike/'translate_guest.py'), '--guest', str(guest/'mariamem.wasm'),
              '--guest-sha256', record['guest_sha256'], '--converter-archive', str(converter),
-             '--output', str(translation)], env=env, check=True, phase='dev:translation',
+             *named, '--output', str(translation)], env=env, check=True, phase='dev:translation',
             inputs=[guest/'guest.json', guest/'mariamem.wasm'], outputs=[translation/'input-manifest.json'])
-        raw = verify_translation(root, translation, record['guest_sha256'])
+        raw = verify_translation(root, translation, record['guest_sha256'], map_sha)
         run([sys.executable, str(spike/'setup_candidate.py'), '--source-only',
              '--source-module', str(translation/'module'), '--guest', str(guest/'mariamem.wasm'),
              '--input-manifest', str(translation/'input-manifest.json'), '--output', str(out/'candidate')],
@@ -174,6 +186,8 @@ def regenerate_development(root, guest, output):
                   'guest_directory':str(guest), 'translation_directory':str(translation),
                   'guest_record_sha256':digest(guest/'guest.json'),
                   'translation_record_sha256':digest(translation/'input-manifest.json')}
+        if map_sha is not None:
+            inputs['function_locations_sha256'] = raw['files_sha256'][LOCATIONS]
         write(out/'installation-inputs.json', inputs)
         # Only committed source is copied; never old generated code/native binaries.
         product = out/'product'

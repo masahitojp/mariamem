@@ -74,7 +74,7 @@ func verifyCompiledGuest(name string) {
     env = dict(os.environ, GOTOOLCHAIN='go1.26.11')
     sources = sorted(module.rglob('*.go'))
     go_root = Path(subprocess.check_output(['go','env','GOROOT'], env=env, text=True).strip())
-    subprocess.run([str(go_root/'bin/gofmt'),'-w', *map(str,sources)], check=True)
+    subprocess.run([str(go_root/'bin/gofmt'),'-w', str(module)], check=True)
     if a.source_only:
         print(module)
         return

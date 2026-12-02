@@ -4,12 +4,12 @@ package generatedgo
 
 import (
 	"errors"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p1"
 	"strings"
 	"testing"
 	"time"
 
 	"github.com/masahitojp/mariamem/internal/generatedgo/code/base"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p8"
 )
 
 func TestMappedWorkerFailureNotifiesBeforeRootReturns(t *testing.T) {
@@ -26,7 +26,7 @@ func TestMappedWorkerFailureNotifiesBeforeRootReturns(t *testing.T) {
 		return executeGuest(m, func(m *base.Module) {
 			base.ThreadLaunch(m, func(child *base.Module, _ int32) {
 				child.G1 = int32(child.MemSize.Load()) - 4
-				p8.Fn66(child)
+				p1.F___pthread_self_internal(child)
 			})
 			select {
 			case <-failed:
@@ -58,7 +58,7 @@ func TestMappedControlledTrapsRelease(t *testing.T) {
 				switch family {
 				case "scalar":
 					child.G1 = end - 4
-					p8.Fn66(child)
+					p1.F___pthread_self_internal(child)
 				case "simd":
 					base.Simd_v128_load(child, end-15, 0)
 				case "atomic":
