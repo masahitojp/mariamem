@@ -204,47 +204,19 @@ func Simd_v128_xor(a, b [2]uint64) [2]uint64
 
 // Ops without a native body on this arch use the scalar reference.
 func Simd_f16x4_cvt_bits(a [2]uint64) int64 { return Simd_f16x4_cvt_bits_scalar(a) }
-func Simd_f32x4_extract_lane(v [2]uint64, lane int32) float32 {
-	return Simd_f32x4_extract_lane_scalar(v, lane)
-}
-func Simd_f32x4_replace_lane(v [2]uint64, lane int32, x float32) [2]uint64 {
-	return Simd_f32x4_replace_lane_scalar(v, lane, x)
-}
-func Simd_f64x2_extract_lane(v [2]uint64, lane int32) float64 {
-	return Simd_f64x2_extract_lane_scalar(v, lane)
-}
-func Simd_f64x2_replace_lane(v [2]uint64, lane int32, x float64) [2]uint64 {
-	return Simd_f64x2_replace_lane_scalar(v, lane, x)
-}
-func Simd_i16x8_extract_lane_s(v [2]uint64, lane int32) int32 {
-	return Simd_i16x8_extract_lane_s_scalar(v, lane)
-}
-func Simd_i16x8_extract_lane_u(v [2]uint64, lane int32) int32 {
-	return Simd_i16x8_extract_lane_u_scalar(v, lane)
-}
-func Simd_i16x8_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 {
-	return Simd_i16x8_replace_lane_scalar(v, lane, x)
-}
-func Simd_i32x4_extract_lane(v [2]uint64, lane int32) int32 {
-	return Simd_i32x4_extract_lane_scalar(v, lane)
-}
-func Simd_i32x4_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 {
-	return Simd_i32x4_replace_lane_scalar(v, lane, x)
-}
-func Simd_i64x2_extract_lane(v [2]uint64, lane int32) int64 {
-	return Simd_i64x2_extract_lane_scalar(v, lane)
-}
+func Simd_f32x4_extract_lane(v [2]uint64, lane int32) float32 { return Simd_f32x4_extract_lane_scalar(v, lane) }
+func Simd_f32x4_replace_lane(v [2]uint64, lane int32, x float32) [2]uint64 { return Simd_f32x4_replace_lane_scalar(v, lane, x) }
+func Simd_f64x2_extract_lane(v [2]uint64, lane int32) float64 { return Simd_f64x2_extract_lane_scalar(v, lane) }
+func Simd_f64x2_replace_lane(v [2]uint64, lane int32, x float64) [2]uint64 { return Simd_f64x2_replace_lane_scalar(v, lane, x) }
+func Simd_i16x8_extract_lane_s(v [2]uint64, lane int32) int32 { return Simd_i16x8_extract_lane_s_scalar(v, lane) }
+func Simd_i16x8_extract_lane_u(v [2]uint64, lane int32) int32 { return Simd_i16x8_extract_lane_u_scalar(v, lane) }
+func Simd_i16x8_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 { return Simd_i16x8_replace_lane_scalar(v, lane, x) }
+func Simd_i32x4_extract_lane(v [2]uint64, lane int32) int32 { return Simd_i32x4_extract_lane_scalar(v, lane) }
+func Simd_i32x4_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 { return Simd_i32x4_replace_lane_scalar(v, lane, x) }
+func Simd_i64x2_extract_lane(v [2]uint64, lane int32) int64 { return Simd_i64x2_extract_lane_scalar(v, lane) }
 func Simd_i64x2_mul(a, b [2]uint64) [2]uint64 { return Simd_i64x2_mul_scalar(a, b) }
-func Simd_i64x2_replace_lane(v [2]uint64, lane int32, x int64) [2]uint64 {
-	return Simd_i64x2_replace_lane_scalar(v, lane, x)
-}
+func Simd_i64x2_replace_lane(v [2]uint64, lane int32, x int64) [2]uint64 { return Simd_i64x2_replace_lane_scalar(v, lane, x) }
 func Simd_i64x2_shr_s(a [2]uint64, s int32) [2]uint64 { return Simd_i64x2_shr_s_scalar(a, s) }
-func Simd_i8x16_extract_lane_s(v [2]uint64, lane int32) int32 {
-	return Simd_i8x16_extract_lane_s_scalar(v, lane)
-}
-func Simd_i8x16_extract_lane_u(v [2]uint64, lane int32) int32 {
-	return Simd_i8x16_extract_lane_u_scalar(v, lane)
-}
-func Simd_i8x16_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 {
-	return Simd_i8x16_replace_lane_scalar(v, lane, x)
-}
+func Simd_i8x16_extract_lane_s(v [2]uint64, lane int32) int32 { return Simd_i8x16_extract_lane_s_scalar(v, lane) }
+func Simd_i8x16_extract_lane_u(v [2]uint64, lane int32) int32 { return Simd_i8x16_extract_lane_u_scalar(v, lane) }
+func Simd_i8x16_replace_lane(v [2]uint64, lane int32, x int32) [2]uint64 { return Simd_i8x16_replace_lane_scalar(v, lane, x) }

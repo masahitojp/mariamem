@@ -13,7 +13,7 @@ func TestPreparedFilePrivateViews(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(dir, "data"), original, 0600); err != nil {
 		t.Fatal(err)
 	}
-	a, b := NewMemFS(), NewMemFS()
+	a, b := NewSliceMemFS(), NewSliceMemFS()
 	ma, err := MapPreparedFiles(a, dir, "db")
 	if err != nil {
 		t.Fatal(err)
@@ -32,7 +32,7 @@ func TestPreparedFilePrivateViews(t *testing.T) {
 		t.Fatal(err)
 	}
 	f.Close()
-	check := func(fs *MemFS) {
+	check := func(fs *BlockMemFS) {
 		t.Helper()
 		f, err := fs.OpenFile("db/data", os.O_RDONLY, 0)
 		if err != nil {
@@ -75,7 +75,7 @@ func TestPreparedFilesRejectPartialInvalidTree(t *testing.T) {
 	}
 	for i := 0; i < 30; i++ {
 		// A failed setup's incomplete tree is discarded, never entered by a guest.
-		maps, err := MapPreparedFiles(NewMemFS(), dir, "db")
+		maps, err := MapPreparedFiles(NewSliceMemFS(), dir, "db")
 		if err == nil || maps != nil {
 			t.Fatal("invalid prepared tree accepted")
 		}

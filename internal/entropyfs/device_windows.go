@@ -60,3 +60,5 @@ func (*File) Seek(int64, int) (int64, error)     { return 0, syscall.ESPIPE }
 func (*File) ReadDir(int) ([]os.DirEntry, error) { return nil, syscall.ENOTDIR }
 func (*File) Sync() error                        { return syscall.EINVAL }
 func (*File) Truncate(int64) error               { return os.ErrPermission }
+func (*File) Chmod(os.FileMode) error { return os.ErrPermission }
+func (*File) Chown(int, int) error    { return os.ErrPermission }

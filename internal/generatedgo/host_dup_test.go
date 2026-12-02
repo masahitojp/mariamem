@@ -15,8 +15,7 @@ func TestHostDuplicateDescriptorContracts(t *testing.T) {
 			if err := fs.WriteFile("value", []byte("abcdef"), 0600); err != nil {
 				t.Fatal(err)
 			}
-			w := base.DefaultWASI()
-			w.SetFS(fs)
+			w := base.NewWASI(base.WASIConfig{FS: fs})
 			h := &host{WasiStubs: w, fdFlags: map[int32]uint16{0: 0, 1: 0, 2: 0, 3: 0}}
 			defer w.CloseDescriptors()
 			copy(m.Memory[64:], "value")

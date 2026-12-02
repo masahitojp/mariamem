@@ -75,7 +75,7 @@ HANDWRITTEN_FILES = (
     'dictionary_wait_integration_test.go',
     'lexer_prepared_integration_test.go',
     'code/base/fd_dup_test.go',
-    'code/base/runtime_cleanup.go',
+    'code/base/block_memfs_fs.go',
     'code/base/host_memory_test.go',
     'code/base/fd_write_test.go',
     'memory_backing_unix.go',
@@ -191,14 +191,6 @@ def main():
         if name == 'generated/base/base.go':
             from runtime_atomic_loads import apply as narrow_loads
             text = narrow_loads(text)
-            from runtime_memfs import apply as memfs
-            text = memfs(text)
-        if name == 'generated/base/relative.go':
-            from runtime_memfs import apply_relative
-            text = apply_relative(text)
-        if name == 'generated/base/prepared_files.go':
-            from runtime_memfs import apply_mapping
-            text = apply_mapping(text)
         if name == 'generated/generated.go':
             text = text.replace('\t_ "embed"\n', '')
             text = text.replace('//go:embed data.bin\nvar wasm2goData_data_bin []byte',
@@ -211,15 +203,11 @@ def main():
         text = thread_lifetime(str(target.relative_to(out)), text, locations)
         from runtime_failure import apply as worker_failure
         text = worker_failure(str(target.relative_to(out)), text)
-        from runtime_write import apply as write_errors
-        text = write_errors(str(target.relative_to(out)), text)
         from runtime_crc32c import apply as crc32c, reference_source
         if str(target.relative_to(out)) == crc_path:
             (out/'code/p4').mkdir(parents=True, exist_ok=True)
             (out/'code/p4/crc32c_reference_test.go').write_text(reference_source(text, locations))
         text = crc32c(str(target.relative_to(out)), text, locations)
-        from runtime_native_errors import apply as native_errors
-        text = native_errors(target.relative_to(out).as_posix(), text)
         from runtime_entropy import apply as host_entropy
         text = host_entropy(target.relative_to(out).as_posix(), text)
         target.parent.mkdir(parents=True, exist_ok=True)

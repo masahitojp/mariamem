@@ -42,7 +42,7 @@ func tracef(format string, args ...any) {
 }
 
 // Private MemFS with ONLY explicit read-only OS entropy devices. No host-root FS.
-type entropyFS struct{ *base.MemFS }
+type entropyFS struct{ *base.BlockMemFS }
 
 func entropyPath(name string) bool {
 	name = strings.TrimPrefix(name, "/")
@@ -55,13 +55,13 @@ func (f entropyFS) OpenFile(name string, flags int, mode os.FileMode) (base.File
 		}
 		return entropyfs.Open("/" + strings.TrimPrefix(name, "/"))
 	}
-	return f.MemFS.OpenFile(name, flags, mode)
+	return f.BlockMemFS.OpenFile(name, flags, mode)
 }
 func (f entropyFS) Stat(name string) (os.FileInfo, error) {
 	if entropyPath(name) {
 		return entropyfs.Stat("/" + strings.TrimPrefix(name, "/"))
 	}
-	return f.MemFS.Stat(name)
+	return f.BlockMemFS.Stat(name)
 }
 func (f entropyFS) Lstat(name string) (os.FileInfo, error) { return f.Stat(name) }
 
@@ -215,7 +215,7 @@ func (h *host) Path_open2(m *base.Module, fd, flags, path, length, oflags int32,
 	if extflags & ^int32(1) != 0 {
 		panic(fmt.Sprintf("unsupported path_open2 extflags=%d", extflags))
 	}
-	errno := base.OpenRelative(h.WasiStubs, m, fd, flags, path, length, oflags, rights, inherited, fdflags, out)
+	errno := h.WasiStubs.Path_open(m, fd, flags, path, length, oflags, rights, inherited, fdflags, out)
 	if errno == 0 {
 		h.flagsMu.Lock()
 		h.fdFlags[int32(binary.LittleEndian.Uint32(m.Memory[out:]))] = uint16(extflags)
@@ -302,16 +302,14 @@ func run(args []string) {
 			os.Exit(1)
 		}
 	}()
-	w := base.DefaultWASI()
-	fs := base.NewMemFS()
+	fs := base.NewBlockMemFS()
 	if err := fs.MkdirAll("dev", 0755); err != nil {
 		panic(err)
 	}
 	if err := fs.MkdirAll("snapshot-out", 0755); err != nil {
 		panic(err)
 	}
-	w.SetFS(entropyFS{fs})
-	w.SetArgs([]string{"mariamem"})
+	wasiArgs := []string{"mariamem"}
 	var maps *base.PreparedFiles
 	if restore != "" {
 		var err error
@@ -321,15 +319,20 @@ func run(args []string) {
 		}
 	}
 	if len(args) == 2 && args[1] == "auth-check" {
-		w.SetArgs([]string{"mariamem", "--check-auth-keys"})
+		wasiArgs = []string{"mariamem", "--check-auth-keys"}
 	}
 	if len(args) == 2 && args[1] == "measure" {
 		diagnostic = false
 	}
-	w.SetEnv(guestEnvironment(restore != "", diagnostic))
-	w.SetStdin(os.Stdin)
-	w.SetStdout(os.Stdout)
-	w.SetStderr(os.Stderr)
+	w := base.NewWASI(base.WASIConfig{
+		FS:     entropyFS{fs},
+		Args:   wasiArgs,
+		Env:    guestEnvironment(restore != "", diagnostic),
+		Stdin:  os.Stdin,
+		Stdout: base.WrapNativeErrorWriter(os.Stdout),
+		TakeSignal: base.IgnoreSIGPIPE,
+			Stderr: base.WrapNativeErrorWriter(os.Stderr),
+	})
 	h := &host{WasiStubs: w, fdFlags: map[int32]uint16{0: 0, 1: 0, 2: 0, 3: 0}}
 	trace("generated-Go instantiate_begin (explicit MemFS)")
 	m, release, allocErr := newMemoryModule(h)
@@ -424,15 +427,9 @@ func (f entropyFS) Readlink(name string) (string, error) {
 	return "", &os.PathError{Op: "readlink", Path: name, Err: syscall.EINVAL}
 }
 
-func (h *host) Path_readlink(m *base.Module, fd, ptr, n, buf, size, out int32) int32 {
-	return base.ReadlinkRelative(h.WasiStubs, m, fd, ptr, n, buf, size, out)
-}
-func (h *host) Path_filestat_get(m *base.Module, fd, flags, ptr, n, out int32) int32 {
-	return base.StatRelative(h.WasiStubs, m, fd, flags, ptr, n, out)
-}
 
 // Diagnostic transport adapter; production provenance/identity binding is absent.
-func loadTransfer(fs *base.MemFS, dir, prefix string) error {
+func loadTransfer(fs *base.BlockMemFS, dir, prefix string) error {
 	return filepath.WalkDir(dir, func(p string, d os.DirEntry, e error) error {
 		if e != nil {
 			return e
@@ -455,7 +452,7 @@ func loadTransfer(fs *base.MemFS, dir, prefix string) error {
 		return fs.WriteFile(dest, b, 0600)
 	})
 }
-func exportTransfer(fs *base.MemFS, dest string) error {
+func exportTransfer(fs *base.BlockMemFS, dest string) error {
 	if _, e := fs.Stat("snapshot-out/data"); os.IsNotExist(e) {
 		return nil
 	} else if e != nil {

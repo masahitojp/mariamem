@@ -823,7 +823,7 @@ func NewWithWASI(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env 
 // wasi_snapshot_preview1 import. Use NewWithWASI to plug in a
 // custom implementation (sandboxed FS, captured stdout, ...).
 func New(env base.EnvImports, wasix_32v1 base.Wasix_32v1Imports) *base.Module {
-	return NewWithWASI(base.DefaultWASI(), env, wasix_32v1)
+	return NewWithWASI(base.NewWASI(base.WASIConfig{}), env, wasix_32v1)
 }
 
 const InitialMemoryBytes = 268435456

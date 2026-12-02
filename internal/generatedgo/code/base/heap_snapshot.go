@@ -15,13 +15,13 @@ import (
 // FreezeHeap is the legacy strict adapter retained for direct tests. Normal
 // capture uses FreezeRoot. Call only after root and ALL workers have joined;
 // producer blocks are permanently sealed before constructing the strict Heap.
-func (fs *MemFS) FreezeHeap(build string) (*prepared.Heap, error) {
+func (fs *BlockMemFS) FreezeHeap(build string) (*prepared.Heap, error) {
 	return fs.freezeHeap(build, nil)
 }
 
 // Per-call failure injection is confined to package tests; no environment or
 // production global can corrupt a sibling or an already immutable ancestor.
-func (fs *MemFS) freezeHeap(build string, beforeVerify func(*prepared.Heap) (*prepared.Heap, error)) (*prepared.Heap, error) {
+func (fs *BlockMemFS) freezeHeap(build string, beforeVerify func(*prepared.Heap) (*prepared.Heap, error)) (*prepared.Heap, error) {
 	ctx, finish := timing.Begin(context.Background(), "snapshot_freeze")
 	defer finish()
 	fs.mu.Lock()
@@ -32,8 +32,8 @@ func (fs *MemFS) freezeHeap(build string, beforeVerify func(*prepared.Heap) (*pr
 	}
 	dirs := []string{}
 	files := map[string]*prepared.HeapFile{}
-	var walk func(*memNode, string) error
-	walk = func(n *memNode, name string) error {
+	var walk func(*blockMemNode, string) error
+	walk = func(n *blockMemNode, name string) error {
 		if n.dir {
 			dirs = append(dirs, name)
 			names := make([]string, 0, len(n.children))
@@ -85,7 +85,7 @@ func (fs *MemFS) freezeHeap(build string, beforeVerify func(*prepared.Heap) (*pr
 }
 func nilStorageError() error { return errors.New("snapshot requires unsealed block storage") }
 
-func mapHeap(fs *MemFS, h *prepared.Heap, prefix string) (*PreparedFiles, error) {
+func mapHeap(fs *BlockMemFS, h *prepared.Heap, prefix string) (*PreparedFiles, error) {
 	if !fs.blockStorage {
 		return nil, errors.New("heap requires block storage")
 	}
@@ -128,7 +128,7 @@ func mapHeap(fs *MemFS, h *prepared.Heap, prefix string) (*PreparedFiles, error)
 var _ io.ReaderAt = (*prepared.HeapFile)(nil)
 
 // FreezeRoot runs after joined guest completion, under the same namespace lock as every mutation.
-func (fs *MemFS) FreezeRoot(build string, capture *prepared.Capture) error {
+func (fs *BlockMemFS) FreezeRoot(build string, capture *prepared.Capture) error {
 	return fs.sealRoot(build, capture, false)
 }
 
@@ -138,11 +138,11 @@ func (fs *MemFS) FreezeRoot(build string, capture *prepared.Capture) error {
 // source by a writable copy-on-write fork of the same blocks; the source never
 // retains a sealed store, even when a later file fails. The caller owns quiescing
 // SQL admission and engine checkpointing; this layer only guarantees atomicity.
-func (fs *MemFS) CutRoot(build string, capture *prepared.Capture) error {
+func (fs *BlockMemFS) CutRoot(build string, capture *prepared.Capture) error {
 	return fs.sealRoot(build, capture, true)
 }
 
-func (fs *MemFS) sealRoot(build string, capture *prepared.Capture, keep bool) error {
+func (fs *BlockMemFS) sealRoot(build string, capture *prepared.Capture, keep bool) error {
 	name := "snapshot_freeze"
 	if keep {
 		name = "snapshot_cut"
@@ -157,8 +157,8 @@ func (fs *MemFS) sealRoot(build string, capture *prepared.Capture, keep bool) er
 	}
 	dirs := []string{}
 	files := map[string]*prepared.FrozenFile{}
-	var walk func(*memNode, string) error
-	walk = func(n *memNode, name string) error {
+	var walk func(*blockMemNode, string) error
+	walk = func(n *blockMemNode, name string) error {
 		if n.dir {
 			dirs = append(dirs, name)
 			names := make([]string, 0, len(n.children))
@@ -194,7 +194,7 @@ func (fs *MemFS) sealRoot(build string, capture *prepared.Capture, keep bool) er
 	timing.Mark(ctx, "root_capture_completed")
 	return e
 }
-func mapRoot(fs *MemFS, r *prepared.Root, prefix string) (*PreparedFiles, error) {
+func mapRoot(fs *BlockMemFS, r *prepared.Root, prefix string) (*PreparedFiles, error) {
 	if !fs.blockStorage {
 		return nil, errors.New("root requires block storage")
 	}

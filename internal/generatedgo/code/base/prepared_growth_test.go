@@ -14,7 +14,7 @@ func TestPreparedGrowthOwnershipAndZeroFill(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(dir, "data"), original, 0600); err != nil {
 		t.Fatal(err)
 	}
-	a, b := NewMemFS(), NewMemFS()
+	a, b := NewSliceMemFS(), NewSliceMemFS()
 	ma, err := MapPreparedFiles(a, dir, "db")
 	if err != nil {
 		t.Fatal(err)
@@ -29,7 +29,7 @@ func TestPreparedGrowthOwnershipAndZeroFill(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	f := opened.(*memFile)
+	f := opened.(*blockMemFile)
 	mapped := &f.node.data[0]
 	if err := f.Truncate(11); err != nil {
 		t.Fatal(err)

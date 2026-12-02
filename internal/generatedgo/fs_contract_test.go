@@ -8,12 +8,11 @@ import (
 )
 
 func TestReadlinkRegularAndMissing(t *testing.T) {
-	fs := base.NewMemFS()
+	fs := base.NewBlockMemFS()
 	if err := fs.WriteFile("regular", []byte("data"), 0600); err != nil {
 		t.Fatal(err)
 	}
-	w := base.DefaultWASI()
-	w.SetFS(entropyFS{fs})
+	w := base.NewWASI(base.WASIConfig{FS: entropyFS{fs}})
 	size := &atomic.Uint64{}
 	size.Store(65536)
 	m := &base.Module{Memory: make([]byte, 65536), MemSize: size}

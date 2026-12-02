@@ -6,7 +6,7 @@ import (
 	"github.com/masahitojp/mariamem/internal/prepared"
 )
 
-// Storage bytes and immutable ownership live in prepared; MemFS retains its lock/FD semantics.
+// Storage bytes and immutable ownership live in prepared; BlockMemFS retains its lock/FD semantics.
 type blockStorage struct{ file *prepared.FileStore }
 
 func newBlockStorage(source ...*prepared.RootSource) *blockStorage {
@@ -19,25 +19,25 @@ func newBlockStorage(source ...*prepared.RootSource) *blockStorage {
 func (d *blockStorage) readAt(p []byte, off int64) (int, error)  { return d.file.ReadAt(p, off) }
 func (d *blockStorage) writeAt(p []byte, off int64) (int, error) { return d.file.WriteAt(p, off) }
 func (d *blockStorage) resize(n int64) error                     { return d.file.Resize(n) }
-func (n *memNode) storageSize() int64 {
+func (n *blockMemNode) storageSize() int64 {
 	if n.blocks != nil {
 		return n.blocks.file.Size()
 	}
 	return int64(len(n.data))
 }
-func NewBlockMemFS() *MemFS {
-	fs := NewMemFS()
+func NewBlockMemFS() *BlockMemFS {
+	fs := NewSliceMemFS()
 	fs.blockStorage = true
 	fs.rootSource = prepared.NewRootSource(os.Getenv("MARIAMEM_TIMING_DIR") != "")
 	return fs
 }
-func (fs *MemFS) RootSource() *prepared.RootSource { return fs.rootSource }
-func (fs *MemFS) enroll(n *memNode) {
+func (fs *BlockMemFS) RootSource() *prepared.RootSource { return fs.rootSource }
+func (fs *BlockMemFS) enroll(n *blockMemNode) {
 	if fs.blockStorage && !n.dir {
 		n.blocks = newBlockStorage(fs.rootSource)
 	}
 }
-func (fs *MemFS) installMappedStorage(n *memNode, data []byte) {
+func (fs *BlockMemFS) installMappedStorage(n *blockMemNode, data []byte) {
 	if !fs.blockStorage {
 		n.data = data
 		return

@@ -21,7 +21,7 @@ import (
 )
 
 func mappedTestHost() *host {
-	return &host{WasiStubs: base.DefaultWASI(), fdFlags: map[int32]uint16{}}
+	return &host{WasiStubs: base.NewWASI(base.WASIConfig{}), fdFlags: map[int32]uint16{}}
 }
 
 func TestMappedMemoryContract(t *testing.T) {
