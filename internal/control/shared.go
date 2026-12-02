@@ -12,6 +12,7 @@ import (
 	"fmt"
 	"io"
 	"os"
+	"strings"
 	"sync"
 	"time"
 
@@ -20,6 +21,7 @@ import (
 	"github.com/masahitojp/mariamem/internal/forklimit"
 	"github.com/masahitojp/mariamem/internal/host"
 	endpoint "github.com/masahitojp/mariamem/internal/live"
+	"github.com/masahitojp/mariamem/internal/nativewire"
 	"github.com/masahitojp/mariamem/internal/runtimekind"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 )
@@ -30,6 +32,7 @@ type Request struct {
 	Reservation     json.RawMessage `json:"reservation,omitempty"`
 	Cleanup         json.RawMessage `json:"cleanup,omitempty"`
 	OwnedLog        json.RawMessage `json:"owned_log,omitempty"`
+	SQLMode         json.RawMessage `json:"sql_mode,omitempty"`
 	TransferPath    string          `json:"transfer_path"`
 	ID              uint64          `json:"id"`
 	Op              string          `json:"op"`
@@ -57,11 +60,13 @@ type db struct {
 	captureDebt              error
 	ownedLog                 bool
 	logTail                  string
+	sqlMode                  *string
 }
 type baseline struct {
 	mu                       sync.RWMutex
 	owned                    *snapshot.Owned
 	query, startup, shutdown time.Duration
+	sqlMode                  *string
 	closed                   bool
 	limit                    *forklimit.Pool
 	limitOnce                sync.Once
@@ -153,6 +158,32 @@ func (d *db) logs() string {
 	return string(b)
 }
 func (m *manager) next() uint64 { m.seq++; return m.seq }
+var startHost = host.StartGeneratedWithOptions
+
+func decodeSQLMode(raw json.RawMessage) (*string, error) {
+	trimmed := strings.TrimSpace(string(raw))
+	if trimmed == "" || trimmed == "null" {
+		return nil, nil
+	}
+	var s string
+	if err := json.Unmarshal(raw, &s); err != nil {
+		return nil, errors.New("sql_mode must be a string")
+	}
+	canonical, err := nativewire.ValidateSQLMode(s)
+	if err != nil {
+		return nil, err
+	}
+	return &canonical, nil
+}
+
+func cloneStringPtr(p *string) *string {
+	if p == nil {
+		return nil
+	}
+	v := *p
+	return &v
+}
+
 func makeDB(ctx context.Context, r Request, base *baseline, ownedLog bool) (*db, error) {
 	if len(r.OwnedLog) != 0 {
 		var flag bool
@@ -160,6 +191,16 @@ func makeDB(ctx context.Context, r Request, base *baseline, ownedLog bool) (*db,
 			return nil, diagnostic.Wrap("invalid_options", "fork_options", errors.New("owned_log must be a bool"))
 		}
 		ownedLog = ownedLog || flag
+	}
+	var sqlMode *string
+	if base != nil {
+		sqlMode = cloneStringPtr(base.sqlMode)
+	} else {
+		var err error
+		sqlMode, err = decodeSQLMode(r.SQLMode)
+		if err != nil {
+			return nil, diagnostic.Wrap("invalid_options", "sql_mode", err)
+		}
 	}
 	q, st, sh := 30*time.Second, 120*time.Second, 30*time.Second
 	if base != nil {
@@ -188,11 +229,11 @@ func makeDB(ctx context.Context, r Request, base *baseline, ownedLog bool) (*db,
 	if base != nil {
 		backing = base.owned
 	}
-	s, e := host.StartGenerated(startup, backing, q, f)
+	s, e := startHost(startup, backing, q, f, host.StartOptions{SQLMode: sqlMode})
 	if e != nil {
 		return nil, disposal.After(e, cleanupLog)
 	}
-	d := &db{gate: make(chan struct{}, 1), server: s, query: q, startup: st, shutdown: sh, log: f, logPath: r.LogPath, ownedLog: ownedLog}
+	d := &db{gate: make(chan struct{}, 1), server: s, query: q, startup: st, shutdown: sh, log: f, logPath: r.LogPath, ownedLog: ownedLog, sqlMode: sqlMode}
 	token := make([]byte, 16)
 	if _, e = rand.Read(token); e != nil {
 		return nil, disposal.After(errors.Join(e, d.close()), cleanupLog)
@@ -207,6 +248,10 @@ func (m *manager) create(ctx context.Context, r Request, base *baseline, lease *
 	d, err := makeDB(ctx, r, base, false)
 	if err != nil {
 		settleStartup(lease, err)
+		var detail *diagnostic.Error
+		if errors.As(err, &detail) && detail.Code == "invalid_options" && detail.Stage == "sql_mode" && !pendingCleanup(err) {
+			return map[string]any{"closed": false, "disposed": true}, err
+		}
 		return m.retainFailure(err), err
 	}
 	d.lease = lease
@@ -235,13 +280,17 @@ func (m *manager) call(ctx context.Context, r Request) (result map[string]any, e
 	case "live_reset", "live_close", "live_status":
 		return m.callLive(ctx, r)
 	case "start":
+		sqlMode, e := decodeSQLMode(r.SQLMode)
+		if e != nil {
+			return invalid("sql_mode", e)
+		}
 		if r.TransferPath != "" {
 			b, e := snapshot.Import(r.TransferPath, runtimekind.GuestSHA256)
 			if e != nil {
 				return nil, e
 			}
 			defer func() { err = disposal.After(err, b.Close) }()
-			return m.create(ctx, r, &baseline{owned: b, query: 30 * time.Second, startup: 120 * time.Second, shutdown: 30 * time.Second}, nil)
+			return m.create(ctx, r, &baseline{owned: b, query: 30 * time.Second, startup: 120 * time.Second, shutdown: 30 * time.Second, sqlMode: sqlMode}, nil)
 		}
 		return m.create(ctx, r, nil, nil)
 	case "handoff":
@@ -348,7 +397,7 @@ func (m *manager) call(ctx context.Context, r Request) (result map[string]any, e
 		if consumed {
 			m.finishConsumed(d, r.Handle, result, nil)
 		}
-		b := &baseline{owned: owned, query: d.query, startup: d.startup, shutdown: d.shutdown, limit: limit}
+		b := &baseline{owned: owned, query: d.query, startup: d.startup, shutdown: d.shutdown, sqlMode: cloneStringPtr(d.sqlMode), limit: limit}
 		m.mu.Lock()
 		id := m.next()
 		m.snaps[id] = b
@@ -470,7 +519,7 @@ func runWith(parent context.Context, in io.Reader, out io.Writer, m *manager, op
 	var encMu sync.Mutex
 	enc := json.NewEncoder(out)
 	send := func(v any) error { encMu.Lock(); defer encMu.Unlock(); return enc.Encode(v) }
-	if e := send(map[string]any{"event": "ready", "protocol": 2, "capabilities": []string{"live-v1", "fork-limit-v1", "keep-database-v1"}, "pid": os.Getpid(), "guest_sha256": runtimekind.GuestSHA256}); e != nil {
+	if e := send(map[string]any{"event": "ready", "protocol": 2, "capabilities": []string{"live-v1", "fork-limit-v1", "keep-database-v1", "sql-mode-v1"}, "pid": os.Getpid(), "guest_sha256": runtimekind.GuestSHA256}); e != nil {
 		return e
 	}
 	messages := make(chan Request)

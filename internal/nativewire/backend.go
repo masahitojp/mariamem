@@ -13,6 +13,7 @@ import (
 	"sync/atomic"
 	"time"
 
+	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/prepared"
 )
@@ -46,6 +47,8 @@ type Config struct {
 	// RejectCapacity owns and closes a pre-login TCP connection. The host supplies
 	// its existing bounded helper; core never imports the legacy packet decoder.
 	RejectCapacity func(net.Conn)
+	// SQLMode, when non-nil, configures @@GLOBAL.sql_mode before serving clients.
+	SQLMode *string
 }
 
 // Backend owns one native instance, not a baseline, fork pool or Live generation.
@@ -143,6 +146,13 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 	if err != nil {
 		return nil, err
 	}
+	var canonicalSQLMode string
+	if cfg.SQLMode != nil {
+		canonicalSQLMode, err = ValidateSQLMode(*cfg.SQLMode)
+		if err != nil {
+			return nil, diagnostic.Wrap("invalid_options", "sql_mode", err)
+		}
+	}
 	if cfg.Runner == nil || cfg.Build == "" {
 		return nil, errors.New("native runner and build required")
 	}
@@ -228,6 +238,22 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 			return nil, r.startFailure(ctx, err)
 		}
 		tail.stopAndText()
+		if cfg.SQLMode != nil {
+			if err := r.configureSQLMode(ctx, canonicalSQLMode); err != nil {
+				hadPriorFailure := r.Failure() != nil
+				r.recordFailure(err)
+				if !hadPriorFailure && ctx.Err() == nil {
+					r.requestStop()
+					select {
+					case <-r.stopSent:
+					case <-ctx.Done():
+					case <-r.done:
+					case <-time.After(50 * time.Millisecond):
+					}
+				}
+				return nil, r.startFailure(ctx, err)
+			}
+		}
 		return r, nil
 	case <-r.failed:
 		return nil, r.startFailure(ctx, r.Failure())
@@ -238,16 +264,28 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 	}
 }
 
+func isSQLModeRejection(err error) bool {
+	var detail *diagnostic.Error
+	return errors.As(err, &detail) && detail.Code == "invalid_options" && detail.Stage == "sql_mode"
+}
+
 func (r *Backend) startFailure(ctx context.Context, cause error) error {
 	r.fail(cause)
 	// Completion/ctx and the early-failure channel can become ready together.
-	// Returning a generic startup branch must not hide the first runtime cause.
-	cause = r.Failure()
+	// Returning a generic startup branch must not hide the first runtime cause,
+	// unless MariaDB already returned an explicit sql_mode rejection before
+	// graceful session close / shutdown raced with a guest failure.
+	if !isSQLModeRejection(cause) {
+		cause = r.Failure()
+	}
 	var disposeErr error
 	if ctx.Err() == nil {
 		grace, cancel := context.WithTimeout(ctx, 2*time.Second)
 		disposeErr = r.disposer.Retry(grace)
 		cancel()
+		if errors.Is(disposeErr, context.DeadlineExceeded) || errors.Is(disposeErr, context.Canceled) {
+			disposeErr = disposal.ErrPending
+		}
 	} else {
 		disposeErr = r.disposer.Probe()
 	}

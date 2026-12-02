@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/nativewire"
 )
 
@@ -76,11 +77,29 @@ func TestStartNativeCanceledContext(t *testing.T) {
 	s, err := startNative(ctx, nil, time.Second, nil, "fake", func(nativewire.Execution) <-chan error {
 		t.Fatal("runner must not start on canceled context")
 		return nil
-	}, func() (net.Listener, error) {
+	}, StartOptions{}, func() (net.Listener, error) {
 		t.Fatal("listener must not open on canceled context")
 		return nil, nil
 	})
 	if s != nil || !errors.Is(err, context.Canceled) {
 		t.Fatalf("got s=%v err=%v", s, err)
+	}
+}
+
+func TestStartNativeInvalidSQLModeBeforeLaunch(t *testing.T) {
+	bad := "ANSI_QUOTES"
+	s, err := startNative(context.Background(), nil, time.Second, nil, "fake", func(nativewire.Execution) <-chan error {
+		t.Fatal("runner must not start on invalid sql_mode")
+		return nil
+	}, StartOptions{SQLMode: &bad}, func() (net.Listener, error) {
+		t.Fatal("listener must not open on invalid sql_mode")
+		return nil, nil
+	})
+	if s != nil {
+		t.Fatalf("expected nil service, got %v", s)
+	}
+	var detail *diagnostic.Error
+	if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" {
+		t.Fatalf("expected invalid_options/sql_mode, got %v", err)
 	}
 }

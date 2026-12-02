@@ -218,6 +218,30 @@ diagnostic and stops dependent test admission in that worker. Close the held
 child; increasing the wait does not fix a child that never closes. Each xdist
 worker owns a separate Snapshot budget; tune worker count and cap independently.
 
+## Startup `sql_mode`
+
+`Database(..., sql_mode=None)` and `mariamem.start(..., sql_mode=None)` accept a
+raw comma-separated `sql_mode` string (`None` keeps MariaDB's default; `""`
+clears all flags). For pytest suites, return `{"sql_mode": "..."}` from the
+`mariamem_options` fixture.
+
+- MySQL 5.6 default: `"NO_ENGINE_SUBSTITUTION"` (or `""` to clear all flags).
+- MySQL 5.7 default (7 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"`.
+- MySQL 8.0 default (6 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"`.
+
+`Snapshot` (consuming and `keep_database=True`), `fork()`, `live()`,
+`live.reset()`, multi-generation re-snapshots, and cross-binary handoff forks
+inherit the `sql_mode` selected at `start()`. Passing `sql_mode` when forking a
+`Snapshot` raises `ValueError`. Manual `SET GLOBAL sql_mode = ...` from a SQL
+session is not persisted across `Snapshot`/`fork()`.
+
+Non-string values raise `TypeError`. Malformed strings, unknown flags, and
+quote/escape/dialect-changing modes (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`,
+`ORACLE`, `EMPTY_STRING_IS_NULL`, and composite modes such as `ANSI`,
+`POSTGRESQL`, `MSSQL`, `DB2`, `MAXDB`) raise
+`HostError(code="invalid_options", stage="sql_mode")`. Hosts without
+`sql-mode-v1` raise `HostError(code="unsupported", stage="start_options", closed=False)`.
+
 ## Process-local initialization image
 
 

@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/masahitojp/mariamem/internal/artifacts"
+	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/nativewire"
@@ -28,9 +29,19 @@ type Rejected struct {
 
 func (e *Rejected) Error() string { return e.Message }
 
+// StartOptions configures host startup beyond the legacy positional parameters.
+type StartOptions struct {
+	SQLMode *string
+}
+
 // StartGenerated starts the compiled generated-Go guest over the B1 native wire contract.
 func StartGenerated(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer) (Service, error) {
-	return StartNativeGenerated(ctx, restore, timeout, stderr)
+	return StartGeneratedWithOptions(ctx, restore, timeout, stderr, StartOptions{})
+}
+
+// StartGeneratedWithOptions starts the compiled generated-Go guest with explicit startup options.
+func StartGeneratedWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, opts StartOptions) (Service, error) {
+	return StartNativeGeneratedWithOptions(ctx, restore, timeout, stderr, opts)
 }
 
 // Native connects one opaque native core to the existing owner service. It owns
@@ -45,25 +56,38 @@ type Native struct {
 var _ Service = (*Native)(nil)
 
 func StartNativeGenerated(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer) (Service, error) {
-	return StartNative(ctx, restore, timeout, stderr, runtimekind.GuestSHA256, func(x nativewire.Execution) <-chan error {
+	return StartNativeGeneratedWithOptions(ctx, restore, timeout, stderr, StartOptions{})
+}
+
+func StartNativeGeneratedWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, opts StartOptions) (Service, error) {
+	return StartNativeWithOptions(ctx, restore, timeout, stderr, runtimekind.GuestSHA256, func(x nativewire.Execution) <-chan error {
 		return generatedgo.StartWireInstance(x.Input, x.Output, x.Stderr, "", x.Restore, x.GuestTiming, x.Failure, x.Epoch, &generatedgo.WireLifecycle{
 			Capture:         x.Capture,
 			Approval:        x.Approval,
 			OnStopped:       x.Stopped,
 			BindGuestTiming: x.BindGuestTiming,
 		})
-	})
+	}, opts)
 }
 
 func StartNative(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, build string, runner nativewire.Runner) (Service, error) {
+	return StartNativeWithOptions(ctx, restore, timeout, stderr, build, runner, StartOptions{})
+}
+
+func StartNativeWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, build string, runner nativewire.Runner, opts StartOptions) (Service, error) {
 	if e := artifacts.ValidatePlatform(ctx); e != nil {
 		return nil, e
 	}
-	return startNative(ctx, restore, timeout, stderr, build, runner, func() (net.Listener, error) { return net.Listen("tcp4", "127.0.0.1:0") })
+	return startNative(ctx, restore, timeout, stderr, build, runner, opts, func() (net.Listener, error) { return net.Listen("tcp4", "127.0.0.1:0") })
 }
-func startNative(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, build string, runner nativewire.Runner, listen func() (net.Listener, error)) (Service, error) {
+func startNative(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, build string, runner nativewire.Runner, opts StartOptions, listen func() (net.Listener, error)) (Service, error) {
 	ctx, finishTiming := timing.Begin(ctx, "startup")
 	defer finishTiming()
+	if opts.SQLMode != nil {
+		if _, e := nativewire.ValidateSQLMode(*opts.SQLMode); e != nil {
+			return nil, diagnostic.Wrap("invalid_options", "sql_mode", e)
+		}
+	}
 	var entries []prepared.Entry
 	release := func() {}
 	if restore != nil {
@@ -73,7 +97,7 @@ func startNative(ctx context.Context, restore *snapshot.Owned, timeout time.Dura
 			return nil, e
 		}
 	}
-	b, e := nativewire.Start(ctx, nativewire.Config{Runner: runner, Build: build, Restore: entries, GuestTiming: timing.Enabled(ctx), QueryTimeout: timeout, Stderr: stderr, RejectCapacity: RejectCapacity})
+	b, e := nativewire.Start(ctx, nativewire.Config{Runner: runner, Build: build, Restore: entries, GuestTiming: timing.Enabled(ctx), QueryTimeout: timeout, Stderr: stderr, RejectCapacity: RejectCapacity, SQLMode: opts.SQLMode})
 	if e != nil {
 		return nil, disposal.After(e, func() error { release(); return nil })
 	}

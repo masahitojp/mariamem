@@ -594,3 +594,14 @@ func TestInProcessPoolUsesOwnedDatabaseDialer(t *testing.T) {
 		t.Fatal(db.calls, e)
 	}
 }
+
+func TestNewRejectsInvalidDatabaseSQLModeBeforeStart(t *testing.T) {
+	f, err := New(t.Context(), Options{
+		DatabaseOptions: mariamem.Options{SQLMode: mariamem.SQLMode("ANSI_QUOTES")},
+	})
+	var detail *Error
+	var hostErr *mariamem.HostError
+	if f != nil || !errors.As(err, &detail) || detail.Stage != "start" || !errors.As(err, &hostErr) || hostErr.Code != "invalid_options" || hostErr.Stage != "sql_mode" || hostErr.Closed {
+		t.Fatalf("unexpected invalid sql_mode fixture result: f=%v err=%v", f, err)
+	}
+}

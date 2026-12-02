@@ -43,6 +43,20 @@ and is an allowed SKIP, not C-mode compatibility PASS; required default/pure mod
 have their own executed evidence. No driver mode is silently substituted.
 Server-side cursors / COM_STMT_FETCH remain unsupported.
 
+### Startup `sql_mode` limits
+
+Startup `sql_mode` configuration (`Options.SQLMode` in Go, `sql_mode=` in
+Python, `--sql-mode` in standalone `mariamem-host`) applies `@@GLOBAL.sql_mode`
+before client connections are accepted and inherits that startup setting across
+`Snapshot`/`Fork`/`Live`. Modes that alter SQL quoting, backslash escaping, or
+dialect parsing (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`, `ORACLE`,
+`EMPTY_STRING_IS_NULL`, and composite modes expanding to them such as `ANSI`,
+`POSTGRESQL`, `MSSQL`, `DB2`, `MAXDB`) are rejected with `invalid_options`
+because they conflict with client driver escaping (such as Go `DSN()`
+`interpolateParams=true`) and unsupported dialect scopes. Manual
+`SET GLOBAL sql_mode` statements issued during a session are not persisted in
+snapshots.
+
 ### CSV files and LOAD DATA
 
 `LOAD DATA INFILE` resolves its path in the embedded database's filesystem.

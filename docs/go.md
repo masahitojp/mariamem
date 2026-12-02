@@ -280,3 +280,21 @@ fully occupied, the next Fork waits for reclamation. Prior measurements observed
 small workload-dependent gains; this API promises no speedup. Snapshot.Close
 does not implicitly drain its children. Python's process-host lifecycle is a
 separate interface; this API is currently Go-only.
+
+## Startup `sql_mode`
+
+Set `Options.SQLMode` with `mariamem.SQLMode(...)` when a suite needs stricter
+MySQL 8.0 rules or more permissive MySQL 5.6 rules than MariaDB's default:
+
+```go
+db, err := mariamem.Start(ctx, mariamem.Options{
+    SQLMode: mariamem.SQLMode(
+        "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+    ),
+})
+```
+
+Pass `mariamem.SQLMode("")` to clear all flags (or `nil` to keep MariaDB's
+default). `mariamemtest.Options.DatabaseOptions.SQLMode` uses the same setting.
+See [startup `sql_mode` reference](go-reference.md#startup-sql_mode) for
+inheritance and rejected modes.

@@ -153,6 +153,28 @@ context; causes remain unwrap-able. Startup failures return no usable DB.
 `Logs()` retains bounded diagnostics. Stage names are not a stable list of
 internal mechanisms.
 
+## Startup `sql_mode`
+
+`Options.SQLMode` (`*string`) configures `@@GLOBAL.sql_mode` before the database
+accepts client connections:
+
+- `nil` (default): keeps MariaDB's default (`STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION`).
+- `mariamem.SQLMode("")`: clears all flags (useful for permissive MySQL 5.6 suites; `"NO_ENGINE_SUBSTITUTION"` matches MySQL 5.6's default).
+- MySQL 5.7 default (7 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"`.
+- MySQL 8.0 default (6 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"`.
+
+`Snapshot` (both consuming and `KeepDatabase`), `Fork`, `Live`, and
+multi-generation re-snapshots inherit the `Options.SQLMode` chosen at `Start`.
+Manual `SET GLOBAL sql_mode = ...` executed from a SQL session is in-memory
+engine state and is not persisted across `Snapshot`/`Fork`.
+
+Malformed flag strings, unknown MariaDB flags, and quote/escape/dialect-changing
+modes (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`, `ORACLE`, `EMPTY_STRING_IS_NULL`,
+and composite modes expanding to them such as `ANSI`, `POSTGRESQL`, `MSSQL`,
+`DB2`, `MAXDB`) are rejected with `HostError{Code: "invalid_options", Stage: "sql_mode"}`.
+`Closed` is `false` when no cleanup remains pending and `true` if shutdown
+cleanup is still pending.
+
 ## Process-local initialization image
 
 

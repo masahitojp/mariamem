@@ -8,6 +8,7 @@ from pathlib import Path
 import resource
 import shutil
 import subprocess
+import sys
 import threading
 import time
 
@@ -475,3 +476,92 @@ def test_mapped_child_resnapshot_preserves_independent_lineage(tmp_path):
             with baseline.fork() as untouched:
                 assert sql(untouched, "SELECT value FROM mapped_lineage WHERE id=1") == ((10,),)
             assert not list(baseline._session.root.glob("handoff-*"))
+
+
+def test_startup_sql_mode_inheritance_live_resnapshot_transfer_and_unknown_rejection(tmp_path):
+    mysql80 = "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
+    alternate = tmp_path / "alternate-host-sqlmode"
+    shutil.copy2(HOST, alternate)
+    alternate.chmod(0o755)
+
+    # 1. Strict MySQL 8.0 mode across KeepDatabase, consuming Snapshot, multi-gen re-Snapshot, Live (+ Reset), and transfer_path.
+    with mariamem.start(host_binary=HOST, sql_mode=mysql80) as source:
+        assert sql(source, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+        sql(source, "CREATE TABLE sm_items(d DATE NOT NULL, grp INT, val INT) ENGINE=InnoDB")
+        source.wait_disconnected()
+
+        with source.snapshot(keep_database=True, max_forks=2) as keep_base:
+            with keep_base.fork() as kf:
+                assert sql(kf, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+            with keep_base.live() as live:
+                assert sql(live, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+                live.reset()
+                assert sql(live, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+
+        with source.snapshot(max_forks=2) as base1:
+            # Cross-binary transfer_path fork + re-snapshot inheritance.
+            with base1.fork(host_binary=alternate) as child1:
+                assert sql(child1, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+                child1.wait_disconnected()
+                with child1.snapshot(max_forks=2) as base2:
+                    with base2.fork() as grandchild:
+                        assert sql(grandchild, "SELECT @@SESSION.sql_mode") == ((mysql80,),)
+
+    # 2. Relaxed empty sql_mode ("") permits zero date, division by zero, and non-aggregated GROUP BY.
+    with mariamem.start(host_binary=HOST, sql_mode="") as relaxed:
+        assert sql(relaxed, "SELECT @@SESSION.sql_mode") == (("",),)
+        sql(relaxed, "CREATE TABLE sm_relaxed(d DATE NOT NULL, grp INT, val INT) ENGINE=InnoDB")
+        sql(relaxed, "INSERT INTO sm_relaxed VALUES('0000-00-00', 1, 1/0)")
+        assert len(sql(relaxed, "SELECT val FROM sm_relaxed GROUP BY grp LIMIT 1")) == 1
+
+    # 3. Unknown sql_mode on the SAME shared host session returns HostError(invalid_options, sql_mode, closed=False)
+    #    without disturbing a sibling DB running on that same host process.
+    with mariamem.start(host_binary=HOST, sql_mode="NO_ENGINE_SUBSTITUTION") as healthy:
+        bad_log = healthy._session.root / "bad-sql-mode.log"
+        with pytest.raises(mariamem.HostError) as err:
+            healthy._session.request(
+                "start",
+                response_timeout=60,
+                log_path=str(bad_log),
+                query_timeout="30s",
+                startup_timeout="120s",
+                shutdown_timeout="30s",
+                owned_log=True,
+                sql_mode="NOT_A_REAL_SQL_MODE",
+            )
+        assert err.value.code == "invalid_options"
+        assert err.value.stage == "sql_mode"
+        assert err.value.closed is False
+        assert healthy._session._process.poll() is None
+        assert not bad_log.exists()
+        assert sql(healthy, "SELECT @@SESSION.sql_mode") == (("NO_ENGINE_SUBSTITUTION",),)
+
+
+def test_pytest_mariamem_options_sql_mode(tmp_path):
+    mysql80 = "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
+    (tmp_path / "conftest.py").write_text(
+        f"import pytest\n"
+        f"@pytest.fixture(scope='session')\n"
+        f"def mariamem_options():\n"
+        f"    return {{'host_binary': {str(HOST)!r}, 'sql_mode': {mysql80!r}}}\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "test_suite.py").write_text(
+        "import pymysql\n"
+        "def test_sql_mode_from_options(mariamem_fork):\n"
+        "    with pymysql.connect(**mariamem_fork.connection_info(), autocommit=True) as conn:\n"
+        "        with conn.cursor() as cur:\n"
+        "            cur.execute('SELECT @@SESSION.sql_mode')\n"
+        f"            assert cur.fetchone() == ({mysql80!r},)\n",
+        encoding="utf-8",
+    )
+    env = dict(os.environ, PYTHONPATH=str(Path(__file__).resolve().parents[1] / "python"))
+    result = subprocess.run(
+        [sys.executable, "-m", "pytest", "-p", "mariamem.pytest_plugin", str(tmp_path / "test_suite.py"), "-q"],
+        cwd=tmp_path,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
