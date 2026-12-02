@@ -54,7 +54,9 @@ func Simd_p_f32x4_eq(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_f32x4_extract_lane(v0, v1 uint64, lane int32) float32 { return Simd_f32x4_extract_lane([2]uint64{v0, v1}, lane) }
+func Simd_p_f32x4_extract_lane(v0, v1 uint64, lane int32) float32 {
+	return Simd_f32x4_extract_lane([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_f32x4_floor(a0, a1 uint64) (uint64, uint64) {
@@ -207,7 +209,9 @@ func Simd_p_f64x2_eq(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_f64x2_extract_lane(v0, v1 uint64, lane int32) float64 { return Simd_f64x2_extract_lane([2]uint64{v0, v1}, lane) }
+func Simd_p_f64x2_extract_lane(v0, v1 uint64, lane int32) float64 {
+	return Simd_f64x2_extract_lane([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_f64x2_floor(a0, a1 uint64) (uint64, uint64) {
@@ -426,10 +430,14 @@ func Simd_p_i16x8_extmul_low_i8x16_u(a0, a1 uint64, b0, b1 uint64) (uint64, uint
 }
 
 //go:noinline
-func Simd_p_i16x8_extract_lane_s(v0, v1 uint64, lane int32) int32 { return Simd_i16x8_extract_lane_s([2]uint64{v0, v1}, lane) }
+func Simd_p_i16x8_extract_lane_s(v0, v1 uint64, lane int32) int32 {
+	return Simd_i16x8_extract_lane_s([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
-func Simd_p_i16x8_extract_lane_u(v0, v1 uint64, lane int32) int32 { return Simd_i16x8_extract_lane_u([2]uint64{v0, v1}, lane) }
+func Simd_p_i16x8_extract_lane_u(v0, v1 uint64, lane int32) int32 {
+	return Simd_i16x8_extract_lane_u([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_i16x8_ge_s(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
@@ -678,7 +686,9 @@ func Simd_p_i32x4_extmul_low_i16x8_u(a0, a1 uint64, b0, b1 uint64) (uint64, uint
 }
 
 //go:noinline
-func Simd_p_i32x4_extract_lane(v0, v1 uint64, lane int32) int32 { return Simd_i32x4_extract_lane([2]uint64{v0, v1}, lane) }
+func Simd_p_i32x4_extract_lane(v0, v1 uint64, lane int32) int32 {
+	return Simd_i32x4_extract_lane([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_i32x4_ge_s(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
@@ -903,7 +913,9 @@ func Simd_p_i64x2_extmul_low_i32x4_u(a0, a1 uint64, b0, b1 uint64) (uint64, uint
 }
 
 //go:noinline
-func Simd_p_i64x2_extract_lane(v0, v1 uint64, lane int32) int64 { return Simd_i64x2_extract_lane([2]uint64{v0, v1}, lane) }
+func Simd_p_i64x2_extract_lane(v0, v1 uint64, lane int32) int64 {
+	return Simd_i64x2_extract_lane([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_i64x2_ge_s(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
@@ -1026,10 +1038,14 @@ func Simd_p_i8x16_eq(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_i8x16_extract_lane_s(v0, v1 uint64, lane int32) int32 { return Simd_i8x16_extract_lane_s([2]uint64{v0, v1}, lane) }
+func Simd_p_i8x16_extract_lane_s(v0, v1 uint64, lane int32) int32 {
+	return Simd_i8x16_extract_lane_s([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
-func Simd_p_i8x16_extract_lane_u(v0, v1 uint64, lane int32) int32 { return Simd_i8x16_extract_lane_u([2]uint64{v0, v1}, lane) }
+func Simd_p_i8x16_extract_lane_u(v0, v1 uint64, lane int32) int32 {
+	return Simd_i8x16_extract_lane_u([2]uint64{v0, v1}, lane)
+}
 
 //go:noinline
 func Simd_p_i8x16_ge_s(a0, a1 uint64, b0, b1 uint64) (uint64, uint64) {

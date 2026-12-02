@@ -324,14 +324,15 @@ func run(args []string) {
 	if len(args) == 2 && args[1] == "measure" {
 		diagnostic = false
 	}
+	wasiEnv := guestEnvironment(restore != "", diagnostic)
 	w := base.NewWASI(base.WASIConfig{
-		FS:     entropyFS{fs},
-		Args:   wasiArgs,
-		Env:    guestEnvironment(restore != "", diagnostic),
-		Stdin:  os.Stdin,
-		Stdout: base.WrapNativeErrorWriter(os.Stdout),
+		FS:         entropyFS{fs},
+		Args:       wasiArgs,
+		Env:        wasiEnv,
+		Stdin:      os.Stdin,
+		Stdout:     base.WrapNativeErrorWriter(os.Stdout),
 		TakeSignal: base.IgnoreSIGPIPE,
-			Stderr: base.WrapNativeErrorWriter(os.Stderr),
+		Stderr:     base.WrapNativeErrorWriter(os.Stderr),
 	})
 	h := &host{WasiStubs: w, fdFlags: map[int32]uint16{0: 0, 1: 0, 2: 0, 3: 0}}
 	trace("generated-Go instantiate_begin (explicit MemFS)")
@@ -426,7 +427,6 @@ func (f entropyFS) Readlink(name string) (string, error) {
 	}
 	return "", &os.PathError{Op: "readlink", Path: name, Err: syscall.EINVAL}
 }
-
 
 // Diagnostic transport adapter; production provenance/identity binding is absent.
 func loadTransfer(fs *base.BlockMemFS, dir, prefix string) error {

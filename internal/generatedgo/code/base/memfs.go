@@ -1,6 +1,7 @@
 // Handwritten BlockMemFS ownership; adapted from goccy/wasm2go (MIT), pinned
-// 730057c146463f663e8774587bc96fb2bea91af8 plus mariamem's owned runtime fixes.
-// scripts/runtime_memfs.py checks the exact detached preimage during generation.
+// BlockMemFS implementation migrated to goccy/wasm2go v0.6.6
+// (00aa9c706bd201543ed977474c4ad419be9f3809) WASIConfig / OpenRootFS.
+// See block_memfs_fs.go for the FS / File / OpenRootFS adapter.
 package base
 
 import (

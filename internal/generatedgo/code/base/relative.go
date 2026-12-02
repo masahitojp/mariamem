@@ -154,4 +154,3 @@ func (d *Directory) Readlink(name string) (string, error) {
 	// BlockMemFS has no symlink nodes. Match readlink on a regular file/directory.
 	return "", &fs.PathError{Op: "readlinkat", Path: name, Err: syscall.EINVAL}
 }
-

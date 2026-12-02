@@ -826,7 +826,7 @@ type Module struct {
 	Threads                *ThreadPool
 	PrepareMemoryGrow      func(uint64, uint64) error
 	ThreadStart            func(*Module, int32, int32)
-	ThreadLifetime *ThreadLifetime
+	ThreadLifetime         *ThreadLifetime
 	ForkChild              func(*Module) int32
 	ForkModule             func(m *Module, wasi *WasiStubs, memory []byte, memSize uint64) *Module
 }
@@ -11589,8 +11589,8 @@ type ThreadPool struct {
 	nextTID atomic.Int32
 	wg      sync.WaitGroup
 
-	trapMu sync.Mutex
-	trap   any
+	trapMu  sync.Mutex
+	trap    any
 	failure *workerFailure
 
 	parkMu sync.Mutex
