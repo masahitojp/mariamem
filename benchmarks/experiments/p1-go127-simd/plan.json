@@ -1,0 +1,8 @@
+{
+  "question": "Can GOEXPERIMENT=simd or selection of mariamem's existing Wasm SIMD assembly explain the Ubuntu versus Apple Silicon P1 difference?",
+  "pins": "mariamem main 8b5d00f04e77cf92f14cc60ff964c47a5cbbfb2b and SQL harness 1977fff480c2f976bc23f4d2e1b8ff8db36ad128, Go 1.27.4, CGO disabled, GOMAXPROCS=8, GOGC=100, 1 test lane and default session statistics. Matched SQL and original 21 x 100 individual ordered stock UPDATEs. Ubuntu local Ryzen HX370 and hosted GitHub macos-15 arm64.",
+  "arms": "Ubuntu GOAMD64=v1 and v2 each with simd off/on, eight balanced blocks. Mac GOARM64=v8.0 simd off/on six adjacent pairs. Compare flags within each host before comparing medians across hosts.",
+  "table": "Host and arm, P1 process wall, suite trace wall, process CPU, stock wall ms/100, sample and fork, paired deltas and pair directions, repeat spread and fixture oracles. Record compiled Go flags, source commit, CPU and actual selected SIMD implementation.",
+  "exit": "Explain whether differences plausibly account for a reported 2x overall gap using observed magnitudes. Distinguish threshold-level noise, architecture and hosted-runner limits. If one host cannot complete after a routine bounded recovery, retain completed host results and report the gap.",
+  "budget": "120m active, 30m tooling, one GitHub benchmark dispatch with one Mac job, no release or product change, 8 GiB owned scratch, 16 GiB Ubuntu and 8 GiB macOS free reserve."
+}

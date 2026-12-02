@@ -1,0 +1,45 @@
+package store
+
+import (
+    "context"
+    "database/sql"
+    "encoding/json"
+    "os"
+    "time"
+    /* IMPORT */
+)
+
+type updateLoad struct {
+    Calls int
+    Nanos int64
+}
+
+var updateProbeOutput = os.Getenv("MODELCASE_UPDATE_PROBE")
+var currentUpdateLoad updateLoad
+var updateLoads []updateLoad
+
+// The probe is used only with -test.parallel=1, across serial LoadSample calls.
+func probeStockExec(ctx context.Context, stmt *sql.Stmt, args ...any) (sql.Result,error) {
+    if updateProbeOutput == "" { return stmt.ExecContext(ctx,args...) }
+    /* BEGIN */
+    start:=time.Now()
+    r,err:=stmt.ExecContext(ctx,args...)
+    elapsed:=time.Since(start).Nanoseconds()
+    /* END */
+    currentUpdateLoad.Calls++
+    currentUpdateLoad.Nanos+=elapsed
+    return r,err
+}
+func saveStockLoad() {
+    if updateProbeOutput != "" {
+        updateLoads=append(updateLoads,currentUpdateLoad)
+        currentUpdateLoad=updateLoad{}
+    }
+}
+func ExportUpdateProbe() error {
+    if updateProbeOutput == "" { return nil }
+    record:=struct { Loads []updateLoad; Guest json.RawMessage }{updateLoads, nil}
+    data,err:=json.Marshal(record)
+    if err!=nil {return err}
+    return os.WriteFile(updateProbeOutput,data,0600)
+}
