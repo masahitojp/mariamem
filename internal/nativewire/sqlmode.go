@@ -7,11 +7,15 @@ import (
 	"fmt"
 	"net"
 	"strings"
+	"time"
 
 	"github.com/masahitojp/mariamem/internal/diagnostic"
 )
 
-const maxSQLModeBytes = 4096
+const (
+	maxSQLModeBytes          = 4096
+	sqlModeRejectRetireGrace = 100 * time.Millisecond
+)
 
 var (
 	forbiddenEffectiveSQLModes = map[string]bool{
@@ -278,9 +282,13 @@ func (r *Backend) configureSQLMode(ctx context.Context, canonical string) error 
 	defer stopCancel()
 
 	closeGracefully := func() {
+		retireCtx, cancel := context.WithTimeout(ctx, sqlModeRejectRetireGrace)
+		defer cancel()
+		stopRetire := context.AfterFunc(retireCtx, func() { _ = conn.Close() })
+		defer stopRetire()
 		_ = privateWritePkt(conn, 0, []byte{0x01})
 		_ = conn.Close()
-		_ = waitRetiredCtx(ctx)
+		_ = waitRetiredCtx(retireCtx)
 	}
 
 	if _, err := privateExec(ctx, conn, "SET GLOBAL sql_mode='"+canonical+"'"); err != nil {

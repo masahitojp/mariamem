@@ -240,7 +240,9 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 		tail.stopAndText()
 		if cfg.SQLMode != nil {
 			if err := r.configureSQLMode(ctx, canonicalSQLMode); err != nil {
-				if ctx.Err() == nil && r.Failure() == nil {
+				hadPriorFailure := r.Failure() != nil
+				r.recordFailure(err)
+				if !hadPriorFailure && ctx.Err() == nil {
 					r.requestStop()
 					select {
 					case <-r.stopSent:

@@ -452,6 +452,8 @@ def test_sql_mode_rejects_non_string_without_host_launch(value):
     "MSSQL",
     "DB2",
     "MAXDB",
+    "\ud800",
+    "STRICT_TRANS_TABLES,\ud800",
     "A" * 4097,
 ])
 def test_sql_mode_invalid_or_forbidden_rejected_without_host_launch(value):

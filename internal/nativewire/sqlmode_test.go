@@ -153,6 +153,7 @@ type sqlModeFakeGuest struct {
 	stallHandshake   bool
 	stallQuery       bool
 	holdRetired      bool
+	failOnStop       bool
 	holdStop         chan struct{}
 	gotQuit          bool
 	retiredRequested bool
@@ -161,11 +162,12 @@ type sqlModeFakeGuest struct {
 func (g *sqlModeFakeGuest) run(x Execution) <-chan error {
 	done := make(chan error, 1)
 	go func() {
+		var exitErr error
 		defer func() {
 			if g.holdStop != nil {
 				<-g.holdStop
 			}
-			done <- nil
+			done <- exitErr
 		}()
 		frames := make(chan frame)
 		go func() {
@@ -251,6 +253,10 @@ func (g *sqlModeFakeGuest) run(x Execution) <-chan error {
 					send(frame{kind: kindRetired, slot: v.slot, generation: v.generation})
 				}
 			case kindStop:
+				if g.failOnStop {
+					exitErr = errors.New("immediate guest exit on stop")
+					x.Failure(exitErr)
+				}
 				return
 			}
 		}
@@ -390,4 +396,49 @@ func TestConfigureSQLModeErrno1231CompletedVsPendingCleanup(t *testing.T) {
 			t.Fatalf("expected pending disposal owner, got %v", err)
 		}
 	})
+}
+
+func TestConfigureSQLModeErrno1231DoesNotWaitStartupDeadlineOnHeldRetired(t *testing.T) {
+	g := &sqlModeFakeGuest{setErr: true, holdRetired: true}
+	mode := "NOT_A_REAL_SQL_MODE"
+	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
+	defer cancel()
+	start := time.Now()
+	b, err := Start(ctx, Config{Runner: g.run, Build: "fake-guest", QueryTimeout: time.Second, SQLMode: &mode})
+	elapsed := time.Since(start)
+	if b != nil {
+		_ = b.Close(context.Background())
+		t.Fatal("expected nil backend")
+	}
+	var detail *diagnostic.Error
+	if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" {
+		t.Fatalf("expected invalid_options/sql_mode, got %v", err)
+	}
+	if errors.Is(err, context.DeadlineExceeded) || errors.Is(err, context.Canceled) {
+		t.Fatalf("unexpected deadline/cancel error: %v", err)
+	}
+	if len(disposal.Owners(err)) != 0 {
+		t.Fatalf("expected cooperative guest shutdown to complete after short retire grace, got %d pending owners", len(disposal.Owners(err)))
+	}
+	if elapsed >= 1*time.Second {
+		t.Fatalf("expected short retire grace instead of full startup deadline, elapsed=%v", elapsed)
+	}
+}
+
+func TestConfigureSQLModeErrno1231PreservedOnImmediateGuestExitAfterStop(t *testing.T) {
+	mode := "NOT_A_REAL_SQL_MODE"
+	for range 10 {
+		g := &sqlModeFakeGuest{setErr: true, failOnStop: true}
+		ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
+		b, err := Start(ctx, Config{Runner: g.run, Build: "fake-guest", QueryTimeout: time.Second, SQLMode: &mode})
+		cancel()
+		if b != nil {
+			_ = b.Close(context.Background())
+			t.Fatal("expected nil backend")
+		}
+		var detail *diagnostic.Error
+		if !errors.As(err, &detail) || detail.Code != "invalid_options" || detail.Stage != "sql_mode" {
+			t.Fatalf("expected invalid_options/sql_mode preserved on immediate exit, got %v", err)
+		}
+	}
 }

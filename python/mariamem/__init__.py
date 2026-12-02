@@ -51,7 +51,12 @@ _FORBIDDEN_INPUT_SQL_MODES = frozenset({
 
 
 def _validate_sql_mode(raw):
-    if len(raw.encode("utf-8")) > _MAX_SQL_MODE_BYTES:
+    try:
+        encoded_len = len(raw.encode("utf-8"))
+    except UnicodeEncodeError as exc:
+        raise HostError("invalid sql_mode encoding",
+                        code="invalid_options", stage="sql_mode", closed=False) from exc
+    if encoded_len > _MAX_SQL_MODE_BYTES:
         raise HostError(f"sql_mode exceeds {_MAX_SQL_MODE_BYTES} bytes",
                         code="invalid_options", stage="sql_mode", closed=False)
     if raw == "":

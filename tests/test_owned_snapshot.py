@@ -513,12 +513,24 @@ def test_startup_sql_mode_inheritance_live_resnapshot_transfer_and_unknown_rejec
         sql(relaxed, "INSERT INTO sm_relaxed VALUES('0000-00-00', 1, 1/0)")
         assert len(sql(relaxed, "SELECT val FROM sm_relaxed GROUP BY grp LIMIT 1")) == 1
 
-    # 3. Unknown sql_mode returns HostError(code='invalid_options', stage='sql_mode', closed=False)
-    #    without disturbing a sibling DB on the same host session.
+    # 3. Unknown sql_mode on the SAME shared host session returns HostError(invalid_options, sql_mode, closed=False)
+    #    without disturbing a sibling DB running on that same host process.
     with mariamem.start(host_binary=HOST, sql_mode="NO_ENGINE_SUBSTITUTION") as healthy:
+        bad_log = healthy._session.root / "bad-sql-mode.log"
         with pytest.raises(mariamem.HostError) as err:
-            mariamem.start(host_binary=HOST, sql_mode="NOT_A_REAL_SQL_MODE")
+            healthy._session.request(
+                "start",
+                response_timeout=60,
+                log_path=str(bad_log),
+                query_timeout="30s",
+                startup_timeout="120s",
+                shutdown_timeout="30s",
+                owned_log=True,
+                sql_mode="NOT_A_REAL_SQL_MODE",
+            )
         assert err.value.code == "invalid_options"
         assert err.value.stage == "sql_mode"
         assert err.value.closed is False
+        assert healthy._session._process.poll() is None
+        assert not bad_log.exists()
         assert sql(healthy, "SELECT @@SESSION.sql_mode") == (("NO_ENGINE_SUBSTITUTION",),)

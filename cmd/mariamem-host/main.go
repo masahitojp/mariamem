@@ -17,6 +17,7 @@ import (
 
 	"github.com/masahitojp/mariamem/internal/control"
 	"github.com/masahitojp/mariamem/internal/diagnostic"
+	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/host"
 	"github.com/masahitojp/mariamem/internal/runtimekind"
@@ -36,11 +37,13 @@ type incoming struct {
 	terminal bool
 }
 
+var startStandaloneHost = host.StartGeneratedWithOptions
+
 func run() error {
-	return runArgs(os.Args[1:])
+	return runArgs(os.Args[1:], os.Stdout)
 }
 
-func runArgs(args []string) error {
+func runArgs(args []string, stdout io.Writer) error {
 	fs := flag.NewFlagSet("mariamem-host", flag.ContinueOnError)
 	shared := fs.Bool("shared", false, "automatically managed multi-DB host")
 	restore := fs.String("snapshot", "", "cold snapshot to import")
@@ -65,13 +68,13 @@ func runArgs(args []string) error {
 		}
 		ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 		defer stop()
-		return control.Run(ctx, os.Stdin, os.Stdout)
+		return control.Run(ctx, os.Stdin, stdout)
 	}
 	if *snapshotInfo {
 		if sqlModeSet {
 			return errors.New("--sql-mode cannot be combined with --snapshot-info")
 		}
-		return json.NewEncoder(os.Stdout).Encode(map[string]any{"wasm_sha256": runtimekind.GuestSHA256, "snapshot_version": 1})
+		return json.NewEncoder(stdout).Encode(map[string]any{"wasm_sha256": runtimekind.GuestSHA256, "snapshot_version": 1})
 	}
 	if *queryTimeout <= 0 || *startupTimeout <= 0 || *shutdownTimeout <= 0 {
 		return errors.New("timeouts must be positive")
@@ -109,8 +112,12 @@ func runArgs(args []string) error {
 		v := *sqlModeFlag
 		sqlMode = &v
 	}
-	s, err := host.StartGeneratedWithOptions(ctx, backing, *queryTimeout, os.Stderr, host.StartOptions{SQLMode: sqlMode})
-	err = errors.Join(err, backing.Close())
+	s, err := startStandaloneHost(ctx, backing, *queryTimeout, os.Stderr, host.StartOptions{SQLMode: sqlMode})
+	if err != nil {
+		err = disposal.After(err, backing.Close)
+	} else {
+		err = backing.Close()
+	}
 	cancel()
 	if err != nil {
 		if s != nil {
@@ -123,7 +130,7 @@ func runArgs(args []string) error {
 		if errors.As(err, &detail) {
 			code, stage = detail.Code, detail.Stage
 		}
-		_ = json.NewEncoder(os.Stdout).Encode(map[string]any{"event": "error", "error": map[string]string{"code": code, "stage": stage, "message": err.Error()}})
+		_ = json.NewEncoder(stdout).Encode(map[string]any{"event": "error", "error": map[string]string{"code": code, "stage": stage, "message": err.Error()}})
 		return err
 	}
 	closed := false
