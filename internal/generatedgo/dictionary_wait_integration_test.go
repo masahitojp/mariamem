@@ -6,6 +6,13 @@ import (
 	"bytes"
 	"encoding/binary"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p0"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p2"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p4"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p5"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p6"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p7"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p8"
 	"io"
 	"sync"
 	"sync/atomic"
@@ -14,11 +21,6 @@ import (
 	"unsafe"
 
 	"github.com/masahitojp/mariamem/internal/generatedgo/code/base"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p3"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p5"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p6"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p7"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p8"
 	"github.com/masahitojp/mariamem/internal/prepared"
 )
 
@@ -71,13 +73,13 @@ func dictionaryFlags(m *base.Module) int32 {
 }
 func dictionaryLock(m *base.Module) {
 	if base.AtomicRmwCmpxchg32(m, dictionaryLatch, 0, 0, 2147483647) != 0 {
-		p6.Fn18045(m)
+		p6.F__ZN10dict_sys_t9lock_waitEv(m)
 	}
 	dictionaryRequire(m.ExcPending == 0, "owner lock exception")
 }
 
 // Same exclusive CAS/wake as the guest. Only the harness owner uses this;
-// Fn18055 retains its own original lock and unlock implementation.
+// _ZN10dict_sys_t15evict_table_LRUEb retains its own original lock and unlock implementation.
 func dictionaryUnlock(m *base.Module) {
 	for {
 		waiters := atomic.LoadInt32(dictionaryWord(m, dictionaryLatch+4))
@@ -85,7 +87,7 @@ func dictionaryUnlock(m *base.Module) {
 		dictionaryRequire(state&2147483647 == 2147483647, "exclusive owner state")
 		if atomic.CompareAndSwapInt32(dictionaryWord(m, dictionaryLatch), state, 0) {
 			if waiters != 0 || state < 0 {
-				p8.Fn87(m, dictionaryLatch, 2147483647)
+				p4.F___wasilibc_futex_wake_wasix(m, dictionaryLatch, 2147483647)
 			}
 			return
 		}
@@ -122,12 +124,12 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 							starts++
 							poolAddress.Store(*dictionaryWord(c, timer+164))
 						}
-						pool := p3.Fn16643(m)
+						pool := p6.F__ZN5tpool26create_thread_pool_genericEii(m)
 						m.T0[timerIndex] = originalTimer
 						dictionaryRequire(pool != 0 && m.ExcPending == 0 && starts == 1 && poolAddress.Load() == pool, "controlled pool constructor")
-						p8.Fn16636(m, pool, int32(concurrency))
+						p2.F__ZN5tpool19thread_pool_generic15set_concurrencyEj(m, pool, int32(concurrency))
 						dictionaryRequire(*dictionaryWord(m, pool+344) == int32(concurrency), "effective concurrency")
-						p5.Fn16635(m, pool) // Prime empty maintenance timestamp before queuing.
+						p8.F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m, pool) // Prime empty maintenance timestamp before queuing.
 						initEntered, initRelease := make(chan struct{}), make(chan struct{})
 						aDone, bDone, bRelease := make(chan struct{}), make(chan struct{}), make(chan struct{})
 						ownerRelease := make(chan struct{})
@@ -143,13 +145,13 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 								dictionaryUnlock(m)
 							}
 							if pool != 0 {
-								p8.Fn16642(m, pool)
+								p0.F__ZN5tpool19thread_pool_genericD0Ev(m, pool)
 							}
 						}()
 						var created, retired, refs atomic.Int32
 						add := func(f any) int32 { i := int32(len(m.T0)); m.T0 = append(m.T0, f); return i }
 						allocate := func(size int32) int32 {
-							p := p8.Fn155(m, 16, size)
+							p := p5.F_aligned_alloc(m, 16, size)
 							dictionaryRequire(p != 0 && p%16 == 0, "allocation")
 							base.MemoryFill(m, p, 0, size)
 							return p
@@ -167,20 +169,20 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 						*dictionaryWord(m, pool+16) = add(func(c *base.Module) { originalDestroy(c); retired.Add(1) })
 						*dictionaryWord(m, table) = add(func(*base.Module, int32) { refs.Add(1) })
 						*dictionaryWord(m, table+4) = add(func(*base.Module, int32) { refs.Add(-1) })
-						*dictionaryWord(m, table+8) = add(p6.Fn16620)
+						*dictionaryWord(m, table+8) = add(p2.F__ZN5tpool4task7executeEv)
 						*dictionaryWord(m, taskA) = table
 						*dictionaryWord(m, taskB) = table
 						waiting := func(c *base.Module) int32 {
-							p8.Fn595(c, pool+184)
+							p7.F__ZNSt3__25mutex4lockEv(c, pool+184)
 							n := *dictionaryWord(c, pool+372)
-							p8.Fn597(c, pool+184)
+							p8.F__ZNSt3__25mutex6unlockEv(c, pool+184)
 							return n
 						}
 						dictionaryRequire(*dictionaryWord(m, 18739724) < *dictionaryWord(m, 27749720), "dictionary below eviction threshold")
 						evict := func(c *base.Module) {
 							tls.Store(c.G1)
 							dictionaryRequire(dictionaryFlags(c)&6 == 0, "caller is neither WAITING nor LONG")
-							n := p6.Fn18055(c, 0) // Actual patched C guest; no begin/end supplied here.
+							n := p2.F__ZN10dict_sys_t15evict_table_LRUEb(c, 0) // Actual patched C guest; no begin/end supplied here.
 							dictionaryRequire(c.ExcPending == 0 && n == 0, "normal eviction without dictionary mutation")
 							dictionaryRequire(dictionaryFlags(c)&6 == 0, "WAITING/LONG restored by guest")
 						}
@@ -193,7 +195,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 								dictionaryUnlock(c)
 								close(aDone)
 							})
-							p7.Fn16637(m, pool, taskA)
+							p2.F__ZN5tpool19thread_pool_generic11submit_taskEPNS_4taskE(m, pool, taskA)
 							dictionaryWait(ownerReady, "nonpool owner ready")
 							dictionaryRequire(*dictionaryWord(m, m.G1+376) == 0 && *dictionaryWord(m, m.G1+380) == 0, "nonpool TLS")
 							helperDone := make(chan struct{})
@@ -213,17 +215,17 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 							}
 							*dictionaryWord(m, taskA+4) = add(func(c *base.Module, _ int32) { evict(c); close(aDone) })
 							*dictionaryWord(m, taskB+4) = add(func(*base.Module, int32) { close(bDone); dictionaryWait(bRelease, "queued task release") })
-							p7.Fn16637(m, pool, taskA)
+							p2.F__ZN5tpool19thread_pool_generic11submit_taskEPNS_4taskE(m, pool, taskA)
 							dictionaryWait(initEntered, "initial worker")
 							if mode != "late-submit" {
-								p7.Fn16637(m, pool, taskB)
+								p2.F__ZN5tpool19thread_pool_generic11submit_taskEPNS_4taskE(m, pool, taskB)
 							}
 							initOnce.Do(func() { close(initRelease) })
 							if mode != "uncontended" {
 								dictionaryWait(parked, "actual dictionary futex")
 							}
 							if mode == "late-submit" {
-								p7.Fn16637(m, pool, taskB)
+								p2.F__ZN5tpool19thread_pool_generic11submit_taskEPNS_4taskE(m, pool, taskB)
 							}
 							dictionaryWait(bDone, "queued progress without timer or owner release")
 							expected := int32(1)
@@ -245,7 +247,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 							bOnce.Do(func() { close(bRelease) })
 						}
 						// Join before checking retirement, refs, or releasing task storage.
-						p8.Fn16642(m, pool)
+						p0.F__ZN5tpool19thread_pool_genericD0Ev(m, pool)
 						// Prevent the deferred failure cleanup from disposing twice.
 						pool = 0
 						expectedWorkers := int32(2)
@@ -259,7 +261,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 							dictionaryRequire(futexes.Load() > 0, "actual contended futex")
 						}
 						for _, p := range []int32{taskA, taskB, table} {
-							p3.Fn151(m, p)
+							p6.F_dlfree(m, p)
 						}
 					}
 					tap := func(c *base.Module, address int32) {

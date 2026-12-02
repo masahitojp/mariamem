@@ -1,9 +1,14 @@
 package main
 
 import (
+	"encoding/json"
 	"fmt"
+	"os"
 	"strconv"
 	"strings"
+
+	"github.com/goccy/wasm2go/internal/codegen"
+	"github.com/goccy/wasm2go/internal/wasm"
 )
 
 func parseMap(b []byte, functionCount uint64) (map[uint32]string, error) {
@@ -20,4 +25,12 @@ func parseMap(b []byte, functionCount uint64) (map[uint32]string, error) {
 		names[uint32(index)] = name
 	}
 	return names, nil
+}
+
+func writeFunctionNames(path string, mod *wasm.Module) error {
+	contents, err := json.Marshal(codegen.MariamemFunctionNames(mod))
+	if err != nil {
+		return err
+	}
+	return os.WriteFile(path, contents, 0600)
 }

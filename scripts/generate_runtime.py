@@ -5,6 +5,7 @@ First reproduce the legacy-EH guest and candidate using the documented scripts.
 This deterministic import/package/data transformation needs no manual patches.
 """
 from layout import GENERATED
+from named_go_functions import FILE as LOCATIONS, load_locations
 import argparse
 import hashlib
 import json
@@ -157,8 +158,20 @@ def main():
              for suffix in ('*.go', '*.s') for p in src.rglob(suffix)}
     if files != pins['candidate_files_sha256']:
         parser.error('candidate source inventory differs from the pinned input')
+    location_file = src/'generated'/LOCATIONS
+    locations = None
+    if 'function_locations_sha256' in pins:
+        if hashlib.sha256(location_file.read_bytes()).hexdigest() != pins['function_locations_sha256']:
+            parser.error('generated function locations differ from pinned input')
+        locations = load_locations(location_file)
+    elif location_file.exists():
+        parser.error('unexpected unpinned generated function locations')
     from runtime_thread_lifetime import validate_inputs as thread_lifetime_inputs
-    thread_lifetime_inputs(pins['guest_sha256'], files)
+    thread_lifetime_inputs(pins['guest_sha256'], files, locations)
+    from runtime_crc32c import binding as crc_binding
+    crc_path = crc_binding(locations)[0]
+    if 'generated/' + crc_path.removeprefix('code/') not in files:
+        parser.error('CRC32C validator source is missing')
     data = (src/'generated/data.bin').read_bytes()
     if hashlib.sha256(data).hexdigest() != pins['data_sha256']:
         parser.error('initial guest data identity mismatch')
@@ -168,6 +181,8 @@ def main():
     if out.exists():
         parser.error('output must be fresh')
     (out/'code').mkdir(parents=True)
+    if locations is not None:
+        shutil.copyfile(location_file, out/'code'/LOCATIONS)
     for name in files:
         source = src/name
         # The driver regression belongs alongside the handwritten host adapter.
@@ -193,16 +208,16 @@ def main():
         elif name in ('fs_contract_test.go', 'guest_identity.go'):
             text = text.replace('package main', 'package generatedgo', 1)
         from runtime_thread_lifetime import apply as thread_lifetime
-        text = thread_lifetime(str(target.relative_to(out)), text)
+        text = thread_lifetime(str(target.relative_to(out)), text, locations)
         from runtime_failure import apply as worker_failure
         text = worker_failure(str(target.relative_to(out)), text)
         from runtime_write import apply as write_errors
         text = write_errors(str(target.relative_to(out)), text)
-        from runtime_crc32c import apply as crc32c, reference_source, PATH as crc_path
+        from runtime_crc32c import apply as crc32c, reference_source
         if str(target.relative_to(out)) == crc_path:
             (out/'code/p4').mkdir(parents=True, exist_ok=True)
-            (out/'code/p4/crc32c_reference_test.go').write_text(reference_source(text))
-        text = crc32c(str(target.relative_to(out)), text)
+            (out/'code/p4/crc32c_reference_test.go').write_text(reference_source(text, locations))
+        text = crc32c(str(target.relative_to(out)), text, locations)
         from runtime_native_errors import apply as native_errors
         text = native_errors(target.relative_to(out).as_posix(), text)
         from runtime_entropy import apply as host_entropy
@@ -213,7 +228,7 @@ def main():
     (out/'entry.go').write_text('package generatedgo\nconst GuestSHA256 = "'+pins['guest_sha256']+'"\nfunc Run(args []string) { run(args) }\n')
     env=dict(os.environ,GOTOOLCHAIN='go1.26.11',GOWORK='off',GOENV='off',GOFLAGS='',GOEXPERIMENT='')
     go_root=Path(subprocess.check_output(['go','env','GOROOT'],env=env,text=True).strip())
-    subprocess.run([str(go_root/'bin/gofmt'),'-w', *map(str,out.rglob('*.go'))], check=True)
+    subprocess.run([str(go_root/'bin/gofmt'),'-w', str(out)], check=True)
     inventory = {str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest()
                  for p in sorted(out.rglob('*')) if p.is_file()}
     provenance = {'guest_sha256':pins['guest_sha256'],

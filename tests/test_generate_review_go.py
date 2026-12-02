@@ -63,9 +63,28 @@ def test_existing_and_canonical_output_paths_are_protected(inputs):
     assert not inputs.output.exists()
 
 
-def test_review_command_and_its_tests_are_tooling():
+def test_shared_converter_inputs_select_runtime_verification():
     paths = ("scripts/generate_review_go.py", "scripts/review_go_symbol_map.go.txt",
-             "tests/test_generate_review_go.py")
-    for path in paths:
-        assert development_scope.boundary(path) == "python"
-    assert not development_scope.select(paths)["integration"]
+             "scripts/named_go_symbols.go.txt", "scripts/named_go_functions.py")
+    assert all(development_scope.boundary(path) == "runtime" for path in paths)
+    assert development_scope.select(paths)["integration"]
+
+
+def test_generated_locations_ignore_linkname_declarations_and_reject_duplicate_bodies(tmp_path):
+    from named_go_functions import FILE, load_locations, write_locations
+
+    names = tmp_path / "names.json"
+    names.write_text(json.dumps({"12": {"symbol": "query", "go_name": "F_query"}}))
+    output = tmp_path / "generated"
+    (output / "p2").mkdir(parents=True)
+    (output / "p3").mkdir()
+    (output / "p2" / "query.go").write_text("package p2\nfunc F_query() {\n}\n")
+    alias = output / "p3" / "alias.go"
+    alias.write_text("package p3\nfunc F_query()\n")
+    write_locations(output, names)
+    assert load_locations(output / FILE) == {
+        "12": {"symbol": "query", "go_name": "F_query", "package": "p2", "file": "p2/query.go"},
+    }
+    alias.write_text("package p3\nfunc F_query() {\n}\n")
+    with pytest.raises(ValueError, match="duplicate emitted definition"):
+        write_locations(output, names)

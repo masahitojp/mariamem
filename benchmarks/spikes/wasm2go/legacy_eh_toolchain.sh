@@ -47,10 +47,14 @@ build|build-no-postopt)
 postopt)
   # Same enabled feature family as WASIXCC 0.4.7; retain legacy EH.
   # --all-features would also enable compact imports, absent in the release.
+  symbolmap=()
+  if [[ "${2:-}" == symbolmap ]]; then
+    symbolmap=(--symbolmap=artifact/function.map)
+  fi
   /root/.wasixcc/binaryen/bin/wasm-opt -O2 \
     --enable-threads --enable-mutable-globals --enable-bulk-memory \
     --enable-bulk-memory-opt --enable-exception-handling --enable-simd \
-    --enable-relaxed-simd --enable-extended-const \
+    --enable-relaxed-simd --enable-extended-const "${symbolmap[@]}" \
     artifact/mariamem-legacy-eh.wasm -o artifact/mariamem-legacy-eh-O2-compatible.wasm
   ;;
 *) exit 2 ;;

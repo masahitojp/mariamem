@@ -5,7 +5,7 @@
       "path": "image/layout.json",
       "reason": "Derived image layout metadata; restore its audited hash when reconstructing provenance.",
       "approval": "Existing metadata-only attribution contract; issue #179",
-      "before": "19761e92f1fcd287158d56991c4d648f3aeb97c08c5d436df50953c6e2d39c2f",
+      "before": "463136aa0dae48cda2f2610006209c93c15e22c93d001da8f9742fb145575072",
       "audit_field": "audited_image_metadata_sha256"
     }
   ],

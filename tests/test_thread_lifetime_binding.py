@@ -15,61 +15,59 @@ binding = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(binding)
 
 
-def preimage(name):
-    # During staged implementation canonical generated files still belong to
-    # the old guest. New candidate preimages are exact, reviewed converter output,
-    # never normalized into acceptance. Native development CI also checks these
-    # against the freshly generated candidate before executing it.
-    provenance=json.loads((ROOT/(GENERATED / 'provenance.json')).read_text())
-    if provenance['guest_sha256'] != binding.GUEST_SHA256 and name in binding.FUNCTIONS:
-        identity=json.loads((ROOT/(FIXTURES / 'prepared-p2-binding/identity.json')).read_text())
-        assert provenance['guest_sha256']==identity['baseline_guest_sha256'],'unexpected canonical guest during prepared transition'
-        assert binding.GUEST_SHA256==identity['guest_sha256']
-        fn=binding.FUNCTIONS[name][0]
-        return (ROOT/(FIXTURES / 'prepared-p2-binding')/(fn+'.txt')).read_text()
+from named_go_functions import FILE as LOCATIONS, function_body, load_locations
+
+
+@pytest.fixture(scope='module')
+def locations():
+    return load_locations(ROOT/GENERATED/'code'/LOCATIONS)
+
+
+def preimage(name, fn=None, old_name=None):
     text = (ROOT/GENERATED/name).read_text()
-    # Construct raw input from canonical output only for mutation tests. The
-    # independent regeneration command is the valid-input acceptance oracle.
+    # The independent regeneration command supplies the positive preimage oracle.
     if name == 'code/base/base.go':
-        text = re.sub(r'(?m)^\s*ThreadLifetime\s+\*ThreadLifetime\n', '', text)
-    elif name == 'code/p3/p3_pure.go':
-        text = re.sub(r'(func Fn151\(m \*base.Module, l0 int32\) \{\n)\s*if base.DeferThreadAllocationFree\(m, l0\) \{\s*return\s*\}\n', r'\1', text, count=1)
+        return re.sub(r'(?m)^\s*ThreadLifetime\s+\*ThreadLifetime\n', '', text)
+    if old_name == 'Fn151':
+        body = function_body(text, fn)
+        original = re.sub(r'\n\s*if base.DeferThreadAllocationFree\(m, l0\) \{\s*return\s*\}', '', body, count=1)
+        assert original != body
+        return text.replace(body, original, 1)
     return text
 
 
-@pytest.mark.parametrize('name', list(binding.FUNCTIONS))
-def test_bound_function_change_is_rejected(name):
-    text = preimage(name)
-    binding.apply(name, text)
-    fn = binding.FUNCTIONS[name][0]
-    body = binding.function(text, fn)
-    changed = text.replace(body, body.replace('mBase := m.M', 'mBase := unsafe.Pointer(nil)', 1), 1)
+@pytest.mark.parametrize('old_name', ['Fn151', 'Fn521', 'Fn129'])
+def test_bound_function_change_is_rejected(old_name, locations):
+    path, name, _, _ = next(row for row in binding.function_bindings(locations) if row[2] == old_name)
+    text = preimage(path, name, old_name)
+    binding.apply(path, text, locations)
+    body = function_body(text, name)
+    changed_body = body.replace('mBase := m.M', 'mBase := unsafe.Pointer(nil)', 1)
+    assert body != changed_body
     with pytest.raises(ValueError, match='function changed'):
-        binding.apply(name, changed)
+        binding.apply(path, text.replace(body, changed_body, 1), locations)
 
 
-@pytest.mark.parametrize('name,address', [
-    ('code/p3/p3_pure.go', '18771404'),
-    ('code/p5/p5_pure.go', '18769985'),
-])
+@pytest.mark.parametrize('old_name,address', [('Fn151', '18771404'), ('Fn521', '18769985')])
 @pytest.mark.parametrize('earlier_same_literal', [False, True])
-def test_another_address_relocation_is_not_accepted(name, address, earlier_same_literal):
-    # The offline review compared one observed relocation. Runtime matching
-    # still requires the exact complete preimage, including every address.
-    text=preimage(name)
+def test_another_address_relocation_is_not_accepted(old_name, address, earlier_same_literal, locations):
+    path, name, _, _ = next(row for row in binding.function_bindings(locations) if row[2] == old_name)
+    text = preimage(path, name, old_name)
     if earlier_same_literal:
-        # Installed part files contain other functions with the same address.
-        # A file-wide first replacement can mutate an unrelated function.
-        text='func Fn0(m *base.Module) { _ = '+address+' }\n\n'+text
-    fn=binding.FUNCTIONS[name][0]
-    body=binding.function(text,fn)
+        text = 'func Fn0(m *base.Module) { _ = '+address+' }\n\n'+text
+    body = function_body(text, name)
     assert address in body
-    changed_body=body.replace(address,str(int(address)+4),1)
-    assert changed_body != body
-    changed=text.replace(body,changed_body,1)
-    assert binding.function(changed,fn)==changed_body
-    with pytest.raises(ValueError,match='function changed'):
-        binding.apply(name,changed)
+    changed_body = body.replace(address, str(int(address)+4), 1)
+    changed = text.replace(body, changed_body, 1)
+    assert function_body(changed, name) == changed_body
+    with pytest.raises(ValueError, match='function changed'):
+        binding.apply(path, changed, locations)
+
+
+def test_named_allocation_binding_rejects_wrong_symbol(locations):
+    mutated = dict(locations, **{'151': dict(locations['151'], symbol='another_function')})
+    with pytest.raises(ValueError, match='unexpected generated symbol'):
+        binding.function_bindings(mutated)
 
 
 def test_duplicate_module_hook_is_rejected():
@@ -84,14 +82,15 @@ def test_late_yield_contract_change_is_rejected():
         binding.apply('code/base/base.go', text)
 
 
-def test_guest_and_required_file_identity():
-    files = {'generated/base/base.go', *('generated/'+p.removeprefix('code/') for p in binding.FUNCTIONS)}
-    binding.validate_inputs(binding.GUEST_SHA256, files)
+def test_guest_and_required_file_identity(locations):
+    files = {'generated/base/base.go', *('generated/'+p.removeprefix('code/')
+             for p, _, _, _ in binding.function_bindings(locations))}
+    binding.validate_inputs(binding.GUEST_SHA256, files, locations)
     with pytest.raises(ValueError, match='unreviewed'):
-        binding.validate_inputs('0'*64, files)
+        binding.validate_inputs('0'*64, files, locations)
     for file in files:
         with pytest.raises(ValueError, match='unreviewed'):
-            binding.validate_inputs(binding.GUEST_SHA256, files-{file})
+            binding.validate_inputs(binding.GUEST_SHA256, files-{file}, locations)
 
 
 @pytest.mark.parametrize('old_identity', ['baseline_guest_sha256', 'previous_guest_sha256', 'p1_guest_sha256', 'initial_p2_guest_sha256', 'type_repair_guest_sha256', 'p2_guest_sha256', 'p3_guest_sha256', 'long_data_guest_sha256', 'prior_alignment_guest_sha256', 'prior_uca_prepared_guest_sha256', 'prior_lexer_prepared_guest_sha256', 'prior_uca_copy_guest_sha256', 'prior_dictionary_guest_sha256', 'prior_prepared_output_guest_sha256'])

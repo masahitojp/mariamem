@@ -1,0 +1,76 @@
+From 721c2fb192abde7f0daf122daa00fd6e50b9ef21 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
+ <yoshiki@shibu.jp>
+Date: Mon, 14 Sep 2026 23:09:44 +0900
+Subject: [PATCH] codegen: -group-files also avoids lpt0, which Git for Windows
+ refuses
+
+Windows has no LPT0 device, but Git for Windows' is_valid_win32_path()
+takes any digit after LPT (only 1-9 after COM), so a group file named
+lpt0.go would still stop a Windows checkout with "invalid path". com0.go
+passes both that check and the module zip check in golang.org/x/mod, so
+it stays as it is; the test pins both.
+
+README_ABOUT_FORK now describes the device-name rule next to the other
+file-name sanitizing.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ README_ABOUT_FORK.md                | 6 +++++-
+ internal/codegen/groupfiles.go      | 8 +++++---
+ internal/codegen/groupfiles_test.go | 2 ++
+ 3 files changed, 12 insertions(+), 4 deletions(-)
+
+diff --git a/README_ABOUT_FORK.md b/README_ABOUT_FORK.md
+index 58168c6d..82fbdde9 100644
+--- a/README_ABOUT_FORK.md
++++ b/README_ABOUT_FORK.md
+@@ -114,7 +114,11 @@ Every split is derived from names — there is no hashing or numbering —
+ so a rebuilt module keeps every file it does not touch; only a group
+ that crosses a threshold changes shape. File names are sanitized so the
+ go tool reads them as plain package source (no `_test`, GOOS or GOARCH
+-suffixes, no leading underscore).
++suffixes, no leading underscore), and a Windows device name gets a
++trailing underscore (`aux_.go`): whatever the extension, Git for Windows
++refuses to check out `aux.go`, and the go command refuses it in a module
++zip. `lpt0` counts as one too; Windows has no such device, but Git for
++Windows refuses it all the same.
+ 
+ Measured on pgmem's history (five commits, two of which rebuild the
+ wasm: one adds a host import, one links in pgcrypto). The table is the
+diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
+index 4a111fe4..3d5d1055 100644
+--- a/internal/codegen/groupfiles.go
++++ b/internal/codegen/groupfiles.go
+@@ -288,13 +288,15 @@ var goosGoarch = map[string]bool{
+ }
+ 
+ // windowsDevices are the names Windows refuses as a file's base name
+-// whatever the extension (aux.go cannot be checked out there).
++// whatever the extension (aux.go cannot be checked out there). Windows
++// itself has no LPT0, but Git for Windows takes any digit after LPT
++// (only 1-9 after COM) and refuses lpt0.go all the same.
+ var windowsDevices = map[string]bool{
+ 	"con": true, "prn": true, "aux": true, "nul": true,
+ 	"com1": true, "com2": true, "com3": true, "com4": true, "com5": true,
+ 	"com6": true, "com7": true, "com8": true, "com9": true,
+-	"lpt1": true, "lpt2": true, "lpt3": true, "lpt4": true, "lpt5": true,
+-	"lpt6": true, "lpt7": true, "lpt8": true, "lpt9": true,
++	"lpt0": true, "lpt1": true, "lpt2": true, "lpt3": true, "lpt4": true,
++	"lpt5": true, "lpt6": true, "lpt7": true, "lpt8": true, "lpt9": true,
+ }
+ 
+ // groupFileName turns a stem into a file name the go tool reads as
+diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
+index 3eeeb4cb..d6644ac1 100644
+--- a/internal/codegen/groupfiles_test.go
++++ b/internal/codegen/groupfiles_test.go
+@@ -152,6 +152,8 @@ func TestGroupFileName(t *testing.T) {
+ 		"Pg.Stat":         "pg_stat.go",
+ 		"aux":             "aux_.go", // Windows device name
+ 		"COM1":            "com1_.go",
++		"lpt0":            "lpt0_.go", // refused by Git for Windows only
++		"com0":            "com0.go",
+ 		"auxiliary":       "auxiliary.go",
+ 	}
+ 	for stem, want := range cases {

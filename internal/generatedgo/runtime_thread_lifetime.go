@@ -3,9 +3,9 @@ package generatedgo
 
 import (
 	"github.com/masahitojp/mariamem/internal/generatedgo/code/base"
-	"github.com/masahitojp/mariamem/internal/generatedgo/code/p3"
+	"github.com/masahitojp/mariamem/internal/generatedgo/code/p6"
 )
 
 func installGuestThreadLifetime(m *base.Module) {
-	base.InstallThreadLifetime(m, p3.Fn151)
+	base.InstallThreadLifetime(m, p6.F_dlfree)
 }

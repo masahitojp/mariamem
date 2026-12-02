@@ -5,4988 +5,6047 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn66 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn66
-func Fn66(m *base.Module) int32
+//go:linkname F___pthread_self_internal github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___pthread_self_internal
+func F___pthread_self_internal(m *base.Module) int32
 
-//go:linkname Fn69 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn69
-func Fn69(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F___wasi_clock_time_get github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___wasi_clock_time_get
+func F___wasi_clock_time_get(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn70 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn70
-func Fn70(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___wasi_fd_read github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___wasi_fd_read
+func F___wasi_fd_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn71 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn71
-func Fn71(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___wasi_poll_oneoff github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___wasi_poll_oneoff
+func F___wasi_poll_oneoff(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn72 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn72
-func Fn72(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F___clock_gettime github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F___clock_gettime
+func F___clock_gettime(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn73 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn73
-func Fn73(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname F___wasi_sock_set_opt_time github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F___wasi_sock_set_opt_time
+func F___wasi_sock_set_opt_time(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn75 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn75
-func Fn75(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F___wasilibc_futex_wait_wasix github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___wasilibc_futex_wait_wasix
+func F___wasilibc_futex_wait_wasix(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn76 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn76
-func Fn76(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F___wasilibc_futex_wake_wasix github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___wasilibc_futex_wake_wasix
+func F___wasilibc_futex_wake_wasix(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn78 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn78
-func Fn78(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___timedwait github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___timedwait
+func F___timedwait(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn80 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn80
-func Fn80(m *base.Module, l0 int32)
+//go:linkname F___pthread_mutex_lock github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___pthread_mutex_lock
+func F___pthread_mutex_lock(m *base.Module, l0 int32) int32
 
-//go:linkname Fn83 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn83
-func Fn83(m *base.Module, l0 int32) int32
+//go:linkname F___wait github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___wait
+func F___wait(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn87 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn87
-func Fn87(m *base.Module, l0 int32, l1 int32)
+//go:linkname F___lock github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___lock
+func F___lock(m *base.Module, l0 int32)
 
-//go:linkname Fn88 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn88
-func Fn88(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_fwrite github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_fwrite
+func F_fwrite(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn90 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn90
-func Fn90(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_memchr github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_memchr
+func F_memchr(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn91 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn91
-func Fn91(m *base.Module, l0 int32) int32
+//go:linkname F_snprintf github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_snprintf
+func F_snprintf(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn94 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn94
-func Fn94(m *base.Module, l0 int32)
+//go:linkname F___lseek github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___lseek
+func F___lseek(m *base.Module, l0 int32, l1 int64, l2 int32) int64
 
-//go:linkname Fn95 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn95
-func Fn95(m *base.Module, l0 int32)
+//go:linkname F_fprintf github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_fprintf
+func F_fprintf(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn96 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn96
-func Fn96(m *base.Module, l0 int32)
+//go:linkname F_abort github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_abort
+func F_abort(m *base.Module)
 
-//go:linkname Fn102 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn102
-func Fn102(m *base.Module, l0 int32) int32
+//go:linkname F_dlfree github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_dlfree
+func F_dlfree(m *base.Module, l0 int32)
 
-//go:linkname Fn103 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn103
-func Fn103(m *base.Module, l0 int32) int32
+//go:linkname F___stpcpy github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___stpcpy
+func F___stpcpy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn113 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn113
-func Fn113(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int64, l4 int64)
+//go:linkname F_strcpy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_strcpy
+func F_strcpy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn121 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn121
-func Fn121(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_strncmp github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_strncmp
+func F_strncmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn127 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn127
-func Fn127(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_strcmp github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_strcmp
+func F_strcmp(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn129 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn129
-func Fn129(m *base.Module)
+//go:linkname F___wasilibc_nocwd_openat_nomode github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___wasilibc_nocwd_openat_nomode
+func F___wasilibc_nocwd_openat_nomode(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn141 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn141
-func Fn141(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_qsort github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_qsort
+func F_qsort(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn148 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn148
-func Fn148(m *base.Module)
+//go:linkname F___muloti4 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___muloti4
+func F___muloti4(m *base.Module, l0 int32, l1 int64, l2 int32)
 
-//go:linkname Fn150 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn150
-func Fn150(m *base.Module, l0 int32) int32
+//go:linkname F_memcmp github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_memcmp
+func F_memcmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn151 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn151
-func Fn151(m *base.Module, l0 int32)
+//go:linkname F___wasilibc_find_relpath_alloc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___wasilibc_find_relpath_alloc
+func F___wasilibc_find_relpath_alloc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn152 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn152
-func Fn152(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_unlink github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_unlink
+func F_unlink(m *base.Module, l0 int32) int32
 
-//go:linkname Fn154 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn154
-func Fn154(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_rename github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_rename
+func F_rename(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn156 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn156
-func Fn156(m *base.Module, l0 int32) int32
+//go:linkname F___strchrnul github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___strchrnul
+func F___strchrnul(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn158 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn158
-func Fn158(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_strchr github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_strchr
+func F_strchr(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn159 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn159
-func Fn159(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___fdopen github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___fdopen
+func F___fdopen(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn160 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn160
-func Fn160(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_fflush github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_fflush
+func F_fflush(m *base.Module, l0 int32) int32
 
-//go:linkname Fn162 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn162
-func Fn162(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_fclose github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_fclose
+func F_fclose(m *base.Module, l0 int32) int32
 
-//go:linkname Fn171 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn171
-func Fn171(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___overflow github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___overflow
+func F___overflow(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn173 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn173
-func Fn173(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F___wrap_open github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___wrap_open
+func F___wrap_open(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn174 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn174
-func Fn174(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F___wrap_close github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___wrap_close
+func F___wrap_close(m *base.Module, l0 int32) int32
 
-//go:linkname Fn175 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn175
-func Fn175(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F___wrap_malloc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___wrap_malloc
+func F___wrap_malloc(m *base.Module, l0 int32) int32
 
-//go:linkname Fn178 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn178
-func Fn178(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___wrap_free github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F___wrap_free
+func F___wrap_free(m *base.Module, l0 int32)
 
-//go:linkname Fn180 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn180
-func Fn180(m *base.Module, l0 int32) int32
+//go:linkname F___wrap_mmap github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___wrap_mmap
+func F___wrap_mmap(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn181 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn181
-func Fn181(m *base.Module, l0 int32) int32
+//go:linkname F___wrap_munmap github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___wrap_munmap
+func F___wrap_munmap(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn186 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn186
-func Fn186(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___wrap_realloc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___wrap_realloc
+func F___wrap_realloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn187 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn187
-func Fn187(m *base.Module, l0 int32) int32
+//go:linkname F___wrap_pthread_create github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___wrap_pthread_create
+func F___wrap_pthread_create(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn188 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn188
-func Fn188(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_exit github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_exit
+func F_exit(m *base.Module, l0 int32)
 
-//go:linkname Fn190 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn190
-func Fn190(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10__cxxabiv128__aligned_free_with_fallbackEPv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN10__cxxabiv128__aligned_free_with_fallbackEPv
+func F__ZN10__cxxabiv128__aligned_free_with_fallbackEPv(m *base.Module, l0 int32)
 
-//go:linkname Fn193 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn193
-func Fn193(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_logAPIs github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_logAPIs
+func F_logAPIs(m *base.Module) int32
 
-//go:linkname Fn195 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn195
-func Fn195(m *base.Module, l0 int32) int32
+//go:linkname F___dynamic_cast github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___dynamic_cast
+func F___dynamic_cast(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn199 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn199
-func Fn199(m *base.Module, l0 int32)
+//go:linkname F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm
+func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn201 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn201
-func Fn201(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm
+func F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn204 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn204
-func Fn204(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+//go:linkname F___cxa_allocate_exception github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___cxa_allocate_exception
+func F___cxa_allocate_exception(m *base.Module, l0 int32) int32
 
-//go:linkname Fn205 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn205
-func Fn205(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+//go:linkname F___cxa_throw github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___cxa_throw
+func F___cxa_throw(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn206 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn206
-func Fn206(m *base.Module, l0 int32) int32
+//go:linkname F___cxa_end_catch github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F___cxa_end_catch
+func F___cxa_end_catch(m *base.Module)
 
-//go:linkname Fn208 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn208
-func Fn208(m *base.Module, l0 int32) int32
+//go:linkname F___cxa_rethrow github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___cxa_rethrow
+func F___cxa_rethrow(m *base.Module)
 
-//go:linkname Fn210 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn210
-func Fn210(m *base.Module, l0 int32)
+//go:linkname F___cxa_uncaught_exceptions github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___cxa_uncaught_exceptions
+func F___cxa_uncaught_exceptions(m *base.Module) int32
 
-//go:linkname Fn212 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn212
-func Fn212(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZSt9terminatev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZSt9terminatev
+func F__ZSt9terminatev(m *base.Module)
 
-//go:linkname Fn214 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn214
-func Fn214(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZSt11__terminatePFvvE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZSt11__terminatePFvvE
+func F__ZSt11__terminatePFvvE(m *base.Module, l0 int32)
 
-//go:linkname Fn215 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn215
-func Fn215(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZSt12__unexpectedPFvvE github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZSt12__unexpectedPFvvE
+func F__ZSt12__unexpectedPFvvE(m *base.Module, l0 int32)
 
-//go:linkname Fn220 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn220
-func Fn220(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Znwm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Znwm
+func F__Znwm(m *base.Module, l0 int32) int32
 
-//go:linkname Fn226 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn226
-func Fn226(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZnwmRKSt9nothrow_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZnwmRKSt9nothrow_t
+func F__ZnwmRKSt9nothrow_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn227 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn227
-func Fn227(m *base.Module, l0 int32) int32
+//go:linkname F___pthread_cond_timedwait github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___pthread_cond_timedwait
+func F___pthread_cond_timedwait(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn240 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn240
-func Fn240(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F___private_cond_signal github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___private_cond_signal
+func F___private_cond_signal(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn260 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn260
-func Fn260(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_pthread_cond_wait github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_pthread_cond_wait
+func F_pthread_cond_wait(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn264 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn264
-func Fn264(m *base.Module, l0 int32) int32
+//go:linkname F___cxa_guard_acquire github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___cxa_guard_acquire
+func F___cxa_guard_acquire(m *base.Module, l0 int32) int32
 
-//go:linkname Fn265 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn265
-func Fn265(m *base.Module, l0 int32)
+//go:linkname F___cxa_guard_release github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___cxa_guard_release
+func F___cxa_guard_release(m *base.Module, l0 int32)
 
-//go:linkname Fn273 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn273
-func Fn273(m *base.Module, l0 int32) int32
+//go:linkname F___cxa_guard_abort github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___cxa_guard_abort
+func F___cxa_guard_abort(m *base.Module, l0 int32)
 
-//go:linkname Fn274 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn274
-func Fn274(m *base.Module, l0 int32)
+//go:linkname F_wmemchr github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wmemchr
+func F_wmemchr(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn279 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn279
-func Fn279(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F___intscan github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___intscan
+func F___intscan(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int64
 
-//go:linkname Fn280 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn280
-func Fn280(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt11logic_errorC2EPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt11logic_errorC2EPKc
+func F__ZNSt11logic_errorC2EPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn287 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn287
-func Fn287(m *base.Module, l0 int32)
+//go:linkname F__ZNSt3__221__throw_runtime_errorEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__221__throw_runtime_errorEPKc
+func F__ZNSt3__221__throw_runtime_errorEPKc(m *base.Module, l0 int32)
 
-//go:linkname Fn292 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn292
-func Fn292(m *base.Module) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn294 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn294
-func Fn294(m *base.Module)
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKc
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_externalEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn295 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn295
-func Fn295(m *base.Module, l0 int32)
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb0EEERS5_PKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb0EEERS5_PKcm
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb0EEERS5_PKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn300 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn300
-func Fn300(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17__assign_no_aliasILb1EEERS5_PKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn301 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn301
-func Fn301(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn309 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn309
-func Fn309(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn310 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn310
-func Fn310(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEmc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEmc
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEmc(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn311 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn311
-func Fn311(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE20__throw_length_errorB8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE20__throw_length_errorB8ne200100Ev
+func F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE20__throw_length_errorB8ne200100Ev(m *base.Module)
 
-//go:linkname Fn312 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn312
-func Fn312(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byB8ne200100Emmmmmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byB8ne200100Emmmmmm
+func F__ZNSt3__212basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byB8ne200100Emmmmmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn320 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn320
-func Fn320(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_
+func F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn324 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn324
-func Fn324(m *base.Module, l0 int32, l1 int32, l2 int32) int64
+//go:linkname F__ZNSt3__220__throw_system_errorEiPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__220__throw_system_errorEiPKc
+func F__ZNSt3__220__throw_system_errorEiPKc(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn325 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn325
-func Fn325(m *base.Module, l0 int32, l1 int32, l2 int32) int64
+//go:linkname F_pthread_mutex_init github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_pthread_mutex_init
+func F_pthread_mutex_init(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn326 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn326
-func Fn326(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_pthread_mutex_destroy github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_pthread_mutex_destroy
+func F_pthread_mutex_destroy(m *base.Module, l0 int32) int32
 
-//go:linkname Fn342 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn342
-func Fn342(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__218condition_variableD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__218condition_variableD2Ev
+func F__ZNSt3__218condition_variableD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn344 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn344
-func Fn344(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__25mutexD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__25mutexD2Ev
+func F__ZNSt3__25mutexD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn360 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn360
-func Fn360(m *base.Module, l0 int32)
+//go:linkname F_pthread_cond_signal github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_pthread_cond_signal
+func F_pthread_cond_signal(m *base.Module, l0 int32) int32
 
-//go:linkname Fn363 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn363
-func Fn363(m *base.Module)
+//go:linkname F___pthread_rwlock_trywrlock github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___pthread_rwlock_trywrlock
+func F___pthread_rwlock_trywrlock(m *base.Module, l0 int32) int32
 
-//go:linkname Fn364 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn364
-func Fn364(m *base.Module, l0 int32)
+//go:linkname F___pthread_rwlock_tryrdlock github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___pthread_rwlock_tryrdlock
+func F___pthread_rwlock_tryrdlock(m *base.Module, l0 int32) int32
 
-//go:linkname Fn374 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn374
-func Fn374(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_clock_nanosleep github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_clock_nanosleep
+func F_clock_nanosleep(m *base.Module, l0 int32) int32
 
-//go:linkname Fn379 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn379
-func Fn379(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE
+func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Module, l0 int32)
 
-//go:linkname Fn380 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn380
-func Fn380(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__217__assoc_sub_state4copyEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__217__assoc_sub_state4copyEv
+func F__ZNSt3__217__assoc_sub_state4copyEv(m *base.Module, l0 int32)
 
-//go:linkname Fn381 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn381
-func Fn381(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__26threadD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__26threadD2Ev
+func F__ZNSt3__26threadD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn392 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn392
-func Fn392(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__26thread6detachEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__26thread6detachEv
+func F__ZNSt3__26thread6detachEv(m *base.Module, l0 int32)
 
-//go:linkname Fn409 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn409
-func Fn409(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+//go:linkname F__ZNSt3__26vectorINS_4pairIPNS_18condition_variableEPNS_5mutexEEENS_18__hidden_allocatorIS6_EEE20__throw_length_errorB8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__26vectorINS_4pairIPNS_18condition_variableEPNS_5mutexEEENS_18__hidden_allocatorIS6_EEE20__throw_length_errorB8ne200100Ev
+func F__ZNSt3__26vectorINS_4pairIPNS_18condition_variableEPNS_5mutexEEENS_18__hidden_allocatorIS6_EEE20__throw_length_errorB8ne200100Ev(m *base.Module)
 
-//go:linkname Fn410 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn410
-func Fn410(m *base.Module)
+//go:linkname F__ZNSt3__215__thread_structC2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__215__thread_structC2Ev
+func F__ZNSt3__215__thread_structC2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn499 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn499
-func Fn499(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__218condition_variable10notify_oneEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__218condition_variable10notify_oneEv
+func F__ZNSt3__218condition_variable10notify_oneEv(m *base.Module, l0 int32)
 
-//go:linkname Fn501 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn501
-func Fn501(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZNSt3__218condition_variable10notify_allEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__218condition_variable10notify_allEv
+func F__ZNSt3__218condition_variable10notify_allEv(m *base.Module, l0 int32)
 
-//go:linkname Fn502 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn502
-func Fn502(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__218condition_variable4waitERNS_11unique_lockINS_5mutexEEE github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__218condition_variable4waitERNS_11unique_lockINS_5mutexEEE
+func F__ZNSt3__218condition_variable4waitERNS_11unique_lockINS_5mutexEEE(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn509 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn509
-func Fn509(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__25mutex6unlockEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__25mutex6unlockEv
+func F__ZNSt3__25mutex6unlockEv(m *base.Module, l0 int32)
 
-//go:linkname Fn510 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn510
-func Fn510(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7Manager4emitE5Frame github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN7Manager4emitE5Frame
+func F__ZN7Manager4emitE5Frame(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn512 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn512
-func Fn512(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__210shared_ptrI7SessionED2B8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__210shared_ptrI7SessionED2B8ne200100Ev
+func F__ZNSt3__210shared_ptrI7SessionED2B8ne200100Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn513 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn513
-func Fn513(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100ILi0EEEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100ILi0EEEPKc
+func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100ILi0EEEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn514 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn514
-func Fn514(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7Manager12cancelLockedEi github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN7Manager12cancelLockedEi
+func F__ZN7Manager12cancelLockedEi(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn515 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn515
-func Fn515(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__210unique_ptrINS_5tupleIJNS0_INS_15__thread_structENS_14default_deleteIS2_EEEEZN7Manager5startEvEUlvE_EEENS3_IS8_EEED2B8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__210unique_ptrINS_5tupleIJNS0_INS_15__thread_structENS_14default_deleteIS2_EEEEZN7Manager5startEvEUlvE_EEENS3_IS8_EEED2B8ne200100Ev
+func F__ZNSt3__210unique_ptrINS_5tupleIJNS0_INS_15__thread_structENS_14default_deleteIS2_EEEEZN7Manager5startEvEUlvE_EEENS3_IS8_EEED2B8ne200100Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn517 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn517
-func Fn517(m *base.Module, l0 int32)
+//go:linkname F__ZNSt3__210unique_ptrINS_15__thread_structENS_14default_deleteIS1_EEED2B8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__210unique_ptrINS_15__thread_structENS_14default_deleteIS1_EEED2B8ne200100Ev
+func F__ZNSt3__210unique_ptrINS_15__thread_structENS_14default_deleteIS1_EEED2B8ne200100Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn518 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn518
-func Fn518(m *base.Module, l0 int32) int32
+//go:linkname F__ZSt28__throw_bad_array_new_lengthB8ne200100v github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZSt28__throw_bad_array_new_lengthB8ne200100v
+func F__ZSt28__throw_bad_array_new_lengthB8ne200100v(m *base.Module)
 
-//go:linkname Fn526 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn526
-func Fn526(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE
+func F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn529 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn529
-func Fn529(m *base.Module, l0 int32) int32
+//go:linkname F_fputs github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_fputs
+func F_fputs(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn531 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn531
-func Fn531(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_pthread_cond_init github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_pthread_cond_init
+func F_pthread_cond_init(m *base.Module, l0 int32) int32
 
-//go:linkname Fn538 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn538
-func Fn538(m *base.Module, l0 int32)
+//go:linkname F_my_fcvt github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_fcvt
+func F_my_fcvt(m *base.Module, l0 float64, l1 int32, l2 int32) int32
 
-//go:linkname Fn558 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn558
-func Fn558(m *base.Module, l0 int32)
+//go:linkname F_d2b github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_d2b
+func F_d2b(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn577 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn577
-func Fn577(m *base.Module, l0 int32) int32
+//go:linkname F_pow5mult github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_pow5mult
+func F_pow5mult(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn582 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn582
-func Fn582(m *base.Module) int32
+//go:linkname F_mult github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_mult
+func F_mult(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn584 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn584
-func Fn584(m *base.Module)
+//go:linkname F_multadd github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_multadd
+func F_multadd(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn585 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn585
-func Fn585(m *base.Module, l0 int32) int32
+//go:linkname F_diff github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_diff
+func F_diff(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn590 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn590
-func Fn590(m *base.Module, l0 int32)
+//go:linkname F_my_gcvt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_gcvt
+func F_my_gcvt(m *base.Module, l0 float64, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn591 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn591
-func Fn591(m *base.Module, l0 int32)
+//go:linkname F_my_strtod github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_strtod
+func F_my_strtod(m *base.Module, l0 int32, l1 int32, l2 int32) float64
 
-//go:linkname Fn592 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn592
-func Fn592(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_my_strxfrm_pad_desc_and_reverse github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_strxfrm_pad_desc_and_reverse
+func F_my_strxfrm_pad_desc_and_reverse(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn595 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn595
-func Fn595(m *base.Module, l0 int32)
+//go:linkname F_tolower github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_tolower
+func F_tolower(m *base.Module, l0 int32) int32
 
-//go:linkname Fn597 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn597
-func Fn597(m *base.Module, l0 int32)
+//go:linkname F_strncasecmp github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_strncasecmp
+func F_strncasecmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn612 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn612
-func Fn612(m *base.Module) int64
+//go:linkname F_strmake github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_strmake
+func F_strmake(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn636 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn636
-func Fn636(m *base.Module, l0 int32)
+//go:linkname F_int10_to_str github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_int10_to_str
+func F_int10_to_str(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn637 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn637
-func Fn637(m *base.Module, l0 int32)
+//go:linkname F_my_uca_context_weight_find github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_uca_context_weight_find
+func F_my_uca_context_weight_find(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn640 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn640
-func Fn640(m *base.Module)
+//go:linkname F_my_uca_scanner_next_ucs2 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_uca_scanner_next_ucs2
+func F_my_uca_scanner_next_ucs2(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn642 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn642
-func Fn642(m *base.Module, l0 int32)
+//go:linkname F_my_uca_strnncollsp_onelevel_ucs2 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_uca_strnncollsp_onelevel_ucs2
+func F_my_uca_strnncollsp_onelevel_ucs2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn652 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn652
-func Fn652(m *base.Module, l0 int32)
+//go:linkname F_my_uca_strnncollsp_nchars_onelevel_ucs2 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_uca_strnncollsp_nchars_onelevel_ucs2
+func F_my_uca_strnncollsp_nchars_onelevel_ucs2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn657 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn657
-func Fn657(m *base.Module, l0 int32)
+//go:linkname F_my_uca_strnxfrm_onelevel_ucs2 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_my_uca_strnxfrm_onelevel_ucs2
+func F_my_uca_strnxfrm_onelevel_ucs2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
 
-//go:linkname Fn675 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn675
-func Fn675(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_uca_level_booster_simple_prefix_cmp github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_my_uca_level_booster_simple_prefix_cmp
+func F_my_uca_level_booster_simple_prefix_cmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn676 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn676
-func Fn676(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_my_uca_scanner_next_utf8mb3 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_uca_scanner_next_utf8mb3
+func F_my_uca_scanner_next_utf8mb3(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn681 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn681
-func Fn681(m *base.Module, l0 float64, l1 int32, l2 int32) int32
+//go:linkname F_my_uca_strnncollsp_onelevel_utf8mb3 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_uca_strnncollsp_onelevel_utf8mb3
+func F_my_uca_strnncollsp_onelevel_utf8mb3(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn690 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn690
-func Fn690(m *base.Module, l0 float64, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_my_uca_scanner_next_no_contractions_utf8mb3 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_uca_scanner_next_no_contractions_utf8mb3
+func F_my_uca_scanner_next_no_contractions_utf8mb3(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn691 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn691
-func Fn691(m *base.Module, l0 int32, l1 int32, l2 int32) float64
+//go:linkname F_my_uca_scanner_next_utf8mb4 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_uca_scanner_next_utf8mb4
+func F_my_uca_scanner_next_utf8mb4(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn693 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn693
-func Fn693(m *base.Module, l0 int32) float64
+//go:linkname F_my_uca_strnxfrm_onelevel_utf8mb4 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_uca_strnxfrm_onelevel_utf8mb4
+func F_my_uca_strnxfrm_onelevel_utf8mb4(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
 
-//go:linkname Fn697 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn697
-func Fn697(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname F_my_uca_strnxfrm_onelevel_internal_no_contractions_utf8mb4 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_uca_strnxfrm_onelevel_internal_no_contractions_utf8mb4
+func F_my_uca_strnxfrm_onelevel_internal_no_contractions_utf8mb4(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn745 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn745
-func Fn745(m *base.Module, l0 int32) int32
+//go:linkname F_my_uca_strnncollsp_onelevel_utf32 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_uca_strnncollsp_onelevel_utf32
+func F_my_uca_strnncollsp_onelevel_utf32(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn748 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn748
-func Fn748(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_uca_strnncollsp_nchars_onelevel_utf32 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_uca_strnncollsp_nchars_onelevel_utf32
+func F_my_uca_strnncollsp_nchars_onelevel_utf32(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn863 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn863
-func Fn863(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_uca_scanner_next_utf16 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_uca_scanner_next_utf16
+func F_my_uca_scanner_next_utf16(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn868 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn868
-func Fn868(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_uca_scanner_next_pad_trim_no_contractions_utf8mb4 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_uca_scanner_next_pad_trim_no_contractions_utf8mb4
+func F_my_uca_scanner_next_pad_trim_no_contractions_utf8mb4(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn869 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn869
-func Fn869(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_my_hash_sort_utf8mb4_nopad github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_hash_sort_utf8mb4_nopad
+func F_my_hash_sort_utf8mb4_nopad(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn885 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn885
-func Fn885(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_get_err_msg github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_get_err_msg
+func F_my_get_err_msg(m *base.Module, l0 int32) int32
 
-//go:linkname Fn891 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn891
-func Fn891(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F_my_error github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_error
+func F_my_error(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn903 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn903
-func Fn903(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_printf_error github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_printf_error
+func F_my_printf_error(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn904 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn904
-func Fn904(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_printv_error github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_printv_error
+func F_my_printv_error(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn906 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn906
-func Fn906(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_my_message github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_message
+func F_my_message(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn910 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn910
-func Fn910(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F_convert_dirname github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_convert_dirname
+func F_convert_dirname(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn922 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn922
-func Fn922(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_strnmov github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_strnmov
+func F_strnmov(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn940 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn940
-func Fn940(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_sync github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_sync
+func F_my_sync(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn942 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn942
-func Fn942(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_strend github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_strend
+func F_strend(m *base.Module, l0 int32) int32
 
-//go:linkname Fn946 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn946
-func Fn946(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F_my_getwd github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_getwd
+func F_my_getwd(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn958 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn958
-func Fn958(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_test_if_hard_path github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_test_if_hard_path
+func F_test_if_hard_path(m *base.Module, l0 int32) int32
 
-//go:linkname Fn975 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn975
-func Fn975(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_is_prefix github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_is_prefix
+func F_is_prefix(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn981 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn981
-func Fn981(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F_my_readlink github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_readlink
+func F_my_readlink(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn992 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn992
-func Fn992(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_is_symlink github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_is_symlink
+func F_my_is_symlink(m *base.Module, l0 int32) int32
 
-//go:linkname Fn998 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn998
-func Fn998(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F_my_realpath github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_realpath
+func F_my_realpath(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1011 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1011
-func Fn1011(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_unpack_filename github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_unpack_filename
+func F_unpack_filename(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1012 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1012
-func Fn1012(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_my_once_alloc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_once_alloc
+func F_my_once_alloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1013 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1013
-func Fn1013(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_my_large_malloc github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_large_malloc
+func F_my_large_malloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1014 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1014
-func Fn1014(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_large_free github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_large_free
+func F_my_large_free(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1015 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1015
-func Fn1015(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_init_alloc_root github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_init_alloc_root
+func F_init_alloc_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn1016 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1016
-func Fn1016(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_alloc_root github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_alloc_root
+func F_alloc_root(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1017 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1017
-func Fn1017(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_free_root github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_free_root
+func F_free_root(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1018 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1018
-func Fn1018(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F_strdup_root github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_strdup_root
+func F_strdup_root(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1025 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1025
-func Fn1025(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_strmake_root github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_strmake_root
+func F_strmake_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1027 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1027
-func Fn1027(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname F_memdup_root github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_memdup_root
+func F_memdup_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1070 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1070
-func Fn1070(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_safe_lexcstrdup_root github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_safe_lexcstrdup_root
+func F_safe_lexcstrdup_root(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1104 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1104
-func Fn1104(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_lex_string_casedn_root github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_lex_string_casedn_root
+func F_lex_string_casedn_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1121 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1121
-func Fn1121(m *base.Module, l0 int32) int32
+//go:linkname F_init_dynamic_array2 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_init_dynamic_array2
+func F_init_dynamic_array2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn1123 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1123
-func Fn1123(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_insert_dynamic github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_insert_dynamic
+func F_insert_dynamic(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1124 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1124
-func Fn1124(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_set_dynamic github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_set_dynamic
+func F_set_dynamic(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1125 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1125
-func Fn1125(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_delete_dynamic github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_delete_dynamic
+func F_delete_dynamic(m *base.Module, l0 int32)
 
-//go:linkname Fn1133 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1133
-func Fn1133(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_mem_root_dynamic_array_init github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_mem_root_dynamic_array_init
+func F_mem_root_dynamic_array_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn1135 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1135
-func Fn1135(m *base.Module, l0 int32) int32
+//go:linkname F_mem_root_allocate_dynamic github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_mem_root_allocate_dynamic
+func F_mem_root_allocate_dynamic(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1142 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1142
-func Fn1142(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_hash_init2 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_hash_init2
+func F_my_hash_init2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn1147 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1147
-func Fn1147(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_hash_free github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_hash_free
+func F_my_hash_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1148 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1148
-func Fn1148(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_hash_reset github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_hash_reset
+func F_my_hash_reset(m *base.Module, l0 int32)
 
-//go:linkname Fn1157 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1157
-func Fn1157(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_hash_search github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_my_hash_search
+func F_my_hash_search(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1161 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1161
-func Fn1161(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_hash_first_from_hash_value github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_hash_first_from_hash_value
+func F_my_hash_first_from_hash_value(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1162 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1162
-func Fn1162(m *base.Module) int64
+//go:linkname F_my_hash_insert github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_hash_insert
+func F_my_hash_insert(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1163 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1163
-func Fn1163(m *base.Module) int64
+//go:linkname F_my_hash_delete github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_hash_delete
+func F_my_hash_delete(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1172 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1172
-func Fn1172(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_strxmov github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_strxmov
+func F_strxmov(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1174 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1174
-func Fn1174(m *base.Module, l0 int32, l1 int32)
+//go:linkname F___pthread_once github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___pthread_once
+func F___pthread_once(m *base.Module)
 
-//go:linkname Fn1178 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1178
-func Fn1178(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F___lctrans_impl github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F___lctrans_impl
+func F___lctrans_impl(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1180 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1180
-func Fn1180(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_setlocale github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_setlocale
+func F_setlocale(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1182 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1182
-func Fn1182(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_my_qsort github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_qsort
+func F_my_qsort(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1185 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1185
-func Fn1185(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_fstat github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_fstat
+func F_fstat(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1186 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1186
-func Fn1186(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_stat github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_my_stat
+func F_my_stat(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1187 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1187
-func Fn1187(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_open github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_open
+func F_my_open(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1188 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1188
-func Fn1188(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_my_close github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_close
+func F_my_close(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1189 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1189
-func Fn1189(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_my_read github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_read
+func F_my_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1191 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1191
-func Fn1191(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_get_charset github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_get_charset
+func F_get_charset(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1197 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1197
-func Fn1197(m *base.Module, l0 int32)
+//go:linkname F_get_internal_charset github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_get_internal_charset
+func F_get_internal_charset(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1205 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1205
-func Fn1205(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_get_charset_by_name github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_get_charset_by_name
+func F_get_charset_by_name(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1206 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1206
-func Fn1206(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_escape_string_for_mysql github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_escape_string_for_mysql
+func F_escape_string_for_mysql(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1207 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1207
-func Fn1207(m *base.Module, l0 int32)
+//go:linkname F__my_thread_var github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__my_thread_var
+func F__my_thread_var(m *base.Module) int32
 
-//go:linkname Fn1208 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1208
-func Fn1208(m *base.Module, l0 int32)
+//go:linkname F_my_malloc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_malloc
+func F_my_malloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1209 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1209
-func Fn1209(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_realloc github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_realloc
+func F_my_realloc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1212 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1212
-func Fn1212(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_free github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_my_free
+func F_my_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1213 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1213
-func Fn1213(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_strdup github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_strdup
+func F_my_strdup(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1214 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1214
-func Fn1214(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_strndup github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_strndup
+func F_my_strndup(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1217 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1217
-func Fn1217(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_xml_parse github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_xml_parse
+func F_my_xml_parse(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1337 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1337
-func Fn1337(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_xml_parser_free github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_xml_parser_free
+func F_my_xml_parser_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1343 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1343
-func Fn1343(m *base.Module, l0 int32)
+//go:linkname F_my_convert github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_convert
+func F_my_convert(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn1344 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn1344
-func Fn1344(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_longlong10_to_str github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_longlong10_to_str
+func F_longlong10_to_str(m *base.Module, l0 int64, l1 int32, l2 int32) int32
 
-//go:linkname Fn1345 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1345
-func Fn1345(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_strstr github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_strstr
+func F_strstr(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1346 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1346
-func Fn1346(m *base.Module, l0 int32)
+//go:linkname F_my_vsnprintf github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_vsnprintf
+func F_my_vsnprintf(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1347 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1347
-func Fn1347(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_snprintf github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_snprintf
+func F_my_snprintf(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1353 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1353
-func Fn1353(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_sscanf github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sscanf
+func F_sscanf(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1371 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1371
-func Fn1371(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_aes_crypt_init github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_aes_crypt_init
+func F_my_aes_crypt_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn1374 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1374
-func Fn1374(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_random_bytes github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_random_bytes
+func F_my_random_bytes(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1378 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1378
-func Fn1378(m *base.Module, l0 int32)
+//go:linkname F_make_salt github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_make_salt
+func F_make_salt(m *base.Module, l0 int32)
 
-//go:linkname Fn1379 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1379
-func Fn1379(m *base.Module) int32
+//go:linkname F_sha256_crypt_r github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sha256_crypt_r
+func F_sha256_crypt_r(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn1381 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1381
-func Fn1381(m *base.Module, l0 int32)
+//go:linkname F_FreeCRL github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_FreeCRL
+func F_FreeCRL(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1387 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1387
-func Fn1387(m *base.Module, l0 int32)
+//go:linkname F_CRL_Entry_free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_CRL_Entry_free
+func F_CRL_Entry_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1388 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1388
-func Fn1388(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_BufferLoadCRL github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_BufferLoadCRL
+func F_BufferLoadCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1389 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1389
-func Fn1389(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_LoadCRL github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_LoadCRL
+func F_LoadCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1390 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1390
-func Fn1390(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_InitSSL_Side github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_InitSSL_Side
+func F_InitSSL_Side(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1391 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn1391
-func Fn1391(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_AllocateSuites github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_AllocateSuites
+func F_AllocateSuites(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1397 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1397
-func Fn1397(m *base.Module, l0 int32)
+//go:linkname F_InitSSL_Ctx github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_InitSSL_Ctx
+func F_InitSSL_Ctx(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1404 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1404
-func Fn1404(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_FreeSSL_Ctx github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_FreeSSL_Ctx
+func F_FreeSSL_Ctx(m *base.Module, l0 int32)
 
-//go:linkname Fn1405 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1405
-func Fn1405(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_InitSuitesHashSigAlgo github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_InitSuitesHashSigAlgo
+func F_InitSuitesHashSigAlgo(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn1411 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1411
-func Fn1411(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_FreeX509Name github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_FreeX509Name
+func F_FreeX509Name(m *base.Module, l0 int32)
 
-//go:linkname Fn1412 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1412
-func Fn1412(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_RsaVerify github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_RsaVerify
+func F_RsaVerify(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn1452 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1452
-func Fn1452(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_EccVerify github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_EccVerify
+func F_EccVerify(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn1453 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn1453
-func Fn1453(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_DhAgree github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_DhAgree
+func F_DhAgree(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn1457 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1457
-func Fn1457(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_SendAlert github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_SendAlert
+func F_SendAlert(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1458 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1458
-func Fn1458(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_InitHandshakeHashes github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_InitHandshakeHashes
+func F_InitHandshakeHashes(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1464 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1464
-func Fn1464(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_InitSSL github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_InitSSL
+func F_InitSSL(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1471 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1471
-func Fn1471(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_FreeKey github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_FreeKey
+func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1474 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1474
-func Fn1474(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_AllocKey github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_AllocKey
+func F_AllocKey(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1496 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1496
-func Fn1496(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_FreeAsyncCtx github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_FreeAsyncCtx
+func F_FreeAsyncCtx(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1500 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1500
-func Fn1500(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_FreeKeyExchange github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_FreeKeyExchange
+func F_FreeKeyExchange(m *base.Module, l0 int32)
 
-//go:linkname Fn1502 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1502
-func Fn1502(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_FreeHandshakeResources github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_FreeHandshakeResources
+func F_FreeHandshakeResources(m *base.Module, l0 int32)
 
-//go:linkname Fn1503 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1503
-func Fn1503(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_FreeSSL github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_FreeSSL
+func F_FreeSSL(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1504 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1504
-func Fn1504(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_HashRaw github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_HashRaw
+func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1505 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1505
-func Fn1505(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_HashInput github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_HashInput
+func F_HashInput(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1507 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1507
-func Fn1507(m *base.Module, l0 int32) int32
+//go:linkname F_SendBuffered github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_SendBuffered
+func F_SendBuffered(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1517 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1517
-func Fn1517(m *base.Module, l0 int32) int32
+//go:linkname F_CheckAvailableSize github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_CheckAvailableSize
+func F_CheckAvailableSize(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1521 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1521
-func Fn1521(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_EarlySanityCheckMsgReceived github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_EarlySanityCheckMsgReceived
+func F_EarlySanityCheckMsgReceived(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1524 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1524
-func Fn1524(m *base.Module, l0 int32) int32
+//go:linkname F_MatchDomainName github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_MatchDomainName
+func F_MatchDomainName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1526 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1526
-func Fn1526(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_CheckForAltNames github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_CheckForAltNames
+func F_CheckForAltNames(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn1529 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1529
-func Fn1529(m *base.Module, l0 int32)
+//go:linkname F_ProcessPeerCerts github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_ProcessPeerCerts
+func F_ProcessPeerCerts(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1535 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1535
-func Fn1535(m *base.Module, l0 int32) int32
+//go:linkname F_DoServerHello github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_DoServerHello
+func F_DoServerHello(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1539 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1539
-func Fn1539(m *base.Module, l0 int32)
+//go:linkname F_DoClientHello github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_DoClientHello
+func F_DoClientHello(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1541 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1541
-func Fn1541(m *base.Module, l0 int32)
+//go:linkname F_HashSkeData github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_HashSkeData
+func F_HashSkeData(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1558 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1558
-func Fn1558(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_BuildCertHashes github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_BuildCertHashes
+func F_BuildCertHashes(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1563 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1563
-func Fn1563(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_ProcessReply github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_ProcessReply
+func F_ProcessReply(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1567 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1567
-func Fn1567(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_SendChangeCipher github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_SendChangeCipher
+func F_SendChangeCipher(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1578 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1578
-func Fn1578(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_BuildMessage github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_BuildMessage
+func F_BuildMessage(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn1581 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1581
-func Fn1581(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_SendCertificate github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_SendCertificate
+func F_SendCertificate(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1584 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1584
-func Fn1584(m *base.Module, l0 int32) int32
+//go:linkname F_BuildMsgOrHashOutput github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_BuildMsgOrHashOutput
+func F_BuildMsgOrHashOutput(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1586 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1586
-func Fn1586(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_SendData github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_SendData
+func F_SendData(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1593 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1593
-func Fn1593(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_RetrySendAlert github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_RetrySendAlert
+func F_RetrySendAlert(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1598 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn1598
-func Fn1598(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_GetCipherNameInternal github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_GetCipherNameInternal
+func F_GetCipherNameInternal(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1614 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1614
-func Fn1614(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_SetCipherList_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_SetCipherList_ex
+func F_SetCipherList_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1623 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1623
-func Fn1623(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_SendServerHello github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_SendServerHello
+func F_SendServerHello(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1637 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1637
-func Fn1637(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_SendServerKeyExchange github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_SendServerKeyExchange
+func F_SendServerKeyExchange(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1644 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1644
-func Fn1644(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_SendServerHelloDone github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_SendServerHelloDone
+func F_SendServerHelloDone(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1647 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1647
-func Fn1647(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_SendHelloRequest github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_SendHelloRequest
+func F_SendHelloRequest(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1654 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1654
-func Fn1654(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_SetKeysSide github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_SetKeysSide
+func F_SetKeysSide(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1690 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1690
-func Fn1690(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_MakeMasterSecret github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_MakeMasterSecret
+func F_MakeMasterSecret(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1694 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn1694
-func Fn1694(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_BuildTlsFinished github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_BuildTlsFinished
+func F_BuildTlsFinished(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1696 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1696
-func Fn1696(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_CTX_set_groups github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_CTX_set_groups
+func F_wolfSSL_CTX_set_groups(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1706 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1706
-func Fn1706(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_TLSX_Write github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_TLSX_Write
+func F_TLSX_Write(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1709 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1709
-func Fn1709(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_TLSX_Parse github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_TLSX_Parse
+func F_TLSX_Parse(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1729 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1729
-func Fn1729(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_fgets github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_fgets
+func F_fgets(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1740 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1740
-func Fn1740(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F___secs_to_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___secs_to_tm
+func F___secs_to_tm(m *base.Module, l0 int64, l1 int32) int32
 
-//go:linkname Fn1749 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1749
-func Fn1749(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___secs_to_zone github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___secs_to_zone
+func F___secs_to_zone(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1751 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1751
-func Fn1751(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_EVP_CIPHER_CTX_cleanup github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wolfSSL_EVP_CIPHER_CTX_cleanup
+func F_wolfSSL_EVP_CIPHER_CTX_cleanup(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1767 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1767
-func Fn1767(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_EVP_PKEY_free github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EVP_PKEY_free
+func F_wolfSSL_EVP_PKEY_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1810 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1810
-func Fn1810(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_RSA_free github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_RSA_free
+func F_wolfSSL_RSA_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1811 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1811
-func Fn1811(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_EC_KEY_free github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EC_KEY_free
+func F_wolfSSL_EC_KEY_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1812 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1812
-func Fn1812(m *base.Module, l0 int64, l1 int32) int32
+//go:linkname F_wolfSSL_DH_free github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wolfSSL_DH_free
+func F_wolfSSL_DH_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1814 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1814
-func Fn1814(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_SetECKeyExternal github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_SetECKeyExternal
+func F_SetECKeyExternal(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1825 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn1825
-func Fn1825(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wolfSSL_d2i_ECDSA_SIG github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfSSL_d2i_ECDSA_SIG
+func F_wolfSSL_d2i_ECDSA_SIG(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1830 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1830
-func Fn1830(m *base.Module) int32
+//go:linkname F_wolfSSL_EC_KEY_new_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wolfSSL_EC_KEY_new_ex
+func F_wolfSSL_EC_KEY_new_ex(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1832 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1832
-func Fn1832(m *base.Module, l0 int32)
+//go:linkname F_wolfSSL_RSA_To_Der_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_RSA_To_Der_ex
+func F_wolfSSL_RSA_To_Der_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1840 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1840
-func Fn1840(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_ECC_populate_EVP_PKEY github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_ECC_populate_EVP_PKEY
+func F_ECC_populate_EVP_PKEY(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1842 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn1842
-func Fn1842(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_NIDToEccEnum github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_NIDToEccEnum
+func F_NIDToEccEnum(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1854 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1854
-func Fn1854(m *base.Module, l0 int32)
+//go:linkname F_wolfSSL_BN_bin2bn github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_BN_bin2bn
+func F_wolfSSL_BN_bin2bn(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1855 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1855
-func Fn1855(m *base.Module, l0 int32)
+//go:linkname F_wolfSSL_EVP_MD_CTX_copy_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_EVP_MD_CTX_copy_ex
+func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1874 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1874
-func Fn1874(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_EVP_MD_CTX_cleanup github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EVP_MD_CTX_cleanup
+func F_wolfSSL_EVP_MD_CTX_cleanup(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1875 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1875
-func Fn1875(m *base.Module, l0 int32) int32
+//go:linkname F_PopulateRSAEvpPkeyDer github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_PopulateRSAEvpPkeyDer
+func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1879 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1879
-func Fn1879(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_EC_KEY_LoadDer_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EC_KEY_LoadDer_ex
+func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1891 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1891
-func Fn1891(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wolfSSL_EC_POINT_free github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_EC_POINT_free
+func F_wolfSSL_EC_POINT_free(m *base.Module, l0 int32)
 
-//go:linkname Fn1912 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1912
-func Fn1912(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_BIO_write github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_BIO_write
+func F_wolfSSL_BIO_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1921 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1921
-func Fn1921(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_Init github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfSSL_Init
+func F_wolfSSL_Init(m *base.Module) int32
 
-//go:linkname Fn1923 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1923
-func Fn1923(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_ProcessBuffer github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_ProcessBuffer
+func F_ProcessBuffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn1925 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1925
-func Fn1925(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_CM_VerifyBuffer_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_CM_VerifyBuffer_ex
+func F_CM_VerifyBuffer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1934 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn1934
-func Fn1934(m *base.Module, l0 int32)
+//go:linkname F_wolfssl_read_file_static github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wolfssl_read_file_static
+func F_wolfssl_read_file_static(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1956 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn1956
-func Fn1956(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_FreeSession github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_FreeSession
+func F_wolfSSL_FreeSession(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1962 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn1962
-func Fn1962(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_AddSession github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_AddSession
+func F_AddSession(m *base.Module, l0 int32)
 
-//go:linkname Fn2007 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2007
-func Fn2007(m *base.Module, l0 int32) int32
+//go:linkname F_SetupSession github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_SetupSession
+func F_SetupSession(m *base.Module, l0 int32)
 
-//go:linkname Fn2010 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2010
-func Fn2010(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_X509_free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_X509_free
+func F_wolfSSL_X509_free(m *base.Module, l0 int32)
 
-//go:linkname Fn2050 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2050
-func Fn2050(m *base.Module, l0 int32) int32
+//go:linkname F_add_to_ca_names_list github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_add_to_ca_names_list
+func F_add_to_ca_names_list(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2051 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2051
-func Fn2051(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_X509_NAME_copy github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_X509_NAME_copy
+func F_wolfSSL_X509_NAME_copy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2059 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn2059
-func Fn2059(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_sk_X509_NAME_pop_free github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfSSL_sk_X509_NAME_pop_free
+func F_wolfSSL_sk_X509_NAME_pop_free(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2072 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2072
-func Fn2072(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_BIO_new github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_BIO_new
+func F_wolfSSL_BIO_new(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2135 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn2135
-func Fn2135(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_wolfSSL_BIO_free github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_BIO_free
+func F_wolfSSL_BIO_free(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2137 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2137
-func Fn2137(m *base.Module, l0 int32)
+//go:linkname F_wolfSSL_X509_NAME_dup github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_X509_NAME_dup
+func F_wolfSSL_X509_NAME_dup(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2145 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2145
-func Fn2145(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_BN_rand github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_BN_rand
+func F_wolfSSL_BN_rand(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2157 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2157
-func Fn2157(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wolfSSL_ASN1_INTEGER_free github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wolfSSL_ASN1_INTEGER_free
+func F_wolfSSL_ASN1_INTEGER_free(m *base.Module, l0 int32)
 
-//go:linkname Fn2170 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2170
-func Fn2170(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wolfSSL_BIO_gets github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_BIO_gets
+func F_wolfSSL_BIO_gets(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2177 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2177
-func Fn2177(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_OBJ_obj2txt github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wolfSSL_OBJ_obj2txt
+func F_wolfSSL_OBJ_obj2txt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2178 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2178
-func Fn2178(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wolfSSL_OBJ_obj2nid github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_OBJ_obj2nid
+func F_wolfSSL_OBJ_obj2nid(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2180 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2180
-func Fn2180(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_ASN1_STRING_free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_ASN1_STRING_free
+func F_wolfSSL_ASN1_STRING_free(m *base.Module, l0 int32)
 
-//go:linkname Fn2239 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2239
-func Fn2239(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_ASN1_STRING_canon github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_ASN1_STRING_canon
+func F_wolfSSL_ASN1_STRING_canon(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2254 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2254
-func Fn2254(m *base.Module, l0 int32) int32
+//go:linkname F_wolfssl_asn1_type_free_value github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfssl_asn1_type_free_value
+func F_wolfssl_asn1_type_free_value(m *base.Module, l0 int32)
 
-//go:linkname Fn2255 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn2255
-func Fn2255(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_RSA_LoadDer_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_RSA_LoadDer_ex
+func F_wolfSSL_RSA_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2268 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2268
-func Fn2268(m *base.Module, l0 int32)
+//go:linkname F_der_write_to_bio_as_pem github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_der_write_to_bio_as_pem
+func F_der_write_to_bio_as_pem(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2330 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2330
-func Fn2330(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_pem_read_bio_key github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_pem_read_bio_key
+func F_pem_read_bio_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2366 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2366
-func Fn2366(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_BIO_read github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_BIO_read
+func F_wolfSSL_BIO_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2373 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2373
-func Fn2373(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_PEM_write_bio_RSAPrivateKey github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfSSL_PEM_write_bio_RSAPrivateKey
+func F_wolfSSL_PEM_write_bio_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn2376 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2376
-func Fn2376(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfssl_dhparams_read_pem github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfssl_dhparams_read_pem
+func F_wolfssl_dhparams_read_pem(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2427 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2427
-func Fn2427(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_ECPoint_d2i github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_ECPoint_d2i
+func F_wolfSSL_ECPoint_d2i(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2435 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2435
-func Fn2435(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_EC_POINT_point2oct github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EC_POINT_point2oct
+func F_wolfSSL_EC_POINT_point2oct(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2440 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2440
-func Fn2440(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wolfSSL_EC_POINT_copy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_EC_POINT_copy
+func F_wolfSSL_EC_POINT_copy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2441 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2441
-func Fn2441(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_PEM_write_mem_ECPrivateKey github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_PEM_write_mem_ECPrivateKey
+func F_wolfSSL_PEM_write_mem_ECPrivateKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2447 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2447
-func Fn2447(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wolfSSL_d2i_PUBKEY github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_d2i_PUBKEY
+func F_wolfSSL_d2i_PUBKEY(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2448 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2448
-func Fn2448(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_pem_write_data github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_pem_write_data
+func F_pem_write_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2451 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn2451
-func Fn2451(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_BIO_get_len github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_BIO_get_len
+func F_wolfSSL_BIO_get_len(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2456 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2456
-func Fn2456(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wolfSSL_connect github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_connect
+func F_wolfSSL_connect(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2505 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2505
-func Fn2505(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_CTX_use_certificate_chain_file github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wolfSSL_CTX_use_certificate_chain_file
+func F_wolfSSL_CTX_use_certificate_chain_file(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2526 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2526
-func Fn2526(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wolfSSL_use_PrivateKey github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_use_PrivateKey
+func F_wolfSSL_use_PrivateKey(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2570 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2570
-func Fn2570(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_use_certificate github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wolfSSL_use_certificate
+func F_wolfSSL_use_certificate(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2573 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2573
-func Fn2573(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_CertSetupCbWrapper github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_CertSetupCbWrapper
+func F_CertSetupCbWrapper(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2579 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2579
-func Fn2579(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wolfSSL_set_accept_state github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_set_accept_state
+func F_wolfSSL_set_accept_state(m *base.Module, l0 int32)
 
-//go:linkname Fn2581 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2581
-func Fn2581(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_set_curves_list github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_set_curves_list
+func F_set_curves_list(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2587 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2587
-func Fn2587(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_OBJ_nid2obj_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_OBJ_nid2obj_ex
+func F_wolfSSL_OBJ_nid2obj_ex(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2589 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2589
-func Fn2589(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wolfSSL_BIO_puts github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_BIO_puts
+func F_wolfSSL_BIO_puts(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2612 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2612
-func Fn2612(m *base.Module) int32
+//go:linkname F_wolfSSL_GENERAL_NAME_type_free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_GENERAL_NAME_type_free
+func F_wolfSSL_GENERAL_NAME_type_free(m *base.Module, l0 int32)
 
-//go:linkname Fn2632 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn2632
-func Fn2632(m *base.Module, l0 int32) int32
+//go:linkname F_X509NameHash github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_X509NameHash
+func F_X509NameHash(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2633 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn2633
-func Fn2633(m *base.Module, l0 int32) int32
+//go:linkname F_wolfSSL_X509_load_certificate_file github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_X509_load_certificate_file
+func F_wolfSSL_X509_load_certificate_file(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2749 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2749
-func Fn2749(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wolfSSL_X509_STORE_add_cert github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_X509_STORE_add_cert
+func F_wolfSSL_X509_STORE_add_cert(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2755 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn2755
-func Fn2755(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wolfSSL_PEM_read_X509_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfSSL_PEM_read_X509_ex
+func F_wolfSSL_PEM_read_X509_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2775 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn2775
-func Fn2775(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfssl_x509_name_entry_set github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wolfssl_x509_name_entry_set
+func F_wolfssl_x509_name_entry_set(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn2895 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2895
-func Fn2895(m *base.Module, l0 int64, l1 int32) int32
+//go:linkname F_wolfSSL_X509_STORE_CTX_free github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wolfSSL_X509_STORE_CTX_free
+func F_wolfSSL_X509_STORE_CTX_free(m *base.Module, l0 int32)
 
-//go:linkname Fn2906 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn2906
-func Fn2906(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_DeriveKeyMsg github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_DeriveKeyMsg
+func F_DeriveKeyMsg(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2945 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn2945
-func Fn2945(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_SendTls13ClientHello github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_SendTls13ClientHello
+func F_SendTls13ClientHello(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3048 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3048
-func Fn3048(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_DoTls13ServerHello github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_DoTls13ServerHello
+func F_DoTls13ServerHello(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3053 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3053
-func Fn3053(m *base.Module, l0 int32)
+//go:linkname F_DoTls13ClientHello github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_DoTls13ClientHello
+func F_DoTls13ClientHello(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3089 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3089
-func Fn3089(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_DoTls13Finished github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_DoTls13Finished
+func F_DoTls13Finished(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3124 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3124
-func Fn3124(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_SendTls13KeyUpdate github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_SendTls13KeyUpdate
+func F_SendTls13KeyUpdate(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3151 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3151
-func Fn3151(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_SendTls13Certificate github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_SendTls13Certificate
+func F_SendTls13Certificate(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3153 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3153
-func Fn3153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_SendTls13CertificateVerify github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_SendTls13CertificateVerify
+func F_SendTls13CertificateVerify(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3164 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3164
-func Fn3164(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_SendTls13Finished github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_SendTls13Finished
+func F_SendTls13Finished(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3223 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3223
-func Fn3223(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_accept_TLSv13 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wolfSSL_accept_TLSv13
+func F_wolfSSL_accept_TLSv13(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3237 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3237
-func Fn3237(m *base.Module) int32
+//go:linkname F_AesEncrypt_C github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_AesEncrypt_C
+func F_AesEncrypt_C(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn3239 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3239
-func Fn3239(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_wc_AesCbcEncrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_AesCbcEncrypt
+func F_wc_AesCbcEncrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3360 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3360
-func Fn3360(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_AesCbcDecrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_AesCbcDecrypt
+func F_wc_AesCbcDecrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3362 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3362
-func Fn3362(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_wc_AesCtrEncrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_AesCtrEncrypt
+func F_wc_AesCtrEncrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3377 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3377
-func Fn3377(m *base.Module, l0 int32) int32
+//go:linkname F_wc_AesEcbEncrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_AesEcbEncrypt
+func F_wc_AesEcbEncrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3391 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3391
-func Fn3391(m *base.Module, l0 int32) int32
+//go:linkname F_wc_AesGcmDecrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_AesGcmDecrypt
+func F_wc_AesGcmDecrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn3392 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3392
-func Fn3392(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_AesEcbDecrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_AesEcbDecrypt
+func F_wc_AesEcbDecrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3396 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn3396
-func Fn3396(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_SizeASN_Items github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_SizeASN_Items
+func F_SizeASN_Items(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3398 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn3398
-func Fn3398(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_SetASN_Items github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_SetASN_Items
+func F_SetASN_Items(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3399 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3399
-func Fn3399(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_OidFromId github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_OidFromId
+func F_OidFromId(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3400 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3400
-func Fn3400(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_SetLength github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_SetLength
+func F_SetLength(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3401 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3401
-func Fn3401(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_SetSequence github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_SetSequence
+func F_SetSequence(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3406 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3406
-func Fn3406(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F__RsaPrivateKeyDecode github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__RsaPrivateKeyDecode
+func F__RsaPrivateKeyDecode(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3407 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3407
-func Fn3407(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_ToTraditionalInline_ex2 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_ToTraditionalInline_ex2
+func F_ToTraditionalInline_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3412 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3412
-func Fn3412(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_DecodeAsymKey_Assign github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_DecodeAsymKey_Assign
+func F_DecodeAsymKey_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn3413 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3413
-func Fn3413(m *base.Module, l0 int32)
+//go:linkname F_FreeAltNames github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_FreeAltNames
+func F_FreeAltNames(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3422 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3422
-func Fn3422(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_FreeNameSubtrees github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_FreeNameSubtrees
+func F_FreeNameSubtrees(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3423 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3423
-func Fn3423(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_FreeDecodedCert github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_FreeDecodedCert
+func F_FreeDecodedCert(m *base.Module, l0 int32)
 
-//go:linkname Fn3425 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3425
-func Fn3425(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_GetFormattedTime_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_GetFormattedTime_ex
+func F_GetFormattedTime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3455 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3455
-func Fn3455(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_Time github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_Time
+func F_wc_Time(m *base.Module, l0 int32) int64
 
-//go:linkname Fn3458 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3458
-func Fn3458(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_DecodeCertInternal github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_DecodeCertInternal
+func F_DecodeCertInternal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3462 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3462
-func Fn3462(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_EncodeSignature github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_EncodeSignature
+func F_wc_EncodeSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3463 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3463
-func Fn3463(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_ParseCertRelative github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_ParseCertRelative
+func F_ParseCertRelative(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3475 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3475
-func Fn3475(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_CheckCertSignature_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_CheckCertSignature_ex
+func F_CheckCertSignature_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn3476 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3476
-func Fn3476(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_AllocDer github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_AllocDer
+func F_AllocDer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3477 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3477
-func Fn3477(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_FreeDer github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_FreeDer
+func F_FreeDer(m *base.Module, l0 int32)
 
-//go:linkname Fn3485 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3485
-func Fn3485(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_PemToDer github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_PemToDer
+func F_PemToDer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn3497 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3497
-func Fn3497(m *base.Module, l0 int32) int32
+//go:linkname F_EncodeName github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_EncodeName
+func F_EncodeName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3500 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3500
-func Fn3500(m *base.Module, l0 int32)
+//go:linkname F_AddSignature github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_AddSignature
+func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3504 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3504
-func Fn3504(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_MakeSignature github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_MakeSignature
+func F_MakeSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn3514 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3514
-func Fn3514(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_DoBase64_Encode github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_DoBase64_Encode
+func F_DoBase64_Encode(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3517 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3517
-func Fn3517(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_Des_CbcDecrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_Des_CbcDecrypt
+func F_wc_Des_CbcDecrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3519 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3519
-func Fn3519(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_Des3_CbcEncrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_Des3_CbcEncrypt
+func F_wc_Des3_CbcEncrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3520 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3520
-func Fn3520(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Des3_CbcDecrypt github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_Des3_CbcDecrypt
+func F_wc_Des3_CbcDecrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3524 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3524
-func Fn3524(m *base.Module, l0 int32) int64
+//go:linkname F_pow github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_pow
+func F_pow(m *base.Module, l0 float64, l1 float64) float64
 
-//go:linkname Fn3529 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3529
-func Fn3529(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_log github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_log
+func F_log(m *base.Module, l0 float64) float64
 
-//go:linkname Fn3543 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3543
-func Fn3543(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32) int32
+//go:linkname F_wc_InitDhKey github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_InitDhKey
+func F_wc_InitDhKey(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3557 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3557
-func Fn3557(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_FreeDhKey github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_FreeDhKey
+func F_wc_FreeDhKey(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3577 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3577
-func Fn3577(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_DhGenerateKeyPair github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_DhGenerateKeyPair
+func F_wc_DhGenerateKeyPair(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3578 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3578
-func Fn3578(m *base.Module, l0 int32)
+//go:linkname F__DhSetKey github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__DhSetKey
+func F__DhSetKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn3581 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3581
-func Fn3581(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wc_DhSetKey github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_DhSetKey
+func F_wc_DhSetKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3584 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3584
-func Fn3584(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_ecc_new_point github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_ecc_new_point
+func F_wc_ecc_new_point(m *base.Module) int32
 
-//go:linkname Fn3585 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3585
-func Fn3585(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_wc_ecc_del_point github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_ecc_del_point
+func F_wc_ecc_del_point(m *base.Module, l0 int32)
 
-//go:linkname Fn3609 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3609
-func Fn3609(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ecc_copy_point github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_ecc_copy_point
+func F_wc_ecc_copy_point(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3611 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3611
-func Fn3611(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_ecc_shared_secret github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_ecc_shared_secret
+func F_wc_ecc_shared_secret(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3613 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3613
-func Fn3613(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_wc_ecc_curve_load github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_ecc_curve_load
+func F_wc_ecc_curve_load(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3618 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3618
-func Fn3618(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_wc_ecc_curve_free github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_ecc_curve_free
+func F_wc_ecc_curve_free(m *base.Module, l0 int32)
 
-//go:linkname Fn3622 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3622
-func Fn3622(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ecc_make_key_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ecc_make_key_ex
+func F__ecc_make_key_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3625 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3625
-func Fn3625(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_ecc_make_key_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_ecc_make_key_ex
+func F_wc_ecc_make_key_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3633 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3633
-func Fn3633(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_ecc_verify_hash github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_ecc_verify_hash
+func F_wc_ecc_verify_hash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3661 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3661
-func Fn3661(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ecc_verify_hash_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_ecc_verify_hash_ex
+func F_wc_ecc_verify_hash_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3664 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn3664
-func Fn3664(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_ecc_export_x963 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_ecc_export_x963
+func F_wc_ecc_export_x963(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3667 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3667
-func Fn3667(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ecc_import_x963_ex2 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_ecc_import_x963_ex2
+func F_wc_ecc_import_x963_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3669 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3669
-func Fn3669(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ecc_import_x963_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_ecc_import_x963_ex
+func F_wc_ecc_import_x963_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3670 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3670
-func Fn3670(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_wc_ecc_import_private_key_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_ecc_import_private_key_ex
+func F_wc_ecc_import_private_key_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3674 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3674
-func Fn3674(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ecc_get_oid github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_ecc_get_oid
+func F_wc_ecc_get_oid(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3676 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3676
-func Fn3676(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ed25519_verify_msg_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_ed25519_verify_msg_ex
+func F_wc_ed25519_verify_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn3677 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3677
-func Fn3677(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ed25519_verify_msg github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_ed25519_verify_msg
+func F_wc_ed25519_verify_msg(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3679 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3679
-func Fn3679(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_ed25519_check_key github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_ed25519_check_key
+func F_wc_ed25519_check_key(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3680 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3680
-func Fn3680(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_ed25519_import_private_only github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_ed25519_import_private_only
+func F_wc_ed25519_import_private_only(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3685 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3685
-func Fn3685(m *base.Module, l0 float64, l1 float64) float64
+//go:linkname F_fe_sq github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_fe_sq
+func F_fe_sq(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3687 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3687
-func Fn3687(m *base.Module, l0 float64) float64
+//go:linkname F_fe_add github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_fe_add
+func F_fe_add(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn3690 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3690
-func Fn3690(m *base.Module, l0 int32) int32
+//go:linkname F_fe_sub github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_fe_sub
+func F_fe_sub(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn3691 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3691
-func Fn3691(m *base.Module, l0 int32) int32
+//go:linkname F_fe_mul github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_fe_mul
+func F_fe_mul(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn3695 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3695
-func Fn3695(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_fe_copy github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_fe_copy
+func F_fe_copy(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3703 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3703
-func Fn3703(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_fe_sq2 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_fe_sq2
+func F_fe_sq2(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3706 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3706
-func Fn3706(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_ge_compress_key github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_ge_compress_key
+func F_ge_compress_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3708 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3708
-func Fn3708(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_ge_tobytes github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_ge_tobytes
+func F_ge_tobytes(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3722 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3722
-func Fn3722(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_ge_scalarmult_base github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_ge_scalarmult_base
+func F_ge_scalarmult_base(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3723 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3723
-func Fn3723(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_HmacFree github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_HmacFree
+func F_wc_HmacFree(m *base.Module, l0 int32)
 
-//go:linkname Fn3726 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3726
-func Fn3726(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_HmacFinal github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_HmacFinal
+func F_wc_HmacFinal(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3736 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3736
-func Fn3736(m *base.Module) int32
+//go:linkname F_wc_HKDF_Expand_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_HKDF_Expand_ex
+func F_wc_HKDF_Expand_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn3738 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3738
-func Fn3738(m *base.Module, l0 int32)
+//go:linkname F_WOLFSSL_ERROR_LINE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_WOLFSSL_ERROR_LINE
+func F_WOLFSSL_ERROR_LINE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn3740 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3740
-func Fn3740(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wc_InitMd5_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_InitMd5_ex
+func F_wc_InitMd5_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3742 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3742
-func Fn3742(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Md5Update github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_Md5Update
+func F_wc_Md5Update(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3755 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3755
-func Fn3755(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_Transform_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_Transform_1
+func F_Transform_1(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3756 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3756
-func Fn3756(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Md5Final github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_Md5Final
+func F_wc_Md5Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3759 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3759
-func Fn3759(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_InitMd5 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_InitMd5
+func F_wc_InitMd5(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3764 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3764
-func Fn3764(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_Md5Copy github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_Md5Copy
+func F_wc_Md5Copy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3768 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3768
-func Fn3768(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wolfSSL_Free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wolfSSL_Free
+func F_wolfSSL_Free(m *base.Module, l0 int32)
 
-//go:linkname Fn3776 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3776
-func Fn3776(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wolfSSL_Realloc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wolfSSL_Realloc
+func F_wolfSSL_Realloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3779 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3779
-func Fn3779(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_PKCS12_free github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_PKCS12_free
+func F_wc_PKCS12_free(m *base.Module, l0 int32)
 
-//go:linkname Fn3788 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3788
-func Fn3788(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_PKCS12_create_mac github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_PKCS12_create_mac
+func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3795 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3795
-func Fn3795(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_GetSafeContent github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_GetSafeContent
+func F_GetSafeContent(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3811 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3811
-func Fn3811(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wc_PKCS12_shroud_key github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_PKCS12_shroud_key
+func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn3816 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3816
-func Fn3816(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_wc_PKCS12_encrypt_content github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_PKCS12_encrypt_content
+func F_wc_PKCS12_encrypt_content(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
 
-//go:linkname Fn3817 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3817
-func Fn3817(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_PBKDF2_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_PBKDF2_ex
+func F_wc_PBKDF2_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn3824 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3824
-func Fn3824(m *base.Module, l0 int32)
+//go:linkname F__InitRng github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__InitRng
+func F__InitRng(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3825 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3825
-func Fn3825(m *base.Module, l0 int32) int32
+//go:linkname F_wc_FreeRng github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_FreeRng
+func F_wc_FreeRng(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3828 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3828
-func Fn3828(m *base.Module, l0 int32) int32
+//go:linkname F_wc_InitRng github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_InitRng
+func F_wc_InitRng(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3831 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3831
-func Fn3831(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_InitRng_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_InitRng_ex
+func F_wc_InitRng_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3838 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3838
-func Fn3838(m *base.Module, l0 int32) int32
+//go:linkname F_wc_RNG_GenerateBlock github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_RNG_GenerateBlock
+func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3842 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3842
-func Fn3842(m *base.Module, l0 int32)
+//go:linkname F_wc_RNG_HealthTest_ex_internal github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_RNG_HealthTest_ex_internal
+func F_wc_RNG_HealthTest_ex_internal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
 
-//go:linkname Fn3844 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3844
-func Fn3844(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_FreeRsaKey github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_FreeRsaKey
+func F_wc_FreeRsaKey(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3846 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3846
-func Fn3846(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_RsaUnPad_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_RsaUnPad_ex
+func F_wc_RsaUnPad_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32) int32
 
-//go:linkname Fn3848 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3848
-func Fn3848(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_RsaFunction_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_RsaFunction_ex
+func F_wc_RsaFunction_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn3849 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3849
-func Fn3849(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_RsaPrivateDecryptInline github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_RsaPrivateDecryptInline
+func F_wc_RsaPrivateDecryptInline(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3850 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3850
-func Fn3850(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_wc_RsaSSL_VerifyInline github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_RsaSSL_VerifyInline
+func F_wc_RsaSSL_VerifyInline(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3858 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3858
-func Fn3858(m *base.Module, l0 int32) int32
+//go:linkname F_wc_RsaSSL_Verify_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_RsaSSL_Verify_ex
+func F_wc_RsaSSL_Verify_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3862 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3862
-func Fn3862(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_RsaPSS_VerifyInline github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_RsaPSS_VerifyInline
+func F_wc_RsaPSS_VerifyInline(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3863 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3863
-func Fn3863(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_RsaPSS_Verify_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_RsaPSS_Verify_ex
+func F_wc_RsaPSS_Verify_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn3864 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3864
-func Fn3864(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_ShaUpdate github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_ShaUpdate
+func F_wc_ShaUpdate(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3872 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3872
-func Fn3872(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_wc_ShaFinal github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_ShaFinal
+func F_wc_ShaFinal(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3873 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3873
-func Fn3873(m *base.Module, l0 int32)
+//go:linkname F_wc_ShaCopy github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_ShaCopy
+func F_wc_ShaCopy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3876 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3876
-func Fn3876(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_InitSha256_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_InitSha256_ex
+func F_wc_InitSha256_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3877 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3877
-func Fn3877(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wc_Sha256Update github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_Sha256Update
+func F_wc_Sha256Update(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3878 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3878
-func Fn3878(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Sha256Final github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_Sha256Final
+func F_wc_Sha256Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3882 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3882
-func Fn3882(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_Sha256Final github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_Sha256Final
+func F_Sha256Final(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3887 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3887
-func Fn3887(m *base.Module) int32
+//go:linkname F_wc_InitSha224_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_InitSha224_ex
+func F_wc_InitSha224_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3892 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3892
-func Fn3892(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_Sha224Final github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_Sha224Final
+func F_wc_Sha224Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3893 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3893
-func Fn3893(m *base.Module, l0 int32)
+//go:linkname F_wc_Sha224Free github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_Sha224Free
+func F_wc_Sha224Free(m *base.Module, l0 int32)
 
-//go:linkname Fn3897 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3897
-func Fn3897(m *base.Module) int32
+//go:linkname F_wc_InitSha256 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_InitSha256
+func F_wc_InitSha256(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3901 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3901
-func Fn3901(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Sha256GetHash github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_Sha256GetHash
+func F_wc_Sha256GetHash(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3902 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3902
-func Fn3902(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_InitSha512_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_InitSha512_ex
+func F_wc_InitSha512_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3903 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn3903
-func Fn3903(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_wc_InitSha512_224_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_InitSha512_224_ex
+func F_wc_InitSha512_224_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3905 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3905
-func Fn3905(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Sha512Update github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_Sha512Update
+func F_wc_Sha512Update(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3907 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3907
-func Fn3907(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wc_Sha512Final github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_Sha512Final
+func F_wc_Sha512Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3911 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3911
-func Fn3911(m *base.Module, l0 int32) int32
+//go:linkname F_Sha512Final github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_Sha512Final
+func F_Sha512Final(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3912 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3912
-func Fn3912(m *base.Module, l0 int32)
+//go:linkname F_wc_InitSha512_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_InitSha512_1
+func F_wc_InitSha512_1(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3913 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3913
-func Fn3913(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_wc_Sha512Free github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_Sha512Free
+func F_wc_Sha512Free(m *base.Module, l0 int32)
 
-//go:linkname Fn3914 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3914
-func Fn3914(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Sha384Final github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_Sha384Final
+func F_wc_Sha384Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3919 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3919
-func Fn3919(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_InitSha384_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_InitSha384_ex
+func F_wc_InitSha384_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3931 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3931
-func Fn3931(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
+//go:linkname F_wc_InitSha384 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_InitSha384
+func F_wc_InitSha384(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3932 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3932
-func Fn3932(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wc_Sha512Copy github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_Sha512Copy
+func F_wc_Sha512Copy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3934 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3934
-func Fn3934(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_wc_Sha512_224Final github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_wc_Sha512_224Final
+func F_wc_Sha512_224Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3938 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3938
-func Fn3938(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_wc_Sha512_224Free github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_Sha512_224Free
+func F_wc_Sha512_224Free(m *base.Module, l0 int32)
 
-//go:linkname Fn3940 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3940
-func Fn3940(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Sha512_256Final github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_Sha512_256Final
+func F_wc_Sha512_256Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3944 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3944
-func Fn3944(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Sha384GetHash github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_Sha384GetHash
+func F_wc_Sha384GetHash(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3945 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3945
-func Fn3945(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Poly1305Final github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_Poly1305Final
+func F_wc_Poly1305Final(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3946 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3946
-func Fn3946(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Poly1305Update github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_Poly1305Update
+func F_wc_Poly1305Update(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3949 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn3949
-func Fn3949(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Poly1305_Pad github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_Poly1305_Pad
+func F_wc_Poly1305_Pad(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3959 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3959
-func Fn3959(m *base.Module, l0 int32) int32
+//go:linkname F_wc_Chacha_Process github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_wc_Chacha_Process
+func F_wc_Chacha_Process(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3975 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3975
-func Fn3975(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_InitMutex github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_wc_InitMutex
+func F_wc_InitMutex(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3976 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn3976
-func Fn3976(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32, l14 int32) int32
+//go:linkname F_wc_LockMutex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_LockMutex
+func F_wc_LockMutex(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3979 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3979
-func Fn3979(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_wc_UnLockMutex github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_wc_UnLockMutex
+func F_wc_UnLockMutex(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3980 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3980
-func Fn3980(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_HashGetDigestSize github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_HashGetDigestSize
+func F_wc_HashGetDigestSize(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3982 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3982
-func Fn3982(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_Hash_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_Hash_ex
+func F_wc_Hash_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn3984 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn3984
-func Fn3984(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_Hash github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_wc_Hash
+func F_wc_Hash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3999 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn3999
-func Fn3999(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_wc_Md5Hash github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_Md5Hash
+func F_wc_Md5Hash(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4001 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4001
-func Fn4001(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_wc_PRF github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_wc_PRF
+func F_wc_PRF(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn4004 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4004
-func Fn4004(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_PRF_TLSv1 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_wc_PRF_TLSv1
+func F_wc_PRF_TLSv1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn4005 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4005
-func Fn4005(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_wc_Tls13_HKDF_Extract_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_wc_Tls13_HKDF_Extract_ex
+func F_wc_Tls13_HKDF_Extract_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn4008 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4008
-func Fn4008(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_init_multi github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_init_multi
+func F_sp_init_multi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4011 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4011
-func Fn4011(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_clear github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_clear
+func F_sp_clear(m *base.Module, l0 int32)
 
-//go:linkname Fn4012 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4012
-func Fn4012(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_forcezero github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_forcezero
+func F_sp_forcezero(m *base.Module, l0 int32)
 
-//go:linkname Fn4013 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4013
-func Fn4013(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_copy github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_sp_copy
+func F_sp_copy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4014 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4014
-func Fn4014(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_cmp github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_sp_cmp
+func F_sp_cmp(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4017 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4017
-func Fn4017(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_count_bits github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_count_bits
+func F_sp_count_bits(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4018 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4018
-func Fn4018(m *base.Module, l0 int32) int32
+//go:linkname F_sp_cmp_d github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_cmp_d
+func F_sp_cmp_d(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4021 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4021
-func Fn4021(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_sub_d github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_sp_sub_d
+func F_sp_sub_d(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4023 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4023
-func Fn4023(m *base.Module, l0 int32)
+//go:linkname F_sp_add github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_add
+func F_sp_add(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4027 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4027
-func Fn4027(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_sub github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_sub
+func F_sp_sub(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4031 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4031
-func Fn4031(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_div_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_div_2
+func F_sp_div_2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4035 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4035
-func Fn4035(m *base.Module, l0 int32) int32
+//go:linkname F__sp_mod github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__sp_mod
+func F__sp_mod(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4037 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4037
-func Fn4037(m *base.Module, l0 int32)
+//go:linkname F__sp_div github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__sp_div
+func F__sp_div(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4048 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4048
-func Fn4048(m *base.Module, l0 int32)
+//go:linkname F__sp_mul github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__sp_mul
+func F__sp_mul(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4055 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4055
-func Fn4055(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__sp_mulmod github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__sp_mulmod
+func F__sp_mulmod(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4057 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4057
-func Fn4057(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_invmod github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_invmod
+func F_sp_invmod(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4059 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4059
-func Fn4059(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_invmod_mont_ct github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_invmod_mont_ct
+func F_sp_invmod_mont_ct(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4060 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4060
-func Fn4060(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__sp_sqr github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__sp_sqr
+func F__sp_sqr(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4061 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4061
-func Fn4061(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__sp_mont_red github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__sp_mont_red
+func F__sp_mont_red(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn4064 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4064
-func Fn4064(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_exptmod_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_exptmod_ex
+func F_sp_exptmod_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4066 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4066
-func Fn4066(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__sp_exptmod_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__sp_exptmod_ex
+func F__sp_exptmod_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4083 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4083
-func Fn4083(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_sqrmod github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_sp_sqrmod
+func F_sp_sqrmod(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4085 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4085
-func Fn4085(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_exptmod github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_exptmod
+func F_sp_exptmod(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4087 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4087
-func Fn4087(m *base.Module, l0 int32) int32
+//go:linkname F_sp_unsigned_bin_size github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_sp_unsigned_bin_size
+func F_sp_unsigned_bin_size(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4092 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4092
-func Fn4092(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_read_unsigned_bin github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_read_unsigned_bin
+func F_sp_read_unsigned_bin(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4100 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4100
-func Fn4100(m *base.Module, l0 int32) int32
+//go:linkname F_sp_to_unsigned_bin github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_sp_to_unsigned_bin
+func F_sp_to_unsigned_bin(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4101 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4101
-func Fn4101(m *base.Module, l0 int32) int32
+//go:linkname F_sp_read_radix github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_read_radix
+func F_sp_read_radix(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4117 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4117
-func Fn4117(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_sp_prime_is_prime_ex github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_sp_prime_is_prime_ex
+func F_sp_prime_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4120 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4120
-func Fn4120(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_sp_prime_is_prime github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_prime_is_prime
+func F_sp_prime_is_prime(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4122 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4122
-func Fn4122(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_sp_gcd github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_gcd
+func F_sp_gcd(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4129 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4129
-func Fn4129(m *base.Module, l0 int32) int32
+//go:linkname F_sp_2048_mul_36 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_2048_mul_36
+func F_sp_2048_mul_36(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4131 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4131
-func Fn4131(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_sp_2048_mod_exp_36 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_2048_mod_exp_36
+func F_sp_2048_mod_exp_36(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4140 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4140
-func Fn4140(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_sp_2048_mod_36 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_2048_mod_36
+func F_sp_2048_mod_36(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4148 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4148
-func Fn4148(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_3072_mod_112 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_3072_mod_112
+func F_sp_3072_mod_112(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4163 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4163
-func Fn4163(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_sp_3072_mul_112 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_3072_mul_112
+func F_sp_3072_mul_112(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4164 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4164
-func Fn4164(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname F_sp_3072_mont_reduce_112 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_3072_mont_reduce_112
+func F_sp_3072_mont_reduce_112(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4171 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4171
-func Fn4171(m *base.Module, l0 int32) int32
+//go:linkname F_sp_3072_add_56 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sp_3072_add_56
+func F_sp_3072_add_56(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4175 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4175
-func Fn4175(m *base.Module, l0 int32)
+//go:linkname F_sp_3072_norm_56 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_sp_3072_norm_56
+func F_sp_3072_norm_56(m *base.Module, l0 int32)
 
-//go:linkname Fn4190 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4190
-func Fn4190(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sp_3072_sqr_56 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_sp_3072_sqr_56
+func F_sp_3072_sqr_56(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4199 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4199
-func Fn4199(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_3072_sub_112 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_sp_3072_sub_112
+func F_sp_3072_sub_112(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4201 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4201
-func Fn4201(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_3072_add_112 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_3072_add_112
+func F_sp_3072_add_112(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4203 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4203
-func Fn4203(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_sp_3072_norm_224 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_sp_3072_norm_224
+func F_sp_3072_norm_224(m *base.Module, l0 int32)
 
-//go:linkname Fn4205 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4205
-func Fn4205(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_sp_3072_mul_56 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_sp_3072_mul_56
+func F_sp_3072_mul_56(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4218 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4218
-func Fn4218(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_sp_4096_mul_162 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_sp_4096_mul_162
+func F_sp_4096_mul_162(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4219 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn4219
-func Fn4219(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sp_4096_mont_reduce_162 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_sp_4096_mont_reduce_162
+func F_sp_4096_mont_reduce_162(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4223 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4223
-func Fn4223(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_sp_4096_sqr_27 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_sp_4096_sqr_27
+func F_sp_4096_sqr_27(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4232 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4232
-func Fn4232(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___cxa_atexit github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F___cxa_atexit
+func F___cxa_atexit(m *base.Module, l0 int32)
 
-//go:linkname Fn4236 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4236
-func Fn4236(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_bitmap_init github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_bitmap_init
+func F_my_bitmap_init(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4237 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4237
-func Fn4237(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_json_handle_esc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_json_handle_esc
+func F_json_handle_esc(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4241 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4241
-func Fn4241(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_json_read_keyname_chr github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_json_read_keyname_chr
+func F_json_read_keyname_chr(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4242 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4242
-func Fn4242(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_json_read_value github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_json_read_value
+func F_json_read_value(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4243 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4243
-func Fn4243(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_json_scan_next github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_json_scan_next
+func F_json_scan_next(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4245 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4245
-func Fn4245(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_json_skip_to_level github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_json_skip_to_level
+func F_json_skip_to_level(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4246 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4246
-func Fn4246(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_json_skip_array_and_count github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_json_skip_array_and_count
+func F_json_skip_array_and_count(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4247 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4247
-func Fn4247(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_json_skip_key github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_json_skip_key
+func F_json_skip_key(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4271 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4271
-func Fn4271(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_json_key_matches github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_json_key_matches
+func F_json_key_matches(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4306 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4306
-func Fn4306(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_json_find_path github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_json_find_path
+func F_json_find_path(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4371 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn4371
-func Fn4371(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_json_escape github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_json_escape
+func F_json_escape(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4374 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4374
-func Fn4374(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_json_get_object_nkey github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_json_get_object_nkey
+func F_json_get_object_nkey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn4375 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4375
-func Fn4375(m *base.Module, l0 int32)
+//go:linkname F_strrchr github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_strrchr
+func F_strrchr(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4391 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4391
-func Fn4391(m *base.Module, l0 int32) int32
+//go:linkname F_printf github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_printf
+func F_printf(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4394 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4394
-func Fn4394(m *base.Module, l0 int32) int32
+//go:linkname F_putchar github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_putchar
+func F_putchar(m *base.Module)
 
-//go:linkname Fn4407 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4407
-func Fn4407(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_fn_format github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_fn_format
+func F_fn_format(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4410 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4410
-func Fn4410(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_find_type_eol github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_find_type_eol
+func F_find_type_eol(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4447 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4447
-func Fn4447(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_getopt_ll_limit_value github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_getopt_ll_limit_value
+func F_getopt_ll_limit_value(m *base.Module, l0 int64, l1 int32, l2 int32) int64
 
-//go:linkname Fn4453 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4453
-func Fn4453(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_getopt_ull_limit_value github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_getopt_ull_limit_value
+func F_getopt_ull_limit_value(m *base.Module, l0 int64, l1 int32, l2 int32) int64
 
-//go:linkname Fn4476 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4476
-func Fn4476(m *base.Module, l0 int64, l1 int32, l2 int32) int64
+//go:linkname F_getopt_double_limit_value github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_getopt_double_limit_value
+func F_getopt_double_limit_value(m *base.Module, l0 float64, l1 int32, l2 int32) float64
 
-//go:linkname Fn4477 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4477
-func Fn4477(m *base.Module, l0 int64, l1 int32, l2 int32) int64
+//go:linkname F_my_multi_malloc github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_multi_malloc
+func F_my_multi_malloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4485 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4485
-func Fn4485(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int64
+//go:linkname F_my_multi_malloc_large github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_multi_malloc_large
+func F_my_multi_malloc_large(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4487 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4487
-func Fn4487(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_my_seek github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_seek
+func F_my_seek(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int64
 
-//go:linkname Fn4491 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4491
-func Fn4491(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_write github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_write
+func F_my_write(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4492 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4492
-func Fn4492(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_my_chsize github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_chsize
+func F_my_chsize(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 
-//go:linkname Fn4493 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4493
-func Fn4493(m *base.Module, l0 int32)
+//go:linkname F_my_delete github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_delete
+func F_my_delete(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4494 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4494
-func Fn4494(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname F_open_cached_file github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_open_cached_file
+func F_open_cached_file(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4495 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4495
-func Fn4495(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname F_close_cached_file github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_close_cached_file
+func F_close_cached_file(m *base.Module, l0 int32)
 
-//go:linkname Fn4497 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4497
-func Fn4497(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int32, l6 int32) int32
+//go:linkname F_my_pread github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_pread
+func F_my_pread(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn4504 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4504
-func Fn4504(m *base.Module, l0 int32)
+//go:linkname F_my_pwrite github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_pwrite
+func F_my_pwrite(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn4505 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4505
-func Fn4505(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F_init_io_cache_ext github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_init_io_cache_ext
+func F_init_io_cache_ext(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int32, l6 int32) int32
 
-//go:linkname Fn4506 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4506
-func Fn4506(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_init_slave_io_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_init_slave_io_cache
+func F_init_slave_io_cache(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4507 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4507
-func Fn4507(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_end_slave_io_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_end_slave_io_cache
+func F_end_slave_io_cache(m *base.Module, l0 int32)
 
-//go:linkname Fn4517 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4517
-func Fn4517(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_reinit_io_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_reinit_io_cache
+func F_reinit_io_cache(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
 
-//go:linkname Fn4523 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4523
-func Fn4523(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_my_b_flush_io_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_b_flush_io_cache
+func F_my_b_flush_io_cache(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4524 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4524
-func Fn4524(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__my_b_read github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__my_b_read
+func F__my_b_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4526 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4526
-func Fn4526(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__my_b_write github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__my_b_write
+func F__my_b_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4530 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4530
-func Fn4530(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_end_io_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_end_io_cache
+func F_end_io_cache(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4532 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4532
-func Fn4532(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_list_add github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_list_add
+func F_list_add(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4540 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4540
-func Fn4540(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_init_tree github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_init_tree
+func F_init_tree(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn4542 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4542
-func Fn4542(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_delete_tree github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_delete_tree
+func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4544 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4544
-func Fn4544(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_delete_tree_element github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_delete_tree_element
+func F_delete_tree_element(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4545 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4545
-func Fn4545(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_reset_tree github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_reset_tree
+func F_reset_tree(m *base.Module, l0 int32)
 
-//go:linkname Fn4547 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4547
-func Fn4547(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_tree_search_key github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_tree_search_key
+func F_tree_search_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4548 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4548
-func Fn4548(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_tree_walk github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_tree_walk
+func F_tree_walk(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4550 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4550
-func Fn4550(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_unreg_request_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_unreg_request_1
+func F_unreg_request_1(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4552 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4552
-func Fn4552(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_end_key_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_end_key_cache
+func F_end_key_cache(m *base.Module, l0 int32)
 
-//go:linkname Fn4553 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4553
-func Fn4553(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_flush_key_blocks github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_flush_key_blocks
+func F_flush_key_blocks(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4555 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4555
-func Fn4555(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_simple_key_cache_write github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_simple_key_cache_write
+func F_simple_key_cache_write(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn4574 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4574
-func Fn4574(m *base.Module, l0 int32, l1 int32) int64
+//go:linkname F_flush_cached_blocks_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_flush_cached_blocks_1
+func F_flush_cached_blocks_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4575 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4575
-func Fn4575(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__mi_fetch_keypage github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__mi_fetch_keypage
+func F__mi_fetch_keypage(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32) int32
 
-//go:linkname Fn4584 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4584
-func Fn4584(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname F__mi_write_keypage github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__mi_write_keypage
+func F__mi_write_keypage(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
 
-//go:linkname Fn4586 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4586
-func Fn4586(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname F__mi_dispose github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__mi_dispose
+func F__mi_dispose(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn4602 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4602
-func Fn4602(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__mi_new github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__mi_new
+func F__mi_new(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn4604 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4604
-func Fn4604(m *base.Module, l0 int32)
+//go:linkname F_ha_key_cmp github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_ha_key_cmp
+func F_ha_key_cmp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4605 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4605
-func Fn4605(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__mi_check_index github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__mi_check_index
+func F__mi_check_index(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4607 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4607
-func Fn4607(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__mi_search github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__mi_search
+func F__mi_search(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int64) int32
 
-//go:linkname Fn4608 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4608
-func Fn4608(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__mi_kpointer github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__mi_kpointer
+func F__mi_kpointer(m *base.Module, l0 int32, l1 int32, l2 int64)
 
-//go:linkname Fn4611 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4611
-func Fn4611(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
+//go:linkname F__mi_get_last_key github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__mi_get_last_key
+func F__mi_get_last_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4614 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4614
-func Fn4614(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_init_queue github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_init_queue
+func F_init_queue(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn4619 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4619
-func Fn4619(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_reinit_queue github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_reinit_queue
+func F_reinit_queue(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4628 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4628
-func Fn4628(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_delete_queue github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_delete_queue
+func F_delete_queue(m *base.Module, l0 int32)
 
-//go:linkname Fn4630 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4630
-func Fn4630(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_queue_insert github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_queue_insert
+func F_queue_insert(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4631 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4631
-func Fn4631(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_queue_remove github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_queue_remove
+func F_queue_remove(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4633 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4633
-func Fn4633(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
+//go:linkname F__downheap github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__downheap
+func F__downheap(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4634 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4634
-func Fn4634(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname F_queue_fix github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_queue_fix
+func F_queue_fix(m *base.Module, l0 int32)
 
-//go:linkname Fn4646 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4646
-func Fn4646(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F__mi_make_key github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__mi_make_key
+func F__mi_make_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
 
-//go:linkname Fn4650 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4650
-func Fn4650(m *base.Module) int32
+//go:linkname F__mi_pack_key github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__mi_pack_key
+func F__mi_pack_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4651 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4651
-func Fn4651(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_mi_check_index_tuple_real github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_mi_check_index_tuple_real
+func F_mi_check_index_tuple_real(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4655 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4655
-func Fn4655(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_mi_munmap_file github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_mi_munmap_file
+func F_mi_munmap_file(m *base.Module, l0 int32)
 
-//go:linkname Fn4656 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4656
-func Fn4656(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__mi_find_writepos github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__mi_find_writepos
+func F__mi_find_writepos(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4657 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4657
-func Fn4657(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__mi_write_part_record github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__mi_write_part_record
+func F__mi_write_part_record(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn4667 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4667
-func Fn4667(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_getpid github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_getpid
+func F_getpid(m *base.Module) int32
 
-//go:linkname Fn4675 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4675
-func Fn4675(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_my_create github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_create
+func F_my_create(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4681 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn4681
-func Fn4681(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__myisam_log_command github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__myisam_log_command
+func F__myisam_log_command(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4715 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4715
-func Fn4715(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__mi_ck_delete github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__mi_ck_delete
+func F__mi_ck_delete(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4725 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4725
-func Fn4725(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__mi_ft_parse github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__mi_ft_parse
+func F__mi_ft_parse(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4738 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4738
-func Fn4738(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_my_qsort2 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_my_qsort2
+func F_my_qsort2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4739 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4739
-func Fn4739(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_is_stopword github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_is_stopword
+func F_is_stopword(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4774 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4774
-func Fn4774(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_ft_parse_init github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_ft_parse_init
+func F_ft_parse_init(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4776 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4776
-func Fn4776(m *base.Module, l0 int32)
+//go:linkname F_ftparser_call_initializer github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_ftparser_call_initializer
+func F_ftparser_call_initializer(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4788 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4788
-func Fn4788(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F__mi_readinfo github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__mi_readinfo
+func F__mi_readinfo(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4795 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn4795
-func Fn4795(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__mi_writeinfo github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__mi_writeinfo
+func F__mi_writeinfo(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4812 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4812
-func Fn4812(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__mi_mark_file_changed github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__mi_mark_file_changed
+func F__mi_mark_file_changed(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4813 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4813
-func Fn4813(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_mi_report_error github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_mi_report_error
+func F_mi_report_error(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4817 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4817
-func Fn4817(m *base.Module, l0 int32) int32
+//go:linkname F_mi_extra github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_mi_extra
+func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4821 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4821
-func Fn4821(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_find_longest_bitstream_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_find_longest_bitstream_1
+func F_find_longest_bitstream_1(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4828 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4828
-func Fn4828(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F_make_quick_table_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_make_quick_table_1
+func F_make_quick_table_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn4829 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4829
-func Fn4829(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname F_thr_lock_info_init github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_thr_lock_info_init
+func F_thr_lock_info_init(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4833 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4833
-func Fn4833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+//go:linkname F_rtree_set_key_mbr github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_rtree_set_key_mbr
+func F_rtree_set_key_mbr(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
 
-//go:linkname Fn4852 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4852
-func Fn4852(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_rtree_find_first github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_rtree_find_first
+func F_rtree_find_first(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4853 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4853
-func Fn4853(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_crc32_z github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_crc32_z
+func F_crc32_z(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4854 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4854
-func Fn4854(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_mi_state_info_read github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_mi_state_info_read
+func F_mi_state_info_read(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4855 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4855
-func Fn4855(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_mi_alloc_rec_buff github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_mi_alloc_rec_buff
+func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4862 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn4862
-func Fn4862(m *base.Module, l0 int32) int32
+//go:linkname F__mi_print_key github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__mi_print_key
+func F__mi_print_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn4863 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4863
-func Fn4863(m *base.Module, l0 int32) int32
+//go:linkname F_my_rename github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_my_rename
+func F_my_rename(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4879 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn4879
-func Fn4879(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_b_gets github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_my_b_gets
+func F_my_b_gets(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4882 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4882
-func Fn4882(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_mi_rprev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_mi_rprev
+func F_mi_rprev(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4883 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4883
-func Fn4883(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_sort_key_write_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_sort_key_write_1
+func F_sort_key_write_1(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4884 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4884
-func Fn4884(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_sort_insert_key_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_sort_insert_key_1
+func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn4885 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn4885
-func Fn4885(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int64
+//go:linkname F_sort_ft_buf_flush github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_sort_ft_buf_flush
+func F_sort_ft_buf_flush(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4887 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4887
-func Fn4887(m *base.Module, l0 int32) int32
+//go:linkname F__mi_search_pos github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__mi_search_pos
+func F__mi_search_pos(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int64, l6 int32, l7 int32) float64
 
-//go:linkname Fn4894 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn4894
-func Fn4894(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZNSt3__212__next_primeEm github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__212__next_primeEm
+func F__ZNSt3__212__next_primeEm(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4907 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn4907
-func Fn4907(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z12table2myisamP5TABLEPP12st_mi_keydefPP12st_columndefPj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z12table2myisamP5TABLEPP12st_mi_keydefPP12st_columndefPj
+func F__Z12table2myisamP5TABLEPP12st_mi_keydefPP12st_columndefPj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4912 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn4912
-func Fn4912(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_lf_dynarray_lvalue github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_lf_dynarray_lvalue
+func F_lf_dynarray_lvalue(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5035 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5035
-func Fn5035(m *base.Module, l0 int32)
+//go:linkname F_lf_pinbox_get_pins github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_lf_pinbox_get_pins
+func F_lf_pinbox_get_pins(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5037 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5037
-func Fn5037(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_lf_pinbox_put_pins github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_lf_pinbox_put_pins
+func F_lf_pinbox_put_pins(m *base.Module, l0 int32)
 
-//go:linkname Fn5039 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5039
-func Fn5039(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_lf_pinbox_free github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_lf_pinbox_free
+func F_lf_pinbox_free(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5049 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5049
-func Fn5049(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_lf_hash_insert github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_lf_hash_insert
+func F_lf_hash_insert(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5050 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5050
-func Fn5050(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_lf_hash_delete github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_lf_hash_delete
+func F_lf_hash_delete(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5051 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5051
-func Fn5051(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_lf_hash_search_using_hash_value github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_lf_hash_search_using_hash_value
+func F_lf_hash_search_using_hash_value(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5052 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5052
-func Fn5052(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_lf_hash_search github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_lf_hash_search
+func F_lf_hash_search(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5054 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5054
-func Fn5054(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_maria_ft_linearize github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_maria_ft_linearize
+func F_maria_ft_linearize(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5055 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5055
-func Fn5055(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_maria_ftparser_call_initializer github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_maria_ftparser_call_initializer
+func F_maria_ftparser_call_initializer(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5065 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5065
-func Fn5065(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_maria_ftparser_call_deinitializer github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_maria_ftparser_call_deinitializer
+func F_maria_ftparser_call_deinitializer(m *base.Module, l0 int32)
 
-//go:linkname Fn5066 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5066
-func Fn5066(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_trnman_end_trn github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_trnman_end_trn
+func F_trnman_end_trn(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5079 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5079
-func Fn5079(m *base.Module, l0 int32) int32
+//go:linkname F_find_block github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_find_block
+func F_find_block(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn5098 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5098
-func Fn5098(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int64, l6 int32)
+//go:linkname F_make_lock_and_pin github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_make_lock_and_pin
+func F_make_lock_and_pin(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5099 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5099
-func Fn5099(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_unreg_request_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_unreg_request_2
+func F_unreg_request_2(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5104 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5104
-func Fn5104(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int64, l11 int32, l12 int32) int32
+//go:linkname F_pagecache_unlock_by_link github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_pagecache_unlock_by_link
+func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int64, l6 int32)
 
-//go:linkname Fn5105 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5105
-func Fn5105(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_read_block github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_read_block
+func F_read_block(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5107 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5107
-func Fn5107(m *base.Module, l0 int32)
+//go:linkname F_pagecache_write_part github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_pagecache_write_part
+func F_pagecache_write_part(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int64, l11 int32, l12 int32) int32
 
-//go:linkname Fn5139 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5139
-func Fn5139(m *base.Module, l0 int32) int32
+//go:linkname F_flush_pagecache_blocks_with_filter github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_flush_pagecache_blocks_with_filter
+func F_flush_pagecache_blocks_with_filter(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5141 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5141
-func Fn5141(m *base.Module, l0 int32) int32
+//go:linkname F_pagecache_file_set_null_hooks github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_pagecache_file_set_null_hooks
+func F_pagecache_file_set_null_hooks(m *base.Module, l0 int32)
 
-//go:linkname Fn5164 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5164
-func Fn5164(m *base.Module, l0 int32) float64
+//go:linkname F__ma_read_cache github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_read_cache
+func F__ma_read_cache(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
 
-//go:linkname Fn5170 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5170
-func Fn5170(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ma_pack_get_block_info github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_pack_get_block_info
+func F__ma_pack_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64) int32
 
-//go:linkname Fn5180 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5180
-func Fn5180(m *base.Module, l0 int32) int32
+//go:linkname F__ma_pack_rec_unpack github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_pack_rec_unpack
+func F__ma_pack_rec_unpack(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5186 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5186
-func Fn5186(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname F__ma_unmap_file github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_unmap_file
+func F__ma_unmap_file(m *base.Module, l0 int32)
 
-//go:linkname Fn5188 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5188
-func Fn5188(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_maria_close github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_maria_close
+func F_maria_close(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5193 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5193
-func Fn5193(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F_free_maria_share github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_free_maria_share
+func F_free_maria_share(m *base.Module, l0 int32)
 
-//go:linkname Fn5205 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5205
-func Fn5205(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
+//go:linkname F__ma_remove_not_visible_states_with_lock github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_remove_not_visible_states_with_lock
+func F__ma_remove_not_visible_states_with_lock(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5214 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5214
-func Fn5214(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname F__ma_reset_state github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ma_reset_state
+func F__ma_reset_state(m *base.Module, l0 int32)
 
-//go:linkname Fn5236 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5236
-func Fn5236(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
+//go:linkname F__ma_set_share_data_file_length github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_set_share_data_file_length
+func F__ma_set_share_data_file_length(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn5237 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5237
-func Fn5237(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_ma_control_file_write_and_force github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_ma_control_file_write_and_force
+func F_ma_control_file_write_and_force(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) int32
 
-//go:linkname Fn5242 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5242
-func Fn5242(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_tprint github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_tprint
+func F_tprint(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5245 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5245
-func Fn5245(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_eprint github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_eprint
+func F_eprint(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5246 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5246
-func Fn5246(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
+//go:linkname F__ma_bitmap_flush github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_bitmap_flush
+func F__ma_bitmap_flush(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5247 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5247
-func Fn5247(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
+//go:linkname F__ma_bitmap_flush_all github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_bitmap_flush_all
+func F__ma_bitmap_flush_all(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5253 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5253
-func Fn5253(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ma_change_bitmap_page github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_change_bitmap_page
+func F__ma_change_bitmap_page(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn5256 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5256
-func Fn5256(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname F__ma_bitmap_get_page_bits github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ma_bitmap_get_page_bits
+func F__ma_bitmap_get_page_bits(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn5270 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5270
-func Fn5270(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F__ma_bitmap_set github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_bitmap_set
+func F__ma_bitmap_set(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 
-//go:linkname Fn5272 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5272
-func Fn5272(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ma_check_index github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_check_index
+func F__ma_check_index(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5279 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5279
-func Fn5279(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ma_search github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ma_search
+func F__ma_search(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn5290 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5290
-func Fn5290(m *base.Module, l0 int32) int32
+//go:linkname F__ma_row_pos_from_key github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_row_pos_from_key
+func F__ma_row_pos_from_key(m *base.Module, l0 int32) int64
 
-//go:linkname Fn5309 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5309
-func Fn5309(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ma_dpointer github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_dpointer
+func F__ma_dpointer(m *base.Module, l0 int32, l1 int32, l2 int64)
 
-//go:linkname Fn5311 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5311
-func Fn5311(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ma_search_next github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_search_next
+func F__ma_search_next(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn5329 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5329
-func Fn5329(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ma_search_first github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ma_search_first
+func F__ma_search_first(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn5347 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5347
-func Fn5347(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ma_ck_delete github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_ck_delete
+func F__ma_ck_delete(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5352 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5352
-func Fn5352(m *base.Module, l0 int32) int32
+//go:linkname F__ma_ft_parse github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_ft_parse
+func F__ma_ft_parse(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn5356 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5356
-func Fn5356(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ma_ck_write_btree github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ma_ck_write_btree
+func F__ma_ck_write_btree(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5357 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5357
-func Fn5357(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_w_search_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_w_search_2
+func F_w_search_2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5358 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5358
-func Fn5358(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ma_enlarge_root github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_enlarge_root
+func F__ma_enlarge_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5361 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5361
-func Fn5361(m *base.Module, l0 int32) int32
+//go:linkname F__ma_write_undo_key_insert github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_write_undo_key_insert
+func F__ma_write_undo_key_insert(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn5362 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn5362
-func Fn5362(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_maria_rtree_insert_level github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_maria_rtree_insert_level
+func F_maria_rtree_insert_level(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5375 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5375
-func Fn5375(m *base.Module, l0 int64) int32
+//go:linkname F__ma_write_clr github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_write_clr
+func F__ma_write_clr(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5379 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5379
-func Fn5379(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_calc_record_size github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_calc_record_size
+func F_calc_record_size(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5391 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5391
-func Fn5391(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32, l4 int32) int32
+//go:linkname F_write_block_record github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_write_block_record
+func F_write_block_record(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int64, l8 int32) int32
 
-//go:linkname Fn5394 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5394
-func Fn5394(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_extend_area_on_page github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_extend_area_on_page
+func F_extend_area_on_page(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn5396 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5396
-func Fn5396(m *base.Module, l0 int32) int32
+//go:linkname F_free_full_pages github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_free_full_pages
+func F_free_full_pages(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5400 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5400
-func Fn5400(m *base.Module, l0 int32)
+//go:linkname F__ma_read_block_record2 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_read_block_record2
+func F__ma_read_block_record2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5412 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5412
-func Fn5412(m *base.Module, l0 int32)
+//go:linkname F__ma_read_block_record github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_read_block_record
+func F__ma_read_block_record(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn5415 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5415
-func Fn5415(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ma_scan_block_record github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ma_scan_block_record
+func F__ma_scan_block_record(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
 
-//go:linkname Fn5422 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5422
-func Fn5422(m *base.Module, l0 int32) int32
+//go:linkname F_extent_to_bitmap_blocks github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_extent_to_bitmap_blocks
+func F_extent_to_bitmap_blocks(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32) int32
 
-//go:linkname Fn5446 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn5446
-func Fn5446(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_translog_first_file github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_translog_first_file
+func F_translog_first_file(m *base.Module, l0 int64, l1 int32) int32
 
-//go:linkname Fn5453 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5453
-func Fn5453(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_translog_read_record github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_translog_read_record
+func F_translog_read_record(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5455 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn5455
-func Fn5455(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_translog_check_sector_protection github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_translog_check_sector_protection
+func F_translog_check_sector_protection(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5459 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5459
-func Fn5459(m *base.Module, l0 int32) int32
+//go:linkname F_translog_write_record github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_translog_write_record
+func F_translog_write_record(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn5468 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5468
-func Fn5468(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_check_skipped_lsn github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_check_skipped_lsn
+func F_check_skipped_lsn(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64)
 
-//go:linkname Fn5469 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5469
-func Fn5469(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_translog_flush github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_translog_flush
+func F_translog_flush(m *base.Module, l0 int64) int32
 
-//go:linkname Fn5472 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5472
-func Fn5472(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+//go:linkname F__ma_initialize_data_file github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_initialize_data_file
+func F__ma_initialize_data_file(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5481 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5481
-func Fn5481(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname F__ma_update_state_lsns github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ma_update_state_lsns
+func F__ma_update_state_lsns(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32, l4 int32) int32
 
-//go:linkname Fn5486 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5486
-func Fn5486(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int64, l6 int64) int32
+//go:linkname F__ma_writeinfo github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_writeinfo
+func F__ma_writeinfo(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5490 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5490
-func Fn5490(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ma_mark_file_changed github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_mark_file_changed
+func F__ma_mark_file_changed(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5493 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn5493
-func Fn5493(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_ma_crypt_free github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_ma_crypt_free
+func F_ma_crypt_free(m *base.Module, l0 int32)
 
-//go:linkname Fn5495 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5495
-func Fn5495(m *base.Module, l0 int32) int32
+//go:linkname F_ma_crypt_read github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_ma_crypt_read
+func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5506 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5506
-func Fn5506(m *base.Module, l0 int32, l1 int64) int32
+//go:linkname F_maria_scan github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_maria_scan
+func F_maria_scan(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5507 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5507
-func Fn5507(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_maria_open github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_maria_open
+func F_maria_open(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5521 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5521
-func Fn5521(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ma_alloc_buffer github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_alloc_buffer
+func F__ma_alloc_buffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5566 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5566
-func Fn5566(m *base.Module, l0 int32) int32
+//go:linkname F__ma_state_info_write github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_state_info_write
+func F__ma_state_info_write(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5567 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5567
-func Fn5567(m *base.Module, l0 int32) int32
+//go:linkname F__ma_set_data_pagecache_callbacks github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_set_data_pagecache_callbacks
+func F__ma_set_data_pagecache_callbacks(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5590 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn5590
-func Fn5590(m *base.Module, l0 int32) int32
+//go:linkname F_maria_enable_indexes github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_maria_enable_indexes
+func F_maria_enable_indexes(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5591 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5591
-func Fn5591(m *base.Module, l0 int32) int32
+//go:linkname F__ma_dynmap_file github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_dynmap_file
+func F__ma_dynmap_file(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn5609 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5609
-func Fn5609(m *base.Module, l0 int32) int32
+//go:linkname F__ma_rec_check github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_rec_check
+func F__ma_rec_check(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn5630 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5630
-func Fn5630(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ma_read_key_record github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ma_read_key_record
+func F__ma_read_key_record(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn5642 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn5642
-func Fn5642(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ma_put_key_in_record github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_put_key_in_record
+func F__ma_put_key_in_record(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5649 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn5649
-func Fn5649(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_maria_extra github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_maria_extra
+func F_maria_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5650 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5650
-func Fn5650(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ma_sync_table_files github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_sync_table_files
+func F__ma_sync_table_files(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5763 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5763
-func Fn5763(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ma_print_error github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ma_print_error
+func F__ma_print_error(m *base.Module, l0 int32)
 
-//go:linkname Fn5778 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5778
-func Fn5778(m *base.Module, l0 int32, l1 int64)
+//go:linkname F__ma_set_fatal_error github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_set_fatal_error
+func F__ma_set_fatal_error(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5779 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5779
-func Fn5779(m *base.Module, l0 int32)
+//go:linkname F__ma_set_fatal_error_with_share github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_set_fatal_error_with_share
+func F__ma_set_fatal_error_with_share(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5782 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5782
-func Fn5782(m *base.Module, l0 int32)
+//go:linkname F__ma_update_tmp_file_size github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_update_tmp_file_size
+func F__ma_update_tmp_file_size(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn5786 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5786
-func Fn5786(m *base.Module, l0 int32) int32
+//go:linkname F_maria_rkey github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_maria_rkey
+func F_maria_rkey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn5789 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5789
-func Fn5789(m *base.Module) int64
+//go:linkname F_ma_yield_and_check_if_killed github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_ma_yield_and_check_if_killed
+func F_ma_yield_and_check_if_killed(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5816 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5816
-func Fn5816(m *base.Module) int32
+//go:linkname F_maria_delete_table github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_maria_delete_table
+func F_maria_delete_table(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5817 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5817
-func Fn5817(m *base.Module, l0 int32)
+//go:linkname F_maria_rename github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_maria_rename
+func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5818 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5818
-func Fn5818(m *base.Module, l0 int32)
+//go:linkname F_my_mkdir github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_mkdir
+func F_my_mkdir(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5820 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5820
-func Fn5820(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_prepare_table_for_close github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_prepare_table_for_close
+func F_prepare_table_for_close(m *base.Module, l0 int32, l1 int64)
 
-//go:linkname Fn5841 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5841
-func Fn5841(m *base.Module) int64
+//go:linkname F__ma_tmp_disable_logging_for_table github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ma_tmp_disable_logging_for_table
+func F__ma_tmp_disable_logging_for_table(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5844 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn5844
-func Fn5844(m *base.Module, l0 int32)
+//go:linkname F__ma_reenable_logging_for_table github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_reenable_logging_for_table
+func F__ma_reenable_logging_for_table(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5850 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5850
-func Fn5850(m *base.Module, l0 int32) int32
+//go:linkname F_get_MARIA_HA_from_UNDO_record github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_get_MARIA_HA_from_UNDO_record
+func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5851 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5851
-func Fn5851(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F_chk_index_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_chk_index_2
+func F_chk_index_2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5875 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn5875
-func Fn5875(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ma_sort_write_record github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ma_sort_write_record
+func F__ma_sort_write_record(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5904 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn5904
-func Fn5904(m *base.Module, l0 int32) int32
+//go:linkname F_sort_insert_key_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_sort_insert_key_2
+func F_sort_insert_key_2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn5972 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn5972
-func Fn5972(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ma_flush_pending_blocks github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ma_flush_pending_blocks
+func F__ma_flush_pending_blocks(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5973 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5973
-func Fn5973(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_maria_update_state_info github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_maria_update_state_info
+func F_maria_update_state_info(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5983 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn5983
-func Fn5983(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_ma_commit github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_ma_commit
+func F_ma_commit(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6011 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6011
-func Fn6011(m *base.Module, l0 int32) int32
+//go:linkname F__ft2_search_no_lock_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ft2_search_no_lock_2
+func F__ft2_search_no_lock_2(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6016 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6016
-func Fn6016(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ma_killed_ptr github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ma_killed_ptr
+func F__ma_killed_ptr(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6017 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6017
-func Fn6017(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ma_report_progress github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_report_progress
+func F__ma_report_progress(m *base.Module, l0 int32, l1 int64, l2 int64)
 
-//go:linkname Fn6023 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6023
-func Fn6023(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__ma_check_print_error github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ma_check_print_error
+func F__ma_check_print_error(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6027 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6027
-func Fn6027(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ma_check_print_info github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ma_check_print_info
+func F__ma_check_print_info(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6029 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6029
-func Fn6029(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ma_check_print_warning github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ma_check_print_warning
+func F__ma_check_print_warning(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6034 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6034
-func Fn6034(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64, l4 int32) int64
+//go:linkname F__ZN8ha_maria4infoEj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8ha_maria4infoEj
+func F__ZN8ha_maria4infoEj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6049 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6049
-func Fn6049(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN8ha_maria6repairEP3THDP22st_handler_check_paramb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN8ha_maria6repairEP3THDP22st_handler_check_paramb
+func F__ZN8ha_maria6repairEP3THDP22st_handler_check_paramb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6062 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6062
-func Fn6062(m *base.Module)
+//go:linkname F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPwLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPwLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb
+func F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPwLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6063 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6063
-func Fn6063(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPlLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPlLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb
+func F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPlLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6064 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn6064
-func Fn6064(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPyLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPyLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb
+func F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyENS_6ranges4lessEPyLb1EEEvT1_S5_T0_NS_15iterator_traitsIS5_E15difference_typeEb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6078 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6078
-func Fn6078(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_gettimeofday github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_gettimeofday
+func F_gettimeofday(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6079 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6079
-func Fn6079(m *base.Module, l0 int32) int32
+//go:linkname F_my_timer_microseconds github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_timer_microseconds
+func F_my_timer_microseconds(m *base.Module) int64
 
-//go:linkname Fn6082 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6082
-func Fn6082(m *base.Module, l0 int32)
+//go:linkname F__current_thd github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__current_thd
+func F__current_thd(m *base.Module) int32
 
-//go:linkname Fn6086 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6086
-func Fn6086(m *base.Module, l0 int32)
+//go:linkname F__ZN6StringD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN6StringD2Ev
+func F__ZN6StringD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn6091 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6091
-func Fn6091(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_json_unescape_json github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_json_unescape_json
+func F_json_unescape_json(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6094 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn6094
-func Fn6094(m *base.Module, l0 int32) int32
+//go:linkname F__ZL17free_embedded_thdP8st_mysql github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL17free_embedded_thdP8st_mysql
+func F__ZL17free_embedded_thdP8st_mysql(m *base.Module, l0 int32)
 
-//go:linkname Fn6100 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6100
-func Fn6100(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN13Protocol_textD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN13Protocol_textD2Ev
+func F__ZN13Protocol_textD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6108 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6108
-func Fn6108(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__210unique_ptrINS_11__hash_nodeINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEEPvEENS_22__hash_node_destructorINS_9allocatorISC_EEEEED2B8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__210unique_ptrINS_11__hash_nodeINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEEPvEENS_22__hash_node_destructorINS_9allocatorISC_EEEEED2B8ne200100Ev
+func F__ZNSt3__210unique_ptrINS_11__hash_nodeINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEEPvEENS_22__hash_node_destructorINS_9allocatorISC_EEEEED2B8ne200100Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn6110 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6110
-func Fn6110(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__212__hash_tableINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEENS_22__unordered_map_hasherIS5_S9_NS_4hashIS5_EENS_8equal_toIS5_EELb1EEENS_21__unordered_map_equalIS5_S9_SE_SC_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__212__hash_tableINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEENS_22__unordered_map_hasherIS5_S9_NS_4hashIS5_EENS_8equal_toIS5_EELb1EEENS_21__unordered_map_equalIS5_S9_SE_SC_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm
+func F__ZNSt3__212__hash_tableINS_17__hash_value_typeINS_17basic_string_viewIcNS_11char_traitsIcEEEEKN9Info_file6Mem_fnEEENS_22__unordered_map_hasherIS5_S9_NS_4hashIS5_EENS_8equal_toIS5_EELb1EEENS_21__unordered_map_equalIS5_S9_SE_SC_Lb1EEENS_9allocatorIS9_EEE11__do_rehashILb1EEEvm(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6130 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6130
-func Fn6130(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F_sprintf github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_sprintf
+func F_sprintf(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6135 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6135
-func Fn6135(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F___fopen_rb_ca github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F___fopen_rb_ca
+func F___fopen_rb_ca(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6141 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn6141
-func Fn6141(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F___lookup_ipliteral github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F___lookup_ipliteral
+func F___lookup_ipliteral(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6143 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6143
-func Fn6143(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F___fclose_ca github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___fclose_ca
+func F___fclose_ca(m *base.Module, l0 int32)
 
-//go:linkname Fn6144 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6144
-func Fn6144(m *base.Module, l0 float64, l1 int32) int32
+//go:linkname F_vio_read github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_vio_read
+func F_vio_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6146 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn6146
-func Fn6146(m *base.Module, l0 int64, l1 int32) int32
+//go:linkname F_find_body github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_find_body
+func F_find_body(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn6150 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn6150
-func Fn6150(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_str_to_datetime_or_date_or_time_body github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_str_to_datetime_or_date_or_time_body
+func F_str_to_datetime_or_date_or_time_body(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn6151 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6151
-func Fn6151(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_datetime_to_str github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_my_datetime_to_str
+func F_my_datetime_to_str(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6154 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6154
-func Fn6154(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_number_to_datetime_or_date github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_number_to_datetime_or_date
+func F_number_to_datetime_or_date(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int64, l4 int32) int64
 
-//go:linkname Fn6159 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn6159
-func Fn6159(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_mysql_query github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_mysql_query
+func F_mysql_query(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6169 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6169
-func Fn6169(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname F_mbsrtowcs github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_mbsrtowcs
+func F_mbsrtowcs(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6186 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6186
-func Fn6186(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_set_mysql_extended_error github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_set_mysql_extended_error
+func F_set_mysql_extended_error(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6220 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6220
-func Fn6220(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_cli_safe_read_reallen github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_cli_safe_read_reallen
+func F_cli_safe_read_reallen(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6225 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6225
-func Fn6225(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_end_server github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_end_server
+func F_end_server(m *base.Module, l0 int32)
 
-//go:linkname Fn6234 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6234
-func Fn6234(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_free_rows github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_free_rows
+func F_free_rows(m *base.Module, l0 int32)
 
-//go:linkname Fn6242 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6242
-func Fn6242(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_mysql_reconnect github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_mysql_reconnect
+func F_mysql_reconnect(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6286 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6286
-func Fn6286(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F_free_old_query github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_free_old_query
+func F_free_old_query(m *base.Module, l0 int32)
 
-//go:linkname Fn6354 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6354
-func Fn6354(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_unpack_fields github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_unpack_fields
+func F_unpack_fields(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn6355 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6355
-func Fn6355(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_cli_read_rows github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_cli_read_rows
+func F_cli_read_rows(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6360 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6360
-func Fn6360(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64, l4 int32, l5 int32) int32
+//go:linkname F_mysql_close_free_options github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_mysql_close_free_options
+func F_mysql_close_free_options(m *base.Module, l0 int32)
 
-//go:linkname Fn6497 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6497
-func Fn6497(m *base.Module, l0 int32) int32
+//go:linkname F_decimal_is_zero github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_decimal_is_zero
+func F_decimal_is_zero(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6499 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn6499
-func Fn6499(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_decimal2double github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_decimal2double
+func F_decimal2double(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6521 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6521
-func Fn6521(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_longlong2decimal github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_longlong2decimal
+func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32
 
-//go:linkname Fn6566 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6566
-func Fn6566(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F_bin2decimal github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_bin2decimal
+func F_bin2decimal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6582 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn6582
-func Fn6582(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_decimal_bin_size github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_decimal_bin_size
+func F_decimal_bin_size(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6666 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6666
-func Fn6666(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_do_add github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_do_add
+func F_do_add(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6667 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6667
-func Fn6667(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_do_sub github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_do_sub
+func F_do_sub(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6673 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn6673
-func Fn6673(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_do_div_mod github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_do_div_mod
+func F_do_div_mod(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6689 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn6689
-func Fn6689(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+//go:linkname F__ZNK5Field11set_warningEN21Sql_state_errno_level18enum_warning_levelEjim github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNK5Field11set_warningEN21Sql_state_errno_level18enum_warning_levelEjim
+func F__ZNK5Field11set_warningEN21Sql_state_errno_level18enum_warning_levelEjim(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6691 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6691
-func Fn6691(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN5Field19load_data_set_valueEPKcjPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN5Field19load_data_set_valueEPKcjPK15charset_info_st
+func F__ZN5Field19load_data_set_valueEPKcjPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6701 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn6701
-func Fn6701(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZNK5Field11set_warningEji github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK5Field11set_warningEji
+func F__ZNK5Field11set_warningEji(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7010 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7010
-func Fn7010(m *base.Module, l0 int32) int32
+//go:linkname F__ZNK5Field8set_noteEji github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK5Field8set_noteEji
+func F__ZNK5Field8set_noteEji(m *base.Module, l0 int32)
 
-//go:linkname Fn7025 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7025
-func Fn7025(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN5Field15make_send_fieldEP10Send_field github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5Field15make_send_fieldEP10Send_field
+func F__ZN5Field15make_send_fieldEP10Send_field(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7030 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7030
-func Fn7030(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN8Temporal9Warn_pushD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Temporal9Warn_pushD2Ev
+func F__ZN8Temporal9Warn_pushD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn7038 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7038
-func Fn7038(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN4Time31valid_MYSQL_TIME_to_valid_valueEP3THDPiNS_7OptionsE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN4Time31valid_MYSQL_TIME_to_valid_valueEP3THDPiNS_7OptionsE
+func F__ZN4Time31valid_MYSQL_TIME_to_valid_valueEP3THDPiNS_7OptionsE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7040 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7040
-func Fn7040(m *base.Module, l0 int32) int32
+//go:linkname F__ZN5Field16create_tmp_fieldEP11st_mem_rootP5TABLEb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN5Field16create_tmp_fieldEP11st_mem_rootP5TABLEb
+func F__ZN5Field16create_tmp_fieldEP11st_mem_rootP5TABLEb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7043 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn7043
-func Fn7043(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13Field_decimal8overflowEb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN13Field_decimal8overflowEb
+func F__ZN13Field_decimal8overflowEb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7056 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7056
-func Fn7056(m *base.Module, l0 float64) float64
+//go:linkname F__ZN17Field_new_decimal11store_valueEPK10my_decimalPi github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN17Field_new_decimal11store_valueEPK10my_decimalPi
+func F__ZN17Field_new_decimal11store_valueEPK10my_decimalPi(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7062 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7062
-func Fn7062(m *base.Module, l0 int32)
+//go:linkname F__ZN9Field_int17val_str_from_longEP6Stringjil github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN9Field_int17val_str_from_longEP6Stringjil
+func F__ZN9Field_int17val_str_from_longEP6Stringjil(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7070 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7070
-func Fn7070(m *base.Module, l0 int32) int32
+//go:linkname F__ZN11Field_short5storeExb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11Field_short5storeExb
+func F__ZN11Field_short5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn7072 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7072
-func Fn7072(m *base.Module, l0 int32)
+//go:linkname F__ZN11Field_float5storeEd github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11Field_float5storeEd
+func F__ZN11Field_float5storeEd(m *base.Module, l0 int32, l1 float64) int32
 
-//go:linkname Fn7088 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7088
-func Fn7088(m *base.Module, l0 int32)
+//go:linkname F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci
+func F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7090 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7090
-func Fn7090(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc
+func F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7096 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7096
-func Fn7096(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN4TimeC2EP3THDPiRK4Sec9RKNS_7OptionsE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN4TimeC2EP3THDPiRK4Sec9RKNS_7OptionsE
+func F__ZN4TimeC2EP3THDPiRK4Sec9RKNS_7OptionsE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7109 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7109
-func Fn7109(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj
+func F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7119 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn7119
-func Fn7119(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK10Field_blob10get_lengthEPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK10Field_blob10get_lengthEPKhj
+func F__ZNK10Field_blob10get_lengthEPKhj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7142 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7142
-func Fn7142(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN10Field_blob5storeEPKcmPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10Field_blob5storeEPKcmPK15charset_info_st
+func F__ZN10Field_blob5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7158 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7158
-func Fn7158(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZNK9Field_num6eq_defEPK5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNK9Field_num6eq_defEPK5Field
+func F__ZNK9Field_num6eq_defEPK5Field(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7171 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7171
-func Fn7171(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN17Column_definition19fix_attributes_realEj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN17Column_definition19fix_attributes_realEj
+func F__ZN17Column_definition19fix_attributes_realEj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7181 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7181
-func Fn7181(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN17Column_definition5checkEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN17Column_definition5checkEP3THD
+func F__ZN17Column_definition5checkEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7182 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7182
-func Fn7182(m *base.Module, l0 int32) int32
+//go:linkname F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation
+func F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7183 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7183
-func Fn7183(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN5Field26register_field_in_read_mapEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5Field26register_field_in_read_mapEv
+func F__ZN5Field26register_field_in_read_mapEv(m *base.Module, l0 int32)
 
-//go:linkname Fn7184 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn7184
-func Fn7184(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN5Field20print_key_part_valueEP6StringPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN5Field20print_key_part_valueEP6StringPKhj
+func F__ZN5Field20print_key_part_valueEP6StringPKhj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7185 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7185
-func Fn7185(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z17set_field_to_nullP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z17set_field_to_nullP5Field
+func F__Z17set_field_to_nullP5Field(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7191 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7191
-func Fn7191(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK5Field23get_identical_copy_funcEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK5Field23get_identical_copy_funcEv
+func F__ZNK5Field23get_identical_copy_funcEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7192 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn7192
-func Fn7192(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_adler32 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_adler32
+func F_adler32(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7311 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7311
-func Fn7311(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__tr_flush_bits github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__tr_flush_bits
+func F__tr_flush_bits(m *base.Module, l0 int32)
 
-//go:linkname Fn7351 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7351
-func Fn7351(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__tr_flush_block github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__tr_flush_block
+func F__tr_flush_block(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7353 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7353
-func Fn7353(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_deflateInit2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_deflateInit2_
+func F_deflateInit2_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7356 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7356
-func Fn7356(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_deflateEnd github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_deflateEnd
+func F_deflateEnd(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7359 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7359
-func Fn7359(m *base.Module, l0 int32) int32
+//go:linkname F_deflateReset github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_deflateReset
+func F_deflateReset(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7365 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7365
-func Fn7365(m *base.Module, l0 int32)
+//go:linkname F_fill_window github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_fill_window
+func F_fill_window(m *base.Module, l0 int32)
 
-//go:linkname Fn7374 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7374
-func Fn7374(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_deflate_stored github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_deflate_stored
+func F_deflate_stored(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7376 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn7376
-func Fn7376(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_inflateInit_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_inflateInit_
+func F_inflateInit_(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7385 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7385
-func Fn7385(m *base.Module, l0 int32)
+//go:linkname F_inflate github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_inflate
+func F_inflate(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7388 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7388
-func Fn7388(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F_inflateEnd github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_inflateEnd
+func F_inflateEnd(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7389 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7389
-func Fn7389(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_log2 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_log2
+func F_log2(m *base.Module, l0 float64) float64
 
-//go:linkname Fn7393 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7393
-func Fn7393(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__Z19filesort_use_addonsP5TABLEjPjS1_S1_S1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z19filesort_use_addonsP5TABLEjPjS1_S1_S1_
+func F__Z19filesort_use_addonsP5TABLEjPjS1_S1_S1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn7394 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7394
-func Fn7394(m *base.Module, l0 int32) int32
+//go:linkname F__Z13merge_buffersP10Sort_paramP11st_io_cacheS2_20Bounds_checked_arrayIhEP11Merge_chunkS6_S6_i github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z13merge_buffersP10Sort_paramP11st_io_cacheS2_20Bounds_checked_arrayIhEP11Merge_chunkS6_S6_i
+func F__Z13merge_buffersP10Sort_paramP11st_io_cacheS2_20Bounds_checked_arrayIhEP11Merge_chunkS6_S6_i(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn7403 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7403
-func Fn7403(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition13read_par_fileEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12ha_partition13read_par_fileEPKc
+func F__ZN12ha_partition13read_par_fileEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7405 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7405
-func Fn7405(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partitionD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN12ha_partitionD2Ev
+func F__ZN12ha_partitionD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7408 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7408
-func Fn7408(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN12ha_partition20initialize_partitionEP11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN12ha_partition20initialize_partitionEP11st_mem_root
+func F__ZN12ha_partition20initialize_partitionEP11st_mem_root(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7409 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7409
-func Fn7409(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN12ha_partition18re_create_par_fileEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN12ha_partition18re_create_par_fileEPKc
+func F__ZN12ha_partition18re_create_par_fileEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7410 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7410
-func Fn7410(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN12ha_partition19get_def_part_engineEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12ha_partition19get_def_part_engineEPKc
+func F__ZN12ha_partition19get_def_part_engineEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7411 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7411
-func Fn7411(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partition18setup_engine_arrayEP11st_mem_rootP10handlerton github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12ha_partition18setup_engine_arrayEP11st_mem_rootP10handlerton
+func F__ZN12ha_partition18setup_engine_arrayEP11st_mem_rootP10handlerton(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7413 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7413
-func Fn7413(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partition26set_up_table_before_createEP5TABLEPKcP14HA_CREATE_INFOP17partition_element github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12ha_partition26set_up_table_before_createEP5TABLEPKcP14HA_CREATE_INFOP17partition_element
+func F__ZN12ha_partition26set_up_table_before_createEP5TABLEPKcP14HA_CREATE_INFOP17partition_element(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7414 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7414
-func Fn7414(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partition21handle_opt_partitionsEP3THDP15st_ha_check_optj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN12ha_partition21handle_opt_partitionsEP3THDP15st_ha_check_optj
+func F__ZN12ha_partition21handle_opt_partitionsEP3THDP15st_ha_check_optj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7415 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7415
-func Fn7415(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN12ha_partition4infoEj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12ha_partition4infoEj
+func F__ZN12ha_partition4infoEj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7416 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7416
-func Fn7416(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition22start_part_bulk_insertEP3THDj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN12ha_partition22start_part_bulk_insertEP3THDj
+func F__ZN12ha_partition22start_part_bulk_insertEP3THDj(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn7417 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7417
-func Fn7417(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partition28set_auto_increment_if_higherEP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12ha_partition28set_auto_increment_if_higherEP5Field
+func F__ZN12ha_partition28set_auto_increment_if_higherEP5Field(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7419 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7419
-func Fn7419(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition21check_parallel_searchEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12ha_partition21check_parallel_searchEv
+func F__ZN12ha_partition21check_parallel_searchEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7423 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7423
-func Fn7423(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition15handle_pre_scanEbb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN12ha_partition15handle_pre_scanEbb
+func F__ZN12ha_partition15handle_pre_scanEbb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7429 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn7429
-func Fn7429(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN12ha_partition22can_skip_merging_scansEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12ha_partition22can_skip_merging_scansEv
+func F__ZN12ha_partition22can_skip_merging_scansEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7436 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7436
-func Fn7436(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition36handle_unordered_scan_next_partitionEPhb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN12ha_partition36handle_unordered_scan_next_partitionEPhb
+func F__ZN12ha_partition36handle_unordered_scan_next_partitionEPhb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7438 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7438
-func Fn7438(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ha_partition10swap_blobsEPhPP20Ordered_blob_storageb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN12ha_partition10swap_blobsEPhPP20Ordered_blob_storageb
+func F__ZN12ha_partition10swap_blobsEPhPP20Ordered_blob_storageb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7443 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7443
-func Fn7443(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F__ZN12ha_partition17common_first_lastEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN12ha_partition17common_first_lastEPh
+func F__ZN12ha_partition17common_first_lastEPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7446 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7446
-func Fn7446(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN12ha_partition21handle_unordered_nextEPhb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN12ha_partition21handle_unordered_nextEPhb
+func F__ZN12ha_partition21handle_unordered_nextEPhb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7447 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7447
-func Fn7447(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN12ha_partition26multi_range_key_create_keyEP15st_range_seq_ifPv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN12ha_partition26multi_range_key_create_keyEP15st_range_seq_ifPv
+func F__ZN12ha_partition26multi_range_key_create_keyEP15st_range_seq_ifPv(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7453 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7453
-func Fn7453(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z21ha_default_handlertonP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z21ha_default_handlertonP3THD
+func F__Z21ha_default_handlertonP3THD(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7454 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7454
-func Fn7454(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z14ha_lock_engineP3THDPK10handlerton github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z14ha_lock_engineP3THDPK10handlerton
+func F__Z14ha_lock_engineP3THDPK10handlerton(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7459 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7459
-func Fn7459(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__Z15get_new_handlerP11TABLE_SHAREP11st_mem_rootP10handlerton github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z15get_new_handlerP11TABLE_SHAREP11st_mem_rootP10handlerton
+func F__Z15get_new_handlerP11TABLE_SHAREP11st_mem_rootP10handlerton(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7465 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7465
-func Fn7465(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z28ha_commit_checkpoint_requestPvPFvS_E github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z28ha_commit_checkpoint_requestPvPFvS_E
+func F__Z28ha_commit_checkpoint_requestPvPFvS_E(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7485 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7485
-func Fn7485(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z17ha_rollback_transP3THDb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z17ha_rollback_transP3THDb
+func F__Z17ha_rollback_transP3THDb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7491 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn7491
-func Fn7491(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL18commit_one_phase_2P3THDbP9THD_TRANSb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL18commit_one_phase_2P3THDbP9THD_TRANSb
+func F__ZL18commit_one_phase_2P3THDbP9THD_TRANSb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7492 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn7492
-func Fn7492(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK7handler22get_canonical_filenameERK11Lex_cstringP17Table_path_buffer github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK7handler22get_canonical_filenameERK11Lex_cstringP17Table_path_buffer
+func F__ZNK7handler22get_canonical_filenameERK11Lex_cstringP17Table_path_buffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn7494 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7494
-func Fn7494(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z31ha_check_if_updates_are_ignoredP3THDP10handlertonPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z31ha_check_if_updates_are_ignoredP3THDP10handlertonPKc
+func F__Z31ha_check_if_updates_are_ignoredP3THDP10handlertonPKc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7506 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7506
-func Fn7506(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler7ha_openEP5TABLEPKcijP11st_mem_rootP4ListI6StringE github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7handler7ha_openEP5TABLEPKcijP11st_mem_rootP4ListI6StringE
+func F__ZN7handler7ha_openEP5TABLEPKcijP11st_mem_rootP4ListI6StringE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn7582 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7582
-func Fn7582(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7handler11ha_rnd_nextEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7handler11ha_rnd_nextEPh
+func F__ZN7handler11ha_rnd_nextEPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7585 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7585
-func Fn7585(m *base.Module, l0 int32)
+//go:linkname F__ZN7handler10ha_rnd_posEPhS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN7handler10ha_rnd_posEPhS0_
+func F__ZN7handler10ha_rnd_posEPhS0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7599 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn7599
-func Fn7599(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler13ha_index_initEjb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7handler13ha_index_initEjb
+func F__ZN7handler13ha_index_initEjb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7617 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7617
-func Fn7617(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN7handler17ha_index_read_mapEPhPKhj16ha_rkey_function github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7handler17ha_index_read_mapEPhPKhj16ha_rkey_function
+func F__ZN7handler17ha_index_read_mapEPhPKhj16ha_rkey_function(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7624 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7624
-func Fn7624(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7handler21ha_index_read_idx_mapEPhjPKhj16ha_rkey_function github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler21ha_index_read_idx_mapEPhjPKhj16ha_rkey_function
+func F__ZN7handler21ha_index_read_idx_mapEPhjPKhj16ha_rkey_function(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7625 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn7625
-func Fn7625(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler13ha_index_nextEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN7handler13ha_index_nextEPh
+func F__ZN7handler13ha_index_nextEPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7626 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7626
-func Fn7626(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler14ha_index_firstEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler14ha_index_firstEPh
+func F__ZN7handler14ha_index_firstEPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7627 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7627
-func Fn7627(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN7handler13ha_index_lastEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler13ha_index_lastEPh
+func F__ZN7handler13ha_index_lastEPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7726 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7726
-func Fn7726(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7handler18ha_index_next_sameEPhPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler18ha_index_next_sameEPhPKhj
+func F__ZN7handler18ha_index_next_sameEPhPKhj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7743 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn7743
-func Fn7743(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler22ha_rnd_init_with_errorEb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler22ha_rnd_init_with_errorEb
+func F__ZN7handler22ha_rnd_init_with_errorEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7792 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7792
-func Fn7792(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler11print_errorEim github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7handler11print_errorEim
+func F__ZN7handler11print_errorEim(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn7819 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7819
-func Fn7819(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7handler20ha_check_for_upgradeEP15st_ha_check_opt github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7handler20ha_check_for_upgradeEP15st_ha_check_opt
+func F__ZN7handler20ha_check_for_upgradeEP15st_ha_check_opt(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7823 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7823
-func Fn7823(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler12delete_tableEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler12delete_tableEPKc
+func F__ZN7handler12delete_tableEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7833 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7833
-func Fn7833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN7handler12rename_tableEPKcS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7handler12rename_tableEPKcS1_
+func F__ZN7handler12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7846 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7846
-func Fn7846(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7handler18ha_end_bulk_insertEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7handler18ha_end_bulk_insertEv
+func F__ZN7handler18ha_end_bulk_insertEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7868 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7868
-func Fn7868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN7handler18ha_delete_all_rowsEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler18ha_delete_all_rowsEv
+func F__ZN7handler18ha_delete_all_rowsEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7873 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn7873
-func Fn7873(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7handler19ha_check_and_repairEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler19ha_check_and_repairEP3THD
+func F__ZN7handler19ha_check_and_repairEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7875 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn7875
-func Fn7875(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler18ha_disable_indexesE6BitmapILj64EEb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN7handler18ha_disable_indexesE6BitmapILj64EEb
+func F__ZN7handler18ha_disable_indexesE6BitmapILj64EEb(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn7878 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn7878
-func Fn7878(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7handler17ha_enable_indexesE6BitmapILj64EEb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7handler17ha_enable_indexesE6BitmapILj64EEb
+func F__ZN7handler17ha_enable_indexesE6BitmapILj64EEb(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn8109 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8109
-func Fn8109(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7handler15ha_rename_tableEPKcS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7handler15ha_rename_tableEPKcS1_
+func F__ZN7handler15ha_rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8230 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8230
-func Fn8230(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7handler9ha_createEPKcP5TABLEP14HA_CREATE_INFO github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler9ha_createEPKcP5TABLEP14HA_CREATE_INFO
+func F__ZN7handler9ha_createEPKcP5TABLEP14HA_CREATE_INFO(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8234 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8234
-func Fn8234(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7handler18index_read_idx_mapEPhjPKhj16ha_rkey_function github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler18index_read_idx_mapEPhjPKhj16ha_rkey_function
+func F__ZN7handler18index_read_idx_mapEPhjPKhj16ha_rkey_function(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8237 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8237
-func Fn8237(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_st10Derivation github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_st10Derivation
+func F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_st10Derivation(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8247 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8247
-func Fn8247(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7handler12ha_write_rowEPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7handler12ha_write_rowEPKh
+func F__ZN7handler12ha_write_rowEPKh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8251 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8251
-func Fn8251(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7handler13ha_update_rowEPKhS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7handler13ha_update_rowEPKhS1_
+func F__ZN7handler13ha_update_rowEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8270 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8270
-func Fn8270(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7handler21ha_direct_update_rowsEPyS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7handler21ha_direct_update_rowsEPyS0_
+func F__ZN7handler21ha_direct_update_rowsEPyS0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8271 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8271
-func Fn8271(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK15Vers_parse_info16check_conditionsERK15Lex_ident_tableRK12Lex_ident_db github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK15Vers_parse_info16check_conditionsERK15Lex_ident_tableRK12Lex_ident_db
+func F__ZNK15Vers_parse_info16check_conditionsERK15Lex_ident_tableRK12Lex_ident_db(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8272 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8272
-func Fn8272(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z15inc_host_errorsPKcP11Host_errors github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z15inc_host_errorsPKcP11Host_errors
+func F__Z15inc_host_errorsPKcP11Host_errors(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8273 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8273
-func Fn8273(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_pcre2_match_data_free_8 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_pcre2_match_data_free_8
+func F_pcre2_match_data_free_8(m *base.Module, l0 int32)
 
-//go:linkname Fn8275 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8275
-func Fn8275(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_set_table_bit github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_set_table_bit
+func F_set_table_bit(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8276 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8276
-func Fn8276(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_pcre2_code_free_8 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_pcre2_code_free_8
+func F_pcre2_code_free_8(m *base.Module, l0 int32)
 
-//go:linkname Fn8277 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8277
-func Fn8277(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_init_dynamic_string github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_init_dynamic_string
+func F_init_dynamic_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8278 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8278
-func Fn8278(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_dynstr_realloc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_dynstr_realloc
+func F_dynstr_realloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8279 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8279
-func Fn8279(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_dynstr_append github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_dynstr_append
+func F_dynstr_append(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8280 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8280
-func Fn8280(m *base.Module, l0 int32) int32
+//go:linkname F_dynstr_append_mem github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_dynstr_append_mem
+func F_dynstr_append_mem(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8281 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8281
-func Fn8281(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F_dynstr_free github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_dynstr_free
+func F_dynstr_free(m *base.Module, l0 int32)
 
-//go:linkname Fn8288 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn8288
-func Fn8288(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_data_store github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_data_store
+func F_data_store(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8291 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn8291
-func Fn8291(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_dynamic_column_get_internal github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_dynamic_column_get_internal
+func F_dynamic_column_get_internal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8292 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8292
-func Fn8292(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN30Type_handler_hybrid_field_type24aggregate_for_comparisonERK25st_mysql_const_lex_stringPP4Itemjb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN30Type_handler_hybrid_field_type24aggregate_for_comparisonERK25st_mysql_const_lex_stringPP4Itemjb
+func F__ZN30Type_handler_hybrid_field_type24aggregate_for_comparisonERK25st_mysql_const_lex_stringPP4Itemjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8316 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8316
-func Fn8316(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN14Arg_comparator12set_cmp_funcEP3THDP16Item_func_or_sumPK12Type_handlerPP4ItemS9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN14Arg_comparator12set_cmp_funcEP3THDP16Item_func_or_sumPK12Type_handlerPP4ItemS9_
+func F__ZN14Arg_comparator12set_cmp_funcEP3THDP16Item_func_or_sumPK12Type_handlerPP4ItemS9_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8317 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8317
-func Fn8317(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN28Predicant_to_list_comparator17alloc_comparatorsEP3THDj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN28Predicant_to_list_comparator17alloc_comparatorsEP3THDj
+func F__ZN28Predicant_to_list_comparator17alloc_comparatorsEP3THDj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8344 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8344
-func Fn8344(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN18Json_writer_objectD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN18Json_writer_objectD2Ev
+func F__ZN18Json_writer_objectD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8348 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8348
-func Fn8348(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F__ZN12Item_func_in41fix_for_scalar_comparison_using_cmp_itemsEP3THDj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12Item_func_in41fix_for_scalar_comparison_using_cmp_itemsEP3THDj
+func F__ZN12Item_func_in41fix_for_scalar_comparison_using_cmp_itemsEP3THDj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8349 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8349
-func Fn8349(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN12Item_func_in13fix_in_vectorEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12Item_func_in13fix_in_vectorEv
+func F__ZN12Item_func_in13fix_in_vectorEv(m *base.Module, l0 int32)
 
-//go:linkname Fn8350 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn8350
-func Fn8350(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN12Item_func_in31value_list_convert_const_to_intEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12Item_func_in31value_list_convert_const_to_intEP3THD
+func F__ZN12Item_func_in31value_list_convert_const_to_intEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8351 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8351
-func Fn8351(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN9Item_condC2EP3THDP4ItemS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN9Item_condC2EP3THDP4ItemS3_
+func F__ZN9Item_condC2EP3THDP4ItemS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8353 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn8353
-func Fn8353(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti
+func F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8360 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8360
-func Fn8360(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN21Regexp_processor_pcre7compileEP4Itemb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN21Regexp_processor_pcre7compileEP4Itemb
+func F__ZN21Regexp_processor_pcre7compileEP4Itemb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8362 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8362
-func Fn8362(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN21Regexp_processor_pcre9fix_ownerEP9Item_funcP4ItemS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN21Regexp_processor_pcre9fix_ownerEP9Item_funcP4ItemS3_
+func F__ZN21Regexp_processor_pcre9fix_ownerEP9Item_funcP4ItemS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8364 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8364
-func Fn8364(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10Item_equal8containsEP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10Item_equal8containsEP5Field
+func F__ZN10Item_equal8containsEP5Field(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8366 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8366
-func Fn8366(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN10Item_equal9get_firstEP13st_join_tableP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10Item_equal9get_firstEP13st_join_tableP4Item
+func F__ZN10Item_equal9get_firstEP13st_join_tableP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8378 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8378
-func Fn8378(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN21Regexp_processor_pcreD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN21Regexp_processor_pcreD2Ev
+func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn8413 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8413
-func Fn8413(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F__ZN4Item20val_decimal_from_intEP10my_decimal github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN4Item20val_decimal_from_intEP10my_decimal
+func F__ZN4Item20val_decimal_from_intEP10my_decimal(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8432 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8432
-func Fn8432(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN4Item19print_parenthesisedEP6String15enum_query_type10precedence github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN4Item19print_parenthesisedEP6String15enum_query_type10precedence
+func F__ZN4Item19print_parenthesisedEP6String15enum_query_type10precedence(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8433 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8433
-func Fn8433(m *base.Module, l0 int32)
+//go:linkname F__ZNK4Item25check_type_can_return_intERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK4Item25check_type_can_return_intERK25st_mysql_const_lex_string
+func F__ZNK4Item25check_type_can_return_intERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8443 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8443
-func Fn8443(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK4Item26check_type_can_return_realERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK4Item26check_type_can_return_realERK25st_mysql_const_lex_string
+func F__ZNK4Item26check_type_can_return_realERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8446 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8446
-func Fn8446(m *base.Module, l0 int32) int32
+//go:linkname F__ZNK4Item26check_type_can_return_dateERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK4Item26check_type_can_return_dateERK25st_mysql_const_lex_string
+func F__ZNK4Item26check_type_can_return_dateERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8447 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8447
-func Fn8447(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNK4Item26check_type_can_return_timeERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK4Item26check_type_can_return_timeERK25st_mysql_const_lex_string
+func F__ZNK4Item26check_type_can_return_timeERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8451 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn8451
-func Fn8451(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK4Item25check_type_can_return_strERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK4Item25check_type_can_return_strERK25st_mysql_const_lex_string
+func F__ZNK4Item25check_type_can_return_strERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8506 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8506
-func Fn8506(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZNK4Item26check_type_can_return_textERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK4Item26check_type_can_return_textERK25st_mysql_const_lex_string
+func F__ZNK4Item26check_type_can_return_textERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8516 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8516
-func Fn8516(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN4Item8set_nameEP3THDPKcmPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN4Item8set_nameEP3THDPKcmPK15charset_info_st
+func F__ZN4Item8set_nameEP3THDPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn8547 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8547
-func Fn8547(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN22Item_func_conv_charsetC2EP3THDP4ItemPK15charset_info_stb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN22Item_func_conv_charsetC2EP3THDP4ItemPK15charset_info_stb
+func F__ZN22Item_func_conv_charsetC2EP3THDP4ItemPK15charset_info_stb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8552 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8552
-func Fn8552(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN4Item23const_charset_converterEP3THDPK15charset_info_stbRK17Lex_ident_routine github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN4Item23const_charset_converterEP3THDPK15charset_info_stbRK17Lex_ident_routine
+func F__ZN4Item23const_charset_converterEP3THDPK15charset_info_stbRK17Lex_ident_routine(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8562 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8562
-func Fn8562(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__Z25mark_unsupported_functionPKcS0_Pvj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25mark_unsupported_functionPKcS0_Pvj
+func F__Z25mark_unsupported_functionPKcS0_Pvj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8577 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn8577
-func Fn8577(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN15Item_name_constC2EP3THDP4ItemS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN15Item_name_constC2EP3THDP4ItemS3_
+func F__ZN15Item_name_constC2EP3THDP4ItemS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8621 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8621
-func Fn8621(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_lex_stringS9_b github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_lex_stringS9_b
+func F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_lex_stringS9_b(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn8717 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn8717
-func Fn8717(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN11DTCollation9aggregateERKS_j17enum_repertoire_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN11DTCollation9aggregateERKS_j17enum_repertoire_t
+func F__ZN11DTCollation9aggregateERKS_j17enum_repertoire_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8722 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn8722
-func Fn8722(m *base.Module, l0 int32, l1 int64, l2 int32)
+//go:linkname F__ZN19Type_std_attributes19agg_item_collationsER11DTCollationRK25st_mysql_const_lex_stringPP4Itemjji github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN19Type_std_attributes19agg_item_collationsER11DTCollationRK25st_mysql_const_lex_stringPP4Itemjji
+func F__ZN19Type_std_attributes19agg_item_collationsER11DTCollationRK25st_mysql_const_lex_stringPP4Itemjji(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn9132 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn9132
-func Fn9132(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL17my_coll_agg_errorPP4ItemjPKci github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL17my_coll_agg_errorPP4ItemjPKci
+func F__ZL17my_coll_agg_errorPP4ItemjPKci(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9332 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9332
-func Fn9332(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7Item_spC2EP3THDP23Name_resolution_contextP7sp_name github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN7Item_spC2EP3THDP23Name_resolution_contextP7sp_name
+func F__ZN7Item_spC2EP3THDP23Name_resolution_contextP7sp_name(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9334 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9334
-func Fn9334(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7Item_sp7executeEP3THDPbPP4Itemj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7Item_sp7executeEP3THDPbPP4Itemj
+func F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn9433 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn9433
-func Fn9433(m *base.Module, l0 float64, l1 int32) int32
+//go:linkname F__ZN7Item_sp17init_result_fieldEP3THDjjPbP25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7Item_sp17init_result_fieldEP3THDjjPbP25st_mysql_const_lex_string
+func F__ZN7Item_sp17init_result_fieldEP3THDjjPbP25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn9440 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9440
-func Fn9440(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10Item_field9set_fieldEP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN10Item_field9set_fieldEP5Field
+func F__ZN10Item_field9set_fieldEP5Field(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9450 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9450
-func Fn9450(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10Item_fieldC2EP3THDP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN10Item_fieldC2EP3THDP5Field
+func F__ZN10Item_fieldC2EP3THDP5Field(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9455 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9455
-func Fn9455(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field
+func F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9460 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9460
-func Fn9460(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZN10Item_field7val_intEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10Item_field7val_intEv
+func F__ZN10Item_field7val_intEv(m *base.Module, l0 int32) int64
 
-//go:linkname Fn9465 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9465
-func Fn9465(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN10Item_field10val_nativeEP3THDP6Native github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10Item_field10val_nativeEP3THDP6Native
+func F__ZN10Item_field10val_nativeEP3THDP6Native(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9485 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9485
-func Fn9485(m *base.Module, l0 int32)
+//go:linkname F__ZN10Item_param11sync_clonesEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN10Item_param11sync_clonesEv
+func F__ZN10Item_param11sync_clonesEv(m *base.Module, l0 int32)
 
-//go:linkname Fn9598 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9598
-func Fn9598(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN10Item_param7set_strEPKcmPK15charset_info_stS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN10Item_param7set_strEPKcmPK15charset_info_stS4_
+func F__ZN10Item_param7set_strEPKcmPK15charset_info_stS4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn9599 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9599
-func Fn9599(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK10Item_param16can_return_valueEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK10Item_param16can_return_valueEv
+func F__ZNK10Item_param16can_return_valueEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn9600 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9600
-func Fn9600(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK10Item_param6PValue7val_intEPK19Type_std_attributes github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK10Item_param6PValue7val_intEPK19Type_std_attributes
+func F__ZNK10Item_param6PValue7val_intEPK19Type_std_attributes(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn9601 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn9601
-func Fn9601(m *base.Module, l0 int32) int32
+//go:linkname F__ZN10Item_param6PValue7val_strEP6StringPK19Type_std_attributes github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10Item_param6PValue7val_strEP6StringPK19Type_std_attributes
+func F__ZN10Item_param6PValue7val_strEP6StringPK19Type_std_attributes(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9640 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn9640
-func Fn9640(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN4Item13save_in_fieldEP5Fieldb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN4Item13save_in_fieldEP5Fieldb
+func F__ZN4Item13save_in_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9646 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn9646
-func Fn9646(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN13Binary_string10append_hexEPKcj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN13Binary_string10append_hexEPKcj
+func F__ZN13Binary_string10append_hexEPKcj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9684 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn9684
-func Fn9684(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN4Item43propagate_equal_fields_and_change_item_treeEP3THDRKN12Value_source7ContextEP10COND_EQUALPPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN4Item43propagate_equal_fields_and_change_item_treeEP3THDRKN12Value_source7ContextEP10COND_EQUALPPS_
+func F__ZN4Item43propagate_equal_fields_and_change_item_treeEP3THDRKN12Value_source7ContextEP10COND_EQUALPPS_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn9987 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn9987
-func Fn9987(m *base.Module, l0 int32)
+//go:linkname F__ZN18Item_default_value9tie_fieldEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN18Item_default_value9tie_fieldEP3THD
+func F__ZN18Item_default_value9tie_fieldEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10033 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10033
-func Fn10033(m *base.Module, l0 int32, l1 float64, l2 float64, l3 int32) int32
+//go:linkname F__Z24stored_field_cmp_to_itemP3THDP5FieldP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z24stored_field_cmp_to_itemP3THDP5FieldP4Item
+func F__Z24stored_field_cmp_to_itemP3THDP5FieldP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10306 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10306
-func Fn10306(m *base.Module)
+//go:linkname F__ZNK33Timestamp_or_zero_datetime_native11to_datetimeEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK33Timestamp_or_zero_datetime_native11to_datetimeEP3THD
+func F__ZNK33Timestamp_or_zero_datetime_native11to_datetimeEP3THD(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10311 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10311
-func Fn10311(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_crc32c github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_crc32c
+func F_my_crc32c(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10322 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10322
-func Fn10322(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9Item_funcC2EP3THDR4ListI4ItemE github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN9Item_funcC2EP3THDR4ListI4ItemE
+func F__ZN9Item_funcC2EP3THDR4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10326 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn10326
-func Fn10326(m *base.Module, l0 int32, l1 int32)
+//go:linkname F___rem_pio2 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F___rem_pio2
+func F___rem_pio2(m *base.Module, l0 float64, l1 int32) int32
 
-//go:linkname Fn10327 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10327
-func Fn10327(m *base.Module, l0 int32)
+//go:linkname F___sin github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F___sin
+func F___sin(m *base.Module, l0 float64, l1 float64, l2 int32) float64
 
-//go:linkname Fn10331 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn10331
-func Fn10331(m *base.Module, l0 int32) int32
+//go:linkname F__ZN9Item_args13set_argumentsEP3THDR4ListI4ItemE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN9Item_args13set_argumentsEP3THDR4ListI4ItemE
+func F__ZN9Item_args13set_argumentsEP3THDR4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10336 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn10336
-func Fn10336(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN9Item_argsC2EP3THDPKS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN9Item_argsC2EP3THDPKS_
+func F__ZN9Item_argsC2EP3THDPKS_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10356 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10356
-func Fn10356(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK9Item_func35check_argument_types_can_return_intEjj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK9Item_func35check_argument_types_can_return_intEjj
+func F__ZNK9Item_func35check_argument_types_can_return_intEjj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10365 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10365
-func Fn10365(m *base.Module)
+//go:linkname F__ZNK9Item_func36check_argument_types_can_return_textEjj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK9Item_func36check_argument_types_can_return_textEjj
+func F__ZNK9Item_func36check_argument_types_can_return_textEjj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10366 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10366
-func Fn10366(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN9Item_func20eval_not_null_tablesEPv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN9Item_func20eval_not_null_tablesEPv
+func F__ZN9Item_func20eval_not_null_tablesEPv(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10399 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10399
-func Fn10399(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZNK9Item_func10print_argsEP6Stringj15enum_query_type github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK9Item_func10print_argsEP6Stringj15enum_query_type
+func F__ZNK9Item_func10print_argsEP6Stringj15enum_query_type(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn10469 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn10469
-func Fn10469(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZNK9Item_func2eqEPK4ItemRKNS0_9Eq_configE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK9Item_func2eqEPK4ItemRKNS0_9Eq_configE
+func F__ZNK9Item_func2eqEPK4ItemRKNS0_9Eq_configE(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10492 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn10492
-func Fn10492(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN16Item_hybrid_func14fix_attributesEPP4Itemj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN16Item_hybrid_func14fix_attributesEPP4Itemj
+func F__ZN16Item_hybrid_func14fix_attributesEPP4Itemj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10595 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10595
-func Fn10595(m *base.Module) int32
+//go:linkname F__ZN18Item_real_typecast22val_real_with_truncateEd github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN18Item_real_typecast22val_real_with_truncateEd
+func F__ZN18Item_real_typecast22val_real_with_truncateEd(m *base.Module, l0 int32, l1 float64) float64
 
-//go:linkname Fn10596 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn10596
-func Fn10596(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9Item_func22raise_numeric_overflowEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN9Item_func22raise_numeric_overflowEPKc
+func F__ZN9Item_func22raise_numeric_overflowEPKc(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10597 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn10597
-func Fn10597(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNK14user_var_entry7val_strEPbP6Stringj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK14user_var_entry7val_strEPbP6Stringj
+func F__ZNK14user_var_entry7val_strEPbP6Stringj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10598 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10598
-func Fn10598(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN22Item_func_set_user_var5checkEb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN22Item_func_set_user_var5checkEb
+func F__ZN22Item_func_set_user_var5checkEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10599 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10599
-func Fn10599(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN22Item_func_set_user_var6updateEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN22Item_func_set_user_var6updateEv
+func F__ZN22Item_func_set_user_var6updateEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10608 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10608
-func Fn10608(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN3LEXD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN3LEXD2Ev
+func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10609 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10609
-func Fn10609(m *base.Module, l0 int32) int32
+//go:linkname F__ZN16Item_func_buffer11Transporter15add_edge_bufferEddbb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN16Item_func_buffer11Transporter15add_edge_bufferEddbb
+func F__ZN16Item_func_buffer11Transporter15add_edge_bufferEddbb(m *base.Module, l0 int32, l1 float64, l2 float64, l3 int32) int32
 
-//go:linkname Fn10610 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10610
-func Fn10610(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN16Item_func_buffer11Transporter8completeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN16Item_func_buffer11Transporter8completeEv
+func F__ZN16Item_func_buffer11Transporter8completeEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10624 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10624
-func Fn10624(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN29Item_func_spatial_precise_relD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN29Item_func_spatial_precise_relD2Ev
+func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10866 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn10866
-func Fn10866(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN18Item_func_distanceD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN18Item_func_distanceD2Ev
+func F__ZN18Item_func_distanceD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10871 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10871
-func Fn10871(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__28ios_base5imbueERKNS_6localeE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__28ios_base5imbueERKNS_6localeE
+func F__ZNSt3__28ios_base5imbueERKNS_6localeE(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10892 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn10892
-func Fn10892(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNSt3__215__throw_failureB8ne200100EPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__215__throw_failureB8ne200100EPKc
+func F__ZNSt3__215__throw_failureB8ne200100EPKc(m *base.Module)
 
-//go:linkname Fn10939 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn10939
-func Fn10939(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__28ios_baseD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__28ios_baseD2Ev
+func F__ZNSt3__28ios_baseD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10997 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn10997
-func Fn10997(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNSt3__28ios_base4initEPv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__28ios_base4initEPv
+func F__ZNSt3__28ios_base4initEPv(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn11002 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11002
-func Fn11002(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZNSt3__28ios_base33__set_badbit_and_consider_rethrowEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__28ios_base33__set_badbit_and_consider_rethrowEv
+func F__ZNSt3__28ios_base33__set_badbit_and_consider_rethrowEv(m *base.Module, l0 int32)
 
-//go:linkname Fn11290 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11290
-func Fn11290(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__211__call_onceERVmPvPFvS2_E github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__211__call_onceERVmPvPFvS2_E
+func F__ZNSt3__211__call_onceERVmPvPFvS2_E(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn11310 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn11310
-func Fn11310(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F___newlocale github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___newlocale
+func F___newlocale(m *base.Module, l0 int32) int32
 
-//go:linkname Fn11311 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn11311
-func Fn11311(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F___strftime_l github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F___strftime_l
+func F___strftime_l(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn11330 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11330
-func Fn11330(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__216__throw_bad_castB8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__216__throw_bad_castB8ne200100Ev
+func F__ZNSt3__216__throw_bad_castB8ne200100Ev(m *base.Module)
 
-//go:linkname Fn11333 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn11333
-func Fn11333(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEPKNS_12basic_stringIcS3_NS_9allocatorIcEEEENS_5ctypeIcEEEET0_RT_SE_SD_SD_RKT1_Rjb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEPKNS_12basic_stringIcS3_NS_9allocatorIcEEEENS_5ctypeIcEEEET0_RT_SE_SD_SD_RKT1_Rjb
+func F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEPKNS_12basic_stringIcS3_NS_9allocatorIcEEEENS_5ctypeIcEEEET0_RT_SE_SD_SD_RKT1_Rjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn11343 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn11343
-func Fn11343(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__225__num_get_signed_integralB8ne200100IxEET_PKcS3_Rji github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__225__num_get_signed_integralB8ne200100IxEET_PKcS3_Rji
+func F__ZNSt3__225__num_get_signed_integralB8ne200100IxEET_PKcS3_Rji(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int64
 
-//go:linkname Fn11355 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn11355
-func Fn11355(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEPKNS_12basic_stringIwS3_NS_9allocatorIwEEEENS_5ctypeIwEEEET0_RT_SE_SD_SD_RKT1_Rjb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEPKNS_12basic_stringIwS3_NS_9allocatorIwEEEENS_5ctypeIwEEEET0_RT_SE_SD_SD_RKT1_Rjb
+func F__ZNSt3__214__scan_keywordB8ne200100INS_19istreambuf_iteratorIwNS_11char_traitsIwEEEEPKNS_12basic_stringIwS3_NS_9allocatorIwEEEENS_5ctypeIwEEEET0_RT_SE_SD_SD_RKT1_Rjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn11372 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11372
-func Fn11372(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__29__num_getIwE17__stage2_int_prepERNS_8ios_baseERw github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__29__num_getIwE17__stage2_int_prepERNS_8ios_baseERw
+func F__ZNSt3__29__num_getIwE17__stage2_int_prepERNS_8ios_baseERw(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn11374 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11374
-func Fn11374(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz
+func F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn11614 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn11614
-func Fn11614(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNSt3__29__num_putIcE21__widen_and_group_intEPcS2_S2_S2_RS2_S3_RKNS_6localeE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__29__num_putIcE21__widen_and_group_intEPcS2_S2_S2_RS2_S3_RKNS_6localeE
+func F__ZNSt3__29__num_putIcE21__widen_and_group_intEPcS2_S2_S2_RS2_S3_RKNS_6localeE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn11653 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11653
-func Fn11653(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__216__pad_and_outputB8ne200100IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__216__pad_and_outputB8ne200100IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
+func F__ZNSt3__216__pad_and_outputB8ne200100IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn11942 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn11942
-func Fn11942(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__219__libcpp_asprintf_lEPPcP15__locale_structPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__219__libcpp_asprintf_lEPPcP15__locale_structPKcz
+func F__ZNSt3__219__libcpp_asprintf_lEPPcP15__locale_structPKcz(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn11979 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn11979
-func Fn11979(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__29__num_putIcE23__widen_and_group_floatEPcS2_S2_S2_RS2_S3_RKNS_6localeE github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__29__num_putIcE23__widen_and_group_floatEPcS2_S2_S2_RS2_S3_RKNS_6localeE
+func F__ZNSt3__29__num_putIcE23__widen_and_group_floatEPcS2_S2_S2_RS2_S3_RKNS_6localeE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn12022 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12022
-func Fn12022(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__216__pad_and_outputB8ne200100IwNS_11char_traitsIwEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__216__pad_and_outputB8ne200100IwNS_11char_traitsIwEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
+func F__ZNSt3__216__pad_and_outputB8ne200100IwNS_11char_traitsIwEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn12088 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn12088
-func Fn12088(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZNSt3__220__get_up_to_n_digitsB8ne200100IcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEEEiRT0_S5_RjRKNS_5ctypeIT_EEi github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__220__get_up_to_n_digitsB8ne200100IcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEEEiRT0_S5_RjRKNS_5ctypeIT_EEi
+func F__ZNSt3__220__get_up_to_n_digitsB8ne200100IcNS_19istreambuf_iteratorIcNS_11char_traitsIcEEEEEEiRT0_S5_RjRKNS_5ctypeIT_EEi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn12096 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12096
-func Fn12096(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZNSt3__211__money_getIcE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERcS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESF_SF_SF_Ri github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__211__money_getIcE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERcS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESF_SF_SF_Ri
+func F__ZNSt3__211__money_getIcE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERcS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESF_SF_SF_Ri(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32)
 
-//go:linkname Fn12115 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12115
-func Fn12115(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__219__double_or_nothingB8ne200100IcEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__219__double_or_nothingB8ne200100IcEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_
+func F__ZNSt3__219__double_or_nothingB8ne200100IcEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn12117 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12117
-func Fn12117(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZNSt3__211__money_getIwE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_SJ_Ri github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__211__money_getIwE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_SJ_Ri
+func F__ZNSt3__211__money_getIwE13__gather_infoEbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_SJ_Ri(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32)
 
-//go:linkname Fn12199 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12199
-func Fn12199(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZNSt3__219__double_or_nothingB8ne200100IwEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__219__double_or_nothingB8ne200100IwEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_
+func F__ZNSt3__219__double_or_nothingB8ne200100IwEEvRNS_10unique_ptrIT_PFvPvEEERPS2_S9_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn12394 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12394
-func Fn12394(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZNSt3__211__money_putIwE13__gather_infoEbbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_Ri github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__211__money_putIwE13__gather_infoEbbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_Ri
+func F__ZNSt3__211__money_putIwE13__gather_infoEbbRKNS_6localeERNS_10money_base7patternERwS8_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS9_IwNSA_IwEENSC_IwEEEESJ_Ri(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32)
 
-//go:linkname Fn12498 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12498
-func Fn12498(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZNSt3__211__money_putIwE8__formatEPwRS2_S3_jPKwS5_RKNS_5ctypeIwEEbRKNS_10money_base7patternEwwRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKNSE_IwNSF_IwEENSH_IwEEEESQ_i github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__211__money_putIwE8__formatEPwRS2_S3_jPKwS5_RKNS_5ctypeIwEEbRKNS_10money_base7patternEwwRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKNSE_IwNSF_IwEENSH_IwEEEESQ_i
+func F__ZNSt3__211__money_putIwE8__formatEPwRS2_S3_jPKwS5_RKNS_5ctypeIwEEbRKNS_10money_base7patternEwwRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKNSE_IwNSF_IwEENSH_IwEEEESQ_i(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32, l14 int32)
 
-//go:linkname Fn12499 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12499
-func Fn12499(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZNSt3__26locale5__impC2Em github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__26locale5__impC2Em
+func F__ZNSt3__26locale5__impC2Em(m *base.Module)
 
-//go:linkname Fn12500 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12500
-func Fn12500(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZNSt3__217moneypunct_bynameIcLb1EE4initEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__217moneypunct_bynameIcLb1EE4initEPKc
+func F__ZNSt3__217moneypunct_bynameIcLb1EE4initEPKc(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn12501 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12501
-func Fn12501(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZNSt3__26localeC2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__26localeC2Ev
+func F__ZNSt3__26localeC2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12511 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12511
-func Fn12511(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__26localeC1ERKS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__26localeC1ERKS0_
+func F__ZNSt3__26localeC1ERKS0_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12513 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12513
-func Fn12513(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__26localeD1Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__26localeD1Ev
+func F__ZNSt3__26localeD1Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12514 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12514
-func Fn12514(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__26localeaSERKS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26localeaSERKS0_
+func F__ZNSt3__26localeaSERKS0_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12518 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12518
-func Fn12518(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNKSt3__26locale9use_facetERNS0_2idE github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNKSt3__26locale9use_facetERNS0_2idE
+func F__ZNKSt3__26locale9use_facetERNS0_2idE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12519 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12519
-func Fn12519(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_
+func F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn12525 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12525
-func Fn12525(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__214collate_bynameIcED2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__214collate_bynameIcED2Ev
+func F__ZNSt3__214collate_bynameIcED2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12526 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12526
-func Fn12526(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__2L31checked_string_to_wchar_convertERwPKcP15__locale_struct github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__2L31checked_string_to_wchar_convertERwPKcP15__locale_struct
+func F__ZNSt3__2L31checked_string_to_wchar_convertERwPKcP15__locale_struct(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12527 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12527
-func Fn12527(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZNSt3__2L10__init_patIcEEvRNS_10money_base7patternERNS_12basic_stringIT_NS_11char_traitsIS5_EENS_9allocatorIS5_EEEEbcccS5_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__2L10__init_patIcEEvRNS_10money_base7patternERNS_12basic_stringIT_NS_11char_traitsIS5_EENS_9allocatorIS5_EEEEbcccS5_
+func F__ZNSt3__2L10__init_patIcEEvRNS_10money_base7patternERNS_12basic_stringIT_NS_11char_traitsIS5_EENS_9allocatorIS5_EEEEbcccS5_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn12529 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12529
-func Fn12529(m *base.Module, l0 int32) int32
+//go:linkname F_processblock_1 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_processblock_1
+func F_processblock_1(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn12530 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12530
-func Fn12530(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN24Item_func_regexp_replace16val_str_internalEP6Stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN24Item_func_regexp_replace16val_str_internalEP6Stringb
+func F__ZN24Item_func_regexp_replace16val_str_internalEP6Stringb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12542 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12542
-func Fn12542(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN16Item_func_substr18fix_length_and_decEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN16Item_func_substr18fix_length_and_decEP3THD
+func F__ZN16Item_func_substr18fix_length_and_decEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12545 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12545
-func Fn12545(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN16Item_func_encode4seedEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN16Item_func_encode4seedEv
+func F__ZN16Item_func_encode4seedEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12551 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12551
-func Fn12551(m *base.Module, l0 int32) int32
+//go:linkname F__ZN23Item_func_dyncol_create15print_argumentsEP6String15enum_query_type github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN23Item_func_dyncol_create15print_argumentsEP6String15enum_query_type
+func F__ZN23Item_func_dyncol_create15print_argumentsEP6String15enum_query_type(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn12553 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12553
-func Fn12553(m *base.Module, l0 int32)
+//go:linkname F__ZN3fmt3v126detail16write_escaped_cpINS0_14basic_appenderIcEEcEET_S5_RKNS1_18find_escape_resultIT0_EE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN3fmt3v126detail16write_escaped_cpINS0_14basic_appenderIcEEcEET_S5_RKNS1_18find_escape_resultIT0_EE
+func F__ZN3fmt3v126detail16write_escaped_cpINS0_14basic_appenderIcEEcEET_S5_RKNS1_18find_escape_resultIT0_EE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12555 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12555
-func Fn12555(m *base.Module, l0 int32)
+//go:linkname F__ZN3fmt3v126detail4fillIcNS0_14basic_appenderIcEEEET0_S5_mRKNS0_11basic_specsE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3fmt3v126detail4fillIcNS0_14basic_appenderIcEEEET0_S5_mRKNS0_11basic_specsE
+func F__ZN3fmt3v126detail4fillIcNS0_14basic_appenderIcEEEET0_S5_mRKNS0_11basic_specsE(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12558 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12558
-func Fn12558(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3fmt3v126detail13copy_noinlineIcPKcNS0_14basic_appenderIcEEEET1_T0_S8_S7_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN3fmt3v126detail13copy_noinlineIcPKcNS0_14basic_appenderIcEEEET1_T0_S8_S7_
+func F__ZN3fmt3v126detail13copy_noinlineIcPKcNS0_14basic_appenderIcEEEET1_T0_S8_S7_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12560 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12560
-func Fn12560(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN8Item_sum14check_sum_funcEP3THDPP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Item_sum14check_sum_funcEP3THDPP4Item
+func F__ZN8Item_sum14check_sum_funcEP3THDPP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12561 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12561
-func Fn12561(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN8Item_sumC2EP3THDPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN8Item_sumC2EP3THDPS_
+func F__ZN8Item_sumC2EP3THDPS_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12566 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12566
-func Fn12566(m *base.Module, l0 int32) int32
+//go:linkname F__ZN8Item_sum14set_aggregatorEP3THDN10Aggregator15Aggregator_typeE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Item_sum14set_aggregatorEP3THDN10Aggregator15Aggregator_typeE
+func F__ZN8Item_sum14set_aggregatorEP3THDN10Aggregator15Aggregator_typeE(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12578 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12578
-func Fn12578(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN8Item_sum7cleanupEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Item_sum7cleanupEv
+func F__ZN8Item_sum7cleanupEv(m *base.Module, l0 int32)
 
-//go:linkname Fn12593 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12593
-func Fn12593(m *base.Module, l0 int32) int32
+//go:linkname F__ZN16Item_sum_min_max12setup_hybridEP3THDP4ItemS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN16Item_sum_min_max12setup_hybridEP3THDP4ItemS3_
+func F__ZN16Item_sum_min_max12setup_hybridEP3THDP4ItemS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn12603 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12603
-func Fn12603(m *base.Module, l0 int32)
+//go:linkname F__ZN11Item_sum_spC2EP3THDP23Name_resolution_contextP7sp_nameP7sp_headR4ListI4ItemE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11Item_sum_spC2EP3THDP23Name_resolution_contextP7sp_nameP7sp_headR4ListI4ItemE
+func F__ZN11Item_sum_spC2EP3THDP23Name_resolution_contextP7sp_nameP7sp_headR4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn12672 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12672
-func Fn12672(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12Item_sum_sumC2EP3THDPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12Item_sum_sumC2EP3THDPS_
+func F__ZN12Item_sum_sumC2EP3THDPS_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12681 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12681
-func Fn12681(m *base.Module, l0 int32) int32
+//go:linkname F__ZN19Aggregator_distinctD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN19Aggregator_distinctD2Ev
+func F__ZN19Aggregator_distinctD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12691 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12691
-func Fn12691(m *base.Module, l0 int32) int32
+//go:linkname F__ZN22Item_func_group_concatD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN22Item_func_group_concatD2Ev
+func F__ZN22Item_func_group_concatD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12718 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12718
-func Fn12718(m *base.Module, l0 int32) int32
+//go:linkname F__Z18get_interval_valueP3THDP4Item13interval_typeP8INTERVAL github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z18get_interval_valueP3THDP4Item13interval_typeP8INTERVAL
+func F__Z18get_interval_valueP3THDP4Item13interval_typeP8INTERVAL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn12720 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn12720
-func Fn12720(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN18Item_char_typecast24val_str_generic_finalizeEP6StringS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN18Item_char_typecast24val_str_generic_finalizeEP6StringS1_
+func F__ZN18Item_char_typecast24val_str_generic_finalizeEP6StringS1_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12723 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12723
-func Fn12723(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZN17Item_func_to_dateD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN17Item_func_to_dateD2Ev
+func F__ZN17Item_func_to_dateD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12737 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12737
-func Fn12737(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN16Parser_templates4OR2CI6ParserNS_13OR_CONTAINER3IS1_NS1_8FractionENS1_20Dec_delimiter_pDVCLUENS1_13Fraction_bodyENS1_16Postfix_currencyEEENS3_34pDVCLU_signature_Opt_Fraction_bodyENS3_24pDV_Opt_Postfix_currencyEEC2EPS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN16Parser_templates4OR2CI6ParserNS_13OR_CONTAINER3IS1_NS1_8FractionENS1_20Dec_delimiter_pDVCLUENS1_13Fraction_bodyENS1_16Postfix_currencyEEENS3_34pDVCLU_signature_Opt_Fraction_bodyENS3_24pDV_Opt_Postfix_currencyEEC2EPS1_
+func F__ZN16Parser_templates4OR2CI6ParserNS_13OR_CONTAINER3IS1_NS1_8FractionENS1_20Dec_delimiter_pDVCLUENS1_13Fraction_bodyENS1_16Postfix_currencyEEENS3_34pDVCLU_signature_Opt_Fraction_bodyENS3_24pDV_Opt_Postfix_currencyEEC2EPS1_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12740 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12740
-func Fn12740(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN16Parser_templates11TokenChoiceI6ParserNS1_20Integer_element_condEEC2EPS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN16Parser_templates11TokenChoiceI6ParserNS1_20Integer_element_condEEC2EPS1_
+func F__ZN16Parser_templates11TokenChoiceI6ParserNS1_20Integer_element_condEEC2EPS1_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12784 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12784
-func Fn12784(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN17Item_xml_str_func3XML5parseEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN17Item_xml_str_func3XML5parseEv
+func F__ZN17Item_xml_str_func3XML5parseEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12785 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12785
-func Fn12785(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN17Item_xml_str_funcD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN17Item_xml_str_funcD2Ev
+func F__ZN17Item_xml_str_funcD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12790 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12790
-func Fn12790(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL56my_xpath_parse_AxisSpecifier_NodeTest_opt_Predicate_listP11my_xpath_st github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL56my_xpath_parse_AxisSpecifier_NodeTest_opt_Predicate_listP11my_xpath_st
+func F__ZL56my_xpath_parse_AxisSpecifier_NodeTest_opt_Predicate_listP11my_xpath_st(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12795 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12795
-func Fn12795(m *base.Module, l0 int32)
+//go:linkname F__ZL30my_xpath_parse_AbbreviatedStepP11my_xpath_st github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL30my_xpath_parse_AbbreviatedStepP11my_xpath_st
+func F__ZL30my_xpath_parse_AbbreviatedStepP11my_xpath_st(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12801 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12801
-func Fn12801(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_json_norm_value_init github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_json_norm_value_init
+func F_json_norm_value_init(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12822 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12822
-func Fn12822(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_level18enum_warning_levelE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_level18enum_warning_levelE
+func F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn12832 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12832
-func Fn12832(m *base.Module, l0 int32)
+//go:linkname F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE
+func F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn12833 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12833
-func Fn12833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZL9json_niceP16st_json_engine_tP6StringN21Item_func_json_format7formatsEi github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL9json_niceP16st_json_engine_tP6StringN21Item_func_json_format7formatsEi
+func F__ZL9json_niceP16st_json_engine_tP6StringN21Item_func_json_format7formatsEi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn12855 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12855
-func Fn12855(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN28Item_func_json_contains_pathD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN28Item_func_json_contains_pathD2Ev
+func F__ZN28Item_func_json_contains_pathD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12856 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12856
-func Fn12856(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN20Item_func_json_array18fix_length_and_decEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN20Item_func_json_array18fix_length_and_decEP3THD
+func F__ZN20Item_func_json_array18fix_length_and_decEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12857 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12857
-func Fn12857(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname F__ZL17append_json_valueP6StringP4ItemS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL17append_json_valueP6StringP4ItemS0_
+func F__ZL17append_json_valueP6StringP4ItemS0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12858 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn12858
-func Fn12858(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZL13append_simpleP6StringPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL13append_simpleP6StringPKcm
+func F__ZL13append_simpleP6StringPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12859 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12859
-func Fn12859(m *base.Module, l0 int32) int32
+//go:linkname F__ZN21Item_func_json_insertD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN21Item_func_json_insertD2Ev
+func F__ZN21Item_func_json_insertD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12870 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn12870
-func Fn12870(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64, l4 int64, l5 int32, l6 int32, l7 int32, l8 int32, l9 int64) int32
+//go:linkname F__ZN30Item_func_json_array_intersectD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN30Item_func_json_array_intersectD2Ev
+func F__ZN30Item_func_json_array_intersectD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn12871 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12871
-func Fn12871(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z16json_assign_typePjP16st_json_engine_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z16json_assign_typePjP16st_json_engine_t
+func F__Z16json_assign_typePjP16st_json_engine_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn12895 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn12895
-func Fn12895(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z26json_get_normalized_stringP16st_json_engine_tP6StringPiP11st_mem_rootS0_P25st_mem_root_dynamic_array github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z26json_get_normalized_stringP16st_json_engine_tP6StringPiP11st_mem_rootS0_P25st_mem_root_dynamic_array
+func F__Z26json_get_normalized_stringP16st_json_engine_tP6StringPiP11st_mem_rootS0_P25st_mem_root_dynamic_array(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn12908 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12908
-func Fn12908(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z8key_copyPhPKhPK6st_keyjb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z8key_copyPhPKhPK6st_keyjb
+func F__Z8key_copyPhPKhPK6st_keyjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn12909 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn12909
-func Fn12909(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z10key_unpackP6StringP5TABLEP6st_key github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z10key_unpackP6StringP5TABLEP6st_key
+func F__Z10key_unpackP6StringP5TABLEP6st_key(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn12920 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12920
-func Fn12920(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_key_rec_cmp github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_key_rec_cmp
+func F_key_rec_cmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn12933 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn12933
-func Fn12933(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z13key_tuple_cmpP16st_key_part_infoPKhS2_j github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z13key_tuple_cmpP16st_key_part_infoPKhS2_j
+func F__Z13key_tuple_cmpP16st_key_part_infoPKhS2_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn12954 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn12954
-func Fn12954(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z23mariadb_error_read_onlyv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z23mariadb_error_read_onlyv
+func F__Z23mariadb_error_read_onlyv(m *base.Module)
 
-//go:linkname Fn13042 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13042
-func Fn13042(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z17mysql_lock_tablesP3THDPP5TABLEjj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z17mysql_lock_tablesP3THDPP5TABLEjj
+func F__Z17mysql_lock_tablesP3THDPP5TABLEjj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13063 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13063
-func Fn13063(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z13get_lock_dataP3THDPP5TABLEjj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z13get_lock_dataP3THDPP5TABLEjj
+func F__Z13get_lock_dataP3THDPP5TABLEjj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13075 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13075
-func Fn13075(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z19mysql_unlock_tablesP3THDP13st_mysql_lockb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z19mysql_unlock_tablesP3THDP13st_mysql_lockb
+func F__Z19mysql_unlock_tablesP3THDP13st_mysql_lockb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13090 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13090
-func Fn13090(m *base.Module, l0 int32) int32
+//go:linkname F__Z16mysql_lock_mergeP13st_mysql_lockS0_P3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z16mysql_lock_mergeP13st_mysql_lockS0_P3THD
+func F__Z16mysql_lock_mergeP13st_mysql_lockS0_P3THD(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13127 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13127
-func Fn13127(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__Z21sql_print_informationPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z21sql_print_informationPKcz
+func F__Z21sql_print_informationPKcz(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn13154 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13154
-func Fn13154(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z15sql_print_errorPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z15sql_print_errorPKcz
+func F__Z15sql_print_errorPKcz(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn13183 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13183
-func Fn13183(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN3THD21binlog_setup_trx_dataEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3THD21binlog_setup_trx_dataEv
+func F__ZN3THD21binlog_setup_trx_dataEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13196 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13196
-func Fn13196(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN6LOGGER17general_log_writeEP3THD19enum_server_commandPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN6LOGGER17general_log_writeEP3THD19enum_server_commandPKcm
+func F__ZN6LOGGER17general_log_writeEP3THD19enum_server_commandPKcm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn13200 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13200
-func Fn13200(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN15Query_log_eventD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN15Query_log_eventD2Ev
+func F__ZN15Query_log_eventD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13204 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13204
-func Fn13204(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL18binlog_flush_cacheP3THDP17binlog_cache_mngrP9Log_eventbbbb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL18binlog_flush_cacheP3THDP17binlog_cache_mngrP9Log_eventbbbb
+func F__ZL18binlog_flush_cacheP3THDP17binlog_cache_mngrP9Log_eventbbbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn13205 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13205
-func Fn13205(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN13MYSQL_BIN_LOG13mark_xid_doneEmb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN13MYSQL_BIN_LOG13mark_xid_doneEmb
+func F__ZN13MYSQL_BIN_LOG13mark_xid_doneEmb(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn13238 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13238
-func Fn13238(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN9Log_eventD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN9Log_eventD2Ev
+func F__ZN9Log_eventD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13239 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13239
-func Fn13239(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN13MYSQL_BIN_LOG29write_incident_already_lockedEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN13MYSQL_BIN_LOG29write_incident_already_lockedEP3THD
+func F__ZN13MYSQL_BIN_LOG29write_incident_already_lockedEP3THD(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13253 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13253
-func Fn13253(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13MYSQL_BIN_LOG6rotateEbPbb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN13MYSQL_BIN_LOG6rotateEbPbb
+func F__ZN13MYSQL_BIN_LOG6rotateEbPbb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13333 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13333
-func Fn13333(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z21normalize_binlog_namePcPKcb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z21normalize_binlog_namePcPKcb
+func F__Z21normalize_binlog_namePcPKcb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13338 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13338
-func Fn13338(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN3THD27binlog_start_trans_and_stmtEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN3THD27binlog_start_trans_and_stmtEv
+func F__ZN3THD27binlog_start_trans_and_stmtEv(m *base.Module, l0 int32)
 
-//go:linkname Fn13355 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13355
-func Fn13355(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN3THD26binlog_write_annotated_rowEb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN3THD26binlog_write_annotated_rowEb
+func F__ZN3THD26binlog_write_annotated_rowEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13365 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13365
-func Fn13365(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN13MYSQL_BIN_LOG15write_table_mapEP3THDP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN13MYSQL_BIN_LOG15write_table_mapEP3THDP5TABLE
+func F__ZN13MYSQL_BIN_LOG15write_table_mapEP3THDP5TABLE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13410 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13410
-func Fn13410(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z31binlog_flush_pending_rows_eventP3THDbbP9Event_logP17binlog_cache_data github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z31binlog_flush_pending_rows_eventP3THDbbP9Event_logP17binlog_cache_data
+func F__Z31binlog_flush_pending_rows_eventP3THDbbP9Event_logP17binlog_cache_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13418 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13418
-func Fn13418(m *base.Module, l0 int32) int32
+//go:linkname F__ZN9Event_log26prepare_pending_rows_eventEP3THDP5TABLEP17binlog_cache_datajmb18Rows_event_factory github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN9Event_log26prepare_pending_rows_eventEP3THDP5TABLEP17binlog_cache_datajmb18Rows_event_factory
+func F__ZN9Event_log26prepare_pending_rows_eventEP3THDP5TABLEP17binlog_cache_datajmb18Rows_event_factory(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn13419 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13419
-func Fn13419(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
+//go:linkname F__ZN13MYSQL_BIN_LOG5writeEP9Log_eventPc github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN13MYSQL_BIN_LOG5writeEP9Log_eventPc
+func F__ZN13MYSQL_BIN_LOG5writeEP9Log_eventPc(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13421 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13421
-func Fn13421(m *base.Module, l0 int32)
+//go:linkname F_compressBound github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_compressBound
+func F_compressBound(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13422 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13422
-func Fn13422(m *base.Module, l0 int32) int32
+//go:linkname F__Z19binlog_buf_compressPKhPhjPj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19binlog_buf_compressPKhPhjPj
+func F__Z19binlog_buf_compressPKhPhjPj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13431 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13431
-func Fn13431(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN16Log_event_writer12write_footerEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN16Log_event_writer12write_footerEv
+func F__ZN16Log_event_writer12write_footerEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13443 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13443
-func Fn13443(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9Log_event12write_headerEP16Log_event_writerm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN9Log_event12write_headerEP16Log_event_writerm
+func F__ZN9Log_event12write_headerEP16Log_event_writerm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13446 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13446
-func Fn13446(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9Log_event10write_dataEP16Log_event_writerPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN9Log_event10write_dataEP16Log_event_writerPKcm
+func F__ZN9Log_event10write_dataEP16Log_event_writerPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13458 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13458
-func Fn13458(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN15Query_log_eventC2EP3THDPKcmbbbi github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN15Query_log_eventC2EP3THDPKcmbbbi
+func F__ZN15Query_log_eventC2EP3THDPKcmbbbi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn13459 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13459
-func Fn13459(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN26Query_compressed_log_eventD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN26Query_compressed_log_eventD2Ev
+func F__ZN26Query_compressed_log_eventD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13463 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13463
-func Fn13463(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__Z25decimal_operation_resultsiPKcS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25decimal_operation_resultsiPKcS0_
+func F__Z25decimal_operation_resultsiPKcS0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13475 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13475
-func Fn13475(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK10my_decimal16to_string_nativeEP6Stringjjcj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK10my_decimal16to_string_nativeEP6Stringjjcj
+func F__ZNK10my_decimal16to_string_nativeEP6Stringjjcj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn13493 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13493
-func Fn13493(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z14my_decimal2intjPK12st_decimal_tbPx18decimal_round_mode github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z14my_decimal2intjPK12st_decimal_tbPx18decimal_round_mode
+func F__Z14my_decimal2intjPK12st_decimal_tbPx18decimal_round_mode(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn13517 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13517
-func Fn13517(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK10my_decimal11to_longlongEb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK10my_decimal11to_longlongEb
+func F__ZNK10my_decimal11to_longlongEb(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn13520 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13520
-func Fn13520(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN10my_decimalC2EP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10my_decimalC2EP5Field
+func F__ZN10my_decimalC2EP5Field(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13522 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13522
-func Fn13522(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F_net_flush github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_net_flush
+func F_net_flush(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13528 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13528
-func Fn13528(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_net_write github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_my_net_write
+func F_my_net_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13536 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13536
-func Fn13536(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F_my_net_read_packet_reallen github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_net_read_packet_reallen
+func F_my_net_read_packet_reallen(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13560 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn13560
-func Fn13560(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z22sel_arg_range_seq_nextPvP18st_key_multi_range github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z22sel_arg_range_seq_nextPvP18st_key_multi_range
+func F__Z22sel_arg_range_seq_nextPvP18st_key_multi_range(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13566 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13566
-func Fn13566(m *base.Module, l0 int32) int32
+//go:linkname F__ZN7SEL_ARG13store_max_keyEP8KEY_PARTPPhPjjb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7SEL_ARG13store_max_keyEP8KEY_PARTPPhPjjb
+func F__ZN7SEL_ARG13store_max_keyEP8KEY_PARTPPhPjjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn13567 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13567
-func Fn13567(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN8SEL_TREEC2EPS_bP15RANGE_OPT_PARAM github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN8SEL_TREEC2EPS_bP15RANGE_OPT_PARAM
+func F__ZN8SEL_TREEC2EPS_bP15RANGE_OPT_PARAM(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13589 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn13589
-func Fn13589(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN7SEL_ARG19increment_use_countEl github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7SEL_ARG19increment_use_countEl
+func F__ZN7SEL_ARG19increment_use_countEl(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn13593 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13593
-func Fn13593(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL28enforce_sel_arg_weight_limitP15RANGE_OPT_PARAMjP7SEL_ARG github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL28enforce_sel_arg_weight_limitP15RANGE_OPT_PARAMjP7SEL_ARG
+func F__ZL28enforce_sel_arg_weight_limitP15RANGE_OPT_PARAMjP7SEL_ARG(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13595 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13595
-func Fn13595(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL22sel_trees_must_be_oredP15RANGE_OPT_PARAMP8SEL_TREES2_6BitmapILj64EE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL22sel_trees_must_be_oredP15RANGE_OPT_PARAMP8SEL_TREES2_6BitmapILj64EE
+func F__ZL22sel_trees_must_be_oredP15RANGE_OPT_PARAMP8SEL_TREES2_6BitmapILj64EE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn13601 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13601
-func Fn13601(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL6key_orP15RANGE_OPT_PARAMP7SEL_ARGS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL6key_orP15RANGE_OPT_PARAMP7SEL_ARGS2_
+func F__ZL6key_orP15RANGE_OPT_PARAMP7SEL_ARGS2_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13606 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn13606
-func Fn13606(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN10SQL_SELECTD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN10SQL_SELECTD2Ev
+func F__ZN10SQL_SELECTD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn13607 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13607
-func Fn13607(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZN18Json_writer_object3addEPKcS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN18Json_writer_object3addEPKcS1_
+func F__ZN18Json_writer_object3addEPKcS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13619 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13619
-func Fn13619(m *base.Module, l0 int32) int32
+//go:linkname F__ZN18Json_writer_object3addEPKcy github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN18Json_writer_object3addEPKcy
+func F__ZN18Json_writer_object3addEPKcy(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn13620 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13620
-func Fn13620(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN17Json_writer_arrayD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN17Json_writer_arrayD2Ev
+func F__ZN17Json_writer_arrayD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13629 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13629
-func Fn13629(m *base.Module, l0 int32)
+//go:linkname F__ZL19print_keyparts_nameP6StringPK16st_key_part_infojj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL19print_keyparts_nameP6StringPK16st_key_part_infojj
+func F__ZL19print_keyparts_nameP6StringPK16st_key_part_infojj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn13630 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13630
-func Fn13630(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN18Json_writer_object3addEPKcb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN18Json_writer_object3addEPKcb
+func F__ZN18Json_writer_object3addEPKcb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13632 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13632
-func Fn13632(m *base.Module, l0 int32) int32
+//go:linkname F__ZL8tree_andP15RANGE_OPT_PARAMP8SEL_TREES2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL8tree_andP15RANGE_OPT_PARAMP8SEL_TREES2_
+func F__ZL8tree_andP15RANGE_OPT_PARAMP8SEL_TREES2_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13641 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13641
-func Fn13641(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL36records_in_index_intersect_extensionP31st_partial_index_intersect_infoP18st_index_scan_info github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL36records_in_index_intersect_extensionP31st_partial_index_intersect_infoP18st_index_scan_info
+func F__ZL36records_in_index_intersect_extensionP31st_partial_index_intersect_infoP18st_index_scan_info(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn13650 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13650
-func Fn13650(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z22store_key_image_to_recP5FieldPhj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z22store_key_image_to_recP5FieldPhj
+func F__Z22store_key_image_to_recP5FieldPhj(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn13658 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn13658
-func Fn13658(m *base.Module, l0 int32) int32
+//go:linkname F__ZN14Item_bool_func12get_mm_partsEP15RANGE_OPT_PARAMP5FieldN9Item_func8FunctypeEP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN14Item_bool_func12get_mm_partsEP15RANGE_OPT_PARAMP5FieldN9Item_func8FunctypeEP4Item
+func F__ZN14Item_bool_func12get_mm_partsEP15RANGE_OPT_PARAMP5FieldN9Item_func8FunctypeEP4Item(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn13667 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13667
-func Fn13667(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN4Item21get_mm_tree_for_constEP15RANGE_OPT_PARAM github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN4Item21get_mm_tree_for_constEP15RANGE_OPT_PARAM
+func F__ZN4Item21get_mm_tree_for_constEP15RANGE_OPT_PARAM(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13668 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13668
-func Fn13668(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7SEL_ARG6insertEPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7SEL_ARG6insertEPS_
+func F__ZN7SEL_ARG6insertEPS_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13715 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13715
-func Fn13715(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7SEL_ARG11tree_deleteEPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7SEL_ARG11tree_deleteEPS_
+func F__ZN7SEL_ARG11tree_deleteEPS_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13722 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13722
-func Fn13722(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z25read_keys_and_merge_scansP3THDP5TABLE4ListI18QUICK_RANGE_SELECTEPS4_P11READ_RECORDbP6BitmapILj64EEPP6Unique github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25read_keys_and_merge_scansP3THDP5TABLE4ListI18QUICK_RANGE_SELECTEPS4_P11READ_RECORDbP6BitmapILj64EEPP6Unique
+func F__Z25read_keys_and_merge_scansP3THDP5TABLE4ListI18QUICK_RANGE_SELECTEPS4_P11READ_RECORDbP6BitmapILj64EEPP6Unique(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn13725 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13725
-func Fn13725(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL28sel_arg_and_weight_heuristicP15RANGE_OPT_PARAMP7SEL_ARGS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL28sel_arg_and_weight_heuristicP15RANGE_OPT_PARAMP7SEL_ARGS2_
+func F__ZL28sel_arg_and_weight_heuristicP15RANGE_OPT_PARAMP7SEL_ARGS2_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13748 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13748
-func Fn13748(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN7SEL_ARG9free_treeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7SEL_ARG9free_treeEv
+func F__ZN7SEL_ARG9free_treeEv(m *base.Module, l0 int32)
 
-//go:linkname Fn13767 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13767
-func Fn13767(m *base.Module, l0 int32) int32
+//go:linkname F__ZL9get_rangePP7SEL_ARGS1_S0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL9get_rangePP7SEL_ARGS1_S0_
+func F__ZL9get_rangePP7SEL_ARGS1_S0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13813 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn13813
-func Fn13813(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname F__ZL24subst_vcol_if_compatibleP18Vcol_subst_contextP14Item_bool_funcPP4ItemP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL24subst_vcol_if_compatibleP18Vcol_subst_contextP14Item_bool_funcPP4ItemP5Field
+func F__ZL24subst_vcol_if_compatibleP18Vcol_subst_contextP14Item_bool_funcPP4ItemP5Field(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn13822 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13822
-func Fn13822(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL15rr_handle_errorP11READ_RECORDi github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL15rr_handle_errorP11READ_RECORDi
+func F__ZL15rr_handle_errorP11READ_RECORDi(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn13910 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn13910
-func Fn13910(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F__Z16init_read_recordP11READ_RECORDP3THDP5TABLEP10SQL_SELECTP9SORT_INFOibb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z16init_read_recordP11READ_RECORDP3THDP5TABLEP10SQL_SELECTP9SORT_INFOibb
+func F__Z16init_read_recordP11READ_RECORDP3THDP5TABLEP10SQL_SELECTP9SORT_INFOibb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn13923 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13923
-func Fn13923(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z15end_read_recordP11READ_RECORD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z15end_read_recordP11READ_RECORD
+func F__Z15end_read_recordP11READ_RECORD(m *base.Module, l0 int32)
 
-//go:linkname Fn13924 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13924
-func Fn13924(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z20throw_bounds_warningP3THDPKcbbx github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z20throw_bounds_warningP3THDPKcbbx
+func F__Z20throw_bounds_warningP3THDPKcbbx(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
 
-//go:linkname Fn13925 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13925
-func Fn13925(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z20throw_bounds_warningP3THDPKcbd github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z20throw_bounds_warningP3THDPKcbd
+func F__Z20throw_bounds_warningP3THDPKcbd(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64) int32
 
-//go:linkname Fn13926 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13926
-func Fn13926(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN7set_varC2EP3THD13enum_var_typeP7sys_varPK25st_mysql_const_lex_stringP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7set_varC2EP3THD13enum_var_typeP7sys_varPK25st_mysql_const_lex_stringP4Item
+func F__ZN7set_varC2EP3THD13enum_var_typeP7sys_varPK25st_mysql_const_lex_stringP4Item(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn13934 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn13934
-func Fn13934(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN8Geometry9constructEP15Geometry_bufferPKcj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Geometry9constructEP15Geometry_bufferPKcj
+func F__ZN8Geometry9constructEP15Geometry_bufferPKcj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13940 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13940
-func Fn13940(m *base.Module, l0 int32)
+//go:linkname F__ZN15Gis_line_string14init_from_jsonEP16st_json_engine_tbP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN15Gis_line_string14init_from_jsonEP16st_json_engine_tbP6String
+func F__ZN15Gis_line_string14init_from_jsonEP16st_json_engine_tbP6String(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn13951 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13951
-func Fn13951(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__26vectorI11st_point_2dNS_9allocatorIS1_EEE9push_backB8ne200100ERKS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__26vectorI11st_point_2dNS_9allocatorIS1_EEE9push_backB8ne200100ERKS1_
+func F__ZNSt3__26vectorI11st_point_2dNS_9allocatorIS1_EEE9push_backB8ne200100ERKS1_(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn13954 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13954
-func Fn13954(m *base.Module, l0 int32) int32
+//go:linkname F__ZN27Stored_routine_creation_ctx12load_from_dbEP3THDPK23Database_qualified_nameP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN27Stored_routine_creation_ctx12load_from_dbEP3THDPK23Database_qualified_nameP5TABLE
+func F__ZN27Stored_routine_creation_ctx12load_from_dbEP3THDPK23Database_qualified_nameP5TABLE(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13960 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13960
-func Fn13960(m *base.Module, l0 int32)
+//go:linkname F__ZN15start_new_transD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN15start_new_transD2Ev
+func F__ZN15start_new_transD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn13962 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13962
-func Fn13962(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN12Item_splocal20append_value_for_logEP3THDP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12Item_splocal20append_value_for_logEP3THDP6String
+func F__ZN12Item_splocal20append_value_for_logEP3THDP6String(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13965 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn13965
-func Fn13965(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3THD12sp_eval_exprEP5FieldPP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3THD12sp_eval_exprEP5FieldPP4Item
+func F__ZN3THD12sp_eval_exprEP5FieldPP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13966 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn13966
-func Fn13966(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN17Lex_ident_routine21check_name_with_errorERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN17Lex_ident_routine21check_name_with_errorERK25st_mysql_const_lex_string
+func F__ZN17Lex_ident_routine21check_name_with_errorERK25st_mysql_const_lex_string(m *base.Module, l0 int32) int32
 
-//go:linkname Fn13969 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13969
-func Fn13969(m *base.Module, l0 int32)
+//go:linkname F__ZN7sp_head6createEP10sp_packagePK10Sp_handler22enum_sp_aggregate_typeyRK8Sql_pathP11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7sp_head6createEP10sp_packagePK10Sp_handler22enum_sp_aggregate_typeyRK8Sql_pathP11st_mem_root
+func F__ZN7sp_head6createEP10sp_packagePK10Sp_handler22enum_sp_aggregate_typeyRK8Sql_pathP11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
 
-//go:linkname Fn13970 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13970
-func Fn13970(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7sp_head7destroyEPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN7sp_head7destroyEPS_
+func F__ZN7sp_head7destroyEPS_(m *base.Module, l0 int32)
 
-//go:linkname Fn13973 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn13973
-func Fn13973(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN10sp_package7LexList14find_qualifiedERK25st_mysql_const_lex_string12enum_sp_type github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN10sp_package7LexList14find_qualifiedERK25st_mysql_const_lex_string12enum_sp_type
+func F__ZN10sp_package7LexList14find_qualifiedERK25st_mysql_const_lex_string12enum_sp_type(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn13975 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn13975
-func Fn13975(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN7sp_head14set_body_startEP3THDPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN7sp_head14set_body_startEP3THDPKc
+func F__ZN7sp_head14set_body_startEP3THDPKc(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14015 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14015
-func Fn14015(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7sp_head16execute_functionEP3THDPP4ItemjP5FieldPP11sp_rcontextP11Query_arena github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7sp_head16execute_functionEP3THDPP4ItemjP5FieldPP11sp_rcontextP11Query_arena
+func F__ZN7sp_head16execute_functionEP3THDPP4ItemjP5FieldPP11sp_rcontextP11Query_arena(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn14032 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14032
-func Fn14032(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7sp_head14push_backpatchEP3THDP8sp_instrP8sp_label github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7sp_head14push_backpatchEP3THDP8sp_instrP8sp_label
+func F__ZN7sp_head14push_backpatchEP3THDP8sp_instrP8sp_label(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14035 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14035
-func Fn14035(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN7sp_head9add_instrEP8sp_instr github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN7sp_head9add_instrEP8sp_instr
+func F__ZN7sp_head9add_instrEP8sp_instr(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14055 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14055
-func Fn14055(m *base.Module, l0 int32)
+//go:linkname F__ZN7sp_head9backpatchEP8sp_label github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7sp_head9backpatchEP8sp_label
+func F__ZN7sp_head9backpatchEP8sp_label(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn14061 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14061
-func Fn14061(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7sp_head18add_cont_backpatchEP17sp_instr_opt_meta github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN7sp_head18add_cont_backpatchEP17sp_instr_opt_meta
+func F__ZN7sp_head18add_cont_backpatchEP17sp_instr_opt_meta(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14062 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14062
-func Fn14062(m *base.Module, l0 int32)
+//go:linkname F__ZN12sp_lex_instrD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12sp_lex_instrD2Ev
+func F__ZN12sp_lex_instrD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14095 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14095
-func Fn14095(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN11sp_pcontext11pop_contextEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11sp_pcontext11pop_contextEv
+func F__ZN11sp_pcontext11pop_contextEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14118 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14118
-func Fn14118(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZNK11sp_pcontext13find_variableEPK25st_mysql_const_lex_stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK11sp_pcontext13find_variableEPK25st_mysql_const_lex_stringb
+func F__ZNK11sp_pcontext13find_variableEPK25st_mysql_const_lex_stringb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14142 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14142
-func Fn14142(m *base.Module, l0 int32)
+//go:linkname F__ZN11sp_pcontext10push_labelEP3THDPK25st_mysql_const_lex_stringjN8sp_label9enum_typeEP4ListIS5_E github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11sp_pcontext10push_labelEP3THDPK25st_mysql_const_lex_stringjN8sp_label9enum_typeEP4ListIS5_E
+func F__ZN11sp_pcontext10push_labelEP3THDPK25st_mysql_const_lex_stringjN8sp_label9enum_typeEP4ListIS5_E(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn14150 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14150
-func Fn14150(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN11sp_pcontext15find_goto_labelEPK25st_mysql_const_lex_stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11sp_pcontext15find_goto_labelEPK25st_mysql_const_lex_stringb
+func F__ZN11sp_pcontext15find_goto_labelEPK25st_mysql_const_lex_stringb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14160 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14160
-func Fn14160(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNK11sp_pcontext11find_cursorEPK25st_mysql_const_lex_stringPjb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK11sp_pcontext11find_cursorEPK25st_mysql_const_lex_stringPjb
+func F__ZNK11sp_pcontext11find_cursorEPK25st_mysql_const_lex_stringPjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14162 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14162
-func Fn14162(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN11sp_variable14find_row_fieldEPK25st_mysql_const_lex_stringS2_Pj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11sp_variable14find_row_fieldEPK25st_mysql_const_lex_stringS2_Pj
+func F__ZN11sp_variable14find_row_fieldEPK25st_mysql_const_lex_stringS2_Pj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14169 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14169
-func Fn14169(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN19Sp_rcontext_handler24get_open_cursor_or_errorEP3THDRK15sp_rcontext_ref github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN19Sp_rcontext_handler24get_open_cursor_or_errorEP3THDRK15sp_rcontext_ref
+func F__ZN19Sp_rcontext_handler24get_open_cursor_or_errorEP3THDRK15sp_rcontext_ref(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14196 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn14196
-func Fn14196(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN11sp_rcontextD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11sp_rcontextD2Ev
+func F__ZN11sp_rcontextD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn14207 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14207
-func Fn14207(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN11sp_rcontext22set_variable_row_fieldEP3THDjjPP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11sp_rcontext22set_variable_row_fieldEP3THDjjPP4Item
+func F__ZN11sp_rcontext22set_variable_row_fieldEP3THDjjPP4Item(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn14208 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14208
-func Fn14208(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN11sp_rcontext35set_variable_composite_field_by_keyEP3THDjRK25st_mysql_const_lex_stringS4_PP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11sp_rcontext35set_variable_composite_field_by_keyEP3THDjRK25st_mysql_const_lex_stringS4_PP4Item
+func F__ZN11sp_rcontext35set_variable_composite_field_by_keyEP3THDjRK25st_mysql_const_lex_stringS4_PP4Item(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn14212 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14212
-func Fn14212(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9sp_cursor5fetchEP3THDP4ListI15sp_fetch_targetEb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN9sp_cursor5fetchEP3THDP4ListI15sp_fetch_targetEb
+func F__ZN9sp_cursor5fetchEP3THDP4ListI15sp_fetch_targetEb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14223 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14223
-func Fn14223(m *base.Module, l0 int32)
+//go:linkname F__Z17wild_case_comparePK15charset_info_stPKcS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17wild_case_comparePK15charset_info_stPKcS3_
+func F__Z17wild_case_comparePK15charset_info_stPKcS3_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14230 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14230
-func Fn14230(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZL25server_mpvio_write_packetP13st_plugin_vioPKhi github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL25server_mpvio_write_packetP13st_plugin_vioPKhi
+func F__ZL25server_mpvio_write_packetP13st_plugin_vioPKhi(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14231 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14231
-func Fn14231(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__Z10open_tableP3THDP10TABLE_LISTP18Open_table_context github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z10open_tableP3THDP10TABLE_LISTP18Open_table_context
+func F__Z10open_tableP3THDP10TABLE_LISTP18Open_table_context(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14235 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14235
-func Fn14235(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F__Z19close_thread_tablesP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z19close_thread_tablesP3THD
+func F__Z19close_thread_tablesP3THD(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14238 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn14238
-func Fn14238(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z12unique_tableP3THDP10TABLE_LISTS2_j github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z12unique_tableP3THDP10TABLE_LISTS2_j
+func F__Z12unique_tableP3THDP10TABLE_LISTS2_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14248 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14248
-func Fn14248(m *base.Module, l0 int32)
+//go:linkname F__Z29update_non_unique_table_errorP10TABLE_LISTPKcS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z29update_non_unique_table_errorP10TABLE_LISTPKcS0_
+func F__Z29update_non_unique_table_errorP10TABLE_LISTPKcS0_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14291 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14291
-func Fn14291(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN18Locked_tables_list5resetEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN18Locked_tables_list5resetEv
+func F__ZN18Locked_tables_list5resetEv(m *base.Module, l0 int32)
 
-//go:linkname Fn14297 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn14297
-func Fn14297(m *base.Module, l0 int32) int32
+//go:linkname F__Z16lock_table_namesP3THDRK14DDL_options_stP10TABLE_LISTS5_mj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z16lock_table_namesP3THDRK14DDL_options_stP10TABLE_LISTS5_mj
+func F__Z16lock_table_namesP3THDRK14DDL_options_stP10TABLE_LISTS5_mj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn14298 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn14298
-func Fn14298(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z11open_ltableP3THDP10TABLE_LIST13thr_lock_typej github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z11open_ltableP3THDP10TABLE_LIST13thr_lock_typej
+func F__Z11open_ltableP3THDP10TABLE_LIST13thr_lock_typej(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14315 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14315
-func Fn14315(m *base.Module, l0 int32)
+//go:linkname F__Z11open_tablesP3THDRK14DDL_options_stPP10TABLE_LISTPjjP19Prelocking_strategy github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z11open_tablesP3THDRK14DDL_options_stPP10TABLE_LISTPjjP19Prelocking_strategy
+func F__Z11open_tablesP3THDRK14DDL_options_stPP10TABLE_LISTPjjP19Prelocking_strategy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn14344 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14344
-func Fn14344(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z19find_field_in_tableP3THDP5TABLERK16Lex_ident_columnbPt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z19find_field_in_tableP3THDP5TABLERK16Lex_ident_columnbPt
+func F__Z19find_field_in_tableP3THDP5TABLERK16Lex_ident_columnbPt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn14348 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14348
-func Fn14348(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z20find_field_in_tablesP3THDP10Item_identP10TABLE_LISTS4_P4ListIS3_EPP4Item27find_item_error_report_typebb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20find_field_in_tablesP3THDP10Item_identP10TABLE_LISTS4_P4ListIS3_EPP4Item27find_item_error_report_typebb
+func F__Z20find_field_in_tablesP3THDP10Item_identP10TABLE_LISTS4_P4ListIS3_EPP4Item27find_item_error_report_typebb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn14352 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14352
-func Fn14352(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z12setup_fieldsP3THD20Bounds_checked_arrayIP4ItemER4ListIS2_E17enum_column_usagePS6_S9_b9THD_WHERE github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z12setup_fieldsP3THD20Bounds_checked_arrayIP4ItemER4ListIS2_E17enum_column_usagePS6_S9_b9THD_WHERE
+func F__Z12setup_fieldsP3THD20Bounds_checked_arrayIP4ItemER4ListIS2_E17enum_column_usagePS6_S9_b9THD_WHERE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn14395 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14395
-func Fn14395(m *base.Module, l0 int32) int32
+//go:linkname F__Z22setup_returning_fieldsP3THDP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z22setup_returning_fieldsP3THDP10TABLE_LIST
+func F__Z22setup_returning_fieldsP3THDP10TABLE_LIST(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14399 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14399
-func Fn14399(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z12setup_tablesP3THDP23Name_resolution_contextP4ListI10TABLE_LISTEPS4_RS5_bb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z12setup_tablesP3THDP23Name_resolution_contextP4ListI10TABLE_LISTEPS4_RS5_bb
+func F__Z12setup_tablesP3THDP23Name_resolution_contextP4ListI10TABLE_LISTEPS4_RS5_bb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn14401 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14401
-func Fn14401(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z11setup_condsP3THDP10TABLE_LISTR4ListIS1_EPP4ItemPS3_IS6_E github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z11setup_condsP3THDP10TABLE_LISTR4ListIS1_EPP4ItemPS3_IS6_E
+func F__Z11setup_condsP3THDP10TABLE_LISTR4ListIS1_EPP4ItemPS3_IS6_E(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14416 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14416
-func Fn14416(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL30vers_update_or_validate_fieldsP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL30vers_update_or_validate_fieldsP5TABLE
+func F__ZL30vers_update_or_validate_fieldsP5TABLE(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14429 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14429
-func Fn14429(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z33switch_to_nullable_trigger_fieldsR4ListI4ItemEP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z33switch_to_nullable_trigger_fieldsR4ListI4ItemEP5TABLE
+func F__Z33switch_to_nullable_trigger_fieldsR4ListI4ItemEP5TABLE(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn14430 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14430
-func Fn14430(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z27open_system_tables_for_readP3THDP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z27open_system_tables_for_readP3THDP10TABLE_LIST
+func F__Z27open_system_tables_for_readP3THDP10TABLE_LIST(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14432 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14432
-func Fn14432(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z28dynamic_column_error_message23enum_dyncol_func_result github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z28dynamic_column_error_message23enum_dyncol_func_result
+func F__Z28dynamic_column_error_message23enum_dyncol_func_result(m *base.Module, l0 int32)
 
-//go:linkname Fn14446 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14446
-func Fn14446(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN5TABLE12hlindex_openEj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN5TABLE12hlindex_openEj
+func F__ZN5TABLE12hlindex_openEj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14454 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14454
-func Fn14454(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN5TABLE12hlindex_lockEj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN5TABLE12hlindex_lockEj
+func F__ZN5TABLE12hlindex_lockEj(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14473 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14473
-func Fn14473(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN5TABLE16unlock_hlindexesEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN5TABLE16unlock_hlindexesEv
+func F__ZN5TABLE16unlock_hlindexesEv(m *base.Module, l0 int32)
 
-//go:linkname Fn14492 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14492
-func Fn14492(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN11Query_cache8try_lockEP3THDNS_19Cache_try_lock_modeE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11Query_cache8try_lockEP3THDNS_19Cache_try_lock_modeE
+func F__ZN11Query_cache8try_lockEP3THDNS_19Cache_try_lock_modeE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14504 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14504
-func Fn14504(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN11Query_cache10free_cacheEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11Query_cache10free_cacheEv
+func F__ZN11Query_cache10free_cacheEv(m *base.Module)
 
-//go:linkname Fn14540 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14540
-func Fn14540(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN11Query_cache19free_query_internalEP17Query_cache_block github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11Query_cache19free_query_internalEP17Query_cache_block
+func F__ZN11Query_cache19free_query_internalEP17Query_cache_block(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn14542 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14542
-func Fn14542(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN11Query_cache16invalidate_tableEP3THDPhm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11Query_cache16invalidate_tableEP3THDPhm
+func F__ZN11Query_cache16invalidate_tableEP3THDPhm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14560 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14560
-func Fn14560(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_my_get_stack_bounds github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F_my_get_stack_bounds
+func F_my_get_stack_bounds(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14584 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14584
-func Fn14584(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN14Item_subselect18recalc_used_tablesEP13st_select_lexb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN14Item_subselect18recalc_used_tablesEP13st_select_lexb
+func F__ZN14Item_subselect18recalc_used_tablesEP13st_select_lexb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn14622 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14622
-func Fn14622(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN14Item_subselect5printEP6String15enum_query_type github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN14Item_subselect5printEP6String15enum_query_type
+func F__ZN14Item_subselect5printEP6String15enum_query_type(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14649 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14649
-func Fn14649(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname F__ZN14Item_subselectD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN14Item_subselectD2Ev
+func F__ZN14Item_subselectD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14667 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn14667
-func Fn14667(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
+//go:linkname F__ZN4JOINC2EP3THDR4ListI4ItemEyP13select_result github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN4JOINC2EP3THDR4ListI4ItemEyP13select_result
+func F__ZN4JOINC2EP3THDR4ListI4ItemEyP13select_result(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn14691 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14691
-func Fn14691(m *base.Module, l0 int32)
+//go:linkname F__ZN9store_key4copyEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN9store_key4copyEP3THD
+func F__ZN9store_key4copyEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14693 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn14693
-func Fn14693(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__Z8pack_rowP5TABLEPK9st_bitmapPhPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z8pack_rowP5TABLEPK9st_bitmapPhPKh
+func F__Z8pack_rowP5TABLEPK9st_bitmapPhPKh(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn14710 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14710
-func Fn14710(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK13Key_part_spec25check_key_length_for_blobEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK13Key_part_spec25check_key_length_for_blobEv
+func F__ZNK13Key_part_spec25check_key_length_for_blobEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14728 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14728
-func Fn14728(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F_thd_get_ha_data github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_thd_get_ha_data
+func F_thd_get_ha_data(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14786 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn14786
-func Fn14786(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F_thd_set_ha_data github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_thd_set_ha_data
+func F_thd_set_ha_data(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn14792 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14792
-func Fn14792(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN3THD14awake_no_mutexE12killed_stateiPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3THD14awake_no_mutexE12killed_stateiPKc
+func F__ZN3THD14awake_no_mutexE12killed_stateiPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn14802 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn14802
-func Fn14802(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZN9StatementC2EP3LEXP11st_mem_rootN11Query_arena10enum_stateEm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN9StatementC2EP3LEXP11st_mem_rootN11Query_arena10enum_stateEm
+func F__ZN9StatementC2EP3LEXP11st_mem_rootN11Query_arena10enum_stateEm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn14812 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14812
-func Fn14812(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN3THD4initEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN3THD4initEv
+func F__ZN3THD4initEv(m *base.Module, l0 int32)
 
-//go:linkname Fn14837 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14837
-func Fn14837(m *base.Module, l0 int32) int32
+//go:linkname F__ZN15sp_cursor_arrayD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN15sp_cursor_arrayD2Ev
+func F__ZN15sp_cursor_arrayD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn14846 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14846
-func Fn14846(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN9StatementD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN9StatementD2Ev
+func F__ZN9StatementD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn14851 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn14851
-func Fn14851(m *base.Module)
+//go:linkname F_thd_alloc github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F_thd_alloc
+func F_thd_alloc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn14854 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn14854
-func Fn14854(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_thd_strmake github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_thd_strmake
+func F_thd_strmake(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn14861 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14861
-func Fn14861(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN3THD14update_charsetEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN3THD14update_charsetEv
+func F__ZN3THD14update_charsetEv(m *base.Module, l0 int32)
 
-//go:linkname Fn14878 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn14878
-func Fn14878(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3THD12reset_killedEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN3THD12reset_killedEv
+func F__ZN3THD12reset_killedEv(m *base.Module, l0 int32)
 
-//go:linkname Fn14932 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn14932
-func Fn14932(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN3THDD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3THDD2Ev
+func F__ZN3THDD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15076 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn15076
-func Fn15076(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
+//go:linkname F_thd_kill_level github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_thd_kill_level
+func F_thd_kill_level(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15090 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn15090
-func Fn15090(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3THD31killed_for_exceeding_limit_rowsEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN3THD31killed_for_exceeding_limit_rowsEv
+func F__ZN3THD31killed_for_exceeding_limit_rowsEv(m *base.Module, l0 int32)
 
-//go:linkname Fn15098 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15098
-func Fn15098(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int64, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__ZN11Query_arena10free_itemsEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11Query_arena10free_itemsEv
+func F__ZN11Query_arena10free_itemsEv(m *base.Module, l0 int32)
 
-//go:linkname Fn15101 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn15101
-func Fn15101(m *base.Module, l0 int32) int32
+//go:linkname F__ZNK3THD18to_ident_sys_allocEP16Lex_ident_sys_stPK16Lex_ident_cli_st github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK3THD18to_ident_sys_allocEP16Lex_ident_sys_stPK16Lex_ident_cli_st
+func F__ZNK3THD18to_ident_sys_allocEP16Lex_ident_sys_stPK16Lex_ident_cli_st(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15119 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15119
-func Fn15119(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN3THD17add_changed_tableEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN3THD17add_changed_tableEPKcm
+func F__ZN3THD17add_changed_tableEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15141 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn15141
-func Fn15141(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3THD19send_explain_fieldsEP13select_resulthb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3THD19send_explain_fieldsEP13select_resulthb
+func F__ZN3THD19send_explain_fieldsEP13select_resulthb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15161 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15161
-func Fn15161(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64, l7 int64, l8 int32, l9 int32, l10 int32) int32
+//go:linkname F__ZN16Item_change_list33nocheck_register_item_tree_changeEPP4ItemS1_P11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN16Item_change_list33nocheck_register_item_tree_changeEPP4ItemS1_P11st_mem_root
+func F__ZN16Item_change_list33nocheck_register_item_tree_changeEPP4ItemS1_P11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn15162 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15162
-func Fn15162(m *base.Module, l0 int32) float64
+//go:linkname F__ZN11Query_arena33to_ident_db_opt_casedn_with_errorERK25st_mysql_const_lex_stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11Query_arena33to_ident_db_opt_casedn_with_errorERK25st_mysql_const_lex_stringb
+func F__ZN11Query_arena33to_ident_db_opt_casedn_with_errorERK25st_mysql_const_lex_stringb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn15166 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15166
-func Fn15166(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNK9my_var_sp12get_rcontextEP11sp_rcontext github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK9my_var_sp12get_rcontextEP11sp_rcontext
+func F__ZNK9my_var_sp12get_rcontextEP11sp_rcontext(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15167 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15167
-func Fn15167(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3THD12get_variableERK16sp_rcontext_addr github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN3THD12get_variableERK16sp_rcontext_addr
+func F__ZN3THD12get_variableERK16sp_rcontext_addr(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15168 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15168
-func Fn15168(m *base.Module, l0 int32) int32
+//go:linkname F__Z9reset_thdP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z9reset_thdP3THD
+func F__Z9reset_thdP3THD(m *base.Module, l0 int32)
 
-//go:linkname Fn15191 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15191
-func Fn15191(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int64, l9 int32, l10 int32)
+//go:linkname F__Z24thd_get_query_start_dataP3THDPc github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z24thd_get_query_start_dataP3THDPc
+func F__Z24thd_get_query_start_dataP3THDPc(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15207 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15207
-func Fn15207(m *base.Module, l0 int32, l1 int32)
+//go:linkname F_thd_wait_begin github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F_thd_wait_begin
+func F_thd_wait_begin(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15218 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15218
-func Fn15218(m *base.Module, l0 int32) int32
+//go:linkname F_thd_wait_end github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F_thd_wait_end
+func F_thd_wait_end(m *base.Module, l0 int32)
 
-//go:linkname Fn15220 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn15220
-func Fn15220(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN3THD25reset_sub_statement_stateEP19Sub_statement_statej github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN3THD25reset_sub_statement_stateEP19Sub_statement_statej
+func F__ZN3THD25reset_sub_statement_stateEP19Sub_statement_statej(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15222 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15222
-func Fn15222(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN3THD27restore_sub_statement_stateEP19Sub_statement_state github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN3THD27restore_sub_statement_stateEP19Sub_statement_state
+func F__ZN3THD27restore_sub_statement_stateEP19Sub_statement_state(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15229 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15229
-func Fn15229(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN3THD41commit_whole_transaction_and_close_tablesEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN3THD41commit_whole_transaction_and_close_tablesEv
+func F__ZN3THD41commit_whole_transaction_and_close_tablesEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15232 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15232
-func Fn15232(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN15start_new_transC2EP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN15start_new_transC2EP3THD
+func F__ZN15start_new_transC2EP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15248 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15248
-func Fn15248(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN15start_new_trans23restore_old_transactionEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN15start_new_trans23restore_old_transactionEv
+func F__ZN15start_new_trans23restore_old_transactionEv(m *base.Module, l0 int32)
 
-//go:linkname Fn15265 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15265
-func Fn15265(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN12_GLOBAL__N_115Row_data_memoryD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12_GLOBAL__N_115Row_data_memoryD2Ev
+func F__ZN12_GLOBAL__N_115Row_data_memoryD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn15268 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15268
-func Fn15268(m *base.Module, l0 int32) int32
+//go:linkname F__Z25binlog_prepare_row_imagesP5TABLE21enum_binlog_row_image github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25binlog_prepare_row_imagesP5TABLE21enum_binlog_row_image
+func F__Z25binlog_prepare_row_imagesP5TABLE21enum_binlog_row_image(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15271 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15271
-func Fn15271(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3THD21issue_unsafe_warningsEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3THD21issue_unsafe_warningsEv
+func F__ZN3THD21issue_unsafe_warningsEv(m *base.Module, l0 int32)
 
-//go:linkname Fn15273 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15273
-func Fn15273(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN15wait_for_commit22wait_for_prior_commit2EP3THDb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN15wait_for_commit22wait_for_prior_commit2EP3THDb
+func F__ZN15wait_for_commit22wait_for_prior_commit2EP3THDb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15275 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15275
-func Fn15275(m *base.Module, l0 int32)
+//go:linkname F__Z19load_db_opt_by_nameP3THDPKcP23Schema_specification_st github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z19load_db_opt_by_nameP3THDPKcP23Schema_specification_st
+func F__Z19load_db_opt_by_nameP3THDPKcP23Schema_specification_st(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15286 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15286
-func Fn15286(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z15mysql_change_dbP3THDRK25st_mysql_const_lex_stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z15mysql_change_dbP3THDRK25st_mysql_const_lex_stringb
+func F__Z15mysql_change_dbP3THDRK25st_mysql_const_lex_stringb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15292 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15292
-func Fn15292(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname F__Z19mysql_opt_change_dbP3THDRK25st_mysql_const_lex_stringP19st_mysql_lex_stringbPb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19mysql_opt_change_dbP3THDRK25st_mysql_const_lex_stringP19st_mysql_lex_stringbPb
+func F__Z19mysql_opt_change_dbP3THDRK25st_mysql_const_lex_stringP19st_mysql_lex_stringbPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn15352 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15352
-func Fn15352(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN7handler19ha_index_or_rnd_endEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7handler19ha_index_or_rnd_endEv
+func F__ZN7handler19ha_index_or_rnd_endEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15354 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15354
-func Fn15354(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z20mysql_handle_derivedP3LEXj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z20mysql_handle_derivedP3LEXj
+func F__Z20mysql_handle_derivedP3LEXj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15377 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15377
-func Fn15377(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN16Diagnostics_areaC2Eybb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN16Diagnostics_areaC2Eybb
+func F__ZN16Diagnostics_areaC2Eybb(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn15379 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15379
-func Fn15379(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN12Warning_infoD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12Warning_infoD2Ev
+func F__ZN12Warning_infoD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn15403 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15403
-func Fn15403(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__ZN12Warning_info5clearEy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN12Warning_info5clearEy
+func F__ZN12Warning_info5clearEy(m *base.Module, l0 int32, l1 int64)
 
-//go:linkname Fn15432 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15432
-func Fn15432(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc
+func F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn15443 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15443
-func Fn15443(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz
+func F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn15486 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15486
-func Fn15486(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z8err_convPcjPKcjPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z8err_convPcjPKcjPK15charset_info_st
+func F__Z8err_convPcjPKcjPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn15487 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15487
-func Fn15487(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL20mysql_ha_close_tableP11SQL_HANDLER github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL20mysql_ha_close_tableP11SQL_HANDLER
+func F__ZL20mysql_ha_close_tableP11SQL_HANDLER(m *base.Module, l0 int32)
 
-//go:linkname Fn15488 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15488
-func Fn15488(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZL19check_insert_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bbPy github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL19check_insert_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bbPy
+func F__ZL19check_insert_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bbPy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn15495 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15495
-func Fn15495(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZL19check_update_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bPy github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL19check_update_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bPy
+func F__ZL19check_update_fieldsP3THDP10TABLE_LISTR4ListI4ItemES6_bPy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15502 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15502
-func Fn15502(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z36check_duplic_insert_without_overlapsP3THDP5TABLE15enum_duplicates github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z36check_duplic_insert_without_overlapsP3THDP5TABLE15enum_duplicates
+func F__Z36check_duplic_insert_without_overlapsP3THDP5TABLE15enum_duplicates(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15509 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15509
-func Fn15509(m *base.Module, l0 int32, l1 float64)
+//go:linkname F__Z11dd_frm_typeP3THDPcP25st_mysql_const_lex_stringP34st_mysql_const_unsigned_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z11dd_frm_typeP3THDPcP25st_mysql_const_lex_stringP34st_mysql_const_unsigned_lex_string
+func F__Z11dd_frm_typeP3THDPcP25st_mysql_const_lex_stringP34st_mysql_const_unsigned_lex_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15511 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15511
-func Fn15511(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN15Grant_privilege15set_object_nameEP3THDRK17Grant_object_nameP13st_select_lex11privilege_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN15Grant_privilege15set_object_nameEP3THDRK17Grant_object_nameP13st_select_lex11privilege_t
+func F__ZN15Grant_privilege15set_object_nameEP3THDRK17Grant_object_nameP13st_select_lex11privilege_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64) int32
 
-//go:linkname Fn15512 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15512
-func Fn15512(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3LEX11parse_errorEj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3LEX11parse_errorEj
+func F__ZN3LEX11parse_errorEj(m *base.Module, l0 int32)
 
-//go:linkname Fn15513 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15513
-func Fn15513(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZN3LEX16main_select_pushEb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN3LEX16main_select_pushEb
+func F__ZN3LEX16main_select_pushEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15514 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15514
-func Fn15514(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3LEXC2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN3LEXC2Ev
+func F__ZN3LEXC2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15518 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15518
-func Fn15518(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z26sp_create_assignment_instrP3THDbb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z26sp_create_assignment_instrP3THDbb
+func F__Z26sp_create_assignment_instrP3THDbb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15524 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15524
-func Fn15524(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN18st_select_lex_unit14set_nest_levelEi github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN18st_select_lex_unit14set_nest_levelEi
+func F__ZN18st_select_lex_unit14set_nest_levelEi(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15525 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15525
-func Fn15525(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z9lex_startP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z9lex_startP3THD
+func F__Z9lex_startP3THD(m *base.Module, l0 int32)
 
-//go:linkname Fn15531 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn15531
-func Fn15531(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZN15LEX_MASTER_INFO5resetEb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN15LEX_MASTER_INFO5resetEb
+func F__ZN15LEX_MASTER_INFO5resetEb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15539 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15539
-func Fn15539(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F__Z7lex_endP3LEX github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z7lex_endP3LEX
+func F__Z7lex_endP3LEX(m *base.Module, l0 int32)
 
-//go:linkname Fn15545 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15545
-func Fn15545(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN16Lex_input_stream4initEP3THDPcm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN16Lex_input_stream4initEP3THDPcm
+func F__ZN16Lex_input_stream4initEP3THDPcm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15575 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15575
-func Fn15575(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_my_wc_mb_utf8mb3_escape github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_my_wc_mb_utf8mb3_escape
+func F_my_wc_mb_utf8mb3_escape(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15585 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15585
-func Fn15585(m *base.Module, l0 int32)
+//go:linkname F__ZN10Yacc_stateD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10Yacc_stateD2Ev
+func F__ZN10Yacc_stateD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn15588 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15588
-func Fn15588(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13st_select_lex10test_limitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN13st_select_lex10test_limitEv
+func F__ZN13st_select_lex10test_limitEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15590 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15590
-func Fn15590(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN13st_select_lex16add_item_to_listEP3THDP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN13st_select_lex16add_item_to_listEP3THDP4Item
+func F__ZN13st_select_lex16add_item_to_listEP3THDP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15640 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15640
-func Fn15640(m *base.Module, l0 int32)
+//go:linkname F__ZN18st_select_lex_unit5printEP6String15enum_query_type github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN18st_select_lex_unit5printEP6String15enum_query_type
+func F__ZN18st_select_lex_unit5printEP6String15enum_query_type(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15641 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15641
-func Fn15641(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3LEX10copy_db_toEP25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN3LEX10copy_db_toEP25st_mysql_const_lex_string
+func F__ZN3LEX10copy_db_toEP25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15647 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15647
-func Fn15647(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN18st_select_lex_unit9set_limitEP13st_select_lex github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN18st_select_lex_unit9set_limitEP13st_select_lex
+func F__ZN18st_select_lex_unit9set_limitEP13st_select_lex(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15657 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15657
-func Fn15657(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN3LEX32restore_backup_query_tables_listEP17Query_tables_list github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3LEX32restore_backup_query_tables_listEP17Query_tables_list
+func F__ZN3LEX32restore_backup_query_tables_listEP17Query_tables_list(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn15658 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15658
-func Fn15658(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN13st_select_lex23fix_prepare_informationEP3THDPP4ItemS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN13st_select_lex23fix_prepare_informationEP3THDPP4ItemS4_
+func F__ZN13st_select_lex23fix_prepare_informationEP3THDPP4ItemS4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn15665 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn15665
-func Fn15665(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+//go:linkname F__ZN13st_select_lex18set_unique_excludeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN13st_select_lex18set_unique_excludeEv
+func F__ZN13st_select_lex18set_unique_excludeEv(m *base.Module, l0 int32)
 
-//go:linkname Fn15667 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15667
-func Fn15667(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3LEX25restore_set_statement_varEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN3LEX25restore_set_statement_varEv
+func F__ZN3LEX25restore_set_statement_varEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15671 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15671
-func Fn15671(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3LEX10alloc_unitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3LEX10alloc_unitEv
+func F__ZN3LEX10alloc_unitEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15675 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15675
-func Fn15675(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZNK3LEX13find_variableEPK25st_mysql_const_lex_stringPP11sp_pcontextPPK19Sp_rcontext_handler github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK3LEX13find_variableEPK25st_mysql_const_lex_stringPP11sp_pcontextPPK19Sp_rcontext_handler
+func F__ZNK3LEX13find_variableEPK25st_mysql_const_lex_stringPP11sp_pcontextPPK19Sp_rcontext_handler(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15735 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15735
-func Fn15735(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3LEX48sp_variable_declarations_cursor_rowtype_finalizeEP3THDijP4ItemRK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN3LEX48sp_variable_declarations_cursor_rowtype_finalizeEP3THDijP4ItemRK25st_mysql_const_lex_string
+func F__ZN3LEX48sp_variable_declarations_cursor_rowtype_finalizeEP3THDijP4ItemRK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15745 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15745
-func Fn15745(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN3LEX47sp_variable_declarations_table_rowtype_finalizeEP3THDiRK25st_mysql_const_lex_stringS4_P4ItemS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3LEX47sp_variable_declarations_table_rowtype_finalizeEP3THDiRK25st_mysql_const_lex_stringS4_P4ItemS4_
+func F__ZN3LEX47sp_variable_declarations_table_rowtype_finalizeEP3THDiRK25st_mysql_const_lex_stringS4_P4ItemS4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn15746 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15746
-func Fn15746(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN3LEX21stmt_prepare_validateEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN3LEX21stmt_prepare_validateEPKc
+func F__ZN3LEX21stmt_prepare_validateEPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15756 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15756
-func Fn15756(m *base.Module, l0 int32, l1 float64, l2 float64) int32
+//go:linkname F__ZN3LEX12make_sp_nameEP3THDRK16Lex_ident_sys_stb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3LEX12make_sp_nameEP3THDRK16Lex_ident_sys_stb
+func F__ZN3LEX12make_sp_nameEP3THDRK16Lex_ident_sys_stb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15774 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15774
-func Fn15774(m *base.Module, l0 int32)
+//go:linkname F__ZN3LEX17sp_change_contextEP3THDPK11sp_pcontextb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3LEX17sp_change_contextEP3THDPK11sp_pcontextb
+func F__ZN3LEX17sp_change_contextEP3THDPK11sp_pcontextb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15782 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15782
-func Fn15782(m *base.Module, l0 int32, l1 float64, l2 float64, l3 int32) int32
+//go:linkname F__ZN3LEX23create_item_ident_fieldEP3THDRK16Lex_ident_sys_stS4_S4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN3LEX23create_item_ident_fieldEP3THDRK16Lex_ident_sys_stS4_S4_
+func F__ZN3LEX23create_item_ident_fieldEP3THDRK16Lex_ident_sys_stS4_S4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn15800 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15800
-func Fn15800(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int64
+//go:linkname F__ZN3LEX17create_item_identEP3THDPK16Lex_ident_cli_stS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN3LEX17create_item_identEP3THDPK16Lex_ident_cli_stS4_
+func F__ZN3LEX17create_item_identEP3THDPK16Lex_ident_cli_stS4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15815 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15815
-func Fn15815(m *base.Module, l0 int32)
+//go:linkname F__ZN3LEX28mark_item_ident_for_ora_joinEP3THDP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN3LEX28mark_item_ident_for_ora_joinEP3THDP4Item
+func F__ZN3LEX28mark_item_ident_for_ora_joinEP3THDP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15816 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15816
-func Fn15816(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN3LEX20call_statement_startEP3THDP7sp_name github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN3LEX20call_statement_startEP3THDP7sp_name
+func F__ZN3LEX20call_statement_startEP3THDP7sp_name(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15833 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15833
-func Fn15833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN3LEX27make_item_func_call_genericEP3THDRK12Lex_ident_dbRK17Lex_ident_routineP4ListI4ItemE github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN3LEX27make_item_func_call_genericEP3THDRK12Lex_ident_dbRK17Lex_ident_routineP4ListI4ItemE
+func F__ZN3LEX27make_item_func_call_genericEP3THDRK12Lex_ident_dbRK17Lex_ident_routineP4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15838 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15838
-func Fn15838(m *base.Module, l0 int32)
+//go:linkname F__ZNK11Lex_trim_st23make_item_func_trim_stdEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK11Lex_trim_st23make_item_func_trim_stdEP3THD
+func F__ZNK11Lex_trim_st23make_item_func_trim_stdEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15841 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15841
-func Fn15841(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z28get_corresponding_field_pairP4ItemR4ListI10Field_pairE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z28get_corresponding_field_pairP4ItemR4ListI10Field_pairE
+func F__Z28get_corresponding_field_pairP4ItemR4ListI10Field_pairE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15847 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15847
-func Fn15847(m *base.Module, l0 int32) int32
+//go:linkname F__ZN3LEX21add_table_foreign_keyEPK25st_mysql_const_lex_stringS2_P11Table_ident11DDL_options github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN3LEX21add_table_foreign_keyEPK25st_mysql_const_lex_stringS2_P11Table_ident11DDL_options
+func F__ZN3LEX21add_table_foreign_keyEPK25st_mysql_const_lex_stringS2_P11Table_ident11DDL_options(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn15855 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15855
-func Fn15855(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN16Parser_templates3OR7I21Optimizer_hint_parserNS1_16Index_level_hintENS1_16Table_level_hintENS1_12Qb_name_hintENS1_23Max_execution_time_hintENS1_13Semijoin_hintENS1_13Subquery_hintENS1_15Join_order_hintEEC2EPS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN16Parser_templates3OR7I21Optimizer_hint_parserNS1_16Index_level_hintENS1_16Table_level_hintENS1_12Qb_name_hintENS1_23Max_execution_time_hintENS1_13Semijoin_hintENS1_13Subquery_hintENS1_15Join_order_hintEEC2EPS1_
+func F__ZN16Parser_templates3OR7I21Optimizer_hint_parserNS1_16Index_level_hintENS1_16Table_level_hintENS1_12Qb_name_hintENS1_23Max_execution_time_hintENS1_13Semijoin_hintENS1_13Subquery_hintENS1_15Join_order_hintEEC2EPS1_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15866 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15866
-func Fn15866(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z13get_key_cachePK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z13get_key_cachePK25st_mysql_const_lex_string
+func F__Z13get_key_cachePK25st_mysql_const_lex_string(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15890 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15890
-func Fn15890(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN9base_list4copyEPKS_P11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN9base_list4copyEPKS_P11st_mem_root
+func F__ZN9base_list4copyEPKS_P11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15900 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15900
-func Fn15900(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z17my_locale_by_nameRK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17my_locale_by_nameRK25st_mysql_const_lex_string
+func F__Z17my_locale_by_nameRK25st_mysql_const_lex_string(m *base.Module, l0 int32) int32
 
-//go:linkname Fn15902 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15902
-func Fn15902(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z22memorize_variant_topicP3THDP5TABLEiP13st_find_fieldP4ListI6StringEPS6_S9_S9_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z22memorize_variant_topicP3THDP5TABLEiP13st_find_fieldP4ListI6StringEPS6_S9_S9_
+func F__Z22memorize_variant_topicP3THDP5TABLEiP13st_find_fieldP4ListI6StringEPS6_S9_S9_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn15909 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15909
-func Fn15909(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL20fill_header_2_fieldsP3THDP4ListI4ItemEb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL20fill_header_2_fieldsP3THDP4ListI4ItemEb
+func F__ZL20fill_header_2_fieldsP3THDP4ListI4ItemEb(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15913 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15913
-func Fn15913(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b
+func F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
 
-//go:linkname Fn15914 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15914
-func Fn15914(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z16dispatch_command19enum_server_commandP3THDPcjb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z16dispatch_command19enum_server_commandP3THDPcjb
+func F__Z16dispatch_command19enum_server_commandP3THDPcjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15918 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15918
-func Fn15918(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z19check_stack_overrunP3THDlPh github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z19check_stack_overrunP3THDlPh
+func F__Z19check_stack_overrunP3THDlPh(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15932 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn15932
-func Fn15932(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN18st_select_lex_unit19add_fake_select_lexEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN18st_select_lex_unit19add_fake_select_lexEP3THD
+func F__ZN18st_select_lex_unit19add_fake_select_lexEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn15973 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15973
-func Fn15973(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__Z9parse_sqlP3THDP12Parser_stateP19Object_creation_ctxb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z9parse_sqlP3THDP12Parser_stateP19Object_creation_ctxb
+func F__Z9parse_sqlP3THDP12Parser_stateP19Object_creation_ctxb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn15979 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15979
-func Fn15979(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z11add_join_onP3THDP10TABLE_LISTP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z11add_join_onP3THDP10TABLE_LISTP4Item
+func F__Z11add_join_onP3THDP10TABLE_LISTP4Item(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15984 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15984
-func Fn15984(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__Z16get_part_for_bufPKhS0_P14partition_infoPj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z16get_part_for_bufPKhS0_P14partition_infoPj
+func F__Z16get_part_for_bufPKhS0_P14partition_infoPj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn15985 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15985
-func Fn15985(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z25generate_partition_syntaxP3THDP14partition_infoPjbP14HA_CREATE_INFOP10Alter_info github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z25generate_partition_syntaxP3THDP14partition_infoPjbP14HA_CREATE_INFOP10Alter_info
+func F__Z25generate_partition_syntaxP3THDP14partition_infoPjbP14HA_CREATE_INFOP10Alter_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15987 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15987
-func Fn15987(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z15part_type_errorP3THDP14partition_infoPKcS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z15part_type_errorP3THDP14partition_infoPKcS2_
+func F__Z15part_type_errorP3THDP14partition_infoPKcS2_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn15989 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn15989
-func Fn15989(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZL26copy_to_part_field_buffersPP5FieldPPhS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL26copy_to_part_field_buffersPP5FieldPPhS3_
+func F__ZL26copy_to_part_field_buffersPP5FieldPPhS3_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn15990 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15990
-func Fn15990(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z17get_partition_setPK5TABLEPhjPK12st_key_rangeP13part_id_range github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z17get_partition_setPK5TABLEPhjPK12st_key_rangeP13part_id_range
+func F__Z17get_partition_setPK5TABLEPhjPK12st_key_rangeP13part_id_range(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn15993 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn15993
-func Fn15993(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z21prep_alter_part_tableP3THDP5TABLEP10Alter_infoP14HA_CREATE_INFOPbS7_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z21prep_alter_part_tableP3THDP5TABLEP10Alter_infoP14HA_CREATE_INFOPbS7_
+func F__Z21prep_alter_part_tableP3THDP5TABLEP10Alter_infoP14HA_CREATE_INFOPbS7_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15998 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn15998
-func Fn15998(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z26fast_alter_partition_tableP3THDP5TABLEP10Alter_infoP15Alter_table_ctxP14HA_CREATE_INFOP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z26fast_alter_partition_tableP3THDP5TABLEP10Alter_infoP15Alter_table_ctxP14HA_CREATE_INFOP10TABLE_LIST
+func F__Z26fast_alter_partition_tableP3THDP5TABLEP10Alter_infoP15Alter_table_ctxP14HA_CREATE_INFOP10TABLE_LIST(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn15999 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn15999
-func Fn15999(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL26log_drop_or_convert_actionP18st_lock_param_typePjPKcS3_b15log_action_enum github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL26log_drop_or_convert_actionP18st_lock_param_typePjPKcS3_b15log_action_enum
+func F__ZL26log_drop_or_convert_actionP18st_lock_param_typePjPKcS3_b15log_action_enum(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn16000 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16000
-func Fn16000(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F_do_rotate github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F_do_rotate
+func F_do_rotate(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16032 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16032
-func Fn16032(m *base.Module, l0 int32)
+//go:linkname F__Z11plugin_lockP3THDP13st_plugin_int github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z11plugin_lockP3THDP13st_plugin_int
+func F__Z11plugin_lockP3THDP13st_plugin_int(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16034 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16034
-func Fn16034(m *base.Module, l0 int32)
+//go:linkname F__Z13plugin_unlockP3THDP13st_plugin_int github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z13plugin_unlockP3THDP13st_plugin_int
+func F__Z13plugin_unlockP3THDP13st_plugin_int(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16035 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16035
-func Fn16035(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z18plugin_unlock_listP3THDPP13st_plugin_intm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z18plugin_unlock_listP3THDPP13st_plugin_intm
+func F__Z18plugin_unlock_listP3THDPP13st_plugin_intm(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16060 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16060
-func Fn16060(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL13find_bookmarkPKcS0_i github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL13find_bookmarkPKcS0_i
+func F__ZL13find_bookmarkPKcS0_i(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16065 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16065
-func Fn16065(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_
+func F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16354 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16354
-func Fn16354(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z12find_sys_varP3THDPKcmbb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z12find_sys_varP3THDPKcmbb
+func F__Z12find_sys_varP3THDPKcmbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16384 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16384
-func Fn16384(m *base.Module, l0 int32)
+//go:linkname F__Z30sync_dynamic_session_variablesP3THDb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z30sync_dynamic_session_variablesP3THDb
+func F__Z30sync_dynamic_session_variablesP3THDb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16402 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16402
-func Fn16402(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN18Prepared_statementC2EP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN18Prepared_statementC2EP3THD
+func F__ZN18Prepared_statementC2EP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16436 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16436
-func Fn16436(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN18Prepared_statement7prepareEPKcj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN18Prepared_statement7prepareEPKcj
+func F__ZN18Prepared_statement7prepareEPKcj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16451 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16451
-func Fn16451(m *base.Module, l0 int32, l1 float64) int32
+//go:linkname F__ZN9StatementC2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN9StatementC2Ev
+func F__ZN9StatementC2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16473 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16473
-func Fn16473(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN18Prepared_statement12execute_loopEP6StringbP13select_resultPP18Server_side_cursorRK10InstrSlicePhSA_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN18Prepared_statement12execute_loopEP6StringbP13select_resultPP18Server_side_cursorRK10InstrSlicePhSA_
+func F__ZN18Prepared_statement12execute_loopEP6StringbP13select_resultPP18Server_side_cursorRK10InstrSlicePhSA_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn16503 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16503
-func Fn16503(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN18Prepared_statementD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN18Prepared_statementD2Ev
+func F__ZN18Prepared_statementD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16527 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16527
-func Fn16527(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN10field_infoD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10field_infoD2Ev
+func F__ZN10field_infoD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16529 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16529
-func Fn16529(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL15add_module_exprP20Dep_analysis_contextPP15Dep_module_exprjP15Dep_value_fieldP4ItemP4ListIS4_E github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL15add_module_exprP20Dep_analysis_contextPP15Dep_module_exprjP15Dep_value_fieldP4ItemP4ListIS4_E
+func F__ZL15add_module_exprP20Dep_analysis_contextPP15Dep_module_exprjP15Dep_value_fieldP4ItemP4ListIS4_E(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn16531 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16531
-func Fn16531(m *base.Module, l0 int32)
+//go:linkname F__Z28infer_derived_key_statisticsP18st_select_lex_unitP6st_keyj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z28infer_derived_key_statisticsP18st_select_lex_unitP6st_keyj
+func F__Z28infer_derived_key_statisticsP18st_select_lex_unitP6st_keyj(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn16547 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16547
-func Fn16547(m *base.Module, l0 int32) int32
+//go:linkname F__ZN4JOIN6reinitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN4JOIN6reinitEv
+func F__ZN4JOIN6reinitEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16587 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16587
-func Fn16587(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN4JOIN7prepareEP10TABLE_LISTP4ItemjP8st_orderbS5_S3_S5_P13st_select_lexP18st_select_lex_unit github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN4JOIN7prepareEP10TABLE_LISTP4ItemjP8st_orderbS5_S3_S5_P13st_select_lexP18st_select_lex_unit
+func F__ZN4JOIN7prepareEP10TABLE_LISTP4ItemjP8st_orderbS5_S3_S5_P13st_select_lexP18st_select_lex_unit(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
 
-//go:linkname Fn16588 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16588
-func Fn16588(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN4JOIN8optimizeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN4JOIN8optimizeEv
+func F__ZN4JOIN8optimizeEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16590 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16590
-func Fn16590(m *base.Module, l0 int32) int32
+//go:linkname F__ZL20period_get_conditionP3THDP10TABLE_LISTP13st_select_lexP19vers_select_conds_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL20period_get_conditionP3THDP10TABLE_LISTP13st_select_lexP19vers_select_conds_tb
+func F__ZL20period_get_conditionP3THDP10TABLE_LISTP13st_select_lexP19vers_select_conds_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16592 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16592
-func Fn16592(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13st_select_lex16vers_setup_condsEP3THDP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN13st_select_lex16vers_setup_condsEP3THDP10TABLE_LIST
+func F__ZN13st_select_lex16vers_setup_condsEP3THDP10TABLE_LIST(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16596 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16596
-func Fn16596(m *base.Module, l0 int32)
+//go:linkname F__Z29make_cond_for_table_from_predP3THDP4ItemS2_yyibbb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z29make_cond_for_table_from_predP3THDP4ItemS2_yyibbb
+func F__Z29make_cond_for_table_from_predP3THDP4ItemS2_yyibbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int64, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn16601 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16601
-func Fn16601(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL32process_direct_rownum_comparisonP3THDP18st_select_lex_unitP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL32process_direct_rownum_comparisonP3THDP18st_select_lex_unitP4Item
+func F__ZL32process_direct_rownum_comparisonP3THDP18st_select_lex_unitP4Item(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn16603 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16603
-func Fn16603(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z25const_expression_in_whereP4ItemS0_P5FieldPS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z25const_expression_in_whereP4ItemS0_P5FieldPS0_
+func F__Z25const_expression_in_whereP4ItemS0_P5FieldPS0_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16613 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16613
-func Fn16613(m *base.Module)
+//go:linkname F__ZL18only_eq_ref_tablesP4JOINP8st_ordery github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL18only_eq_ref_tablesP4JOINP8st_ordery
+func F__ZL18only_eq_ref_tablesP4JOINP8st_ordery(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn16614 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16614
-func Fn16614(m *base.Module)
+//go:linkname F__Z16create_tmp_tableP3THDP15TMP_TABLE_PARAMR4ListI4ItemEP8st_orderbbyyPK25st_mysql_const_lex_stringbb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z16create_tmp_tableP3THDP15TMP_TABLE_PARAMR4ListI4ItemEP8st_orderbbyyPK25st_mysql_const_lex_stringbb
+func F__Z16create_tmp_tableP3THDP15TMP_TABLE_PARAMR4ListI4ItemEP8st_orderbbyyPK25st_mysql_const_lex_stringbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64, l7 int64, l8 int32, l9 int32, l10 int32) int32
 
-//go:linkname Fn16631 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16631
-func Fn16631(m *base.Module, l0 int32)
+//go:linkname F__Z14free_tmp_tableP3THDP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z14free_tmp_tableP3THDP5TABLE
+func F__Z14free_tmp_tableP3THDP5TABLE(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16638 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16638
-func Fn16638(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z12report_errorP5TABLEi github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z12report_errorP5TABLEi
+func F__Z12report_errorP5TABLEi(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16651 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16651
-func Fn16651(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL20add_key_equal_fieldsP4JOINPP9KEY_FIELDjP14Item_bool_funcP4ItembPS7_jyPP14SARGABLE_PARAMj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL20add_key_equal_fieldsP4JOINPP9KEY_FIELDjP14Item_bool_funcP4ItembPS7_jyPP14SARGABLE_PARAMj
+func F__ZL20add_key_equal_fieldsP4JOINPP9KEY_FIELDjP14Item_bool_funcP4ItembPS7_jyPP14SARGABLE_PARAMj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int64, l9 int32, l10 int32)
 
-//go:linkname Fn16652 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16652
-func Fn16652(m *base.Module, l0 int32)
+//go:linkname F__ZN15Item_bool_func226add_key_fields_optimize_opEP4JOINPP9KEY_FIELDPjyPP14SARGABLE_PARAMb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN15Item_bool_func226add_key_fields_optimize_opEP4JOINPP9KEY_FIELDPjyPP14SARGABLE_PARAMb
+func F__ZN15Item_bool_func226add_key_fields_optimize_opEP4JOINPP9KEY_FIELDPjyPP14SARGABLE_PARAMb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int32, l6 int32)
 
-//go:linkname Fn16654 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16654
-func Fn16654(m *base.Module, l0 int32)
+//go:linkname F__Z35create_internal_tmp_table_from_heapP3THDP5TABLEP18st_maria_columndefPS4_ibPb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z35create_internal_tmp_table_from_heapP3THDP5TABLEP18st_maria_columndefPS4_ibPb
+func F__Z35create_internal_tmp_table_from_heapP3THDP5TABLEP18st_maria_columndefPS4_ibPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn16656 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16656
-func Fn16656(m *base.Module, l0 int32)
+//go:linkname F__Z25create_internal_tmp_tableP5TABLEP6st_keyP18st_maria_columndefPS4_y github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z25create_internal_tmp_tableP5TABLEP6st_keyP18st_maria_columndefPS4_y
+func F__Z25create_internal_tmp_tableP5TABLEP6st_keyP18st_maria_columndefPS4_y(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16659 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16659
-func Fn16659(m *base.Module, l0 int32)
+//go:linkname F__Z14join_read_key2P3THDP13st_join_tableP5TABLEP12st_table_ref github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z14join_read_key2P3THDP13st_join_tableP5TABLEP12st_table_ref
+func F__Z14join_read_key2P3THDP13st_join_tableP5TABLEP12st_table_ref(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16662 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16662
-func Fn16662(m *base.Module, l0 int32) int32
+//go:linkname F__ZL20join_read_always_keyP13st_join_table github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL20join_read_always_keyP13st_join_table
+func F__ZL20join_read_always_keyP13st_join_table(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16663 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16663
-func Fn16663(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z21test_if_group_changedR4ListI11Cached_itemE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z21test_if_group_changedR4ListI11Cached_itemE
+func F__Z21test_if_group_changedR4ListI11Cached_itemE(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16666 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16666
-func Fn16666(m *base.Module, l0 int32)
+//go:linkname F__Z20free_underlaid_joinsP3THDP13st_select_lex github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20free_underlaid_joinsP3THDP13st_select_lex
+func F__Z20free_underlaid_joinsP3THDP13st_select_lex(m *base.Module, l0 int32)
 
-//go:linkname Fn16695 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16695
-func Fn16695(m *base.Module, l0 int32) int32
+//go:linkname F__Z25schema_table_store_recordP3THDP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z25schema_table_store_recordP3THDP5TABLE
+func F__Z25schema_table_store_recordP3THDP5TABLE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16714 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16714
-func Fn16714(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z23get_lookup_field_valuesP3THDP4ItembP10TABLE_LISTP22st_lookup_field_values github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z23get_lookup_field_valuesP3THDP4ItembP10TABLE_LISTP22st_lookup_field_values
+func F__Z23get_lookup_field_valuesP3THDP4ItembP10TABLE_LISTP22st_lookup_field_values(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16717 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16717
-func Fn16717(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F__ZN17Item_empty_stringC2EP3THDPKcjPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN17Item_empty_stringC2EP3THDPKcjPK15charset_info_st
+func F__ZN17Item_empty_stringC2EP3THDPKcjPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn16725 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16725
-func Fn16725(m *base.Module, l0 int32)
+//go:linkname F__Z18view_store_optionsP3THDP10TABLE_LISTP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z18view_store_optionsP3THDP10TABLE_LISTP6String
+func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn16737 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16737
-func Fn16737(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z17append_identifierP3THDP6StringPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17append_identifierP3THDP6StringPKcm
+func F__Z17append_identifierP3THDP6StringPKcm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16747 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16747
-func Fn16747(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZL17add_table_optionsP3THDP5TABLEP22Table_specification_stbbP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL17add_table_optionsP3THDP5TABLEP22Table_specification_stbbP6String
+func F__ZL17add_table_optionsP3THDP5TABLEP22Table_specification_stbbP6String(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn16751 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16751
-func Fn16751(m *base.Module, l0 int64, l1 int32, l2 int32)
+//go:linkname F__Z21append_create_optionsP3THDP6StringP19engine_option_valuebP25st_ha_create_table_option github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z21append_create_optionsP3THDP6StringP19engine_option_valuebP25st_ha_create_table_option
+func F__Z21append_create_optionsP3THDP6StringP19engine_option_valuebP25st_ha_create_table_option(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn16752 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16752
-func Fn16752(m *base.Module, l0 int64)
+//go:linkname F__ZL23get_field_default_valueP3THDP5FieldP6Stringb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL23get_field_default_valueP3THDP5FieldP6Stringb
+func F__ZL23get_field_default_valueP3THDP5FieldP6Stringb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16772 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16772
-func Fn16772(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZL10find_filesP3THDP13Dynamic_arrayIP25st_mysql_const_lex_stringEPK12Lex_ident_dbPKcPKS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL10find_filesP3THDP13Dynamic_arrayIP25st_mysql_const_lex_stringEPK12Lex_ident_dbPKcPKS2_
+func F__ZL10find_filesP3THDP13Dynamic_arrayIP25st_mysql_const_lex_stringEPK12Lex_ident_dbPKcPKS2_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16773 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16773
-func Fn16773(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z19store_schema_paramsP3THDP5TABLES2_P22st_lookup_field_valuesbPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z19store_schema_paramsP3THDP5TABLES2_P22st_lookup_field_valuesbPKc
+func F__Z19store_schema_paramsP3THDP5TABLES2_P22st_lookup_field_valuesbPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16780 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16780
-func Fn16780(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z17store_schema_procP3THDP5TABLES2_P22st_lookup_field_valuesbPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17store_schema_procP3THDP5TABLES2_P22st_lookup_field_valuesbPKc
+func F__Z17store_schema_procP3THDP5TABLES2_P22st_lookup_field_valuesbPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16783 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16783
-func Fn16783(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32)
+//go:linkname F__ZL28store_key_cache_table_recordP3THDP5TABLEPKcmP12st_key_cachejj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL28store_key_cache_table_recordP3THDP5TABLEPKcmP12st_key_cachejj
+func F__ZL28store_key_cache_table_recordP3THDP5TABLEPKcmP12st_key_cachejj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn16791 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16791
-func Fn16791(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z36read_statistics_for_tables_if_neededP3THDP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z36read_statistics_for_tables_if_neededP3THDP10TABLE_LIST
+func F__Z36read_statistics_for_tables_if_neededP3THDP10TABLE_LIST(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16792 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16792
-func Fn16792(m *base.Module, l0 int32) int32
+//go:linkname F__Z14is_eits_usableP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z14is_eits_usableP5Field
+func F__Z14is_eits_usableP5Field(m *base.Module, l0 int32) int32
 
-//go:linkname Fn16793 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16793
-func Fn16793(m *base.Module, l0 int32) int32
+//go:linkname F__ZN13Binary_string10real_allocEm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN13Binary_string10real_allocEm
+func F__ZN13Binary_string10real_allocEm(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16801 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16801
-func Fn16801(m *base.Module)
+//go:linkname F__ZN13Binary_string11realloc_rawEm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN13Binary_string11realloc_rawEm
+func F__ZN13Binary_string11realloc_rawEm(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16808 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16808
-func Fn16808(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN6String7set_intExbPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN6String7set_intExbPK15charset_info_st
+func F__ZN6String7set_intExbPK15charset_info_st(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 
-//go:linkname Fn16838 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16838
-func Fn16838(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type
+func F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16841 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16841
-func Fn16841(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj
+func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn16842 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16842
-func Fn16842(m *base.Module, l0 int32)
+//go:linkname F__ZN13Binary_string4copyERKS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN13Binary_string4copyERKS_
+func F__ZN13Binary_string4copyERKS_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn16848 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16848
-func Fn16848(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN13Binary_string4copyEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN13Binary_string4copyEPKcm
+func F__ZN13Binary_string4copyEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16864 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn16864
-func Fn16864(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN6String16needs_conversionEmPK15charset_info_stS2_Pj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN6String16needs_conversionEmPK15charset_info_stS2_Pj
+func F__ZN6String16needs_conversionEmPK15charset_info_stS2_Pj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16888 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn16888
-func Fn16888(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN6String9set_asciiEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN6String9set_asciiEPKcm
+func F__ZN6String9set_asciiEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn16890 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn16890
-func Fn16890(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64, l7 int32) int32
+//go:linkname F__ZN6String6appendEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN6String6appendEPKcm
+func F__ZN6String6appendEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16898 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16898
-func Fn16898(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13Binary_string15append_longlongEx github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN13Binary_string15append_longlongEx
+func F__ZN13Binary_string15append_longlongEx(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn16899 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16899
-func Fn16899(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN13Binary_string16append_ulonglongEy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN13Binary_string16append_ulonglongEy
+func F__ZN13Binary_string16append_ulonglongEy(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn16910 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn16910
-func Fn16910(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname F__ZN6String6appendEPKcmPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN6String6appendEPKcmPK15charset_info_st
+func F__ZN6String6appendEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16923 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn16923
-func Fn16923(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN6String20append_parenthesizedEli github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN6String20append_parenthesizedEli
+func F__ZN6String20append_parenthesizedEli(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn16926 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn16926
-func Fn16926(m *base.Module, l0 int32)
+//go:linkname F__ZN13Binary_string7replaceEjjPKcj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN13Binary_string7replaceEjjPKcj
+func F__ZN13Binary_string7replaceEjjPKcj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn16929 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16929
-func Fn16929(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13Binary_string9qs_appendEd github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN13Binary_string9qs_appendEd
+func F__ZN13Binary_string9qs_appendEd(m *base.Module, l0 int32, l1 float64)
 
-//go:linkname Fn16930 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16930
-func Fn16930(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z19copy_if_not_allocedP6StringS0_m github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z19copy_if_not_allocedP6StringS0_m
+func F__Z19copy_if_not_allocedP6StringS0_m(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16939 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16939
-func Fn16939(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN13String_copier16well_formed_copyEPK15charset_info_stPcmS2_PKcmm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN13String_copier16well_formed_copyEPK15charset_info_stPcmS2_PKcmm
+func F__ZN13String_copier16well_formed_copyEPK15charset_info_stPcmS2_PKcmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn16949 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16949
-func Fn16949(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN6String23append_for_single_quoteEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN6String23append_for_single_quoteEPKcm
+func F__ZN6String23append_for_single_quoteEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn16961 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16961
-func Fn16961(m *base.Module, l0 int32)
+//go:linkname F__ZN6String35append_for_single_quote_using_mb_wcEPKcmPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN6String35append_for_single_quote_using_mb_wcEPKcmPK15charset_info_st
+func F__ZN6String35append_for_single_quote_using_mb_wcEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn16963 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16963
-func Fn16963(m *base.Module)
+//go:linkname F__ZN6String15append_semi_hexEPKcjPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN6String15append_semi_hexEPKcjPK15charset_info_st
+func F__ZN6String15append_semi_hexEPKcjPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn16972 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn16972
-func Fn16972(m *base.Module, l0 int32)
+//go:linkname F__Z21filename_to_tablenamePKcPcmb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z21filename_to_tablenamePKcPcmb
+func F__Z21filename_to_tablenamePKcPcmb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn16978 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16978
-func Fn16978(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z20build_table_filenamePcmPKcS1_S1_j github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z20build_table_filenamePcmPKcS1_S1_j
+func F__Z20build_table_filenamePcmPKcS1_S1_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn16979 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn16979
-func Fn16979(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z19make_tmp_table_nameP3THDP19st_mysql_lex_stringPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z19make_tmp_table_nameP3THDP19st_mysql_lex_stringPKc
+func F__Z19make_tmp_table_nameP3THDP19st_mysql_lex_stringPKc(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn16993 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn16993
-func Fn16993(m *base.Module, l0 int32)
+//go:linkname F__Z27build_table_shadow_filenamePcmP18st_lock_param_typeb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z27build_table_shadow_filenamePcmP18st_lock_param_typeb
+func F__Z27build_table_shadow_filenamePcmP18st_lock_param_typeb(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17001 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn17001
-func Fn17001(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL35mysql_prepare_create_table_finalizeP3THDP14HA_CREATE_INFOP10Alter_infoPjP7handlerPP6st_keyS5_i github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL35mysql_prepare_create_table_finalizeP3THDP14HA_CREATE_INFOP10Alter_infoPjP7handlerPP6st_keyS5_i
+func F__ZL35mysql_prepare_create_table_finalizeP3THDP14HA_CREATE_INFOP10Alter_infoPjP7handlerPP6st_keyS5_i(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn17007 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17007
-func Fn17007(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN17Column_definition23sp_prepare_create_fieldEP3THDP11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN17Column_definition23sp_prepare_create_fieldEP3THDP11st_mem_root
+func F__ZN17Column_definition23sp_prepare_create_fieldEP3THDP11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17015 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17015
-func Fn17015(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z25mysql_prepare_alter_tableP3THDP5TABLEP22Table_specification_stP10Alter_infoP15Alter_table_ctx github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25mysql_prepare_alter_tableP3THDP5TABLEP22Table_specification_stP10Alter_infoP15Alter_table_ctx
+func F__Z25mysql_prepare_alter_tableP3THDP5TABLEP22Table_specification_stP10Alter_infoP15Alter_table_ctx(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn17021 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17021
-func Fn17021(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob
+func F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn17028 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17028
-func Fn17028(m *base.Module, l0 int32)
+//go:linkname F__Z29ddl_log_disable_execute_entryPP23st_ddl_log_memory_entry github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z29ddl_log_disable_execute_entryPP23st_ddl_log_memory_entry
+func F__Z29ddl_log_disable_execute_entryPP23st_ddl_log_memory_entry(m *base.Module, l0 int32)
 
-//go:linkname Fn17034 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17034
-func Fn17034(m *base.Module, l0 int32)
+//go:linkname F__Z27ddl_log_write_execute_entryjjPP23st_ddl_log_memory_entry github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z27ddl_log_write_execute_entryjjPP23st_ddl_log_memory_entry
+func F__Z27ddl_log_write_execute_entryjjPP23st_ddl_log_memory_entry(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17035 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17035
-func Fn17035(m *base.Module, l0 int32)
+//go:linkname F__ZL13ddl_log_writeP16st_ddl_log_stateP16st_ddl_log_entry github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL13ddl_log_writeP16st_ddl_log_stateP16st_ddl_log_entry
+func F__ZL13ddl_log_writeP16st_ddl_log_stateP16st_ddl_log_entry(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17058 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17058
-func Fn17058(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL12ddl_log_dropP16st_ddl_log_state19ddl_log_action_codejP10handlertonPK25st_mysql_const_lex_stringS6_S6_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL12ddl_log_dropP16st_ddl_log_state19ddl_log_action_codejP10handlertonPK25st_mysql_const_lex_stringS6_S6_
+func F__ZL12ddl_log_dropP16st_ddl_log_state19ddl_log_action_codejP10handlertonPK25st_mysql_const_lex_stringS6_S6_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn17072 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17072
-func Fn17072(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN20TRIGGER_RENAME_PARAM5resetEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN20TRIGGER_RENAME_PARAM5resetEv
+func F__ZN20TRIGGER_RENAME_PARAM5resetEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17077 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17077
-func Fn17077(m *base.Module, l0 int32)
+//go:linkname F__ZN18st_select_lex_unit7prepareEP10TABLE_LISTP13select_resulty github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN18st_select_lex_unit7prepareEP10TABLE_LISTP13select_resulty
+func F__ZN18st_select_lex_unit7prepareEP10TABLE_LISTP13select_resulty(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
 
-//go:linkname Fn17082 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17082
-func Fn17082(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN13st_select_lex7cleanupEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN13st_select_lex7cleanupEv
+func F__ZN13st_select_lex7cleanupEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17102 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn17102
-func Fn17102(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__Z17check_key_in_viewP3THDP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z17check_key_in_viewP3THDP10TABLE_LIST
+func F__Z17check_key_in_viewP3THDP10TABLE_LIST(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17111 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17111
-func Fn17111(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN14Gcalc_function17reserve_op_bufferEj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN14Gcalc_function17reserve_op_bufferEj
+func F__ZN14Gcalc_function17reserve_op_bufferEj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17119 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn17119
-func Fn17119(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN14Gcalc_function12alloc_statesEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN14Gcalc_function12alloc_statesEv
+func F__ZN14Gcalc_function12alloc_statesEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17123 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17123
-func Fn17123(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN14Gcalc_function14count_internalEPKcjPS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN14Gcalc_function14count_internalEPKcjPS1_
+func F__ZN14Gcalc_function14count_internalEPKcjPS1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn17134 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17134
-func Fn17134(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int64, l6 int32) int32
+//go:linkname F__ZN27Gcalc_operation_transporter9add_pointEdd github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN27Gcalc_operation_transporter9add_pointEdd
+func F__ZN27Gcalc_operation_transporter9add_pointEdd(m *base.Module, l0 int32, l1 float64, l2 float64) int32
 
-//go:linkname Fn17151 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17151
-func Fn17151(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN21Gcalc_result_receiver11start_shapeEN14Gcalc_function10shape_typeE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN21Gcalc_result_receiver11start_shapeEN14Gcalc_function10shape_typeE
+func F__ZN21Gcalc_result_receiver11start_shapeEN14Gcalc_function10shape_typeE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17155 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17155
-func Fn17155(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZN14Gcalc_dyn_list13alloc_new_blkEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14Gcalc_dyn_list13alloc_new_blkEv
+func F__ZN14Gcalc_dyn_list13alloc_new_blkEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17184 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17184
-func Fn17184(m *base.Module, l0 int32)
+//go:linkname F__ZN14Gcalc_dyn_listD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN14Gcalc_dyn_listD2Ev
+func F__ZN14Gcalc_dyn_listD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn17186 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17186
-func Fn17186(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z15gcalc_sub_coordPjiPKjS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z15gcalc_sub_coordPjiPKjS1_
+func F__Z15gcalc_sub_coordPjiPKjS1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn17187 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17187
-func Fn17187(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z16gcalc_mul_coord1PjPKjS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z16gcalc_mul_coord1PjPKjS1_
+func F__Z16gcalc_mul_coord1PjPKjS1_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17190 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17190
-func Fn17190(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN23Gcalc_shape_transporter13int_add_pointEjdd github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN23Gcalc_shape_transporter13int_add_pointEjdd
+func F__ZN23Gcalc_shape_transporter13int_add_pointEjdd(m *base.Module, l0 int32, l1 int32, l2 float64, l3 float64) int32
 
-//go:linkname Fn17201 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.Fn17201
-func Fn17201(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN19Gcalc_scan_iterator5resetEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN19Gcalc_scan_iterator5resetEv
+func F__ZN19Gcalc_scan_iterator5resetEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17202 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17202
-func Fn17202(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN19Gcalc_scan_iterator4stepEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN19Gcalc_scan_iterator4stepEv
+func F__ZN19Gcalc_scan_iterator4stepEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17204 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17204
-func Fn17204(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname F__Z10strconvertPK15charset_info_stPKcmS1_PcmPj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z10strconvertPK15charset_info_stPKcmS1_PcmPj
+func F__Z10strconvertPK15charset_info_stPKcmS1_PcmPj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn17205 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17205
-func Fn17205(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z18get_table_categoryRK12Lex_ident_dbRK15Lex_ident_table github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z18get_table_categoryRK12Lex_ident_dbRK15Lex_ident_table
+func F__Z18get_table_categoryRK12Lex_ident_dbRK15Lex_ident_table(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17212 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17212
-func Fn17212(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN11TABLE_SHARE7destroyEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11TABLE_SHARE7destroyEv
+func F__ZN11TABLE_SHARE7destroyEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17213 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17213
-func Fn17213(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z14open_table_defP3THDP11TABLE_SHAREj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z14open_table_defP3THDP11TABLE_SHAREj
+func F__Z14open_table_defP3THDP11TABLE_SHAREj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17216 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17216
-func Fn17216(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN28Column_definition_attributes18frm_unpack_charsetEP11TABLE_SHAREPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN28Column_definition_attributes18frm_unpack_charsetEP11TABLE_SHAREPKh
+func F__ZN28Column_definition_attributes18frm_unpack_charsetEP11TABLE_SHAREPKh(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17223 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17223
-func Fn17223(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN5TABLE25check_sequence_privilegesEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN5TABLE25check_sequence_privilegesEP3THD
+func F__ZN5TABLE25check_sequence_privilegesEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17237 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17237
-func Fn17237(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z21open_table_from_shareP3THDP11TABLE_SHAREPK25st_mysql_const_lex_stringjjjP5TABLEbP4ListI6StringE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z21open_table_from_shareP3THDP11TABLE_SHAREPK25st_mysql_const_lex_stringjjjP5TABLEbP4ListI6StringE
+func F__Z21open_table_from_shareP3THDP11TABLE_SHAREPK25st_mysql_const_lex_stringjjjP5TABLEbP4ListI6StringE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn17238 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17238
-func Fn17238(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z8closefrmP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z8closefrmP5TABLE
+func F__Z8closefrmP5TABLE(m *base.Module, l0 int32)
 
-//go:linkname Fn17243 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17243
-func Fn17243(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z16append_unescapedP6StringPKcmb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z16append_unescapedP6StringPKcmb
+func F__Z16append_unescapedP6StringPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn17277 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17277
-func Fn17277(m *base.Module) int32
+//go:linkname F__Z9get_fieldP11st_mem_rootP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z9get_fieldP11st_mem_rootP5Field
+func F__Z9get_fieldP11st_mem_rootP5Field(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17293 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17293
-func Fn17293(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN12Lex_ident_db10check_nameERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12Lex_ident_db10check_nameERK25st_mysql_const_lex_string
+func F__ZN12Lex_ident_db10check_nameERK25st_mysql_const_lex_string(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17294 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17294
-func Fn17294(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN12Lex_ident_db21check_name_with_errorERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12Lex_ident_db21check_name_with_errorERK25st_mysql_const_lex_string
+func F__ZN12Lex_ident_db21check_name_with_errorERK25st_mysql_const_lex_string(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17311 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17311
-func Fn17311(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z17check_column_nameRK11Lex_cstring github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17check_column_nameRK11Lex_cstring
+func F__Z17check_column_nameRK11Lex_cstring(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17319 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17319
-func Fn17319(m *base.Module, l0 int32) int32
+//go:linkname F__ZN18Table_check_intact5checkEP5TABLEPK18st_table_field_def github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN18Table_check_intact5checkEP5TABLEPK18st_table_field_def
+func F__ZN18Table_check_intact5checkEP5TABLEPK18st_table_field_def(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17324 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17324
-func Fn17324(m *base.Module, l0 int32) int32
+//go:linkname F__ZN10TABLE_LIST8get_unitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10TABLE_LIST8get_unitEv
+func F__ZN10TABLE_LIST8get_unitEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17325 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17325
-func Fn17325(m *base.Module, l0 int32) int32
+//go:linkname F__ZL14merge_on_condsP3THDP10TABLE_LISTb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL14merge_on_condsP3THDP10TABLE_LISTb
+func F__ZL14merge_on_condsP3THDP10TABLE_LISTb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17351 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17351
-func Fn17351(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN5TABLE18verify_constraintsEb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN5TABLE18verify_constraintsEb
+func F__ZN5TABLE18verify_constraintsEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17355 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17355
-func Fn17355(m *base.Module, l0 int32)
+//go:linkname F__ZN10TABLE_LIST17set_insert_valuesEP11st_mem_root github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10TABLE_LIST17set_insert_valuesEP11st_mem_root
+func F__ZN10TABLE_LIST17set_insert_valuesEP11st_mem_root(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17357 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn17357
-func Fn17357(m *base.Module, l0 int32)
+//go:linkname F__ZN19Natural_join_column11create_itemEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN19Natural_join_column11create_itemEP3THD
+func F__ZN19Natural_join_column11create_itemEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17404 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17404
-func Fn17404(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64) int32
+//go:linkname F__ZN19Field_iterator_view11create_itemEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN19Field_iterator_view11create_itemEP3THD
+func F__ZN19Field_iterator_view11create_itemEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17412 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17412
-func Fn17412(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZN5TABLE20prepare_for_positionEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN5TABLE20prepare_for_positionEv
+func F__ZN5TABLE20prepare_for_positionEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17419 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17419
-func Fn17419(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN5TABLE18mark_index_columnsEjP9st_bitmap github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN5TABLE18mark_index_columnsEjP9st_bitmap
+func F__ZN5TABLE18mark_index_columnsEjP9st_bitmap(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17422 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17422
-func Fn17422(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+//go:linkname F__ZN5TABLE11move_fieldsEPP5FieldPKhS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN5TABLE11move_fieldsEPP5FieldPKhS4_
+func F__ZN5TABLE11move_fieldsEPP5FieldPKhS4_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17423 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17423
-func Fn17423(m *base.Module, l0 int32)
+//go:linkname F__ZN5TABLE21update_virtual_fieldsEP7handler21enum_vcol_update_mode github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5TABLE21update_virtual_fieldsEP7handler21enum_vcol_update_mode
+func F__ZN5TABLE21update_virtual_fieldsEP7handler21enum_vcol_update_mode(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17428 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17428
-func Fn17428(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int64, l5 int32, l6 int32)
+//go:linkname F__ZN5TABLE21update_default_fieldsEb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN5TABLE21update_default_fieldsEb
+func F__ZN5TABLE21update_default_fieldsEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17433 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17433
-func Fn17433(m *base.Module, l0 int32, l1 int64, l2 int32)
+//go:linkname F__ZNK5TABLE39validate_default_values_of_unset_fieldsEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK5TABLE39validate_default_values_of_unset_fieldsEP3THD
+func F__ZNK5TABLE39validate_default_values_of_unset_fieldsEP3THD(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17445 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17445
-func Fn17445(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN5TABLE35check_assignability_explicit_fieldsE4ListI4ItemES2_b github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN5TABLE35check_assignability_explicit_fieldsE4ListI4ItemES2_b
+func F__ZN5TABLE35check_assignability_explicit_fieldsE4ListI4ItemES2_b(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17446 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17446
-func Fn17446(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN10TABLE_LIST14handle_derivedEP3LEXj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10TABLE_LIST14handle_derivedEP3LEXj
+func F__ZN10TABLE_LIST14handle_derivedEP3LEXj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17451 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17451
-func Fn17451(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN10TABLE_LIST13is_with_tableEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10TABLE_LIST13is_with_tableEv
+func F__ZN10TABLE_LIST13is_with_tableEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17452 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17452
-func Fn17452(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN8TR_tableC2EP3THDb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN8TR_tableC2EP3THDb
+func F__ZN8TR_tableC2EP3THDb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17461 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17461
-func Fn17461(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN8TR_table5checkEb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN8TR_table5checkEb
+func F__ZN8TR_table5checkEb(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17466 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17466
-func Fn17466(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN8TR_tableD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN8TR_tableD2Ev
+func F__ZN8TR_tableD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn17502 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17502
-func Fn17502(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN8TR_table6updateEyy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN8TR_table6updateEyy
+func F__ZN8TR_table6updateEyy(m *base.Module, l0 int32, l1 int64, l2 int64) int32
 
-//go:linkname Fn17513 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17513
-func Fn17513(m *base.Module, l0 int32)
+//go:linkname F__ZN8TR_table5queryEy github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN8TR_table5queryEy
+func F__ZN8TR_table5queryEy(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn17523 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17523
-func Fn17523(m *base.Module) int32
+//go:linkname F__Z14init_sql_allocjP11st_mem_rootjjm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z14init_sql_allocjP11st_mem_rootjjm
+func F__Z14init_sql_allocjP11st_mem_rootjjm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn17524 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17524
-func Fn17524(m *base.Module)
+//go:linkname F__ZN8Temporal23str_to_datetime_or_dateEP3THDP20st_mysql_time_statusPKcmPK15charset_info_st11date_mode_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN8Temporal23str_to_datetime_or_dateEP3THDP20st_mysql_time_statusPKcmPK15charset_info_st11date_mode_t
+func F__ZN8Temporal23str_to_datetime_or_dateEP3THDP20st_mysql_time_statusPKcmPK15charset_info_st11date_mode_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn17529 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17529
-func Fn17529(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN8Temporal16make_from_doubleEP3THDPNS_4WarnEd11date_mode_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Temporal16make_from_doubleEP3THDPNS_4WarnEd11date_mode_t
+func F__ZN8Temporal16make_from_doubleEP3THDPNS_4WarnEd11date_mode_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64, l4 int32)
 
-//go:linkname Fn17530 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17530
-func Fn17530(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN8Temporal17make_from_decimalEP3THDPNS_4WarnEPK10my_decimal11date_mode_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN8Temporal17make_from_decimalEP3THDPNS_4WarnEPK10my_decimal11date_mode_t
+func F__ZN8Temporal17make_from_decimalEP3THDPNS_4WarnEPK10my_decimal11date_mode_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn17535 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17535
-func Fn17535(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN6Unique12get_use_costEP3THDPjmjmdbPb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN6Unique12get_use_costEP3THDPjmjmdbPb
+func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 float64, l5 int32, l6 int32) float64
 
-//go:linkname Fn17541 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17541
-func Fn17541(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z15build_frm_imageP3THDRK25st_mysql_const_lex_stringP14HA_CREATE_INFOR4ListI12Create_fieldEjP6st_keyP7handler github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z15build_frm_imageP3THDRK25st_mysql_const_lex_stringP14HA_CREATE_INFOR4ListI12Create_fieldEjP6st_keyP7handler
+func F__Z15build_frm_imageP3THDRK25st_mysql_const_lex_stringP14HA_CREATE_INFOR4ListI12Create_fieldEjP6st_keyP7handler(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn17542 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17542
-func Fn17542(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN14partition_info19add_named_partitionEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14partition_info19add_named_partitionEPKcm
+func F__ZN14partition_info19add_named_partitionEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17551 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17551
-func Fn17551(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32)
+//go:linkname F__ZN14partition_info25set_up_default_partitionsEP3THDP7handlerP14HA_CREATE_INFOj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14partition_info25set_up_default_partitionsEP3THDP7handlerP14HA_CREATE_INFOj
+func F__ZN14partition_info25set_up_default_partitionsEP3THDP7handlerP14HA_CREATE_INFOj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn17559 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn17559
-func Fn17559(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN14partition_info20check_partition_infoEP3THDPP10handlertonP7handlerP14HA_CREATE_INFOPS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN14partition_info20check_partition_infoEP3THDPP10handlertonP7handlerP14HA_CREATE_INFOPS_
+func F__ZN14partition_info20check_partition_infoEP3THDPP10handlertonP7handlerP14HA_CREATE_INFOPS_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn17589 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17589
-func Fn17589(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z23thd_init_client_charsetP3THDj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z23thd_init_client_charsetP3THDj
+func F__Z23thd_init_client_charsetP3THDj(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17602 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17602
-func Fn17602(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZL13check_charsetP7sys_varP3THDP7set_var github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL13check_charsetP7sys_varP3THDP7set_var
+func F__ZL13check_charsetP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17603 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17603
-func Fn17603(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z26is_set_timestamp_forbiddenP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z26is_set_timestamp_forbiddenP3THD
+func F__Z26is_set_timestamp_forbiddenP3THD(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17607 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17607
-func Fn17607(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z24default_regex_flags_pcreP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z24default_regex_flags_pcreP3THD
+func F__Z24default_regex_flags_pcreP3THD(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17637 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17637
-func Fn17637(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZN11MHNSW_Share7acquireEPPS_P5TABLEb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11MHNSW_Share7acquireEPPS_P5TABLEb
+func F__ZN11MHNSW_Share7acquireEPPS_P5TABLEb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17641 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17641
-func Fn17641(m *base.Module)
+//go:linkname F__ZN11FVectorNode16load_from_recordEP5TABLE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11FVectorNode16load_from_recordEP5TABLE
+func F__ZN11FVectorNode16load_from_recordEP5TABLE(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17647 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17647
-func Fn17647(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z16mhnsw_invalidateP5TABLEPKhP6st_key github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z16mhnsw_invalidateP5TABLEPKhP6st_key
+func F__Z16mhnsw_invalidateP5TABLEPKhP6st_key(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17651 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17651
-func Fn17651(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F_rewind github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_rewind
+func F_rewind(m *base.Module, l0 int32)
 
-//go:linkname Fn17654 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17654
-func Fn17654(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE5flushEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE5flushEv
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE5flushEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17657 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17657
-func Fn17657(m *base.Module, l0 int32)
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17666 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17666
-func Fn17666(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32, l4 int32) int32
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17668 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17668
-func Fn17668(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE25__put_num_integer_promoteB8ne200100ItEERS3_T_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE25__put_num_integer_promoteB8ne200100ItEERS3_T_
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE25__put_num_integer_promoteB8ne200100ItEERS3_T_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17670 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17670
-func Fn17670(m *base.Module, l0 int32, l1 int64, l2 int32)
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IyEERS3_T_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IyEERS3_T_
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IyEERS3_T_(m *base.Module, l0 int32, l1 int64) int32
 
-//go:linkname Fn17674 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17674
-func Fn17674(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IdEERS3_T_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IdEERS3_T_
+func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IdEERS3_T_(m *base.Module, l0 int32, l1 float64) int32
 
-//go:linkname Fn17683 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17683
-func Fn17683(m *base.Module, l0 int64, l1 int32, l2 int32) int64
+//go:linkname F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE5flushEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE5flushEv
+func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE5flushEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17694 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17694
-func Fn17694(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE6sentryC1ERS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE6sentryC1ERS3_
+func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE6sentryC1ERS3_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17702 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17702
-func Fn17702(m *base.Module, l0 int32, l1 int64, l2 int64)
+//go:linkname F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE9__put_numB8ne200100IbEERS3_T_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE9__put_numB8ne200100IbEERS3_T_
+func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE9__put_numB8ne200100IbEERS3_T_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17720 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17720
-func Fn17720(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNKSt3__215basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNKSt3__215basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv
+func F__ZNKSt3__215basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn17736 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17736
-func Fn17736(m *base.Module, l0 int32) int32
+//go:linkname F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev
+func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17746 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn17746
-func Fn17746(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z18ut_print_timestampP8_IO_FILE github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z18ut_print_timestampP8_IO_FILE
+func F__Z18ut_print_timestampP8_IO_FILE(m *base.Module, l0 int32)
 
-//go:linkname Fn17766 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17766
-func Fn17766(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z12ut_print_bufP8_IO_FILEPKvm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z12ut_print_bufP8_IO_FILEPKvm
+func F__Z12ut_print_bufP8_IO_FILEPKvm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17817 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17817
-func Fn17817(m *base.Module)
+//go:linkname F__Z16ut_print_buf_hexRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z16ut_print_buf_hexRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm
+func F__Z16ut_print_buf_hexRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn17828 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17828
-func Fn17828(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32, l4 int32) int32
+//go:linkname F__Z12ut_print_bufRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z12ut_print_bufRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm
+func F__Z12ut_print_bufRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17838 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17838
-func Fn17838(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z13ut_print_nameP8_IO_FILEPK5trx_tPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z13ut_print_nameP8_IO_FILEPK5trx_tPKc
+func F__Z13ut_print_nameP8_IO_FILEPK5trx_tPKc(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17841 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17841
-func Fn17841(m *base.Module, l0 int32) int32
+//go:linkname F__Z9ut_strerr7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z9ut_strerr7dberr_t
+func F__Z9ut_strerr7dberr_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17844 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17844
-func Fn17844(m *base.Module, l0 int32) int32
+//go:linkname F__ZN2ib6loggerlsE7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN2ib6loggerlsE7dberr_t
+func F__ZN2ib6loggerlsE7dberr_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17846 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17846
-func Fn17846(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN2ib4infoD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN2ib4infoD2Ev
+func F__ZN2ib4infoD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn17847 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17847
-func Fn17847(m *base.Module)
+//go:linkname F__ZN2ib4warnD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN2ib4warnD2Ev
+func F__ZN2ib4warnD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn17848 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn17848
-func Fn17848(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN2ib5errorD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN2ib5errorD2Ev
+func F__ZN2ib5errorD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn17852 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17852
-func Fn17852(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN2ib14fatal_or_errorD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN2ib14fatal_or_errorD2Ev
+func F__ZN2ib14fatal_or_errorD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn17854 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17854
-func Fn17854(m *base.Module, l0 int32)
+//go:linkname F__Z23ut_dbg_assertion_failedPKcS0_j github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z23ut_dbg_assertion_failedPKcS0_j
+func F__Z23ut_dbg_assertion_failedPKcS0_j(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17857 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17857
-func Fn17857(m *base.Module, l0 int32)
+//go:linkname F__ZL13rbt_free_nodeP13ib_rbt_node_tS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL13rbt_free_nodeP13ib_rbt_node_tS0_
+func F__ZL13rbt_free_nodeP13ib_rbt_node_tS0_(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn17886 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17886
-func Fn17886(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv
+func F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17889 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17889
-func Fn17889(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z10rbt_createmPFiPKvS0_E github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z10rbt_createmPFiPKvS0_E
+func F__Z10rbt_createmPFiPKvS0_E(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17891 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17891
-func Fn17891(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z10rbt_insertP8ib_rbt_tPKvS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z10rbt_insertP8ib_rbt_tPKvS2_
+func F__Z10rbt_insertP8ib_rbt_tPKvS2_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn17892 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17892
-func Fn17892(m *base.Module, l0 int32) int32
+//go:linkname F__Z12rbt_add_nodeP8ib_rbt_tP14ib_rbt_bound_tPKv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z12rbt_add_nodeP8ib_rbt_tP14ib_rbt_bound_tPKv
+func F__Z12rbt_add_nodeP8ib_rbt_tP14ib_rbt_bound_tPKv(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17895 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17895
-func Fn17895(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z15rbt_remove_nodeP8ib_rbt_tPK13ib_rbt_node_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z15rbt_remove_nodeP8ib_rbt_tPK13ib_rbt_node_t
+func F__Z15rbt_remove_nodeP8ib_rbt_tPK13ib_rbt_node_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn17898 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17898
-func Fn17898(m *base.Module, l0 int32) int32
+//go:linkname F__Z10rbt_searchPK8ib_rbt_tP14ib_rbt_bound_tPKv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z10rbt_searchPK8ib_rbt_tP14ib_rbt_bound_tPKv
+func F__Z10rbt_searchPK8ib_rbt_tP14ib_rbt_bound_tPKv(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17900 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17900
-func Fn17900(m *base.Module, l0 int32) int32
+//go:linkname F__Z14rbt_search_cmpPK8ib_rbt_tP14ib_rbt_bound_tPKvPFiS5_S5_EPFiS5_S5_S5_E github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z14rbt_search_cmpPK8ib_rbt_tP14ib_rbt_bound_tPKvPFiS5_S5_EPFiS5_S5_S5_E
+func F__Z14rbt_search_cmpPK8ib_rbt_tP14ib_rbt_bound_tPKvPFiS5_S5_EPFiS5_S5_S5_E(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn17901 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17901
-func Fn17901(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+//go:linkname F_tpool_wait_begin github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_tpool_wait_begin
+func F_tpool_wait_begin(m *base.Module)
 
-//go:linkname Fn17902 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17902
-func Fn17902(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int32) int32
+//go:linkname F_tpool_wait_end github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F_tpool_wait_end
+func F_tpool_wait_end(m *base.Module)
 
-//go:linkname Fn17904 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17904
-func Fn17904(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
+//go:linkname F__ZN5tpool10task_group13set_max_tasksEj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5tpool10task_group13set_max_tasksEj
+func F__ZN5tpool10task_group13set_max_tasksEj(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn17931 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17931
-func Fn17931(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z16ib_vector_createP10ib_alloc_tmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z16ib_vector_createP10ib_alloc_tmm
+func F__Z16ib_vector_createP10ib_alloc_tmm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn17935 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn17935
-func Fn17935(m *base.Module, l0 int64, l1 int32)
+//go:linkname F__Z16ib_vector_resizeP11ib_vector_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z16ib_vector_resizeP11ib_vector_t
+func F__Z16ib_vector_resizeP11ib_vector_t(m *base.Module, l0 int32)
 
-//go:linkname Fn17946 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17946
-func Fn17946(m *base.Module)
+//go:linkname F__ZN21pthread_mutex_wrapperILb1EE7wr_waitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN21pthread_mutex_wrapperILb1EE7wr_waitEv
+func F__ZN21pthread_mutex_wrapperILb1EE7wr_waitEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17952 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn17952
-func Fn17952(m *base.Module, l0 int32)
+//go:linkname F__ZN14srw_mutex_implILb1EE4wakeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN14srw_mutex_implILb1EE4wakeEv
+func F__ZN14srw_mutex_implILb1EE4wakeEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17960 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn17960
-func Fn17960(m *base.Module, l0 int32)
+//go:linkname F__ZN14ssux_lock_implILb1EE4wakeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN14ssux_lock_implILb1EE4wakeEv
+func F__ZN14ssux_lock_implILb1EE4wakeEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17969 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17969
-func Fn17969(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN14srw_mutex_implILb1EE13wait_and_lockEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14srw_mutex_implILb1EE13wait_and_lockEv
+func F__ZN14srw_mutex_implILb1EE13wait_and_lockEv(m *base.Module, l0 int32)
 
-//go:linkname Fn17981 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn17981
-func Fn17981(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32)
+//go:linkname F__ZN14ssux_lock_implILb1EE7wr_waitEj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN14ssux_lock_implILb1EE7wr_waitEj
+func F__ZN14ssux_lock_implILb1EE7wr_waitEj(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18001 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18001
-func Fn18001(m *base.Module, l0 int32)
+//go:linkname F__ZN14ssux_lock_implILb1EE12rd_lock_spinEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14ssux_lock_implILb1EE12rd_lock_spinEv
+func F__ZN14ssux_lock_implILb1EE12rd_lock_spinEv(m *base.Module, l0 int32)
 
-//go:linkname Fn18003 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18003
-func Fn18003(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN9srw_lock_ILb1EE7rd_waitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN9srw_lock_ILb1EE7rd_waitEv
+func F__ZN9srw_lock_ILb1EE7rd_waitEv(m *base.Module, l0 int32)
 
-//go:linkname Fn18038 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18038
-func Fn18038(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9srw_lock_ILb1EE7wr_waitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN9srw_lock_ILb1EE7wr_waitEv
+func F__ZN9srw_lock_ILb1EE7wr_waitEv(m *base.Module, l0 int32)
 
-//go:linkname Fn18045 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18045
-func Fn18045(m *base.Module)
+//go:linkname F__Z19buf_calc_page_crc32PKh github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z19buf_calc_page_crc32PKh
+func F__Z19buf_calc_page_crc32PKh(m *base.Module, l0 int32) int32
 
-//go:linkname Fn18050 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18050
-func Fn18050(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z14ut_fold_binaryPKhm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z14ut_fold_binaryPKhm
+func F__Z14ut_fold_binaryPKhm(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18056 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18056
-func Fn18056(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZN8DatafileC2ERKS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN8DatafileC2ERKS_
+func F__ZN8DatafileC2ERKS_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18074 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18074
-func Fn18074(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t
+func F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn18077 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18077
-func Fn18077(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z11flst_removeP11buf_block_ttS0_tjP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z11flst_removeP11buf_block_ttS0_tjP5mtr_t
+func F__Z11flst_removeP11buf_block_ttS0_tjP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn18082 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18082
-func Fn18082(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z13flst_validatePK11buf_block_ttP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z13flst_validatePK11buf_block_ttP5mtr_t
+func F__Z13flst_validatePK11buf_block_ttP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18104 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn18104
-func Fn18104(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z9eval_funcP11func_node_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z9eval_funcP11func_node_t
+func F__Z9eval_funcP11func_node_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18120 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18120
-func Fn18120(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z12dtuple_printP8_IO_FILEPK8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z12dtuple_printP8_IO_FILEPK8dtuple_t
+func F__Z12dtuple_printP8_IO_FILEPK8dtuple_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18122 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18122
-func Fn18122(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z17trx_undo_add_pageP10trx_undo_tP5mtr_tP7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z17trx_undo_add_pageP10trx_undo_tP5mtr_tP7dberr_t
+func F__Z17trx_undo_add_pageP10trx_undo_tP5mtr_tP7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18124 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18124
-func Fn18124(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZL18trx_undo_free_pageP10trx_rseg_tbjjP5mtr_tP7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL18trx_undo_free_pageP10trx_rseg_tbjjP5mtr_tP7dberr_t
+func F__ZL18trx_undo_free_pageP10trx_rseg_tbjjP5mtr_tP7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn18143 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18143
-func Fn18143(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z31trx_undo_mem_create_at_db_startP10trx_rseg_tmj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z31trx_undo_mem_create_at_db_startP10trx_rseg_tmj
+func F__Z31trx_undo_mem_create_at_db_startP10trx_rseg_tmj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18145 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18145
-func Fn18145(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z15trx_undo_assignP5mtr_tP7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z15trx_undo_assignP5mtr_tP7dberr_t
+func F__Z15trx_undo_assignP5mtr_tP7dberr_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18155 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18155
-func Fn18155(m *base.Module)
+//go:linkname F__ZL21trx_undo_reuse_cachedP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL21trx_undo_reuse_cachedP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t
+func F__ZL21trx_undo_reuse_cachedP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18156 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18156
-func Fn18156(m *base.Module, l0 int32)
+//go:linkname F__ZL15trx_undo_createP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL15trx_undo_createP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t
+func F__ZL15trx_undo_createP5mtr_tP7dberr_tP10trx_rseg_tPP10trx_undo_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18175 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18175
-func Fn18175(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z29trx_undo_set_state_at_prepareP10trx_undo_tbP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z29trx_undo_set_state_at_prepareP10trx_undo_tbP5mtr_t
+func F__Z29trx_undo_set_state_at_prepareP10trx_undo_tbP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn18180 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18180
-func Fn18180(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z21log_tmp_block_encryptPKhmPhyb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21log_tmp_block_encryptPKhmPhyb
+func F__Z21log_tmp_block_encryptPKhmPhyb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn18181 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18181
-func Fn18181(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z15log_decrypt_mtrPhPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z15log_decrypt_mtrPhPKh
+func F__Z15log_decrypt_mtrPhPKh(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18186 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18186
-func Fn18186(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__Z18fts_get_table_namePK11fts_table_tPcb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z18fts_get_table_namePK11fts_table_tPcb
+func F__Z18fts_get_table_namePK11fts_table_tPcb(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn18194 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18194
-func Fn18194(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc
+func F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18200 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18200
-func Fn18200(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z12fts_eval_sqlP5trx_tP10que_fork_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z12fts_eval_sqlP5trx_tP10que_fork_t
+func F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18204 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18204
-func Fn18204(m *base.Module, l0 int32) int32
+//go:linkname F__Z27dict_stats_update_if_neededP12dict_table_tR5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z27dict_stats_update_if_neededP12dict_table_tR5trx_t
+func F__Z27dict_stats_update_if_neededP12dict_table_tR5trx_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18209 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18209
-func Fn18209(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z17fil_page_compressPKhPhjmb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17fil_page_compressPKhPhjmb
+func F__Z17fil_page_compressPKhPhjmb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn18216 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18216
-func Fn18216(m *base.Module, l0 int32)
+//go:linkname F__Z19fil_page_decompressPhS_j github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19fil_page_decompressPhS_j
+func F__Z19fil_page_decompressPhS_j(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18217 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18217
-func Fn18217(m *base.Module, l0 int32)
+//go:linkname F__Z27dtype_get_at_most_n_mbcharsmmmmmPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z27dtype_get_at_most_n_mbcharsmmmmmPKc
+func F__Z27dtype_get_at_most_n_mbcharsmmmmmPKc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn18218 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18218
-func Fn18218(m *base.Module, l0 int32)
+//go:linkname F__ZN10IndexPurge15garbage_collectEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN10IndexPurge15garbage_collectEv
+func F__ZN10IndexPurge15garbage_collectEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn18253 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18253
-func Fn18253(m *base.Module)
+//go:linkname F__Z32row_import_update_discarded_flagP5trx_tyb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z32row_import_update_discarded_flagP5trx_tyb
+func F__Z32row_import_update_discarded_flagP5trx_tyb(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn18261 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18261
-func Fn18261(m *base.Module)
+//go:linkname F__ZL18row_import_cleanupP14row_prebuilt_t7dberr_tP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL18row_import_cleanupP14row_prebuilt_t7dberr_tP12dict_table_t
+func F__ZL18row_import_cleanupP14row_prebuilt_t7dberr_tP12dict_table_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18266 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18266
-func Fn18266(m *base.Module, l0 int32, l1 int64)
+//go:linkname F__ZL28row_import_read_cfg_internalPKcP3THDR10row_import github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL28row_import_read_cfg_internalPKcP3THDR10row_import
+func F__ZL28row_import_read_cfg_internalPKcP3THDR10row_import(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18268 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18268
-func Fn18268(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname F__ZL23handle_instant_metadataP12dict_table_tRK10row_import github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL23handle_instant_metadataP12dict_table_tRK10row_import
+func F__ZL23handle_instant_metadataP12dict_table_tRK10row_import(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18269 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18269
-func Fn18269(m *base.Module, l0 int32, l1 int64) int64
+//go:linkname F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_
+func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18282 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18282
-func Fn18282(m *base.Module, l0 int64, l1 int32, l2 int32)
+//go:linkname F__ZN13PageConverterD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN13PageConverterD2Ev
+func F__ZN13PageConverterD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn18289 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18289
-func Fn18289(m *base.Module, l0 int32)
+//go:linkname F__ZN10IndexPurgeC2EP5trx_tP12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN10IndexPurgeC2EP5trx_tP12dict_index_t
+func F__ZN10IndexPurgeC2EP5trx_tP12dict_index_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18318 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18318
-func Fn18318(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
+//go:linkname F__ZN2ib6loggerlsIPhEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN2ib6loggerlsIPhEERS0_RKT_
+func F__ZN2ib6loggerlsIPhEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18326 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18326
-func Fn18326(m *base.Module) int32
+//go:linkname F__ZN5trx_t21drop_table_statisticsERK12table_name_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5trx_t21drop_table_statisticsERK12table_name_t
+func F__ZN5trx_t21drop_table_statisticsERK12table_name_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18329 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18329
-func Fn18329(m *base.Module, l0 int32)
+//go:linkname F__ZN5trx_t10drop_tableERK12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN5trx_t10drop_tableERK12dict_table_t
+func F__ZN5trx_t10drop_tableERK12dict_table_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18339 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn18339
-func Fn18339(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN5trx_t6commitERNSt3__26vectorI13pfs_os_file_tNS0_9allocatorIS2_EEEE github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN5trx_t6commitERNSt3__26vectorI13pfs_os_file_tNS0_9allocatorIS2_EEEE
+func F__ZN5trx_t6commitERNSt3__26vectorI13pfs_os_file_tNS0_9allocatorIS2_EEEE(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18340 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18340
-func Fn18340(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z28row_mysql_store_true_var_lenPhmm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z28row_mysql_store_true_var_lenPhmm
+func F__Z28row_mysql_store_true_var_lenPhmm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18346 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn18346
-func Fn18346(m *base.Module, l0 int32)
+//go:linkname F__Z17row_mysql_pad_colmPhm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17row_mysql_pad_colmPhm
+func F__Z17row_mysql_pad_colmPhm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn18348 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn18348
-func Fn18348(m *base.Module, l0 int32)
+//go:linkname F__Z23row_mysql_handle_errorsP7dberr_tP5trx_tP9que_thr_tPKy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z23row_mysql_handle_errorsP7dberr_tP5trx_tP9que_thr_tPKy
+func F__Z23row_mysql_handle_errorsP7dberr_tP5trx_tP9que_thr_tPKy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18349 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18349
-func Fn18349(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__Z17row_prebuilt_freeP14row_prebuilt_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z17row_prebuilt_freeP14row_prebuilt_t
+func F__Z17row_prebuilt_freeP14row_prebuilt_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18350 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18350
-func Fn18350(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z23row_update_prebuilt_trxP14row_prebuilt_tP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z23row_update_prebuilt_trxP14row_prebuilt_tP5trx_t
+func F__Z23row_update_prebuilt_trxP14row_prebuilt_tP5trx_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18355 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18355
-func Fn18355(m *base.Module, l0 int32) int32
+//go:linkname F__ZL27row_get_prebuilt_insert_rowP14row_prebuilt_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL27row_get_prebuilt_insert_rowP14row_prebuilt_t
+func F__ZL27row_get_prebuilt_insert_rowP14row_prebuilt_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18357 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18357
-func Fn18357(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z14row_lock_tableP14row_prebuilt_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z14row_lock_tableP14row_prebuilt_t
+func F__Z14row_lock_tableP14row_prebuilt_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn18359 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18359
-func Fn18359(m *base.Module, l0 int32)
+//go:linkname F__ZL25row_mysql_get_table_errorP5trx_tP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL25row_mysql_get_table_errorP5trx_tP12dict_table_t
+func F__ZL25row_mysql_get_table_errorP5trx_tP12dict_table_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18387 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18387
-func Fn18387(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL25row_mysql_delay_if_neededv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL25row_mysql_delay_if_neededv
+func F__ZL25row_mysql_delay_if_neededv(m *base.Module)
 
-//go:linkname Fn18470 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18470
-func Fn18470(m *base.Module, l0 int32) int32
+//go:linkname F__Z32row_create_update_node_for_mysqlP12dict_table_tP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z32row_create_update_node_for_mysqlP12dict_table_tP16mem_block_info_t
+func F__Z32row_create_update_node_for_mysqlP12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18478 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18478
-func Fn18478(m *base.Module, l0 int32) int32
+//go:linkname F__Z26row_rename_table_for_mysqlPKcS0_P5trx_t9rename_fk github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z26row_rename_table_for_mysqlPKcS0_P5trx_t9rename_fk
+func F__Z26row_rename_table_for_mysqlPKcS0_P5trx_t9rename_fk(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18500 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18500
-func Fn18500(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL22rtree_get_geometry_mbrPPKhS0_jPdi github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL22rtree_get_geometry_mbrPPKhS0_jPdi
+func F__ZL22rtree_get_geometry_mbrPPKhS0_jPdi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn18505 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18505
-func Fn18505(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z20rtr_update_mbr_fieldP9btr_cur_tPtS0_PhP7rtr_mbrS2_P5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20rtr_update_mbr_fieldP9btr_cur_tPtS0_PhP7rtr_mbrS2_P5mtr_t
+func F__Z20rtr_update_mbr_fieldP9btr_cur_tPtS0_PhP7rtr_mbrS2_P5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn18512 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18512
-func Fn18512(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL16rtr_page_cal_mbrPK12dict_index_tPK11buf_block_tP7rtr_mbrP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL16rtr_page_cal_mbrPK12dict_index_tPK11buf_block_tP7rtr_mbrP16mem_block_info_t
+func F__ZL16rtr_page_cal_mbrPK12dict_index_tPK11buf_block_tP7rtr_mbrP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn18514 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18514
-func Fn18514(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z20ins_node_set_new_rowP10ins_node_tP8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20ins_node_set_new_rowP10ins_node_tP8dtuple_t
+func F__Z20ins_node_set_new_rowP10ins_node_tP8dtuple_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18521 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18521
-func Fn18521(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL20row_ins_set_detailedP5trx_tP14dict_foreign_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL20row_ins_set_detailedP5trx_tP14dict_foreign_t
+func F__ZL20row_ins_set_detailedP5trx_tP14dict_foreign_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18527 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18527
-func Fn18527(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL25row_ins_foreign_trx_printP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL25row_ins_foreign_trx_printP5trx_t
+func F__ZL25row_ins_foreign_trx_printP5trx_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18559 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18559
-func Fn18559(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtuple_t
+func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtuple_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn18561 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18561
-func Fn18561(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL28row_ins_foreign_fill_virtualP10upd_node_tPKhP12dict_index_tS0_P14dict_foreign_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL28row_ins_foreign_fill_virtualP10upd_node_tPKhP12dict_index_tS0_P14dict_foreign_t
+func F__ZL28row_ins_foreign_fill_virtualP10upd_node_tPKhP12dict_index_tS0_P14dict_foreign_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18562 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18562
-func Fn18562(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL20mem_heap_create_funcmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL20mem_heap_create_funcmm
+func F__ZL20mem_heap_create_funcmm(m *base.Module, l0 int32) int32
 
-//go:linkname Fn18570 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18570
-func Fn18570(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z27row_ins_sec_index_entry_lowm14btr_latch_modeP12dict_index_tP16mem_block_info_tS3_P8dtuple_tyP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z27row_ins_sec_index_entry_lowm14btr_latch_modeP12dict_index_tP16mem_block_info_tS3_P8dtuple_tyP9que_thr_t
+func F__Z27row_ins_sec_index_entry_lowm14btr_latch_modeP12dict_index_tP16mem_block_info_tS3_P8dtuple_tyP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64, l7 int32) int32
 
-//go:linkname Fn18575 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18575
-func Fn18575(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z25row_ins_clust_index_entryP12dict_index_tP8dtuple_tP9que_thr_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z25row_ins_clust_index_entryP12dict_index_tP8dtuple_tP9que_thr_tm
+func F__Z25row_ins_clust_index_entryP12dict_index_tP8dtuple_tP9que_thr_tm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn18658 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18658
-func Fn18658(m *base.Module, l0 int32) int32
+//go:linkname F__ZL33row_ins_check_foreign_constraintsP12dict_table_tP12dict_index_tbP8dtuple_tP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL33row_ins_check_foreign_constraintsP12dict_table_tP12dict_index_tbP8dtuple_tP9que_thr_t
+func F__ZL33row_ins_check_foreign_constraintsP12dict_table_tP12dict_index_tbP8dtuple_tP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn18699 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18699
-func Fn18699(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z39row_vers_build_for_semi_consistent_readPKhP5mtr_tP12dict_index_tPPtPP16mem_block_info_tS8_PS0_PP8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z39row_vers_build_for_semi_consistent_readPKhP5mtr_tP12dict_index_tPPtPP16mem_block_info_tS8_PS0_PP8dtuple_t
+func F__Z39row_vers_build_for_semi_consistent_readPKhP5mtr_tP12dict_index_tPPtPP16mem_block_info_tS8_PS0_PP8dtuple_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn18754 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn18754
-func Fn18754(m *base.Module, l0 int32)
+//go:linkname F__ZL25row_purge_reposition_pcur14btr_latch_modeP12purge_node_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL25row_purge_reposition_pcur14btr_latch_modeP12purge_node_tP5mtr_t
+func F__ZL25row_purge_reposition_pcur14btr_latch_modeP12purge_node_tP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18762 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18762
-func Fn18762(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN5trx_t8rollbackEPKy github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5trx_t8rollbackEPKy
+func F__ZN5trx_t8rollbackEPKy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18770 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18770
-func Fn18770(m *base.Module, l0 int32) int32
+//go:linkname F__Z21fts_index_fetch_nodesP5trx_tPP10que_fork_tP11fts_table_tPK12fts_string_tP11fts_fetch_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z21fts_index_fetch_nodesP5trx_tPP10que_fork_tP11fts_table_tPK12fts_string_tP11fts_fetch_t
+func F__Z21fts_index_fetch_nodesP5trx_tPP10que_fork_tP11fts_table_tPK12fts_string_tP11fts_fetch_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn18813 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18813
-func Fn18813(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z22fts_optimize_add_tableP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z22fts_optimize_add_tableP12dict_table_t
+func F__Z22fts_optimize_add_tableP12dict_table_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18814 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18814
-func Fn18814(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z25fts_optimize_remove_tableP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z25fts_optimize_remove_tableP12dict_table_t
+func F__Z25fts_optimize_remove_tableP12dict_table_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18815 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn18815
-func Fn18815(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z19fts_sync_during_ddlP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z19fts_sync_during_ddlP12dict_table_t
+func F__Z19fts_sync_during_ddlP12dict_table_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18827 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18827
-func Fn18827(m *base.Module, l0 int32)
+//go:linkname F__Z14fts_cache_initP11fts_cache_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z14fts_cache_initP11fts_cache_t
+func F__Z14fts_cache_initP11fts_cache_t(m *base.Module, l0 int32)
 
-//go:linkname Fn18828 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18828
-func Fn18828(m *base.Module, l0 int32) int32
+//go:linkname F__Z28fts_cache_index_cache_createP12dict_table_tP12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z28fts_cache_index_cache_createP12dict_table_tP12dict_index_t
+func F__Z28fts_cache_index_cache_createP12dict_table_tP12dict_index_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn18884 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn18884
-func Fn18884(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z14fts_drop_indexP12dict_table_tP12dict_index_tP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z14fts_drop_indexP12dict_table_tP12dict_index_tP5trx_t
+func F__Z14fts_drop_indexP12dict_table_tP12dict_index_tP5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn18921 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18921
-func Fn18921(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z21fts_drop_index_tablesP5trx_tRK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z21fts_drop_index_tablesP5trx_tRK12dict_index_t
+func F__Z21fts_drop_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18946 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18946
-func Fn18946(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t
+func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18950 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn18950
-func Fn18950(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL14fts_lock_tableP5trx_tPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL14fts_lock_tableP5trx_tPKc
+func F__ZL14fts_lock_tableP5trx_tPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18974 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18974
-func Fn18974(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z22fts_lock_common_tablesP5trx_tRK12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z22fts_lock_common_tablesP5trx_tRK12dict_table_t
+func F__Z22fts_lock_common_tablesP5trx_tRK12dict_table_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn18975 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn18975
-func Fn18975(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN11purge_sys_t8stop_FTSERK12dict_table_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11purge_sys_t8stop_FTSERK12dict_table_tb
+func F__ZN11purge_sys_t8stop_FTSERK12dict_table_tb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn19171 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19171
-func Fn19171(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z15fts_drop_tablesP5trx_tRK12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z15fts_drop_tablesP5trx_tRK12dict_table_t
+func F__Z15fts_drop_tablesP5trx_tRK12dict_table_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19172 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19172
-func Fn19172(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z14fts_trx_createP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z14fts_trx_createP5trx_t
+func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn19173 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19173
-func Fn19173(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z14fts_trx_add_opP5trx_tP12dict_table_ty13fts_row_state github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z14fts_trx_add_opP5trx_tP12dict_table_ty13fts_row_state
+func F__Z14fts_trx_add_opP5trx_tP12dict_table_ty13fts_row_state(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32)
 
-//go:linkname Fn19175 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19175
-func Fn19175(m *base.Module) int32
+//go:linkname F__Z19fts_get_next_doc_idPK12dict_table_tPy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z19fts_get_next_doc_idPK12dict_table_tPy
+func F__Z19fts_get_next_doc_idPK12dict_table_tPy(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19176 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19176
-func Fn19176(m *base.Module) int32
+//go:linkname F__Z14fts_init_indexP12dict_table_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z14fts_init_indexP12dict_table_tb
+func F__Z14fts_init_indexP12dict_table_tb(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn19220 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19220
-func Fn19220(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z17fts_load_stopwordPK12dict_table_tP5trx_tPKcbb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z17fts_load_stopwordPK12dict_table_tP5trx_tPKcbb
+func F__Z17fts_load_stopwordPK12dict_table_tP5trx_tPKcbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn19262 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn19262
-func Fn19262(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL17fts_cache_add_docP11fts_cache_tP17fts_index_cache_tyP8ib_rbt_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL17fts_cache_add_docP11fts_cache_tP17fts_index_cache_tyP8ib_rbt_t
+func F__ZL17fts_cache_add_docP11fts_cache_tP17fts_index_cache_tyP8ib_rbt_t(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32)
 
-//go:linkname Fn19287 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19287
-func Fn19287(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZL13fts_add_tokenP9fts_doc_t12fts_string_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL13fts_add_tokenP9fts_doc_t12fts_string_tm
+func F__ZL13fts_add_tokenP9fts_doc_t12fts_string_tm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn19359 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19359
-func Fn19359(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL8fts_syncP10fts_sync_tbb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL8fts_syncP10fts_sync_tbb
+func F__ZL8fts_syncP10fts_sync_tbb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn19385 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn19385
-func Fn19385(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z24fts_valid_stopword_tablePKcPS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z24fts_valid_stopword_tablePKcPS0_
+func F__Z24fts_valid_stopword_tablePKcPS0_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19401 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19401
-func Fn19401(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z15fts_check_tokenPK12fts_string_tPK8ib_rbt_tPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z15fts_check_tokenPK12fts_string_tPK8ib_rbt_tPK15charset_info_st
+func F__Z15fts_check_tokenPK12fts_string_tPK8ib_rbt_tPK15charset_info_st(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19454 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19454
-func Fn19454(m *base.Module) int32
+//go:linkname F__Z18fts_get_token_sizePK15charset_info_stPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z18fts_get_token_sizePK15charset_info_stPKcm
+func F__Z18fts_get_token_sizePK15charset_info_stPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn19455 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19455
-func Fn19455(m *base.Module) int32
+//go:linkname F__Z19fts_cache_find_wordPK17fts_index_cache_tPK12fts_string_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z19fts_cache_find_wordPK17fts_index_cache_tPK12fts_string_t
+func F__Z19fts_cache_find_wordPK17fts_index_cache_tPK12fts_string_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19463 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19463
-func Fn19463(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z21fts_add_doc_id_columnP12dict_table_tP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21fts_add_doc_id_columnP12dict_table_tP16mem_block_info_t
+func F__Z21fts_add_doc_id_columnP12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn19465 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn19465
-func Fn19465(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z17fts_update_doc_idP12dict_table_tP11upd_field_tPy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z17fts_update_doc_idP12dict_table_tP11upd_field_tPy
+func F__Z17fts_update_doc_idP12dict_table_tP11upd_field_tPy(m *base.Module, l0 int32, l1 int32, l2 int32) int64
 
-//go:linkname Fn19489 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn19489
-func Fn19489(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN5fts_tD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5fts_tD2Ev
+func F__ZN5fts_tD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn19502 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19502
-func Fn19502(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z10fts_createP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z10fts_createP12dict_table_t
+func F__Z10fts_createP12dict_table_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn19568 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19568
-func Fn19568(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN8PageBulk10insertPageILNS_6formatE1EEEvPhPt github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN8PageBulk10insertPageILNS_6formatE1EEEvPhPt
+func F__ZN8PageBulk10insertPageILNS_6formatE1EEEvPhPt(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn19595 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19595
-func Fn19595(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZN8PageBulk10insertPageILNS_6formatE0EEEvPhPt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN8PageBulk10insertPageILNS_6formatE0EEEvPhPt
+func F__ZN8PageBulk10insertPageILNS_6formatE0EEEvPhPt(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn19700 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19700
-func Fn19700(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__ZN7BtrBulk6insertEP8dtuple_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7BtrBulk6insertEP8dtuple_tm
+func F__ZN7BtrBulk6insertEP8dtuple_tm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn19701 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19701
-func Fn19701(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE9push_backB8ne200100ERKS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE9push_backB8ne200100ERKS2_
+func F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE9push_backB8ne200100ERKS2_(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn19705 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19705
-func Fn19705(m *base.Module, l0 int32, l1 int32, l2 float64) int32
+//go:linkname F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE20__throw_out_of_rangeB8ne200100Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE20__throw_out_of_rangeB8ne200100Ev
+func F__ZNSt3__26vectorIP8PageBulk12ut_allocatorIS2_Lb1EEE20__throw_out_of_rangeB8ne200100Ev(m *base.Module)
 
-//go:linkname Fn19710 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19710
-func Fn19710(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN7BtrBulk6finishE7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7BtrBulk6finishE7dberr_t
+func F__ZN7BtrBulk6finishE7dberr_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19711 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19711
-func Fn19711(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64) int32
+//go:linkname F__ZL20row_merge_tuple_sortPK12dict_index_tmmP15row_merge_dup_tP8mtuple_tS5_mm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL20row_merge_tuple_sortPK12dict_index_tmmP15row_merge_dup_tP8mtuple_tS5_mm
+func F__ZL20row_merge_tuple_sortPK12dict_index_tmmP15row_merge_dup_tP8mtuple_tS5_mm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn19719 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19719
-func Fn19719(m *base.Module, l0 int32)
+//go:linkname F__ZL18row_merge_buf_blobP8dfield_tP12merge_file_tPK12dict_index_tPP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL18row_merge_buf_blobP8dfield_tP12merge_file_tPK12dict_index_tPP16mem_block_info_t
+func F__ZL18row_merge_buf_blobP8dfield_tP12merge_file_tPK12dict_index_tPP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn19721 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19721
-func Fn19721(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z14row_merge_readRK13pfs_os_file_tmPhS2_m github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z14row_merge_readRK13pfs_os_file_tmPhS2_m
+func F__Z14row_merge_readRK13pfs_os_file_tmPhS2_m(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn19741 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn19741
-func Fn19741(m *base.Module, l0 int32) int32
+//go:linkname F__Z14row_merge_sortP5trx_tPK15row_merge_dup_tP12merge_file_tPhP13pfs_os_file_tbddS6_mP16ut_stage_alter_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z14row_merge_sortP5trx_tPK15row_merge_dup_tP12merge_file_tPhP13pfs_os_file_tbddS6_mP16ut_stage_alter_t
+func F__Z14row_merge_sortP5trx_tPK15row_merge_dup_tP12merge_file_tPhP13pfs_os_file_tbddS6_mP16ut_stage_alter_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 float64, l7 float64, l8 int32) int32
 
-//go:linkname Fn19746 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn19746
-func Fn19746(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z22row_merge_drop_indexesP5trx_tP12dict_table_tbPKS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z22row_merge_drop_indexesP5trx_tP12dict_table_tbPKS_
+func F__Z22row_merge_drop_indexesP5trx_tP12dict_table_tbPKS_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn19776 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19776
-func Fn19776(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL26row_merge_file_create_modePKci github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL26row_merge_file_create_modePKci
+func F__ZL26row_merge_file_create_modePKci(m *base.Module, l0 int32) int32
 
-//go:linkname Fn19822 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19822
-func Fn19822(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int64, l8 int32) int64
+//go:linkname F__ZL29row_merge_insert_index_tuplesP5trx_tP12dict_index_tPK12dict_table_tRK13pfs_os_file_tPhPK15row_merge_buf_tP7BtrBulkyddS9_mP16ut_stage_alter_tP12merge_file_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL29row_merge_insert_index_tuplesP5trx_tP12dict_index_tPK12dict_table_tRK13pfs_os_file_tPhPK15row_merge_buf_tP7BtrBulkyddS9_mP16ut_stage_alter_tP12merge_file_t
+func F__ZL29row_merge_insert_index_tuplesP5trx_tP12dict_index_tPK12dict_table_tRK13pfs_os_file_tPhPK15row_merge_buf_tP7BtrBulkyddS9_mP16ut_stage_alter_tP12merge_file_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int64, l8 float64, l9 float64, l10 int32, l11 int32) int32
 
-//go:linkname Fn19824 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19824
-func Fn19824(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int64
+//go:linkname F__ZN16row_merge_bulk_t17write_to_tmp_fileEm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN16row_merge_bulk_t17write_to_tmp_fileEm
+func F__ZN16row_merge_bulk_t17write_to_tmp_fileEm(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn19839 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn19839
-func Fn19839(m *base.Module, l0 int32) int32
+//go:linkname F__ZN16row_merge_bulk_t20bulk_insert_bufferedERK8dtuple_tRK12dict_index_tP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN16row_merge_bulk_t20bulk_insert_bufferedERK8dtuple_tRK12dict_index_tP5trx_t
+func F__ZN16row_merge_bulk_t20bulk_insert_bufferedERK8dtuple_tRK12dict_index_tP5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn19846 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn19846
-func Fn19846(m *base.Module, l0 int32)
+//go:linkname F__ZN5trx_t21bulk_insert_apply_lowEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN5trx_t21bulk_insert_apply_lowEv
+func F__ZN5trx_t21bulk_insert_apply_lowEv(m *base.Module, l0 int32) int32
 
-//go:linkname Fn19849 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn19849
-func Fn19849(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN20trx_mod_table_time_t17start_bulk_insertEP12dict_table_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN20trx_mod_table_time_t17start_bulk_insertEP12dict_table_tb
+func F__ZN20trx_mod_table_time_t17start_bulk_insertEP12dict_table_tb(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn19861 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn19861
-func Fn19861(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL31trx_undo_page_report_modify_extPhS_mmPPKhPm16spatial_status_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL31trx_undo_page_report_modify_extPhS_mmPPKhPm16spatial_status_t
+func F__ZL31trx_undo_page_report_modify_extPhS_mmPPKhPm16spatial_status_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn19892 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn19892
-func Fn19892(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z27trx_undo_prev_version_buildPKhP12dict_index_tPtP16mem_block_info_tPPhP5mtr_tmS5_PP8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z27trx_undo_prev_version_buildPKhP12dict_index_tPtP16mem_block_info_tPPhP5mtr_tmS5_PP8dtuple_t
+func F__Z27trx_undo_prev_version_buildPKhP12dict_index_tPtP16mem_block_info_tPPhP5mtr_tmS5_PP8dtuple_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn19920 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn19920
-func Fn19920(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZN9btr_cur_t9open_leafEbP12dict_index_t14btr_latch_modeP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN9btr_cur_t9open_leafEbP12dict_index_t14btr_latch_modeP5mtr_t
+func F__ZN9btr_cur_t9open_leafEbP12dict_index_t14btr_latch_modeP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20013 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20013
-func Fn20013(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z32btr_copy_externally_stored_fieldPmPKhmmP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z32btr_copy_externally_stored_fieldPmPKhmmP16mem_block_info_t
+func F__Z32btr_copy_externally_stored_fieldPmPKhmmP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20015 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn20015
-func Fn20015(m *base.Module, l0 int32)
+//go:linkname F__ZN9btr_cur_t11search_leafEPK8dtuple_t15page_cur_mode_t14btr_latch_modeP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN9btr_cur_t11search_leafEPK8dtuple_t15page_cur_mode_t14btr_latch_modeP5mtr_t
+func F__ZN9btr_cur_t11search_leafEPK8dtuple_t15page_cur_mode_t14btr_latch_modeP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20019 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn20019
-func Fn20019(m *base.Module, l0 int32)
+//go:linkname F__Z19btr_rec_set_deletedILb0EEvP11buf_block_tPhP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z19btr_rec_set_deletedILb0EEvP11buf_block_tPhP5mtr_t
+func F__Z19btr_rec_set_deletedILb0EEvP11buf_block_tPhP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20020 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20020
-func Fn20020(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z19btr_rec_set_deletedILb1EEvP11buf_block_tPhP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z19btr_rec_set_deletedILb1EEvP11buf_block_tPhP5mtr_t
+func F__Z19btr_rec_set_deletedILb1EEvP11buf_block_tPhP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20022 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20022
-func Fn20022(m *base.Module, l0 int32, l1 int64)
+//go:linkname F__Z25btr_cur_optimistic_deleteP9btr_cur_tmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z25btr_cur_optimistic_deleteP9btr_cur_tmP5mtr_t
+func F__Z25btr_cur_optimistic_deleteP9btr_cur_tmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn20024 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20024
-func Fn20024(m *base.Module, l0 int32, l1 int64)
+//go:linkname F__Z26btr_cur_pessimistic_deleteP7dberr_tmP9btr_cur_tmbP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z26btr_cur_pessimistic_deleteP7dberr_tmP9btr_cur_tmbP5mtr_t
+func F__Z26btr_cur_pessimistic_deleteP7dberr_tmP9btr_cur_tmbP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn20026 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20026
-func Fn20026(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z14row_ext_createmPKmRK12dict_table_tPK8dtuple_tP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z14row_ext_createmPKmRK12dict_table_tPK8dtuple_tP16mem_block_info_t
+func F__Z14row_ext_createmPKmRK12dict_table_tPK8dtuple_tP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20027 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20027
-func Fn20027(m *base.Module, l0 int32, l1 float64)
+//go:linkname F__ZL13row_build_lowmPK12dict_index_tPKhPKtPK12dict_table_tPK8dtuple_tPK16dict_add_v_col_tPKmPP9row_ext_tP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL13row_build_lowmPK12dict_index_tPKhPKtPK12dict_table_tPK8dtuple_tPK16dict_add_v_col_tPKmPP9row_ext_tP16mem_block_info_t
+func F__ZL13row_build_lowmPK12dict_index_tPKhPKtPK12dict_table_tPK8dtuple_tPK16dict_add_v_col_tPKmPP9row_ext_tP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn20030 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20030
-func Fn20030(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z17row_get_clust_rec14btr_latch_modePKhP12dict_index_tPS3_P5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17row_get_clust_rec14btr_latch_modePKhP12dict_index_tPS3_P5mtr_t
+func F__Z17row_get_clust_rec14btr_latch_modePKhP12dict_index_tPS3_P5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn20035 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20035
-func Fn20035(m *base.Module, l0 int32)
+//go:linkname F__Z15upd_node_createP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z15upd_node_createP16mem_block_info_t
+func F__Z15upd_node_createP16mem_block_info_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn20113 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20113
-func Fn20113(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname F__Z12row_upd_stepP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z12row_upd_stepP9que_thr_t
+func F__Z12row_upd_stepP9que_thr_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn20114 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20114
-func Fn20114(m *base.Module, l0 int32, l1 int64)
+//go:linkname F__ZN10upd_node_t16vers_make_deleteEP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10upd_node_t16vers_make_deleteEP5trx_t
+func F__ZN10upd_node_t16vers_make_deleteEP5trx_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn20139 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn20139
-func Fn20139(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z8pars_sqlP11pars_info_tPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z8pars_sqlP11pars_info_tPKc
+func F__Z8pars_sqlP11pars_info_tPKc(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn20149 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20149
-func Fn20149(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z16pars_info_createv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z16pars_info_createv
+func F__Z16pars_info_createv(m *base.Module) int32
 
-//go:linkname Fn20151 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20151
-func Fn20151(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_
+func F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20152 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn20152
-func Fn20152(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z26pars_info_add_int4_literalP11pars_info_tPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z26pars_info_add_int4_literalP11pars_info_tPKcm
+func F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20154 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn20154
-func Fn20154(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z27pars_info_bind_int4_literalP11pars_info_tPKcPKj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z27pars_info_bind_int4_literalP11pars_info_tPKcPKj
+func F__Z27pars_info_bind_int4_literalP11pars_info_tPKcPKj(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20157 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20157
-func Fn20157(m *base.Module, l0 int32) int32
+//go:linkname F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy
+func F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20161 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20161
-func Fn20161(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z25pars_info_add_ull_literalP11pars_info_tPKcy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25pars_info_add_ull_literalP11pars_info_tPKcy
+func F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m *base.Module, l0 int32, l1 int32, l2 int64)
 
-//go:linkname Fn20164 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20164
-func Fn20164(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z26pars_info_bind_ull_literalP11pars_info_tPKcPKy github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z26pars_info_bind_ull_literalP11pars_info_tPKcPKy
+func F__Z26pars_info_bind_ull_literalP11pars_info_tPKcPKy(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20169 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20169
-func Fn20169(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_
+func F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn20172 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20172
-func Fn20172(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z17pars_info_bind_idP11pars_info_tPKcS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z17pars_info_bind_idP11pars_info_tPKcS2_
+func F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20173 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20173
-func Fn20173(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z35dict_stats_persistent_storage_checkb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z35dict_stats_persistent_storage_checkb
+func F__Z35dict_stats_persistent_storage_checkb(m *base.Module) int32
 
-//go:linkname Fn20178 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20178
-func Fn20178(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+//go:linkname F__ZL23dict_table_schema_checkPKN12_GLOBAL__N_111TableSchemaEPcm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL23dict_table_schema_checkPKN12_GLOBAL__N_111TableSchemaEPcm
+func F__ZL23dict_table_schema_checkPKN12_GLOBAL__N_111TableSchemaEPcm(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn20180 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn20180
-func Fn20180(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname F__ZL37dict_stats_update_transient_for_indexP5trx_tP12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL37dict_stats_update_transient_for_indexP5trx_tP12dict_index_t
+func F__ZL37dict_stats_update_transient_for_indexP5trx_tP12dict_index_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn20183 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20183
-func Fn20183(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL24dict_stats_analyze_indexP5trx_tP12dict_index_tj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL24dict_stats_analyze_indexP5trx_tP12dict_index_tj
+func F__ZL24dict_stats_analyze_indexP5trx_tP12dict_index_tj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn20184 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20184
-func Fn20184(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZL15dict_stats_saveP12dict_table_tjy github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL15dict_stats_saveP12dict_table_tjy
+func F__ZL15dict_stats_saveP12dict_table_tjy(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn20187 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20187
-func Fn20187(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t
+func F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn20189 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20189
-func Fn20189(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__Z32dict_stats_update_persistent_tryP5trx_tP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z32dict_stats_update_persistent_tryP5trx_tP12dict_table_t
+func F__Z32dict_stats_update_persistent_tryP5trx_tP12dict_table_t(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn20191 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn20191
-func Fn20191(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z34dict_stats_delete_from_table_statsPKcS0_P5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z34dict_stats_delete_from_table_statsPKcS0_P5trx_t
+func F__Z34dict_stats_delete_from_table_statsPKcS0_P5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn20193 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20193
-func Fn20193(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z34dict_stats_delete_from_index_statsPKcS0_P5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z34dict_stats_delete_from_index_statsPKcS0_P5trx_t
+func F__Z34dict_stats_delete_from_index_statsPKcS0_P5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn20195 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20195
-func Fn20195(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname F__Z15my_error_innodb7dberr_tPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z15my_error_innodb7dberr_tPKcm
+func F__Z15my_error_innodb7dberr_tPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn20197 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20197
-func Fn20197(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL24commit_unlock_and_unlinkP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL24commit_unlock_and_unlinkP5trx_t
+func F__ZL24commit_unlock_and_unlinkP5trx_t(m *base.Module, l0 int32)
 
-//go:linkname Fn20202 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20202
-func Fn20202(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZN23ha_innobase_inplace_ctx11log_failureEP18Alter_inplace_infoP5TABLE7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN23ha_innobase_inplace_ctx11log_failureEP18Alter_inplace_infoP5TABLE7dberr_t
+func F__ZN23ha_innobase_inplace_ctx11log_failureEP18Alter_inplace_infoP5TABLE7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn20225 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20225
-func Fn20225(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z22commit_cache_norebuildP18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES5_P5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z22commit_cache_norebuildP18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES5_P5trx_t
+func F__Z22commit_cache_norebuildP18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES5_P5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20226 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20226
-func Fn20226(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL32innobase_online_rebuild_log_freeP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL32innobase_online_rebuild_log_freeP12dict_table_t
+func F__ZL32innobase_online_rebuild_log_freeP12dict_table_t(m *base.Module, l0 int32)
 
-//go:linkname Fn20231 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20231
-func Fn20231(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL27innobase_update_foreign_tryP23ha_innobase_inplace_ctxP5trx_tPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL27innobase_update_foreign_tryP23ha_innobase_inplace_ctxP5trx_tPKc
+func F__ZL27innobase_update_foreign_tryP23ha_innobase_inplace_ctxP5trx_tPKc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn20338 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20338
-func Fn20338(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname F__ZL26innobase_rename_column_tryRK23ha_innobase_inplace_ctxP5trx_tPKcS5_S5_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL26innobase_rename_column_tryRK23ha_innobase_inplace_ctxP5trx_tPKcS5_S5_
+func F__ZL26innobase_rename_column_tryRK23ha_innobase_inplace_ctxP5trx_tPKcS5_S5_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20384 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20384
-func Fn20384(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZL20innobase_instant_tryPK18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES6_P5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL20innobase_instant_tryPK18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES6_P5trx_t
+func F__ZL20innobase_instant_tryPK18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES6_P5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn20417 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20417
-func Fn20417(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZN23ha_innobase_inplace_ctxD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN23ha_innobase_inplace_ctxD2Ev
+func F__ZN23ha_innobase_inplace_ctxD2Ev(m *base.Module, l0 int32) int32
 
-//go:linkname Fn20419 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20419
-func Fn20419(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname F__ZL24innobase_add_one_virtualPK12dict_table_tPKcP12dict_v_col_tP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL24innobase_add_one_virtualPK12dict_table_tPKcP12dict_v_col_tP5trx_t
+func F__ZL24innobase_add_one_virtualPK12dict_table_tPKcP12dict_v_col_tP5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn20746 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20746
-func Fn20746(m *base.Module, l0 int32)
+//go:linkname F__ZN12dict_index_t19clear_instant_alterEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12dict_index_t19clear_instant_alterEv
+func F__ZN12dict_index_t19clear_instant_alterEv(m *base.Module, l0 int32)
 
-//go:linkname Fn20869 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20869
-func Fn20869(m *base.Module, l0 int32) int32
+//go:linkname F__Z8cmp_datammbPKhmS0_m github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z8cmp_datammbPKhmS0_m
+func F__Z8cmp_datammbPKhmS0_m(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn20880 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20880
-func Fn20880(m *base.Module, l0 int32) int32
+//go:linkname F__Z29cmp_dtuple_rec_with_match_lowPK8dtuple_tPKhPK12dict_index_tPKtmPt github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z29cmp_dtuple_rec_with_match_lowPK8dtuple_tPKhPK12dict_index_tPKtmPt
+func F__Z29cmp_dtuple_rec_with_match_lowPK8dtuple_tPKhPK12dict_index_tPKtmPt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn20978 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn20978
-func Fn20978(m *base.Module, l0 int32)
+//go:linkname F__Z11cmp_rec_recPKhS0_PKtS2_PK12dict_index_tbPm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z11cmp_rec_recPKhS0_PKtS2_PK12dict_index_tbPm
+func F__Z11cmp_rec_recPKhS0_PKtS2_PK12dict_index_tbPm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn20996 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn20996
-func Fn20996(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__Z26page_cur_search_with_matchPK8dtuple_t15page_cur_mode_tPtS3_P10page_cur_tP8rtr_info github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z26page_cur_search_with_matchPK8dtuple_t15page_cur_mode_tPtS3_P10page_cur_tP8rtr_info
+func F__Z26page_cur_search_with_matchPK8dtuple_t15page_cur_mode_tPtS3_P10page_cur_tP8rtr_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn21010 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21010
-func Fn21010(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int64) int32
+//go:linkname F__Z23page_cur_insert_rec_lowPK10page_cur_tPKhPtP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z23page_cur_insert_rec_lowPK10page_cur_tPKhPtP5mtr_t
+func F__Z23page_cur_insert_rec_lowPK10page_cur_tPKhPtP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn21082 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21082
-func Fn21082(m *base.Module, l0 int32) int32
+//go:linkname F__ZL28page_cur_directory_corruptedRK11buf_block_tRK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL28page_cur_directory_corruptedRK11buf_block_tRK12dict_index_t
+func F__ZL28page_cur_directory_corruptedRK11buf_block_tRK12dict_index_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn21099 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21099
-func Fn21099(m *base.Module, l0 int32) int32
+//go:linkname F__Z23rtr_search_to_nth_levelP9btr_cur_tP9que_thr_tPK8dtuple_t14btr_latch_modeP5mtr_t15page_cur_mode_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z23rtr_search_to_nth_levelP9btr_cur_tP9que_thr_tPK8dtuple_t14btr_latch_modeP5mtr_t15page_cur_mode_tm
+func F__Z23rtr_search_to_nth_levelP9btr_cur_tP9que_thr_tPK8dtuple_t14btr_latch_modeP5mtr_t15page_cur_mode_tm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn21101 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21101
-func Fn21101(m *base.Module, l0 int32) int32
+//go:linkname F__ZN12ut_allocatorINSt3__219__forward_list_nodeIP8rtr_infoPvEELb1EE8allocateEmPKS5_jbb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN12ut_allocatorINSt3__219__forward_list_nodeIP8rtr_infoPvEELb1EE8allocateEmPKS5_jbb
+func F__ZN12ut_allocatorINSt3__219__forward_list_nodeIP8rtr_infoPvEELb1EE8allocateEmPKS5_jbb(m *base.Module, l0 int32) int32
 
-//go:linkname Fn21174 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn21174
-func Fn21174(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z25rtr_page_get_father_blockPtP16mem_block_info_tP9btr_cur_tS3_P9que_thr_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z25rtr_page_get_father_blockPtP16mem_block_info_tP9btr_cur_tS3_P9que_thr_tP5mtr_t
+func F__Z25rtr_page_get_father_blockPtP16mem_block_info_tP9btr_cur_tS3_P9que_thr_tP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn21193 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn21193
-func Fn21193(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t
+func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
 
-//go:linkname Fn21199 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn21199
-func Fn21199(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN11ib_vcol_rowD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11ib_vcol_rowD2Ev
+func F__ZN11ib_vcol_rowD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn21201 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn21201
-func Fn21201(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z15row_search_mvccPh15page_cur_mode_tP14row_prebuilt_tmm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z15row_search_mvccPh15page_cur_mode_tP14row_prebuilt_tmm
+func F__Z15row_search_mvccPh15page_cur_mode_tP14row_prebuilt_tmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn21205 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn21205
-func Fn21205(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z24que_graph_free_recursivePv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z24que_graph_free_recursivePv
+func F__Z24que_graph_free_recursivePv(m *base.Module, l0 int32)
 
-//go:linkname Fn21206 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.Fn21206
-func Fn21206(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname F__Z14que_graph_freeP10que_fork_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z14que_graph_freeP10que_fork_t
+func F__Z14que_graph_freeP10que_fork_t(m *base.Module, l0 int32)
 
-//go:linkname Fn21209 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21209
-func Fn21209(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__Z15que_run_threadsP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z15que_run_threadsP9que_thr_t
+func F__Z15que_run_threadsP9que_thr_t(m *base.Module, l0 int32)
 
-//go:linkname Fn21216 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn21216
-func Fn21216(m *base.Module, l0 int32)
+//go:linkname F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t
+func F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn21265 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21265
-func Fn21265(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname F__ZN10trx_rseg_t7destroyEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN10trx_rseg_t7destroyEv
+func F__ZN10trx_rseg_t7destroyEv(m *base.Module, l0 int32)
 
-//go:linkname Fn21266 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21266
-func Fn21266(m *base.Module, l0 int32, l1 int32)
+//go:linkname F__ZN9trx_sys_t15history_exceedsEm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN9trx_sys_t15history_exceedsEm
+func F__ZN9trx_sys_t15history_exceedsEm(m *base.Module, l0 int32) int32
 
-//go:linkname Fn21273 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21273
-func Fn21273(m *base.Module, l0 int32)
+//go:linkname F__ZN14LockMultiGuardC2ERN10lock_sys_t10hash_tableE9page_id_tS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN14LockMultiGuardC2ERN10lock_sys_t10hash_tableE9page_id_tS3_
+func F__ZN14LockMultiGuardC2ERN10lock_sys_t10hash_tableE9page_id_tS3_(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64) int32
 
-//go:linkname Fn21306 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21306
-func Fn21306(m *base.Module, l0 int32, l1 int64) int32
+//go:linkname F__ZN14LockMultiGuardD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN14LockMultiGuardD2Ev
+func F__ZN14LockMultiGuardD2Ev(m *base.Module, l0 int32)
 
-//go:linkname Fn21321 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21321
-func Fn21321(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__ZN2ib6loggerlsI17rec_offsets_printEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN2ib6loggerlsI17rec_offsets_printEERS0_RKT_
+func F__ZN2ib6loggerlsI17rec_offsets_printEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn21329 github.com/masahitojp/mariamem/internal/generatedgo/code/p5.Fn21329
-func Fn21329(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z16lock_has_to_waitPK9ib_lock_tS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z16lock_has_to_waitPK9ib_lock_tS1_
+func F__Z16lock_has_to_waitPK9ib_lock_tS1_(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn21335 github.com/masahitojp/mariamem/internal/generatedgo/code/p3.Fn21335
-func Fn21335(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname F__Z9lock_waitP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z9lock_waitP9que_thr_t
+func F__Z9lock_waitP9que_thr_t(m *base.Module, l0 int32) int32
 
-//go:linkname Fn21521 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21521
-func Fn21521(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__Z16lock_rec_discardP9ib_lock_tR11hash_cell_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z16lock_rec_discardP9ib_lock_tR11hash_cell_t
+func F__Z16lock_rec_discardP9ib_lock_tR11hash_cell_t(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn21538 github.com/masahitojp/mariamem/internal/generatedgo/code/p4.Fn21538
-func Fn21538(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+//go:linkname F__Z24lock_move_rec_list_startPK11buf_block_tS1_PKhS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z24lock_move_rec_list_startPK11buf_block_tS1_PKhS3_
+func F__Z24lock_move_rec_list_startPK11buf_block_tS1_PKhS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn21540 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21540
-func Fn21540(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname F__Z22lock_rtr_move_rec_listPK11buf_block_tS1_P12rtr_rec_movem github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z22lock_rtr_move_rec_listPK11buf_block_tS1_P12rtr_rec_movem
+func F__Z22lock_rtr_move_rec_listPK11buf_block_tS1_P12rtr_rec_movem(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn21543 github.com/masahitojp/mariamem/internal/generatedgo/code/p6.Fn21543
-func Fn21543(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname F__ZL13lock_rec_moveR11hash_cell_tRK11buf_block_t9page_id_tRKS_S4_mm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL13lock_rec_moveR11hash_cell_tRK11buf_block_t9page_id_tRKS_S4_mm
+func F__ZL13lock_rec_moveR11hash_cell_tRK11buf_block_t9page_id_tRKS_S4_mm(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int64, l5 int32, l6 int32)
 
-//go:linkname Fn21570 github.com/masahitojp/mariamem/internal/generatedgo/code/p8.Fn21570
-func Fn21570(m *base.Module, l0 int32)
+//go:linkname F__ZL23lock_rec_inherit_to_gapILb0EEvR11hash_cell_t9page_id_tRKS0_S2_PKhmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL23lock_rec_inherit_to_gapILb0EEvR11hash_cell_t9page_id_tRKS0_S2_PKhmm
+func F__ZL23lock_rec_inherit_to_gapILb0EEvR11hash_cell_t9page_id_tRKS0_S2_PKhmm(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn21573 github.com/masahitojp/mariamem/internal/generatedgo/code/p2.Fn21573
-func Fn21573(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname F__ZL31lock_rec_reset_and_release_waitRK11hash_cell_t9page_id_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL31lock_rec_reset_and_release_waitRK11hash_cell_t9page_id_tm
+func F__ZL31lock_rec_reset_and_release_waitRK11hash_cell_t9page_id_tm(m *base.Module, l0 int32, l1 int64, l2 int32)
+
+//go:linkname F__Z10lock_tableP12dict_table_tPKS0_9lock_modeP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z10lock_tableP12dict_table_tPKS0_9lock_modeP9que_thr_t
+func F__Z10lock_tableP12dict_table_tPKS0_9lock_modeP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z18lock_table_for_trxP12dict_table_tP5trx_t9lock_modeb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z18lock_table_for_trxP12dict_table_tP5trx_t9lock_modeb
+func F__Z18lock_table_for_trxP12dict_table_tP5trx_t9lock_modeb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z19lock_table_childrenP12dict_table_tP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z19lock_table_childrenP12dict_table_tP5trx_t
+func F__Z19lock_table_childrenP12dict_table_tP5trx_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z15lock_sys_tablesP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z15lock_sys_tablesP5trx_t
+func F__Z15lock_sys_tablesP5trx_t(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZL30lock_rec_rebuild_waiting_queueR11hash_cell_tP9ib_lock_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL30lock_rec_rebuild_waiting_queueR11hash_cell_tP9ib_lock_tm
+func F__ZL30lock_rec_rebuild_waiting_queueR11hash_cell_tP9ib_lock_tm(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN2ib6loggerlsI9lock_modeEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN2ib6loggerlsI9lock_modeEERS0_RKT_
+func F__ZN2ib6loggerlsI9lock_modeEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZL26lock_rec_dequeue_from_pageP9ib_lock_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL26lock_rec_dequeue_from_pageP9ib_lock_tb
+func F__ZL26lock_rec_dequeue_from_pageP9ib_lock_tb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZL18lock_table_dequeueP9ib_lock_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL18lock_table_dequeueP9ib_lock_tb
+func F__ZL18lock_table_dequeueP9ib_lock_tb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZL13lock_rec_lockbjPK11buf_block_tmP12dict_index_tP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL13lock_rec_lockbjPK11buf_block_tmP12dict_index_tP9que_thr_t
+func F__ZL13lock_rec_lockbjPK11buf_block_tmP12dict_index_tP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z32lock_sec_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z32lock_sec_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t
+func F__Z32lock_sec_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__Z34lock_clust_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z34lock_clust_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t
+func F__Z34lock_clust_rec_read_check_and_lockmPK11buf_block_tPKhP12dict_index_tPKt9lock_modejP9que_thr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__Z25lock_unlock_table_autoincP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z25lock_unlock_table_autoincP5trx_t
+func F__Z25lock_unlock_table_autoincP5trx_t(m *base.Module, l0 int32)
+
+//go:linkname F__ZN12dict_table_t6createERKN3st_4spanIKcEEP11fil_space_tmmmm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12dict_table_t6createERKN3st_4spanIKcEEP11fil_space_tmmmm
+func F__ZN12dict_table_t6createERKN3st_4spanIKcEEP11fil_space_tmmmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z19dict_mem_table_freeP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z19dict_mem_table_freeP12dict_table_t
+func F__Z19dict_mem_table_freeP12dict_table_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z36dict_mem_table_free_foreign_vcol_setP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z36dict_mem_table_free_foreign_vcol_setP12dict_table_t
+func F__Z36dict_mem_table_free_foreign_vcol_setP12dict_table_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z21dict_mem_index_createP12dict_table_tPKcmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z21dict_mem_index_createP12dict_table_tPKcmm
+func F__Z21dict_mem_index_createP12dict_table_tPKcmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z36dict_mem_table_fill_foreign_vcol_setP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z36dict_mem_table_fill_foreign_vcol_setP12dict_table_t
+func F__Z36dict_mem_table_fill_foreign_vcol_setP12dict_table_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z35dict_mem_create_temporary_tablenameP16mem_block_info_tPKcy github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z35dict_mem_create_temporary_tablenameP16mem_block_info_tPKcy
+func F__Z35dict_mem_create_temporary_tablenameP16mem_block_info_tPKcy(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+
+//go:linkname F__ZN12dict_table_t19deserialise_columnsEPKhm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN12dict_table_t19deserialise_columnsEPKhm
+func F__ZN12dict_table_t19deserialise_columnsEPKhm(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN7btr_sea9partition15rollback_insertEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7btr_sea9partition15rollback_insertEv
+func F__ZN7btr_sea9partition15rollback_insertEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN7btr_sea9partition6insertEjPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN7btr_sea9partition6insertEjPKh
+func F__ZN7btr_sea9partition6insertEjPKh(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_t
+func F__Z31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_t(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZL31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_tPj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_tPj
+func F__ZL31btr_search_drop_page_hash_indexP11buf_block_tPK12dict_index_tPj(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZL8rec_foldILb1EEjPKhRK12dict_index_tj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL8rec_foldILb1EEjPKhRK12dict_index_tj
+func F__ZL8rec_foldILb1EEjPKhRK12dict_index_tj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL8rec_foldILb0EEjPKhRK12dict_index_tj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL8rec_foldILb0EEjPKhRK12dict_index_tj
+func F__ZL8rec_foldILb0EEjPKhRK12dict_index_tj(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+
+//go:linkname F__Z38btr_search_move_or_delete_hash_entriesP11buf_block_tS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z38btr_search_move_or_delete_hash_entriesP11buf_block_tS0_
+func F__Z38btr_search_move_or_delete_hash_entriesP11buf_block_tS0_(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z13btr_block_getRK12dict_index_tj14rw_lock_type_tP5mtr_tP7dberr_tPb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z13btr_block_getRK12dict_index_tj14rw_lock_type_tP5mtr_tP7dberr_tPb
+func F__Z13btr_block_getRK12dict_index_tj14rw_lock_type_tP5mtr_tP7dberr_tPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z18btr_root_block_getP12dict_index_t14rw_lock_type_tP5mtr_tP7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z18btr_root_block_getP12dict_index_t14rw_lock_type_tP5mtr_tP7dberr_t
+func F__Z18btr_root_block_getP12dict_index_t14rw_lock_type_tP5mtr_tP7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z25btr_root_adjust_on_importP5trx_tPK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z25btr_root_adjust_on_importP5trx_tPK12dict_index_t
+func F__Z25btr_root_adjust_on_importP5trx_tPK12dict_index_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z14btr_page_allocP12dict_index_tjhmP5mtr_tS2_P7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z14btr_page_allocP12dict_index_tjhmP5mtr_tS2_P7dberr_t
+func F__Z14btr_page_allocP12dict_index_tjhmP5mtr_tS2_P7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__ZL21btr_free_but_not_rootP11buf_block_tRK5mtr_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL21btr_free_but_not_rootP11buf_block_tRK5mtr_tb
+func F__ZL21btr_free_but_not_rootP11buf_block_tRK5mtr_tb(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z30btr_read_autoinc_with_fallbackPK12dict_table_tjmy github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z30btr_read_autoinc_with_fallbackPK12dict_table_tjmy
+func F__Z30btr_read_autoinc_with_fallbackPK12dict_table_tjmy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int64
+
+//go:linkname F__Z17btr_write_autoincP5trx_tP12dict_index_tyb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17btr_write_autoincP5trx_tP12dict_index_tyb
+func F__Z17btr_write_autoincP5trx_tP12dict_index_tyb(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32)
+
+//go:linkname F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EtEEbRK11buf_block_tPvT1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EtEEbRK11buf_block_tPvT1_
+func F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EtEEbRK11buf_block_tPvT1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z15fsp_header_initP11fil_space_tjP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z15fsp_header_initP11fil_space_tjP5mtr_t
+func F__Z15fsp_header_initP11fil_space_tjP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN5mtr_t5writeILj4ELNS_10write_typeE1EjEEbRK11buf_block_tPvT1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t5writeILj4ELNS_10write_typeE1EjEEbRK11buf_block_tPvT1_
+func F__ZN5mtr_t5writeILj4ELNS_10write_typeE1EjEEbRK11buf_block_tPvT1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZL18fsp_fill_free_listbP11fil_space_tP11buf_block_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL18fsp_fill_free_listbP11fil_space_tP11buf_block_tP5mtr_t
+func F__ZL18fsp_fill_free_listbP11fil_space_tP11buf_block_tP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z20fil_block_reset_typeRK11buf_block_tmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z20fil_block_reset_typeRK11buf_block_tmP5mtr_t
+func F__Z20fil_block_reset_typeRK11buf_block_tmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZL13fsp_free_pageP11fil_space_tjP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL13fsp_free_pageP11fil_space_tjP5mtr_t
+func F__ZL13fsp_free_pageP11fil_space_tjP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z14fseg_free_stepP11buf_block_tmP5mtr_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z14fseg_free_stepP11buf_block_tmP5mtr_tb
+func F__Z14fseg_free_stepP11buf_block_tmP5mtr_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNSt3__26vectorIP11buf_block_tNS_9allocatorIS2_EEE8__appendEm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26vectorIP11buf_block_tNS_9allocatorIS2_EEE8__appendEm
+func F__ZNSt3__26vectorIP11buf_block_tNS_9allocatorIS2_EEE8__appendEm(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN17fil_space_crypt_t11write_page0EP11buf_block_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN17fil_space_crypt_t11write_page0EP11buf_block_tP5mtr_t
+func F__ZN17fil_space_crypt_t11write_page0EP11buf_block_tP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z15fil_encrypt_bufP17fil_space_crypt_tmmPKhmPhb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z15fil_encrypt_bufP17fil_space_crypt_tmmPKhmPhb
+func F__Z15fil_encrypt_bufP17fil_space_crypt_tmmPKhmPhb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__Z17fil_space_decryptjjP17fil_space_crypt_tPhmS1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z17fil_space_decryptjjP17fil_space_crypt_tPhmS1_
+func F__Z17fil_space_decryptjjP17fil_space_crypt_tPhmS1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z17fil_space_decryptPK11fil_space_tPhS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z17fil_space_decryptPK11fil_space_tPhS2_
+func F__Z17fil_space_decryptPK11fil_space_tPhS2_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_
+func F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN20fsp_binlog_page_fifo11flush_up_toEyj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN20fsp_binlog_page_fifo11flush_up_toEyj
+func F__ZN20fsp_binlog_page_fifo11flush_up_toEyj(m *base.Module, l0 int32, l1 int64, l2 int32)
+
+//go:linkname F__ZN20fsp_binlog_page_fifo12do_fdatasyncEy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN20fsp_binlog_page_fifo12do_fdatasyncEy
+func F__ZN20fsp_binlog_page_fifo12do_fdatasyncEy(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname F__ZN19binlog_chunk_readerD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN19binlog_chunk_readerD2Ev
+func F__ZN19binlog_chunk_readerD2Ev(m *base.Module, l0 int32)
+
+//go:linkname F__ZN19binlog_chunk_reader4seekEyy github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN19binlog_chunk_reader4seekEyy
+func F__ZN19binlog_chunk_reader4seekEyy(m *base.Module, l0 int32, l1 int64, l2 int64)
+
+//go:linkname F__ZN21handler_binlog_readerD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN21handler_binlog_readerD2Ev
+func F__ZN21handler_binlog_readerD2Ev(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZNSt3__26__treeINS_12__value_typeIK9page_id_t11page_recv_tEENS_19__map_value_compareIS3_S5_NS_4lessIS3_EELb1EEE12ut_allocatorIS5_Lb1EEE7destroyEPNS_11__tree_nodeIS5_PvEE github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNSt3__26__treeINS_12__value_typeIK9page_id_t11page_recv_tEENS_19__map_value_compareIS3_S5_NS_4lessIS3_EELb1EEE12ut_allocatorIS5_Lb1EEE7destroyEPNS_11__tree_nodeIS5_PvEE
+func F__ZNSt3__26__treeINS_12__value_typeIK9page_id_t11page_recv_tEENS_19__map_value_compareIS3_S5_NS_4lessIS3_EELb1EEE12ut_allocatorIS5_Lb1EEE7destroyEPNS_11__tree_nodeIS5_PvEE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN10recv_sys_t15garbage_collectEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10recv_sys_t15garbage_collectEv
+func F__ZN10recv_sys_t15garbage_collectEv(m *base.Module)
+
+//go:linkname F__ZL15log_parse_startI8recv_bufEN10recv_sys_t16parse_mtr_resultERT_j github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL15log_parse_startI8recv_bufEN10recv_sys_t16parse_mtr_resultERT_j
+func F__ZL15log_parse_startI8recv_bufEN10recv_sys_t16parse_mtr_resultERT_j(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN10recv_sys_t10parse_tailILb1ELNS_5storeE2EEENS_16parse_mtr_resultEPKhbm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN10recv_sys_t10parse_tailILb1ELNS_5storeE2EEENS_16parse_mtr_resultEPKhbm
+func F__ZN10recv_sys_t10parse_tailILb1ELNS_5storeE2EEENS_16parse_mtr_resultEPKhbm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL15log_parse_startI9recv_ringEN10recv_sys_t16parse_mtr_resultERT_j github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL15log_parse_startI9recv_ringEN10recv_sys_t16parse_mtr_resultERT_j
+func F__ZL15log_parse_startI9recv_ringEN10recv_sys_t16parse_mtr_resultERT_j(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN10recv_sys_t5applyEb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10recv_sys_t5applyEb
+func F__ZN10recv_sys_t5applyEb(m *base.Module, l0 int32)
+
+//go:linkname F__ZN10recv_sys_t10parse_tailILb0ELNS_5storeE0EEENS_16parse_mtr_resultEPKhbm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN10recv_sys_t10parse_tailILb0ELNS_5storeE0EEENS_16parse_mtr_resultEPKhbm
+func F__ZN10recv_sys_t10parse_tailILb0ELNS_5storeE0EEENS_16parse_mtr_resultEPKhbm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK11fil_space_t13set_corruptedEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK11fil_space_t13set_corruptedEv
+func F__ZNK11fil_space_t13set_corruptedEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11fil_space_t12try_to_closeEPS_b github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11fil_space_t12try_to_closeEPS_b
+func F__ZN11fil_space_t12try_to_closeEPS_b(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z13fil_space_getj github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z13fil_space_getj
+func F__Z13fil_space_getj(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11fil_space_t16prepare_acquiredEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11fil_space_t16prepare_acquiredEv
+func F__ZN11fil_space_t16prepare_acquiredEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z23fil_assign_new_space_idPj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z23fil_assign_new_space_idPj
+func F__Z23fil_assign_new_space_idPj(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11fil_space_t3getEj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11fil_space_t3getEj
+func F__ZN11fil_space_t3getEj(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z21fil_delete_tablespacej github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21fil_delete_tablespacej
+func F__Z21fil_delete_tablespacej(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z17fil_make_filepathPKc12table_name_t12ib_extentionb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z17fil_make_filepathPKc12table_name_t12ib_extentionb
+func F__Z17fil_make_filepathPKc12table_name_t12ib_extentionb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z12fil_ibd_openjjN11fil_space_t8validateEN3st_4spanIKcEEPS3_P7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z12fil_ibd_openjjN11fil_space_t8validateEN3st_4spanIKcEEPS3_P7dberr_t
+func F__Z12fil_ibd_openjjN11fil_space_t8validateEN3st_4spanIKcEEPS3_P7dberr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z33fil_space_for_table_exists_in_memjj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z33fil_space_for_table_exists_in_memjj
+func F__Z33fil_space_for_table_exists_in_memjj(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11fil_space_t2ioERK9IORequestymPvP10buf_page_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11fil_space_t2ioERK9IORequestymPvP10buf_page_t
+func F__ZN11fil_space_t2ioERK9IORequestymPvP10buf_page_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32)
+
+//go:linkname F__Z32os_file_create_subdirs_if_neededPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z32os_file_create_subdirs_if_neededPKc
+func F__Z32os_file_create_subdirs_if_neededPKc(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z22os_file_get_last_errorbb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z22os_file_get_last_errorbb
+func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z18os_file_flush_funci github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z18os_file_flush_funci
+func F__Z18os_file_flush_funci(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z19os_file_create_funcPKc16os_file_create_tmbPb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z19os_file_create_funcPKc16os_file_create_tmbPb
+func F__Z19os_file_create_funcPKc16os_file_create_tmbPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z18os_file_close_funci github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z18os_file_close_funci
+func F__Z18os_file_close_funci(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z16os_file_set_sizePKciyb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z16os_file_set_sizePKciyb
+func F__Z16os_file_set_sizePKciyb(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+
+//go:linkname F__Z18os_file_write_funcRK9IORequestPKciPKvym github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z18os_file_write_funcRK9IORequestPKciPKvym
+func F__Z18os_file_write_funcRK9IORequestPKciPKvym(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int64, l5 int32) int32
+
+//go:linkname F__Z17os_file_read_funcRK9IORequestiPvymPm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17os_file_read_funcRK9IORequestiPvymPm
+func F__Z17os_file_read_funcRK9IORequestiPvymPm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
+
+//go:linkname F__Z18os_file_get_statusPKcP14os_file_stat_tbb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z18os_file_get_statusPKcP14os_file_stat_tbb
+func F__Z18os_file_get_statusPKcP14os_file_stat_tbb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNSt3__26vectorIN5tpool5aiocbENS_9allocatorIS2_EEE8__appendEm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26vectorIN5tpool5aiocbENS_9allocatorIS2_EEE8__appendEm
+func F__ZNSt3__26vectorIN5tpool5aiocbENS_9allocatorIS2_EEE8__appendEm(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z35os_aio_wait_until_no_pending_writesb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z35os_aio_wait_until_no_pending_writesb
+func F__Z35os_aio_wait_until_no_pending_writesb(m *base.Module, l0 int32)
+
+//go:linkname F__ZN10fil_node_t10read_page0EPKhb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN10fil_node_t10read_page0EPKhb
+func F__ZN10fil_node_t10read_page0EPKhb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z20buf_flush_list_spaceP11fil_space_tPm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20buf_flush_list_spaceP11fil_space_tPm
+func F__Z20buf_flush_list_spaceP11fil_space_tPm(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z15buf_flush_aheadyb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z15buf_flush_aheadyb
+func F__Z15buf_flush_aheadyb(m *base.Module, l0 int64, l1 int32)
+
+//go:linkname F__Z20buf_flush_sync_batchyb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z20buf_flush_sync_batchyb
+func F__Z20buf_flush_sync_batchyb(m *base.Module, l0 int64, l1 int32)
+
+//go:linkname F__ZNSt3__26__treeI7range_t13range_compareNS_9allocatorIS1_EEE7destroyEPNS_11__tree_nodeIS1_PvEE github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__26__treeI7range_t13range_compareNS_9allocatorIS1_EEE7destroyEPNS_11__tree_nodeIS1_PvEE
+func F__ZNSt3__26__treeI7range_t13range_compareNS_9allocatorIS1_EEE7destroyEPNS_11__tree_nodeIS1_PvEE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN5mtr_t6commitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t6commitEv
+func F__ZN5mtr_t6commitEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN5mtr_t21rollback_to_savepointEmm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN5mtr_t21rollback_to_savepointEmm
+func F__ZN5mtr_t21rollback_to_savepointEmm(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN9mtr_buf_t4pushIPhEET_j github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN9mtr_buf_t4pushIPhEET_j
+func F__ZN9mtr_buf_t4pushIPhEET_j(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN17small_vector_base9grow_by_1EPvm github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN17small_vector_base9grow_by_1EPvm
+func F__ZN17small_vector_base9grow_by_1EPvm(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z24page_dir_find_owner_slotPKh github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z24page_dir_find_owner_slotPKh
+func F__Z24page_dir_find_owner_slotPKh(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z19page_set_max_trx_idP11buf_block_tP14page_zip_des_tyP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z19page_set_max_trx_idP11buf_block_tP14page_zip_des_tyP5mtr_t
+func F__Z19page_set_max_trx_idP11buf_block_tP14page_zip_des_tyP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32)
+
+//go:linkname F__Z11page_createP11buf_block_tP5mtr_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z11page_createP11buf_block_tP5mtr_tb
+func F__Z11page_createP11buf_block_tP5mtr_tb(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN5mtr_t9log_writeILh32EEEPh9page_id_tPK10buf_page_tmbm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN5mtr_t9log_writeILh32EEEPh9page_id_tPK10buf_page_tmbm
+func F__ZN5mtr_t9log_writeILh32EEEPh9page_id_tPK10buf_page_tmbm(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z15page_create_zipP11buf_block_tP12dict_index_tmyP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z15page_create_zipP11buf_block_tP12dict_index_tmyP5mtr_t
+func F__Z15page_create_zipP11buf_block_tP12dict_index_tmyP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32)
+
+//go:linkname F__Z17page_create_emptyP11buf_block_tP12dict_index_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17page_create_emptyP11buf_block_tP12dict_index_tP5mtr_t
+func F__Z17page_create_emptyP11buf_block_tP12dict_index_tP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN5mtr_t6memsetEPK11buf_block_tmmh github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5mtr_t6memsetEPK11buf_block_tmmh
+func F__ZN5mtr_t6memsetEPK11buf_block_tmmh(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__ZN5mtr_t6memcpyILNS_10write_typeE1EEEvRK11buf_block_tPvPKvm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t6memcpyILNS_10write_typeE1EEEvRK11buf_block_tPvPKvm
+func F__ZN5mtr_t6memcpyILNS_10write_typeE1EEEvRK11buf_block_tPvPKvm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EmEEbRK11buf_block_tPvT1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EmEEbRK11buf_block_tPvT1_
+func F__ZN5mtr_t5writeILj2ELNS_10write_typeE1EmEEbRK11buf_block_tPvT1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z23btr_pcur_store_positionP10btr_pcur_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z23btr_pcur_store_positionP10btr_pcur_tP5mtr_t
+func F__Z23btr_pcur_store_positionP10btr_pcur_tP5mtr_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z29btr_pcur_copy_stored_positionP10btr_pcur_tS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z29btr_pcur_copy_stored_positionP10btr_pcur_tS0_
+func F__Z29btr_pcur_copy_stored_positionP10btr_pcur_tS0_(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z26btr_pcur_move_to_next_pageP10btr_pcur_tP5mtr_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z26btr_pcur_move_to_next_pageP10btr_pcur_tP5mtr_tb
+func F__Z26btr_pcur_move_to_next_pageP10btr_pcur_tP5mtr_tb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z21btr_pcur_move_to_prevP10btr_pcur_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z21btr_pcur_move_to_prevP10btr_pcur_tP5mtr_t
+func F__Z21btr_pcur_move_to_prevP10btr_pcur_tP5mtr_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t
+func F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z19dict_getnext_systemP10btr_pcur_tP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z19dict_getnext_systemP10btr_pcur_tP5mtr_t
+func F__Z19dict_getnext_systemP10btr_pcur_tP5mtr_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z16mem_heap_strduplP16mem_block_info_tPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z16mem_heap_strduplP16mem_block_info_tPKcm
+func F__Z16mem_heap_strduplP16mem_block_info_tPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh
+func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__Z20dict_tf_to_fsp_flagsj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z20dict_tf_to_fsp_flagsj
+func F__Z20dict_tf_to_fsp_flagsj(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z17dict_load_indexesP5mtr_tP12dict_table_tbP16mem_block_info_t17dict_err_ignore_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17dict_load_indexesP5mtr_tP12dict_table_tbP16mem_block_info_t17dict_err_ignore_t
+func F__Z17dict_load_indexesP5mtr_tP12dict_table_tbP16mem_block_info_t17dict_err_ignore_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z19dict_load_table_lowP5mtr_tbPKhPP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z19dict_load_table_lowP5mtr_tbPKhPP12dict_table_t
+func F__Z19dict_load_table_lowP5mtr_tbPKhPP12dict_table_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z31dict_get_and_save_data_dir_pathP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z31dict_get_and_save_data_dir_pathP12dict_table_t
+func F__Z31dict_get_and_save_data_dir_pathP12dict_table_t(m *base.Module, l0 int32)
+
+//go:linkname F__ZN10dict_sys_t10load_tableERKN3st_4spanIKcEE17dict_err_ignore_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN10dict_sys_t10load_tableERKN3st_4spanIKcEE17dict_err_ignore_t
+func F__ZN10dict_sys_t10load_tableERKN3st_4spanIKcEE17dict_err_ignore_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11fil_space_t8get_sizeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11fil_space_t8get_sizeEv
+func F__ZN11fil_space_t8get_sizeEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z18dict_load_foreignsR5mtr_tPKcPS2_yb17dict_err_ignore_tRNSt3__25dequeIS2_12ut_allocatorIS2_Lb1EEEE github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z18dict_load_foreignsR5mtr_tPKcPS2_yb17dict_err_ignore_tRNSt3__25dequeIS2_12ut_allocatorIS2_Lb1EEEE
+func F__Z18dict_load_foreignsR5mtr_tPKcPS2_yb17dict_err_ignore_tRNSt3__25dequeIS2_12ut_allocatorIS2_Lb1EEEE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t
+func F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z21dict_load_table_on_idy17dict_err_ignore_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z21dict_load_table_on_idy17dict_err_ignore_t
+func F__Z21dict_load_table_on_idy17dict_err_ignore_t(m *base.Module, l0 int64, l1 int32) int32
+
+//go:linkname F__ZNK12dict_index_t22contains_col_or_prefixEmb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK12dict_index_t22contains_col_or_prefixEmb
+func F__ZNK12dict_index_t22contains_col_or_prefixEmb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK12dict_table_t10parse_nameILb0EEEbRA193_cS2_PmS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK12dict_table_t10parse_nameILb0EEEbRA193_cS2_PmS3_
+func F__ZNK12dict_table_t10parse_nameILb0EEEbRA193_cS2_PmS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZNK12dict_table_t10parse_nameILb1EEEbRA193_cS2_PmS3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK12dict_table_t10parse_nameILb1EEEbRA193_cS2_PmS3_
+func F__ZNK12dict_table_t10parse_nameILb1EEEbRA193_cS2_PmS3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZN10dict_sys_t9lock_waitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10dict_sys_t9lock_waitEv
+func F__ZN10dict_sys_t9lock_waitEv(m *base.Module)
+
+//go:linkname F__Z21dict_table_open_on_idyb15dict_table_op_tP3THDPP10MDL_ticket github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z21dict_table_open_on_idyb15dict_table_op_tP3THDPP10MDL_ticket
+func F__Z21dict_table_open_on_idyb15dict_table_op_tP3THDPP10MDL_ticket(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z23dict_table_open_on_namePKcb17dict_err_ignore_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z23dict_table_open_on_namePKcb17dict_err_ignore_t
+func F__Z23dict_table_open_on_namePKcb17dict_err_ignore_t(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN10dict_stats4openEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10dict_stats4openEP3THD
+func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN10dict_stats5closeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN10dict_stats5closeEv
+func F__ZN10dict_stats5closeEv(m *base.Module, l0 int32)
+
+//go:linkname F__Z29dict_table_add_system_columnsP12dict_table_tP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z29dict_table_add_system_columnsP12dict_table_tP16mem_block_info_t
+func F__Z29dict_table_add_system_columnsP12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN12dict_table_t12add_to_cacheEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12dict_table_t12add_to_cacheEv
+func F__ZN12dict_table_t12add_to_cacheEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN10dict_sys_t6removeEP12dict_table_tbb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10dict_sys_t6removeEP12dict_table_tbb
+func F__ZN10dict_sys_t6removeEP12dict_table_tbb(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z18dict_index_add_colP12dict_index_tPK12dict_table_tP10dict_col_tmb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z18dict_index_add_colP12dict_index_tPK12dict_table_tP10dict_col_tmb
+func F__Z18dict_index_add_colP12dict_index_tPK12dict_table_tP10dict_col_tmb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__Z30dict_foreign_remove_from_cacheP14dict_foreign_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z30dict_foreign_remove_from_cacheP14dict_foreign_t
+func F__Z30dict_foreign_remove_from_cacheP14dict_foreign_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z47dict_print_info_on_foreign_key_in_create_formatPK5trx_tPK14dict_foreign_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z47dict_print_info_on_foreign_key_in_create_formatPK5trx_tPK14dict_foreign_tb
+func F__Z47dict_print_info_on_foreign_key_in_create_formatPK5trx_tPK14dict_foreign_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z12mem_heap_dupP16mem_block_info_tPKvm github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z12mem_heap_dupP16mem_block_info_tPKvm
+func F__Z12mem_heap_dupP16mem_block_info_tPKvm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z19row_log_table_applyP9que_thr_tP12dict_table_tP5TABLEP16ut_stage_alter_tS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z19row_log_table_applyP9que_thr_tP12dict_table_tP5TABLEP16ut_stage_alter_tS2_
+func F__Z19row_log_table_applyP9que_thr_tP12dict_table_tP5TABLEP16ut_stage_alter_tS2_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z12row_log_freeP9row_log_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z12row_log_freeP9row_log_t
+func F__Z12row_log_freeP9row_log_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z13row_log_applyP5trx_tP12dict_index_tP5TABLEP16ut_stage_alter_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z13row_log_applyP5trx_tP12dict_index_tP5TABLEP16ut_stage_alter_t
+func F__Z13row_log_applyP5trx_tP12dict_index_tP5TABLEP16ut_stage_alter_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z20rec_get_offsets_funcPKhPK12dict_index_tPtmmPP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z20rec_get_offsets_funcPKhPK12dict_index_tPtmmPP16mem_block_info_t
+func F__Z20rec_get_offsets_funcPKhPK12dict_index_tPtmmPP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__ZL30rec_init_offsets_comp_ordinaryILb0ELb0EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL30rec_init_offsets_comp_ordinaryILb0ELb0EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format
+func F__ZL30rec_init_offsets_comp_ordinaryILb0ELb0EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname F__Z26rec_get_nth_field_offs_oldPKhmPm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z26rec_get_nth_field_offs_oldPKhmPm
+func F__Z26rec_get_nth_field_offs_oldPKhmPm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL38rec_get_converted_size_comp_prefix_lowILb0ELb0EEmPK12dict_index_tPK8dfield_tmPm17rec_comp_status_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL38rec_get_converted_size_comp_prefix_lowILb0ELb0EEmPK12dict_index_tPK8dfield_tmPm17rec_comp_status_tb
+func F__ZL38rec_get_converted_size_comp_prefix_lowILb0ELb0EEmPK12dict_index_tPK8dfield_tmPm17rec_comp_status_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z27rec_get_converted_size_compPK12dict_index_tPK8dtuple_tPm github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z27rec_get_converted_size_compPK12dict_index_tPK8dtuple_tPm
+func F__Z27rec_get_converted_size_compPK12dict_index_tPK8dtuple_tPm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z25rec_convert_dtuple_to_recPhPK12dict_index_tPK8dtuple_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z25rec_convert_dtuple_to_recPhPK12dict_index_tPK8dtuple_tm
+func F__Z25rec_convert_dtuple_to_recPhPK12dict_index_tPK8dtuple_tm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZL30rec_init_offsets_comp_ordinaryILb0ELb1EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL30rec_init_offsets_comp_ordinaryILb0ELb1EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format
+func F__ZL30rec_init_offsets_comp_ordinaryILb0ELb1EEvPKhPK12dict_index_tPtmPKN10dict_col_t5def_tE15rec_leaf_format(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname F__Z26rec_convert_dtuple_to_tempILb0EEvPhPK12dict_index_tPK8dfield_tm17rec_comp_status_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z26rec_convert_dtuple_to_tempILb0EEvPhPK12dict_index_tPK8dfield_tm17rec_comp_status_t
+func F__Z26rec_convert_dtuple_to_tempILb0EEvPhPK12dict_index_tPK8dfield_tm17rec_comp_status_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z25rec_copy_prefix_to_dtupleP8dtuple_tPKhPK12dict_index_tmmP16mem_block_info_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z25rec_copy_prefix_to_dtupleP8dtuple_tPKhPK12dict_index_tmmP16mem_block_info_t
+func F__Z25rec_copy_prefix_to_dtupleP8dtuple_tPKhPK12dict_index_tmmP16mem_block_info_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname F__Z9rec_printP8_IO_FILEPKhPK12dict_index_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z9rec_printP8_IO_FILEPKhPK12dict_index_t
+func F__Z9rec_printP8_IO_FILEPKhPK12dict_index_t(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z17page_zip_compressP11buf_block_tP12dict_index_tmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17page_zip_compressP11buf_block_tP12dict_index_tmP5mtr_t
+func F__Z17page_zip_compressP11buf_block_tP12dict_index_tmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__Z19page_zip_decompressP14page_zip_des_tPhm github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19page_zip_decompressP14page_zip_des_tPhm
+func F__Z19page_zip_decompressP14page_zip_des_tPhm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z18page_zip_write_recP11buf_block_tPKhPK12dict_index_tPKtmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z18page_zip_write_recP11buf_block_tPKhPK12dict_index_tPKtmP5mtr_t
+func F__Z18page_zip_write_recP11buf_block_tPKhPK12dict_index_tPKtmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname F__ZN5mtr_t7memmoveERK11buf_block_tmmm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5mtr_t7memmoveERK11buf_block_tmmm
+func F__ZN5mtr_t7memmoveERK11buf_block_tmmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__Z23page_zip_write_blob_ptrP11buf_block_tPKhP12dict_index_tPKtmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z23page_zip_write_blob_ptrP11buf_block_tPKhP12dict_index_tPKtmP5mtr_t
+func F__Z23page_zip_write_blob_ptrP11buf_block_tPKhP12dict_index_tPKtmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname F__Z22page_zip_rec_set_ownedP11buf_block_tPKhmP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z22page_zip_rec_set_ownedP11buf_block_tPKhmP5mtr_t
+func F__Z22page_zip_rec_set_ownedP11buf_block_tPKhmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z19page_zip_reorganizeP11buf_block_tP12dict_index_tmP5mtr_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z19page_zip_reorganizeP11buf_block_tP12dict_index_tmP5mtr_tb
+func F__Z19page_zip_reorganizeP11buf_block_tP12dict_index_tmP5mtr_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZL15buf_dump_status15status_severityPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL15buf_dump_status15status_severityPKcz
+func F__ZL15buf_dump_status15status_severityPKcz(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZL22buf_dump_generate_pathPcm github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL22buf_dump_generate_pathPcm
+func F__ZL22buf_dump_generate_pathPcm(m *base.Module, l0 int32)
+
+//go:linkname F__ZN15page_hash_latch15write_lock_waitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN15page_hash_latch15write_lock_waitEv
+func F__ZN15page_hash_latch15write_lock_waitEv(m *base.Module, l0 int32)
+
+//go:linkname F__Z21buf_page_is_corruptedbPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z21buf_page_is_corruptedbPKhj
+func F__Z21buf_page_is_corruptedbPKhj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN9range_set9add_rangeE7range_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN9range_set9add_rangeE7range_t
+func F__ZN9range_set9add_rangeE7range_t(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN2ib6loggerlsI9page_id_tEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN2ib6loggerlsI9page_id_tEERS0_RKT_
+func F__ZN2ib6loggerlsI9page_id_tEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN2ib6loggerlsItEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN2ib6loggerlsItEERS0_RKT_
+func F__ZN2ib6loggerlsItEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z16buf_page_get_gen9page_id_tm14rw_lock_type_tP11buf_block_tmP5mtr_tP7dberr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z16buf_page_get_gen9page_id_tm14rw_lock_type_tP11buf_block_tmP5mtr_tP7dberr_t
+func F__Z16buf_page_get_gen9page_id_tm14rw_lock_type_tP11buf_block_tmP5mtr_tP7dberr_t(m *base.Module, l0 int64, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__Z23buf_page_optimistic_getP11buf_block_t14rw_lock_type_tyP5mtr_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z23buf_page_optimistic_getP11buf_block_t14rw_lock_type_tyP5mtr_t
+func F__Z23buf_page_optimistic_getP11buf_block_t14rw_lock_type_tyP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32
+
+//go:linkname F__ZN11fil_space_t9free_pageILb0EEEvj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11fil_space_t9free_pageILb0EEEvj
+func F__ZN11fil_space_t9free_pageILb0EEEvj(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN9range_set19remove_within_rangeENSt3__221__tree_const_iteratorI7range_tPNS0_11__tree_nodeIS2_PvEElEEj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN9range_set19remove_within_rangeENSt3__221__tree_const_iteratorI7range_tPNS0_11__tree_nodeIS2_PvEElEEj
+func F__ZN9range_set19remove_within_rangeENSt3__221__tree_const_iteratorI7range_tPNS0_11__tree_nodeIS2_PvEElEEj(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z30buf_page_verify_crypt_checksumPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z30buf_page_verify_crypt_checksumPKhj
+func F__Z30buf_page_verify_crypt_checksumPKhj(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z22buf_LRU_get_free_block11buf_LRU_get github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z22buf_LRU_get_free_block11buf_LRU_get
+func F__Z22buf_LRU_get_free_block11buf_LRU_get(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZL20buf_LRU_remove_blockP10buf_page_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL20buf_LRU_remove_blockP10buf_page_t
+func F__ZL20buf_LRU_remove_blockP10buf_page_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z17buf_LRU_add_blockP10buf_page_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17buf_LRU_add_blockP10buf_page_tb
+func F__Z17buf_LRU_add_blockP10buf_page_tb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z17buf_LRU_free_pageP10buf_page_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z17buf_LRU_free_pageP10buf_page_tb
+func F__Z17buf_LRU_free_pageP10buf_page_tb(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN10buf_page_tC2ERKS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10buf_page_tC2ERKS_
+func F__ZN10buf_page_tC2ERKS_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN10buf_pool_t10free_blockEP11buf_block_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN10buf_pool_t10free_blockEP11buf_block_t
+func F__ZN10buf_pool_t10free_blockEP11buf_block_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z26mem_heap_create_block_funcP16mem_block_info_tmm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z26mem_heap_create_block_funcP16mem_block_info_tmm
+func F__Z26mem_heap_create_block_funcP16mem_block_info_tmm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z15mem_heap_printfP16mem_block_info_tPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z15mem_heap_printfP16mem_block_info_tPKcz
+func F__Z15mem_heap_printfP16mem_block_info_tPKcz(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z18mem_heap_add_blockP16mem_block_info_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z18mem_heap_add_blockP16mem_block_info_tm
+func F__Z18mem_heap_add_blockP16mem_block_info_tm(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z19mem_heap_block_freeP16mem_block_info_tS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19mem_heap_block_freeP16mem_block_info_tS0_
+func F__Z19mem_heap_block_freeP16mem_block_info_tS0_(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z21ha_storage_put_memlimP12ha_storage_tPKvmm github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z21ha_storage_put_memlimP12ha_storage_tPKvmm
+func F__Z21ha_storage_put_memlimP12ha_storage_tPKvmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN15trx_i_s_cache_t3addERK9ib_lock_tt github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN15trx_i_s_cache_t3addERK9ib_lock_tt
+func F__ZN15trx_i_s_cache_t3addERK9ib_lock_tt(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t
+func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11purge_sys_t18wake_if_not_activeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11purge_sys_t18wake_if_not_activeEv
+func F__ZN11purge_sys_t18wake_if_not_activeEv(m *base.Module)
+
+//go:linkname F__ZN17group_commit_lock7acquireEyPK19completion_callback github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN17group_commit_lock7acquireEyPK19completion_callback
+func F__ZN17group_commit_lock7acquireEyPK19completion_callback(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+
+//go:linkname F__ZN5log_t10close_fileEb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5log_t10close_fileEb
+func F__ZN5log_t10close_fileEb(m *base.Module)
+
+//go:linkname F__Z15log_write_up_toybPK19completion_callback github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z15log_write_up_toybPK19completion_callback
+func F__Z15log_write_up_toybPK19completion_callback(m *base.Module, l0 int64, l1 int32, l2 int32)
+
+//go:linkname F__Z14log_free_checkv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z14log_free_checkv
+func F__Z14log_free_checkv(m *base.Module)
+
+//go:linkname F__ZN5log_t13resize_renameEv github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN5log_t13resize_renameEv
+func F__ZN5log_t13resize_renameEv(m *base.Module) int32
+
+//go:linkname F__ZN2ib6loggerlsINS_9bytes_iecEEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN2ib6loggerlsINS_9bytes_iecEEERS0_RKT_
+func F__ZN2ib6loggerlsINS_9bytes_iecEEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZL24srv_undo_tablespace_openbPKcj github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL24srv_undo_tablespace_openbPKcj
+func F__ZL24srv_undo_tablespace_openbPKcj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL15create_log_fileby github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL15create_log_fileby
+func F__ZL15create_log_fileby(m *base.Module, l0 int32, l1 int64) int32
+
+//go:linkname F__ZL16delete_log_filesv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL16delete_log_filesv
+func F__ZL16delete_log_filesv(m *base.Module)
+
+//go:linkname F__ZN10dict_sys_t4lockEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN10dict_sys_t4lockEv
+func F__ZN10dict_sys_t4lockEv(m *base.Module)
+
+//go:linkname F__Z26srv_get_meta_data_filenameP12dict_table_tPcm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z26srv_get_meta_data_filenameP12dict_table_tPcm
+func F__Z26srv_get_meta_data_filenameP12dict_table_tPcm(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN5mtr_t5writeILj8ELNS_10write_typeE1EyEEbRK11buf_block_tPvT1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN5mtr_t5writeILj8ELNS_10write_typeE1EyEEbRK11buf_block_tPvT1_
+func F__ZN5mtr_t5writeILj8ELNS_10write_typeE1EyEEbRK11buf_block_tPvT1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
+
+//go:linkname F__ZN11PoolManagerI4PoolI5trx_t10TrxFactory11TrxPoolLockE18TrxPoolManagerLockE8add_poolEm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11PoolManagerI4PoolI5trx_t10TrxFactory11TrxPoolLockE18TrxPoolManagerLockE8add_poolEm
+func F__ZN11PoolManagerI4PoolI5trx_t10TrxFactory11TrxPoolLockE18TrxPoolManagerLockE8add_poolEm(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z10trx_createv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z10trx_createv
+func F__Z10trx_createv(m *base.Module) int32
+
+//go:linkname F__ZN9trx_sys_t11register_rwEP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN9trx_sys_t11register_rwEP5trx_t
+func F__ZN9trx_sys_t11register_rwEP5trx_t(m *base.Module, l0 int32)
+
+//go:linkname F__ZN5mtr_t9log_writeILh64EEEPh9page_id_tPK10buf_page_tmbm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5mtr_t9log_writeILh64EEEPh9page_id_tPK10buf_page_tmbm
+func F__ZN5mtr_t9log_writeILh64EEEPh9page_id_tPK10buf_page_tmbm(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZN5mtr_t9log_writeILh48EEEPh9page_id_tPK10buf_page_tmbm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN5mtr_t9log_writeILh48EEEPh9page_id_tPK10buf_page_tmbm
+func F__ZN5mtr_t9log_writeILh48EEEPh9page_id_tPK10buf_page_tmbm(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F__ZN9mtr_buf_t4pushEPKhj github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN9mtr_buf_t4pushEPKhj
+func F__ZN9mtr_buf_t4pushEPKhj(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE9push_backB8ne200100ERKy github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE9push_backB8ne200100ERKy
+func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE9push_backB8ne200100ERKy(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN5trx_t6commitEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5trx_t6commitEv
+func F__ZN5trx_t6commitEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZL13trx_start_lowP5trx_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZL13trx_start_lowP5trx_tb
+func F__ZL13trx_start_lowP5trx_tb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z20trx_commit_for_mysqlP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z20trx_commit_for_mysqlP5trx_t
+func F__Z20trx_commit_for_mysqlP5trx_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z18trx_get_trx_by_xidPK5xid_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z18trx_get_trx_by_xidPK5xid_t
+func F__Z18trx_get_trx_by_xidPK5xid_t(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z28trx_start_if_not_started_lowP5trx_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z28trx_start_if_not_started_lowP5trx_tb
+func F__Z28trx_start_if_not_started_lowP5trx_tb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z21trx_start_for_ddl_lowP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z21trx_start_for_ddl_lowP5trx_t
+func F__Z21trx_start_for_ddl_lowP5trx_t(m *base.Module, l0 int32)
+
+//go:linkname F__ZN10TrxFactory4initEP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10TrxFactory4initEP5trx_t
+func F__ZN10TrxFactory4initEP5trx_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z13fts_ast_visit14fts_ast_oper_tP14fts_ast_node_tPF7dberr_tS_S1_PvES3_Pb github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z13fts_ast_visit14fts_ast_oper_tP14fts_ast_node_tPF7dberr_tS_S1_PvES3_Pb
+func F__Z13fts_ast_visit14fts_ast_oper_tP14fts_ast_node_tPF7dberr_tS_S1_PvES3_Pb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZL15fts_query_cacheP11fts_query_tPK12fts_string_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL15fts_query_cacheP11fts_query_tPK12fts_string_t
+func F__ZL15fts_query_cacheP11fts_query_tPK12fts_string_t(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZL24fts_query_process_doc_idP11fts_query_tyf github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL24fts_query_process_doc_idP11fts_query_tyf
+func F__ZL24fts_query_process_doc_idP11fts_query_tyf(m *base.Module, l0 int32, l1 int64, l2 float32) int32
+
+//go:linkname F__ZL30fts_query_add_word_to_documentP11fts_query_tyPK12fts_string_t github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZL30fts_query_add_word_to_documentP11fts_query_tyPK12fts_string_t
+func F__ZL30fts_query_add_word_to_documentP11fts_query_tyPK12fts_string_t(m *base.Module, l0 int32, l1 int64, l2 int32)
+
+//go:linkname F__ZL24fts_query_filter_doc_idsP11fts_query_tPK12fts_string_tP15fts_word_freq_tPK10fts_node_tPvmm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL24fts_query_filter_doc_idsP11fts_query_tPK12fts_string_tP15fts_word_freq_tPK10fts_node_tPvmm
+func F__ZL24fts_query_filter_doc_idsP11fts_query_tPK12fts_string_tP15fts_word_freq_tPK10fts_node_tPvmm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__ZL15fts_query_unionP11fts_query_tP12fts_string_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL15fts_query_unionP11fts_query_tP12fts_string_t
+func F__ZL15fts_query_unionP11fts_query_tP12fts_string_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZL28i_s_fts_deleted_generic_fillP3THDP10TABLE_LISTm github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL28i_s_fts_deleted_generic_fillP3THDP10TABLE_LISTm
+func F__ZL28i_s_fts_deleted_generic_fillP3THDP10TABLE_LISTm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z21thd_lock_wait_timeoutP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21thd_lock_wait_timeoutP3THD
+func F__Z21thd_lock_wait_timeoutP3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z10thd_to_trxPK3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z10thd_to_trxPK3THD
+func F__Z10thd_to_trxPK3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z15dtype_get_mblenmmPjS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z15dtype_get_mblenmmPjS_
+func F__Z15dtype_get_mblenmmPjS_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z21innobase_next_autoincyyyyy github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z21innobase_next_autoincyyyyy
+func F__Z21innobase_next_autoincyyyyy(m *base.Module, l0 int64, l1 int64, l2 int64, l3 int64, l4 int64) int64
+
+//go:linkname F__Z11current_trxv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z11current_trxv
+func F__Z11current_trxv(m *base.Module) int32
+
+//go:linkname F__ZL16check_trx_existsP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL16check_trx_existsP3THD
+func F__ZL16check_trx_existsP3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z21innobase_convert_namePcmPKcmP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z21innobase_convert_namePcmPKcmP3THD
+func F__Z21innobase_convert_namePcmPKcmP3THD(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z20innobase_format_namePcmPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z20innobase_format_namePcmPKc
+func F__Z20innobase_format_namePcmPKc(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z18trx_is_interruptedPK5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z18trx_is_interruptedPK5trx_t
+func F__Z18trx_is_interruptedPK5trx_t(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11ha_innobase29init_table_handle_for_HANDLEREv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11ha_innobase29init_table_handle_for_HANDLEREv
+func F__ZN11ha_innobase29init_table_handle_for_HANDLEREv(m *base.Module, l0 int32)
+
+//go:linkname F__ZNK11ha_innobase12get_row_typeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK11ha_innobase12get_row_typeEv
+func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z22innobase_build_v_templPK5TABLEPK12dict_table_tP17dict_vcol_templ_tPK16dict_add_v_col_t github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z22innobase_build_v_templPK5TABLEPK12dict_table_tP17dict_vcol_templ_tPK16dict_add_v_col_t
+func F__Z22innobase_build_v_templPK5TABLEPK12dict_table_tP17dict_vcol_templ_tPK16dict_add_v_col_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z33get_innobase_type_from_mysql_typePjPK5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z33get_innobase_type_from_mysql_typePjPK5Field
+func F__Z33get_innobase_type_from_mysql_typePjPK5Field(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN2ib6loggerlsImEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN2ib6loggerlsImEERS0_RKT_
+func F__ZN2ib6loggerlsImEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11ha_innobase8info_lowEjb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11ha_innobase8info_lowEjb
+func F__ZN11ha_innobase8info_lowEjb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL27convert_error_code_to_mysql7dberr_tmP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZL27convert_error_code_to_mysql7dberr_tmP3THD
+func F__ZL27convert_error_code_to_mysql7dberr_tmP3THD(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z17innobase_strnxfrmPK15charset_info_stPKhm github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z17innobase_strnxfrmPK15charset_info_stPKhm
+func F__Z17innobase_strnxfrmPK15charset_info_stPKhm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z28innobase_fts_text_cmp_prefixPKvS0_S0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z28innobase_fts_text_cmp_prefixPKvS0_S0_
+func F__Z28innobase_fts_text_cmp_prefixPKvS0_S0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z28innobase_mysql_fts_get_tokenPK15charset_info_stPKhS3_P12fts_string_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z28innobase_mysql_fts_get_tokenPK15charset_info_stPKhS3_P12fts_string_t
+func F__Z28innobase_mysql_fts_get_tokenPK15charset_info_stPKhS3_P12fts_string_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN2ib6loggerlsI12table_name_tEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN2ib6loggerlsI12table_name_tEERS0_RKT_
+func F__ZN2ib6loggerlsI12table_name_tEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11ha_innobase21innobase_lock_autoincEv github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN11ha_innobase21innobase_lock_autoincEv
+func F__ZN11ha_innobase21innobase_lock_autoincEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN2ib6loggerlsIyEERS0_RKT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN2ib6loggerlsIyEERS0_RKT_
+func F__ZN2ib6loggerlsIyEERS0_RKT_(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11ha_innobase19change_active_indexEj github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11ha_innobase19change_active_indexEj
+func F__ZN11ha_innobase19change_active_indexEj(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__Z32innobase_parse_hint_from_commentP3THDP12dict_table_tPK11TABLE_SHARE github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__Z32innobase_parse_hint_from_commentP3THDP12dict_table_tPK11TABLE_SHARE
+func F__Z32innobase_parse_hint_from_commentP3THDP12dict_table_tPK11TABLE_SHARE(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZNSt3__26__treeIP12dict_v_col_tNS_4lessIS2_EE12ut_allocatorIS2_Lb1EEE7destroyEPNS_11__tree_nodeIS2_PvEE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__26__treeIP12dict_v_col_tNS_4lessIS2_EE12ut_allocatorIS2_Lb1EEE7destroyEPNS_11__tree_nodeIS2_PvEE
+func F__ZNSt3__26__treeIP12dict_v_col_tNS_4lessIS2_EE12ut_allocatorIS2_Lb1EEE7destroyEPNS_11__tree_nodeIS2_PvEE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
+func F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL20get_foreign_key_infoP3THDP14dict_foreign_t github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZL20get_foreign_key_infoP3THDP14dict_foreign_t
+func F__ZL20get_foreign_key_infoP3THDP14dict_foreign_t(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN12ut_allocatorINSt3__211__tree_nodeINS0_12__value_typeIP12dict_table_t20trx_mod_table_time_tEEPvEELb1EE8allocateEmPKS8_jbb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN12ut_allocatorINSt3__211__tree_nodeINS0_12__value_typeIP12dict_table_t20trx_mod_table_time_tEEPvEELb1EE8allocateEmPKS8_jbb
+func F__ZN12ut_allocatorINSt3__211__tree_nodeINS0_12__value_typeIP12dict_table_t20trx_mod_table_time_tEEPvEELb1EE8allocateEmPKS8_jbb(m *base.Module) int32
+
+//go:linkname F__Z19alter_stats_rebuildP12dict_table_tP5trx_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z19alter_stats_rebuildP12dict_table_tP5trx_tb
+func F__Z19alter_stats_rebuildP12dict_table_tP5trx_tb(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZL16end_of_statementP5trx_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL16end_of_statementP5trx_t
+func F__ZL16end_of_statementP5trx_t(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN11ha_innobase17get_error_messageEiP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11ha_innobase17get_error_messageEiP6String
+func F__ZN11ha_innobase17get_error_messageEiP6String(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z30innobase_allocate_row_for_vcolP3THDPK12dict_index_tPP16mem_block_info_tPP5TABLEP12VCOL_STORAGE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z30innobase_allocate_row_for_vcolP3THDPK12dict_index_tPP16mem_block_info_tPP5TABLEP12VCOL_STORAGE
+func F__Z30innobase_allocate_row_for_vcolP3THDPK12dict_index_tPP16mem_block_info_tPP5TABLEP12VCOL_STORAGE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__Z26innobase_free_row_for_vcolP12VCOL_STORAGE github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z26innobase_free_row_for_vcolP12VCOL_STORAGE
+func F__Z26innobase_free_row_for_vcolP12VCOL_STORAGE(m *base.Module, l0 int32)
+
+//go:linkname F__Z37innobase_report_computed_value_failedP8dtuple_t github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__Z37innobase_report_computed_value_failedP8dtuple_t
+func F__Z37innobase_report_computed_value_failedP8dtuple_t(m *base.Module, l0 int32)
+
+//go:linkname F__Z27innobase_get_computed_valueP8dtuple_tPK12dict_v_col_tPK12dict_index_tPP16mem_block_info_tS8_PK12dict_field_tP3THDP5TABLEPhPK12dict_table_tPK5upd_tb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z27innobase_get_computed_valueP8dtuple_tPK12dict_v_col_tPK12dict_index_tPP16mem_block_info_tS8_PK12dict_field_tP3THDP5TABLEPhPK12dict_table_tPK5upd_tb
+func F__Z27innobase_get_computed_valueP8dtuple_tPK12dict_v_col_tPK12dict_index_tPP16mem_block_info_tS8_PK12dict_field_tP3THDP5TABLEPhPK12dict_table_tPK5upd_tb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32) int32
+
+//go:linkname F__Z7ib_errfP3THD14ib_log_level_tjPKcz github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z7ib_errfP3THD14ib_log_level_tjPKcz
+func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__ZNSt3__219basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNSt3__219basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev
+func F__ZNSt3__219basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN16Transparent_file9init_buffEi github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN16Transparent_file9init_buffEi
+func F__ZN16Transparent_file9init_buffEi(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN16Transparent_file9read_nextEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN16Transparent_file9read_nextEv
+func F__ZN16Transparent_file9read_nextEv(m *base.Module, l0 int32) int64
+
+//go:linkname F__ZN7ha_tina16find_current_rowEPh github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN7ha_tina16find_current_rowEPh
+func F__ZN7ha_tina16find_current_rowEPh(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F_myrg_extra github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_myrg_extra
+func F_myrg_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__myrg_mi_read_record github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__myrg_mi_read_record
+func F__myrg_mi_read_record(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F_myrg_rrnd github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F_myrg_rrnd
+func F_myrg_rrnd(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+
+//go:linkname F__ZN12ha_myisammrg4infoEj github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN12ha_myisammrg4infoEj
+func F__ZN12ha_myisammrg4infoEj(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_
+func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK17Field_assoc_array10unpack_keyERK13Binary_stringP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK17Field_assoc_array10unpack_keyERK13Binary_stringP6String
+func F__ZNK17Field_assoc_array10unpack_keyERK13Binary_stringP6String(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN19Field_sys_refcursor14update_to_nullEb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN19Field_sys_refcursor14update_to_nullEb
+func F__ZN19Field_sys_refcursor14update_to_nullEb(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN15sp_cursor_array16ref_count_updateEP3THDRK13Type_ref_nullS4_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN15sp_cursor_array16ref_count_updateEP3THDRK13Type_ref_nullS4_
+func F__ZN15sp_cursor_array16ref_count_updateEP3THDRK13Type_ref_nullS4_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__ZN5Inet612ascii_to_fbtEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN5Inet612ascii_to_fbtEPKcm
+func F__ZN5Inet612ascii_to_fbtEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK5Inet69to_stringEPcm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK5Inet69to_stringEPcm
+func F__ZNK5Inet69to_stringEPcm(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE3Fbt14make_from_itemEP4Itemb github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE3Fbt14make_from_itemEP4Itemb
+func F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE3Fbt14make_from_itemEP4Itemb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK16Type_handler_fbtI5Inet420Type_collection_inetE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNK16Type_handler_fbtI5Inet420Type_collection_inetE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native
+func F__ZNK16Type_handler_fbtI5Inet420Type_collection_inetE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE3Fbt14make_from_itemEP4Itemb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE3Fbt14make_from_itemEP4Itemb
+func F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE3Fbt14make_from_itemEP4Itemb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE
+func F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb
+func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native
+func F__ZNK16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE36character_or_binary_string_to_nativeEP3THDPK6StringP6Native(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb
+func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE3Fbt14make_from_itemEP4Itemb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE
+func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN8MDL_waitD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN8MDL_waitD2Ev
+func F__ZN8MDL_waitD2Ev(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j
+func F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+
+//go:linkname F__ZN11MDL_context16try_acquire_lockEP11MDL_request github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11MDL_context16try_acquire_lockEP11MDL_request
+func F__ZN11MDL_context16try_acquire_lockEP11MDL_request(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11MDL_context12acquire_lockEP11MDL_requestd github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11MDL_context12acquire_lockEP11MDL_requestd
+func F__ZN11MDL_context12acquire_lockEP11MDL_requestd(m *base.Module, l0 int32, l1 int32, l2 float64) int32
+
+//go:linkname F__ZN11MDL_context21rollback_to_savepointERK13MDL_savepoint github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11MDL_context21rollback_to_savepointERK13MDL_savepoint
+func F__ZN11MDL_context21rollback_to_savepointERK13MDL_savepoint(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN11MDL_context12release_lockEP10MDL_ticket github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11MDL_context12release_lockEP10MDL_ticket
+func F__ZN11MDL_context12release_lockEP10MDL_ticket(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN11MDL_context27release_transactional_locksEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11MDL_context27release_transactional_locksEP3THD
+func F__ZN11MDL_context27release_transactional_locksEP3THD(m *base.Module, l0 int32)
+
+//go:linkname F__Z12trans_commitP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z12trans_commitP3THD
+func F__Z12trans_commitP3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z17trans_commit_stmtP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__Z17trans_commit_stmtP3THD
+func F__Z17trans_commit_stmtP3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__Z19trans_rollback_stmtP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z19trans_rollback_stmtP3THD
+func F__Z19trans_rollback_stmtP3THD(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN10JOIN_CACHE17write_record_dataEPhPb github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN10JOIN_CACHE17write_record_dataEPhPb
+func F__ZN10JOIN_CACHE17write_record_dataEPhPb(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN17JOIN_CACHE_HASHED10key_searchEPhjPS0_ github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN17JOIN_CACHE_HASHED10key_searchEPhjPS0_
+func F__ZN17JOIN_CACHE_HASHED10key_searchEPhjPS0_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN10DsMrr_impl16dsmrr_info_constEjP15st_range_seq_ifPvjPjS3_yP13Cost_estimate github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN10DsMrr_impl16dsmrr_info_constEjP15st_range_seq_ifPvjPjS3_yP13Cost_estimate
+func F__ZN10DsMrr_impl16dsmrr_info_constEjP15st_range_seq_ifPvjPjS3_yP13Cost_estimate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int64, l7 int32) int64
+
+//go:linkname F__ZN19engine_option_value4linkEPPS_S1_ github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN19engine_option_value4linkEPPS_S1_
+func F__ZN19engine_option_value4linkEPPS_S1_(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN10Apc_target20process_apc_requestsEb github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10Apc_target20process_apc_requestsEb
+func F__ZN10Apc_target20process_apc_requestsEb(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN11Json_writer12start_objectEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN11Json_writer12start_objectEv
+func F__ZN11Json_writer12start_objectEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN29Single_line_formatting_helper17disable_and_flushEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN29Single_line_formatting_helper17disable_and_flushEv
+func F__ZN29Single_line_formatting_helper17disable_and_flushEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer13start_elementEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN11Json_writer13start_elementEv
+func F__ZN11Json_writer13start_elementEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer11start_arrayEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11Json_writer11start_arrayEv
+func F__ZN11Json_writer11start_arrayEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer10end_objectEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11Json_writer10end_objectEv
+func F__ZN11Json_writer10end_objectEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer9end_arrayEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11Json_writer9end_arrayEv
+func F__ZN11Json_writer9end_arrayEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer10add_memberEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN11Json_writer10add_memberEPKc
+func F__ZN11Json_writer10add_memberEPKc(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN11Json_writer6add_llEx github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN11Json_writer6add_llEx
+func F__ZN11Json_writer6add_llEx(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname F__ZN11Json_writer7add_strEPKcm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11Json_writer7add_strEPKcm
+func F__ZN11Json_writer7add_strEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZN11Json_writer10add_doubleEd github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN11Json_writer10add_doubleEd
+func F__ZN11Json_writer10add_doubleEd(m *base.Module, l0 int32, l1 float64)
+
+//go:linkname F__ZN21rpl_binlog_state_baseD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN21rpl_binlog_state_baseD2Ev
+func F__ZN21rpl_binlog_state_baseD2Ev(m *base.Module, l0 int32)
+
+//go:linkname F__ZN17Gtid_index_writer5closeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN17Gtid_index_writer5closeEv
+func F__ZN17Gtid_index_writer5closeEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN13Explain_query18print_explain_jsonEP18select_result_sinkby github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN13Explain_query18print_explain_jsonEP18select_result_sinkby
+func F__ZN13Explain_query18print_explain_jsonEP18select_result_sinkby(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32
+
+//go:linkname F__ZN20Explain_table_accessD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN20Explain_table_accessD2Ev
+func F__ZN20Explain_table_accessD2Ev(m *base.Module, l0 int32)
+
+//go:linkname F__ZL16push_string_listP3THDP4ListI4ItemER11String_listP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL16push_string_listP3THDP4ListI4ItemER11String_listP6String
+func F__ZL16push_string_listP3THDP4ListI4ItemER11String_listP6String(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__ZN14Explain_update18print_explain_jsonEP13Explain_queryP11Json_writerb github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN14Explain_update18print_explain_jsonEP13Explain_queryP11Json_writerb
+func F__ZN14Explain_update18print_explain_jsonEP13Explain_queryP11Json_writerb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__Z23attach_gap_time_trackerP3THDP16Gap_time_trackery github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z23attach_gap_time_trackerP3THDP16Gap_time_trackery
+func F__Z23attach_gap_time_trackerP3THDP16Gap_time_trackery(m *base.Module, l0 int32, l1 int32, l2 int64)
+
+//go:linkname F__Z24process_gap_time_trackerP3THDy github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z24process_gap_time_trackerP3THDy
+func F__Z24process_gap_time_trackerP3THDy(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname F__ZN38Lex_exact_charset_opt_extended_collate32merge_context_collation_overrideEP8Sql_usedRK24Charset_collation_map_stRK21Lex_context_collation github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN38Lex_exact_charset_opt_extended_collate32merge_context_collation_overrideEP8Sql_usedRK24Charset_collation_map_stRK21Lex_context_collation
+func F__ZN38Lex_exact_charset_opt_extended_collate32merge_context_collation_overrideEP8Sql_usedRK24Charset_collation_map_stRK21Lex_context_collation(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNK12Type_handler26is_traditional_scalar_typeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK12Type_handler26is_traditional_scalar_typeEv
+func F__ZNK12Type_handler26is_traditional_scalar_typeEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZNK12Type_handler27create_item_method_or_errorEP3THDNS_20object_method_type_tERK13Lex_ident_sysS5_P4ListI4ItemERK16Lex_ident_cli_st github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK12Type_handler27create_item_method_or_errorEP3THDNS_20object_method_type_tERK13Lex_ident_sysS5_P4ListI4ItemERK16Lex_ident_cli_st
+func F__ZNK12Type_handler27create_item_method_or_errorEP3THDNS_20object_method_type_tERK13Lex_ident_sysS5_P4ListI4ItemERK16Lex_ident_cli_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname F__ZN10String_ptrC2EP4ItemP6String github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN10String_ptrC2EP4ItemP6String
+func F__ZN10String_ptrC2EP4ItemP6String(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN4VDec3setEP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN4VDec3setEP4Item
+func F__ZN4VDec3setEP4Item(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN4VDecC2EP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN4VDecC2EP4Item
+func F__ZN4VDecC2EP4Item(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN8Temporal24push_conversion_warningsEP3THDbiPKcS3_S3_S3_S3_ github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN8Temporal24push_conversion_warningsEP3THDbiPKcS3_S3_S3_S3_
+func F__ZN8Temporal24push_conversion_warningsEP3THDbiPKcS3_S3_S3_S3_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+
+//go:linkname F__ZN19Interval_DDhhmmssff3fspEP3THDP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN19Interval_DDhhmmssff3fspEP3THDP4Item
+func F__ZN19Interval_DDhhmmssff3fspEP3THDP4Item(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZNK4Time9to_nativeEP6Nativej github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZNK4Time9to_nativeEP6Nativej
+func F__ZNK4Time9to_nativeEP6Nativej(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN4Time14make_from_itemEP3THDPiP4ItemNS_7OptionsE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN4Time14make_from_itemEP3THDPiP4ItemNS_7OptionsE
+func F__ZN4Time14make_from_itemEP3THDPiP4ItemNS_7OptionsE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname F__ZN8Temporal26add_nanoseconds_with_roundEP3THDPi16date_conv_mode_tm github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN8Temporal26add_nanoseconds_with_roundEP3THDPi16date_conv_mode_tm
+func F__ZN8Temporal26add_nanoseconds_with_roundEP3THDPi16date_conv_mode_tm(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZN4TimeC2EPiPK13st_mysql_timel github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN4TimeC2EPiPK13st_mysql_timel
+func F__ZN4TimeC2EPiPK13st_mysql_timel(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN18Temporal_with_date14make_from_itemEP3THDP4Item11date_mode_t github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN18Temporal_with_date14make_from_itemEP3THDP4Item11date_mode_t
+func F__ZN18Temporal_with_date14make_from_itemEP3THDP4Item11date_mode_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname F__ZN22Datetime_from_temporalC2EP3THDP4Item16date_conv_mode_t github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN22Datetime_from_temporalC2EP3THDP4Item16date_conv_mode_t
+func F__ZN22Datetime_from_temporalC2EP3THDP4Item16date_conv_mode_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN19Type_std_attributes27aggregate_attributes_stringERK25st_mysql_const_lex_stringPP4Itemj github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN19Type_std_attributes27aggregate_attributes_stringERK25st_mysql_const_lex_stringPP4Itemj
+func F__ZN19Type_std_attributes27aggregate_attributes_stringERK25st_mysql_const_lex_stringPP4Itemj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNK12Type_handler30Item_func_or_sum_illegal_paramERK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNK12Type_handler30Item_func_or_sum_illegal_paramERK25st_mysql_const_lex_string
+func F__ZNK12Type_handler30Item_func_or_sum_illegal_paramERK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN30Type_handler_hybrid_field_type20aggregate_for_resultERK25st_mysql_const_lex_stringPP4Itemjb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN30Type_handler_hybrid_field_type20aggregate_for_resultERK25st_mysql_const_lex_stringPP4Itemjb
+func F__ZN30Type_handler_hybrid_field_type20aggregate_for_resultERK25st_mysql_const_lex_stringPP4Itemjb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZN30Type_handler_hybrid_field_type20aggregate_for_num_opEPK15Type_aggregatorPK12Type_handlerS5_ github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN30Type_handler_hybrid_field_type20aggregate_for_num_opEPK15Type_aggregatorPK12Type_handlerS5_
+func F__ZN30Type_handler_hybrid_field_type20aggregate_for_num_opEPK15Type_aggregatorPK12Type_handlerS5_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition
+func F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZNK29Type_handler_timestamp_common31Item_val_native_with_conversionEP3THDP4ItemP6Native github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK29Type_handler_timestamp_common31Item_val_native_with_conversionEP3THDP4ItemP6Native
+func F__ZNK29Type_handler_timestamp_common31Item_val_native_with_conversionEP3THDP4ItemP6Native(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname F__ZNK12Type_handler43Item_bool_rowready_func2_fix_length_and_decEP3THDP24Item_bool_rowready_func2 github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNK12Type_handler43Item_bool_rowready_func2_fix_length_and_decEP3THDP24Item_bool_rowready_func2
+func F__ZNK12Type_handler43Item_bool_rowready_func2_fix_length_and_decEP3THDP24Item_bool_rowready_func2(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZL21wrong_precision_errorjP4Itemj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZL21wrong_precision_errorjP4Itemj
+func F__ZL21wrong_precision_errorjP4Itemj(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZNK6String26can_be_safely_converted_toEPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZNK6String26can_be_safely_converted_toEPK15charset_info_st
+func F__ZNK6String26can_be_safely_converted_toEPK15charset_info_st(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN14Item_composite19illegal_method_callEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN14Item_composite19illegal_method_callEPKc
+func F__ZN14Item_composite19illegal_method_callEPKc(m *base.Module)
+
+//go:linkname F__ZNK10StringPack15rtrimmed_lengthEPKc github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZNK10StringPack15rtrimmed_lengthEPKc
+func F__ZNK10StringPack15rtrimmed_lengthEPKc(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZNK10StringPack6unpackEPhPKhS2_j github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNK10StringPack6unpackEPhPKhS2_j
+func F__ZNK10StringPack6unpackEPhPKhS2_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field
+func F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN21Type_handler_geometry26check_types_geom_or_binaryERK25st_mysql_const_lex_stringPKP4Itemjj github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN21Type_handler_geometry26check_types_geom_or_binaryERK25st_mysql_const_lex_stringPKP4Itemjj
+func F__ZN21Type_handler_geometry26check_types_geom_or_binaryERK25st_mysql_const_lex_stringPKP4Itemjj(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__Z17tdc_release_shareP11TABLE_SHARE github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__Z17tdc_release_shareP11TABLE_SHARE
+func F__Z17tdc_release_shareP11TABLE_SHARE(m *base.Module, l0 int32)
+
+//go:linkname F__ZN20Table_cache_instance25lock_and_check_contentionEjj github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN20Table_cache_instance25lock_and_check_contentionEjj
+func F__ZN20Table_cache_instance25lock_and_check_contentionEjj(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__Z9tdc_purgeb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__Z9tdc_purgeb
+func F__Z9tdc_purgeb(m *base.Module, l0 int32)
+
+//go:linkname F__Z27tdc_remove_referenced_shareP3THDP11TABLE_SHARE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__Z27tdc_remove_referenced_shareP3THDP11TABLE_SHARE
+func F__Z27tdc_remove_referenced_shareP3THDP11TABLE_SHARE(m *base.Module, l0 int32)
+
+//go:linkname F__Z16tdc_remove_tableP3THDPKcS2_ github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z16tdc_remove_tableP3THDPKcS2_
+func F__Z16tdc_remove_tableP3THDPKcS2_(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname F__ZL16encryption_cryptPKhjPhPjS0_jS0_jijj_2 github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZL16encryption_cryptPKhjPhPjS0_jS0_jijj_2
+func F__ZL16encryption_cryptPKhjPhPjS0_jS0_jijj_2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+
+//go:linkname F__Z8do_cryptPKhjPhPjP20st_encryption_schemejjjyi github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__Z8do_cryptPKhjPhPjP20st_encryption_schemejjjyi
+func F__Z8do_cryptPKhjPhPjP20st_encryption_schemejjjyi(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int64, l9 int32) int32
+
+//go:linkname F__ZN17Table_read_cursor5fetchEv github.com/masahitojp/mariamem/internal/generatedgo/code/p5.F__ZN17Table_read_cursor5fetchEv
+func F__ZN17Table_read_cursor5fetchEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN17Frame_range_n_top18walk_till_non_peerEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN17Frame_range_n_top18walk_till_non_peerEv
+func F__ZN17Frame_range_n_top18walk_till_non_peerEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN12With_element31process_columns_of_derived_unitEP3THDP18st_select_lex_unit github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN12With_element31process_columns_of_derived_unitEP3THDP18st_select_lex_unit
+func F__ZN12With_element31process_columns_of_derived_unitEP3THDP18st_select_lex_unit(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN19sequence_definition18value_type_handlerEv github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN19sequence_definition18value_type_handlerEv
+func F__ZN19sequence_definition18value_type_handlerEv(m *base.Module, l0 int32) int32
+
+//go:linkname F__ZN19sequence_definition5writeEP5TABLEb github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN19sequence_definition5writeEP5TABLEb
+func F__ZN19sequence_definition5writeEP5TABLEb(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN3THD20free_tmp_table_shareEP15TMP_TABLE_SHAREb github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN3THD20free_tmp_table_shareEP15TMP_TABLE_SHAREb
+func F__ZN3THD20free_tmp_table_shareEP15TMP_TABLE_SHAREb(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN3THD21open_temporary_tablesEP10TABLE_LIST github.com/masahitojp/mariamem/internal/generatedgo/code/p0.F__ZN3THD21open_temporary_tablesEP10TABLE_LIST
+func F__ZN3THD21open_temporary_tablesEP10TABLE_LIST(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZL14parse_networksPKcPP6subnetPm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZL14parse_networksPKcPP6subnetPm
+func F__ZL14parse_networksPKcPP6subnetPm(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN18table_value_constr8optimizeEP3THD github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN18table_value_constr8optimizeEP3THD
+func F__ZN18table_value_constr8optimizeEP3THD(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname F__ZN17Opt_trace_contextD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN17Opt_trace_contextD2Ev
+func F__ZN17Opt_trace_contextD2Ev(m *base.Module, l0 int32)
+
+//go:linkname F__ZN11Json_writer14add_table_nameEPK13st_join_table github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN11Json_writer14add_table_nameEPK13st_join_table
+func F__ZN11Json_writer14add_table_nameEPK13st_join_table(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN11Json_writer7add_strEP4Item github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN11Json_writer7add_strEP4Item
+func F__ZN11Json_writer7add_strEP4Item(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__Z16xid_cache_insertP5xid_t github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__Z16xid_cache_insertP5xid_t
+func F__Z16xid_cache_insertP5xid_t(m *base.Module, l0 int32)
+
+//go:linkname F__ZN24Optimizer_hint_tokenizer9get_tokenEPK15charset_info_st github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F__ZN24Optimizer_hint_tokenizer9get_tokenEPK15charset_info_st
+func F__ZN24Optimizer_hint_tokenizer9get_tokenEPK15charset_info_st(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN8Sql_path4freeEv github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN8Sql_path4freeEv
+func F__ZN8Sql_path4freeEv(m *base.Module, l0 int32)
+
+//go:linkname F__ZN8Sql_path3setEOS_ github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZN8Sql_path3setEOS_
+func F__ZN8Sql_path3setEOS_(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN20Sql_path_instant_setC2EP3THDRK25st_mysql_const_lex_string github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN20Sql_path_instant_setC2EP3THDRK25st_mysql_const_lex_string
+func F__ZN20Sql_path_instant_setC2EP3THDRK25st_mysql_const_lex_string(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname F__ZN20Sql_path_instant_setD2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN20Sql_path_instant_setD2Ev
+func F__ZN20Sql_path_instant_setD2Ev(m *base.Module, l0 int32)

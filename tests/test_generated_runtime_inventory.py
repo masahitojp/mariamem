@@ -101,7 +101,11 @@ def test_clean_installer_preserves_every_handwritten_file(tmp_path, monkeypatch)
     # do not mock/disable that input guard or reduce the ownership assertions.
     import re
     from runtime_atomic_loads import SUBWORD, CMP
-    from runtime_thread_lifetime import FUNCTIONS, GUEST_SHA256, function
+    from named_go_functions import FILE as LOCATIONS, function_body, load_locations
+    from runtime_thread_lifetime import GUEST_SHA256, function_bindings
+    locations_file = canonical/'code'/LOCATIONS
+    locations = load_locations(locations_file)
+    shutil.copyfile(locations_file, module/'generated'/LOCATIONS)
     (module/'generated/base/base.go').write_text(
         'package base\nimport (\n\t"strings"\n)\ntype Module struct {\n\tThreadStart func(*Module, int32, int32)\n}\n'
         + SUBWORD + '\n' + CMP + '\n'
@@ -111,23 +115,26 @@ def test_clean_installer_preserves_every_handwritten_file(tmp_path, monkeypatch)
         + (ROOT/(FIXTURES / 'pinned-native-errors.go.txt')).read_text()
         + (ROOT/(FIXTURES / 'pinned-worker-failure.go.txt')).read_text()
         + (ROOT/(FIXTURES / 'pinned-memfs.go.txt')).read_text())
-    for relative, (fn, _) in FUNCTIONS.items():
-        body = function((canonical/relative).read_text(), fn)
-        if fn == 'Fn151':
-            body = re.sub(r'(func Fn151\(m \*base.Module, l0 int32\) \{\n)\s*if base.DeferThreadAllocationFree\(m, l0\) \{\s*return\s*\}\n', r'\1', body, count=1)
+    for relative, name, old_name, _ in function_bindings(locations):
+        body = function_body((canonical/relative).read_text(), name)
+        if old_name == 'Fn151':
+            body = re.sub(r'\n\s*if base.DeferThreadAllocationFree\(m, l0\) \{\s*return\s*\}', '', body, count=1)
         target = module/'generated'/relative.removeprefix('code/')
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text('package generated\n'+body)
-    from runtime_crc32c import TABLE_OFFSET
-    target = module/'generated/p4/p4_pure.go'
+        target.write_text('package ' + target.parent.name + '\n' + body)
+    from runtime_crc32c import TABLE_OFFSET, binding
+    target = module/'generated'/binding(locations)[0].removeprefix('code/')
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text('package p4\n' + (ROOT/(FIXTURES / 'pinned-crc-validator.go.txt')).read_text())
+    crc = (ROOT/(FIXTURES / 'pinned-crc-validator.go.txt')).read_text()
+    crc = re.sub(r'\bFn(\d+)(?=\()', lambda match: locations[match[1]]['go_name'], crc)
+    target.write_text('package ' + target.parent.name + '\n' + crc)
     data = bytes(TABLE_OFFSET) + bytes.fromhex((ROOT/(FIXTURES / 'pinned-crc-table.hex')).read_text())
     (module/'generated/data.bin').write_bytes(data)
     (project/'release').mkdir()
     (project/'release/generated-go-inputs.json').write_text(json.dumps({
         'candidate_files_sha256': {p.relative_to(module).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                                    for p in module.rglob('*.go')},
+        'function_locations_sha256': hashlib.sha256(locations_file.read_bytes()).hexdigest(),
         'data_sha256': hashlib.sha256(data).hexdigest(), 'guest_sha256': GUEST_SHA256}))
     monkeypatch.setattr(installer, 'ROOT', project)
     monkeypatch.setattr(sys, 'argv', ['generate_runtime.py', '--source-module', str(module), '--output', str(output)])

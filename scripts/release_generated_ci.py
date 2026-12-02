@@ -46,6 +46,7 @@ def allowed(name,directory=False):
     name=safe_name(name)
     exact={'build/generated-release/guest.json','build/generated-release/regeneration.json',
            'build/generated-release/mariamem.wasm','build/generated-release/link.txt',
+           'build/generated-release/function.map',
            'build/generated-release/flags.make','build/generated-release/CMakeCache.txt',
            'build/release/generated-source.json','tests/evidence/alpha-wheel.json',
            'build/release/runtime-validation.json'}

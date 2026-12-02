@@ -1,0 +1,804 @@
+From d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
+ <yoshiki@shibu.jp>
+Date: Sat, 12 Sep 2026 11:04:26 +0900
+Subject: [PATCH] codegen: -symbol-names / -chunks for rebuild-stable output
+
+Name generated functions after the wasm name section (F_<symbol>) instead
+of Fn<index>, and assign them to chunk packages by name hash instead of by
+size-based bin packing, so that rebuilding the module from slightly
+changed sources only changes the Go of the functions that changed. Stock
+naming renumbers every function after an inserted one (one added import
+shifts all of them) and repacks neighbours when a body grows.
+
+- internal/wasm: parse the "name" custom section into Module.FuncNames;
+  a malformed section is ignored like any other custom section.
+- codegen: Options.SymbolNames / Options.Chunks. Names are mangled and
+  prefixed (F_ multi-package, f_ single-file); duplicate static names get
+  a 1-based ordinal in index order. Binaryen's own uniquifier suffix
+  (heap_getattr_1883, a pre-optimization index that shifts too) is
+  stripped when the bare name exists or the number exceeds the function's
+  index. Requires PureOnly: the asm bundle derives Fn<index> itself.
+- multipkg: planStablePackages, fnv32a(name) mod N, N pinned by Chunks or
+  derived from the module size.
+- export wrappers: a colliding method name is suffixed with the export
+  name rather than the function index.
+- cmd: -symbol-names, -chunks. Fixtures symnames{,2}.wat and tests.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+---
+ README.md                              |   2 +
+ cmd/wasm2go/main.go                    |   4 +
+ internal/codegen/multipkg.go           |  60 ++++++++++++
+ internal/codegen/symnames_test.go      | 128 +++++++++++++++++++++++++
+ internal/codegen/symnames_unit_test.go |  76 +++++++++++++++
+ internal/codegen/translate.go          | 123 +++++++++++++++++++++++-
+ internal/codegen/translate_linkname.go |   8 +-
+ internal/wasm/ir.go                    |   7 ++
+ internal/wasm/parser.go                |  69 ++++++++++++-
+ internal/wasm/wasm_test.go             |  13 +++
+ testdata/symnames.wasm                 | Bin 0 -> 230 bytes
+ testdata/symnames.wat                  |  34 +++++++
+ testdata/symnames2.wasm                | Bin 0 -> 276 bytes
+ testdata/symnames2.wat                 |  38 ++++++++
+ 14 files changed, 557 insertions(+), 5 deletions(-)
+ create mode 100644 internal/codegen/symnames_test.go
+ create mode 100644 internal/codegen/symnames_unit_test.go
+ create mode 100644 testdata/symnames.wasm
+ create mode 100644 testdata/symnames.wat
+ create mode 100644 testdata/symnames2.wasm
+ create mode 100644 testdata/symnames2.wat
+
+diff --git a/README.md b/README.md
+index e8fee8a5..a23dc555 100644
+--- a/README.md
++++ b/README.md
+@@ -57,6 +57,8 @@ wasm2go -dump -i module.wasm
+ | `-keep-dead-funcs`    | Disable whole-function dead-code elimination (useful for diffing). |
+ | `-entry-exports`      | Comma-separated list of export names that are DCE roots; the literal value `NONE` means no export is a root. |
+ | `-promotion-report`   | Write the memory-promotion report (JSON: per-function frame/rodata/slab classification) to this path. |
++| `-symbol-names`       | Name the generated functions after the wasm name section (`F_<symbol>`, duplicates get a 1-based ordinal) instead of `Fn<index>`, and place them in chunk packages by name hash instead of by size. A wasm rebuilt from slightly changed sources then only changes the Go of the functions that changed. Requires `-pure`; functions without a name keep `Fn<index>`. Link with names kept (emscripten `--profiling-funcs`, or without `--strip-all`). |
++| `-chunks`             | With `-symbol-names`: fixed number of chunk packages (0 = derive from the module size). Pin it so the layout survives module growth. |
+ 
+ The translator's output shape (SSA pipeline, data-sidecar layout,
+ native `wasi_snapshot_preview1`, multi-package + linkname-split for
+diff --git a/cmd/wasm2go/main.go b/cmd/wasm2go/main.go
+index 453072cb..5cb0b224 100644
+--- a/cmd/wasm2go/main.go
++++ b/cmd/wasm2go/main.go
+@@ -46,6 +46,8 @@ func main() {
+ 	fastMath := flag.Bool("fast-math", false, "allow asm splices that trade wasm bit-exactness for native-style rounding (SDOT raw grouping, FMA, SMMLA pairing)")
+ 	asmOverrides := flag.String("asm-overrides", "", "path of an assembly-override manifest: asm bodies the wasm's own project supplies for exported leaf functions (see docs/asm-overrides.md)")
+ 	fuseDebug := flag.Bool("fuse-debug", false, "print SIMD fusion diagnostics (failed window trials and loop-upgrade rejections) to stderr")
++	symbolNames := flag.Bool("symbol-names", false, "name generated functions after the wasm name section (F_<symbol>) instead of Fn<index>, and place them in chunk packages by name hash, so rebuilding the wasm from slightly changed sources leaves unrelated generated code untouched; requires -pure")
++	chunks := flag.Int("chunks", 0, "with -symbol-names: fixed number of chunk packages (0 = derive from the module size); pin it so the layout survives module growth")
+ 	directAsm := flag.String("direct-asm", "", "comma-separated function names (FnN / outlined FnNlH) to emit via the direct-asm backend instead of the gc-listing transform; unsupported functions fall back per function")
+ 	flag.Parse()
+ 
+@@ -107,6 +109,8 @@ func main() {
+ 		AsmOverrides:        *asmOverrides,
+ 		FuseDebug:           *fuseDebug,
+ 		DirectAsmFuncs:      splitCommaList(*directAsm),
++		SymbolNames:         *symbolNames,
++		Chunks:              *chunks,
+ 	}
+ 
+ 	if wantsMulti {
+diff --git a/internal/codegen/multipkg.go b/internal/codegen/multipkg.go
+index 0cc8665d..57cec6a4 100644
+--- a/internal/codegen/multipkg.go
++++ b/internal/codegen/multipkg.go
+@@ -2,6 +2,7 @@ package codegen
+ 
+ import (
+ 	"fmt"
++	"hash/fnv"
+ 	"sort"
+ 
+ 	"github.com/goccy/wasm2go/internal/wasm"
+@@ -294,3 +295,62 @@ func tarjanSCC(n uint32, callees [][]uint32) [][]uint32 {
+ 	}
+ 	return sccs
+ }
++
++// planStablePackages is the chunk planner for Options.SymbolNames: each
++// reachable function goes to chunk hash(name) % N, so a function keeps
++// its package for as long as it keeps its name — no matter how the
++// sizes of its neighbours change. N is nChunks when positive, otherwise
++// the number of chunkBytes-sized chunks the reachable bodies fill.
++// Mutually recursive functions are not kept together: cross-chunk calls
++// go through //go:linkname either way, and the loss is only the
++// occasional inlining opportunity. Within a chunk, functions are
++// ordered by index so an inserted function produces a local diff.
++func planStablePackages(mod *wasm.Module, chunkBytes, nChunks int, reachable map[uint32]bool, nameOf func(funcIdx uint32) string) (*MultiPackagePlan, error) {
++	if chunkBytes <= 0 {
++		chunkBytes = 1024 * 1024
++	}
++	nImports := mod.NumImportedFuncs
++	var live []uint32
++	total := 0
++	for i := range mod.Functions {
++		if reachable != nil && !reachable[uint32(i)] {
++			continue
++		}
++		live = append(live, uint32(i))
++		total += len(mod.Functions[i].Body)
++	}
++	n := nChunks
++	if n <= 0 {
++		n = (total + chunkBytes - 1) / chunkBytes
++	}
++	if n < 1 {
++		n = 1
++	}
++	buckets := make([][]uint32, n)
++	sizes := make([]int, n)
++	for _, f := range live {
++		h := fnv.New32a()
++		h.Write([]byte(nameOf(nImports + f)))
++		c := int(h.Sum32() % uint32(n))
++		buckets[c] = append(buckets[c], f)
++		sizes[c] += len(mod.Functions[f].Body)
++	}
++	plan := &MultiPackagePlan{FuncToChunk: map[uint32]int{}}
++	for c, funcs := range buckets {
++		if len(funcs) == 0 {
++			// Only tiny modules leave a chunk empty; dropping it keeps
++			// the chunk numbering dense. (A pinned nChunks larger than
++			// the function count is the one way to get here.)
++			continue
++		}
++		sort.Slice(funcs, func(a, b int) bool { return funcs[a] < funcs[b] })
++		chunk := MultiPackageChunk{FuncIdxs: make([]uint32, 0, len(funcs)), Bytes: sizes[c]}
++		idx := len(plan.Chunks)
++		for _, f := range funcs {
++			chunk.FuncIdxs = append(chunk.FuncIdxs, nImports+f)
++			plan.FuncToChunk[nImports+f] = idx
++		}
++		plan.Chunks = append(plan.Chunks, chunk)
++	}
++	return plan, nil
++}
+diff --git a/internal/codegen/symnames_test.go b/internal/codegen/symnames_test.go
+new file mode 100644
+index 00000000..ddb72882
+--- /dev/null
++++ b/internal/codegen/symnames_test.go
+@@ -0,0 +1,128 @@
++package codegen_test
++
++import (
++	"bytes"
++	"os"
++	"os/exec"
++	"path/filepath"
++	"regexp"
++	"sort"
++	"strings"
++	"testing"
++
++	"github.com/goccy/wasm2go/internal/codegen"
++	"github.com/goccy/wasm2go/internal/wasm"
++)
++
++// readPrebuilt parses a prebuilt testdata/<name>.wasm (one that carries a
++// name section, which wat2wasm-built fixtures do not).
++func readPrebuilt(t *testing.T, name string) *wasm.Module {
++	t.Helper()
++	bin, err := os.ReadFile(filepath.Join("..", "..", "testdata", name))
++	if err != nil {
++		t.Fatal(err)
++	}
++	mod, err := wasm.Parse(bytes.NewReader(bin))
++	if err != nil {
++		t.Fatalf("parse %s: %v", name, err)
++	}
++	return mod
++}
++
++var funcDeclRe = regexp.MustCompile(`(?m)^func (F_\w+|Fn\d+)\(`)
++
++// symbolLayout translates mod with SymbolNames and returns, for every
++// generated wasm function, the chunk file that holds its body.
++func symbolLayout(t *testing.T, mod *wasm.Module, chunks int) (map[string]string, codegen.Result) {
++	t.Helper()
++	res, err := codegen.Translate(nil, mod, codegen.Options{
++		Package: "wmod", OutputImportPath: "gentest/wmod",
++		PureOnly: true, SymbolNames: true, Chunks: chunks,
++	})
++	if err != nil {
++		t.Fatalf("translate: %v", err)
++	}
++	owner := map[string]string{}
++	for rel, data := range res.Files {
++		if !strings.HasPrefix(rel, "p") || strings.Contains(rel, "alias") {
++			continue
++		}
++		for _, m := range funcDeclRe.FindAllStringSubmatch(string(data), -1) {
++			owner[m[1]] = rel
++		}
++	}
++	return owner, res
++}
++
++func TestSymbolNamesStableAcrossIndexShift(t *testing.T) {
++	restore := codegen.SetMultiPackageThreshold(0)
++	defer restore()
++
++	before, res := symbolLayout(t, readPrebuilt(t, "symnames.wasm"), 3)
++	after, _ := symbolLayout(t, readPrebuilt(t, "symnames2.wasm"), 3)
++
++	want := []string{"F_square", "F_twice", "F_sum_of_squares", "F_report", "F_store_at"}
++	for _, name := range want {
++		if _, ok := before[name]; !ok {
++			t.Errorf("%s: not generated (have %v)", name, keys(before))
++			continue
++		}
++		if after[name] != before[name] {
++			t.Errorf("%s: moved from %s to %s after the index shift", name, before[name], after[name])
++		}
++	}
++	for name := range before {
++		if strings.HasPrefix(name, "Fn") {
++			t.Errorf("%s: index-based name emitted although the name section covers every function", name)
++		}
++	}
++	if _, ok := after["F_extra"]; !ok {
++		t.Errorf("F_extra: not generated in the shifted module (have %v)", keys(after))
++	}
++	if len(before) != len(want) || len(after) != len(want)+1 {
++		t.Errorf("function counts: before=%d after=%d", len(before), len(after))
++	}
++
++	// The layout must also be a buildable package tree.
++	dir := t.TempDir()
++	if err := os.WriteFile(filepath.Join(dir, "go.mod"), []byte("module gentest\n\ngo 1.25.0\n"), 0644); err != nil {
++		t.Fatal(err)
++	}
++	for rel, data := range res.Files {
++		p := filepath.Join(dir, "wmod", rel)
++		if err := os.MkdirAll(filepath.Dir(p), 0755); err != nil {
++			t.Fatal(err)
++		}
++		if err := os.WriteFile(p, data, 0644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	for name, data := range res.Sidecars {
++		if err := os.WriteFile(filepath.Join(dir, "wmod", name), data, 0644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	cmd := exec.Command("go", "build", "./...")
++	cmd.Dir = dir
++	if out, err := cmd.CombinedOutput(); err != nil {
++		t.Fatalf("go build failed: %v\n%s", err, out)
++	}
++}
++
++func TestSymbolNamesRequirePure(t *testing.T) {
++	_, err := codegen.Translate(nil, readPrebuilt(t, "symnames.wasm"), codegen.Options{
++		Package: "wmod", OutputImportPath: "gentest/wmod", SymbolNames: true,
++	})
++	if err == nil || !strings.Contains(err.Error(), "PureOnly") {
++		t.Fatalf("want a PureOnly error, got %v", err)
++	}
++}
++
++func keys(m map[string]string) []string {
++	out := make([]string, 0, len(m))
++	for k := range m {
++		out = append(out, k)
++	}
++	sort.Strings(out)
++	return out
++}
+diff --git a/internal/codegen/symnames_unit_test.go b/internal/codegen/symnames_unit_test.go
+new file mode 100644
+index 00000000..093275d9
+--- /dev/null
++++ b/internal/codegen/symnames_unit_test.go
+@@ -0,0 +1,76 @@
++package codegen
++
++import (
++	"testing"
++
++	"github.com/goccy/wasm2go/internal/wasm"
++)
++
++func TestSymbolFuncNamesDuplicatesAndGaps(t *testing.T) {
++	mod := &wasm.Module{
++		NumImportedFuncs: 1,
++		Functions:        make([]wasm.Function, 5),
++		FuncNames: map[uint32]string{
++			0: "imported",
++			1: "cleanup",
++			2: "cleanup",
++			3: "cleanup_1", // linker-suffixed duplicate: stripped, becomes the third namesake
++			4: "9lives.cold",
++			// 5: unnamed → keeps Fn5
++		},
++	}
++	got := symbolFuncNames(mod, true)
++	want := map[uint32]string{
++		1: "F_cleanup_1",
++		2: "F_cleanup_2",
++		3: "F_cleanup_3",
++		4: "F__9lives_x2ecold",
++	}
++	checkNames(t, got, want)
++	if _, ok := got[5]; ok {
++		t.Errorf("unnamed function 5 got a symbol name %q", got[5])
++	}
++	if lower := symbolFuncNames(mod, false); lower[4] != "f__9lives_x2ecold" {
++		t.Errorf("single-package prefix: got %q", lower[4])
++	}
++}
++
++// Binaryen suffixes repeated names with a pre-optimization function
++// index. The suffix is dropped when the bare name exists or when the
++// number is larger than the function's own index (the bare namesake
++// was eliminated), and kept for a name that merely ends in a small
++// number.
++func TestSymbolFuncNamesLinkerSuffix(t *testing.T) {
++	mod := &wasm.Module{
++		NumImportedFuncs: 2,
++		Functions:        make([]wasm.Function, 6),
++		FuncNames: map[uint32]string{
++			2: "heap_getattr",
++			3: "heap_getattr_1883",
++			4: "heap_getattr_2196",
++			5: "pg_crc32c_2",   // 2 < index 5, no bare "pg_crc32c" → kept
++			6: "utf8_to_utf16", // no digit suffix
++			7: "cleanup_7293",  // 7293 > index 7, bare "cleanup" eliminated → stripped
++		},
++	}
++	checkNames(t, symbolFuncNames(mod, true), map[uint32]string{
++		2: "F_heap_getattr_1",
++		3: "F_heap_getattr_2",
++		4: "F_heap_getattr_3",
++		5: "F_pg_crc32c_2",
++		6: "F_utf8_to_utf16",
++		7: "F_cleanup",
++	})
++}
++
++func checkNames(t *testing.T, got, want map[uint32]string) {
++	t.Helper()
++	if len(got) != len(want) {
++		t.Errorf("got %d names, want %d: %v", len(got), len(want), got)
++	}
++	for idx, name := range want {
++		if got[idx] != name {
++			t.Errorf("func %d: got %q, want %q", idx, got[idx], name)
++		}
++	}
++}
+diff --git a/internal/codegen/translate.go b/internal/codegen/translate.go
+index 23195fdc..13ac03dc 100644
+--- a/internal/codegen/translate.go
++++ b/internal/codegen/translate.go
+@@ -182,6 +182,23 @@ type Options struct {
+ 	// transform path, so listing a function here never breaks the
+ 	// build. Empty disables retention entirely.
+ 	DirectAsmFuncs []string
++	// SymbolNames names the generated functions after the module's
++	// name section (F_<symbol>, mangled to a Go identifier) instead of
++	// their function index (Fn<index>), and assigns functions to chunk
++	// packages by a hash of that name instead of by size-based bin
++	// packing. Both keep the generated code stable when the module is
++	// rebuilt from slightly different sources: an added or removed
++	// function no longer renumbers every function after it, and a
++	// function whose size changed no longer drags its neighbours into
++	// another package. Functions the name section does not cover keep
++	// Fn<index>. Requires PureOnly: the asm bundle derives the
++	// Fn<index> symbols on its own.
++	SymbolNames bool
++	// Chunks fixes the number of chunk packages in SymbolNames mode
++	// (0 derives it from the total function-body size). Pin it so a
++	// module that grows across a derived boundary does not reshuffle
++	// every function into a new package.
++	Chunks int
+ }
+ 
+ // DirectAsmFn is a function retained for direct-asm emission: its
+@@ -303,6 +320,12 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+ 	}
+ 	threshold := currentMultiPackageThreshold()
+ 	autoMultiPackage := totalBodyBytes > threshold
++	if opts.SymbolNames && !opts.PureOnly {
++		return Result{}, fmt.Errorf("wasm2go: Options.SymbolNames requires Options.PureOnly (the asm bundle names functions Fn<index>)")
++	}
++	if opts.Chunks < 0 {
++		return Result{}, fmt.Errorf("wasm2go: Options.Chunks must not be negative")
++	}
+ 
+ 	t := &translator{
+ 		mod:          m,
+@@ -313,6 +336,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+ 		sidecars:     map[string][]byte{},
+ 		multiPackage: autoMultiPackage,
+ 	}
++	if opts.SymbolNames {
++		t.fnNames = symbolFuncNames(m, autoMultiPackage)
++	}
+ 	if len(opts.DirectAsmFuncs) > 0 {
+ 		t.directAsmSet = make(map[string]bool, len(opts.DirectAsmFuncs))
+ 		for _, name := range opts.DirectAsmFuncs {
+@@ -958,6 +984,10 @@ type translator struct {
+ 	plan         *MultiPackagePlan
+ 	currentChunk int
+ 
++	// fnNames maps a defined function's index to its symbol-derived Go
++	// name (Options.SymbolNames); functions missing here keep Fn<index>.
++	fnNames map[uint32]string
++
+ 	// linknameForwards records, per caller chunk, every funcIdx the caller
+ 	// references that is owned by a different chunk. The forward-decl
+ 	// emitter consumes this map to produce //go:linkname directives and
+@@ -1081,12 +1111,96 @@ func (t *translator) importIfaceTypeRef(mod string) ast.Expr {
+ // multi-package mode the name is exported (capitalized) so it crosses
+ // package boundaries; in single-package mode it stays lowercase.
+ func (t *translator) funcName(funcIdx uint32) string {
++	if name, ok := t.fnNames[funcIdx]; ok {
++		return name
++	}
+ 	if t.multiPackage {
+ 		return fmt.Sprintf("Fn%d", funcIdx)
+ 	}
+ 	return fmt.Sprintf("fn%d", funcIdx)
+ }
+ 
++// symbolFuncNames derives the Go name of every defined function from
++// the module's name section. Names are mangled to Go identifiers and
++// prefixed — F_ in the multi-package layout, where cross-package
++// linknames need exported symbols, f_ otherwise. Duplicates (C static
++// functions from different files) get a 1-based ordinal in function-
++// index order, so a repeated name only renumbers its own namesakes.
++// Functions the name section does not cover are left out and fall
++// back to Fn<index>.
++//
++// Binaryen already makes repeated names unique when it writes the
++// name section, by appending the function's index at that stage
++// (heap_getattr, heap_getattr_1883, heap_getattr_2196). That index
++// moves with every function added before it, which is exactly the
++// churn this mode exists to avoid, so such a `_<digits>` suffix is
++// dropped and the ordinal scheme numbers the namesakes instead. The
++// suffix is recognised when the bare name is also a function of the
++// module, or when the number exceeds the function's own index — the
++// index Binaryen appended predates its dead-code elimination, so it
++// is never smaller than the final one, whereas a genuine trailing
++// number (utf8_to_euc_jis_2004) is almost always smaller. A genuine
++// number larger than the index (conv_utf8_to_18030) is dropped too;
++// the name stays unique, just shorter.
++func symbolFuncNames(m *wasm.Module, exported bool) map[uint32]string {
++	prefix := "f_"
++	if exported {
++		prefix = "F_"
++	}
++	raw := make([]string, len(m.Functions))
++	present := map[string]bool{}
++	for i := range raw {
++		raw[i] = m.FuncNames[m.NumImportedFuncs+uint32(i)]
++		present[raw[i]] = true
++	}
++	base := make([]string, len(m.Functions))
++	count := map[string]int{}
++	for i, name := range raw {
++		if name == "" {
++			continue
++		}
++		if bare, n, ok := stripIndexSuffix(name); ok && (present[bare] || n > uint64(m.NumImportedFuncs)+uint64(i)) {
++			name = bare
++		}
++		base[i] = prefix + MangleID(name)
++		count[base[i]]++
++	}
++	out := make(map[uint32]string, len(base))
++	taken := map[string]bool{}
++	ordinal := map[string]int{}
++	for i, b := range base {
++		if b == "" {
++			continue
++		}
++		name := b
++		if count[b] > 1 {
++			ordinal[b]++
++			name = fmt.Sprintf("%s_%d", b, ordinal[b])
++		}
++		for taken[name] {
++			name += "_"
++		}
++		taken[name] = true
++		out[m.NumImportedFuncs+uint32(i)] = name
++	}
++	return out
++}
++
++// stripIndexSuffix splits a linker-uniquified name such as
++// heap_getattr_1883 into its bare form and the number; ok is false
++// when the name does not end in `_<digits>`.
++func stripIndexSuffix(name string) (bare string, n uint64, ok bool) {
++	i := strings.LastIndexByte(name, '_')
++	if i <= 0 || i == len(name)-1 {
++		return "", 0, false
++	}
++	n, err := strconv.ParseUint(name[i+1:], 10, 64)
++	if err != nil {
++		return "", 0, false
++	}
++	return name[:i], n, true
++}
++
+ // importMethodName returns the method name for a wasm import. Always
+ // capitalized so the interface remains satisfiable from outside the
+ // generated package (callers in another package implementing the host
+@@ -3427,8 +3541,13 @@ func (t *translator) emitExportWrappers() ([]ast.Decl, error) {
+ 		if _, dup := emittedMethods[methodName]; dup {
+ 			// Two export names mangle to the same Go identifier (e.g.
+ 			// relation_close vs RelationClose): keep both by suffixing the
+-			// later one with its function index.
+-			methodName = fmt.Sprintf("%s_%d", methodName, exp.Index)
++			// later one with its own export name, which — unlike the
++			// function index — does not change when the module is
++			// rebuilt.
++			methodName = fmt.Sprintf("%s_%s", methodName, MangleID(exp.Name))
++			for _, dup := emittedMethods[methodName]; dup; _, dup = emittedMethods[methodName] {
++				methodName += "_"
++			}
+ 		}
+ 		emittedMethods[methodName] = exp.Name
+ 
+diff --git a/internal/codegen/translate_linkname.go b/internal/codegen/translate_linkname.go
+index 3ebb711c..17fbc4bd 100644
+--- a/internal/codegen/translate_linkname.go
++++ b/internal/codegen/translate_linkname.go
+@@ -60,7 +60,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+ 		return Result{}, fmt.Errorf("linkname-split mode requires Options.OutputImportPath")
+ 	}
+ 	chunkBytes := currentMultiPackageThreshold()
+-	plan, err := planLinknamePackagesWith(t.mod, chunkBytes, t.reachable, t.callees)
++	var plan *MultiPackagePlan
++	var err error
++	if t.opts.SymbolNames {
++		plan, err = planStablePackages(t.mod, chunkBytes, t.opts.Chunks, t.reachable, t.funcName)
++	} else {
++		plan, err = planLinknamePackagesWith(t.mod, chunkBytes, t.reachable, t.callees)
++	}
+ 	if err != nil {
+ 		return Result{}, fmt.Errorf("linkname-split plan: %w", err)
+ 	}
+diff --git a/internal/wasm/ir.go b/internal/wasm/ir.go
+index 5abef682..9208d21f 100644
+--- a/internal/wasm/ir.go
++++ b/internal/wasm/ir.go
+@@ -189,6 +189,13 @@ type Module struct {
+ 	NumImportedMems    uint32
+ 	NumImportedGlobals uint32
+ 	NumImportedTags    uint32
++
++	// FuncNames holds the function names from the custom "name"
++	// section (subsection 1), keyed by function index in the module's
++	// function index space (imports first). Nil when the module has
++	// no name section. Names are the linker's symbol names, so C
++	// static functions from different files may repeat.
++	FuncNames map[uint32]string
+ }
+ 
+ // FuncTypeOf returns the function type at the given function index, accounting
+diff --git a/internal/wasm/parser.go b/internal/wasm/parser.go
+index 043f22f8..59e32b62 100644
+--- a/internal/wasm/parser.go
++++ b/internal/wasm/parser.go
+@@ -96,8 +96,7 @@ func readHeader(r byteReader) error {
+ func parseSection(m *Module, id byte, r byteReader, raw []byte) error {
+ 	switch id {
+ 	case 0:
+-		// Custom section: name + bytes. Ignored for now.
+-		return nil
++		return parseCustomSection(m, r)
+ 	case 1:
+ 		return parseTypeSection(m, r)
+ 	case 2:
+@@ -711,3 +710,69 @@ type readerAt struct {
+ 
+ func (a *readerAt) Read(p []byte) (int, error) { return a.r.Read(p) }
+ func (a *readerAt) ReadByte() (byte, error)    { return a.r.ReadByte() }
++
++// parseCustomSection consumes the "name" custom section — only its
++// function-names subsection (id 1), which maps function indices to the
++// symbol names the linker saw. Every other custom section is ignored,
++// and so is a malformed name section: custom sections never make a
++// module invalid, and the names only feed diagnostics and Go
++// identifiers.
++func parseCustomSection(m *Module, r byteReader) error {
++	name, err := readName(r)
++	if err != nil {
++		return fmt.Errorf("custom section name: %w", err)
++	}
++	if name != "name" {
++		return nil
++	}
++	if names, err := parseNameSection(r); err == nil && names != nil {
++		m.FuncNames = names
++	}
++	return nil
++}
++
++// parseNameSection returns the function-names subsection of a name
++// section, or nil when the section has none.
++func parseNameSection(r byteReader) (map[uint32]string, error) {
++	var names map[uint32]string
++	for {
++		id, err := r.ReadByte()
++		if errors.Is(err, io.EOF) {
++			return names, nil
++		}
++		if err != nil {
++			return nil, err
++		}
++		size, err := readU32(r)
++		if err != nil {
++			return nil, err
++		}
++		if size > maxSectionPayload {
++			return nil, fmt.Errorf("name subsection %d: payload size %d exceeds %d-byte safety cap", id, size, maxSectionPayload)
++		}
++		payload := make([]byte, size)
++		if _, err := io.ReadFull(r, payload); err != nil {
++			return nil, err
++		}
++		if id != 1 {
++			continue
++		}
++		sr := &readerAt{r: bufio.NewReader(bytes.NewReader(payload))}
++		n, err := readU32(sr)
++		if err != nil {
++			return nil, err
++		}
++		names = make(map[uint32]string, n)
++		for i := uint32(0); i < n; i++ {
++			idx, err := readU32(sr)
++			if err != nil {
++				return nil, err
++			}
++			fn, err := readName(sr)
++			if err != nil {
++				return nil, err
++			}
++			names[idx] = fn
++		}
++	}
++}
+diff --git a/internal/wasm/wasm_test.go b/internal/wasm/wasm_test.go
+index 0d3f10a4..ff9789c5 100644
+--- a/internal/wasm/wasm_test.go
++++ b/internal/wasm/wasm_test.go
+@@ -1780,3 +1780,16 @@ func TestMemory64Limits(t *testing.T) {
+ 		t.Error("unknown limits flags accepted")
+ 	}
+ }
++
++// TestParseNameSectionFuncNames verifies that the function-names
++// subsection of a "name" custom section lands in Module.FuncNames.
++func TestParseNameSectionFuncNames(t *testing.T) {
++	// name section: "name", then subsection 1 (function names) with two
++	// entries: 0 -> "a", 3 -> "bc".
++	sub := []byte{0x02, 0x00, 0x01, 'a', 0x03, 0x02, 'b', 'c'}
++	payload := append([]byte{0x04, 'n', 'a', 'm', 'e', 0x01, byte(len(sub))}, sub...)
++	m := mustParseBytes(t, buildModule(encodeSection(0, payload)))
++	if m.FuncNames[0] != "a" || m.FuncNames[3] != "bc" || len(m.FuncNames) != 2 {
++		t.Errorf("FuncNames = %v, want {0:a 3:bc}", m.FuncNames)
++	}
++}
+diff --git a/testdata/symnames.wasm b/testdata/symnames.wasm
+new file mode 100644
+index 0000000000000000000000000000000000000000..ecedfdbdad48dfaf58965984bb3395866f952f4c
+GIT binary patch
+literal 230
+zcmZ9G!485j5JYFUEfAX+F5dYD4{|f{OMsYaG?Z#vG@jto1u-7XW_C7{&AvqwECHa6
+ztZBd`8fqTC9jr;1?jc%t21KHW7(xjGrKL)&vCh93>(JZEovLu}8*jq2=*`Xf2$_ZG
+zys4T9rQ-8)G~m@%r6{Iq_3Q_3wVphuf^xd*Y@RvCCoE{k<0v)uvTLlNGQs=`B@2m{
+No8pfzzj*bdzX4zXGmroP
+
+literal 0
+HcmV?d00001
+
+diff --git a/testdata/symnames.wat b/testdata/symnames.wat
+new file mode 100644
+index 00000000..6661ea5e
+--- /dev/null
++++ b/testdata/symnames.wat
+@@ -0,0 +1,34 @@
++;; Symbol-name fixture: a handful of named functions, some of which
++;; call each other. symnames2.wat is the same module with an extra
++;; import and an extra function inserted in front, which shifts every
++;; function index by two; with -symbol-names the generated names and
++;; chunk assignments of the common functions must not change.
++(module
++  (import "env" "log" (func $log (param i32)))
++  (memory (export "memory") 1)
++  (func $square (param i32) (result i32)
++    local.get 0
++    local.get 0
++    i32.mul)
++  (func $twice (param i32) (result i32)
++    local.get 0
++    i32.const 2
++    i32.mul)
++  (func $sum_of_squares (param i32 i32) (result i32)
++    local.get 0
++    call $square
++    local.get 1
++    call $square
++    i32.add)
++  (func $report (param i32)
++    local.get 0
++    call $twice
++    call $log)
++  (func $store_at (param i32 i32)
++    local.get 0
++    local.get 1
++    i32.store offset=65536)
++  (export "sum_of_squares" (func $sum_of_squares))
++  (export "report" (func $report))
++  (export "store_at" (func $store_at))
++  (export "twice" (func $twice)))
+diff --git a/testdata/symnames2.wasm b/testdata/symnames2.wasm
+new file mode 100644
+index 0000000000000000000000000000000000000000..da6a423f6316c16eefa94bece443a1fd0ea7d0f3
+GIT binary patch
+literal 276
+zcmZ9G%W4BL3`MWx*R+N*tJ39sMOT3m$gUqTV}e_fj^oC59$ig7z4HiN6oKxQKvxGY
+z2LeDZs-poNFbWMF5BCm!X5kNK(Z^3<a<c5UUm#&LGYd#12xQ*04nD;6!+6T4(8iB8
+zA5Sj%45gF*j;TObxy0mKS721R?6!Wq_Scde_;IBlP*a07?X5vGRzK^Sduzw377f*6
+sZ>!168uPNDSH9h(#k)MX;AvA~0;QRemu#UI5V^cm|M2vk&iujs0y)+`LjV8(
+
+literal 0
+HcmV?d00001
+
+diff --git a/testdata/symnames2.wat b/testdata/symnames2.wat
+new file mode 100644
+index 00000000..92d208f2
+--- /dev/null
++++ b/testdata/symnames2.wat
+@@ -0,0 +1,38 @@
++;; symnames.wat plus one import and one function ahead of the originals;
++;; see symnames.wat.
++(module
++  (import "env" "log" (func $log (param i32)))
++  (import "env" "tick" (func $tick))
++  (memory (export "memory") 1)
++  (func $extra (param i32) (result i32)
++    call $tick
++    local.get 0
++    i32.const 1
++    i32.add)
++  (func $square (param i32) (result i32)
++    local.get 0
++    local.get 0
++    i32.mul)
++  (func $twice (param i32) (result i32)
++    local.get 0
++    i32.const 2
++    i32.mul)
++  (func $sum_of_squares (param i32 i32) (result i32)
++    local.get 0
++    call $square
++    local.get 1
++    call $square
++    i32.add)
++  (func $report (param i32)
++    local.get 0
++    call $twice
++    call $log)
++  (func $store_at (param i32 i32)
++    local.get 0
++    local.get 1
++    i32.store offset=65536)
++  (export "sum_of_squares" (func $sum_of_squares))
++  (export "report" (func $report))
++  (export "store_at" (func $store_at))
++  (export "twice" (func $twice))
++  (export "extra" (func $extra)))

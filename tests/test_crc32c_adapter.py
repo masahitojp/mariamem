@@ -14,6 +14,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import runtime_crc32c as crc
+from named_go_functions import FILE as LOCATIONS, function_body, load_locations, restore_numeric_names
 
 
 def raw():
@@ -33,11 +34,11 @@ def test_binding_matches_installed_source_and_preserves_other_checks():
     source = raw()
     assert hashlib.sha256(source.encode()).hexdigest() == crc.BODY_SHA256
     crc.validate_inputs(crc.GUEST_SHA256, data())
-    installed = (ROOT / GENERATED / crc.PATH).read_text()
-    start = installed.index('func '+crc.FUNCTION+'(')
-    end = installed.index('\nfunc ', start + 1)
+    locations = load_locations(ROOT/GENERATED_CODE/LOCATIONS)
+    path, name = crc.binding(locations)
+    installed = function_body((ROOT/GENERATED/path).read_text(), name)
     adapted = crc.apply(crc.PATH, source)
-    assert compact(adapted) == compact(installed[start:end])
+    assert compact(adapted) == compact(restore_numeric_names(installed, locations))
     # Every non-CRC block, including the comparison and failure/LSN paths,
     # survives byte for byte. The adapter removes only calculation blocks.
     def blocks(s):
@@ -49,7 +50,11 @@ def test_binding_matches_installed_source_and_preserves_other_checks():
     assert adapted.count('base.CRC32C(') == 1
     assert 'MARIAMEM_CRC_FAST' not in adapted
     reference = (ROOT/(GENERATED_CODE / 'p4/crc32c_reference_test.go')).read_text()
-    assert compact(reference) == compact(crc.reference_source(source))
+    named_source = re.sub(r'\bFn(\d+)(?=\()', lambda match: locations[match[1]]['go_name'], source)
+    assert compact(reference) == compact(crc.reference_source(named_source, locations))
+    modified = named_source.replace('L36:\n', 'L36:\n\treturn 0\n', 1)
+    with pytest.raises(ValueError, match='original validator changed'):
+        crc.apply(path, modified, locations)
     helper = (ROOT/(GENERATED_CODE / 'base/crc32c.go')).read_text()
     assert 'os.Getenv' not in helper
 

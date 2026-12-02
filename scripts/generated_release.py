@@ -90,7 +90,13 @@ def verify_build(root, commit, directory=None):
     require(digest(directory/'mariamem.wasm')==pins['guest_sha256'],'guest bytes differ')
     require((directory/'mariamem.wasm').stat().st_size==guest['guest_bytes']==canonical['guest_size'],'guest size differs')
     require(len(guest['repetitions'])>=2 and all(r==guest['repetitions'][0] for r in guest['repetitions']),'independent rebuild evidence missing/different')
-    require(guest['repetitions'][0]=={'guest_sha256':pins['guest_sha256'],'linked_sha256':canonical['linked_guest_sha256']},'linked guest differs')
+    repetition={'guest_sha256':pins['guest_sha256'],'linked_sha256':canonical['linked_guest_sha256']}
+    if 'symbol_map_sha256' in canonical:
+        expected_map=canonical['symbol_map_sha256']
+        require(expected_map == guest['symbol_map_sha256'] == regen['symbol_map_sha256'] ==
+                digest(directory/'function.map'), 'canonical symbol map differs')
+        repetition['symbol_map_sha256']=expected_map
+    require(guest['repetitions'][0]==repetition,'linked guest or symbol map differs')
     prepared=guest['prepared_source']
     from guest_input import descriptor
     guest_input=descriptor(root, read(root/'release/inputs.lock.json'))
@@ -120,7 +126,12 @@ def verify_build(root, commit, directory=None):
     raw=regen['raw_translation']; expected=read(root/'release/generated-go-translation.json')
     # A generator executable is platform dependent. Its source/patch/output
     # hashes, not its native executable hash, are the portable comparison.
-    for key in ('guest_sha256','converter_commit','converter_archive_sha256','patches_sha256','files_sha256'):
+    if 'symbol_map_sha256' in canonical:
+        require(raw['symbol_map_sha256']==canonical['symbol_map_sha256'], 'translator used a different symbol map')
+    layout = ('symbol_map_sha256', 'layout_patches_sha256', 'chunks',
+              'symbol_map_adapter_sha256', 'symbol_names_adapter_sha256')
+    for key in ('guest_sha256','converter_commit','converter_archive_sha256','patches_sha256','files_sha256',
+                *(key for key in layout if key in expected)):
         require(raw[key]==expected[key],'converter identity/output differs: '+key)
     return {'guest':guest,'regeneration':regen}
 

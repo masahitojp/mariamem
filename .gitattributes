@@ -5,6 +5,7 @@ guest/source.patch -whitespace
 guest/versions/*/frozen/guest/source.patch -whitespace
 guest/*.inc whitespace=-blank-at-eof
 benchmarks/spikes/wasm2go/*.patch -whitespace
+benchmarks/spikes/wasm2go/named-layout/*.patch -whitespace
 # Preserve reviewed patch/context evidence byte-for-byte during canonical import.
 guest/patches/*.patch -whitespace
 docs/reviews/v06x-prepared-*/Fn*.diff -whitespace
