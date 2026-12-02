@@ -63,6 +63,7 @@ jobs:
           EXPECTED_PYTHON: ${{ matrix.wheel }}
           SOURCE_COMMIT: ${{ inputs.source_commit || github.sha }}
         run: |
+          git config --local core.longpaths true
           if ((go env GOHOSTARCH) -ne $env:EXPECTED_ARCH) { throw 'Go toolchain architecture mismatch' }
           if ((go env GOARCH) -ne $env:EXPECTED_ARCH) { throw 'Go target architecture mismatch' }
           $expectedCPU = if ($env:EXPECTED_ARCH -eq 'arm64') { 'ARM64' } else { 'AMD64' }
