@@ -62,7 +62,6 @@ func runInstance(in io.Reader, out, stderr io.Writer, transfer string, restore [
 			stopped()
 			done <- err
 		}()
-		w := base.DefaultWASI()
 		fs := base.NewBlockMemFS()
 		if len(captures) > 0 && captures[0] != nil {
 			if err = captures[0].BindRootSource(fs.RootSource(), GuestSHA256); err != nil {
@@ -96,12 +95,15 @@ func runInstance(in io.Reader, out, stderr io.Writer, transfer string, restore [
 		if err = fs.WriteFile("etc/my.cnf", []byte("[server]\ninnodb-buffer-pool-load-at-startup=OFF\n[embedded]\ninnodb-buffer-pool-load-at-startup=OFF\n"), 0644); err != nil {
 			return
 		}
-		w.SetFS(entropyFS{fs})
-		w.SetArgs([]string{"mariamem"})
-		w.SetEnv(guestEnvironment(restore != nil, guestTiming))
-		w.SetStdin(in)
-		w.SetStdout(out)
-		w.SetStderr(stderr)
+		w := base.NewWASI(base.WASIConfig{
+			FS:     entropyFS{fs},
+			Args:   []string{"mariamem"},
+			Env:    guestEnvironment(restore != nil, guestTiming),
+			Stdin:  in,
+			Stdout: base.WrapNativeErrorWriter(out),
+			TakeSignal: base.IgnoreSIGPIPE,
+			Stderr: base.WrapNativeErrorWriter(stderr),
+		})
 		var maps *base.PreparedFiles
 		var m *base.Module
 		var release func() error

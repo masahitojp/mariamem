@@ -27,10 +27,10 @@ def test_ordered_upstream_identity():
     assert pins['converter_commit'] == translation['converter_commit']
     assert list(translation['patches_sha256']) == recipe.PATCHES
     assert recipe.PATCHES == [
-        'imported-memory.patch', 'import-function-index.patch', 'relaxed-madd.patch',
+        'imported-memory.patch', 'relaxed-madd.patch',
         'pure-memory32.patch', 'controlled-thread-traps.patch', 'host-logical-memory.patch',
         'linear-memory-owner.patch', 'helper-bridge.patch', 'export-collision.patch',
-        'fd-allocate-preservation.patch', 'zero-bulk-bounds.patch', 'wait-timeout-range.patch', 'thread-id-range.patch',
+        'zero-bulk-bounds.patch', 'wait-timeout-range.patch', 'thread-id-range.patch',
     ]
     for name, digest in translation['patches_sha256'].items():
         assert hashlib.sha256((ROOT/(BENCHMARKS / 'spikes/wasm2go')/name).read_bytes()).hexdigest() == digest

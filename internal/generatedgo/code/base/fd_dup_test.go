@@ -13,22 +13,42 @@ type countedDupFile struct {
 
 func (f *countedDupFile) Close() error { f.closes++; return f.File.Close() }
 
+type dupTestFS struct {
+	*BlockMemFS
+	opened *countedDupFile
+}
+
+func (d *dupTestFS) OpenFile(name string, flag int, perm os.FileMode) (File, error) {
+	f, err := d.BlockMemFS.OpenFile(name, flag, perm)
+	if err != nil {
+		return nil, err
+	}
+	if name == "dup" {
+		d.opened = &countedDupFile{File: f}
+		return d.opened, nil
+	}
+	return f, nil
+}
+
 func TestDuplicateLastAliasClosesUnderlyingFile(t *testing.T) {
 	for _, closeOriginal := range []bool{false, true} {
 		m := allocationModule()
-		file, err := NewBlockMemFS().OpenFile("dup", os.O_CREATE|os.O_RDWR, 0600)
-		if err != nil {
+		dfs := &dupTestFS{BlockMemFS: NewBlockMemFS()}
+		if err := dfs.WriteFile("dup", []byte("x"), 0600); err != nil {
 			t.Fatal(err)
 		}
-		f := &countedDupFile{File: file}
-		w := DefaultWASI()
-		w.fdTable[4] = &wasiOpen{f: f}
-		w.nextFD = 5
-		if rc := w.Fd_dup(m, 4, 64); rc != 0 {
+		w := NewWASI(WASIConfig{FS: dfs})
+		copy(m.Memory[256:], "dup")
+		if rc := w.Path_open(m, 3, 0, 256, 3, 0, 2|64, 0, 0, 320); rc != 0 {
+			t.Fatal("open", rc)
+		}
+		origFD := int32(binary.LittleEndian.Uint32(m.Memory[320:]))
+		f := dfs.opened
+		if rc := w.Fd_dup(m, origFD, 64); rc != 0 {
 			t.Fatal(rc)
 		}
 		alias := int32(binary.LittleEndian.Uint32(m.Memory[64:]))
-		first, last := alias, int32(4)
+		first, last := alias, origFD
 		if closeOriginal {
 			first, last = last, first
 		}

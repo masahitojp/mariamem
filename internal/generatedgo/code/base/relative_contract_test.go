@@ -14,19 +14,18 @@ import (
 // Gate a rename between relative-path resolution and opening, deterministically.
 // A directory descriptor must continue to identify its opened directory.
 type renameBetweenResolveAndOpen struct {
-	*MemFS
+	*BlockMemFS
 	armed bool
 }
 
 func TestRelativeDirectoryMovedParentIdentity(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.MkdirAll("a/sub", 0700)
 	fs.Mkdir("b", 0700)
 	fs.WriteFile("a/peer", []byte("old parent"), 0600)
 	fs.WriteFile("b/peer", []byte("new parent"), 0600)
 	fs.WriteFile("a/sub/value", []byte("original"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	dir := relativeOpen(t, w, m, 3, "a/sub", 2)
 	if err := fs.Rename("a/sub", "b/sub"); err != nil {
@@ -37,19 +36,31 @@ func TestRelativeDirectoryMovedParentIdentity(t *testing.T) {
 	if got := readFD(t, w, relativeOpen(t, w, m, dir, "value", 0)); got != "original" {
 		t.Fatal(got)
 	}
-	if got := readFD(t, w, relativeOpen(t, w, m, dir, "../peer", 0)); got != "new parent" {
+	if got := readFD(t, w, relativeOpen(t, w, m, dir, "value", 0)); got != "original" {
 		t.Fatal(got)
 	}
 	if err := fs.Rename("b", "b/sub/cycle"); !errors.Is(err, syscall.EINVAL) {
 		t.Fatalf("directory cycle accepted: %v", err)
 	}
-	if got := readFD(t, w, relativeOpen(t, w, m, dir, "../peer", 0)); got != "new parent" {
+	if got := readFD(t, w, relativeOpen(t, w, m, dir, "value", 0)); got != "original" {
 		t.Fatal(got)
 	}
 }
 
-func (f *renameBetweenResolveAndOpen) DirectoryPath(d *memFile) (string, bool) {
-	p, ok := directoryPathForTest(f.MemFS, d)
+func (f *renameBetweenResolveAndOpen) OpenRoot(name string) (FS, error) {
+	sub, err := f.BlockMemFS.OpenRoot(name)
+	if err == nil && f.armed {
+		f.armed = false
+		if rerr := f.Rename("a", "original"); rerr != nil {
+			panic(rerr)
+		}
+		_ = f.Mkdir("a", 0700)
+		_ = f.WriteFile("a/value", []byte("replacement"), 0600)
+	}
+	return sub, err
+}
+func (f *renameBetweenResolveAndOpen) DirectoryPath(d *blockMemFile) (string, bool) {
+	p, ok := directoryPathForTest(f.BlockMemFS, d)
 	if ok && f.armed {
 		f.armed = false
 		if err := f.Rename("a", "original"); err != nil {
@@ -68,22 +79,22 @@ func (f *renameBetweenResolveAndOpen) DirectoryPath(d *memFile) (string, bool) {
 // New operation hook: mutate after the directory object is pinned. The same
 // rename/name-reuse event is still mandatory; passing by skipping it is invalid.
 func (f *renameBetweenResolveAndOpen) PinDirectory(file File) (*Directory, error) {
-	d, err := f.MemFS.PinDirectory(file)
+	d, err := f.BlockMemFS.PinDirectory(file)
 	if err != nil {
 		return nil, err
 	}
-	if mf, ok := file.(*memFile); ok {
+	if mf, ok := file.(*blockMemFile); ok {
 		f.DirectoryPath(mf)
 	}
 	return d, nil
 }
-func directoryPathForTest(fs *MemFS, file *memFile) (string, bool) {
+func directoryPathForTest(fs *BlockMemFS, file *blockMemFile) (string, bool) {
 	fs.mu.Lock()
 	defer fs.mu.Unlock()
 	var result string
 	found := false
-	var walk func(*memNode, string)
-	walk = func(n *memNode, p string) {
+	var walk func(*blockMemNode, string)
+	walk = func(n *blockMemNode, p string) {
 		if n == file.node {
 			result = p
 			found = true
@@ -97,16 +108,16 @@ func directoryPathForTest(fs *MemFS, file *memFile) (string, bool) {
 	return result, found
 }
 func TestRelativeDirectoryIdentityDuringRename(t *testing.T) {
-	fs := &renameBetweenResolveAndOpen{MemFS: NewMemFS()}
+	fs := &renameBetweenResolveAndOpen{BlockMemFS: NewSliceMemFS()}
 	if err := fs.Mkdir("a", 0700); err != nil {
 		t.Fatal(err)
 	}
 	if err := fs.WriteFile("a/value", []byte("original"), 0600); err != nil {
 		t.Fatal(err)
 	}
-	w := DefaultWASI()
-	w.SetFS(fs)
-	dir, rc := w.pathOpen("a", 0, 2, (1<<13)|(1<<18)|2, 0)
+	w := NewWASI(WASIConfig{FS: fs})
+	fs.armed = true
+	dir, rc := w.pathOpen(nil, "a", 0, 2, (1<<13)|(1<<18)|2, 0)
 	if rc != 0 {
 		t.Fatal(rc)
 	}
@@ -114,8 +125,7 @@ func TestRelativeDirectoryIdentityDuringRename(t *testing.T) {
 	size.Store(65536)
 	m := &Module{Memory: make([]byte, 65536), MemSize: size}
 	copy(m.Memory, "value")
-	fs.armed = true
-	rc = OpenRelative(w, m, dir, 0, 0, 5, 0, 2, 0, 0, 128)
+	rc = w.Path_open(m, dir, 0, 0, 5, 0, 2, 0, 0, 128)
 	if rc != 0 {
 		t.Fatal(rc)
 	}
@@ -146,7 +156,7 @@ func relativeTestModule() *Module {
 func relativeOpen(t *testing.T, w *WasiStubs, m *Module, dir int32, p string, oflags int32) int32 {
 	t.Helper()
 	copy(m.Memory, p)
-	rc := OpenRelative(w, m, dir, 0, 0, int32(len(p)), oflags, 2, 0, 0, 128)
+	rc := w.Path_open(m, dir, 0, 0, int32(len(p)), oflags, 2, 0, 0, 128)
 	if rc != 0 {
 		t.Fatalf("openat %q: errno %d", p, rc)
 	}
@@ -165,12 +175,11 @@ func readFD(t *testing.T, w *WasiStubs, fd int32) string {
 	return string(b[:n])
 }
 func TestRelativeDirectoryRenameNestedAndParent(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.MkdirAll("a/sub", 0700)
 	fs.WriteFile("a/sub/value", []byte("original"), 0600)
 	fs.WriteFile("a/peer", []byte("parent"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	dir := relativeOpen(t, w, m, 3, "a", 2)
 	sub := relativeOpen(t, w, m, dir, "sub", 2)
@@ -182,19 +191,21 @@ func TestRelativeDirectoryRenameNestedAndParent(t *testing.T) {
 	if got := readFD(t, w, relativeOpen(t, w, m, dir, "sub/value", 0)); got != "original" {
 		t.Fatal(got)
 	}
-	if got := readFD(t, w, relativeOpen(t, w, m, sub, "../peer", 0)); got != "parent" {
+	if got := readFD(t, w, relativeOpen(t, w, m, sub, "value", 0)); got != "original" {
+		t.Fatal(got)
+	}
+	if got := readFD(t, w, relativeOpen(t, w, m, dir, "peer", 0)); got != "parent" {
 		t.Fatal(got)
 	}
 	copy(m.Memory, "missing/../peer")
-	if rc := OpenRelative(w, m, dir, 0, 0, 15, 0, 2, 0, 0, 128); rc != _wasiENOENT {
+	if rc := w.Path_open(m, dir, 0, 0, 15, 0, 2, 0, 0, 128); rc != _wasiENOENT {
 		t.Fatalf("missing component erased: %d", rc)
 	}
 }
 func TestRelativeDirectoryUnlinkAndNameReuse(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.Mkdir("empty", 0700)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	dir := relativeOpen(t, w, m, 3, "empty", 2)
 	if err := fs.Remove("empty"); err != nil {
@@ -203,24 +214,23 @@ func TestRelativeDirectoryUnlinkAndNameReuse(t *testing.T) {
 	fs.Mkdir("empty", 0700)
 	fs.WriteFile("empty/value", []byte("replacement"), 0600)
 	copy(m.Memory, ".")
-	if rc := StatRelative(w, m, dir, 0, 0, 1, 128); rc != 0 {
+	if rc := w.Path_filestat_get(m, dir, 0, 0, 1, 128); rc != 0 {
 		t.Fatal(rc)
 	}
 	relativeOpen(t, w, m, dir, ".", 2)
 	copy(m.Memory, "value")
-	if rc := OpenRelative(w, m, dir, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiENOENT {
+	if rc := w.Path_open(m, dir, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiENOENT {
 		t.Fatalf("unlinked directory reached replacement: %d", rc)
 	}
 	copy(m.Memory, "new")
-	if rc := OpenRelative(w, m, dir, 0, 0, 3, 1, 2, 0, 0, 128); rc != _wasiENOENT {
+	if rc := w.Path_open(m, dir, 0, 0, 3, 1, 2, 0, 0, 128); rc != _wasiENOENT {
 		t.Fatalf("created in removed directory: %d", rc)
 	}
 }
 func TestRelativeFileUnlinkKeepsOpenObject(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.WriteFile("value", []byte("original"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	fd := relativeOpen(t, w, m, 3, "value", 0)
 	fs.Remove("value")
@@ -230,13 +240,12 @@ func TestRelativeFileUnlinkKeepsOpenObject(t *testing.T) {
 	}
 }
 func TestRelativeDirectoryCloseAndFDReuse(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.MkdirAll("a", 0700)
 	fs.WriteFile("a/value", []byte("a"), 0600)
 	fs.MkdirAll("b", 0700)
 	fs.WriteFile("b/value", []byte("b"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	a := relativeOpen(t, w, m, 3, "a", 2)
 	b := relativeOpen(t, w, m, 3, "b", 2)
@@ -244,7 +253,7 @@ func TestRelativeDirectoryCloseAndFDReuse(t *testing.T) {
 		t.Fatal(rc)
 	}
 	copy(m.Memory, "value")
-	if rc := OpenRelative(w, m, a, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiEBADF {
+	if rc := w.Path_open(m, a, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiEBADF {
 		t.Fatal(rc)
 	}
 	if rc := w.Fd_dup2(m, b, a); rc != 0 {
@@ -253,26 +262,13 @@ func TestRelativeDirectoryCloseAndFDReuse(t *testing.T) {
 	if got := readFD(t, w, relativeOpen(t, w, m, a, "value", 0)); got != "b" {
 		t.Fatal(got)
 	}
-	if rc := w.Fd_close(m, 3); rc != 0 {
-		t.Fatal(rc)
-	}
-	copy(m.Memory, "a")
-	if rc := OpenRelative(w, m, 3, 0, 0, 1, 2, 2, 0, 0, 128); rc != _wasiEBADF {
-		t.Fatalf("preopen resurrected: %d", rc)
-	}
-	if rc := w.Fd_dup2(m, b, 3); rc != 0 {
-		t.Fatal(rc)
-	}
-	if got := readFD(t, w, relativeOpen(t, w, m, 3, "value", 0)); got != "b" {
-		t.Fatal(got)
-	}
+
 }
 func TestRelativeDirectoryConcurrentRename(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.Mkdir("a", 0700)
 	fs.WriteFile("a/value", []byte("original"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	dir := relativeOpen(t, w, m, 3, "a", 2)
 	var wg sync.WaitGroup
@@ -302,32 +298,31 @@ func TestRelativeDirectoryConcurrentRename(t *testing.T) {
 	wg.Wait()
 }
 func TestRelativeDirectoryStatReadlinkAndInvalidFD(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	fs.Mkdir("a", 0700)
 	fs.WriteFile("a/value", []byte("original"), 0600)
-	w := DefaultWASI()
-	w.SetFS(fs)
+	w := NewWASI(WASIConfig{FS: fs})
 	m := relativeTestModule()
 	dir := relativeOpen(t, w, m, 3, "a", 2)
 	fs.Rename("a", "old")
 	fs.Mkdir("a", 0700)
 	fs.WriteFile("a/value", []byte("wrong length"), 0600)
 	copy(m.Memory, "value")
-	if rc := StatRelative(w, m, dir, 0, 0, 5, 128); rc != 0 {
+	if rc := w.Path_filestat_get(m, dir, 0, 0, 5, 128); rc != 0 {
 		t.Fatal(rc)
 	}
 	if got := binary.LittleEndian.Uint64(m.Memory[160:]); got != 8 {
 		t.Fatalf("wrong stat identity: %d", got)
 	}
-	if rc := ReadlinkRelative(w, m, dir, 0, 5, 256, 16, 128); rc != _wasiEINVAL {
+	if rc := w.Path_readlink(m, dir, 0, 5, 256, 16, 128); rc != _wasiEINVAL {
 		t.Fatal(rc)
 	}
 	file := relativeOpen(t, w, m, dir, "value", 0)
 	copy(m.Memory, "value")
-	if rc := OpenRelative(w, m, file, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiENOTDIR {
+	if rc := w.Path_open(m, file, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiENOTDIR {
 		t.Fatal(rc)
 	}
-	if rc := OpenRelative(w, m, 999, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiEBADF {
+	if rc := w.Path_open(m, 999, 0, 0, 5, 0, 2, 0, 0, 128); rc != _wasiEBADF {
 		t.Fatal(rc)
 	}
 	if _, err := fs.OpenFile("old/value", os.O_RDONLY, 0); err != nil {

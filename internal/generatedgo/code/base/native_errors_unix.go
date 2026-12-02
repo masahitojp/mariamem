@@ -2,5 +2,8 @@
 
 package base
 
-func normalizeNativeError(err error) error { return err }
-func nativeFileWriteProbe(file File) error { _, err := file.Write(nil); return err }
+import "io"
+
+// WrapNativeErrorWriter passes w through on Unix, where broken-pipe writes
+// already surface syscall.EPIPE directly.
+func WrapNativeErrorWriter(w io.Writer) io.Writer { return w }

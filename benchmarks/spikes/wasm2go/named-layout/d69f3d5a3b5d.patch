@@ -1,56 +1,7 @@
 From d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d Mon Sep 17 00:00:00 2001
-From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
- <yoshiki@shibu.jp>
-Date: Sat, 12 Sep 2026 11:04:26 +0900
-Subject: [PATCH] codegen: -symbol-names / -chunks for rebuild-stable output
-
-Name generated functions after the wasm name section (F_<symbol>) instead
-of Fn<index>, and assign them to chunk packages by name hash instead of by
-size-based bin packing, so that rebuilding the module from slightly
-changed sources only changes the Go of the functions that changed. Stock
-naming renumbers every function after an inserted one (one added import
-shifts all of them) and repacks neighbours when a body grows.
-
-- internal/wasm: parse the "name" custom section into Module.FuncNames;
-  a malformed section is ignored like any other custom section.
-- codegen: Options.SymbolNames / Options.Chunks. Names are mangled and
-  prefixed (F_ multi-package, f_ single-file); duplicate static names get
-  a 1-based ordinal in index order. Binaryen's own uniquifier suffix
-  (heap_getattr_1883, a pre-optimization index that shifts too) is
-  stripped when the bare name exists or the number exceeds the function's
-  index. Requires PureOnly: the asm bundle derives Fn<index> itself.
-- multipkg: planStablePackages, fnv32a(name) mod N, N pinned by Chunks or
-  derived from the module size.
-- export wrappers: a colliding method name is suffixed with the export
-  name rather than the function index.
-- cmd: -symbol-names, -chunks. Fixtures symnames{,2}.wat and tests.
-
-Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
----
- README.md                              |   2 +
- cmd/wasm2go/main.go                    |   4 +
- internal/codegen/multipkg.go           |  60 ++++++++++++
- internal/codegen/symnames_test.go      | 128 +++++++++++++++++++++++++
- internal/codegen/symnames_unit_test.go |  76 +++++++++++++++
- internal/codegen/translate.go          | 123 +++++++++++++++++++++++-
- internal/codegen/translate_linkname.go |   8 +-
- internal/wasm/ir.go                    |   7 ++
- internal/wasm/parser.go                |  69 ++++++++++++-
- internal/wasm/wasm_test.go             |  13 +++
- testdata/symnames.wasm                 | Bin 0 -> 230 bytes
- testdata/symnames.wat                  |  34 +++++++
- testdata/symnames2.wasm                | Bin 0 -> 276 bytes
- testdata/symnames2.wat                 |  38 ++++++++
- 14 files changed, 557 insertions(+), 5 deletions(-)
- create mode 100644 internal/codegen/symnames_test.go
- create mode 100644 internal/codegen/symnames_unit_test.go
- create mode 100644 testdata/symnames.wasm
- create mode 100644 testdata/symnames.wat
- create mode 100644 testdata/symnames2.wasm
- create mode 100644 testdata/symnames2.wat
 
 diff --git a/README.md b/README.md
-index e8fee8a5..a23dc555 100644
+index 3c39660a1a01cf0373692d83d942eb514ea0d097..48ec07a5899ffaa1ea1c952d54d9b0f84d31d719 100644
 --- a/README.md
 +++ b/README.md
 @@ -57,6 +57,8 @@ wasm2go -dump -i module.wasm
@@ -63,7 +14,7 @@ index e8fee8a5..a23dc555 100644
  The translator's output shape (SSA pipeline, data-sidecar layout,
  native `wasi_snapshot_preview1`, multi-package + linkname-split for
 diff --git a/cmd/wasm2go/main.go b/cmd/wasm2go/main.go
-index 453072cb..5cb0b224 100644
+index d65362e5ee8f6512c698f62bb765a727286bc42d..46305ff4f8c89c1da0d7626680318108222a150c 100644
 --- a/cmd/wasm2go/main.go
 +++ b/cmd/wasm2go/main.go
 @@ -46,6 +46,8 @@ func main() {
@@ -75,7 +26,7 @@ index 453072cb..5cb0b224 100644
  	directAsm := flag.String("direct-asm", "", "comma-separated function names (FnN / outlined FnNlH) to emit via the direct-asm backend instead of the gc-listing transform; unsupported functions fall back per function")
  	flag.Parse()
  
-@@ -107,6 +109,8 @@ func main() {
+@@ -117,6 +119,8 @@ func main() {
  		AsmOverrides:        *asmOverrides,
  		FuseDebug:           *fuseDebug,
  		DirectAsmFuncs:      splitCommaList(*directAsm),
@@ -85,7 +36,7 @@ index 453072cb..5cb0b224 100644
  
  	if wantsMulti {
 diff --git a/internal/codegen/multipkg.go b/internal/codegen/multipkg.go
-index 0cc8665d..57cec6a4 100644
+index 0cc8665d579c807a22283a9bfe86eecdb23f6ff8..57cec6a4f545147250e077ff466061d4fc6a9ea7 100644
 --- a/internal/codegen/multipkg.go
 +++ b/internal/codegen/multipkg.go
 @@ -2,6 +2,7 @@ package codegen
@@ -161,7 +112,7 @@ index 0cc8665d..57cec6a4 100644
 +}
 diff --git a/internal/codegen/symnames_test.go b/internal/codegen/symnames_test.go
 new file mode 100644
-index 00000000..ddb72882
+index 0000000000000000000000000000000000000000..ddb72882d86786a923de79e18d3076ebc23dab3a
 --- /dev/null
 +++ b/internal/codegen/symnames_test.go
 @@ -0,0 +1,128 @@
@@ -295,7 +246,7 @@ index 00000000..ddb72882
 +}
 diff --git a/internal/codegen/symnames_unit_test.go b/internal/codegen/symnames_unit_test.go
 new file mode 100644
-index 00000000..093275d9
+index 0000000000000000000000000000000000000000..093275d977b7b309bf5d1f2411e765bd1bf17d60
 --- /dev/null
 +++ b/internal/codegen/symnames_unit_test.go
 @@ -0,0 +1,76 @@
@@ -376,10 +327,10 @@ index 00000000..093275d9
 +	}
 +}
 diff --git a/internal/codegen/translate.go b/internal/codegen/translate.go
-index 23195fdc..13ac03dc 100644
+index 5c8672f695e5c9fd9664676816e2a9092495a1cf..4248effa7a877389178fd1b6439521300bed4993 100644
 --- a/internal/codegen/translate.go
 +++ b/internal/codegen/translate.go
-@@ -182,6 +182,23 @@ type Options struct {
+@@ -187,6 +187,23 @@ type Options struct {
  	// transform path, so listing a function here never breaks the
  	// build. Empty disables retention entirely.
  	DirectAsmFuncs []string
@@ -403,7 +354,7 @@ index 23195fdc..13ac03dc 100644
  }
  
  // DirectAsmFn is a function retained for direct-asm emission: its
-@@ -303,6 +320,12 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+@@ -308,6 +325,12 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
  	}
  	threshold := currentMultiPackageThreshold()
  	autoMultiPackage := totalBodyBytes > threshold
@@ -416,7 +367,7 @@ index 23195fdc..13ac03dc 100644
  
  	t := &translator{
  		mod:          m,
-@@ -313,6 +336,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
+@@ -318,6 +341,9 @@ func Translate(w io.Writer, m *wasm.Module, opts Options) (Result, error) {
  		sidecars:     map[string][]byte{},
  		multiPackage: autoMultiPackage,
  	}
@@ -426,7 +377,7 @@ index 23195fdc..13ac03dc 100644
  	if len(opts.DirectAsmFuncs) > 0 {
  		t.directAsmSet = make(map[string]bool, len(opts.DirectAsmFuncs))
  		for _, name := range opts.DirectAsmFuncs {
-@@ -958,6 +984,10 @@ type translator struct {
+@@ -987,6 +1013,10 @@ type translator struct {
  	plan         *MultiPackagePlan
  	currentChunk int
  
@@ -437,7 +388,7 @@ index 23195fdc..13ac03dc 100644
  	// linknameForwards records, per caller chunk, every funcIdx the caller
  	// references that is owned by a different chunk. The forward-decl
  	// emitter consumes this map to produce //go:linkname directives and
-@@ -1081,12 +1111,96 @@ func (t *translator) importIfaceTypeRef(mod string) ast.Expr {
+@@ -1108,12 +1138,96 @@ func (t *translator) importIfaceTypeRef(mod string) ast.Expr {
  // multi-package mode the name is exported (capitalized) so it crosses
  // package boundaries; in single-package mode it stays lowercase.
  func (t *translator) funcName(funcIdx uint32) string {
@@ -534,27 +485,11 @@ index 23195fdc..13ac03dc 100644
  // importMethodName returns the method name for a wasm import. Always
  // capitalized so the interface remains satisfiable from outside the
  // generated package (callers in another package implementing the host
-@@ -3427,8 +3541,13 @@ func (t *translator) emitExportWrappers() ([]ast.Decl, error) {
- 		if _, dup := emittedMethods[methodName]; dup {
- 			// Two export names mangle to the same Go identifier (e.g.
- 			// relation_close vs RelationClose): keep both by suffixing the
--			// later one with its function index.
--			methodName = fmt.Sprintf("%s_%d", methodName, exp.Index)
-+			// later one with its own export name, which — unlike the
-+			// function index — does not change when the module is
-+			// rebuilt.
-+			methodName = fmt.Sprintf("%s_%s", methodName, MangleID(exp.Name))
-+			for _, dup := emittedMethods[methodName]; dup; _, dup = emittedMethods[methodName] {
-+				methodName += "_"
-+			}
- 		}
- 		emittedMethods[methodName] = exp.Name
- 
 diff --git a/internal/codegen/translate_linkname.go b/internal/codegen/translate_linkname.go
-index 3ebb711c..17fbc4bd 100644
+index 233356a2384d47e74da3732c479c3fef0bce4321..56e8450264d5abc059a1517abc332dce952a5d48 100644
 --- a/internal/codegen/translate_linkname.go
 +++ b/internal/codegen/translate_linkname.go
-@@ -60,7 +60,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
+@@ -62,7 +62,13 @@ func (t *translator) translateLinknameMulti() (Result, error) {
  		return Result{}, fmt.Errorf("linkname-split mode requires Options.OutputImportPath")
  	}
  	chunkBytes := currentMultiPackageThreshold()
@@ -570,14 +505,13 @@ index 3ebb711c..17fbc4bd 100644
  		return Result{}, fmt.Errorf("linkname-split plan: %w", err)
  	}
 diff --git a/internal/wasm/ir.go b/internal/wasm/ir.go
-index 5abef682..9208d21f 100644
+index 5bf44d6edd1c01b9aaa8cc3640b4841fe942eebc..8d978d9c782ffe09dc25a1882b7882d38b5561f2 100644
 --- a/internal/wasm/ir.go
 +++ b/internal/wasm/ir.go
-@@ -189,6 +189,13 @@ type Module struct {
+@@ -189,6 +189,12 @@ type Module struct {
  	NumImportedMems    uint32
  	NumImportedGlobals uint32
  	NumImportedTags    uint32
-+
 +	// FuncNames holds the function names from the custom "name"
 +	// section (subsection 1), keyed by function index in the module's
 +	// function index space (imports first). Nil when the module has
@@ -586,9 +520,9 @@ index 5abef682..9208d21f 100644
 +	FuncNames map[uint32]string
  }
  
- // FuncTypeOf returns the function type at the given function index, accounting
+ // FuncImport returns the import of the function at the given function
 diff --git a/internal/wasm/parser.go b/internal/wasm/parser.go
-index 043f22f8..59e32b62 100644
+index 043f22f80e9662baac2979422a34a1b2b5468e9b..59e32b62665d61cc3d10b7d1747c8f7b5c5f7301 100644
 --- a/internal/wasm/parser.go
 +++ b/internal/wasm/parser.go
 @@ -96,8 +96,7 @@ func readHeader(r byteReader) error {
@@ -672,7 +606,7 @@ index 043f22f8..59e32b62 100644
 +	}
 +}
 diff --git a/internal/wasm/wasm_test.go b/internal/wasm/wasm_test.go
-index 0d3f10a4..ff9789c5 100644
+index 0d3f10a49ac13d41b9b745776e8a9b900db6cd2d..ff9789c52ba8e7d8b344f2ccd7340dc664e3079c 100644
 --- a/internal/wasm/wasm_test.go
 +++ b/internal/wasm/wasm_test.go
 @@ -1780,3 +1780,16 @@ func TestMemory64Limits(t *testing.T) {
@@ -707,7 +641,7 @@ HcmV?d00001
 
 diff --git a/testdata/symnames.wat b/testdata/symnames.wat
 new file mode 100644
-index 00000000..6661ea5e
+index 0000000000000000000000000000000000000000..6661ea5e2b026bb12131cef208d0ded9bfee2009
 --- /dev/null
 +++ b/testdata/symnames.wat
 @@ -0,0 +1,34 @@
@@ -760,7 +694,7 @@ HcmV?d00001
 
 diff --git a/testdata/symnames2.wat b/testdata/symnames2.wat
 new file mode 100644
-index 00000000..92d208f2
+index 0000000000000000000000000000000000000000..92d208f2d729f9a4696785350067a722b803fbc7
 --- /dev/null
 +++ b/testdata/symnames2.wat
 @@ -0,0 +1,38 @@

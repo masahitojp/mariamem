@@ -8,12 +8,12 @@ import (
 )
 
 func TestMemFSGrowthAmortizedCopy(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	opened, err := fs.OpenFile("copy", os.O_CREATE|os.O_RDWR, 0600)
 	if err != nil {
 		t.Fatal(err)
 	}
-	f := opened.(*memFile)
+	f := opened.(*blockMemFile)
 	const size = 4 << 20
 	block := bytes.Repeat([]byte{42}, 65536) // unchanged guest Snapshot block
 	var copied, allocated int64
@@ -50,12 +50,12 @@ func TestMemFSGrowthAmortizedCopy(t *testing.T) {
 }
 
 func TestMemFSGrowthZeroFillAndOffsets(t *testing.T) {
-	fs := NewMemFS()
+	fs := NewSliceMemFS()
 	opened, err := fs.OpenFile("file", os.O_CREATE|os.O_RDWR, 0600)
 	if err != nil {
 		t.Fatal(err)
 	}
-	f := opened.(*memFile)
+	f := opened.(*blockMemFile)
 	initial := bytes.Repeat([]byte{99}, 4096)
 	if _, err := f.Write(initial); err != nil {
 		t.Fatal(err)

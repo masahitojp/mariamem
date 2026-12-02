@@ -19,9 +19,9 @@ from build_feedback import go_environment, run as observed_run
 from generate_review_go import (FORK_PATCHES, LAYOUT_PATCH_DIR, NAMED_CHUNKS,
                                 SYMBOL_MAP_ADAPTER, SYMBOL_NAMES_ADAPTER, named_flags, prepare_converter)
 from named_go_functions import write_locations
-CONVERTER_SHA = '1adc74bb1594ed1d300d9382b9da27402728939fc021024d977e9c98afd2467f'
+CONVERTER_SHA = '0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192'
 
-PATCHES = ['imported-memory.patch','import-function-index.patch','relaxed-madd.patch','pure-memory32.patch','controlled-thread-traps.patch','host-logical-memory.patch','linear-memory-owner.patch','helper-bridge.patch','export-collision.patch','fd-allocate-preservation.patch','zero-bulk-bounds.patch','wait-timeout-range.patch','thread-id-range.patch']
+PATCHES = ['imported-memory.patch','relaxed-madd.patch','pure-memory32.patch','controlled-thread-traps.patch','host-logical-memory.patch','linear-memory-owner.patch','helper-bridge.patch','export-collision.patch','zero-bulk-bounds.patch','wait-timeout-range.patch','thread-id-range.patch']
 
 def sha(path):
     h = hashlib.sha256()
@@ -101,7 +101,7 @@ def main():
     (generated/'base/spike_wait.go').write_text('package base\nfunc SpikeWait(m *Module) { if p := m.Threads.WaitThreads(); p != nil { panic(p) } }\n')
     shutil.copyfile(patches/'wait-contract-test.go.txt',generated/'base/spike_contract_test.go')
     inventory = {str(p.relative_to(generated)):sha(p) for p in sorted(generated.rglob('*')) if p.is_file()}
-    record = {'guest_sha256':args.guest_sha256,'converter_commit':'730057c146463f663e8774587bc96fb2bea91af8','converter_archive_sha256':CONVERTER_SHA,'patched_converter_sha256':sha(binary),'patches_sha256':{name:sha(patches/name) for name in PATCHES},'files_sha256':inventory, **layout}
+    record = {'guest_sha256':args.guest_sha256,'converter_commit':'00aa9c706bd201543ed977474c4ad419be9f3809','converter_archive_sha256':CONVERTER_SHA,'patched_converter_sha256':sha(binary),'patches_sha256':{name:sha(patches/name) for name in PATCHES},'files_sha256':inventory, **layout}
     (out/'input-manifest.json').write_text(json.dumps(record,indent=2)+'\n')
     print(out/'input-manifest.json')
 

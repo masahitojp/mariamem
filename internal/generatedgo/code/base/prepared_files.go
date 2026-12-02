@@ -10,11 +10,11 @@ import (
 )
 
 // Each child owns its tree, descriptors, offsets and private writable views.
-// Mappings outlive every memFile/node that could still reference their storage.
+// Mappings outlive every blockMemFile/node that could still reference their storage.
 // Close only after guest shutdown and joining ALL generated workers.
 type PreparedFiles struct{ mappings [][]byte }
 
-func MapPreparedFiles(fsys *MemFS, dir, prefix string) (*PreparedFiles, error) {
+func MapPreparedFiles(fsys *BlockMemFS, dir, prefix string) (*PreparedFiles, error) {
 	p := &PreparedFiles{}
 	err := filepath.WalkDir(dir, func(name string, d os.DirEntry, err error) error {
 		if err != nil {

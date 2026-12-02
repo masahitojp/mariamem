@@ -30,7 +30,7 @@ func TestPureMemory32GeneratedTraps(t *testing.T) {
 		t.Fatal(e)
 	}
 	defer owner.Close()
-	m := generated.NewWithMemory(genericClock{base.DefaultWASI()}, nil, nil, owner.Bytes(), generated.InitialMemoryBytes)
+	m := generated.NewWithMemory(genericClock{base.NewWASI(base.WASIConfig{})}, nil, nil, owner.Bytes(), generated.InitialMemoryBytes)
 	m.PrepareMemoryGrow = owner.Grow
 	ptr := m.M
 	trap := func(name string, f func()) {

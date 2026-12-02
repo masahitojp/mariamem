@@ -11,7 +11,7 @@ import (
 // MapPreparedHandles restores the sealed root or verified backing pinned by its
 // owner. Root and borrowed FD restores do not rescan payload. Strict Heap import
 // copies and verifies its content before entering the ordinary root path.
-func MapPreparedHandles(fsys *MemFS, entries []prepared.Entry, prefix string) (_ *PreparedFiles, err error) {
+func MapPreparedHandles(fsys *BlockMemFS, entries []prepared.Entry, prefix string) (_ *PreparedFiles, err error) {
 	if len(entries) == 1 && entries[0].Root != nil {
 		return mapRoot(fsys, entries[0].Root, prefix)
 	}

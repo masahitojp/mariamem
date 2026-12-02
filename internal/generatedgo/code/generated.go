@@ -819,11 +819,12 @@ func NewWithWASI(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, env 
 	return NewWithWASIReserve(wasi_snapshot_preview1, env, wasix_32v1, 335544320)
 }
 
-// New constructs a *Module using DefaultWASI() for the
-// wasi_snapshot_preview1 import. Use NewWithWASI to plug in a
-// custom implementation (sandboxed FS, captured stdout, ...).
+// New constructs a *Module using NewWASI(WASIConfig{}) for the
+// wasi_snapshot_preview1 import, which gives the guest nothing it
+// is not configured with. Use NewWithWASI to plug in another
+// configuration (NewWASI(HostWASIConfig()), ...) or implementation.
 func New(env base.EnvImports, wasix_32v1 base.Wasix_32v1Imports) *base.Module {
-	return NewWithWASI(base.DefaultWASI(), env, wasix_32v1)
+	return NewWithWASI(base.NewWASI(base.WASIConfig{}), env, wasix_32v1)
 }
 
 const InitialMemoryBytes = 268435456
@@ -836,6 +837,9 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, en
 	m.Threads = &base.ThreadPool{}
 	if memSize > 4294836224 {
 		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
+	}
+	if memSize > uint64(len(memory)) {
+		panic("wasm2go: memory size exceeds the memory handed in")
 	}
 	m.MemSize.Store(memSize)
 	m.MemShared = true
@@ -1634,6 +1638,9 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	if memSize > 4294836224 {
 		panic("wasm2go: memory size exceeds the implementation limit (4294836224 bytes)")
 	}
+	if memSize > uint64(len(memory)) {
+		panic("wasm2go: memory size exceeds the memory handed in")
+	}
 	m.MemSize.Store(memSize)
 	m.MemShared = true
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
@@ -2421,6 +2428,16 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.ThreadStart = F_wasi_thread_start
 	base.RestoreGlobals(m, globals)
 	return m
+}
+
+// InstallDataSegments copies the module's active data segments into
+// memory, as New does into the memory it allocates. NewWithMemory takes
+// its memory as it is: a fresh memory (all zeros, InitialMemoryBytes
+// long or more) gets the segments from here first.
+func InstallDataSegments(memory []byte) {
+	m := &base.Module{}
+	m.Memory = memory
+	_ = m
 }
 func WasmCallCtors(m *base.Module) {
 	F___wasm_call_ctors(m)

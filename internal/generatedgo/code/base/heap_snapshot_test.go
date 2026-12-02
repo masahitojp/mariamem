@@ -94,7 +94,7 @@ func TestHeapTargetCorruptionOracle(t *testing.T) {
 	}
 }
 
-// Exercise actual MemFS/FD/relative-open -> Capture -> Root -> mapRoot wiring.
+// Exercise actual BlockMemFS/FD/relative-open -> Capture -> Root -> mapRoot wiring.
 func TestRootFDAndGenerationIsolation(t *testing.T) {
 	fs := NewBlockMemFS()
 	fs.MkdirAll("mariadb", 0700)

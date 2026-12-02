@@ -36,9 +36,8 @@ func writeImport(t *testing.T, wide bool, dst io.Writer) (int32, uint64) {
 	mem := make([]byte, 65536)
 	size := new(atomic.Uint64)
 	size.Store(uint64(len(mem)))
-	m := &Module{Memory: mem, M: unsafe.Pointer(&mem[0]), MemSize: size, MemShared: true, MemMu: new(sync.Mutex), MaxMem: uint64(len(mem))}
-	w := DefaultWASI()
-	w.SetStdout(dst)
+	m := &Module{Memory: mem, M: unsafe.Pointer(&mem[0]), MemSize: size, MemShared: true, MemMu: new(sync.Mutex), MaxMem: uint64(len(mem)), Threads: new(ThreadPool)}
+	w := NewWASI(WASIConfig{Stdout: WrapNativeErrorWriter(dst), TakeSignal: IgnoreSIGPIPE})
 	copy(mem[256:], "abcd")
 	if wide {
 		binary.LittleEndian.PutUint64(mem[64:], 256)
@@ -68,8 +67,8 @@ func TestFDWriteReportsErrorsAndProgress(t *testing.T) {
 			{"broken-pipe", []writeOutcome{{0, syscall.EPIPE}}, _wasiEPIPE, 0, 1},
 			{"wrapped-pipe", []writeOutcome{{0, &os.PathError{Op: "write", Path: "pipe", Err: syscall.EPIPE}}}, _wasiEPIPE, 0, 1},
 			{"other-error", []writeOutcome{{0, errors.New("failed")}}, _wasiEIO, 0, 1},
-			{"no-progress", []writeOutcome{{0, nil}}, _wasiEIO, 0, 1},
-			{"short-progress", []writeOutcome{{1, nil}}, 0, 1, 1},
+			{"no-progress", []writeOutcome{{0, io.ErrShortWrite}}, _wasiEIO, 0, 1},
+			{"short-progress", []writeOutcome{{1, io.ErrShortWrite}}, 0, 1, 1},
 			{"partial-error", []writeOutcome{{1, syscall.EPIPE}}, 0, 1, 1},
 			{"later-error", []writeOutcome{{2, nil}, {0, syscall.EPIPE}}, 0, 2, 2},
 			{"complete", nil, 0, 4, 2},

@@ -1,24 +1,29 @@
+//go:build windows
+
 package base
 
 import (
 	"errors"
+	"io"
 	"syscall"
 )
 
-func normalizeNativeError(err error) error {
-	// Anonymous-pipe writes use ERROR_NO_DATA when the reader has closed.
-	if errors.Is(err, syscall.ERROR_BROKEN_PIPE) || errors.Is(err, syscall.Errno(232)) {
-		return errors.Join(syscall.EPIPE, err)
+type windowsPipeErrorWriter struct{ dst io.Writer }
+
+func (w windowsPipeErrorWriter) Write(p []byte) (int, error) {
+	n, err := w.dst.Write(p)
+	if err != nil && (errors.Is(err, syscall.ERROR_BROKEN_PIPE) || errors.Is(err, syscall.Errno(232))) {
+		return n, errors.Join(syscall.EPIPE, err)
 	}
-	return err
+	return n, err
 }
-func nativeFileWriteProbe(file File) error {
-	_, err := file.Write(nil)
-	// A zero-byte write is the existing fd_allocate writability probe.
-	// Windows reports ACCESS_DENIED for a read-only handle, rather than EBADF.
-	// Do not remap ACCESS_DENIED for general filesystem operations.
-	if errors.Is(err, syscall.ERROR_ACCESS_DENIED) {
-		return syscall.EBADF
+
+// WrapNativeErrorWriter normalizes Windows broken-pipe errors (ERROR_BROKEN_PIPE
+// and ERROR_NO_DATA) to syscall.EPIPE so wasm2go v0.6.6 maps them to WASI EPIPE
+// without patching generated base.go.
+func WrapNativeErrorWriter(w io.Writer) io.Writer {
+	if w == nil {
+		return nil
 	}
-	return err
+	return windowsPipeErrorWriter{dst: w}
 }

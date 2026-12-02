@@ -13,7 +13,7 @@ import (
 
 func TestBlockStorageReference(t *testing.T) {
 	for _, seed := range []int64{1, 73, 991} {
-		legacy, block := NewMemFS(), NewBlockMemFS()
+		legacy, block := NewSliceMemFS(), NewBlockMemFS()
 		a, _ := legacy.OpenFile("f", os.O_CREATE|os.O_RDWR, 0600)
 		b, _ := block.OpenFile("f", os.O_CREATE|os.O_RDWR, 0600)
 		rng := rand.New(rand.NewSource(seed))
@@ -37,10 +37,10 @@ func TestBlockStorageReference(t *testing.T) {
 					t.Fatal(e)
 				}
 			case 2:
-				if e := a.(*memFile).Allocate(off); e != nil {
+				if e := a.(*blockMemFile).Allocate(off); e != nil {
 					t.Fatal(e)
 				}
-				if e := b.(*memFile).Allocate(off); e != nil {
+				if e := b.(*blockMemFile).Allocate(off); e != nil {
 					t.Fatal(e)
 				}
 			case 3:
@@ -182,7 +182,7 @@ func TestBlockRelativeOpenTruncateAndAppend(t *testing.T) {
 	if e != nil {
 		t.Fatal(e)
 	}
-	if f.(*memFile).node.blocks == nil {
+	if f.(*blockMemFile).node.blocks == nil {
 		t.Fatal("relative path bypassed block storage")
 	}
 	f.Write([]byte("before"))

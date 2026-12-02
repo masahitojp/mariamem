@@ -6,12 +6,12 @@
     "Imported functions are host requirements, not copied library function bodies; examples require generated definitions.",
     "Does not independently rebuild sysroot or provide a complete linked-file SBOM."
   ],
-  "audit_source_commit": "ad6345ee470872d19166df30eebf81dc9ee8c856",
+  "audit_source_commit": "9cd41cbdb63f3f138b961b2629ce171f4327f388",
   "guest_sha256": "8e10bc39d017a18dd6043c0e77678cf2061486a3006c5ab236d8e1df2e4b1bb0",
   "linked_sha256": "764393a3dcf632d0573727cd8eaeb7c3f9db3b278ebf8b30ef9732cb3dfc5a78",
   "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af",
   "symbol_map_entries": 21798,
-  "generated_provenance_sha256": "e613582c71cac14da18e1fb2a9fd49fc5d33c2ffd2946484076f56086fd9cfbe",
+  "generated_provenance_sha256": "f5ed819ca27de0273dddea82732e9472bb19a71e63d3fd170a94d18386c234f4",
   "method": "Pinned Binaryen133 symbol map reproduces guest bytes; actual canonical Go definitions and clean-source native host symbols re-audited.",
   "retained_symbols": {
     "MariaDB": {
@@ -582,9 +582,9 @@
     }
   },
   "host_check": {
-    "source_commit": "ad6345ee470872d19166df30eebf81dc9ee8c856",
-    "sha256": "d9ecacaa609046b1db6bc9c7f857af331bb3bec73417656495b0150a047fd164",
-    "buildinfo": "mariamem-host: go1.26.11\n\tpath\tgithub.com/masahitojp/mariamem/cmd/mariamem-host\n\tmod\tgithub.com/masahitojp/mariamem\tv0.0.0-20261202013047-ad6345ee4708\t\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\tCGO_ENABLED=1\n\tbuild\tCGO_CFLAGS=\n\tbuild\tCGO_CPPFLAGS=\n\tbuild\tCGO_CXXFLAGS=\n\tbuild\tCGO_LDFLAGS=\n\tbuild\tGOARCH=arm64\n\tbuild\tGOOS=darwin\n\tbuild\tGOARM64=v8.0\n\tbuild\tvcs=git\n\tbuild\tvcs.revision=ad6345ee470872d19166df30eebf81dc9ee8c856\n\tbuild\tvcs.time=2026-12-02T01:30:47Z\n\tbuild\tvcs.modified=false\n",
+    "source_commit": "9cd41cbdb63f3f138b961b2629ce171f4327f388",
+    "sha256": "17702e424786d11495eb19e62d19e5f035f1f3923d590aa9da4d9969fb27cedc",
+    "buildinfo": "mariamem-host: go1.26.11\n\tpath\tgithub.com/masahitojp/mariamem/cmd/mariamem-host\n\tmod\tgithub.com/masahitojp/mariamem\tv0.7.1-0.20261202140818-9cd41cbdb63f\t\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\tCGO_ENABLED=1\n\tbuild\tCGO_CFLAGS=\n\tbuild\tCGO_CPPFLAGS=\n\tbuild\tCGO_CXXFLAGS=\n\tbuild\tCGO_LDFLAGS=\n\tbuild\tGOARCH=arm64\n\tbuild\tGOOS=darwin\n\tbuild\tGOARM64=v8.0\n\tbuild\tvcs=git\n\tbuild\tvcs.revision=9cd41cbdb63f3f138b961b2629ce171f4327f388\n\tbuild\tvcs.time=2026-12-02T14:08:18Z\n\tbuild\tvcs.modified=false\n",
     "note": "Diagnostic attribution, not new release approval."
   },
   "previous_candidate_audit": {
@@ -626,7 +626,7 @@
     "previous_guest_sha256": "67fbc6f0d16360383fbf5a033abd5ba0d3bd272c3384c4bbd077e61efd54ca5d",
     "scope": "Native control-plane refactor in guest/native/wasm/issue65_control.cc (#256). Re-audited retained functions without changing upstream libraries or notices."
   },
-  "audited_image_metadata_sha256": "463136aa0dae48cda2f2610006209c93c15e22c93d001da8f9742fb145575072",
+  "audited_image_metadata_sha256": "8e0f181306800eb26f3954023b3c302a5c7c1655e2c8bed57d2b8442de820020",
   "previous_numeric_layout_audit": {
     "source_record_commit": "8d4462a0dc58dac3dae9b8615918d65313765843",
     "evidence_sha256": "0556fd888bf6baa4ce6ec6e55da8de852e96418e7a3f1e792aade4dcf715a169",

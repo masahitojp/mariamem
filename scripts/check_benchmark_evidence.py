@@ -20,9 +20,23 @@ CAPS = {'benchmarks/': (2025, 19384753),
 CODE_SUFFIXES = {'.py', '.go', '.sh', '.c', '.h', '.cpp', '.js', '.mjs', '.ts', '.sql'}
 CODE_NAMES = {'go.mod', 'go.sum', 'requirements.txt'}
 PROTECTED = ('benchmarks/ucapreparedinput/', 'benchmarks/lexerpreparedinput/')
-# Canonical generator input, copied by setup_candidate.py and installed by
-# generate_runtime.py; not retained measurement evidence. Exact existing path only.
-MAINTAINED_INPUTS = {'benchmarks/spikes/generated-go-integration/prepared-files.go.txt'}
+# Canonical generator/converter inputs, copied by setup_candidate.py / applied by
+# translate_guest.py and installed by generate_runtime.py; not retained
+# measurement evidence. Exact existing paths only.
+MAINTAINED_INPUTS = {
+    'benchmarks/spikes/generated-go-integration/io-driver.go.txt',
+    'benchmarks/spikes/generated-go-integration/memfs-growth-test.go.txt',
+    'benchmarks/spikes/generated-go-integration/memfs-growth.go.txt',
+    'benchmarks/spikes/generated-go-integration/prepared-files-test.go.txt',
+    'benchmarks/spikes/generated-go-integration/prepared-files.go.txt',
+    'benchmarks/spikes/generated-go-integration/prepared-growth-test.go.txt',
+    'benchmarks/spikes/generated-go-integration/readlink-contract-test.go.txt',
+    'benchmarks/spikes/generated-go-integration/relative-fd-base.go.txt',
+    'benchmarks/spikes/generated-go-integration/relative-fd-contract-test.go.txt',
+    'benchmarks/spikes/wasm2go/controlled-thread-traps.patch',
+    'benchmarks/spikes/wasm2go/helper-bridge.patch',
+    'benchmarks/spikes/wasm2go/host-logical-memory.patch',
+}
 PROVENANCE = 'benchmarks/forkcost/buffer-zero-candidate/build-evidence/previous-canonical-build.json'
 # Only the A0 compact reports were reviewed for inert source-check selection.
 # C must review other consumers before expanding this list.

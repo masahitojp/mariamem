@@ -1,6 +1,7 @@
-// Handwritten MemFS ownership; adapted from goccy/wasm2go (MIT), pinned
-// 730057c146463f663e8774587bc96fb2bea91af8 plus mariamem's owned runtime fixes.
-// scripts/runtime_memfs.py checks the exact detached preimage during generation.
+// Handwritten BlockMemFS ownership; adapted from goccy/wasm2go (MIT), pinned
+// BlockMemFS implementation migrated to goccy/wasm2go v0.6.6
+// (00aa9c706bd201543ed977474c4ad419be9f3809) WASIConfig / OpenRootFS.
+// See block_memfs_fs.go for the FS / File / OpenRootFS adapter.
 package base
 
 import (
@@ -15,35 +16,35 @@ import (
 	"time"
 )
 
-// MemFS is an in-memory read/write FS. Each value is an independent tree, so
-// two interpreters given separate MemFS values cannot observe each other's
+// BlockMemFS is an in-memory read/write FS. Each value is an independent tree, so
+// two interpreters given separate BlockMemFS values cannot observe each other's
 // files (full per-interpreter filesystem isolation, no disk). Build one with
-// NewMemFS. Safe for concurrent use.
-type MemFS struct {
+// NewSliceMemFS. Safe for concurrent use.
+type BlockMemFS struct {
 	blockStorage bool
 	rootSource   *prepared.RootSource
 	mu           sync.Mutex
-	root         *memNode
+	root         *blockMemNode
 }
 
-// NewMemFS returns an empty in-memory filesystem with a root directory.
-func NewMemFS() *MemFS {
-	return &MemFS{root: &memNode{dir: true, mode: os.ModeDir | 0o755, modTime: time.Unix(0, 0), children: map[string]*memNode{}}}
+// NewSliceMemFS returns an empty in-memory filesystem with a root directory.
+func NewSliceMemFS() *BlockMemFS {
+	return &BlockMemFS{root: &blockMemNode{dir: true, mode: os.ModeDir | 0o755, modTime: time.Unix(0, 0), children: map[string]*blockMemNode{}}}
 }
 
-// memNode is a file or directory in a MemFS tree.
-type memNode struct {
+// blockMemNode is a file or directory in a BlockMemFS tree.
+type blockMemNode struct {
 	blocks   *blockStorage
-	parent   *memNode // stable parent identity; retained after unlink
+	parent   *blockMemNode // stable parent identity; retained after unlink
 	name     string
 	dir      bool
 	mode     os.FileMode
 	modTime  time.Time
 	data     []byte
-	children map[string]*memNode
+	children map[string]*blockMemNode
 }
 
-func memSplit(name string) []string {
+func blockMemSplit(name string) []string {
 	name = strings.Trim(name, "/")
 	if name == "" {
 		return nil
@@ -65,9 +66,9 @@ func memSplit(name string) []string {
 }
 
 // lookup resolves name to a node. Caller holds fsys.mu.
-func (fsys *MemFS) lookup(name string) (*memNode, error) {
+func (fsys *BlockMemFS) lookup(name string) (*blockMemNode, error) {
 	n := fsys.root
-	for _, part := range memSplit(name) {
+	for _, part := range blockMemSplit(name) {
 		if !n.dir {
 			return nil, fs.ErrNotExist
 		}
@@ -81,8 +82,8 @@ func (fsys *MemFS) lookup(name string) (*memNode, error) {
 }
 
 // lookupParent resolves the parent dir of name. Caller holds fsys.mu.
-func (fsys *MemFS) lookupParent(name string) (*memNode, string, error) {
-	parts := memSplit(name)
+func (fsys *BlockMemFS) lookupParent(name string) (*blockMemNode, string, error) {
+	parts := blockMemSplit(name)
 	if len(parts) == 0 {
 		return nil, "", fs.ErrInvalid
 	}
@@ -97,7 +98,7 @@ func (fsys *MemFS) lookupParent(name string) (*memNode, string, error) {
 	return n, parts[len(parts)-1], nil
 }
 
-func (fsys *MemFS) OpenFile(name string, flag int, perm os.FileMode) (File, error) {
+func (fsys *BlockMemFS) OpenFile(name string, flag int, perm os.FileMode) (File, error) {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	node, err := fsys.lookup(name)
@@ -109,7 +110,7 @@ func (fsys *MemFS) OpenFile(name string, flag int, perm os.FileMode) (File, erro
 		if perr != nil {
 			return nil, &fs.PathError{Op: "open", Path: name, Err: perr}
 		}
-		node = &memNode{parent: parent, name: base, mode: perm & 0o777, modTime: time.Now()}
+		node = &blockMemNode{parent: parent, name: base, mode: perm & 0o777, modTime: time.Now()}
 		parent.children[base] = node
 		fsys.enroll(node)
 	} else {
@@ -127,14 +128,14 @@ func (fsys *MemFS) OpenFile(name string, flag int, perm os.FileMode) (File, erro
 			node.modTime = time.Now()
 		}
 	}
-	f := &memFile{fsys: fsys, node: node, writable: flag&(os.O_WRONLY|os.O_RDWR) != 0}
+	f := &blockMemFile{fsys: fsys, node: node, writable: flag&(os.O_WRONLY|os.O_RDWR) != 0}
 	if flag&os.O_APPEND != 0 {
 		f.off = node.storageSize()
 	}
 	return f, nil
 }
 
-func (fsys *MemFS) Mkdir(name string, perm os.FileMode) error {
+func (fsys *BlockMemFS) Mkdir(name string, perm os.FileMode) error {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	parent, base, err := fsys.lookupParent(name)
@@ -144,11 +145,11 @@ func (fsys *MemFS) Mkdir(name string, perm os.FileMode) error {
 	if _, ok := parent.children[base]; ok {
 		return &fs.PathError{Op: "mkdir", Path: name, Err: fs.ErrExist}
 	}
-	parent.children[base] = &memNode{parent: parent, name: base, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*memNode{}}
+	parent.children[base] = &blockMemNode{parent: parent, name: base, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*blockMemNode{}}
 	return nil
 }
 
-func (fsys *MemFS) Remove(name string) error {
+func (fsys *BlockMemFS) Remove(name string) error {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	parent, base, err := fsys.lookupParent(name)
@@ -166,7 +167,7 @@ func (fsys *MemFS) Remove(name string) error {
 	return nil
 }
 
-func (fsys *MemFS) Rename(oldName, newName string) error {
+func (fsys *BlockMemFS) Rename(oldName, newName string) error {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	op, ob, err := fsys.lookupParent(oldName)
@@ -194,7 +195,7 @@ func (fsys *MemFS) Rename(oldName, newName string) error {
 	return nil
 }
 
-func (fsys *MemFS) Stat(name string) (os.FileInfo, error) {
+func (fsys *BlockMemFS) Stat(name string) (os.FileInfo, error) {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	n, err := fsys.lookup(name)
@@ -204,17 +205,17 @@ func (fsys *MemFS) Stat(name string) (os.FileInfo, error) {
 	return n.info(), nil
 }
 
-func (fsys *MemFS) Lstat(name string) (os.FileInfo, error) { return fsys.Stat(name) }
+func (fsys *BlockMemFS) Lstat(name string) (os.FileInfo, error) { return fsys.Stat(name) }
 
 // memfs has no symlinks/hardlinks.
-func (fsys *MemFS) Symlink(_, _ string) error { return fs.ErrPermission }
-func (fsys *MemFS) Link(_, _ string) error    { return fs.ErrPermission }
-func (fsys *MemFS) Readlink(name string) (string, error) {
+func (fsys *BlockMemFS) Symlink(_, _ string) error { return fs.ErrPermission }
+func (fsys *BlockMemFS) Link(_, _ string) error    { return fs.ErrPermission }
+func (fsys *BlockMemFS) Readlink(name string) (string, error) {
 	return "", &fs.PathError{Op: "readlink", Path: name, Err: fs.ErrInvalid}
 }
 
 // Chtimes implements the optional chtimesFS capability.
-func (fsys *MemFS) Chtimes(name string, _ time.Time, mtime time.Time) error {
+func (fsys *BlockMemFS) Chtimes(name string, _ time.Time, mtime time.Time) error {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	n, err := fsys.lookup(name)
@@ -227,14 +228,14 @@ func (fsys *MemFS) Chtimes(name string, _ time.Time, mtime time.Time) error {
 
 // MkdirAll creates name and any missing parents. Exposed so embedders can
 // populate the FS (e.g. unpack a stdlib bundle) before handing it to a module.
-func (fsys *MemFS) MkdirAll(name string, perm os.FileMode) error {
+func (fsys *BlockMemFS) MkdirAll(name string, perm os.FileMode) error {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
 	n := fsys.root
-	for _, part := range memSplit(name) {
+	for _, part := range blockMemSplit(name) {
 		c, ok := n.children[part]
 		if !ok {
-			c = &memNode{parent: n, name: part, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*memNode{}}
+			c = &blockMemNode{parent: n, name: part, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*blockMemNode{}}
 			n.children[part] = c
 		} else if !c.dir {
 			return &fs.PathError{Op: "mkdir", Path: name, Err: fs.ErrExist}
@@ -246,8 +247,8 @@ func (fsys *MemFS) MkdirAll(name string, perm os.FileMode) error {
 
 // WriteFile creates (or overwrites) a file with data, making parent dirs as
 // needed. Exposed for pre-populating the FS.
-func (fsys *MemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
-	if parts := memSplit(name); len(parts) > 1 {
+func (fsys *BlockMemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
+	if parts := blockMemSplit(name); len(parts) > 1 {
 		if err := fsys.MkdirAll(strings.Join(parts[:len(parts)-1], "/"), 0o755); err != nil {
 			return err
 		}
@@ -258,7 +259,7 @@ func (fsys *MemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
 	if err != nil {
 		return &fs.PathError{Op: "writefile", Path: name, Err: err}
 	}
-	node := &memNode{parent: parent, name: base, mode: perm & 0o777, modTime: time.Now()}
+	node := &blockMemNode{parent: parent, name: base, mode: perm & 0o777, modTime: time.Now()}
 	fsys.enroll(node)
 	if node.blocks != nil {
 		if _, err := node.blocks.writeAt(data, 0); err != nil {
@@ -271,51 +272,51 @@ func (fsys *MemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
 	return nil
 }
 
-func (n *memNode) info() os.FileInfo {
+func (n *blockMemNode) info() os.FileInfo {
 	if n.dir {
-		return memFileInfo{name: n.name, mode: os.ModeDir | (n.mode & 0o777), modTime: n.modTime}
+		return blockMemFileInfo{name: n.name, mode: os.ModeDir | (n.mode & 0o777), modTime: n.modTime}
 	}
-	return memFileInfo{name: n.name, size: n.storageSize(), mode: n.mode & 0o777, modTime: n.modTime}
+	return blockMemFileInfo{name: n.name, size: n.storageSize(), mode: n.mode & 0o777, modTime: n.modTime}
 }
 
-type memFileInfo struct {
+type blockMemFileInfo struct {
 	name    string
 	size    int64
 	mode    os.FileMode
 	modTime time.Time
 }
 
-func (fi memFileInfo) Name() string       { return fi.name }
-func (fi memFileInfo) Size() int64        { return fi.size }
-func (fi memFileInfo) Mode() os.FileMode  { return fi.mode }
-func (fi memFileInfo) ModTime() time.Time { return fi.modTime }
-func (fi memFileInfo) IsDir() bool        { return fi.mode.IsDir() }
-func (fi memFileInfo) Sys() any           { return nil }
+func (fi blockMemFileInfo) Name() string       { return fi.name }
+func (fi blockMemFileInfo) Size() int64        { return fi.size }
+func (fi blockMemFileInfo) Mode() os.FileMode  { return fi.mode }
+func (fi blockMemFileInfo) ModTime() time.Time { return fi.modTime }
+func (fi blockMemFileInfo) IsDir() bool        { return fi.mode.IsDir() }
+func (fi blockMemFileInfo) Sys() any           { return nil }
 
-type memDirEntry struct{ n *memNode }
+type blockMemDirEntry struct{ n *blockMemNode }
 
-func (e memDirEntry) Name() string { return e.n.name }
-func (e memDirEntry) IsDir() bool  { return e.n.dir }
-func (e memDirEntry) Type() os.FileMode {
+func (e blockMemDirEntry) Name() string { return e.n.name }
+func (e blockMemDirEntry) IsDir() bool  { return e.n.dir }
+func (e blockMemDirEntry) Type() os.FileMode {
 	if e.n.dir {
 		return os.ModeDir
 	}
 	return 0
 }
-func (e memDirEntry) Info() (os.FileInfo, error) { return e.n.info(), nil }
+func (e blockMemDirEntry) Info() (os.FileInfo, error) { return e.n.info(), nil }
 
-// memFile is an open handle into a MemFS node.
-type memFile struct {
+// blockMemFile is an open handle into a BlockMemFS node.
+type blockMemFile struct {
 	writable bool
-	fsys     *MemFS
-	node     *memNode
+	fsys     *BlockMemFS
+	node     *blockMemNode
 	off      int64
 	dirOff   int
 }
 
 // Allocate grows under the same node lock as WriteAt and Truncate. It never
 // changes the handle position and never shrinks data, including mapped backing.
-func (f *memFile) Allocate(end int64) error {
+func (f *blockMemFile) Allocate(end int64) error {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	if !f.writable {
@@ -350,17 +351,17 @@ func lockNativeFileResize(f File) func() {
 	return func() {}
 }
 
-func (f *memFile) Name() string { return f.node.name }
-func (f *memFile) Close() error { return nil }
-func (f *memFile) Sync() error  { return nil }
+func (f *blockMemFile) Name() string { return f.node.name }
+func (f *blockMemFile) Close() error { return nil }
+func (f *blockMemFile) Sync() error  { return nil }
 
-func (f *memFile) Stat() (os.FileInfo, error) {
+func (f *blockMemFile) Stat() (os.FileInfo, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	return f.node.info(), nil
 }
 
-func (f *memFile) Read(p []byte) (int, error) {
+func (f *blockMemFile) Read(p []byte) (int, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	if f.node.dir {
@@ -379,7 +380,7 @@ func (f *memFile) Read(p []byte) (int, error) {
 	return n, nil
 }
 
-func (f *memFile) ReadAt(p []byte, off int64) (int, error) {
+func (f *blockMemFile) ReadAt(p []byte, off int64) (int, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	if f.node.blocks != nil {
@@ -396,7 +397,7 @@ func (f *memFile) ReadAt(p []byte, off int64) (int, error) {
 }
 
 // writeAt grows node.data as needed and writes p at off. Caller holds the lock.
-func (f *memFile) writeAt(p []byte, off int64) (int, error) {
+func (f *blockMemFile) writeAt(p []byte, off int64) (int, error) {
 	if !f.writable {
 		return 0, syscall.EBADF
 	}
@@ -424,20 +425,20 @@ func (f *memFile) writeAt(p []byte, off int64) (int, error) {
 	f.node.modTime = time.Now()
 	return len(p), nil
 }
-func (f *memFile) Write(p []byte) (int, error) {
+func (f *blockMemFile) Write(p []byte) (int, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	n, e := f.writeAt(p, f.off)
 	f.off += int64(n)
 	return n, e
 }
-func (f *memFile) WriteAt(p []byte, off int64) (int, error) {
+func (f *blockMemFile) WriteAt(p []byte, off int64) (int, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	return f.writeAt(p, off)
 }
 
-func (f *memFile) Seek(offset int64, whence int) (int64, error) {
+func (f *blockMemFile) Seek(offset int64, whence int) (int64, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	switch whence {
@@ -451,7 +452,7 @@ func (f *memFile) Seek(offset int64, whence int) (int64, error) {
 	return f.off, nil
 }
 
-func (f *memFile) Truncate(size int64) error {
+func (f *blockMemFile) Truncate(size int64) error {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	if !f.writable {
@@ -474,7 +475,7 @@ func (f *memFile) Truncate(size int64) error {
 	return nil
 }
 
-func (f *memFile) ReadDir(n int) ([]os.DirEntry, error) {
+func (f *blockMemFile) ReadDir(n int) ([]os.DirEntry, error) {
 	f.fsys.mu.Lock()
 	defer f.fsys.mu.Unlock()
 	if !f.node.dir {
@@ -497,7 +498,7 @@ func (f *memFile) ReadDir(n int) ([]os.DirEntry, error) {
 	}
 	out := make([]os.DirEntry, 0, end-f.dirOff)
 	for _, name := range names[f.dirOff:end] {
-		out = append(out, memDirEntry{f.node.children[name]})
+		out = append(out, blockMemDirEntry{f.node.children[name]})
 	}
 	f.dirOff = end
 	return out, nil

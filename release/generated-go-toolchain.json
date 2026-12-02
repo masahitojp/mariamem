@@ -35,8 +35,8 @@
     },
     "converter": {
       "file": "wasm2go-upstream.tar.gz",
-      "url": "https://codeload.github.com/goccy/wasm2go/tar.gz/730057c146463f663e8774587bc96fb2bea91af8",
-      "sha256": "1adc74bb1594ed1d300d9382b9da27402728939fc021024d977e9c98afd2467f"
+      "url": "https://codeload.github.com/goccy/wasm2go/tar.gz/00aa9c706bd201543ed977474c4ad419be9f3809",
+      "sha256": "0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192"
     },
     "sysroot_pic": {
       "file": "sysroot-ehpic.tar.gz",

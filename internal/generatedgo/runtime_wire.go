@@ -57,7 +57,6 @@ func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 			notifyStopped(err)
 			done <- err
 		}()
-		w := base.DefaultWASI()
 		fs := base.NewBlockMemFS()
 		if guestTiming && life != nil && life.BindGuestTiming != nil {
 			life.BindGuestTiming(func() []byte {
@@ -110,16 +109,19 @@ func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 		if err = fs.WriteFile("etc/my.cnf", []byte("[server]\ninnodb-buffer-pool-load-at-startup=OFF\n[embedded]\ninnodb-buffer-pool-load-at-startup=OFF\n"), 0644); err != nil {
 			return
 		}
-		w.SetFS(entropyFS{fs})
-		w.SetArgs([]string{"mariamem"})
 		if epoch == 0 || transfer != "" {
 			err = fmt.Errorf("wire experiment requires nonzero instance identity and no transfer")
 			return
 		}
-		w.SetEnv(append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10)))
-		w.SetStdin(in)
-		w.SetStdout(out)
-		w.SetStderr(stderr)
+		w := base.NewWASI(base.WASIConfig{
+			FS:     entropyFS{fs},
+			Args:   []string{"mariamem"},
+			Env:    append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10)),
+			Stdin:  in,
+			Stdout: base.WrapNativeErrorWriter(out),
+			TakeSignal: base.IgnoreSIGPIPE,
+			Stderr: base.WrapNativeErrorWriter(stderr),
+		})
 		var maps *base.PreparedFiles
 		defer func() { err = errors.Join(err, w.CloseDescriptors(), maps.Close()) }()
 		if restore != nil {
@@ -190,7 +192,7 @@ func wireGuestEnvironment(restore, guestTiming bool) []string {
 	return values
 }
 
-func executeWireCapture(m *base.Module, start func(*base.Module), fs *base.MemFS, life *WireLifecycle) error {
+func executeWireCapture(m *base.Module, start func(*base.Module), fs *base.BlockMemFS, life *WireLifecycle) error {
 	if err := executeWireGuest(m, start); err != nil {
 		return err
 	}

@@ -124,7 +124,7 @@ def test_driver_adapter_keeps_boot_mode_with_timing():
     # This source has the pre-adapter verify helper supplied by setup_candidate.
     text+='\nfunc verifyCompiledGuest(name string) { }\n'
     out=module.adapt_driver(text)
-    assert 'w.SetEnv(guestEnvironment(restore != "", diagnostic))' in out
-    assert 'w.SetEnv(nil)' not in out
+    assert 'wasiEnv := guestEnvironment(restore != "", diagnostic)' in out
+    assert 'wasiEnv = nil' not in out
     with pytest.raises(ValueError,match='pinned export driver fragment'):
         module.adapt_driver(text.replace('MARIAMEM_GUEST_TIMING=1','changed'))

@@ -1,17 +1,7 @@
 From fd02ee4700e71737852a1ef2c6a71e13bdab7e15 Mon Sep 17 00:00:00 2001
-From: =?UTF-8?q?=E6=B8=8B=E5=B7=9D=E3=82=88=E3=81=97=E3=81=8D?=
- <yoshiki@shibu.jp>
-Date: Mon, 14 Sep 2026 20:30:02 +0900
-Subject: [PATCH] codegen: -group-files avoids Windows device names (aux.go
- cannot be checked out there)
-
----
- internal/codegen/groupfiles.go      | 16 +++++++++++++---
- internal/codegen/groupfiles_test.go |  3 +++
- 2 files changed, 16 insertions(+), 3 deletions(-)
 
 diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
-index 21a374e4..4a111fe4 100644
+index 21a374e42ab73c88f293214445868dc4e6f7b602..4a111fe440ea2b62a79db726a4ed1f83c3c85872 100644
 --- a/internal/codegen/groupfiles.go
 +++ b/internal/codegen/groupfiles.go
 @@ -287,10 +287,20 @@ var goosGoarch = map[string]bool{
@@ -47,7 +37,7 @@ index 21a374e4..4a111fe4 100644
  	}
  	return s + ".go"
 diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
-index 5a9663e8..3eeeb4cb 100644
+index 5a9663e8d540e8b53212bfdbab0bd3ea62c863ce..3eeeb4cbe3e4cfba97bdff666f24f75c2ad8f9b2 100644
 --- a/internal/codegen/groupfiles_test.go
 +++ b/internal/codegen/groupfiles_test.go
 @@ -150,6 +150,9 @@ func TestGroupFileName(t *testing.T) {

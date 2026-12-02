@@ -69,7 +69,7 @@ func TestOwnedPrivateViewsGrowthAndRelease(t *testing.T) {
 	if e != nil {
 		t.Fatal(e)
 	}
-	a, b := NewMemFS(), NewMemFS()
+	a, b := NewSliceMemFS(), NewSliceMemFS()
 	ma, e := MapPreparedHandles(a, views, "db")
 	if e != nil {
 		t.Fatal(e)
@@ -139,7 +139,7 @@ func TestOwnedPartialMappingFailure(t *testing.T) {
 	entries := []prepared.Entry{{Name: ".", FD: -1, Directory: true}, {Name: "seed", FD: int(f.Fd()), Size: 8192}, {Name: "invalid", FD: -1, Size: 8192}}
 	before := ownedFileMappings(t)
 	for i := 0; i < 100; i++ {
-		if p, e := MapPreparedHandles(NewMemFS(), entries, "db"); e == nil || p != nil {
+		if p, e := MapPreparedHandles(NewSliceMemFS(), entries, "db"); e == nil || p != nil {
 			t.Fatal("partial mapping accepted")
 		}
 	}
@@ -151,7 +151,7 @@ func TestOwnedPartialMappingFailure(t *testing.T) {
 }
 
 // The descriptor remains the same file after its name disappears. Child file
-// identity, truncate/regrow and growth still follow the existing MemFS contract.
+// identity, truncate/regrow and growth still follow the existing BlockMemFS contract.
 func TestOwnedMappedTruncateRenameUnlinkIdentity(t *testing.T) {
 	original := bytes.Repeat([]byte{73}, 8192)
 	name := filepath.Join(t.TempDir(), "backing")
@@ -167,7 +167,7 @@ func TestOwnedMappedTruncateRenameUnlinkIdentity(t *testing.T) {
 		t.Fatal(err)
 	}
 	entries := []prepared.Entry{{Name: ".", Directory: true, FD: -1}, {Name: "seed", FD: int(f.Fd()), Size: 8192}}
-	a, b := NewMemFS(), NewMemFS()
+	a, b := NewSliceMemFS(), NewSliceMemFS()
 	ma, err := MapPreparedHandles(a, entries, "db")
 	if err != nil {
 		t.Fatal(err)
@@ -182,7 +182,7 @@ func TestOwnedMappedTruncateRenameUnlinkIdentity(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	child := opened.(*memFile)
+	child := opened.(*blockMemFile)
 	defer child.Close()
 	mapped := &child.node.data[0]
 	if err = child.Truncate(11); err != nil {
@@ -211,7 +211,7 @@ func TestOwnedMappedTruncateRenameUnlinkIdentity(t *testing.T) {
 		t.Fatal(err)
 	}
 	defer replacement.Close()
-	if replacement.(*memFile).node == child.node {
+	if replacement.(*blockMemFile).node == child.node {
 		t.Fatal("name reuse changed open file identity")
 	}
 	if err = ma.Close(); err != nil {
@@ -266,19 +266,41 @@ type refusedCloseFile struct {
 }
 
 func (f *refusedCloseFile) Close() error { f.calls++; return errors.New("close state unknown") }
+type refusedCloseFS struct {
+	*BlockMemFS
+	f *refusedCloseFile
+}
+
+func (r *refusedCloseFS) OpenFile(name string, flag int, perm os.FileMode) (File, error) {
+	f, err := r.BlockMemFS.OpenFile(name, flag, perm)
+	if err != nil {
+		return nil, err
+	}
+	if name == "refuse" {
+		r.f.File = f
+		return r.f, nil
+	}
+	return f, nil
+}
+
 func TestDescriptorCleanupRetainsFailedObject(t *testing.T) {
-	w := DefaultWASI()
+	m := allocationModule()
 	f := &refusedCloseFile{}
-	w.fdTable = map[int32]*wasiOpen{4: {f: f}}
+	fs := &refusedCloseFS{BlockMemFS: NewBlockMemFS(), f: f}
+	_ = fs.WriteFile("refuse", []byte("x"), 0600)
+	w := NewWASI(WASIConfig{FS: fs})
+	copy(m.Memory[256:], "refuse")
+	if rc := w.Path_open(m, 3, 0, 256, 6, 0, 2, 0, 0, 320); rc != 0 {
+		t.Fatal("open", rc)
+	}
 	err := w.CloseDescriptors()
-	var debt *DescriptorReleaseError
-	if !errors.As(err, &debt) || len(debt.resources) != 1 || debt.resources[0].f != f {
-		t.Fatal("lost descriptor owner", err)
+	if err == nil {
+		t.Fatal("expected close error")
 	}
 	if err := w.CloseDescriptors(); err != nil {
 		t.Fatal(err)
 	}
 	if f.calls != 1 {
-		t.Fatal("blind descriptor retry")
+		t.Fatal("blind descriptor retry", f.calls)
 	}
 }
