@@ -354,6 +354,7 @@ class QualificationRunnerTest(unittest.TestCase):
             base=Path(temporary)
             source=base/'source';source.mkdir()
             (source/'build').mkdir();(source/'build/go.mod').write_text('module disposable-build\n')
+            (source/'go.work').write_text('go 1.26.0\nuse .\n')
             (source/'release').mkdir()
             (source/'release/generated-go-inputs.json').write_text(json.dumps(dict(guest_sha256='c'*64)))
             workspace=base/'work'
@@ -363,7 +364,7 @@ class QualificationRunnerTest(unittest.TestCase):
             inventory={name:'c'*64 for name in (module.WORKFLOW, 'scripts/verify.py', 'scripts/validate_product_candidate.py')}
             with patch.object(module.sys,'version','3.14.8'),\
                  patch.object(module,'environment',return_value=dict(system='Darwin',architecture='arm64',product_version='15.7')),\
-                 patch.dict(module.os.environ,{'PYTEST_ADDOPTS':'-k never','GOFLAGS':'-tags=skip','MARIAMEM_TEST_HOST':'wrong'}),\
+                 patch.dict(module.os.environ,{'PYTEST_ADDOPTS':'-k never','GOFLAGS':'-tags=skip','GOWORK':'/ambient/go.work','MARIAMEM_TEST_HOST':'wrong'}),\
                  patch.object(module,'require_commit'),\
                  patch.object(module,'source_inventory',return_value=inventory),\
                  patch.object(module,'tree',return_value={}),\
@@ -375,6 +376,7 @@ class QualificationRunnerTest(unittest.TestCase):
             self.assertNotIn('PYTEST_ADDOPTS',execution)
             self.assertNotIn('MARIAMEM_TEST_HOST',execution)
             self.assertEqual(execution['GOFLAGS'],'')
+            self.assertEqual(execution['GOWORK'], str((source/'go.work').resolve()))
             self.assertEqual(execution['CGO_ENABLED'],'1')
             report=json.loads((workspace/'evidence/inputs.json').read_text())
             self.assertEqual(report['result'],'FAIL')
