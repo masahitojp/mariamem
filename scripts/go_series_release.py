@@ -95,7 +95,7 @@ def smoke(root, target, version, mode):
     revision = command(['git', 'rev-parse', 'HEAD'], root)
     with tempfile.TemporaryDirectory(prefix="mariamem-go-series-") as directory:
         work = Path(directory).resolve()
-        env = dict(os.environ, GOWORK='off', GOENV='off', GOFLAGS='', GONOPROXY='none',
+        env = dict(os.environ, GOWORK='off', GOENV='off', GOFLAGS='-modcacherw', GONOPROXY='none',
                    GOMODCACHE=str(work / 'modcache'), MARIAMEM_EXPECT_GUEST=expected_version,
                    GIT_TERMINAL_PROMPT='0')
         if mode == 'candidate':

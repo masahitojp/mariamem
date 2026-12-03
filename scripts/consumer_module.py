@@ -88,7 +88,7 @@ def prepare_proxy(root, work, tag, *, module=MODULE, discovery_tag=None, revisio
             vcs_root = work / 'git'
             subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout',
                             str(root), str(vcs_root)], check=True)
-        packer = work / 'go-module-zip'
+        packer = work / ('go-module-zip.exe' if os.name == 'nt' else 'go-module-zip')
         subprocess.run(['go', 'build', '-o', str(packer), '.'],
                        cwd=root / 'scripts/go_module_zip', env={**os.environ, 'GOWORK': 'off'},
                        check=True)

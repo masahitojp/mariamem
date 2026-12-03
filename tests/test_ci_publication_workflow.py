@@ -163,3 +163,22 @@ def test_release_feature_gate_executes_the_tested_helper():
     workflow = (ROOT / '.github/workflows/release-candidate-ready.yml').read_text()
     assert 'run: python candidate-source/scripts/release_features.py gate' in workflow
     assert 'NEEDS_JSON: ${{ toJSON(needs) }}' in workflow
+
+
+def test_go_fixed_series_release_verifies_before_publishing_and_smokes_same_matrix():
+    model = load(ROOT / '.github/workflows/go-series-release.yml')
+    operation = events(model)['workflow_dispatch']['inputs']['operation']
+    assert operation['default'] == 'verify'
+    assert operation['options'] == ['verify', 'release']
+    jobs = model['jobs']
+    assert jobs['publish']['needs'] == 'verify'
+    assert jobs['publish']['if'] == "inputs.operation == 'release'"
+    assert jobs['publish']['permissions'] == {'contents': 'write'}
+    assert jobs['public_smoke']['needs'] == 'publish'
+    assert jobs['verify']['env']['SMOKE_MODE'] == 'candidate'
+    assert jobs['public_smoke']['env']['SMOKE_MODE'] == 'published'
+    expected = {'ubuntu-24.04', 'ubuntu-24.04-arm', 'macos-15', 'windows-2025', 'windows-11-arm'}
+    for name in ('verify', 'public_smoke'):
+        assert set(jobs[name]['strategy']['matrix']['runner']) == expected
+    scripts = '\n'.join(step.get('run', '') for step in jobs['publish']['steps'])
+    assert 'tags --target mariadb12' in scripts

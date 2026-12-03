@@ -20,9 +20,17 @@ permissions:
 
 jobs:
   verify:
-    runs-on: ubuntu-24.04
+    env:
+      SMOKE_MODE: candidate
+    strategy:
+      fail-fast: false
+      matrix: &go_platforms
+        runner: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, windows-2025, windows-11-arm]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
-    steps:
+    steps: &go_consumer_setup
+      - if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           ref: ${{ inputs.candidate_ref }}
@@ -34,6 +42,7 @@ jobs:
         with:
           python-version: '3.14'
       - name: Bind source and verify the fixed package
+        shell: bash
         env:
           SOURCE_COMMIT: ${{ inputs.candidate_ref }}
           VERSION: ${{ inputs.version }}
@@ -43,7 +52,7 @@ jobs:
           test "$(git cat-file -t "$SOURCE_COMMIT")" = commit
           python scripts/verify_generated_runtime.py
           python scripts/generate_go_series.py --series 12 --check
-          python scripts/go_series_release.py candidate --target mariadb12 --version "$VERSION"
+          python scripts/go_series_release.py "$SMOKE_MODE" --target mariadb12 --version "$VERSION"
   publish:
     needs: verify
     if: inputs.operation == 'release'
@@ -65,11 +74,21 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.14'
-      - name: Publish dependencies and smoke the fixed module
+      - name: Publish dependencies and the fixed module
         env:
           SOURCE_COMMIT: ${{ inputs.candidate_ref }}
           VERSION: ${{ inputs.version }}
         run: |
           test "$(git rev-parse HEAD)" = "$SOURCE_COMMIT"
           python scripts/go_series_release.py tags --target mariadb12 --version "$VERSION" --repository "$GITHUB_REPOSITORY"
-          python scripts/go_series_release.py published --target mariadb12 --version "$VERSION"
+
+  public_smoke:
+    needs: publish
+    env:
+      SMOKE_MODE: published
+    strategy:
+      fail-fast: false
+      matrix: *go_platforms
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    steps: *go_consumer_setup
