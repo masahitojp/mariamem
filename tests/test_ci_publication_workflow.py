@@ -181,6 +181,11 @@ def test_go_fixed_series_release_verifies_before_publishing_and_smokes_same_matr
     checkout = next(step for step in jobs['verify']['steps'] if action(step, 'actions/checkout'))
     assert checkout['with']['ref'] == '${{ inputs.candidate_ref || github.event.pull_request.head.sha }}'
     assert checkout['with']['persist-credentials'] is False
+    assert checkout['env'] == {
+        'GIT_CONFIG_COUNT': 1,
+        'GIT_CONFIG_KEY_0': 'core.autocrlf',
+        'GIT_CONFIG_VALUE_0': 'false',
+    }
     assert model['permissions'] == {'contents': 'read'}
     assert jobs['public_smoke']['env']['SMOKE_MODE'] == 'published'
     expected = {'ubuntu-24.04', 'ubuntu-24.04-arm', 'macos-15', 'windows-2025', 'windows-11-arm'}

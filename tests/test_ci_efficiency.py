@@ -249,7 +249,12 @@ def test_only_development_is_automatic_and_release_runtime_owner_is_manual():
         else:
             assert not automatic, path
         if 'pull_request' in triggers:
-            assert path.name == 'check.yml'
+            if path.name == 'go-series-release.yml':
+                assert triggers['pull_request'] == {'branches': ['main'], 'types': ['labeled']}
+                jobs = parse(path.read_text(), str(path))['jobs']
+                assert jobs['verify']['if'] == "github.event_name == 'workflow_dispatch' || github.event.label.name == 'verification'"
+            else:
+                assert path.name == 'check.yml'
     daily = parse((ROOT/'.github/workflows/check.yml').read_text())
     assert events(daily)['pull_request']['branches'] == ['main']
     assert not set(events(daily)['pull_request']) & {'paths', 'paths-ignore'}

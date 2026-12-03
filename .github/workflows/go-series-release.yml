@@ -36,6 +36,10 @@ jobs:
       - if: runner.os == 'Windows'
         run: git config --global core.longpaths true
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: core.autocrlf
+          GIT_CONFIG_VALUE_0: 'false'
         with:
           ref: ${{ inputs.candidate_ref || github.event.pull_request.head.sha }}
           persist-credentials: false
