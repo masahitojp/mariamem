@@ -168,6 +168,8 @@ def main():
     parser.add_argument('--repository')
     args = parser.parse_args()
     if args.operation == 'tags':
+        if args.target != 'mariadb12' or not args.repository:
+            parser.error('tags requires the fixed Go target and repository')
         print(json.dumps(ensure_tags(args.root, args.target, args.version, args.repository, include_target=True)))
     else:
         print(json.dumps(smoke(args.root, args.target, args.version, args.operation), sort_keys=True))

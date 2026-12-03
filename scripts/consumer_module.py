@@ -29,7 +29,7 @@ def module_versions(root, tag, *, module=MODULE):
         if not go_mod.is_file():
             continue
         for name, version in re.findall(
-                rf'^\s*({re.escape(MODULE)}/\S+)\s+(v\S+)\s*(?://.*)?$',
+                rf'^\s*(?:require\s+)?({re.escape(MODULE)}/\S+)\s+(v\S+)\s*(?://.*)?$',
                 go_mod.read_text(), re.M):
             module_directory(name)
             if versions.setdefault(name, version) != version:
@@ -41,7 +41,7 @@ def source_files(root):
     """Return verifyable source bytes for a root or an already selected module."""
     root = Path(root)
     if not (root / 'internal/go.mod').is_file() and not re.search(
-            rf'^\s*{re.escape(MODULE)}/internal\s', (root / 'go.mod').read_text(), re.M):
+            rf'^\s*(?:require\s+)?{re.escape(MODULE)}/internal\s', (root / 'go.mod').read_text(), re.M):
         paths = sorted(p for base in (root, root / 'internal', root / 'mariamemtest') for p in
                        (base.glob('*.go') if base == root else (p for suffix in ('*.go', '*.s') for p in base.rglob(suffix)))
                        if not p.name.endswith('_test.go'))
@@ -80,7 +80,14 @@ def prepare_proxy(root, work, tag, *, module=MODULE, discovery_tag=None, revisio
     versions = module_versions(root, tag, module=module)
     if discovery_tag is not None:
         versions[MODULE] = discovery_tag
+    vcs_root = root
     if revision is not None:
+        if (root / '.git').is_file():
+            # x/mod expects a .git directory. The shared clone holds no checkout
+            # and points at this worktree's exact immutable objects.
+            vcs_root = work / 'git'
+            subprocess.run(['git', 'clone', '--quiet', '--shared', '--no-checkout',
+                            str(root), str(vcs_root)], check=True)
         packer = work / 'go-module-zip'
         subprocess.run(['go', 'build', '-o', str(packer), '.'],
                        cwd=root / 'scripts/go_module_zip', env={**os.environ, 'GOWORK': 'off'},
@@ -96,7 +103,7 @@ def prepare_proxy(root, work, tag, *, module=MODULE, discovery_tag=None, revisio
         archive_path = directory / f'{version}.zip'
         if revision is not None:
             relative = source.relative_to(root).as_posix()
-            subprocess.run([str(packer), str(archive_path), name, version, str(root),
+            subprocess.run([str(packer), str(archive_path), name, version, str(vcs_root),
                             revision, '' if relative == '.' else relative], check=True)
             continue
         with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as archive:
