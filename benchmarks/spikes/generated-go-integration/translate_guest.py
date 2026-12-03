@@ -16,7 +16,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]/'scripts'))
 from build_feedback import go_environment, run as observed_run
-from generate_review_go import (FORK_PATCHES, LAYOUT_PATCH_DIR, NAMED_CHUNKS,
+from generate_review_go import (FORK_PATCHES, GROUP_FILENAME_CAP_PATCH, LAYOUT_PATCH_DIR, NAMED_CHUNKS,
                                 SYMBOL_MAP_ADAPTER, SYMBOL_NAMES_ADAPTER, named_flags, prepare_converter)
 from named_go_functions import write_locations
 CONVERTER_SHA = '0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192'
@@ -89,7 +89,9 @@ def main():
         flags = named_flags(symbol_map, names, NAMED_CHUNKS)
         inputs.append(symbol_map)
         layout = {'symbol_map_sha256': args.symbol_map_sha256,
-                  'layout_patches_sha256': FORK_PATCHES, 'chunks': NAMED_CHUNKS,
+                  'layout_patches_sha256': FORK_PATCHES,
+                  'group_filename_cap_patch_sha256': sha(GROUP_FILENAME_CAP_PATCH),
+                  'chunks': NAMED_CHUNKS,
                   'symbol_map_adapter_sha256': sha(SYMBOL_MAP_ADAPTER),
                   'symbol_names_adapter_sha256': sha(SYMBOL_NAMES_ADAPTER)}
     observed_run([str(binary), '-pure', *flags, '-i', str(out/'guest.wasm'), '-out-dir', str(generated),

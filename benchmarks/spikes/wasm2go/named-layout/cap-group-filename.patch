@@ -1,0 +1,68 @@
+diff --git a/internal/codegen/groupfiles.go b/internal/codegen/groupfiles.go
+index 3d5d105..abbbe90 100644
+--- a/internal/codegen/groupfiles.go
++++ b/internal/codegen/groupfiles.go
+@@ -1,6 +1,8 @@
+ package codegen
+ 
+ import (
++	"crypto/sha256"
++	"fmt"
+ 	"sort"
+ 	"strings"
+ 	"unicode"
+@@ -319,6 +321,19 @@ func groupFileName(stem string, reserved map[string]bool) string {
+ 	if s == "" {
+ 		s = "x"
+ 	}
++	// Cap long mangled stems deterministically so repository-relative paths
++	// stay well below Windows MAX_PATH (260 chars) even under deep checkouts
++	// or GOMODCACHE prefixes. Keep a readable prefix plus a 12-hex-char
++	// SHA-256 suffix of the full sanitized stem to prevent collisions.
++	const maxGroupFileStemLen = 80
++	if len(s) > maxGroupFileStemLen {
++		sum := sha256.Sum256([]byte(s))
++		prefix := strings.TrimRight(s[:maxGroupFileStemLen-13], "_")
++		if prefix == "" {
++			prefix = "x"
++		}
++		s = fmt.Sprintf("%s_%x", prefix, sum[:6])
++	}
+ 	parts := strings.Split(s, "_")
+ 	for len(parts) > 1 && goosGoarch[parts[len(parts)-1]] {
+ 		s += "_"
+diff --git a/internal/codegen/groupfiles_test.go b/internal/codegen/groupfiles_test.go
+index d6644ac..5a4094a 100644
+--- a/internal/codegen/groupfiles_test.go
++++ b/internal/codegen/groupfiles_test.go
+@@ -4,6 +4,7 @@ import (
+ 	"fmt"
+ 	"reflect"
+ 	"sort"
++	"strings"
+ 	"testing"
+ )
+ 
+@@ -161,4 +162,22 @@ func TestGroupFileName(t *testing.T) {
+ 			t.Errorf("%s: got %s, want %s", stem, got, want)
+ 		}
+ 	}
++
++	// Long stems are deterministically capped to <=80 stem chars (83 with .go)
++	// and distinct long stems with the same prefix do not collide.
++	prefix := strings.Repeat("a", 90)
++	gotA := groupFileName(prefix+"_alpha", reserved)
++	gotB := groupFileName(prefix+"_beta", reserved)
++	if len(gotA) > 83 || len(gotB) > 83 {
++		t.Fatalf("capped filenames too long: %q (%d), %q (%d)", gotA, len(gotA), gotB, len(gotB))
++	}
++	if gotA == gotB {
++		t.Fatalf("distinct long stems collided: %q", gotA)
++	}
++	if gotA2 := groupFileName(prefix+"_alpha", reserved); gotA2 != gotA {
++		t.Fatalf("non-deterministic cap: %q vs %q", gotA, gotA2)
++	}
++	if strings.HasPrefix(gotA, "_") || !strings.HasSuffix(gotA, ".go") {
++		t.Fatalf("invalid capped Go filename: %q", gotA)
++	}
+ }

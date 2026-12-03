@@ -33,8 +33,6 @@ jobs:
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
     steps: &go_consumer_setup
-      - if: runner.os == 'Windows'
-        run: git config --global core.longpaths true
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         env:
           GIT_CONFIG_COUNT: 1

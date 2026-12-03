@@ -43,11 +43,9 @@ jobs:
           ref: ${{ inputs.source_commit || github.sha }}
         # Provenance hashes bind repository bytes, including LF line endings.
         env:
-          GIT_CONFIG_COUNT: '2'
+          GIT_CONFIG_COUNT: '1'
           GIT_CONFIG_KEY_0: core.autocrlf
           GIT_CONFIG_VALUE_0: 'false'
-          GIT_CONFIG_KEY_1: core.longpaths
-          GIT_CONFIG_VALUE_1: 'true'
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.14'
@@ -63,7 +61,6 @@ jobs:
           EXPECTED_PYTHON: ${{ matrix.wheel }}
           SOURCE_COMMIT: ${{ inputs.source_commit || github.sha }}
         run: |
-          git config --local core.longpaths true
           if ((go env GOHOSTARCH) -ne $env:EXPECTED_ARCH) { throw 'Go toolchain architecture mismatch' }
           if ((go env GOARCH) -ne $env:EXPECTED_ARCH) { throw 'Go target architecture mismatch' }
           $expectedCPU = if ($env:EXPECTED_ARCH -eq 'arm64') { 'ARM64' } else { 'AMD64' }
