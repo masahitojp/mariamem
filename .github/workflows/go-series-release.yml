@@ -1,5 +1,8 @@
 name: Go MariaDB 12 release
 on:
+  pull_request:
+    branches: [main]
+    types: [labeled]
   workflow_dispatch:
     inputs:
       operation:
@@ -20,6 +23,7 @@ permissions:
 
 jobs:
   verify:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'verification'
     env:
       SMOKE_MODE: candidate
     strategy:
@@ -33,7 +37,8 @@ jobs:
         run: git config --global core.longpaths true
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          ref: ${{ inputs.candidate_ref }}
+          ref: ${{ inputs.candidate_ref || github.event.pull_request.head.sha }}
+          persist-credentials: false
       - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
         with:
           go-version: 1.26.11
@@ -44,8 +49,8 @@ jobs:
       - name: Bind source and verify the fixed package
         shell: bash
         env:
-          SOURCE_COMMIT: ${{ inputs.candidate_ref }}
-          VERSION: ${{ inputs.version }}
+          SOURCE_COMMIT: ${{ inputs.candidate_ref || github.event.pull_request.head.sha }}
+          VERSION: ${{ inputs.version || 'v0.0.0-alpha.0' }}
         run: |
           [[ "$SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ ]]
           test "$(git rev-parse HEAD)" = "$SOURCE_COMMIT"
@@ -55,7 +60,7 @@ jobs:
           python scripts/go_series_release.py "$SMOKE_MODE" --target mariadb12 --version "$VERSION"
   publish:
     needs: verify
-    if: inputs.operation == 'release'
+    if: github.event_name == 'workflow_dispatch' && inputs.operation == 'release'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:

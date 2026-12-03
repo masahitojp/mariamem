@@ -172,10 +172,16 @@ def test_go_fixed_series_release_verifies_before_publishing_and_smokes_same_matr
     assert operation['options'] == ['verify', 'release']
     jobs = model['jobs']
     assert jobs['publish']['needs'] == 'verify'
-    assert jobs['publish']['if'] == "inputs.operation == 'release'"
+    assert jobs['publish']['if'] == "github.event_name == 'workflow_dispatch' && inputs.operation == 'release'"
     assert jobs['publish']['permissions'] == {'contents': 'write'}
     assert jobs['public_smoke']['needs'] == 'publish'
     assert jobs['verify']['env']['SMOKE_MODE'] == 'candidate'
+    assert events(model)['pull_request'] == {'branches': ['main'], 'types': ['labeled']}
+    assert jobs['verify']['if'] == "github.event_name == 'workflow_dispatch' || github.event.label.name == 'verification'"
+    checkout = next(step for step in jobs['verify']['steps'] if action(step, 'actions/checkout'))
+    assert checkout['with']['ref'] == '${{ inputs.candidate_ref || github.event.pull_request.head.sha }}'
+    assert checkout['with']['persist-credentials'] is False
+    assert model['permissions'] == {'contents': 'read'}
     assert jobs['public_smoke']['env']['SMOKE_MODE'] == 'published'
     expected = {'ubuntu-24.04', 'ubuntu-24.04-arm', 'macos-15', 'windows-2025', 'windows-11-arm'}
     for name in ('verify', 'public_smoke'):
