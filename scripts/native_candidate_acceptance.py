@@ -55,7 +55,8 @@ def accept_worker_failure(env):
     name = 'TestBackendFailureImmediateDoneWaitsForExecution'
     result = subprocess.run(['go', 'test', '-json', '-count=1', '-timeout=2m',
                              '-run', '^' + name + '$', './internal/nativewire'],
-                            cwd=ROOT, env=env, text=True, stdout=subprocess.PIPE, timeout=600)
+                            cwd=ROOT, env={**env, 'GOWORK': str(ROOT / 'go.work')} if (ROOT / 'go.work').is_file() else env,
+                            text=True, stdout=subprocess.PIPE, timeout=600)
     print(result.stdout, end='')
     result.check_returncode()
     if not any(event.get('Test') == name and event['Action'] == 'pass'

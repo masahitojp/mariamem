@@ -78,7 +78,7 @@ def test_publication_job_gate_and_handoff():
     assert operation['default'] == 'verify'
     assert operation['options'] == ['verify', 'release', 'public-smoke-recovery']
     assert publication['if'] == ("always() && !cancelled() && inputs.operation == 'release' && "
-                                 "needs.resolve.result == 'success' && "
+                                 "needs.resolve.result == 'success' && needs.go_distribution.result == 'success' && "
                                  "((needs.resolve.outputs.six_target == 'true' && needs.preview-aggregate.result == 'success') || "
                                  "(needs.resolve.outputs.six_target != 'true' && needs.aggregate.result == 'success'))")
     assert publication['permissions']['contents'] == 'write'
@@ -163,3 +163,33 @@ def test_release_feature_gate_executes_the_tested_helper():
     workflow = (ROOT / '.github/workflows/release-candidate-ready.yml').read_text()
     assert 'run: python candidate-source/scripts/release_features.py gate' in workflow
     assert 'NEEDS_JSON: ${{ toJSON(needs) }}' in workflow
+
+
+def test_go_fixed_series_release_verifies_before_publishing_and_smokes_same_matrix():
+    model = load(ROOT / '.github/workflows/go-series-release.yml')
+    operation = events(model)['workflow_dispatch']['inputs']['operation']
+    assert operation['default'] == 'verify'
+    assert operation['options'] == ['verify', 'release']
+    jobs = model['jobs']
+    assert jobs['publish']['needs'] == 'verify'
+    assert jobs['publish']['if'] == "github.event_name == 'workflow_dispatch' && inputs.operation == 'release'"
+    assert jobs['publish']['permissions'] == {'contents': 'write'}
+    assert jobs['public_smoke']['needs'] == 'publish'
+    assert jobs['verify']['env']['SMOKE_MODE'] == 'candidate'
+    assert events(model)['pull_request'] == {'branches': ['main'], 'types': ['labeled']}
+    assert jobs['verify']['if'] == "github.event_name == 'workflow_dispatch' || github.event.label.name == 'verification'"
+    checkout = next(step for step in jobs['verify']['steps'] if action(step, 'actions/checkout'))
+    assert checkout['with']['ref'] == '${{ inputs.candidate_ref || github.event.pull_request.head.sha }}'
+    assert checkout['with']['persist-credentials'] is False
+    assert checkout['env'] == {
+        'GIT_CONFIG_COUNT': 1,
+        'GIT_CONFIG_KEY_0': 'core.autocrlf',
+        'GIT_CONFIG_VALUE_0': 'false',
+    }
+    assert model['permissions'] == {'contents': 'read'}
+    assert jobs['public_smoke']['env']['SMOKE_MODE'] == 'published'
+    expected = {'ubuntu-24.04', 'ubuntu-24.04-arm', 'macos-15', 'windows-2025', 'windows-11-arm'}
+    for name in ('verify', 'public_smoke'):
+        assert set(jobs[name]['strategy']['matrix']['runner']) == expected
+    scripts = '\n'.join(step.get('run', '') for step in jobs['publish']['steps'])
+    assert 'tags --target mariadb12' in scripts

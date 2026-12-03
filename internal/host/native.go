@@ -13,10 +13,8 @@ import (
 	"github.com/masahitojp/mariamem/internal/artifacts"
 	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
-	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/nativewire"
 	"github.com/masahitojp/mariamem/internal/prepared"
-	"github.com/masahitojp/mariamem/internal/runtimekind"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
 )
@@ -34,16 +32,6 @@ type StartOptions struct {
 	SQLMode *string
 }
 
-// StartGenerated starts the compiled generated-Go guest over the B1 native wire contract.
-func StartGenerated(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer) (Service, error) {
-	return StartGeneratedWithOptions(ctx, restore, timeout, stderr, StartOptions{})
-}
-
-// StartGeneratedWithOptions starts the compiled generated-Go guest with explicit startup options.
-func StartGeneratedWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, opts StartOptions) (Service, error) {
-	return StartNativeGeneratedWithOptions(ctx, restore, timeout, stderr, opts)
-}
-
 // Native connects one opaque native core to the existing owner service. It owns
 // neither a fork pool nor Live generations. Runtime construction stays injected.
 type Native struct {
@@ -54,21 +42,6 @@ type Native struct {
 }
 
 var _ Service = (*Native)(nil)
-
-func StartNativeGenerated(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer) (Service, error) {
-	return StartNativeGeneratedWithOptions(ctx, restore, timeout, stderr, StartOptions{})
-}
-
-func StartNativeGeneratedWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, opts StartOptions) (Service, error) {
-	return StartNativeWithOptions(ctx, restore, timeout, stderr, runtimekind.GuestSHA256, func(x nativewire.Execution) <-chan error {
-		return generatedgo.StartWireInstance(x.Input, x.Output, x.Stderr, "", x.Restore, x.GuestTiming, x.Failure, x.Epoch, &generatedgo.WireLifecycle{
-			Capture:         x.Capture,
-			Approval:        x.Approval,
-			OnStopped:       x.Stopped,
-			BindGuestTiming: x.BindGuestTiming,
-		})
-	}, opts)
-}
 
 func StartNative(ctx context.Context, restore *snapshot.Owned, timeout time.Duration, stderr io.Writer, build string, runner nativewire.Runner) (Service, error) {
 	return StartNativeWithOptions(ctx, restore, timeout, stderr, build, runner, StartOptions{})

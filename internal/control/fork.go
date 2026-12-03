@@ -7,6 +7,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"os"
 	"path/filepath"
 	"strings"
@@ -14,7 +15,6 @@ import (
 	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/forklimit"
-	"github.com/masahitojp/mariamem/internal/runtimekind"
 )
 
 type reservation struct {
@@ -340,7 +340,7 @@ func (m *manager) exportReserved(ctx context.Context, r Request) (map[string]any
 	}
 	a.path = r.TransferPath
 	payload := filepath.Join(r.TransferPath, "payload")
-	if err := b.owned.Handoff(payload, runtimekind.GuestSHA256); err != nil {
+	if err := b.owned.Handoff(payload, binding.GuestSHA256); err != nil {
 		return fail(disposal.RemoveAfter(err, r.TransferPath))
 	}
 	m.mu.Lock()

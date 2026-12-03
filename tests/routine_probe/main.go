@@ -8,6 +8,7 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"os"
 	"path/filepath"
 	"reflect"
@@ -81,7 +82,7 @@ func public(ctx context.Context) {
 }
 func cleanup(ctx context.Context, mutation string) map[string]any {
 	var logs bytes.Buffer
-	s, err := host.StartGenerated(ctx, nil, 30*time.Second, &logs)
+	s, err := binding.StartGenerated(ctx, nil, 30*time.Second, &logs)
 	must(err)
 	defer s.Close(ctx)
 	q := connect(s.Port())
@@ -97,7 +98,7 @@ func cleanup(ctx context.Context, mutation string) map[string]any {
 	dirsBefore, err := filepath.Glob(filepath.Join(os.TempDir(), "mariamem-transfer-*"))
 	must(err)
 	logs.Reset()
-	failed, err := host.StartGenerated(ctx, owned, 30*time.Second, &logs)
+	failed, err := binding.StartGenerated(ctx, owned, 30*time.Second, &logs)
 	check(err != nil && failed == nil, "incompatible baseline published a server")
 	check(strings.Contains(err.Error(), "routine_bootstrap"), "missing actionable bootstrap diagnostic: "+err.Error())
 	after := base.MemoryMappingStats()
@@ -126,7 +127,7 @@ func main() {
 	initial := base.MemoryMappingStats()
 	public(ctx)
 	var healthyLogs bytes.Buffer
-	healthy, err := host.StartGenerated(ctx, nil, 30*time.Second, &healthyLogs)
+	healthy, err := binding.StartGenerated(ctx, nil, 30*time.Second, &healthyLogs)
 	must(err)
 	healthySQL := connect(healthy.Port())
 	var cases []map[string]any

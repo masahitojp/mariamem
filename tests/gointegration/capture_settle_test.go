@@ -9,6 +9,7 @@ import (
 	"encoding/binary"
 	"errors"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"io"
 	"net"
 	"strings"
@@ -216,7 +217,7 @@ func TestSnapshotRollbackActualGuestHeldAckSucceedsAndPreservesPreTxValue(t *tes
 		}
 		defer owned.Close()
 		var forkStderr bytes.Buffer
-		forkSvc, err := host.StartGenerated(ctx, owned, 0, &forkStderr)
+		forkSvc, err := binding.StartGenerated(ctx, owned, 0, &forkStderr)
 		if err != nil {
 			resCh <- snapResult{true, consumed, fmt.Errorf("fork start failed: %w\n%s", err, forkStderr.String()), -1}
 			return
@@ -397,7 +398,7 @@ func TestSnapshotRollbackActualGuestPostWritePositiveOutBytesSucceeds(t *testing
 		}
 		defer owned.Close()
 		var forkStderr bytes.Buffer
-		forkSvc, err := host.StartGenerated(ctx, owned, 0, &forkStderr)
+		forkSvc, err := binding.StartGenerated(ctx, owned, 0, &forkStderr)
 		if err != nil {
 			resCh <- snapResult{true, consumed, fmt.Errorf("fork start failed: %w\n%s", err, forkStderr.String()), -1}
 			return

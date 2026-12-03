@@ -529,3 +529,16 @@ in a clean normal clone and build with Go1.26.10, CGO_ENABLED=0 and `-trimpath`,
 without `-s -w` (and without inherited stripping GOFLAGS). Keep this diagnostic
 build distinct from the published wheel/hash; never relabel it as shipped bytes
 or remove positive-symbol checks from the attribution audit.
+
+## Go MariaDB 12 module
+
+The Go MariaDB 12 release workflow takes the exact candidate commit and a Go
+version. It verifies the fixed module on the supported Go platforms.
+`verify` stops after verification. `release` publishes the dependency tags
+and `mariadb12/<version>`, then checks that an external Go consumer can fetch
+and run the published module. The usual release workflow owns the root tag.
+
+The dependency versions are pinned in the modules' `go.mod` files. Advance a
+dependency's version when its module contents change. A retry reuses a tag
+only when its commit or its pinned dependency contents match the candidate;
+a conflicting tag stops publication.

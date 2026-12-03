@@ -1,0 +1,15 @@
+go 1.26.0
+
+use (
+	.
+	./internal
+	./internal/control
+	./internal/generatedgo
+	./mariadb12
+)
+
+replace github.com/masahitojp/mariamem/internal v0.1.0 => ./internal
+
+replace github.com/masahitojp/mariamem/internal/control v0.1.0 => ./internal/control
+
+replace github.com/masahitojp/mariamem/internal/generatedgo v0.1.0 => ./internal/generatedgo

@@ -716,9 +716,31 @@ jobs:
             candidate-source/build/release/qualification.json
           if-no-files-found: warn
           retention-days: 14
+  go_distribution:
+    needs: resolve
+    if: inputs.operation == 'verify' || inputs.operation == 'release'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ needs.resolve.outputs.source_sha }}
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - name: Verify selected Go guest from an empty module cache
+        run: |
+          if [ -f scripts/go_series_release.py ]; then
+            version=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
+            python scripts/go_series_release.py candidate --target default --version "$version"
+          fi
   publication:
-    needs: [resolve, aggregate, preview-aggregate]
-    if: always() && !cancelled() && inputs.operation == 'release' && needs.resolve.result == 'success' && ((needs.resolve.outputs.six_target == 'true' && needs.preview-aggregate.result == 'success') || (needs.resolve.outputs.six_target != 'true' && needs.aggregate.result == 'success'))
+    needs: [resolve, aggregate, preview-aggregate, go_distribution]
+    if: always() && !cancelled() && inputs.operation == 'release' && needs.resolve.result == 'success' && needs.go_distribution.result == 'success' && ((needs.resolve.outputs.six_target == 'true' && needs.preview-aggregate.result == 'success') || (needs.resolve.outputs.six_target != 'true' && needs.aggregate.result == 'success'))
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
@@ -935,6 +957,30 @@ jobs:
           args=(--publication publication-input/ci-publication.json --target "$TARGET" --source "$SOURCE_SHA" --repository "$GITHUB_REPOSITORY")
           if [ "$TARGET" = ubuntu24.04-x86_64 ]; then args+=(--go-source "$PWD/candidate-source"); fi
           python scripts/six_target_public_smoke.py "${args[@]}"
+
+  go_distribution_public_smoke:
+    needs: [resolve, publication]
+    if: inputs.operation == 'release' && needs.publication.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ needs.resolve.outputs.source_sha }}
+          fetch-depth: 0
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - name: Verify published Go guest from an empty module cache
+        run: |
+          if [ -f scripts/go_series_release.py ]; then
+            version=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
+            python scripts/go_series_release.py published --target default --version "$version"
+          fi
 
   pypi_verify:
     if: ${{ !inputs.additional_v062 && (inputs.operation == 'verify' && inputs.published_tag != '') }}

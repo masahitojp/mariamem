@@ -9,6 +9,7 @@ import (
 	"errors"
 	"flag"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"io"
 	"os"
 	"os/signal"
@@ -20,7 +21,6 @@ import (
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/host"
-	"github.com/masahitojp/mariamem/internal/runtimekind"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 )
 
@@ -37,7 +37,7 @@ type incoming struct {
 	terminal bool
 }
 
-var startStandaloneHost = host.StartGeneratedWithOptions
+var startStandaloneHost = binding.StartGeneratedWithOptions
 
 func run() error {
 	return runArgs(os.Args[1:], os.Stdout)
@@ -74,7 +74,7 @@ func runArgs(args []string, stdout io.Writer) error {
 		if sqlModeSet {
 			return errors.New("--sql-mode cannot be combined with --snapshot-info")
 		}
-		return json.NewEncoder(stdout).Encode(map[string]any{"wasm_sha256": runtimekind.GuestSHA256, "snapshot_version": 1})
+		return json.NewEncoder(stdout).Encode(map[string]any{"wasm_sha256": binding.GuestSHA256, "snapshot_version": 1})
 	}
 	if *queryTimeout <= 0 || *startupTimeout <= 0 || *shutdownTimeout <= 0 {
 		return errors.New("timeouts must be positive")
@@ -99,10 +99,10 @@ func runArgs(args []string, stdout io.Writer) error {
 		err = json.NewDecoder(io.LimitReader(f, 1<<20)).Decode(&handoff)
 		err = errors.Join(err, f.Close())
 		if err == nil {
-			backing, err = snapshot.ReceiveInherited(handoff, runtimekind.GuestSHA256)
+			backing, err = snapshot.ReceiveInherited(handoff, binding.GuestSHA256)
 		}
 	} else if *restore != "" {
-		backing, err = snapshot.Import(*restore, runtimekind.GuestSHA256)
+		backing, err = snapshot.Import(*restore, binding.GuestSHA256)
 	}
 	if err != nil {
 		return err
@@ -259,7 +259,7 @@ func runArgs(args []string, stdout io.Writer) error {
 	}
 }
 func main() {
-	if len(os.Args) > 2 && os.Args[1] == "run" && os.Args[2] == runtimekind.GuestSHA256 {
+	if len(os.Args) > 2 && os.Args[1] == "run" && os.Args[2] == binding.GuestSHA256 {
 		generatedgo.Run(os.Args)
 		return
 	}

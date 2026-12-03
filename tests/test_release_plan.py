@@ -104,7 +104,7 @@ def job_condition(job):
 
 
 def runs_job(job, result, *, aggregate='success', preview_aggregate='skipped', publication='success',
-             resolve='success', candidate_result='success', cancelled=False, ancestors_skipped=False):
+             resolve='success', candidate_result='success', go_distribution='success', cancelled=False, ancestors_skipped=False):
     # Evaluate the actual, small boolean Actions expression. Model the implicit
     # success() guard too: the old workflow would fail the skipped-ancestor test.
     expression = job_condition(job)
@@ -115,6 +115,7 @@ def runs_job(job, result, *, aggregate='success', preview_aggregate='skipped', p
               'needs.resolve.result': resolve, 'needs.aggregate.result': aggregate,
               'needs.preview-aggregate.result': preview_aggregate,
               'needs.publication.result': publication,
+              'needs.go_distribution.result': go_distribution,
               'needs.candidate_darwin.result': candidate_result,
               'needs.candidate_ubuntu.result': candidate_result}
     for key, value in values.items():
@@ -251,6 +252,7 @@ def test_failed_partial_restore_discards_scratch_before_full_fallback(candidate,
 def test_not_ready_or_cancelled_never_publishes(mode):
     result = {'operation': 'release', 'mode': mode}
     assert not runs_job('publication', result, aggregate='failure', ancestors_skipped=mode != 'full')
+    assert not runs_job('publication', result, go_distribution='failure', ancestors_skipped=mode != 'full')
     assert not runs_job('publication', result, resolve='failure')
     assert not runs_job('publication', result, cancelled=True)
     assert not runs_job('public_smoke', result, publication='skipped')

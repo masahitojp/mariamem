@@ -37,6 +37,12 @@ jobs:
           cache-dependency-path: |
             go.mod
             go.sum
+            go.work
+            go.work.sum
+            internal/**/go.mod
+            internal/**/go.sum
+            mariadb12/go.mod
+            mariadb12/go.sum
       - name: Share Go compiler cache and discard restored test results
         if: steps.diff.outputs.check_scope == 'full'
         shell: bash

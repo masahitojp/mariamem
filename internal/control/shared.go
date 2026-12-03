@@ -10,6 +10,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"io"
 	"os"
 	"strings"
@@ -22,7 +23,6 @@ import (
 	"github.com/masahitojp/mariamem/internal/host"
 	endpoint "github.com/masahitojp/mariamem/internal/live"
 	"github.com/masahitojp/mariamem/internal/nativewire"
-	"github.com/masahitojp/mariamem/internal/runtimekind"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 )
 
@@ -158,7 +158,8 @@ func (d *db) logs() string {
 	return string(b)
 }
 func (m *manager) next() uint64 { m.seq++; return m.seq }
-var startHost = host.StartGeneratedWithOptions
+
+var startHost = binding.StartGeneratedWithOptions
 
 func decodeSQLMode(raw json.RawMessage) (*string, error) {
 	trimmed := strings.TrimSpace(string(raw))
@@ -285,7 +286,7 @@ func (m *manager) call(ctx context.Context, r Request) (result map[string]any, e
 			return invalid("sql_mode", e)
 		}
 		if r.TransferPath != "" {
-			b, e := snapshot.Import(r.TransferPath, runtimekind.GuestSHA256)
+			b, e := snapshot.Import(r.TransferPath, binding.GuestSHA256)
 			if e != nil {
 				return nil, e
 			}
@@ -519,7 +520,7 @@ func runWith(parent context.Context, in io.Reader, out io.Writer, m *manager, op
 	var encMu sync.Mutex
 	enc := json.NewEncoder(out)
 	send := func(v any) error { encMu.Lock(); defer encMu.Unlock(); return enc.Encode(v) }
-	if e := send(map[string]any{"event": "ready", "protocol": 2, "capabilities": []string{"live-v1", "fork-limit-v1", "keep-database-v1", "sql-mode-v1"}, "pid": os.Getpid(), "guest_sha256": runtimekind.GuestSHA256}); e != nil {
+	if e := send(map[string]any{"event": "ready", "protocol": 2, "capabilities": []string{"live-v1", "fork-limit-v1", "keep-database-v1", "sql-mode-v1"}, "pid": os.Getpid(), "guest_sha256": binding.GuestSHA256}); e != nil {
 		return e
 	}
 	messages := make(chan Request)
