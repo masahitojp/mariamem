@@ -9,6 +9,10 @@ from workflow_model import parse, events, steps, commands, action, local_workflo
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ['check', 'live-host', 'dump-import-productization', 'django-lifecycle']
+ROOT_CACHE_INPUTS = ('go.mod', 'go.sum')
+CHECK_CACHE_INPUTS = (*ROOT_CACHE_INPUTS, 'go.work', 'go.work.sum',
+                      'internal/**/go.mod', 'internal/**/go.sum',
+                      'mariadb12/go.mod', 'mariadb12/go.sum')
 
 
 def validate_cancellation(text):
@@ -38,7 +42,7 @@ def validate_caches(text, name):
         for _, setup in setups:
             assert setup['with']['cache'] is True
             paths = tuple(setup['with']['cache-dependency-path'].split())
-            assert paths == ('go.mod', 'go.sum')
+            assert paths == (CHECK_CACHE_INPUTS if name == 'check' else ROOT_CACHE_INPUTS)
             namespaces.append(paths)
         assert 'cache-hit' not in str(block)
         assert 'echo "GOCACHE=$(go env GOCACHE)" >> "$GITHUB_ENV"' in execution
@@ -89,6 +93,13 @@ def test_cache_regressions_are_detected(before, after):
     text = (ROOT/'.github/workflows/live-host.yml').read_text()
     with pytest.raises(AssertionError):
         validate_caches(text.replace(before, after), 'live-host')
+
+
+@pytest.mark.parametrize('path', CHECK_CACHE_INPUTS[len(ROOT_CACHE_INPUTS):])
+def test_check_cache_requires_workspace_and_series_inputs(path):
+    text = (ROOT/'.github/workflows/check.yml').read_text()
+    with pytest.raises(AssertionError):
+        validate_caches(text.replace(f'            {path}\n', ''), 'check')
 
 
 def test_cache_export_preserves_paths_with_spaces_and_invalidates_results(tmp_path):
