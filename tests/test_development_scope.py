@@ -266,10 +266,10 @@ def test_daily_product_checks_and_release_complete_checks_have_separate_owners(m
         assert options['env']['MARIAMEM_VET_PROFILE'] == profile
         assert '-vet=off' in tests
         if profile == 'daily':
-            assert tests[-4:] == vet[-4:] == verify.DAILY_GO_PACKAGES
+            assert tests[-len(verify.DAILY_GO_PACKAGES):] == vet[-len(verify.DAILY_GO_PACKAGES):] == verify.DAILY_GO_PACKAGES
             assert '-vet=off' in tests and './...' not in tests
         else:
-            assert tests[-1] == vet[-1] == './...'
+            assert tests[-len(verify.MODULE_PACKAGES)-1:] == vet[-len(verify.MODULE_PACKAGES)-1:] == ['./...', *verify.MODULE_PACKAGES]
         assert any('scripts/verify_generated_runtime.py' in a for a, _ in calls)
 
 

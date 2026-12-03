@@ -172,6 +172,10 @@ def publish(root, commit, repository, notes=None, dry_run=False, ready_path=None
         if dry_run:
             report.update(status="DRY_RUN", stage="complete")
             return report
+        if (root / "mariadb12/go.mod").is_file():
+            from go_series_release import ensure_tags
+            report["stage"] = "go-dependency-tags"
+            report["go_tags"] = ensure_tags(root, "default", tag, repository, include_target=False)
         report["stage"] = "tag"
         command(["git", "tag", "-a", tag, commit, "-m", f"mariamem {tag}"], root)
         require(command(["git", "rev-parse", tag + "^{commit}"], root) == commit, "local tag target differs")

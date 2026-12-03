@@ -1,0 +1,75 @@
+name: Go MariaDB 12 release
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        required: true
+        default: verify
+        options: [verify, release]
+      candidate_ref:
+        description: Exact source commit
+        type: string
+        required: true
+      version:
+        description: Go version to verify or publish (with leading v)
+        type: string
+        required: true
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ inputs.candidate_ref }}
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - name: Bind source and verify the fixed package
+        env:
+          SOURCE_COMMIT: ${{ inputs.candidate_ref }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          [[ "$SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$SOURCE_COMMIT"
+          test "$(git cat-file -t "$SOURCE_COMMIT")" = commit
+          python scripts/verify_generated_runtime.py
+          python scripts/generate_go_series.py --series 12 --check
+          python scripts/go_series_release.py candidate --target mariadb12 --version "$VERSION"
+  publish:
+    needs: verify
+    if: inputs.operation == 'release'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: mariamem-release-publication
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ inputs.candidate_ref }}
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - name: Publish dependencies and smoke the fixed module
+        env:
+          SOURCE_COMMIT: ${{ inputs.candidate_ref }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$SOURCE_COMMIT"
+          python scripts/go_series_release.py tags --target mariadb12 --version "$VERSION" --repository "$GITHUB_REPOSITORY"
+          python scripts/go_series_release.py published --target mariadb12 --version "$VERSION"

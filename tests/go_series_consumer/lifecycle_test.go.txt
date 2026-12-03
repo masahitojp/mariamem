@@ -1,0 +1,98 @@
+package probe
+
+import (
+	"context"
+	"database/sql"
+	"errors"
+	_ "github.com/go-sql-driver/mysql"
+	selected "github.com/masahitojp/mariamem"
+	helpers "github.com/masahitojp/mariamem/mariamemtest"
+	"os"
+	"reflect"
+	"strings"
+	"testing"
+	"time"
+)
+
+func version(t *testing.T, db *sql.DB) {
+	t.Helper()
+	var value string
+	if err := db.QueryRow("select version()").Scan(&value); err != nil || !strings.HasPrefix(value, os.Getenv("MARIAMEM_EXPECT_GUEST")+"-") {
+		t.Fatalf("version=%q err=%v", value, err)
+	}
+	t.Log(value)
+}
+func dsn(t *testing.T, connection string) {
+	db, err := sql.Open("mysql", connection)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer db.Close()
+	version(t, db)
+}
+func TestPublicTypes(t *testing.T) {
+	for _, item := range []any{selected.Options{}, selected.Database{}, selected.Snapshot{}, selected.SnapshotOptions{}, selected.Live{}, selected.ResetOptions{}, selected.ConnectionInfo{}, selected.CloseHandle{}, selected.HostError{}} {
+		typ := reflect.TypeOf(item)
+		if typ.PkgPath() != "github.com/masahitojp/mariamem" {
+			t.Fatalf("%s path=%s", typ.Name(), typ.PkgPath())
+		}
+	}
+	for _, item := range []any{helpers.Options{}, helpers.Fixture{}, helpers.Error{}, helpers.HTTPConfig{}, helpers.HTTPFixture{}, helpers.HTTPCase{}, helpers.HTTPPanic{}, helpers.HTTPEntryError{}} {
+		typ := reflect.TypeOf(item)
+		if typ.PkgPath() != "github.com/masahitojp/mariamem/mariamemtest" {
+			t.Fatalf("%s path=%s", typ.Name(), typ.PkgPath())
+		}
+	}
+	_, err := selected.Start(context.Background(), selected.Options{NativeDir: "probe-invalid"})
+	var public *selected.HostError
+	if !errors.As(err, &public) {
+		t.Fatalf("public host error: %T %v", err, err)
+	}
+}
+func TestLifecycle(t *testing.T) {
+	ctx, cancel := context.WithTimeout(context.Background(), 90*time.Second)
+	defer cancel()
+	d, err := selected.Start(ctx, selected.Options{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer d.Close()
+	t.Logf("public type path=%s", reflect.TypeOf(*d).PkgPath())
+	dsn(t, d.DSN())
+	if err = d.WaitDisconnected(ctx); err != nil {
+		t.Fatal(err)
+	}
+	s, err := d.Snapshot(ctx, selected.SnapshotOptions{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer s.Close()
+	child, err := s.Fork(ctx)
+	if err != nil {
+		t.Fatal(err)
+	}
+	dsn(t, child.DSN())
+	if err = child.Close(); err != nil {
+		t.Fatal(err)
+	}
+	live, err := s.Live(ctx)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer live.Close()
+	dsn(t, live.DSN())
+	if err = live.Reset(ctx, selected.ResetOptions{}); err != nil {
+		t.Fatal(err)
+	}
+	dsn(t, live.DSN())
+	fixture, err := helpers.New(ctx, helpers.Options{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() {
+		if err := fixture.Close(); err != nil {
+			t.Error(err)
+		}
+	})
+	t.Run("fixture", func(t *testing.T) { version(t, fixture.DB(t)) })
+}

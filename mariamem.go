@@ -25,6 +25,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/masahitojp/mariamem/internal/generatedgo/binding"
 	"net"
 	"os"
 	"sync"
@@ -36,7 +37,6 @@ import (
 	"github.com/masahitojp/mariamem/internal/forklimit"
 	"github.com/masahitojp/mariamem/internal/host"
 	"github.com/masahitojp/mariamem/internal/nativewire"
-	"github.com/masahitojp/mariamem/internal/runtimekind"
 	stored "github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
 )
@@ -106,7 +106,7 @@ func start(ctx context.Context, opts Options, restore *stored.Owned) (*Database,
 	return startLeased(ctx, opts, restore, nil)
 }
 
-var startGeneratedHost = host.StartGeneratedWithOptions
+var startGeneratedHost = binding.StartGeneratedWithOptions
 
 func isSQLModeInvalid(err error) bool {
 	var detail *diagnostic.Error
@@ -141,7 +141,7 @@ func startLeased(ctx context.Context, opts Options, restore *stored.Owned, lease
 	if err = artifacts.ValidatePlatform(ctx); err != nil {
 		return nil, hostError(err, "platform", false)
 	}
-	db := &Database{opts: opts, build: runtimekind.GuestSHA256, lease: lease}
+	db := &Database{opts: opts, build: binding.GuestSHA256, lease: lease}
 	startup, cancel := context.WithTimeout(ctx, opts.StartupTimeout)
 	defer cancel()
 	timing.Mark(ctx, "host_starting")

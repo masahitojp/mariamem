@@ -78,7 +78,7 @@ def test_publication_job_gate_and_handoff():
     assert operation['default'] == 'verify'
     assert operation['options'] == ['verify', 'release', 'public-smoke-recovery']
     assert publication['if'] == ("always() && !cancelled() && inputs.operation == 'release' && "
-                                 "needs.resolve.result == 'success' && "
+                                 "needs.resolve.result == 'success' && needs.go_distribution.result == 'success' && "
                                  "((needs.resolve.outputs.six_target == 'true' && needs.preview-aggregate.result == 'success') || "
                                  "(needs.resolve.outputs.six_target != 'true' && needs.aggregate.result == 'success'))")
     assert publication['permissions']['contents'] == 'write'

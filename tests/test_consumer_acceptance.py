@@ -100,6 +100,8 @@ def test_embedded_layout_is_in_proxy_identity_and_installed_byte_checks(tmp_path
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(repository / name, path)
+    # Retain coverage for pre-split tags whose root owns the embedded image.
+    (root / 'go.mod').write_text(f'module {MODULE}\n\ngo 1.26.0\n')
     identity = source_identity(root)
     proxy = prepare_proxy(root, tmp_path / 'work', TAG)
     with zipfile.ZipFile(proxy / MODULE / '@v' / (TAG + '.zip')) as archive:

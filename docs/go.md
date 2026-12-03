@@ -298,3 +298,16 @@ Pass `mariamem.SQLMode("")` to clear all flags (or `nil` to keep MariaDB's
 default). `mariamemtest.Options.DatabaseOptions.SQLMode` uses the same setting.
 See [startup `sql_mode` reference](go-reference.md#startup-sql_mode) for
 inheritance and rejected modes.
+
+## Fixed MariaDB series source
+
+The root Go package follows the latest supported MariaDB LTS. The
+`github.com/masahitojp/mariamem/mariadb12` module and its
+`mariamemtest` subpackage are the fixed-series paths for MariaDB 12. Their
+release versions are listed independently of the root module.
+
+For repository changes, edit the root API and test helper sources and run
+`python scripts/generate_go_series.py --series 12` with the project's Go
+toolchain. CI compares the generated Go sources with the checked-in files.
+The repository's Go workspace resolves local modules for development.
+External consumer checks use standalone modules and a fresh module cache.

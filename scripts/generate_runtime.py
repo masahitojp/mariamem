@@ -20,6 +20,9 @@ OLD = 'example.com/mariamem-spike/generated'
 NEW = 'github.com/masahitojp/mariamem/internal/generatedgo/code'
 # Canonical installer ownership boundary; the verifier consumes this same list.
 HANDWRITTEN_FILES = (
+    'go.mod',
+    'go.sum',
+    'binding/binding.go',
     'code/base/static_pages.go',
     'code/base/static_pages_test.go',
     'image/image.go',

@@ -40,7 +40,8 @@ def run(argv, *, env=None):
                          ROOT/(GENERATED / 'provenance.json')])
 
 
-DAILY_GO_PACKAGES = [".", "./cmd/...", "./internal/...", "./mariamemtest/..."]
+MODULE_PACKAGES = ["./internal/...", "./internal/control/...", "./internal/generatedgo/...", "./mariadb12/..."]
+DAILY_GO_PACKAGES = [".", "./cmd/...", "./mariamemtest/...", *MODULE_PACKAGES]
 
 
 def check(scope="full", *, profile="full"):
@@ -63,13 +64,14 @@ def check(scope="full", *, profile="full"):
         return
     run([sys.executable, "scripts/check_version.py"])
     run([sys.executable, "scripts/verify_generated_runtime.py"])
+    run([sys.executable, "scripts/generate_go_series.py", "--series", "12", "--check"])
     env = os.environ.copy()
     env.pop("MARIAMEM_TEST_HOST", None)
     env.pop("MARIAMEM_ROUTING_HOST", None)
     env.pop("MARIAMEM_NATIVE_DIR", None)
     env["PYTHONPATH"] = str(ROOT / "python")
     run([sys.executable, "-m", "pytest", *SOURCE_TESTS, "-q"], env=env)
-    packages = DAILY_GO_PACKAGES if profile == "daily" else ["./..."]
+    packages = DAILY_GO_PACKAGES if profile == "daily" else ["./...", *MODULE_PACKAGES]
     # Both profiles have an explicit vet owner below; avoid the default subset.
     run(["go", "test", "-p", "1", "-vet=off", *packages])
     # wasm2go emits dead structured-control fallthrough. Retain every other

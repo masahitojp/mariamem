@@ -1,0 +1,34 @@
+package probe
+
+import (
+	"context"
+	"database/sql"
+	selected "github.com/masahitojp/mariamem"
+	helpers "github.com/masahitojp/mariamem/mariamemtest"
+	"testing"
+)
+
+type app struct{}
+
+func (*app) BaseURL() string                        { return "http://127.0.0.1" }
+func (*app) Identity() string                       { return "probe" }
+func (*app) QuiesceAndRetire(context.Context) error { return nil }
+func (*app) StopReap(context.Context) error         { return nil }
+func TestHTTPHelper(t *testing.T) {
+	helpers.NewHTTP(t, helpers.HTTPConfig{
+		SoleWorkSource: true,
+		Prepare: func(ctx context.Context, d *selected.Database) error {
+			db, err := sql.Open("mysql", d.DSN())
+			if err != nil {
+				return err
+			}
+			defer db.Close()
+			version(t, db)
+			return nil
+		},
+		StartReady: func(_ context.Context, _ selected.ConnectionInfo, register func(helpers.HTTPApp) error) (helpers.HTTPApp, error) {
+			a := &app{}
+			return a, register(a)
+		},
+	})
+}

@@ -40,6 +40,7 @@ WORKFLOW_SCOPES = {
     '.github/workflows/shutdown-candidate.yml': 'python',
     '.github/workflows/check.yml': 'python',
     '.github/workflows/release-candidate-ready.yml': 'python',
+    ".github/workflows/go-series-release.yml": "python",
     '.github/workflows/v044-product-validation.yml': 'python',
     '.github/workflows/live-host.yml': 'python',
     '.github/workflows/dump-import-productization.yml': 'python',
