@@ -233,7 +233,7 @@ The earlier local-only observations above are historical. GORM passed
 [run 36582171063](https://github.com/masahitojp/mariamem/actions/runs/36582171063),
 source `872fdea882ad82540ffe32e14e506ff67b2d10c3`, without framework-specific
 workarounds. Committed CRUD isolation, normal pools and lifecycle cleanup passed
-on both platforms. See [v0.3 acceptance](v03-acceptance.md) for artifact identity,
+on both platforms. See [v0.3 acceptance](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v03-acceptance.md) for artifact identity,
 related regression checks and the dedicated audit-readiness conclusion.
 This closes the two-platform dogfood acceptance gap; it does not broaden the
 supported framework/version matrix or establish a Snapshot/Fork speed advantage.

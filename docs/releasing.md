@@ -2,8 +2,8 @@
 
 This guide covers `v0.7.1`; the Python version is `0.7.1`.
 Its [versioned notes](../release/NOTES-v0.7.1.md) describe shipped scope and
-limitations; [project status](project-status.md#additional-062-distribution-169) records
-its successful Release CI and public smoke. The procedure below applies to
+limitations; [Project status](project-status.md#current-published-release)
+links the exact release and its acceptance. The procedure below applies to
 the next human-selected candidate; preparation alone is not qualification.
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
@@ -67,8 +67,8 @@ URL, exact SHA and operation immediately after submission and stops.
 
 Prepare a human-selected version with the repository release skill. Submit using
 `<venv>/bin/python scripts/release_prepare.py submit vX.Y.Z`.
-Go 1.26.10 is the 0.6.2 build toolchain (GO-2026-6809); the module minimum
-remains Go 1.26.0 and the forward-compat check uses Go 1.27.3.
+Current builds use Go 1.26.11; the module minimum is Go 1.26.0 and the
+forward-compatibility check uses Go 1.27.3. See [Go toolchains](go-compatibility.md).
 Already-prepared clean candidates are accepted without another metadata commit.
 For an allowed version/docs preparation diff, local submission runs the focused
 `release_preparation_checks.py` regardless of runtime-reuse intent. It checks
@@ -91,15 +91,10 @@ Stable releases use `STAGE = ""`, `SERIAL = 0` and tracked
 `release/NOTES-vX.Y.Z.md`; prereleases use `NOTES-<stage>.<serial>.md`.
 Update current README/Go/Python/releasing examples with the derived version.
 `check_version.py` rejects stale examples/metadata; historical evidence is not
-rewritten. PyPI account access is restored and the Human has registered the
-Trusted Publisher for `masahitojp/mariamem`, `release-candidate-ready.yml`,
-environment `pypi`. The initial macOS upload succeeded in
-[run 43567522416](https://github.com/masahitojp/mariamem/actions/runs/43567522416);
-the initial immediate JSON lookup saw the wheel as absent. A later read confirmed
-its original SHA256. [Attempt 2](https://github.com/masahitojp/mariamem/actions/runs/43567522416/attempts/2)
-completed the initial macOS PyPI publication and installed-wheel smoke.
-The later Linux/Windows addition is complete as recorded above; all supported
-Python hosts can now install 0.6.2 from PyPI.
+rewritten. PyPI publication uses the Trusted Publisher for `masahitojp/mariamem`,
+`release-candidate-ready.yml`, environment `pypi`. The published version and its
+smoke results are in [Project status](project-status.md#current-published-release);
+the initial backfill history is not a prerequisite for normal releases.
 
 ## PyPI publication and existing-release backfill
 
@@ -537,6 +532,13 @@ version. It verifies the fixed module on the supported Go platforms.
 `verify` stops after verification. `release` publishes the dependency tags
 and `mariadb12/<version>`, then checks that an external Go consumer can fetch
 and run the published module. The usual release workflow owns the root tag.
+
+For the initial fixed-series publication, publish the guest-free root first.
+Before publishing the fixed-series tag, confirm that the public Go proxy serves
+the new root at `@latest` and that its ZIP contains no guest. This prevents
+package discovery from fetching the previous root's guest on a fresh
+unversioned install. Track the first public tag and the unversioned smoke in
+[#290](https://github.com/masahitojp/mariamem/issues/290).
 
 The dependency versions are pinned in the modules' `go.mod` files. Advance a
 dependency's version when its module contents change. A retry reuses a tag

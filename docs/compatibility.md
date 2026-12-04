@@ -1,7 +1,8 @@
 # SQL, drivers and protocol compatibility
 
-Applies to 0.6.2. For installation and a first test, see the
-[README](../README.md).
+This page describes the current SQL and wire profile. See
+[installation](../README.md#installation) for the published package and
+[Project status](project-status.md) for differences between it and `main`.
 
 ## SQL and prepared statements
 
@@ -36,8 +37,8 @@ make other `2006` errors safe or recoverable.
 
 See the [CALL/NUL boundaries](decisions/prepared-consumer-exceptions.md)
 and [syntax-error presentation](reviews/v06x-prepared-product-design.md#c-extension-syntax-error).
-MariaDB Connector/Python 1.1.14 passes the two CALL/NUL cases on both supported
-guest platforms; this is not blanket driver compatibility or a repair to Oracle
+MariaDB Connector/Python 1.1.14 passed the two CALL/NUL cases in the recorded
+macOS arm64 and Ubuntu x86_64 checks; this is not blanket driver compatibility or a repair to Oracle
 Connector/Python. Ubuntu's additional explicit C-extension mode may be unavailable
 and is an allowed SKIP, not C-mode compatibility PASS; required default/pure modes
 have their own executed evidence. No driver mode is silently substituted.
@@ -45,8 +46,9 @@ Server-side cursors / COM_STMT_FETCH remain unsupported.
 
 ### Startup `sql_mode` limits
 
-Startup `sql_mode` configuration (`Options.SQLMode` in Go, `sql_mode=` in
-Python, `--sql-mode` in standalone `mariamem-host`) applies `@@GLOBAL.sql_mode`
+Startup `sql_mode` configuration is on `main`, not in the published v0.7.1.
+It uses `Options.SQLMode` in Go, `sql_mode=` in Python, or `--sql-mode` in
+standalone `mariamem-host`, and applies `@@GLOBAL.sql_mode`
 before client connections are accepted and inherits that startup setting across
 `Snapshot`/`Fork`/`Live`. Modes that alter SQL quoting, backslash escaping, or
 dialect parsing (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`, `ORACLE`,
@@ -80,15 +82,12 @@ are also accepted without authentication. TLS/SSL, compression,
 DEPRECATE_EOF and alternate authentication are not advertised/supported in this
 profile. COM_RESET_CONNECTION, server-side cursors/COM_STMT_FETCH, LOCAL INFILE
 transfer, CHANGE_USER, STATISTICS, PROCESS_INFO and binlog/replication streaming
-are outside0.6.2 support. Multi-packet continuation is also outside this profile.
+are outside this profile. Multi-packet continuation is also unsupported.
 See [CSV files and LOAD DATA](#csv-files-and-load-data) for file-loading limits.
 Metadata SQL is not an administrative wire command. Per-entry uncaptured paths
 remain unverified. Passing application and release tests covers only the
 protocol paths they exercise.
 See the [bounded wire contract and reopening rule](decisions/v060-wire-contract.md).
-
-
-
 
 See [bounded pipelining](mysql-protocol.md), [Go toolchains](go-compatibility.md)
 and the [Python lifecycle reference](python-reference.md) for further limits.
