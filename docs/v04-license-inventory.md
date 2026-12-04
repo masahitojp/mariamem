@@ -127,6 +127,24 @@ python -m pytest -q tests/test_distribution_licenses.py \
 git diff --check
 ```
 
+For translator-only regenerations where the canonical `mariamem.wasm` and
+`function.map` are unchanged (already pinned in `release/generated-go-build.json`,
+`release/generated-go-inputs.json`, and `release/generated-license-evidence.json`)
+and the unarchived `linked.wasm` intermediate is not present locally, pass
+`--unchanged-guest` instead of `--linked`:
+
+```sh
+python scripts/audit_generated_licenses.py --unchanged-guest \
+  --guest "$work/mariamem.wasm" --function-map "$work/function.map" \
+  --host "$work/mariamem-host" --output release/generated-license-evidence.json
+```
+
+`--unchanged-guest` still requires all three pinned manifests to agree on the
+guest, linked-guest, and symbol-map digests, verifies the exact `mariamem.wasm`
+and `function.map` bytes, checks clean VCS identity on `mariamem-host`, and
+re-audits generated Go definitions and native `go tool nm` retained symbols for
+every component family without claiming a fresh linked-artifact audit.
+
 Build both host-only wheel metadata layouts and the exact candidate's new source
 archive using normal Release CI before publication. The earlier verify artifacts
 must not be relabeled. No CI dispatch, tag or publication is part of this audit.
