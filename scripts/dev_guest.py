@@ -125,9 +125,11 @@ def verify_translation(root, out, guest_sha, symbol_map_sha=None):
     require(raw['files_sha256'] == inventory(out/'module/generated'), 'stale/mixed generated translation')
     require(raw.get('symbol_map_sha256') == symbol_map_sha, 'translation symbol map identity mismatch')
     if symbol_map_sha is not None:
-        from generate_review_go import FORK_PATCHES, NAMED_CHUNKS
+        from generate_review_go import FORK_PATCHES, GROUP_FILENAME_CAP_PATCH, NAMED_CHUNKS
         require(digest(out/'function.map') == symbol_map_sha and
-                raw['layout_patches_sha256'] == FORK_PATCHES and raw['chunks'] == NAMED_CHUNKS,
+                raw['layout_patches_sha256'] == FORK_PATCHES and
+                raw.get('group_filename_cap_patch_sha256') == digest(GROUP_FILENAME_CAP_PATCH) and
+                raw['chunks'] == NAMED_CHUNKS,
                 'translation layout inputs differ')
     return raw
 

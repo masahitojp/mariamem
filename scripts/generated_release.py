@@ -128,7 +128,7 @@ def verify_build(root, commit, directory=None):
     # hashes, not its native executable hash, are the portable comparison.
     if 'symbol_map_sha256' in canonical:
         require(raw['symbol_map_sha256']==canonical['symbol_map_sha256'], 'translator used a different symbol map')
-    layout = ('symbol_map_sha256', 'layout_patches_sha256', 'chunks',
+    layout = ('symbol_map_sha256', 'layout_patches_sha256', 'group_filename_cap_patch_sha256', 'chunks',
               'symbol_map_adapter_sha256', 'symbol_names_adapter_sha256')
     for key in ('guest_sha256','converter_commit','converter_archive_sha256','patches_sha256','files_sha256',
                 *(key for key in layout if key in expected)):

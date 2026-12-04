@@ -59,7 +59,7 @@
   "legacy_source_inputs": [
     "wasmer-source"
   ],
-  "evidence_sha256": "297040b1a0cc9f61a7bdee16d19fdd01c257b7b960d8c7ce58f381d921f8b2c7",
+  "evidence_sha256": "fb53399f7639f2c8e415a0198b05acc00e66cbb6341cbfdedc5c1f39dc0bcc5f",
   "upstream_notice_files": {
     "LLVM-compiler-rt-LICENSE.txt": {
       "input": "llvm-project",

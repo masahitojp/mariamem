@@ -9,6 +9,7 @@ from generate_runtime import HANDWRITTEN_FILES, handwritten_owner
 from runtime_static_image import verify_sources
 
 ROOT = Path(__file__).resolve().parents[1]
+MAX_GENERATED_REL_PATH = 140
 
 
 def digest(path):
@@ -32,6 +33,9 @@ def main():
             'generated/handwritten ownership overlaps; review the installer boundary')
     inventory = {p.relative_to(source).as_posix():digest(p) for p in source.rglob('*')
                  if p.is_file() and p.name != 'provenance.json' and p.relative_to(source).as_posix() not in handwritten}
+    too_long = sorted(p.relative_to(ROOT).as_posix() for p in source.rglob('*')
+                      if p.is_file() and len(p.relative_to(ROOT).as_posix()) > MAX_GENERATED_REL_PATH)
+    require(not too_long, f'generated paths exceed {MAX_GENERATED_REL_PATH} chars (Windows MAX_PATH guard): ' + ', '.join(too_long[:5]))
     for name in handwritten:
         owner = handwritten_owner(ROOT, name)
         if owner != source/name:

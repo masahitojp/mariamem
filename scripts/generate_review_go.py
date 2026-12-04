@@ -22,6 +22,7 @@ SYMBOL_NAMES_ADAPTER = Path(__file__).with_name("named_go_symbols.go.txt")
 
 
 LAYOUT_PATCH_DIR = ROOT / BENCHMARKS / "spikes/wasm2go/named-layout"
+GROUP_FILENAME_CAP_PATCH = LAYOUT_PATCH_DIR / "cap-group-filename.patch"
 NAMED_CHUNKS = 9
 
 FORK_PATCHES = {
@@ -66,6 +67,10 @@ def prepare_converter(archive, patches, destination, translation):
         verify(patch, checksum)
         subprocess.run(["git", "apply", "--exclude=README.md", "--exclude=README_ABOUT_FORK.md", "-"],
                        cwd=source, env=env, text=True, input=layout_diff(patch, commit), check=True)
+    cap_patch = patches / GROUP_FILENAME_CAP_PATCH.name
+    if "group_filename_cap_patch_sha256" in translation:
+        verify(cap_patch, translation["group_filename_cap_patch_sha256"])
+    subprocess.run(["git", "apply", "--unidiff-zero", str(cap_patch)], cwd=source, env=env, check=True)
     for key, adapter in (("symbol_map_adapter_sha256", SYMBOL_MAP_ADAPTER),
                          ("symbol_names_adapter_sha256", SYMBOL_NAMES_ADAPTER)):
         if key in translation:
@@ -174,6 +179,7 @@ def generate(args):
             "converter_archive_sha256": translation["converter_archive_sha256"],
             "mariamem_patches_sha256": translation["patches_sha256"],
             "layout_patches_sha256": FORK_PATCHES,
+            "group_filename_cap_patch_sha256": digest(patches / GROUP_FILENAME_CAP_PATCH.name),
             "function_map_adapter_sha256": digest(SYMBOL_MAP_ADAPTER),
             "symbol_names_adapter_sha256": digest(SYMBOL_NAMES_ADAPTER),
             "generator_sha256": digest(Path(__file__)),
