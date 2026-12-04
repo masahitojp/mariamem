@@ -2,55 +2,11 @@
 
 This guide covers `v0.7.1`; the Python version is `0.7.1`.
 Its [versioned notes](../release/NOTES-v0.7.1.md) describe shipped scope and
-limitations; [project status](project-status.md#additional-062-distribution-169) records
-its successful Release CI and public smoke. The procedure below applies to
+limitations; [Project status](project-status.md#current-published-release)
+links the exact release and its acceptance. The procedure below applies to
 the next human-selected candidate; preparation alone is not qualification.
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
-
-
-## Additional Linux/Windows wheels for published 0.6.2
-
-Publication is complete: [run 43622853054, attempt 2](https://github.com/masahitojp/mariamem/actions/runs/43622853054/attempts/2). Tooling source_commit
-`dcb7a9c90684a5ed638322b7d5990647f8763ac6`, product source_commit
-`3627e6de6a780dc19195dbbb0331bed42c5de2a0`. Four added wheels are on PyPI;
-macOS plus Linux on two CPUs/two libc families plus Windows on two CPUs passed
-public install/hash/SELECT 1/Close/host exit. Existing tag and original assets
-were retained. The procedure below documents the additive/recovery route;
-completion does not require another publication.
-
-The additive route uses the existing `release-candidate-ready.yml` and `pypi`
-Trusted Publisher. Set `additional_v062=true`, `candidate_ref` to the exact
-maintenance product SHA, and `operation=verify` or `release`. Leave `published_tag`
-empty. The workflow/tooling SHA and product SHA are distinct. The product must
-retain the engine, guest, wire and SDK of the approved maintenance baseline;
-main's later product implementation is not built for this route.
-
-Both operations qualify native Linux x86_64/aarch64 and Windows x86_64/arm64.
-Linux installs one CPU-specific wheel on glibc and musl; Windows runs its initial
-installed acceptance. The read-only verify operation then checks the additive
-publication guard. Release performs the same qualification and guard, appends
-missing GitHub/PyPI assets and runs seven short public smoke environments. There
-is no new-tag step or second approval after qualification. Existing macOS/Ubuntu
-assets and the annotated v0.6.2 tag remain immutable.
-
-Qualification freezes four wheels, their source-bound build/acceptance receipts,
-and an additional corresponding-source archive. That archive contains the full
-current tracked product tree and the hash-checked original corresponding-source
-archive with the dependency inputs, plus extraction instructions. It does not
-require a local build folder. Additional source/provenance assets include the
-full product SHA in their names and never overwrite the original source bundle,
-provenance or SHA256SUMS.
-
-After a partial failure, use `candidate_run` only as an advanced recovery input
-pointing to the run holding `additional-v062-<product SHA>`. The workflow validates
-its artifact digest, original workflow and exact tooling/source identities;
-changed qualification conditions require fresh qualification. It reuses the same
-wheel bytes, rejects existing-name hash conflicts, and uploads only missing files.
-Successful public smoke cells are reused only for identical wheel/source and
-runtime/script conditions. Missing or failed cells are executed again. Without a
-recovery run the normal path performs fresh qualification. Publication is not
-complete until every expected asset/hash and all seven public smoke cells pass.
 
 ## Exact-source release boundary
 
@@ -67,8 +23,8 @@ URL, exact SHA and operation immediately after submission and stops.
 
 Prepare a human-selected version with the repository release skill. Submit using
 `<venv>/bin/python scripts/release_prepare.py submit vX.Y.Z`.
-Go 1.26.10 is the 0.6.2 build toolchain (GO-2026-6809); the module minimum
-remains Go 1.26.0 and the forward-compat check uses Go 1.27.3.
+Current builds use Go 1.26.11; the module minimum is Go 1.26.0 and the
+forward-compatibility check uses Go 1.27.3. See [Go toolchains](go-compatibility.md).
 Already-prepared clean candidates are accepted without another metadata commit.
 For an allowed version/docs preparation diff, local submission runs the focused
 `release_preparation_checks.py` regardless of runtime-reuse intent. It checks
@@ -91,17 +47,16 @@ Stable releases use `STAGE = ""`, `SERIAL = 0` and tracked
 `release/NOTES-vX.Y.Z.md`; prereleases use `NOTES-<stage>.<serial>.md`.
 Update current README/Go/Python/releasing examples with the derived version.
 `check_version.py` rejects stale examples/metadata; historical evidence is not
-rewritten. PyPI account access is restored and the Human has registered the
-Trusted Publisher for `masahitojp/mariamem`, `release-candidate-ready.yml`,
-environment `pypi`. The initial macOS upload succeeded in
-[run 43567522416](https://github.com/masahitojp/mariamem/actions/runs/43567522416);
-the initial immediate JSON lookup saw the wheel as absent. A later read confirmed
-its original SHA256. [Attempt 2](https://github.com/masahitojp/mariamem/actions/runs/43567522416/attempts/2)
-completed the initial macOS PyPI publication and installed-wheel smoke.
-The later Linux/Windows addition is complete as recorded above; all supported
-Python hosts can now install 0.6.2 from PyPI.
+rewritten. PyPI publication uses the Trusted Publisher for `masahitojp/mariamem`,
+`release-candidate-ready.yml`, environment `pypi`. The published version and its
+smoke results are in [Project status](project-status.md#current-published-release);
+the initial backfill history is not a prerequisite for normal releases.
 
 ## PyPI publication and existing-release backfill
+
+The one-time v0.6.2 Linux/Windows addition is complete. Its recorded workflow
+inputs, exact source identities and recovery instructions are in the
+[historical release procedure](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/releasing.md#additional-linuxwindows-wheels-for-published-062).
 
 Stable normal releases also run `pypi_publication` after GitHub publication,
 then `pypi_smoke`. Both use the dispatch commit's tooling while recording the
@@ -464,14 +419,13 @@ consumer smoke or require another release/runtime verification. See the
 
 ## Release notes and usage reconciliation
 
-Use [unreleased staging](release-notes/unreleased.md) for changes merged after
-the latest published version. Before submitting a human-selected release,
-transfer applicable entries to its tracked `release/NOTES-vX.Y.Z.md` (or
-prerelease equivalent). Check them against adopted code and name compatibility
-changes and accepted limitations. `scripts/release_prepare.py` accepts that
-versioned path; it does not consume or generate notes from staging automatically.
-After publication, clear transferred staging entries; keep versioned notes and
-source-bound receipts as history.
+Before submitting a human-selected release, compare its candidate with the
+last published tag and read the relevant merged PRs and decisions. Summarize
+the adopted changes, compatibility changes and accepted limitations in the
+tracked `release/NOTES-vX.Y.Z.md` (or prerelease equivalent). The versioned file
+is the input to `scripts/release_prepare.py`; there is no separate unreleased
+staging file. Keep the versioned notes and original source-bound receipts as
+history.
 
 Reconcile README and all current Python/Go/Live/Django/preparation/dump/Node
 guides, including example READMEs. Update package installation examples to the
@@ -537,6 +491,13 @@ version. It verifies the fixed module on the supported Go platforms.
 `verify` stops after verification. `release` publishes the dependency tags
 and `mariadb12/<version>`, then checks that an external Go consumer can fetch
 and run the published module. The usual release workflow owns the root tag.
+
+For the initial fixed-series publication, publish the guest-free root first.
+Before publishing the fixed-series tag, confirm that the public Go proxy serves
+the new root at `@latest` and that its ZIP contains no guest. This prevents
+package discovery from fetching the previous root's guest on a fresh
+unversioned install. Track the first public tag and the unversioned smoke in
+[#290](https://github.com/masahitojp/mariamem/issues/290).
 
 The dependency versions are pinned in the modules' `go.mod` files. Advance a
 dependency's version when its module contents change. A retry reuses a tag

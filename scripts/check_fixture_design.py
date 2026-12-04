@@ -15,14 +15,24 @@ CONTRACT = ROOT / (FIXTURES / 'fixture-entry/acceptance.json')
 ENTRIES = {'P1', 'G1', 'D1', 'EP1', 'EG1'}
 
 
-def validate_p1_notices(root):
+def validate_p1_notices(root, source_commit, historical_staging_sha256):
     python = (root / 'docs/python.md').read_text()
-    notes = (root / 'docs/release-notes/unreleased.md').read_text()
-    for text in (python, notes):
-        if not all(value in text for value in ('PrepareCommand', 'same worker', '16 KiB')):
-            raise ValueError('P1 public API/admission/output notice missing')
-    if not all(value in python for value in ('## Prepared command entry', '## Prepared-entry cleanup failures')):
-        raise ValueError('P1 public guide sections missing')
+    # Unreleased staging is no longer maintained. Audit the P1 notice at the
+    # original acceptance source, not whatever happens to be unreleased now.
+    try:
+        notes = subprocess.check_output(
+            ['git', 'show', f'{source_commit}:docs/release-notes/unreleased.md'],
+            cwd=root, stderr=subprocess.PIPE,
+        )
+    except subprocess.CalledProcessError as exc:
+        raise ValueError('P1 historical release notice missing') from exc
+    need(hashlib.sha256(notes).hexdigest() == historical_staging_sha256,
+         'P1 historical release notice digest differs')
+    for text in (python, notes.decode()):
+        need(all(value in text for value in ('PrepareCommand', 'same worker', '16 KiB')),
+             'P1 public API/admission/output notice missing')
+    need(all(value in python for value in ('## Prepared command entry', '## Prepared-entry cleanup failures')),
+         'P1 public guide sections missing')
 
 
 def need(condition, reason):
@@ -61,6 +71,7 @@ def validate_current_contract(plan, root=ROOT):
     need(e2e['on_setup_failure'] == 'NO_BODY_NO_IMPLICIT_RETRY' and e2e['one_case_per_owner'] is True, 'unsafe E2E admission')
     need(e2e['parallel_owners'] == 2 and e2e['transient_children_per_live'] == 2, 'E2E transient budget missing')
     wire = plan['wire']
+    need(wire['current_inventory'] != wire['historical_inventory'], 'historical wire inventory used as current')
     need((root / wire['current_inventory']).is_file(), 'current wire inventory missing')
     need(set(wire['source_sha256']) == {'internal/mysqlwire/wire.go', 'internal/mysqlwire/prepared_session.go', 'guest/wire_core.inc', 'guest/resident.inc'}, 'wire source boundary missing')
     require_commit(root, wire['source_commit'])
@@ -141,7 +152,6 @@ def validate(plan, root=ROOT):
         'lifecycle_and_connection_budgets': 'REQUIRED',
     }, 'fixed P1 exit/resource placement changed without Human decision')
     need((root / delivery['decision_record']).is_file(), 'fixed exit decision missing')
-    need(plan['wire']['current_inventory'] != plan['wire']['historical_inventory'], 'historical wire inventory used as current')
     validate_current_contract(plan, root)
     need(plan['scope_status'] == 'APPROVED_G1_P1_WITH_DJANGO_NONBLOCKING'
          and plan['implementation_authorized'] is True
@@ -165,7 +175,7 @@ def validate(plan, root=ROOT):
          == hashlib.sha256((root / p1['decision_record']).read_bytes()).hexdigest(), 'P1 decision record drift')
     need(p1['notice_paths'] == ['docs/python.md', 'docs/release-notes/unreleased.md'],
          'P1 historical notice paths changed')
-    validate_p1_notices(root)
+    validate_p1_notices(root, acceptance['source_commit'], p1['historical_staging_sha256'])
     return {'result': 'DESIGN_LINT_PASS', 'runtime': 'NOT_RUN', 'authorized_implementation_entries': ['G1', 'P1']}
 
 

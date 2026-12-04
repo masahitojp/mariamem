@@ -1,7 +1,7 @@
 # Go usage
 
-Use `v0.7.1` on macOS 15+ arm64 or Ubuntu 24.04 x86_64.
-The additional Python Linux/Windows wheels do not expand this Go tag's support.
+Use `v0.7.1` for the published package. See [installation](../README.md#go)
+for Go requirements and [Project status](project-status.md) for changes on `main`.
 Start with the [README test](../README.md#go), then prepare schema and seed
 once with `mariamemtest` as shown below.
 
@@ -283,6 +283,8 @@ separate interface; this API is currently Go-only.
 
 ## Startup `sql_mode`
 
+This option is on `main` and is not available in the published v0.7.1.
+
 Set `Options.SQLMode` with `mariamem.SQLMode(...)` when a suite needs stricter
 MySQL 8.0 rules or more permissive MySQL 5.6 rules than MariaDB's default:
 
@@ -301,10 +303,15 @@ inheritance and rejected modes.
 
 ## Fixed MariaDB series source
 
-The root Go package follows the latest supported MariaDB LTS. The
-`github.com/masahitojp/mariamem/mariadb12` module and its
-`mariamemtest` subpackage are the fixed-series paths for MariaDB 12. Their
-release versions are listed independently of the root module.
+The root Go package follows the latest supported MariaDB LTS and currently
+uses MariaDB 12.3.4. On `main`, the root ZIP is guest-free; its selected guest
+comes from a versioned dependency. The root import and `mariamemtest` path
+are unchanged.
+
+The `github.com/masahitojp/mariamem/mariadb12` module and its `mariamemtest`
+subpackage are the fixed-series paths for MariaDB 12. See
+[#290](https://github.com/masahitojp/mariamem/issues/290) for their separate
+first publication.
 
 For repository changes, edit the root API and test helper sources and run
 `python scripts/generate_go_series.py --series 12` with the project's Go

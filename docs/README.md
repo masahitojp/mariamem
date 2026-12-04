@@ -1,10 +1,9 @@
 # Documentation
 
 For installation, start with the [repository README](../README.md#installation).
-[Project status](project-status.md) records the published release, approved
-contracts and remaining direction. [Release notes](../release/NOTES-v0.6.2.md)
-describe 0.6.2; [unreleased staging](release-notes/unreleased.md) contains only
-changes not yet published.
+[Project status](project-status.md) separates the published release from
+changes on `main`. [Published release notes](https://github.com/masahitojp/mariamem/releases)
+are versioned; [History](history/README.md) indexes older records.
 
 ## User guides
 
@@ -29,7 +28,7 @@ changes not yet published.
 ## Maintainer guides
 
 - [Architecture](v04-generated-go-architecture.md) and [Snapshot contract](decisions/snapshot-product-contract.md)
-- [Startup, Snapshot and Fork lifecycle (日本語)](internals/startup-lifecycle.md) — processing stages, reuse and measurement boundaries
+- [Startup, Snapshot and Fork lifecycle (日本語)](internals/startup-lifecycle.md) — processing stages and reuse boundaries
 - [Development and proportional verification](development.md)
 - [Release preparation and CI handoff](releasing.md)
 - [Disposable experiment workspaces](experiment-workspace.md)
@@ -37,13 +36,6 @@ changes not yet published.
 
 ## Historical material
 
-`reviews/`, versioned readiness/acceptance reports, old Wasmer/native-bundle
-instructions and benchmark reports preserve their original source, result and
-approval boundaries. Their FAIL, SKIP, pending work and old commands describe
-those checkpoints, not current installation or release requirements. Use their
-pinned source when reproducing an old observation. Current instructions are
-listed above; Wasmer and native-bundle startup have no supported fallback path.
-
-The old chronological status log and removed draft notes remain in Git history;
-[project status](project-status.md#historical-decisions-and-evidence) links the
-fixed pre-cleanup source. Published notes and raw evidence are retained.
+Use [History](history/README.md) for previous release, runtime and measurement
+records. Their old commands, failures and acceptance results are not current
+instructions or release requirements.

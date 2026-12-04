@@ -138,8 +138,8 @@ before acquiring more and choose worker counts for your memory budget. See
 [Python limits](docs/python-reference.md) or [Go limits](docs/go-reference.md),
 including failure paths that require a fresh lineage.
 
-[All documentation](docs/README.md) · [Architecture](docs/v04-generated-go-architecture.md) ·
-[Project status](docs/project-status.md).
+[Documentation](docs/README.md) · [Current architecture](docs/v04-generated-go-architecture.md) ·
+[Project status](docs/project-status.md) · [History](docs/history/README.md).
 
 <details>
 <summary>Release audit files</summary>

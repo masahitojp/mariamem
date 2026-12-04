@@ -957,7 +957,7 @@ Native/AOT packaging, provision/cache, Wasmer-specific acceptance and notice
 review CLIs are retired and fail with guidance to that history. Their source and
 inert fixtures remain reference material, outside current gates. Shared module
 identity, platform metadata and authenticated GitHub artifact transport are
-retained as runtime-independent helpers. See [Track A inventory](../benchmarks/v043-wasmer-retirement.md).
+retained as runtime-independent helpers. See [the Wasmer retirement decision](decisions/wasmer-retirement.md).
 
 ## Live execution frequency
 

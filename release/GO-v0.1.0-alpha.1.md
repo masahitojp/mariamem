@@ -2,7 +2,7 @@
 
 > Historical source-only release notes. The macOS 12 candidate below was
 > superseded after a clean-machine compatibility failure. The native alpha now
-> targets macOS 15+ arm64; see [the finding](../docs/macos-compatibility.md)
+> targets macOS 15+ arm64; see [the finding](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/macos-compatibility.md)
 > and current [release review](review.json).
 
 ## What this is

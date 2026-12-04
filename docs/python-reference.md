@@ -4,14 +4,14 @@ For your first test and prepared fixtures, start with the [Python guide](python.
 
 ## Published wheel platforms
 
-Python 0.6.2 wheels support macOS 15+ arm64, Linux x86_64/aarch64 with
+Published Python wheels cover macOS 15+ arm64, Linux x86_64/aarch64 with
 glibc 2.28+ or musl 1.2+, and Windows build 22000+ x86_64/arm64.
 Python 3.11+ is the package minimum, not an exhaustive tested-version matrix.
-See [installation](../README.md#installation) for pip commands and the distinction
-from Go tag support. A CPU, OS/libc minimum or manifest mismatch raises an
-artifact/platform error before host use; install the matching wheel rather than
-copying a host from another platform. Published wheel OS adapters come from the
-0.6.2 maintenance source; current main source is a separate development product.
+See [installation](../README.md#installation) for pip commands and
+[Project status](project-status.md#current-published-release) for the published
+version and its acceptance evidence. A CPU, OS/libc minimum or manifest mismatch
+raises an artifact/platform error before host use; install the matching wheel
+rather than copying a host from another platform.
 
 ## Keep database
 
@@ -219,6 +219,8 @@ child; increasing the wait does not fix a child that never closes. Each xdist
 worker owns a separate Snapshot budget; tune worker count and cap independently.
 
 ## Startup `sql_mode`
+
+This option is on `main` and is not available in the published v0.7.1.
 
 `Database(..., sql_mode=None)` and `mariamem.start(..., sql_mode=None)` accept a
 raw comma-separated `sql_mode` string (`None` keeps MariaDB's default; `""`
