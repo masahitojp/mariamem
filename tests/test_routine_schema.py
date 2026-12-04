@@ -38,7 +38,7 @@ def inputs(tmp_path):
     lock = json.loads((ROOT/'release/inputs.lock.json').read_text())
     version = next(entry['version'] for entry in lock['inputs'] if entry['name'] == 'mariadb')
     write_source_version(source, version)
-    for name in ['guest/routine_schema.json', 'release/inputs.lock.json']:
+    for name in ['guest/routine_schema.json', 'guest/stat_schema.json', 'release/inputs.lock.json']:
         shutil.copy2(ROOT/name, root/name)
     return source, root
 
@@ -109,6 +109,8 @@ def test_c_startup_helper_oracles(inputs, tmp_path):
     cc=shutil.which('cc')
     if not cc: pytest.skip('C compiler not available for isolated API shim')
     source,root=inputs;schema.prepare(source,root=root)
+    import stat_schema
+    stat_schema.prepare(source,root=root)
     binary=tmp_path/'routine-helper-test'
     subprocess.run([cc,'-std=c11','-Wall','-Wextra','-Werror','-I',str(ROOT/'guest'),'-I',str(source/'wasm'),
                     str(ROOT/(FIXTURES / 'routine_bootstrap_harness.c')),'-o',str(binary)],check=True,capture_output=True,text=True)

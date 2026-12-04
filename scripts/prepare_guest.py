@@ -10,6 +10,7 @@ from guest_experiment import patch_files
 from guest_input import descriptor, apply_series
 from prepared_auth_keys import write_header
 from routine_schema import prepare as prepare_routine_schema
+from stat_schema import prepare as prepare_stat_schema
 from guest_auth_hooks import prepare as prepare_auth_source
 
 from pathlib import Path
@@ -137,6 +138,7 @@ def prepare(root, lock, build, fetch_input, *, selected=None, features=None):
     auth_files = prepare_auth_source(source)
     auth_header = write_header(source, fixture=root / "guest/test-auth-keypair.json")
     routine_schema = prepare_routine_schema(source, root=root)
+    stat_schema = prepare_stat_schema(source, root=root)
     cmake = source / 'wasm/CMakeLists.txt'
     text = cmake.read_text()
     anchor = '  TARGET_LINK_OPTIONS(lite4mariadb-wasix PRIVATE\n'
@@ -168,12 +170,13 @@ def prepare(root, lock, build, fetch_input, *, selected=None, features=None):
     native_wire_files = [name for patch in native_wire_series for name in patch["after_sha256"]]
     native_glue_files = list(native_glue.keys()) if (native_glue and canonical_native_glue) else []
     manifest = {"guest_input": guest_input, "portability_series": portability_series, "routine_schema": routine_schema,
+                "stat_schema": stat_schema,
                 "inputs_lock_sha256": digest(root / "release/inputs.lock.json"),
                 "overlays": {p.name: digest(p) for p in sorted((root / "guest").iterdir()) if p.is_file()},
                 "modified_files": {name: digest(source / name) for name in
                                    (*lock["pristine_files"], *(name for patch in portability_series for name in patch["after_sha256"]), *native_wire_files, *native_glue_files, "wasm/wire_api.inc", "wasm/resident.inc",
                                     "wasm/snapshot_fs.inc", "wasm/startup_timing.inc", "wasm/init_diagnostics.inc",
-                                    "wasm/prepared_auth_keys.inc", "wasm/routine_bootstrap.inc", "wasm/prepared_api.inc", routine_schema["header"], auth_header, *auth_files,
+                                    "wasm/prepared_auth_keys.inc", "wasm/routine_bootstrap.inc", "wasm/prepared_api.inc", routine_schema["header"], stat_schema["header"], auth_header, *auth_files,
                                     "include/mariamem_init_diagnostics.h", *generated_files, *diagnostic_files,
                                     "storage/innobase/dict/dict0dict.cc",
                                     "cmake/pcre.cmake", "cmake/libfmt.cmake", *experimental_files)}}
