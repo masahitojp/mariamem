@@ -25,7 +25,12 @@ import (
 )
 
 // The source guard pins these actual guest bodies and their unchanged data.
-const dictionaryLatch int32 = 18739648
+const (
+	dictionaryLatch     int32 = 18741824
+	dictionarySize      int32 = 18741900
+	dictionarySizeLimit int32 = 27751896
+	poolTimerStartSlot  int32 = 16858460
+)
 
 type dictionaryWriter struct {
 	base.Wasi_snapshot_preview1Imports
@@ -34,7 +39,7 @@ type dictionaryWriter struct {
 }
 
 func (w *dictionaryWriter) Fd_write(m *base.Module, fd, iov, n, out int32) int32 {
-	if fd == 1 && *dictionaryWord(m, 27749720) != 0 {
+	if fd == 1 && *dictionaryWord(m, dictionarySizeLimit) != 0 {
 		w.once.Do(func() { w.run(m) })
 	}
 	return w.Wasi_snapshot_preview1Imports.Fd_write(m, fd, iov, n, out)
@@ -115,7 +120,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 						// Suppress only this controlled pool's periodic rescue timer via
 						// its existing virtual start method. No notification is injected.
 						m.T0 = append([]any(nil), m.T0...)
-						timerIndex := *dictionaryWord(m, 16856284)
+						timerIndex := *dictionaryWord(m, poolTimerStartSlot)
 						dictionaryRequire(timerIndex == 12351, "timer virtual method binding")
 						originalTimer := m.T0[timerIndex]
 						starts := 0
@@ -178,7 +183,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 							p8.F__ZNSt3__25mutex6unlockEv(c, pool+184)
 							return n
 						}
-						dictionaryRequire(*dictionaryWord(m, 18739724) < *dictionaryWord(m, 27749720), "dictionary below eviction threshold")
+						dictionaryRequire(*dictionaryWord(m, dictionarySize) < *dictionaryWord(m, dictionarySizeLimit), "dictionary below eviction threshold")
 						evict := func(c *base.Module) {
 							tls.Store(c.G1)
 							dictionaryRequire(dictionaryFlags(c)&6 == 0, "caller is neither WAITING nor LONG")

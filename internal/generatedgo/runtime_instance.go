@@ -96,35 +96,23 @@ func runInstance(in io.Reader, out, stderr io.Writer, transfer string, restore [
 			return
 		}
 		w := base.NewWASI(base.WASIConfig{
-			FS:     entropyFS{fs},
-			Args:   []string{"mariamem"},
-			Env:    guestEnvironment(restore != nil, guestTiming),
-			Stdin:  in,
-			Stdout: base.WrapNativeErrorWriter(out),
+			FS:         entropyFS{fs},
+			Args:       []string{"mariamem"},
+			Env:        guestEnvironment(restore != nil, guestTiming),
+			Stdin:      in,
+			Stdout:     base.WrapNativeErrorWriter(out),
 			TakeSignal: base.IgnoreSIGPIPE,
-			Stderr: base.WrapNativeErrorWriter(stderr),
+			Stderr:     base.WrapNativeErrorWriter(stderr),
 		})
 		var maps *base.PreparedFiles
 		var m *base.Module
 		var release func() error
 		defer func() {
-			// Preserve descriptor/mapping teardown even if memory teardown
-			// unexpectedly panics, as with the previous separate defers.
-			defer func() { err = errors.Join(err, closeDescriptors(w), retainRelease(maps.Close)) }()
+			defer func() { err = errors.Join(err, retainRelease(maps.Close)) }()
 			if p := recover(); p != nil {
 				err = errors.Join(err, guestFailure(p))
 			}
-			if m != nil {
-				if p := m.Threads.WaitThreads(); p != nil && err == nil {
-					err = guestFailure(p)
-				}
-			}
-			// All final output/capture/export precedes this defer. A stuck
-			// worker keeps both the notification and reclamation pending.
-			stopped()
-			if m != nil {
-				releaseMemoryModule(m, release, &err)
-			}
+			releaseWASIInstance(m, release, func() error { return closeWASIWithRetention(w) }, stopped, &err)
 		}()
 		if restore != nil {
 			maps, err = base.MapPreparedHandles(fs, restore, "mariadb")

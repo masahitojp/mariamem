@@ -3,14 +3,15 @@ package generatedgo
 import (
 	"context"
 	"errors"
-	"github.com/masahitojp/mariamem/internal/disposal"
 	"io"
+	"slices"
 	"strings"
 	"sync/atomic"
 	"testing"
 	"time"
 	"unsafe"
 
+	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/generatedgo/code/base"
 )
 
@@ -214,6 +215,31 @@ func TestReleaseFailureRetainsOwner(t *testing.T) {
 	}
 	if !owners[0].Complete() || !errors.Is(err, failure) {
 		t.Fatal("wrong completion/result", err)
+	}
+}
+
+func TestWASICloseBeforeMemoryRelease(t *testing.T) {
+	var events []string
+	var err error
+	closeErr := errors.New("WASI close failed")
+	releaseWASIInstance(trapTestModule(), func() error {
+		events = append(events, "memory released")
+		return nil
+	}, func() error {
+		events = append(events, "WASI close attempted")
+		return closeErr
+	}, func() {
+		events = append(events, "stopped")
+		if err != nil {
+			t.Errorf("stopped reported a cleanup error: %v", err)
+		}
+	}, &err)
+	want := []string{"stopped", "WASI close attempted", "memory released"}
+	if !slices.Equal(events, want) {
+		t.Errorf("cleanup events %v, want %v", events, want)
+	}
+	if !errors.Is(err, closeErr) {
+		t.Errorf("cleanup result %v, want %v", err, closeErr)
 	}
 }
 

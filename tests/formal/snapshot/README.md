@@ -1,12 +1,13 @@
 # Snapshot protocol model checks
 
-Run the bounded TLA+ models with the official TLC v1.8.0 release and Java 11 or later.
+Run the bounded TLA+ models with Java 11 or later and the TLC asset pinned in
+[Development checks](../../../.github/workflows/check.yml).
 
 ```sh
 sh tests/formal/snapshot/check.sh /absolute/path/to/tla2tools.jar
 ```
 
-The run used [tla2tools.jar from v1.8.0](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0), SHA-256
+The original run used [tla2tools.jar from v1.8.0](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0), SHA-256
 `67f9575c3b9ef7a0787b1bded34812862ffe79d711298e5a75b1a77720b19928`.
 Development checks run the script for changes to the model and Snapshot
 transport boundary, or when the changed paths cannot be determined.
