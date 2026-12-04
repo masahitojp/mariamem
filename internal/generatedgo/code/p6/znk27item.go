@@ -10,7 +10,7 @@ func F__ZNK27Item_func_geometry_from_wkb17func_name_cstringEv(m *base.Module, l0
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18553904, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18556080, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }
@@ -79,7 +79,7 @@ func F__ZNK27Item_string_with_introducer12shallow_copyEP3THD(m *base.Module, l0 
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v19
 			v21 = int32(4)
 			base.Simd_p_fx113(m, l0, v9)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16258368)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16260496)
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 4))) = v27
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
@@ -98,8 +98,8 @@ func F__ZNK27Item_string_with_introducer12shallow_copyEP3THD(m *base.Module, l0 
 			v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 1))))
 			v44 = int32(60)
 			v45, v45__h = base.Simd_p_v128_load(m, l0, v44)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4))) = int32(16782880)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16782000)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4))) = int32(16785056)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16784176)
 			base.Simd_p_v128_store(m, v9, v44, v45, v45__h)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 1))) = uint8(v43)
 			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))

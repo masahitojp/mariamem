@@ -533,7 +533,7 @@ func F__ZN13ha_json_table18fill_column_valuesEP3THDPhS2_(m *base.Module, l0 int3
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 32, 4)))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 10364, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 10364, 4))) = int32(3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 44, 4))) = int32(16842648)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 44, 4))) = int32(16844824)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 48, 8))) = int64(0)
 	goto L1
 L1:
@@ -865,7 +865,7 @@ L48:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 24, 4))) = v214
 	v218 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 100, 4))) = int32(15988984)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 100, 4))) = int32(15991112)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 32, 4))) = v210
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 96, 4))) = v210
 	goto L52
@@ -1192,7 +1192,7 @@ L90:
 	v324 = int64(0)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 8))) = v324
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 6, 8))) = v324
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 60, 4))) = int32(8951523)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 60, 4))) = int32(8953159)
 	v330 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1292, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 56, 4))) = v330
 	goto L92

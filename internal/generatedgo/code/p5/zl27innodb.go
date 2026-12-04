@@ -82,17 +82,17 @@ func F__ZL27innodb_get_binlog_file_listP11st_mem_root(m *base.Module, l0 int32) 
 	m.G0 = v10
 	v13 = v10 + int32(4040)
 	v15 = v10 + int32(4032)
-	v16 = int32(27587176)
+	v16 = int32(27589352)
 	v17 = F___pthread_mutex_lock(m, v16)
 	mBase = m.M
-	v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27587352, 0, 8)))
+	v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27589528, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 8))) = v19
 	v22 = F___pthread_mutex_unlock(m, v16)
 	mBase = m.M
-	v23 = int32(27612396)
+	v23 = int32(27614572)
 	v24 = F___pthread_mutex_lock(m, v23)
 	mBase = m.M
-	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27612440, 0, 8)))
+	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27614616, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 8))) = v26
 	v29 = F___pthread_mutex_unlock(m, v23)
 	mBase = m.M
@@ -172,9 +172,9 @@ L11:
 L12:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 8))) = v49
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27612236, 0, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614412, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v61
-	v67 = F_snprintf(m, v10+int32(16), int32(4000), int32(8708570), v10)
+	v67 = F_snprintf(m, v10+int32(16), int32(4000), int32(8708725), v10)
 	mBase = m.M
 	v68 = m.ExcPending
 	if v68 != 0 {
@@ -229,6 +229,6 @@ func F__ZL27innodb_sys_tablespaces_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12615)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18752016)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18754192)
 	return int32(0)
 }

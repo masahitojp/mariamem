@@ -265,7 +265,7 @@ func F__ZNK23Type_handler_newdecimal32Column_definition_prepare_stage1EP3THDP11s
 	_ = v32
 	var v33 int32
 	_ = v33
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 24, 4))) = int32(18519836)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 24, 4))) = int32(18522012)
 	v11 = int32(1)
 	v12 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 2))))
 	v13 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 32, 2))))
@@ -288,7 +288,7 @@ func F__ZNK23Type_handler_newdecimal32Column_definition_prepare_stage1EP3THDP11s
 	return int32(0)
 }
 func F__ZNK23Type_handler_olddecimal26type_handler_for_tmp_tableEPK4Item(m *base.Module, l0 int32, l1 int32) int32 {
-	return int32(18767708)
+	return int32(18769884)
 }
 func F__ZNK23Type_handler_olddecimal27make_conversion_table_fieldEP11st_mem_rootP5TABLEjPK5Field(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	mBase := m.M
@@ -320,7 +320,7 @@ func F__ZNK23Type_handler_olddecimal27make_conversion_table_fieldEP11st_mem_root
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v14
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v13
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v12
-	F__Z15sql_print_errorPKcz(m, int32(8835167), v8)
+	F__Z15sql_print_errorPKcz(m, int32(8836897), v8)
 	mBase = m.M
 	v22 = m.ExcPending
 	if v22 != 0 {

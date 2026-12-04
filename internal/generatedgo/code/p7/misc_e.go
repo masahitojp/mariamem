@@ -240,7 +240,7 @@ L9:
 	;
 	v53 = v16 + v47
 	v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 1))))
-	v59 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46<<(uint(int32(1))%32)+int32(15938704))), 0, 1))))
+	v59 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46<<(uint(int32(1))%32)+int32(15940832))), 0, 1))))
 	if v54 != v59 {
 		goto L11
 	} else {
@@ -801,7 +801,7 @@ L3:
 	v77 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 95, 1))) = uint8(v77)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 88, 4))) = v77
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548648, 0, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550824, 0, 4)))
 	v85 = F_strcpy(m, v7+int32(607), v84)
 	mBase = m.M
 	goto L19

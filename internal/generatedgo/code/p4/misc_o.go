@@ -14,7 +14,7 @@ func F_OSSL_Free(m *base.Module, l0 int32) {
 	_ = v5
 	var v8 int32
 	_ = v8
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995832, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998008, 0, 4)))
 	if v4 != 0 {
 		v5 = int32(0)
 		m.T0[v4].(func(*base.Module, int32, int32, int32))(m, l0, v5, v5)
@@ -157,12 +157,12 @@ func F_opendir(m *base.Module, l0 int32) int32 {
 							if v43 == int32(0) {
 								if v38 == int32(0) {
 								} else {
-									v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+									v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 									if v51 == int32(0) {
 									} else {
 										v55 = F_malloc_usable_size(m, v38)
 										mBase = m.M
-										v58 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v55))
+										v58 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v55))
 									}
 								}
 								F_dlfree(m, v38)
@@ -178,24 +178,24 @@ func F_opendir(m *base.Module, l0 int32) int32 {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4))) = v64
 									if v43 == int32(0) {
 									} else {
-										v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+										v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 										if v72 == int32(0) {
 										} else {
 											v76 = F_malloc_usable_size(m, v43)
 											mBase = m.M
-											v79 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v76))
+											v79 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v76))
 										}
 									}
 									F_dlfree(m, v43)
 									mBase = m.M
 									if v38 == int32(0) {
 									} else {
-										v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+										v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 										if v84 == int32(0) {
 										} else {
 											v88 = F_malloc_usable_size(m, v38)
 											mBase = m.M
-											v91 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v88))
+											v91 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v88))
 										}
 									}
 									F_dlfree(m, v38)

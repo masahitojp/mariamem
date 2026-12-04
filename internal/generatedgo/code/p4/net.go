@@ -18,7 +18,7 @@ func F_net_clear_error(m *base.Module, l0 int32) {
 	v2 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 95, 1))) = uint8(v2)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v2
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548648, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550824, 0, 4)))
 	v10 = F___stpcpy(m, l0+int32(607), v9)
 	mBase = m.M
 	return
@@ -380,7 +380,7 @@ L22:
 	goto L23
 L23:
 	;
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470972, 0, 4)))
+	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473148, 0, 4)))
 	v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 79, 1))))
 	if v91 != 0 {
 		goto L24
@@ -505,7 +505,7 @@ L40:
 	v130 = base.I32_div_u_s(v126*int32(120), int32(100))
 	v132 = v130 + int32(12)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 0, 4))) = v132
-	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893424, 0, 4)))
+	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895600, 0, 4)))
 	v137 = F_my_malloc(m, v132, int32(16))
 	mBase = m.M
 	v138 = m.ExcPending
@@ -823,7 +823,7 @@ L85:
 	goto L81
 L86:
 	;
-	v335 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401184, 0, 4)))
+	v335 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403360, 0, 4)))
 	if base.Ui32(int32(3)) < base.Ui32(v335) {
 		goto L97
 	} else {
@@ -862,7 +862,7 @@ L92:
 L93:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v301
-	v304 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401184, 0, 4)))
+	v304 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403360, 0, 4)))
 	if base.Ui32(v304) < base.Ui32(int32(4)) {
 		v329 = v301
 		goto L86
@@ -891,7 +891,7 @@ L95:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4))) = v311
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))) = v309
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 8))) = base.I64_extend_i32_s(v307)
-	F__Z17sql_print_warningPKcz(m, int32(8665555), v14)
+	F__Z17sql_print_warningPKcz(m, int32(8665574), v14)
 	mBase = m.M
 	v326 = m.ExcPending
 	if v326 != 0 {

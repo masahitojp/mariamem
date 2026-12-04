@@ -92,7 +92,7 @@ L6:
 	goto L7
 L7:
 	;
-	v15 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27587336), int32(0), 8)))))
+	v15 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589512), int32(0), 8)))))
 	if v15 != int64(-1) {
 		goto L8
 	} else {
@@ -126,7 +126,7 @@ L12:
 	;
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 20, 4)))
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4)))
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4)))
 	v54 = base.B2i32(base.Ui64(base.I64_extend_i32_u(v41|v42<<(uint(v44)%32))) < base.Ui64(v36))
 	goto L10
 L13:
@@ -142,7 +142,7 @@ L15:
 	v30 = int32(3)
 	v35 = int32(0)
 	v36 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, v28+base.I32_wrap_i64(v23)&v30<<(uint(v30)%32), int32(0), 8)))))
-	v39 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27587336), int32(0), 8)))))
+	v39 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589512), int32(0), 8)))))
 	if v39 != v20 {
 		v20 = v39
 		goto L11
@@ -217,7 +217,7 @@ func F__ZN23ha_innodb_binlog_readerC2Ebyy(m *base.Module, l0 int32, l1 int32, l2
 	v8 = m.G0
 	v9 = int64(-1)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16873732)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16875908)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = v9
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8))) = int64(0)
 	v19 = F_my_malloc(m, int32(32768), int32(0))
@@ -226,13 +226,13 @@ func F__ZN23ha_innodb_binlog_readerC2Ebyy(m *base.Module, l0 int32, l1 int32, l2
 	if v22 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16873400)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16875576)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v19
 		v27 = l0 + int32(40)
 		if l1 != 0 {
-			v30 = int32(27587360)
+			v30 = int32(27589536)
 		} else {
-			v30 = int32(27587392)
+			v30 = int32(27589568)
 		}
 		v31 = int64(-1)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 8, 8))) = v31
@@ -255,7 +255,7 @@ func F__ZN23ha_innodb_binlog_readerC2Ebyy(m *base.Module, l0 int32, l1 int32, l2
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1328, 8))) = int64(-1)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 8))) = int64(34359738368)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = l0 + int32(144)
-		v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+		v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 		v66 = F___wrap_malloc(m, v65)
 		mBase = m.M
 		v67 = m.ExcPending
@@ -279,7 +279,7 @@ func F__ZN23ha_innodb_binlog_readerC2Ebyy(m *base.Module, l0 int32, l1 int32, l2
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v66
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1336, 4))) = v66
-			v73 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4))))
+			v73 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4))))
 			if base.Ui64(v73) < base.Ui64(l3) {
 				v75 = l3
 			} else {

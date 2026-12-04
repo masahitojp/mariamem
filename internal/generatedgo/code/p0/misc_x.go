@@ -1533,7 +1533,7 @@ func F_XXH3_64bits_withSeed(m *base.Module, l0 int32, l1 int32, l2 int64) int64 
 			v2465 = int64(base.Ui64(v709)>>(uint(int64(32))%64)) ^ v709
 		} else {
 			if base.Ui32(l1) <= base.Ui32(int32(240)) {
-				v716 = F_XXH3_len_129to240_64b(m, l0, l1, int32(16843392), l2)
+				v716 = F_XXH3_len_129to240_64b(m, l0, l1, int32(16845568), l2)
 				mBase = m.M
 				v2465 = v716
 			} else {
@@ -1564,7 +1564,7 @@ func F_XXH3_64bits_withSeed(m *base.Module, l0 int32, l1 int32, l2 int64) int64 
 						v765 = l0
 						v766 = v5
 						for {
-							v783 = int32(16843392)
+							v783 = int32(16845568)
 							v785 = v747
 							v789 = v751
 							v790 = v752
@@ -1668,7 +1668,7 @@ func F_XXH3_64bits_withSeed(m *base.Module, l0 int32, l1 int32, l2 int64) int64 
 					}
 					v1032 = int32(base.Ui32(v724)>>(uint(int32(6))%32)) & int32(15)
 					if v1032 != 0 {
-						v1040 = int32(16843392)
+						v1040 = int32(16845568)
 						v1042 = v995
 						v1046 = v999
 						v1047 = v1000

@@ -141,7 +141,7 @@ func F__ZNK12Type_handler25can_return_extract_sourceE13interval_type(m *base.Mod
 	if v8 != 0 {
 		return int32(0)
 	} else {
-		return base.B2i32(v5 == int32(18768004))
+		return base.B2i32(v5 == int32(18770180))
 	}
 }
 func F__ZNK12Type_handler26is_traditional_scalar_typeEv(m *base.Module, l0 int32) int32 {
@@ -163,7 +163,7 @@ func F__ZNK12Type_handler26is_traditional_scalar_typeEv(m *base.Module, l0 int32
 	if v7 != 0 {
 		return int32(0)
 	} else {
-		return base.B2i32(v4 == int32(18768004))
+		return base.B2i32(v4 == int32(18770180))
 	}
 }
 func F__ZNK12Type_handler30Item_func_or_sum_illegal_paramEPK16Item_func_or_sum(m *base.Module, l0 int32, l1 int32) int32 {
@@ -477,7 +477,7 @@ func F__ZNK12Type_handler38Column_definition_data_type_info_imageEP13Binary_stri
 	if v12 != 0 {
 		return int32(0)
 	} else {
-		if v9 == int32(18768004) {
+		if v9 == int32(18770180) {
 			v52 = v4
 			return v52
 		} else {
@@ -640,7 +640,7 @@ func F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17C
 				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 40, 4)))
 				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 40, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v45
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = int32(8763961)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = int32(8764256)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v44
 				F_my_error(m, int32(1901), int32(0), v8)
 				mBase = m.M

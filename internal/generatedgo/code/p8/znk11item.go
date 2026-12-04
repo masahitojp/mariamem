@@ -16,15 +16,15 @@ func F__ZNK11Item_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v14
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if base.Ui32(int32(16777215)) < base.Ui32(v2) {
-		v14 = int32(18767948)
+		v14 = int32(18770124)
 	} else {
 		if base.Ui32(int32(65535)) < base.Ui32(v2) {
-			v14 = int32(18767936)
+			v14 = int32(18770112)
 		} else {
 			if base.Ui32(int32(65531)) < base.Ui32(v2) {
-				v13 = int32(18767960)
+				v13 = int32(18770136)
 			} else {
-				v13 = int32(18767888)
+				v13 = int32(18770064)
 			}
 			v14 = v13
 		}

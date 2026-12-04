@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK11ha_innobase10table_typeEv(m *base.Module, l0 int32) int32 {
-	return int32(16878084)
+	return int32(16880260)
 }
 func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
@@ -55,7 +55,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 					return v66
 				} else {
 					if v18 != int32(12288) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 						mBase = m.M
 						v78 = m.ExcPending
 						if v78 != 0 {
@@ -74,7 +74,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 				v26 = int32(base.Ui32(v11)>>(uint(int32(1))%32)) & int32(15)
 				if v26 != 0 {
 					if v11&int32(32) == int32(0) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 						mBase = m.M
 						v78 = m.ExcPending
 						if v78 != 0 {
@@ -86,7 +86,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 						}
 					} else {
 						if base.Ui32(int32(5)) < base.Ui32(v26) {
-							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 							mBase = m.M
 							v78 = m.ExcPending
 							if v78 != 0 {
@@ -97,9 +97,9 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619108, 0, 4)))
+							v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621284, 0, 4)))
 							if base.Ui32(v34) < base.Ui32(v26) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 								mBase = m.M
 								v78 = m.ExcPending
 								if v78 != 0 {
@@ -111,7 +111,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 								}
 							} else {
 								if base.Ui32(int32(14)) < base.Ui32(v34) {
-									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 									mBase = m.M
 									v78 = m.ExcPending
 									if v78 != 0 {
@@ -125,7 +125,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 									v42 = int32(base.Ui32(v11)>>(uint(int32(8))%32)) & int32(15)
 									if base.Ui32(int32(9)) <= base.Ui32(v42-int32(1)) {
 										if v42 != 0 {
-											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 											mBase = m.M
 											v78 = m.ExcPending
 											if v78 != 0 {
@@ -149,7 +149,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 												}
 												return v66
 											} else {
-												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 												mBase = m.M
 												v78 = m.ExcPending
 												if v78 != 0 {
@@ -163,7 +163,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 										}
 									} else {
 										if v11&int32(128) == int32(0) {
-											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 											mBase = m.M
 											v78 = m.ExcPending
 											if v78 != 0 {
@@ -175,7 +175,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 											}
 										} else {
 											if v26 != 0 {
-												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 												mBase = m.M
 												v78 = m.ExcPending
 												if v78 != 0 {
@@ -208,7 +208,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 					v42 = int32(base.Ui32(v11)>>(uint(int32(8))%32)) & int32(15)
 					if base.Ui32(int32(9)) <= base.Ui32(v42-int32(1)) {
 						if v42 != 0 {
-							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 							mBase = m.M
 							v78 = m.ExcPending
 							if v78 != 0 {
@@ -232,7 +232,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 								}
 								return v66
 							} else {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 								mBase = m.M
 								v78 = m.ExcPending
 								if v78 != 0 {
@@ -246,7 +246,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 						}
 					} else {
 						if v11&int32(128) == int32(0) {
-							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 							mBase = m.M
 							v78 = m.ExcPending
 							if v78 != 0 {
@@ -258,7 +258,7 @@ func F__ZNK11ha_innobase12get_row_typeEv(m *base.Module, l0 int32) int32 {
 							}
 						} else {
 							if v26 != 0 {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870614), int32(8574625), int32(489))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872344), int32(8574644), int32(489))
 								mBase = m.M
 								v78 = m.ExcPending
 								if v78 != 0 {

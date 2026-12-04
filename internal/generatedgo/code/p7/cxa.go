@@ -249,8 +249,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 				v54 = l0 - int32(48)
 			} else {
 				v44 = int32(0)
-				v45 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
-				v48 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126552), int32(0), 4)))))
+				v45 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
+				v48 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
 				v50 = v48
 				v51 = v2
 				v52 = v45
@@ -322,8 +322,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 										v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 0, 8)))
 										v120 = v99 + v103
 										if base.B2i32(v115&int64(-256) == int64(4849336966747728640))&base.B2i32(v110 != v54) == int32(0) {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8959856)
-											v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8959868), v16+int32(8), l0, v51)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8961992)
+											v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
 											mBase = m.M
 											v157 = m.ExcPending
 											if v157 != 0 {
@@ -468,8 +468,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 																return
 															}
 														} else {
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8959856)
-															F___cxa_throw(m, v161, int32(8959868), int32(53))
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8961992)
+															F___cxa_throw(m, v161, int32(8962004), int32(53))
 															mBase = m.M
 															v168 = m.ExcPending
 															if v168 != 0 {
@@ -562,8 +562,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 												}
 											} else {
 												if v133 != 0 {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8959856)
-													v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8959868), v16+int32(8), l0, v51)
+													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8961992)
+													v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
 													mBase = m.M
 													v157 = m.ExcPending
 													if v157 != 0 {
@@ -708,8 +708,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 																		return
 																	}
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8959856)
-																	F___cxa_throw(m, v161, int32(8959868), int32(53))
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8961992)
+																	F___cxa_throw(m, v161, int32(8962004), int32(53))
 																	mBase = m.M
 																	v168 = m.ExcPending
 																	if v168 != 0 {
@@ -1105,9 +1105,9 @@ func F___cxa_init_primary_exception(m *base.Module, l0 int32, l1 int32, l2 int32
 	_ = v30
 	v4 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(36))), 0, 4))) = v4
-	v13 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126552), int32(0), 4)))))
+	v13 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(72))), 0, 4))) = v13
-	v17 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+	v17 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(24))), 0, 4))) = int32(62)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(32))), 0, 8))) = int64(4849336966747728640)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(76))), 0, 4))) = l2

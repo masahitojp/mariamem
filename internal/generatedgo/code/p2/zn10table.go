@@ -1209,7 +1209,7 @@ L112:
 	goto L111
 L113:
 	;
-	v332 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 168, 27750185, 1))))
+	v332 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 168, 27752361, 1))))
 	if v332 != 0 {
 		v360 = v323
 		goto L112
@@ -1245,7 +1245,7 @@ L117:
 	goto L118
 L118:
 	;
-	v343 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27750344, 8, 1))))
+	v343 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27752520, 8, 1))))
 	if v343 != int32(1) {
 		v360 = v323
 		goto L112

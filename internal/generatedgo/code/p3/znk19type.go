@@ -123,8 +123,8 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 							if v56 != 0 {
 								return int32(0)
 							} else {
-								if base.B2i32(v49 == int32(18767780))^base.B2i32(v55 == int32(18767780)) != 0 {
-									return int32(18767828)
+								if base.B2i32(v49 == int32(18769956))^base.B2i32(v55 == int32(18769956)) != 0 {
+									return int32(18770004)
 								} else {
 									v62 = int32(5)
 									v65 = base.B2i32(v13 == v62)
@@ -153,16 +153,16 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 						case 0, 2:
 							switch v13 - int32(2) {
 							case 0, 2:
-								v87 = int32(18767708)
+								v87 = int32(18769884)
 							default:
-								v78 = int32(18767672)
-								v79 = int32(18767660)
+								v78 = int32(18769848)
+								v79 = int32(18769836)
 								if l2 == v79 {
 									v83 = v79
 								} else {
 									v83 = v78
 								}
-								if l1 != int32(18767660) {
+								if l1 != int32(18769836) {
 									v86 = v78
 								} else {
 									v86 = v83
@@ -170,14 +170,14 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 								v87 = v86
 							}
 						default:
-							v78 = int32(18767672)
-							v79 = int32(18767660)
+							v78 = int32(18769848)
+							v79 = int32(18769836)
 							if l2 == v79 {
 								v83 = v79
 							} else {
 								v83 = v78
 							}
-							if l1 != int32(18767660) {
+							if l1 != int32(18769836) {
 								v86 = v78
 							} else {
 								v86 = v83
@@ -206,8 +206,8 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 								if v56 != 0 {
 									return int32(0)
 								} else {
-									if base.B2i32(v49 == int32(18767780))^base.B2i32(v55 == int32(18767780)) != 0 {
-										return int32(18767828)
+									if base.B2i32(v49 == int32(18769956))^base.B2i32(v55 == int32(18769956)) != 0 {
+										return int32(18770004)
 									} else {
 										v62 = int32(5)
 										v65 = base.B2i32(v13 == v62)
@@ -236,16 +236,16 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 							case 0, 2:
 								switch v13 - int32(2) {
 								case 0, 2:
-									v87 = int32(18767708)
+									v87 = int32(18769884)
 								default:
-									v78 = int32(18767672)
-									v79 = int32(18767660)
+									v78 = int32(18769848)
+									v79 = int32(18769836)
 									if l2 == v79 {
 										v83 = v79
 									} else {
 										v83 = v78
 									}
-									if l1 != int32(18767660) {
+									if l1 != int32(18769836) {
 										v86 = v78
 									} else {
 										v86 = v83
@@ -253,14 +253,14 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 									v87 = v86
 								}
 							default:
-								v78 = int32(18767672)
-								v79 = int32(18767660)
+								v78 = int32(18769848)
+								v79 = int32(18769836)
 								if l2 == v79 {
 									v83 = v79
 								} else {
 									v83 = v78
 								}
-								if l1 != int32(18767660) {
+								if l1 != int32(18769836) {
 									v86 = v78
 								} else {
 									v86 = v83
@@ -271,8 +271,8 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 						}
 					} else {
 						if l1 != l2 {
-							if l1 == int32(18767684) {
-								v29 = F__ZN12Type_handler32aggregate_for_result_traditionalEPKS_S1_(m, int32(18767576), l2)
+							if l1 == int32(18769860) {
+								v29 = F__ZN12Type_handler32aggregate_for_result_traditionalEPKS_S1_(m, int32(18769752), l2)
 								mBase = m.M
 								v30 = m.ExcPending
 								if v30 != 0 {
@@ -281,8 +281,8 @@ func F__ZNK19Type_collection_std21aggregate_for_min_maxEPK12Type_handlerS2_(m *b
 									return v29
 								}
 							} else {
-								if l2 == int32(18767684) {
-									v35 = int32(18767576)
+								if l2 == int32(18769860) {
+									v35 = int32(18769752)
 								} else {
 									v35 = l2
 								}
@@ -390,37 +390,37 @@ func F__ZNK19Type_handler_uint2415type_limits_intEv(m *base.Module, l0 int32) in
 	_ = v11
 	var v28 int32
 	_ = v28
-	v4 = base.AtomicLoad32_8u(m, int32(27749512), int32(0))
+	v4 = base.AtomicLoad32_8u(m, int32(27751688), int32(0))
 	if v4&int32(1) != 0 {
-		return int32(27749480)
+		return int32(27751656)
 	} else {
-		v8 = F___cxa_guard_acquire(m, int32(27749512))
+		v8 = F___cxa_guard_acquire(m, int32(27751688))
 		mBase = m.M
 		v11 = m.ExcPending
 		if v11 != 0 {
 			return int32(0)
 		} else {
 			if v8 == int32(0) {
-				return int32(27749480)
+				return int32(27751656)
 			} else {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749504, 0, 8))) = int64(34359738376)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749496, 0, 8))) = int64(16777215)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749488, 0, 8))) = int64(8388607)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749480, 0, 8))) = int64(-8388608)
-				F___cxa_guard_release(m, int32(27749512))
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751680, 0, 8))) = int64(34359738376)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751672, 0, 8))) = int64(16777215)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751664, 0, 8))) = int64(8388607)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751656, 0, 8))) = int64(-8388608)
+				F___cxa_guard_release(m, int32(27751688))
 				mBase = m.M
 				v28 = m.ExcPending
 				if v28 != 0 {
 					return int32(0)
 				} else {
-					return int32(27749480)
+					return int32(27751656)
 				}
 			}
 		}
 	}
 }
 func F__ZNK19Type_handler_vector15type_collectionEv(m *base.Module, l0 int32) int32 {
-	return int32(18768432)
+	return int32(18770608)
 }
 func F__ZNK19Type_handler_vector31Item_hybrid_func_fix_attributesEP3THDRK25st_mysql_const_lex_stringP30Type_handler_hybrid_field_typeP19Type_all_attributesPP4Itemj(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32 {
 	mBase := m.M

@@ -99,7 +99,7 @@ func F__ZN6String6appendEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				v44 = F_my_convert(m, v37+v38, v22, v40, l1, l2, int32(18519836), v11+int32(12))
+				v44 = F_my_convert(m, v37+v38, v22, v40, l1, l2, int32(18522012), v11+int32(12))
 				mBase = m.M
 				v45 = m.ExcPending
 				if v45 != 0 {
@@ -126,7 +126,7 @@ func F__ZN6String6appendEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						v44 = F_my_convert(m, v37+v38, v22, v40, l1, l2, int32(18519836), v11+int32(12))
+						v44 = F_my_convert(m, v37+v38, v22, v40, l1, l2, int32(18522012), v11+int32(12))
 						mBase = m.M
 						v45 = m.ExcPending
 						if v45 != 0 {

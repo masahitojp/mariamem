@@ -227,7 +227,7 @@ L2:
 	goto L1
 L3:
 	;
-	if base.Ui32(l1) < base.Ui32(int32(18978080)) {
+	if base.Ui32(l1) < base.Ui32(int32(18980256)) {
 		goto L4
 	} else {
 		goto L5
@@ -241,7 +241,7 @@ L5:
 	goto L6
 L6:
 	;
-	if base.Ui32(int32(18995680)) <= base.Ui32(l1) {
+	if base.Ui32(int32(18997856)) <= base.Ui32(l1) {
 		goto L7
 	} else {
 		goto L8
@@ -255,7 +255,7 @@ L8:
 	goto L9
 L9:
 	;
-	v29 = F_wc_LockMutex(m, int32(18978048))
+	v29 = F_wc_LockMutex(m, int32(18980224))
 	mBase = m.M
 	if v29 != 0 {
 		v84 = v3
@@ -274,7 +274,7 @@ L10:
 	}
 L11:
 	;
-	v82 = F_wc_UnLockMutex(m, int32(18978048))
+	v82 = F_wc_UnLockMutex(m, int32(18980224))
 	mBase = m.M
 	v84 = v78
 	goto L2
@@ -290,7 +290,7 @@ L12:
 L13:
 	;
 	v36 = base.AtomicFence(m)
-	v38 = F_wc_LockMutex(m, int32(18970800))
+	v38 = F_wc_LockMutex(m, int32(18972976))
 	mBase = m.M
 	if v38 != 0 {
 		v78 = v3
@@ -302,7 +302,7 @@ L14:
 	;
 	v39 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2, 2))))
 	v40 = base.AtomicFence(m)
-	v47 = v30*int32(656) + int32(18970832) + v39*int32(216)
+	v47 = v30*int32(656) + int32(18973008) + v39*int32(216)
 	v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 108, 1))))
 	if v48 == int32(0) {
 		v73 = v3
@@ -312,7 +312,7 @@ L14:
 	}
 L15:
 	;
-	v76 = F_wc_UnLockMutex(m, int32(18970800))
+	v76 = F_wc_UnLockMutex(m, int32(18972976))
 	mBase = m.M
 	v78 = v73
 	goto L11
@@ -445,13 +445,13 @@ L34:
 	goto L35
 L35:
 	;
-	v147 = F_wc_LockMutex(m, int32(18970800))
+	v147 = F_wc_LockMutex(m, int32(18972976))
 	mBase = m.M
 	goto L32
 L36:
 	;
 	v155 = v143 * int32(656)
-	v156 = int32(18970832) + v155
+	v156 = int32(18973008) + v155
 	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v156)), 4, 4)))
 	if base.Ui32(int32(2)) < base.Ui32(v157) {
 		goto L37
@@ -519,7 +519,7 @@ L47:
 	goto L48
 L48:
 	;
-	v203 = v155 + int32(18970840) + v194*int32(216)
+	v203 = v155 + int32(18973016) + v194*int32(216)
 	v204 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 100, 1))))
 	if v204 != int32(32) {
 		goto L50
@@ -587,7 +587,7 @@ L57:
 	goto L49
 L58:
 	;
-	v255 = F_wc_UnLockMutex(m, int32(18970800))
+	v255 = F_wc_UnLockMutex(m, int32(18972976))
 	mBase = m.M
 	goto L40
 L59:
@@ -645,7 +645,7 @@ L66:
 	v365, v365__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v297, int32(84), v365, v365__h)
 	base.Simd_p_v128_store(m, v297, int32(68), v6, v6__h)
-	v373 = F___pthread_mutex_unlock(m, int32(18970800))
+	v373 = F___pthread_mutex_unlock(m, int32(18972976))
 	mBase = m.M
 	goto L76
 L67:

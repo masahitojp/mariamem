@@ -93,7 +93,7 @@ func F__ZN7ha_heap10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 		v20 = v15 + int32(112)
 		v22 = v6 + int32(52)
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
-		v28 = int32(18539800)
+		v28 = int32(18541976)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4))) = v28
 		if v27 != v28 {
 			v33 = v22
@@ -102,7 +102,7 @@ func F__ZN7ha_heap10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 				v38 = v33 + int32(4)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = v36
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(4)+v36)), 0, 4)))
-				if v41 != int32(18539800) {
+				if v41 != int32(18541976) {
 					v33 = v38
 					v36 = v41
 					continue
@@ -117,7 +117,7 @@ func F__ZN7ha_heap10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(312))), 0, 4))) = v45
 		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
-		if v50 == int32(18539800) {
+		if v50 == int32(18541976) {
 			v58 = int32(0)
 		} else {
 			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 260, 4)))

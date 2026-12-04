@@ -270,12 +270,12 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 	}
 	if v8 == int32(0) {
 	} else {
-		v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v182 == int32(0) {
 		} else {
 			v186 = F_malloc_usable_size(m, v8)
 			mBase = m.M
-			v189 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v186))
+			v189 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v186))
 		}
 	}
 	F_dlfree(m, v8)

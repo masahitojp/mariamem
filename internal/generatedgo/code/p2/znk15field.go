@@ -94,7 +94,7 @@ L10:
 	goto L3
 }
 func F__ZNK15Field_timestamp12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767768)
+	return int32(18769944)
 }
 func F__ZNK15Field_varstring12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -208,7 +208,7 @@ func F__ZNK15Field_varstring12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1
 	if v17 != 0 {
 		return
 	} else {
-		if v16 != int32(18519724) {
+		if v16 != int32(18521900) {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
@@ -226,7 +226,7 @@ func F__ZNK15Field_varstring12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 16, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v30
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = v25
-				v36 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v22, v21, v20, int32(8506890), v12+int32(16))
+				v36 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v22, v21, v20, int32(8506909), v12+int32(16))
 				mBase = m.M
 				v37 = m.ExcPending
 				if v37 != 0 {
@@ -263,12 +263,12 @@ func F__ZNK15Field_varstring12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v52
 					if v48 != 0 {
-						v57 = int32(8536213)
+						v57 = int32(8536232)
 					} else {
 						v57 = int32(8412709)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v57
-					v60 = m.T0[v45].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v43, v42, v41, int32(8866977), v12)
+					v60 = m.T0[v45].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v43, v42, v41, int32(8868707), v12)
 					mBase = m.M
 					v61 = m.ExcPending
 					if v61 != 0 {

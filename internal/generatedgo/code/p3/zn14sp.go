@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN14sp_instr_cpush12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769252)
+	return int32(18771428)
 }
 func F__ZN14sp_instr_cpush14get_lex_keeperEv(m *base.Module, l0 int32) int32 {
 	return l0 + int32(36)

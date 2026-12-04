@@ -555,7 +555,7 @@ L46:
 	}
 L47:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v169
+	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v169
 	m.G0 = v154 + int32(16)
 	goto L46
 L48:
@@ -569,7 +569,7 @@ L49:
 	goto L50
 L50:
 	;
-	v166 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+	v166 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 	v169 = v166 + int64(1)
 	goto L47
 L51:
@@ -1701,7 +1701,7 @@ func F__ZL9json_niceP16st_json_engine_tP6StringN21Item_func_json_format7formatsE
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v26
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4))) = v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 12, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 12, 4))) = int32(18521900)
 	v32, v32__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v22, int32(16), v32, v32__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 2))) = uint16(v5)
@@ -1916,7 +1916,7 @@ L28:
 	}
 L29:
 	;
-	v119 = F__ZN6String6appendEPKcm(m, l1, int32(8929302), v61)
+	v119 = F__ZN6String6appendEPKcm(m, l1, int32(8930938), v61)
 	mBase = m.M
 	v120 = m.ExcPending
 	if v120 != 0 {
@@ -1982,7 +1982,7 @@ L37:
 	goto L38
 L38:
 	;
-	v151 = F__ZN6String6appendEPKcm(m, l1, int32(16744476), l3)
+	v151 = F__ZN6String6appendEPKcm(m, l1, int32(16746652), l3)
 	mBase = m.M
 	v152 = m.ExcPending
 	if v152 != 0 {
@@ -2080,7 +2080,7 @@ L52:
 	;
 	v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v211 + v182
-	v215 = F__ZN6String6appendEPKcm(m, l1, int32(8928217), v62)
+	v215 = F__ZN6String6appendEPKcm(m, l1, int32(8929853), v62)
 	mBase = m.M
 	v216 = m.ExcPending
 	if v216 != 0 {
@@ -2106,7 +2106,7 @@ L55:
 	goto L20
 L56:
 	;
-	v220 = F__ZN6String6appendEPKcm(m, l1, int32(8929302), v61)
+	v220 = F__ZN6String6appendEPKcm(m, l1, int32(8930938), v61)
 	mBase = m.M
 	v221 = m.ExcPending
 	if v221 != 0 {
@@ -2161,7 +2161,7 @@ L63:
 	goto L64
 L64:
 	;
-	v253 = F__ZN6String6appendEPKcm(m, l1, int32(16744476), l3)
+	v253 = F__ZN6String6appendEPKcm(m, l1, int32(16746652), l3)
 	mBase = m.M
 	v254 = m.ExcPending
 	if v254 != 0 {
@@ -2248,7 +2248,7 @@ L75:
 	goto L76
 L76:
 	;
-	v296 = F__ZN6String6appendEPKcm(m, l1, int32(16744476), l3)
+	v296 = F__ZN6String6appendEPKcm(m, l1, int32(16746652), l3)
 	mBase = m.M
 	v297 = m.ExcPending
 	if v297 != 0 {
@@ -2435,7 +2435,7 @@ L104:
 	goto L106
 L105:
 	;
-	v427 = int32(8716872)
+	v427 = int32(8717027)
 	goto L106
 L106:
 	;
@@ -2650,7 +2650,7 @@ L133:
 	goto L134
 L134:
 	;
-	v539 = F__ZN6String6appendEPKcm(m, l1, int32(16744476), l3)
+	v539 = F__ZN6String6appendEPKcm(m, l1, int32(16746652), l3)
 	mBase = m.M
 	v540 = m.ExcPending
 	if v540 != 0 {
@@ -2689,7 +2689,7 @@ L139:
 	goto L141
 L140:
 	;
-	v568 = int32(8716994)
+	v568 = int32(8717149)
 	goto L141
 L141:
 	;

@@ -460,8 +460,8 @@ L19:
 L20:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(2027)
-	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v460 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548492, 0, 4)))
+	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v460 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550668, 0, 4)))
 	v461 = F___stpcpy(m, l0+int32(95), v460)
 	mBase = m.M
 	goto L130
@@ -660,7 +660,7 @@ L47:
 L48:
 	;
 	v145 = int32(2008)
-	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	if l0 != 0 {
 		goto L52
 	} else {
@@ -694,14 +694,14 @@ L53:
 	goto L54
 L54:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = v145
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = v145
 	goto L59
 L56:
 	;
 	goto L57
 L57:
 	;
-	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548416, 0, 4)))
+	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550592, 0, 4)))
 	v162 = F_strcpy(m, l0+int32(95), v161)
 	mBase = m.M
 	v165 = F_strcpy(m, l0+int32(607), v147)
@@ -712,8 +712,8 @@ L59:
 	goto L60
 L60:
 	;
-	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548416, 0, 4)))
-	v180 = F_strcpy(m, int32(27456960), v179)
+	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550592, 0, 4)))
+	v180 = F_strcpy(m, int32(27459136), v179)
 	mBase = m.M
 	goto L51
 L61:
@@ -747,7 +747,7 @@ L65:
 	goto L66
 L66:
 	;
-	v303 = F_my_net_write(m, l0, int32(8951523), int32(0))
+	v303 = F_my_net_write(m, l0, int32(8953159), int32(0))
 	mBase = m.M
 	v304 = m.ExcPending
 	if v304 != 0 {
@@ -757,7 +757,7 @@ L66:
 	}
 L67:
 	;
-	v246 = F_my_net_write(m, l0, int32(8951523), int32(0))
+	v246 = F_my_net_write(m, l0, int32(8953159), int32(0))
 	mBase = m.M
 	v247 = m.ExcPending
 	if v247 != 0 {
@@ -780,7 +780,7 @@ L68:
 L69:
 	;
 	v208 = int32(2013)
-	v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	if l0 != 0 {
 		goto L75
 	} else {
@@ -825,14 +825,14 @@ L76:
 	goto L77
 L77:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = v208
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = v208
 	goto L82
 L79:
 	;
 	goto L80
 L80:
 	;
-	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548436, 0, 4)))
+	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550612, 0, 4)))
 	v225 = F_strcpy(m, l0+int32(95), v224)
 	mBase = m.M
 	v228 = F_strcpy(m, l0+int32(607), v210)
@@ -843,8 +843,8 @@ L82:
 	goto L83
 L83:
 	;
-	v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548436, 0, 4)))
-	v243 = F_strcpy(m, int32(27456960), v242)
+	v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550612, 0, 4)))
+	v243 = F_strcpy(m, int32(27459136), v242)
 	mBase = m.M
 	goto L74
 L84:
@@ -879,7 +879,7 @@ L87:
 L88:
 	;
 	v254 = int32(2013)
-	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	if l0 != 0 {
 		goto L92
 	} else {
@@ -907,14 +907,14 @@ L93:
 	goto L94
 L94:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = v254
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = v254
 	goto L99
 L96:
 	;
 	goto L97
 L97:
 	;
-	v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548436, 0, 4)))
+	v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550612, 0, 4)))
 	v271 = F_strcpy(m, l0+int32(95), v270)
 	mBase = m.M
 	v274 = F_strcpy(m, l0+int32(607), v256)
@@ -925,8 +925,8 @@ L99:
 	goto L100
 L100:
 	;
-	v288 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548436, 0, 4)))
-	v289 = F_strcpy(m, int32(27456960), v288)
+	v288 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550612, 0, 4)))
+	v289 = F_strcpy(m, int32(27459136), v288)
 	mBase = m.M
 	goto L91
 L101:
@@ -957,7 +957,7 @@ L103:
 	}
 L104:
 	;
-	v310 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v310 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	v311 = F___stpcpy(m, l0+int32(607), v310)
 	mBase = m.M
 	goto L105

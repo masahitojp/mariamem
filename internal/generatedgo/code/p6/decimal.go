@@ -31,7 +31,7 @@ func F_decimal_bin_size(m *base.Module, l0 int32, l1 int32) int32 {
 	v6 = base.I32_div_s(v4, v5)
 	v7 = int32(-36)
 	v9 = int32(2)
-	v12 = int32(16035104)
+	v12 = int32(16037232)
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6*v7+v4<<(uint(v9)%32)+v12)), 0, 4)))
 	v16 = base.I32_div_u_s(l1, v5)
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16*v7+l1<<(uint(v9)%32)+v12)), 0, 4)))

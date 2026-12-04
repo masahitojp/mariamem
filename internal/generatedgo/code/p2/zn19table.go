@@ -547,12 +547,12 @@ L29:
 	v211 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 52, 4))) = v211
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 44, 4))) = v209
-	v216 = int32(16780264)
+	v216 = int32(16782440)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 40, 4))) = v216
 	v219 = v206 + int32(60)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 48, 4))) = v219
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 20, 4))) = v216
-	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412692, 0, 4)))
+	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414868, 0, 4)))
 	F__Z14init_sql_allocjP11st_mem_rootjjm(m, v224, v219, int32(8192), v209, v209)
 	mBase = m.M
 	v231 = m.ExcPending
@@ -572,7 +572,7 @@ L30:
 L31:
 	;
 	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 0, 4)))
-	if v123 == int32(18584248) {
+	if v123 == int32(18586424) {
 		goto L29
 	} else {
 		goto L32
@@ -615,9 +615,9 @@ L38:
 	v167 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v144)), 128, 8)))
 	v169 = int64(32)
 	v172 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v165)), 0, 8)))
-	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18483244, 0, 4)))
+	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485420, 0, 4)))
 	v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179)), 4, 4)))
-	v181 = m.T0[v180].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18483136), base.I32_wrap_i64(v167), base.I32_wrap_i64(int64(base.Ui64(v167)>>(uint(v169)%64))), base.I32_wrap_i64(v172), base.I32_wrap_i64(int64(base.Ui64(v172)>>(uint(v169)%64))), int32(0))
+	v181 = m.T0[v180].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v167), base.I32_wrap_i64(int64(base.Ui64(v167)>>(uint(v169)%64))), base.I32_wrap_i64(v172), base.I32_wrap_i64(int64(base.Ui64(v172)>>(uint(v169)%64))), int32(0))
 	mBase = m.M
 	v182 = m.ExcPending
 	if v182 != 0 {
@@ -661,7 +661,7 @@ L43:
 	goto L44
 L44:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 8, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 8, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 16, 4))) = int32(0)
 	v253 = v206 + int32(8)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 12, 4))) = v253
@@ -991,7 +991,7 @@ L90:
 L91:
 	;
 	v379 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16248, 4)))
-	v383 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8766160, 0, 1))))
+	v383 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8766455, 0, 1))))
 	v384 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v379)), 0, 1))))
 	if v384 == int32(0) {
 		v407 = v383
@@ -1022,7 +1022,7 @@ L94:
 L95:
 	;
 	v392 = v379 + int32(1)
-	v393 = int32(8766161)
+	v393 = int32(8766456)
 	goto L96
 L96:
 	;
@@ -1168,7 +1168,7 @@ L120:
 	goto L119
 L121:
 	;
-	v559 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v559 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v559 == int32(0) {
 		goto L120
 	} else {
@@ -1178,7 +1178,7 @@ L122:
 	;
 	v563 = F_malloc_usable_size(m, v540)
 	mBase = m.M
-	v566 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v563))
+	v566 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v563))
 	goto L120
 L123:
 	;
@@ -1235,7 +1235,7 @@ L135:
 	goto L134
 L136:
 	;
-	v633 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v633 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v633 == int32(0) {
 		goto L135
 	} else {
@@ -1245,7 +1245,7 @@ L137:
 	;
 	v637 = F_malloc_usable_size(m, v614)
 	mBase = m.M
-	v640 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v637))
+	v640 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v637))
 	goto L135
 L138:
 	;

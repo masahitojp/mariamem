@@ -12,7 +12,7 @@ func F__ZN16sp_instr_freturn10invalidateEv(m *base.Module, l0 int32) {
 	return
 }
 func F__ZN16sp_instr_freturn12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769192)
+	return int32(18771368)
 }
 func F__ZN16sp_instr_hreturn7executeEP3THDPj(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
@@ -130,7 +130,7 @@ func F__ZN16sp_instr_hreturn7executeEP3THDPj(m *base.Module, l0 int32, l1 int32,
 	} else {
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 100, 4))) = v24 + int32(96)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 96, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 96, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 104, 4))) = int32(0)
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))

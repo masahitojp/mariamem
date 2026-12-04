@@ -233,7 +233,7 @@ func F_my_b_safe_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								return v117
 							}
 						} else {
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997296, 0, 4)))
+							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999472, 0, 4)))
 							if v44 == int32(0) {
 								v73 = v38
 								v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 124, 4)))

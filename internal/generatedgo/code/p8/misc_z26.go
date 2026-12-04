@@ -61,25 +61,25 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 	var v37 int32
 	_ = v37
 	v2 = int32(0)
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 	v6 = base.B2i32(v5 != l0)
 	if v6 == v2 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749912, 0, 4))) = int32(16409)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4))) = int32(16410)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749908, 0, 4))) = int32(16411)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752088, 0, 4))) = int32(16409)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = int32(16410)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = int32(16411)
 	} else {
 	}
 	if l0 == int32(0) {
 		v30 = v2
 		if v6 == int32(0) {
-			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4)))
+			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 			F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 			mBase = m.M
 			v37 = m.ExcPending
 			if v37 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = int32(0)
 				return v30
 			}
 		} else {
@@ -91,14 +91,14 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 		if v21 == int32(0) {
 			v30 = v2
 			if v6 == int32(0) {
-				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4)))
+				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 				F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 				mBase = m.M
 				v37 = m.ExcPending
 				if v37 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = int32(0)
 					return v30
 				}
 			} else {
@@ -113,14 +113,14 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 			} else {
 				v30 = v25
 				if v6 == int32(0) {
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4)))
+					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 					F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 					mBase = m.M
 					v37 = m.ExcPending
 					if v37 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = int32(0)
 						return v30
 					}
 				} else {
@@ -219,7 +219,7 @@ func F__Z26is_set_timestamp_forbiddenP3THD(m *base.Module, l0 int32) int32 {
 	v4 = m.G0
 	v6 = v4 - int32(1056)
 	m.G0 = v6
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396160, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398336, 0, 4)))
 	switch v9 {
 	case 0:
 		v74 = v2
@@ -237,7 +237,7 @@ L1:
 	return v74
 L2:
 	;
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18631600))), 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18633776))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 20, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = v14
 	v22 = int32(16)
@@ -273,7 +273,7 @@ L7:
 	;
 	v31 = v6 + int32(1055)
 	v32 = v6 + int32(32)
-	v34 = int32(8801369)
+	v34 = int32(8801837)
 	goto L8
 L8:
 	;
@@ -882,7 +882,7 @@ L31:
 	}
 L32:
 	;
-	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v114 = int32(8)
 	v124 = (v111 - int32(1)) & (v96 + (v105<<(uint(v114)%32)|int32(base.Ui32(v105&int32(65280))>>(uint(v114)%32)))&int32(65535))
 	if base.Ui32(v124) < base.Ui32(int32(112)) {
@@ -976,7 +976,7 @@ L43:
 L44:
 	;
 	v324 = int32(1)
-	v326 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v326 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v329 = v29 + v326 - int32(10)
 	v333 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v329-v309<<(uint(v324)%32))), 0, 2))))
 	v334 = int32(8)
@@ -988,7 +988,7 @@ L44:
 	}
 L45:
 	;
-	v244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v246 = v229 + v230
 	v252 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v244-v246&int32(-2)-int32(10))), 0, 2))))
 	v253 = int32(8)
@@ -1348,7 +1348,7 @@ L92:
 	goto L93
 L93:
 	;
-	v506 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v506 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v509 = int32(8)
 	v519 = (v506 - int32(1)) & (v492 + (v487<<(uint(v509)%32)|int32(base.Ui32(v487&int32(65280))>>(uint(v509)%32)))&int32(65535))
 	if base.Ui32(v519) < base.Ui32(int32(112)) {

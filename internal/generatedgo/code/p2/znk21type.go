@@ -31,7 +31,7 @@ func F__ZNK21Type_handler_datetime27make_conversion_table_fieldEP11st_mem_rootP5
 	if v16 != 0 {
 		return int32(0)
 	} else {
-		v17 = F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_const_lex_stringt(m, l1, v6, int32(8951523), int32(1), v6, int32(16784352), v13)
+		v17 = F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_const_lex_stringt(m, l1, v6, int32(8953159), int32(1), v6, int32(16786528), v13)
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
@@ -67,7 +67,7 @@ func F__ZNK21Type_handler_geometry30Item_append_extended_type_infoEP28Send_field
 		if v10 != 0 {
 			v14 = l0 + int32(4)
 		} else {
-			v14 = int32(16784344)
+			v14 = int32(16786520)
 		}
 		v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 8)))
 		if base.Ui64(int64(4294967296)) <= base.Ui64(v15) {

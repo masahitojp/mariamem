@@ -116,13 +116,13 @@ L6:
 	goto L7
 L7:
 	;
-	v37 = F_wc_LockMutex(m, int32(18970800))
+	v37 = F_wc_LockMutex(m, int32(18972976))
 	mBase = m.M
 	goto L4
 L8:
 	;
 	v45 = v33 * int32(656)
-	v46 = int32(18970832) + v45
+	v46 = int32(18973008) + v45
 	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 4, 4)))
 	if base.Ui32(int32(2)) < base.Ui32(v47) {
 		goto L9
@@ -190,7 +190,7 @@ L19:
 	goto L20
 L20:
 	;
-	v93 = v45 + int32(18970840) + v84*int32(216)
+	v93 = v45 + int32(18973016) + v84*int32(216)
 	v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 100, 1))))
 	if v94 != int32(32) {
 		goto L22
@@ -258,7 +258,7 @@ L29:
 	goto L21
 L30:
 	;
-	v145 = F_wc_UnLockMutex(m, int32(18970800))
+	v145 = F_wc_UnLockMutex(m, int32(18972976))
 	mBase = m.M
 	goto L12
 }

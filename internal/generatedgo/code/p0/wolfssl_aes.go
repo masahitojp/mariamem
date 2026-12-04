@@ -101,7 +101,7 @@ func F_wolfSSL_AES_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32) {
 								v24 = int32(base.Ui32(v20) >> (uint(int32(1)) % 32))
 								if v24 == int32(0) {
 								} else {
-									F_AesEncrypt_C(m, l2, l0, l1, v24, int32(18995896))
+									F_AesEncrypt_C(m, l2, l0, l1, v24, int32(18998072))
 									mBase = m.M
 								}
 							}

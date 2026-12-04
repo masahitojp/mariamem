@@ -55,7 +55,7 @@ func F__ZN17Field_new_decimal5resetEv(m *base.Module, l0 int32) int32 {
 	v3 = m.G0
 	v5 = v3 - int32(16)
 	m.G0 = v5
-	v10 = F__ZN17Field_new_decimal11store_valueEPK10my_decimalPi(m, l0, int32(27396104), v5+int32(12))
+	v10 = F__ZN17Field_new_decimal11store_valueEPK10my_decimalPi(m, l0, int32(27398280), v5+int32(12))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {

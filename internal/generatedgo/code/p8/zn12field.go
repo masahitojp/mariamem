@@ -63,7 +63,7 @@ func F__ZN12Field_double4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) int
 				return v27
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16007828), int32(16007984), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {
@@ -235,7 +235,7 @@ func F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m *base.Module, l0 int32
 		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 352, 4)))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 344, 4)))
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519940, 0, 4)))
+		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522116, 0, 4)))
 		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 40, 4)))
 		v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 2516, 4)))
 		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4)))
@@ -246,21 +246,21 @@ func F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m *base.Module, l0 int32
 		v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+int32(16))), 0, 4))) = v43
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+int32(20))), 0, 4))) = v40
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8519668)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8519687)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v27
 		if v31 != 0 {
 			v52 = v31
 		} else {
-			v52 = int32(8951523)
+			v52 = int32(8953159)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = v52
 		if v30 != 0 {
 			v55 = v30
 		} else {
-			v55 = int32(8951523)
+			v55 = int32(8953159)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4))) = v55
-		v61 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, int32(18519836), v12+int32(32), int32(512), v37, v12)
+		v61 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, int32(18522012), v12+int32(32), int32(512), v37, v12)
 		mBase = m.M
 		v62 = m.ExcPending
 		if v62 != 0 {
@@ -344,12 +344,12 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 			return v105
 		}
 	} else {
-		if l3 != int32(18519724) {
+		if l3 != int32(18521900) {
 			base.MemoryFill(m, v12+int32(4), int32(0), int32(512))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = l3
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 520, 4))) = l2
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 516, 4))) = l1
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16058220)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16060348)
 			F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 			mBase = m.M
 			v34 = m.ExcPending
@@ -364,10 +364,10 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 			if v36 != l2 {
 				base.MemoryFill(m, v12+int32(4), int32(0), int32(512))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18519724)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18521900)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 520, 4))) = l2
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 516, 4))) = l1
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16058220)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16060348)
 				F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 				mBase = m.M
 				v50 = m.ExcPending
@@ -420,10 +420,10 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 						}
 					} else {
 						base.MemoryFill(m, v12+int32(4), int32(0), int32(512))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18521900)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 520, 4))) = l2
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 516, 4))) = l1
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16058220)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(16060348)
 						F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 						mBase = m.M
 						v88 = m.ExcPending

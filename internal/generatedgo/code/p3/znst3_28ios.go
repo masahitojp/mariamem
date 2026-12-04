@@ -15,9 +15,9 @@ func F__ZNSt3__28ios_base15sync_with_stdioEb(m *base.Module, l0 int32) int32 {
 	var v4 int32
 	_ = v4
 	v1 = l0
-	v3 = int32(18554260)
-	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18554260, 0, 1))))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18554260, 0, 1))) = uint8(v1)
+	v3 = int32(18556436)
+	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18556436, 0, 1))))
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18556436, 0, 1))) = uint8(v1)
 	return v4
 }
 func F__ZNSt3__28ios_base5imbueERKNS_6localeE(m *base.Module, l0 int32, l1 int32, l2 int32) {
@@ -65,7 +65,7 @@ func F__ZNSt3__28ios_base5imbueERKNS_6localeE(m *base.Module, l0 int32, l1 int32
 	v8 = l1 + int32(28)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v9
-	if v9 != int32(27462352) {
+	if v9 != int32(27464528) {
 		goto L2
 	} else {
 		goto L3

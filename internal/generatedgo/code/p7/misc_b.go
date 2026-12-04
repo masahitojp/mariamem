@@ -47,6 +47,6 @@ func F_buf_pool_clock_callback(m *base.Module, l0 int32) {
 	v26 = base.I64_div_u_s(v14+v13*int64(1000000000), int64(1000000000))
 	v27 = base.I32_wrap_i64(v26)
 	v34 = int32(base.Ui32(v27&int32(65535)-int32(1))>>(uint(int32(31))%32)) | v27
-	base.AtomicStore32_16(m, int32(18740032), int32(0), v34)
+	base.AtomicStore32_16(m, int32(18742208), int32(0), v34)
 	return
 }

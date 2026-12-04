@@ -158,7 +158,7 @@ func F_wolfSSL_CTX_new(m *base.Module, l0 int32) int32 {
 	var v33 int32
 	_ = v33
 	v2 = int32(0)
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995708, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997884, 0, 4)))
 	if v5 != 0 {
 		if l0 == int32(0) {
 			return v2

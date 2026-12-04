@@ -81,7 +81,7 @@ func F__ZN13sp_lex_cursor23sp_cursor_stmt_finalizeEP3THDRK16Lex_ident_sys_stPKcS
 	} else {
 	}
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2792, 4)))
-	if v19 == int32(18584248) {
+	if v19 == int32(18586424) {
 	} else {
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2792, 4))) = v23
@@ -139,7 +139,7 @@ func F__ZN13sp_lex_cursor23sp_cursor_stmt_finalizeEP3THDRK16Lex_ident_sys_stPKcS
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4828, 8))) = v77
 				v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4396, 4)))
 				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 2336, 4)))
-				if v80 == int32(18584248) {
+				if v80 == int32(18586424) {
 					v102 = int32(0)
 					m.G0 = v9 + int32(16)
 					return v102
@@ -190,8 +190,8 @@ func F__ZN13sp_lex_cursorD2Ev(m *base.Module, l0 int32) int32 {
 	var v21 int32
 	_ = v21
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4808, 4))) = int32(17582348)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17582320)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4808, 4))) = int32(17584524)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17584496)
 	F__ZN11Query_arena10free_itemsEv(m, l0+int32(4808))
 	mBase = m.M
 	v11 = m.ExcPending

@@ -52,7 +52,7 @@ func F__ZN13rw_trx_hash_t5eraseEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1772, 4))) = v27
 			if v27 == int32(0) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477196), int32(8594895), int32(456))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477196), int32(8594914), int32(456))
 				mBase = m.M
 				v42 = m.ExcPending
 				if v42 != 0 {
@@ -71,7 +71,7 @@ func F__ZN13rw_trx_hash_t5eraseEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 					return
 				} else {
 					if v36 != 0 {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823308), int32(8594895), int32(686))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825038), int32(8594914), int32(686))
 						mBase = m.M
 						v47 = m.ExcPending
 						if v47 != 0 {
@@ -96,7 +96,7 @@ func F__ZN13rw_trx_hash_t5eraseEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 			return
 		} else {
 			if v36 != 0 {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823308), int32(8594895), int32(686))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825038), int32(8594914), int32(686))
 				mBase = m.M
 				v47 = m.ExcPending
 				if v47 != 0 {

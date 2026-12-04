@@ -30,21 +30,21 @@ func F__ZN10lock_sys_t10hash_latch7releaseEv(m *base.Module, l0 int32) {
 	_ = v23
 	var v34 int32
 	_ = v34
-	v3 = F___pthread_mutex_lock(m, int32(27585440))
+	v3 = F___pthread_mutex_lock(m, int32(27587616))
 	mBase = m.M
 	v5 = int32(0)
 	v6 = base.AtomicRmwSub32(m, l0, v5, int32(-2147483648))
-	v7 = int32(27585464)
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585464, 0, 4)))
+	v7 = int32(27587640)
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587640, 0, 4)))
 	if v9 == v5 {
 		v13 = F___private_cond_signal(m, v7, int32(1))
 		mBase = m.M
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585464, 12, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587640, 12, 4)))
 		if v14 != 0 {
-			v16 = int32(27585472)
+			v16 = int32(27587648)
 			for {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585472, 0, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587648, 0, 4)))
 				v23 = base.AtomicRmwCmpxchg32(m, v16, int32(0), v19, v19+int32(1))
 				if v19 != v23 {
 					continue
@@ -58,7 +58,7 @@ func F__ZN10lock_sys_t10hash_latch7releaseEv(m *base.Module, l0 int32) {
 		} else {
 		}
 	}
-	v34 = F___pthread_mutex_unlock(m, int32(27585440))
+	v34 = F___pthread_mutex_unlock(m, int32(27587616))
 	mBase = m.M
 	return
 }

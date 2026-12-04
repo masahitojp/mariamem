@@ -27,7 +27,7 @@ func F__ZN17Sys_var_vers_asof13global_updateEP3THDP7set_var(m *base.Module, l0 i
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
 	if v4 != 0 {
 		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-		v7 = v5 + int32(27400680)
+		v7 = v5 + int32(27402856)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(1)
 		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v10
@@ -65,7 +65,7 @@ func F__ZN17sys_var_pluginvar13global_updateEP3THDP7set_var(m *base.Module, l0 i
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
 	if v7&int32(256) != 0 {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27400684, 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 20, 4)))
 		v15 = v11 + v12
 	} else {

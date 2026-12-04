@@ -22,10 +22,10 @@ func F_my_tailoring_ident_caseup_ci_generic(m *base.Module, l0 int32, l1 int32, 
 	_ = v27
 	var v28 int64
 	_ = v28
-	v6 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15911456, 0, 8)))
+	v6 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913584, 0, 8)))
 	switch l2 {
 	case 0:
-		v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15911448, 0, 8)))
+		v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913576, 0, 8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v8
 		return
 	case 1:
@@ -34,16 +34,16 @@ func F_my_tailoring_ident_caseup_ci_generic(m *base.Module, l0 int32, l1 int32, 
 		return
 	default:
 		if l2&int32(-194) == int32(0) {
-			v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15911464, 0, 8)))
+			v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913592, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v15
 			return
 		} else {
 			if base.Ui32(l2) < base.Ui32(int32(8)) {
-				v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15911496, 0, 8)))
+				v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913624, 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v20
 				return
 			} else {
-				v23 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15911528, 0, 8)))
+				v23 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913656, 0, 8)))
 				if base.Ui32(l2) <= base.Ui32(int32(15)) {
 					v27 = v23
 				} else {

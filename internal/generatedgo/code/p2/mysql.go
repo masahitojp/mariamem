@@ -291,7 +291,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v70 != 0 {
 			return int32(0)
 		} else {
-			v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v74 = F_my_strdup(m, l2, int32(16))
 			mBase = m.M
 			v75 = m.ExcPending
@@ -312,7 +312,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v79 != 0 {
 			return int32(0)
 		} else {
-			v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v83 = F_my_strdup(m, l2, int32(16))
 			mBase = m.M
 			v84 = m.ExcPending
@@ -333,7 +333,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v88 != 0 {
 			return int32(0)
 		} else {
-			v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v92 = F_my_strdup(m, l2, int32(16))
 			mBase = m.M
 			v93 = m.ExcPending
@@ -354,7 +354,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v97 != 0 {
 			return int32(0)
 		} else {
-			v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v101 = F_my_strdup(m, l2, int32(16))
 			mBase = m.M
 			v102 = m.ExcPending
@@ -423,7 +423,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v109 != 0 {
 			return int32(0)
 		} else {
-			v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v113 = F_my_strdup(m, l2, int32(16))
 			mBase = m.M
 			v114 = m.ExcPending
@@ -493,7 +493,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				return int32(0)
 			} else {
 				if l2 != 0 {
-					v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+					v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 					v156 = F_my_strdup(m, l2, int32(16))
 					mBase = m.M
 					v157 = m.ExcPending
@@ -517,7 +517,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				}
 			}
 		} else {
-			v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v149 = F_my_malloc(m, int32(92), int32(48))
 			mBase = m.M
 			v150 = m.ExcPending
@@ -526,7 +526,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4))) = v149
 				if l2 != 0 {
-					v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+					v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 					v156 = F_my_strdup(m, l2, int32(16))
 					mBase = m.M
 					v157 = m.ExcPending
@@ -561,7 +561,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				return int32(0)
 			} else {
 				if l2 != 0 {
-					v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+					v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 					v178 = F_my_strdup(m, l2, int32(16))
 					mBase = m.M
 					v179 = m.ExcPending
@@ -585,7 +585,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				}
 			}
 		} else {
-			v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v171 = F_my_malloc(m, int32(92), int32(48))
 			mBase = m.M
 			v172 = m.ExcPending
@@ -594,7 +594,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4))) = v171
 				if l2 != 0 {
-					v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+					v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 					v178 = F_my_strdup(m, l2, int32(16))
 					mBase = m.M
 					v179 = m.ExcPending
@@ -625,7 +625,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	case 32:
 		v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4)))
 		if v200 == int32(0) {
-			v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v207 = F_my_malloc(m, int32(92), int32(48))
 			mBase = m.M
 			v208 = m.ExcPending
@@ -679,7 +679,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	case 34:
 		v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4)))
 		if v222 == int32(0) {
-			v226 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v226 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v229 = F_my_malloc(m, int32(92), int32(48))
 			mBase = m.M
 			v230 = m.ExcPending
@@ -905,7 +905,7 @@ func F_mysql_options(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		case 0:
 			v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4)))
 			if v185 == int32(0) {
-				v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+				v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 				v192 = F_my_malloc(m, int32(92), int32(48))
 				mBase = m.M
 				v193 = m.ExcPending
@@ -1423,8 +1423,8 @@ func F_mysql_read_default_options(m *base.Module, l0 int32, l1 int32, l2 int32) 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1064, 4))) = v11
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1056, 4))) = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1052, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1048, 4))) = int32(8707870)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1044, 4))) = int32(8527300)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1048, 4))) = int32(8708025)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1044, 4))) = int32(8527319)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1040, 4))) = v11
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1060, 4))) = v9 + int32(1064)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1068, 4))) = int32(1)
@@ -1470,7 +1470,7 @@ L4:
 	}
 L5:
 	;
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 	v49 = v40
 	v50 = v36 + int32(4)
 	goto L6
@@ -1616,7 +1616,7 @@ L30:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 12, 4))) = v124
 	v135 = F_strlen(m, v124)
 	mBase = m.M
-	v137 = F_find_type_eol(m, v130+int32(12), int32(18548660), int32(0), v135+v124)
+	v137 = F_find_type_eol(m, v130+int32(12), int32(18550836), int32(0), v135+v124)
 	mBase = m.M
 	m.G0 = v130 + v129
 	goto L65
@@ -2022,7 +2022,7 @@ L85:
 	}
 L86:
 	;
-	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v215 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v216 = m.ExcPending
@@ -2048,7 +2048,7 @@ L88:
 	}
 L89:
 	;
-	v230 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v230 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v232 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v233 = m.ExcPending
@@ -2191,7 +2191,7 @@ L110:
 	}
 L111:
 	;
-	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v309 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v310 = m.ExcPending
@@ -2220,7 +2220,7 @@ L114:
 	}
 L115:
 	;
-	v320 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v320 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v322 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v323 = m.ExcPending
@@ -2246,7 +2246,7 @@ L117:
 	}
 L118:
 	;
-	v331 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v331 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v333 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v334 = m.ExcPending
@@ -2261,7 +2261,7 @@ L119:
 	goto L8
 L120:
 	;
-	v344 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v344 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v346 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v347 = m.ExcPending
@@ -2276,7 +2276,7 @@ L121:
 	goto L8
 L122:
 	;
-	v353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v355 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v356 = m.ExcPending
@@ -2551,7 +2551,7 @@ L166:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v509)), 12, 4))) = v78
 	v514 = F_strlen(m, v78)
 	mBase = m.M
-	v516 = F_find_type_eol(m, v509+int32(12), int32(18126912), int32(0), v514+v78)
+	v516 = F_find_type_eol(m, v509+int32(12), int32(18129088), int32(0), v514+v78)
 	mBase = m.M
 	m.G0 = v509 + v508
 	goto L167
@@ -2566,7 +2566,7 @@ L167:
 L168:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v78
-	v523 = F_fprintf(m, v46, int32(8933932), v9)
+	v523 = F_fprintf(m, v46, int32(8935568), v9)
 	mBase = m.M
 	v524 = m.ExcPending
 	if v524 != 0 {
@@ -2772,7 +2772,7 @@ L200:
 	goto L197
 L201:
 	;
-	v648 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v648 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v649 = int32(16)
 	v652 = F_my_strdup(m, v9+v649, v649)
 	mBase = m.M
@@ -2798,7 +2798,7 @@ L203:
 	goto L204
 L204:
 	;
-	v641 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v641 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v644 = F_my_malloc(m, int32(92), int32(48))
 	mBase = m.M
 	v645 = m.ExcPending
@@ -2842,7 +2842,7 @@ L210:
 	goto L211
 L211:
 	;
-	v661 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v661 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v664 = F_my_malloc(m, int32(92), int32(48))
 	mBase = m.M
 	v665 = m.ExcPending
@@ -2860,7 +2860,7 @@ L213:
 	goto L208
 L214:
 	;
-	v668 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v668 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v670 = F_my_strdup(m, v78, int32(16))
 	mBase = m.M
 	v671 = m.ExcPending
@@ -2933,18 +2933,18 @@ func F_mysql_thread_end(m *base.Module) {
 			mBase = m.M
 			v19 = F_pthread_cond_destroy(m, v6+int32(4))
 			mBase = m.M
-			v21 = F___pthread_mutex_lock(m, int32(18966624))
+			v21 = F___pthread_mutex_lock(m, int32(18968800))
 			mBase = m.M
-			v22 = int32(18966424)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966424, 0, 4)))
+			v22 = int32(18968600)
+			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4)))
 			v26 = v24 - int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966424, 0, 4))) = v26
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4))) = v26
 			if v26 == int32(0) {
-				v31 = F_pthread_cond_signal(m, int32(18966680))
+				v31 = F_pthread_cond_signal(m, int32(18968856))
 				mBase = m.M
 			} else {
 			}
-			v33 = F___pthread_mutex_unlock(m, int32(18966624))
+			v33 = F___pthread_mutex_unlock(m, int32(18968800))
 			mBase = m.M
 			F___wrap_free(m, v6)
 			mBase = m.M

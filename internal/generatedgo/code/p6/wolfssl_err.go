@@ -40,7 +40,7 @@ func F_wolfSSL_ERR_error_string_n(m *base.Module, l0 int32, l1 int32, l2 int32) 
 		if l1 != 0 {
 			v12 = l1
 		} else {
-			v12 = int32(18995712)
+			v12 = int32(18997888)
 		}
 		v13 = F_wolfSSL_ERR_reason_error_string(m, l0)
 		mBase = m.M
@@ -100,7 +100,7 @@ func F_wolfSSL_ERR_lib_error_string(m *base.Module, l0 int32) int32 {
 	if v18 == int32(11) {
 		v21 = int32(8487621)
 	} else {
-		v21 = int32(8951523)
+		v21 = int32(8953159)
 	}
 	if v18 == int32(9) {
 		v24 = int32(8487769)

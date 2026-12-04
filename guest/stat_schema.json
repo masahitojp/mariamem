@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "source_commit": "e4549ea60c98a8743ed4743d7f92174d8a0005d9",
+  "server_version": "12.3.4",
+  "source_file": "scripts/mariadb_system_tables.sql",
+  "source_file_sha256": "22e23166715ef17156ae2c6e2d8ae20a699ee5c6192cedfd85a367e22e39893d",
+  "tables": {
+    "column_stats": {
+      "ddl_sha256": "c332cab80c441d66feb9c6bc758536d9677239b99af6d9cb553eab9a783d0ead",
+      "columns": [
+        [
+          "db_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "table_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "column_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "min_value",
+          "varbinary(255)",
+          null,
+          "YES"
+        ],
+        [
+          "max_value",
+          "varbinary(255)",
+          null,
+          "YES"
+        ],
+        [
+          "nulls_ratio",
+          "decimal(12,4)",
+          null,
+          "YES"
+        ],
+        [
+          "avg_length",
+          "decimal(12,4)",
+          null,
+          "YES"
+        ],
+        [
+          "avg_frequency",
+          "decimal(12,4)",
+          null,
+          "YES"
+        ],
+        [
+          "hist_size",
+          "tinyint(3) unsigned",
+          null,
+          "YES"
+        ],
+        [
+          "hist_type",
+          "enum('SINGLE_PREC_HB','DOUBLE_PREC_HB','JSON_HB')",
+          "utf8mb3_bin",
+          "YES"
+        ],
+        [
+          "histogram",
+          "longblob",
+          null,
+          "YES"
+        ]
+      ],
+      "primary_key": [
+        "db_name",
+        "table_name",
+        "column_name"
+      ],
+      "engine": "Aria"
+    },
+    "index_stats": {
+      "ddl_sha256": "de129c0d0a47c1079cd59ef31ce7ffd1f823bc015336024c4bb94ce0f25ef182",
+      "columns": [
+        [
+          "db_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "table_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "index_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "prefix_arity",
+          "int(11) unsigned",
+          null,
+          "NO"
+        ],
+        [
+          "avg_frequency",
+          "decimal(12,4)",
+          null,
+          "YES"
+        ]
+      ],
+      "primary_key": [
+        "db_name",
+        "table_name",
+        "index_name",
+        "prefix_arity"
+      ],
+      "engine": "Aria"
+    },
+    "table_stats": {
+      "ddl_sha256": "6532c368ea2e6b57d7edb681be93d6a5d3865e6b4df294bcc086c91aa04b9e40",
+      "columns": [
+        [
+          "db_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "table_name",
+          "varchar(64)",
+          "utf8mb3_bin",
+          "NO"
+        ],
+        [
+          "cardinality",
+          "bigint(21) unsigned",
+          null,
+          "YES"
+        ]
+      ],
+      "primary_key": [
+        "db_name",
+        "table_name"
+      ],
+      "engine": "Aria"
+    }
+  }
+}

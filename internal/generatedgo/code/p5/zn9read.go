@@ -252,7 +252,7 @@ L29:
 	goto L28
 L30:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v53 == int32(0) {
 		goto L29
 	} else {
@@ -262,7 +262,7 @@ L31:
 	;
 	v57 = F_malloc_usable_size(m, v19)
 	mBase = m.M
-	v60 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v57))
+	v60 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v57))
 	goto L29
 L32:
 	;

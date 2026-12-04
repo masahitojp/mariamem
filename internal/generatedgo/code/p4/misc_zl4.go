@@ -44,12 +44,12 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 	_ = v66
 	var v68 int32
 	_ = v68
-	v8 = F___pthread_mutex_lock(m, int32(27467376))
+	v8 = F___pthread_mutex_lock(m, int32(27469552))
 	mBase = m.M
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469832, 0, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27472008, 0, 4)))
 	if v10 != 0 {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469832, 0, 4))) = v12
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27472008, 0, 4))) = v12
 		v23 = v10
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = l0
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 8))) = int64(4294967296)
@@ -57,21 +57,21 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 4))) = l3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = l2
 		v31 = int32(0)
-		v32 = int32(18558304)
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18558304, 0, 4)))
+		v32 = int32(18560480)
+		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v23
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18558304, 0, 4))) = v23 + int32(16)
-		v39 = int32(27467404)
-		v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467404, 0, 4)))
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4))) = v23 + int32(16)
+		v39 = int32(27469580)
+		v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 0, 4)))
 		if v41 == v31 {
 			v45 = F___private_cond_signal(m, v39, int32(1))
 			mBase = m.M
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467404, 12, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 12, 4)))
 			if v46 != 0 {
-				v48 = int32(27467412)
+				v48 = int32(27469588)
 				for {
-					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467412, 0, 4)))
+					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469588, 0, 4)))
 					v55 = base.AtomicRmwCmpxchg32(m, v48, int32(0), v51, v51+int32(1))
 					if v51 != v55 {
 						continue
@@ -86,7 +86,7 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 			}
 		}
 		v66 = v31
-		v68 = F___pthread_mutex_unlock(m, int32(27467376))
+		v68 = F___pthread_mutex_unlock(m, int32(27469552))
 		mBase = m.M
 		return v66
 	} else {
@@ -106,21 +106,21 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = l2
 				v31 = int32(0)
-				v32 = int32(18558304)
-				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18558304, 0, 4)))
+				v32 = int32(18560480)
+				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v23
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18558304, 0, 4))) = v23 + int32(16)
-				v39 = int32(27467404)
-				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467404, 0, 4)))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4))) = v23 + int32(16)
+				v39 = int32(27469580)
+				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 0, 4)))
 				if v41 == v31 {
 					v45 = F___private_cond_signal(m, v39, int32(1))
 					mBase = m.M
 				} else {
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467404, 12, 4)))
+					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 12, 4)))
 					if v46 != 0 {
-						v48 = int32(27467412)
+						v48 = int32(27469588)
 						for {
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467412, 0, 4)))
+							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469588, 0, 4)))
 							v55 = base.AtomicRmwCmpxchg32(m, v48, int32(0), v51, v51+int32(1))
 							if v51 != v55 {
 								continue
@@ -136,7 +136,7 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 				}
 				v66 = v31
 			}
-			v68 = F___pthread_mutex_unlock(m, int32(27467376))
+			v68 = F___pthread_mutex_unlock(m, int32(27469552))
 			mBase = m.M
 			return v66
 		}

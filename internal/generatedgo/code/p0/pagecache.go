@@ -534,7 +534,7 @@ L5:
 	}
 L6:
 	;
-	v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999060, 0, 1))))
+	v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 19001236, 0, 1))))
 	if v40 != 0 {
 		v961 = v6
 		goto L2

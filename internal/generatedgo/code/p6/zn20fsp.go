@@ -81,7 +81,7 @@ func F__ZN20fsp_binlog_page_fifo17create_tablespaceEyjjPh(m *base.Module, l0 int
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660065), int32(8704347), int32(613))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660084), int32(8704502), int32(613))
 	mBase = m.M
 	v144 = m.ExcPending
 	if v144 != 0 {
@@ -91,7 +91,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823317), int32(8704347), int32(594))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825047), int32(8704502), int32(594))
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -157,7 +157,7 @@ L9:
 	}
 L10:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8890341), int32(8704347), int32(583))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8892071), int32(8704502), int32(583))
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -287,7 +287,7 @@ L29:
 	}
 L30:
 	;
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 	if v97 == int32(0) {
 		goto L24
 	} else {
@@ -491,7 +491,7 @@ func F__ZN20fsp_binlog_page_fifo9get_entryEyyjbb(m *base.Module, l0 int32, l1 in
 				v123 = v121
 				return v123
 			} else {
-				v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+				v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 				v97 = F___wrap_malloc(m, v94+int32(8))
 				mBase = m.M
 				v98 = m.ExcPending
@@ -582,7 +582,7 @@ func F__ZN20fsp_binlog_page_fifo9get_entryEyyjbb(m *base.Module, l0 int32, l1 in
 						v123 = v121
 						return v123
 					} else {
-						v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+						v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 						v97 = F___wrap_malloc(m, v94+int32(8))
 						mBase = m.M
 						v98 = m.ExcPending
@@ -615,7 +615,7 @@ func F__ZN20fsp_binlog_page_fifo9get_entryEyyjbb(m *base.Module, l0 int32, l1 in
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8819449), int32(8704347), int32(128))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821179), int32(8704502), int32(128))
 		mBase = m.M
 		v129 = m.ExcPending
 		if v129 != 0 {

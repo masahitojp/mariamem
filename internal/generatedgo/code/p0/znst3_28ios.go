@@ -144,8 +144,8 @@ func F__ZNSt3__28ios_base5pwordEi(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 					}
 				} else {
-					v41 = int32(27462052)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462052, 0, 4))) = int32(0)
+					v41 = int32(27464228)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464228, 0, 4))) = int32(0)
 					return v41
 				}
 			} else {
@@ -185,7 +185,7 @@ func F__ZNSt3__28ios_base5pwordEi(m *base.Module, l0 int32, l1 int32) int32 {
 func F__ZNSt3__28ios_base6xallocEv(m *base.Module) int32 {
 	var v4 int32
 	_ = v4
-	v4 = base.AtomicRmwAdd32(m, int32(0), int32(27462044), int32(1))
+	v4 = base.AtomicRmwAdd32(m, int32(0), int32(27464220), int32(1))
 	return v4
 }
 func F__ZNSt3__28ios_base7failureC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKNS_10error_codeE(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
@@ -213,7 +213,7 @@ func F__ZNSt3__28ios_base7failureC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_
 	if v16 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16486884)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16489060)
 		m.G0 = v8 + int32(16)
 		return v13
 	}

@@ -378,8 +378,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 	v13 = m.G0
 	v15 = v13 - int32(128)
 	m.G0 = v15
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8963616, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
 	if v18 == v20 {
 		v163 = int64(0)
 		v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))))
@@ -392,7 +392,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 			v179 = v173 | v176<<(uint(int64(32))%64)
 			v183 = F_longlong10_to_str(m, v179, v15+int32(96), int32(-10))
 			mBase = m.M
-			v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16003642, 1))))
+			v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16005770, 1))))
 			v185 = v179
 			v186 = v184
 		} else {
@@ -400,18 +400,18 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 			v186 = v2
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4))) = v164
-		v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+		v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 		F_tprint(m, v190, int32(8431119), v15+int32(48))
 		mBase = m.M
 		v195 = m.ExcPending
 		if v195 != 0 {
 			return int32(0)
 		} else {
-			v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+			v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 			v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197+v164<<(uint(int32(2))%32))), 0, 4)))
 			if v201 == int32(0) {
-				v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-				F_tprint(m, v205, int32(8936410), int32(0))
+				v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+				F_tprint(m, v205, int32(8938046), int32(0))
 				mBase = m.M
 				v209 = m.ExcPending
 				if v209 != 0 {
@@ -425,14 +425,14 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 				v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 0, 4)))
 				v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1180, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 32, 4))) = v211
-				v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-				F_tprint(m, v214, int32(8908290), v15+int32(32))
+				v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+				F_tprint(m, v214, int32(8910020), v15+int32(32))
 				mBase = m.M
 				v219 = m.ExcPending
 				if v219 != 0 {
 					return int32(0)
 				} else {
-					v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+					v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 					if v221 == int32(0) {
 						v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 						v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 2120, 8)))
@@ -440,8 +440,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 							*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 							v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 							*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-							v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-							F_tprint(m, v263, int32(8661045), v15+int32(16))
+							v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+							F_tprint(m, v263, int32(8661064), v15+int32(16))
 							mBase = m.M
 							v268 = m.ExcPending
 							if v268 != 0 {
@@ -457,8 +457,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 								v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-								v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v277, int32(8936447), v15)
+								v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v277, int32(8938083), v15)
 								mBase = m.M
 								v280 = m.ExcPending
 								if v280 != 0 {
@@ -481,8 +481,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 											m.G0 = v15 + int32(128)
 											return v295
 										} else {
-											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v287, int32(8936391), int32(0))
+											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v287, int32(8938027), int32(0))
 											mBase = m.M
 											v291 = m.ExcPending
 											if v291 != 0 {
@@ -502,8 +502,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v287, int32(8936391), int32(0))
+									v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v287, int32(8938027), int32(0))
 									mBase = m.M
 									v291 = m.ExcPending
 									if v291 != 0 {
@@ -544,7 +544,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 							v238 = v2
 						}
 						v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1184, 4)))
-						v243 = F_my_hash_search(m, int32(27394360), v238+v224, v241-v238)
+						v243 = F_my_hash_search(m, int32(27396536), v238+v224, v241-v238)
 						mBase = m.M
 						v244 = m.ExcPending
 						if v244 != 0 {
@@ -557,8 +557,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 									v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-									v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v263, int32(8661045), v15+int32(16))
+									v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v263, int32(8661064), v15+int32(16))
 									mBase = m.M
 									v268 = m.ExcPending
 									if v268 != 0 {
@@ -574,8 +574,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 										v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-										v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										F_tprint(m, v277, int32(8936447), v15)
+										v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										F_tprint(m, v277, int32(8938083), v15)
 										mBase = m.M
 										v280 = m.ExcPending
 										if v280 != 0 {
@@ -598,8 +598,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 													m.G0 = v15 + int32(128)
 													return v295
 												} else {
-													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v287, int32(8936391), int32(0))
+													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v287, int32(8938027), int32(0))
 													mBase = m.M
 													v291 = m.ExcPending
 													if v291 != 0 {
@@ -619,8 +619,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												}
 											}
 										} else {
-											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v287, int32(8936391), int32(0))
+											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v287, int32(8938027), int32(0))
 											mBase = m.M
 											v291 = m.ExcPending
 											if v291 != 0 {
@@ -642,8 +642,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								}
 							} else {
 								v245 = int32(0)
-								v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v247, int32(8934762), v245)
+								v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v247, int32(8936398), v245)
 								mBase = m.M
 								v251 = m.ExcPending
 								if v251 != 0 {
@@ -661,17 +661,17 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 		}
 	} else {
 		v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394312, 0, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396488, 0, 4)))
 		if v24 == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 80, 4))) = int32(8410516)
-			F_my_printf_error(m, int32(168), int32(8515278), int32(1024), v15+int32(80))
+			F_my_printf_error(m, int32(168), int32(8515297), int32(1024), v15+int32(80))
 			mBase = m.M
 			v37 = m.ExcPending
 			if v37 != 0 {
 				return int32(0)
 			} else {
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-				v42 = F_fprintf(m, v39, int32(8911791), int32(0))
+				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+				v42 = F_fprintf(m, v39, int32(8913427), int32(0))
 				mBase = m.M
 				v43 = m.ExcPending
 				if v43 != 0 {
@@ -684,27 +684,27 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 						return int32(0)
 					} else {
 						v47 = int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394312, 0, 4))) = v47
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999216, 0, 1))) = uint8(v47)
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394432, 0, 4)))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396488, 0, 4))) = v47
+						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 19001392, 0, 1))) = uint8(v47)
+						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396608, 0, 4)))
 						if v54 == int32(0) {
-							v61 = int32(27392998)
-							v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-							v66 = v62*int32(1048800) + int32(20051232)
+							v61 = int32(27395174)
+							v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+							v66 = v62*int32(1048800) + int32(20053408)
 							v67 = F___pthread_mutex_lock(m, v66)
 							mBase = m.M
-							v69 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+							v69 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 							if v69 != v62 {
 								v72 = v66
 								for {
 									v74 = F___pthread_mutex_unlock(m, v72)
 									mBase = m.M
-									v75 = int32(27392998)
-									v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-									v80 = v76*int32(1048800) + int32(20051232)
+									v75 = int32(27395174)
+									v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+									v80 = v76*int32(1048800) + int32(20053408)
 									v81 = F___pthread_mutex_lock(m, v80)
 									mBase = m.M
-									v83 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+									v83 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 									if v76 != v83 {
 										v72 = v80
 										continue
@@ -715,36 +715,36 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								}
 							} else {
 							}
-							v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27392960, 0, 8)))
-							v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27392988, 0, 4)))
+							v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27395136, 0, 8)))
+							v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395164, 0, 4)))
 							v94 = F___pthread_mutex_unlock(m, v91+int32(1048704))
 							mBase = m.M
-							*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4))) = uint32(v89)
+							*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4))) = uint32(v89)
 							v99 = base.I32_wrap_i64(int64(base.Ui64(v89) >> (uint(int64(32)) % 64)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394432, 0, 4))) = v99
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396608, 0, 4))) = v99
 							v101 = v99
 						} else {
 							v101 = v54
 						}
 						v105 = base.I32_wrap_i64(int64(base.Ui64(v22) >> (uint(int64(32)) % 64)))
 						if v105 == v101 {
-							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4)))
+							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4)))
 							v127 = base.I64_extend_i32_u(v108 - base.I32_wrap_i64(v22))
 						} else {
-							v113 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4))))
-							v115 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18543024, 0, 4))))
+							v113 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4))))
+							v115 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18545200, 0, 4))))
 							v127 = v113 + (v115 - v22&int64(4294967295) + v115*base.I64_extend_i32_u(v101+(v105^int32(-1))))
 						}
-						v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18543256, 0, 8)))
+						v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18545432, 0, 8)))
 						if v129 == int64(-1) {
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18543256, 0, 8))) = v127
+							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18545432, 0, 8))) = v127
 							v134 = v127
 						} else {
 							v134 = v129
 						}
 						v138 = base.I64_div_u_s((v134-v127)*int64(100), v134)
 						v139 = base.I32_wrap_i64(v138)
-						v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394436, 0, 4)))
+						v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396612, 0, 4)))
 						if base.Ui32(v139-v141) < base.Ui32(int32(10)) {
 							v163 = v134
 							v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))))
@@ -757,7 +757,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								v179 = v173 | v176<<(uint(int64(32))%64)
 								v183 = F_longlong10_to_str(m, v179, v15+int32(96), int32(-10))
 								mBase = m.M
-								v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16003642, 1))))
+								v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16005770, 1))))
 								v185 = v179
 								v186 = v184
 							} else {
@@ -765,18 +765,18 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								v186 = v2
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4))) = v164
-							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 							F_tprint(m, v190, int32(8431119), v15+int32(48))
 							mBase = m.M
 							v195 = m.ExcPending
 							if v195 != 0 {
 								return int32(0)
 							} else {
-								v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+								v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 								v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197+v164<<(uint(int32(2))%32))), 0, 4)))
 								if v201 == int32(0) {
-									v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v205, int32(8936410), int32(0))
+									v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v205, int32(8938046), int32(0))
 									mBase = m.M
 									v209 = m.ExcPending
 									if v209 != 0 {
@@ -790,14 +790,14 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 									v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 0, 4)))
 									v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1180, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 32, 4))) = v211
-									v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v214, int32(8908290), v15+int32(32))
+									v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v214, int32(8910020), v15+int32(32))
 									mBase = m.M
 									v219 = m.ExcPending
 									if v219 != 0 {
 										return int32(0)
 									} else {
-										v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+										v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 										if v221 == int32(0) {
 											v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 											v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 2120, 8)))
@@ -805,8 +805,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 												v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-												v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-												F_tprint(m, v263, int32(8661045), v15+int32(16))
+												v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+												F_tprint(m, v263, int32(8661064), v15+int32(16))
 												mBase = m.M
 												v268 = m.ExcPending
 												if v268 != 0 {
@@ -822,8 +822,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 													*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 													v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 													*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-													v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v277, int32(8936447), v15)
+													v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v277, int32(8938083), v15)
 													mBase = m.M
 													v280 = m.ExcPending
 													if v280 != 0 {
@@ -846,8 +846,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																m.G0 = v15 + int32(128)
 																return v295
 															} else {
-																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																F_tprint(m, v287, int32(8936391), int32(0))
+																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																F_tprint(m, v287, int32(8938027), int32(0))
 																mBase = m.M
 																v291 = m.ExcPending
 																if v291 != 0 {
@@ -867,8 +867,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															}
 														}
 													} else {
-														v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-														F_tprint(m, v287, int32(8936391), int32(0))
+														v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+														F_tprint(m, v287, int32(8938027), int32(0))
 														mBase = m.M
 														v291 = m.ExcPending
 														if v291 != 0 {
@@ -909,7 +909,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												v238 = v2
 											}
 											v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1184, 4)))
-											v243 = F_my_hash_search(m, int32(27394360), v238+v224, v241-v238)
+											v243 = F_my_hash_search(m, int32(27396536), v238+v224, v241-v238)
 											mBase = m.M
 											v244 = m.ExcPending
 											if v244 != 0 {
@@ -922,8 +922,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 														v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-														v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-														F_tprint(m, v263, int32(8661045), v15+int32(16))
+														v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+														F_tprint(m, v263, int32(8661064), v15+int32(16))
 														mBase = m.M
 														v268 = m.ExcPending
 														if v268 != 0 {
@@ -939,8 +939,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 															v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 															*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-															v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v277, int32(8936447), v15)
+															v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v277, int32(8938083), v15)
 															mBase = m.M
 															v280 = m.ExcPending
 															if v280 != 0 {
@@ -963,8 +963,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																		m.G0 = v15 + int32(128)
 																		return v295
 																	} else {
-																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																		F_tprint(m, v287, int32(8936391), int32(0))
+																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																		F_tprint(m, v287, int32(8938027), int32(0))
 																		mBase = m.M
 																		v291 = m.ExcPending
 																		if v291 != 0 {
@@ -984,8 +984,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																	}
 																}
 															} else {
-																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																F_tprint(m, v287, int32(8936391), int32(0))
+																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																F_tprint(m, v287, int32(8938027), int32(0))
 																mBase = m.M
 																v291 = m.ExcPending
 																if v291 != 0 {
@@ -1007,8 +1007,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 													}
 												} else {
 													v245 = int32(0)
-													v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v247, int32(8934762), v245)
+													v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v247, int32(8936398), v245)
 													mBase = m.M
 													v251 = m.ExcPending
 													if v251 != 0 {
@@ -1025,10 +1025,10 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394436, 0, 4))) = v139
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396612, 0, 4))) = v139
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 64, 4))) = v139
-							v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-							v153 = F_fprintf(m, v149, int32(8911778), v15-int32(-64))
+							v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+							v153 = F_fprintf(m, v149, int32(8913414), v15-int32(-64))
 							mBase = m.M
 							v154 = m.ExcPending
 							if v154 != 0 {
@@ -1041,7 +1041,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 									return int32(0)
 								} else {
 									v158 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999216, 0, 1))) = uint8(v158)
+									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 19001392, 0, 1))) = uint8(v158)
 									v163 = v134
 									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))))
 									v165 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1052, 4)))
@@ -1053,7 +1053,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										v179 = v173 | v176<<(uint(int64(32))%64)
 										v183 = F_longlong10_to_str(m, v179, v15+int32(96), int32(-10))
 										mBase = m.M
-										v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16003642, 1))))
+										v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16005770, 1))))
 										v185 = v179
 										v186 = v184
 									} else {
@@ -1061,18 +1061,18 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										v186 = v2
 									}
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4))) = v164
-									v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+									v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 									F_tprint(m, v190, int32(8431119), v15+int32(48))
 									mBase = m.M
 									v195 = m.ExcPending
 									if v195 != 0 {
 										return int32(0)
 									} else {
-										v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+										v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 										v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197+v164<<(uint(int32(2))%32))), 0, 4)))
 										if v201 == int32(0) {
-											v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v205, int32(8936410), int32(0))
+											v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v205, int32(8938046), int32(0))
 											mBase = m.M
 											v209 = m.ExcPending
 											if v209 != 0 {
@@ -1086,14 +1086,14 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 											v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 0, 4)))
 											v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1180, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 32, 4))) = v211
-											v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v214, int32(8908290), v15+int32(32))
+											v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v214, int32(8910020), v15+int32(32))
 											mBase = m.M
 											v219 = m.ExcPending
 											if v219 != 0 {
 												return int32(0)
 											} else {
-												v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+												v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 												if v221 == int32(0) {
 													v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 													v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 2120, 8)))
@@ -1101,8 +1101,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 														v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-														v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-														F_tprint(m, v263, int32(8661045), v15+int32(16))
+														v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+														F_tprint(m, v263, int32(8661064), v15+int32(16))
 														mBase = m.M
 														v268 = m.ExcPending
 														if v268 != 0 {
@@ -1118,8 +1118,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 															v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 															*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-															v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v277, int32(8936447), v15)
+															v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v277, int32(8938083), v15)
 															mBase = m.M
 															v280 = m.ExcPending
 															if v280 != 0 {
@@ -1142,8 +1142,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																		m.G0 = v15 + int32(128)
 																		return v295
 																	} else {
-																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																		F_tprint(m, v287, int32(8936391), int32(0))
+																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																		F_tprint(m, v287, int32(8938027), int32(0))
 																		mBase = m.M
 																		v291 = m.ExcPending
 																		if v291 != 0 {
@@ -1163,8 +1163,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																	}
 																}
 															} else {
-																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																F_tprint(m, v287, int32(8936391), int32(0))
+																v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																F_tprint(m, v287, int32(8938027), int32(0))
 																mBase = m.M
 																v291 = m.ExcPending
 																if v291 != 0 {
@@ -1205,7 +1205,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														v238 = v2
 													}
 													v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1184, 4)))
-													v243 = F_my_hash_search(m, int32(27394360), v238+v224, v241-v238)
+													v243 = F_my_hash_search(m, int32(27396536), v238+v224, v241-v238)
 													mBase = m.M
 													v244 = m.ExcPending
 													if v244 != 0 {
@@ -1218,8 +1218,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 																v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 																*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-																v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																F_tprint(m, v263, int32(8661045), v15+int32(16))
+																v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																F_tprint(m, v263, int32(8661064), v15+int32(16))
 																mBase = m.M
 																v268 = m.ExcPending
 																if v268 != 0 {
@@ -1235,8 +1235,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 																	v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 																	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-																	v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																	F_tprint(m, v277, int32(8936447), v15)
+																	v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																	F_tprint(m, v277, int32(8938083), v15)
 																	mBase = m.M
 																	v280 = m.ExcPending
 																	if v280 != 0 {
@@ -1259,8 +1259,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																				m.G0 = v15 + int32(128)
 																				return v295
 																			} else {
-																				v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																				F_tprint(m, v287, int32(8936391), int32(0))
+																				v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																				F_tprint(m, v287, int32(8938027), int32(0))
 																				mBase = m.M
 																				v291 = m.ExcPending
 																				if v291 != 0 {
@@ -1280,8 +1280,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																			}
 																		}
 																	} else {
-																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																		F_tprint(m, v287, int32(8936391), int32(0))
+																		v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																		F_tprint(m, v287, int32(8938027), int32(0))
 																		mBase = m.M
 																		v291 = m.ExcPending
 																		if v291 != 0 {
@@ -1303,8 +1303,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															}
 														} else {
 															v245 = int32(0)
-															v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v247, int32(8934762), v245)
+															v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v247, int32(8936398), v245)
 															mBase = m.M
 															v251 = m.ExcPending
 															if v251 != 0 {
@@ -1327,25 +1327,25 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394432, 0, 4)))
+			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396608, 0, 4)))
 			if v54 == int32(0) {
-				v61 = int32(27392998)
-				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-				v66 = v62*int32(1048800) + int32(20051232)
+				v61 = int32(27395174)
+				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+				v66 = v62*int32(1048800) + int32(20053408)
 				v67 = F___pthread_mutex_lock(m, v66)
 				mBase = m.M
-				v69 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+				v69 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 				if v69 != v62 {
 					v72 = v66
 					for {
 						v74 = F___pthread_mutex_unlock(m, v72)
 						mBase = m.M
-						v75 = int32(27392998)
-						v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-						v80 = v76*int32(1048800) + int32(20051232)
+						v75 = int32(27395174)
+						v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+						v80 = v76*int32(1048800) + int32(20053408)
 						v81 = F___pthread_mutex_lock(m, v80)
 						mBase = m.M
-						v83 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+						v83 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 						if v76 != v83 {
 							v72 = v80
 							continue
@@ -1356,36 +1356,36 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 					}
 				} else {
 				}
-				v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27392960, 0, 8)))
-				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27392988, 0, 4)))
+				v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27395136, 0, 8)))
+				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395164, 0, 4)))
 				v94 = F___pthread_mutex_unlock(m, v91+int32(1048704))
 				mBase = m.M
-				*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4))) = uint32(v89)
+				*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4))) = uint32(v89)
 				v99 = base.I32_wrap_i64(int64(base.Ui64(v89) >> (uint(int64(32)) % 64)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394432, 0, 4))) = v99
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396608, 0, 4))) = v99
 				v101 = v99
 			} else {
 				v101 = v54
 			}
 			v105 = base.I32_wrap_i64(int64(base.Ui64(v22) >> (uint(int64(32)) % 64)))
 			if v105 == v101 {
-				v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4)))
+				v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4)))
 				v127 = base.I64_extend_i32_u(v108 - base.I32_wrap_i64(v22))
 			} else {
-				v113 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27394440, 0, 4))))
-				v115 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18543024, 0, 4))))
+				v113 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 27396616, 0, 4))))
+				v115 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18545200, 0, 4))))
 				v127 = v113 + (v115 - v22&int64(4294967295) + v115*base.I64_extend_i32_u(v101+(v105^int32(-1))))
 			}
-			v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18543256, 0, 8)))
+			v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18545432, 0, 8)))
 			if v129 == int64(-1) {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18543256, 0, 8))) = v127
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18545432, 0, 8))) = v127
 				v134 = v127
 			} else {
 				v134 = v129
 			}
 			v138 = base.I64_div_u_s((v134-v127)*int64(100), v134)
 			v139 = base.I32_wrap_i64(v138)
-			v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394436, 0, 4)))
+			v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396612, 0, 4)))
 			if base.Ui32(v139-v141) < base.Ui32(int32(10)) {
 				v163 = v134
 				v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))))
@@ -1398,7 +1398,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 					v179 = v173 | v176<<(uint(int64(32))%64)
 					v183 = F_longlong10_to_str(m, v179, v15+int32(96), int32(-10))
 					mBase = m.M
-					v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16003642, 1))))
+					v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16005770, 1))))
 					v185 = v179
 					v186 = v184
 				} else {
@@ -1406,18 +1406,18 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 					v186 = v2
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4))) = v164
-				v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+				v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 				F_tprint(m, v190, int32(8431119), v15+int32(48))
 				mBase = m.M
 				v195 = m.ExcPending
 				if v195 != 0 {
 					return int32(0)
 				} else {
-					v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+					v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 					v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197+v164<<(uint(int32(2))%32))), 0, 4)))
 					if v201 == int32(0) {
-						v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-						F_tprint(m, v205, int32(8936410), int32(0))
+						v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+						F_tprint(m, v205, int32(8938046), int32(0))
 						mBase = m.M
 						v209 = m.ExcPending
 						if v209 != 0 {
@@ -1431,14 +1431,14 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 						v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 0, 4)))
 						v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1180, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 32, 4))) = v211
-						v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-						F_tprint(m, v214, int32(8908290), v15+int32(32))
+						v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+						F_tprint(m, v214, int32(8910020), v15+int32(32))
 						mBase = m.M
 						v219 = m.ExcPending
 						if v219 != 0 {
 							return int32(0)
 						} else {
-							v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+							v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 							if v221 == int32(0) {
 								v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 								v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 2120, 8)))
@@ -1446,8 +1446,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 									v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-									v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v263, int32(8661045), v15+int32(16))
+									v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v263, int32(8661064), v15+int32(16))
 									mBase = m.M
 									v268 = m.ExcPending
 									if v268 != 0 {
@@ -1463,8 +1463,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 										v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-										v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										F_tprint(m, v277, int32(8936447), v15)
+										v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										F_tprint(m, v277, int32(8938083), v15)
 										mBase = m.M
 										v280 = m.ExcPending
 										if v280 != 0 {
@@ -1487,8 +1487,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 													m.G0 = v15 + int32(128)
 													return v295
 												} else {
-													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v287, int32(8936391), int32(0))
+													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v287, int32(8938027), int32(0))
 													mBase = m.M
 													v291 = m.ExcPending
 													if v291 != 0 {
@@ -1508,8 +1508,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												}
 											}
 										} else {
-											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v287, int32(8936391), int32(0))
+											v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v287, int32(8938027), int32(0))
 											mBase = m.M
 											v291 = m.ExcPending
 											if v291 != 0 {
@@ -1550,7 +1550,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 									v238 = v2
 								}
 								v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1184, 4)))
-								v243 = F_my_hash_search(m, int32(27394360), v238+v224, v241-v238)
+								v243 = F_my_hash_search(m, int32(27396536), v238+v224, v241-v238)
 								mBase = m.M
 								v244 = m.ExcPending
 								if v244 != 0 {
@@ -1563,8 +1563,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 											*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 											v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 											*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-											v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v263, int32(8661045), v15+int32(16))
+											v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v263, int32(8661064), v15+int32(16))
 											mBase = m.M
 											v268 = m.ExcPending
 											if v268 != 0 {
@@ -1580,8 +1580,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 												v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-												v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-												F_tprint(m, v277, int32(8936447), v15)
+												v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+												F_tprint(m, v277, int32(8938083), v15)
 												mBase = m.M
 												v280 = m.ExcPending
 												if v280 != 0 {
@@ -1604,8 +1604,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															m.G0 = v15 + int32(128)
 															return v295
 														} else {
-															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v287, int32(8936391), int32(0))
+															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v287, int32(8938027), int32(0))
 															mBase = m.M
 															v291 = m.ExcPending
 															if v291 != 0 {
@@ -1625,8 +1625,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														}
 													}
 												} else {
-													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v287, int32(8936391), int32(0))
+													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v287, int32(8938027), int32(0))
 													mBase = m.M
 													v291 = m.ExcPending
 													if v291 != 0 {
@@ -1648,8 +1648,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 										}
 									} else {
 										v245 = int32(0)
-										v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										F_tprint(m, v247, int32(8934762), v245)
+										v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										F_tprint(m, v247, int32(8936398), v245)
 										mBase = m.M
 										v251 = m.ExcPending
 										if v251 != 0 {
@@ -1666,10 +1666,10 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394436, 0, 4))) = v139
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396612, 0, 4))) = v139
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 64, 4))) = v139
-				v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-				v153 = F_fprintf(m, v149, int32(8911778), v15-int32(-64))
+				v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+				v153 = F_fprintf(m, v149, int32(8913414), v15-int32(-64))
 				mBase = m.M
 				v154 = m.ExcPending
 				if v154 != 0 {
@@ -1682,7 +1682,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 						return int32(0)
 					} else {
 						v158 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999216, 0, 1))) = uint8(v158)
+						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 19001392, 0, 1))) = uint8(v158)
 						v163 = v134
 						v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))))
 						v165 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1052, 4)))
@@ -1694,7 +1694,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 							v179 = v173 | v176<<(uint(int64(32))%64)
 							v183 = F_longlong10_to_str(m, v179, v15+int32(96), int32(-10))
 							mBase = m.M
-							v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16003642, 1))))
+							v184 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 16005770, 1))))
 							v185 = v179
 							v186 = v184
 						} else {
@@ -1702,18 +1702,18 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 							v186 = v2
 						}
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4))) = v164
-						v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+						v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 						F_tprint(m, v190, int32(8431119), v15+int32(48))
 						mBase = m.M
 						v195 = m.ExcPending
 						if v195 != 0 {
 							return int32(0)
 						} else {
-							v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+							v197 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 							v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197+v164<<(uint(int32(2))%32))), 0, 4)))
 							if v201 == int32(0) {
-								v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v205, int32(8936410), int32(0))
+								v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v205, int32(8938046), int32(0))
 								mBase = m.M
 								v209 = m.ExcPending
 								if v209 != 0 {
@@ -1727,14 +1727,14 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 								v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 0, 4)))
 								v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1180, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 32, 4))) = v211
-								v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v214, int32(8908290), v15+int32(32))
+								v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v214, int32(8910020), v15+int32(32))
 								mBase = m.M
 								v219 = m.ExcPending
 								if v219 != 0 {
 									return int32(0)
 								} else {
-									v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+									v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 									if v221 == int32(0) {
 										v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 										v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 2120, 8)))
@@ -1742,8 +1742,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 											*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 											v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 											*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-											v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											F_tprint(m, v263, int32(8661045), v15+int32(16))
+											v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											F_tprint(m, v263, int32(8661064), v15+int32(16))
 											mBase = m.M
 											v268 = m.ExcPending
 											if v268 != 0 {
@@ -1759,8 +1759,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 												v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 												*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-												v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-												F_tprint(m, v277, int32(8936447), v15)
+												v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+												F_tprint(m, v277, int32(8938083), v15)
 												mBase = m.M
 												v280 = m.ExcPending
 												if v280 != 0 {
@@ -1783,8 +1783,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 															m.G0 = v15 + int32(128)
 															return v295
 														} else {
-															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v287, int32(8936391), int32(0))
+															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v287, int32(8938027), int32(0))
 															mBase = m.M
 															v291 = m.ExcPending
 															if v291 != 0 {
@@ -1804,8 +1804,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														}
 													}
 												} else {
-													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v287, int32(8936391), int32(0))
+													v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v287, int32(8938027), int32(0))
 													mBase = m.M
 													v291 = m.ExcPending
 													if v291 != 0 {
@@ -1846,7 +1846,7 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 											v238 = v2
 										}
 										v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 1184, 4)))
-										v243 = F_my_hash_search(m, int32(27394360), v238+v224, v241-v238)
+										v243 = F_my_hash_search(m, int32(27396536), v238+v224, v241-v238)
 										mBase = m.M
 										v244 = m.ExcPending
 										if v244 != 0 {
@@ -1859,8 +1859,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 													*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = uint32(v255)
 													v259 = int64(base.Ui64(v255) >> (uint(int64(32)) % 64))
 													*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = uint32(v259)
-													v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-													F_tprint(m, v263, int32(8661045), v15+int32(16))
+													v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+													F_tprint(m, v263, int32(8661064), v15+int32(16))
 													mBase = m.M
 													v268 = m.ExcPending
 													if v268 != 0 {
@@ -1876,8 +1876,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = uint32(v269)
 														v273 = int64(base.Ui64(v269) >> (uint(int64(32)) % 64))
 														*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = uint32(v273)
-														v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-														F_tprint(m, v277, int32(8936447), v15)
+														v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+														F_tprint(m, v277, int32(8938083), v15)
 														mBase = m.M
 														v280 = m.ExcPending
 														if v280 != 0 {
@@ -1900,8 +1900,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																	m.G0 = v15 + int32(128)
 																	return v295
 																} else {
-																	v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-																	F_tprint(m, v287, int32(8936391), int32(0))
+																	v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+																	F_tprint(m, v287, int32(8938027), int32(0))
 																	mBase = m.M
 																	v291 = m.ExcPending
 																	if v291 != 0 {
@@ -1921,8 +1921,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 																}
 															}
 														} else {
-															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-															F_tprint(m, v287, int32(8936391), int32(0))
+															v287 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+															F_tprint(m, v287, int32(8938027), int32(0))
 															mBase = m.M
 															v291 = m.ExcPending
 															if v291 != 0 {
@@ -1944,8 +1944,8 @@ func F_get_MARIA_HA_from_REDO_record(m *base.Module, l0 int32) int32 {
 												}
 											} else {
 												v245 = int32(0)
-												v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-												F_tprint(m, v247, int32(8934762), v245)
+												v247 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+												F_tprint(m, v247, int32(8936398), v245)
 												mBase = m.M
 												v251 = m.ExcPending
 												if v251 != 0 {
@@ -2066,18 +2066,18 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 	m.G0 = v11
 	v13 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 27, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4))) = v13
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 	F_tprint(m, v16, int32(8431119), v9+int32(-16))
 	mBase = m.M
 	v23 = m.ExcPending
 	if v23 != 0 {
 		return int32(0)
 	} else {
-		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394308, 0, 4)))
+		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
 		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+v13<<(uint(int32(2))%32))), 0, 4)))
 		if v29 == int32(0) {
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-			F_tprint(m, v33, int32(8936410), int32(0))
+			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+			F_tprint(m, v33, int32(8938046), int32(0))
 			mBase = m.M
 			v37 = m.ExcPending
 			if v37 != 0 {
@@ -2091,14 +2091,14 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4)))
 			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 1180, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 32, 4))) = v39
-			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-			F_tprint(m, v42, int32(8908290), v9+int32(-32))
+			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+			F_tprint(m, v42, int32(8910020), v9+int32(-32))
 			mBase = m.M
 			v47 = m.ExcPending
 			if v47 != 0 {
 				return int32(0)
 			} else {
-				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394372, 0, 4)))
+				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396548, 0, 4)))
 				if v49 == int32(0) {
 					v82 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 					v83 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 2120, 8)))
@@ -2106,8 +2106,8 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 						*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4))) = uint32(v83)
 						v87 = int64(base.Ui64(v83) >> (uint(int64(32)) % 64))
 						*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = uint32(v87)
-						v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-						F_tprint(m, v91, int32(8661045), v9+int32(-48))
+						v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+						F_tprint(m, v91, int32(8661064), v9+int32(-48))
 						mBase = m.M
 						v96 = m.ExcPending
 						if v96 != 0 {
@@ -2118,7 +2118,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 							return v129
 						}
 					} else {
-						v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+						v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 						if v98 == int32(0) {
 							v115 = F__ma_writeinfo(m, v29, int32(1))
 							mBase = m.M
@@ -2126,10 +2126,10 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 							if v116 != 0 {
 								return int32(0)
 							} else {
-								v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+								v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 								if v120 != 0 {
-									F_tprint(m, v118, int32(8934781), int32(0))
+									F_tprint(m, v118, int32(8936417), int32(0))
 									mBase = m.M
 									v124 = m.ExcPending
 									if v124 != 0 {
@@ -2140,7 +2140,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 										return v129
 									}
 								} else {
-									F_tprint(m, v118, int32(8936391), int32(0))
+									F_tprint(m, v118, int32(8938027), int32(0))
 									mBase = m.M
 									v128 = m.ExcPending
 									if v128 != 0 {
@@ -2161,10 +2161,10 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 								if v116 != 0 {
 									return int32(0)
 								} else {
-									v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+									v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 									if v120 != 0 {
-										F_tprint(m, v118, int32(8934781), int32(0))
+										F_tprint(m, v118, int32(8936417), int32(0))
 										mBase = m.M
 										v124 = m.ExcPending
 										if v124 != 0 {
@@ -2175,7 +2175,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 											return v129
 										}
 									} else {
-										F_tprint(m, v118, int32(8936391), int32(0))
+										F_tprint(m, v118, int32(8938027), int32(0))
 										mBase = m.M
 										v128 = m.ExcPending
 										if v128 != 0 {
@@ -2191,8 +2191,8 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = uint32(v101)
 								v105 = int64(base.Ui64(v101) >> (uint(int64(32)) % 64))
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = uint32(v105)
-								v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v109, int32(8936447), v11)
+								v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v109, int32(8938083), v11)
 								mBase = m.M
 								v112 = m.ExcPending
 								if v112 != 0 {
@@ -2226,7 +2226,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 						v66 = v2
 					}
 					v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 1184, 4)))
-					v71 = F_my_hash_search(m, int32(27394360), v66+v52, v69-v66)
+					v71 = F_my_hash_search(m, int32(27396536), v66+v52, v69-v66)
 					mBase = m.M
 					v72 = m.ExcPending
 					if v72 != 0 {
@@ -2239,8 +2239,8 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4))) = uint32(v83)
 								v87 = int64(base.Ui64(v83) >> (uint(int64(32)) % 64))
 								*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = uint32(v87)
-								v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_tprint(m, v91, int32(8661045), v9+int32(-48))
+								v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_tprint(m, v91, int32(8661064), v9+int32(-48))
 								mBase = m.M
 								v96 = m.ExcPending
 								if v96 != 0 {
@@ -2251,7 +2251,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 									return v129
 								}
 							} else {
-								v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+								v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 								if v98 == int32(0) {
 									v115 = F__ma_writeinfo(m, v29, int32(1))
 									mBase = m.M
@@ -2259,10 +2259,10 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 									if v116 != 0 {
 										return int32(0)
 									} else {
-										v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+										v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 										if v120 != 0 {
-											F_tprint(m, v118, int32(8934781), int32(0))
+											F_tprint(m, v118, int32(8936417), int32(0))
 											mBase = m.M
 											v124 = m.ExcPending
 											if v124 != 0 {
@@ -2273,7 +2273,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 												return v129
 											}
 										} else {
-											F_tprint(m, v118, int32(8936391), int32(0))
+											F_tprint(m, v118, int32(8938027), int32(0))
 											mBase = m.M
 											v128 = m.ExcPending
 											if v128 != 0 {
@@ -2294,10 +2294,10 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 										if v116 != 0 {
 											return int32(0)
 										} else {
-											v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-											v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27394344, 0, 1))))
+											v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											v120 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27396520, 0, 1))))
 											if v120 != 0 {
-												F_tprint(m, v118, int32(8934781), int32(0))
+												F_tprint(m, v118, int32(8936417), int32(0))
 												mBase = m.M
 												v124 = m.ExcPending
 												if v124 != 0 {
@@ -2308,7 +2308,7 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 													return v129
 												}
 											} else {
-												F_tprint(m, v118, int32(8936391), int32(0))
+												F_tprint(m, v118, int32(8938027), int32(0))
 												mBase = m.M
 												v128 = m.ExcPending
 												if v128 != 0 {
@@ -2324,8 +2324,8 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = uint32(v101)
 										v105 = int64(base.Ui64(v101) >> (uint(int64(32)) % 64))
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = uint32(v105)
-										v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										F_tprint(m, v109, int32(8936447), v11)
+										v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										F_tprint(m, v109, int32(8938083), v11)
 										mBase = m.M
 										v112 = m.ExcPending
 										if v112 != 0 {
@@ -2340,8 +2340,8 @@ func F_get_MARIA_HA_from_UNDO_record(m *base.Module, l0 int32) int32 {
 							}
 						} else {
 							v73 = int32(0)
-							v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-							F_tprint(m, v75, int32(8934762), v73)
+							v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+							F_tprint(m, v75, int32(8936398), v73)
 							mBase = m.M
 							v79 = m.ExcPending
 							if v79 != 0 {
@@ -3439,7 +3439,7 @@ L48:
 	goto L50
 L49:
 	;
-	v84 = int32(18126872)
+	v84 = int32(18129048)
 	goto L50
 L50:
 	;
@@ -3568,7 +3568,7 @@ L66:
 	goto L68
 L67:
 	;
-	v155 = int32(18126872)
+	v155 = int32(18129048)
 	goto L68
 L68:
 	;
@@ -3861,7 +3861,7 @@ L108:
 	return v364
 L109:
 	;
-	v387 = int32(27393888)
+	v387 = int32(27396064)
 	v388 = F___pthread_mutex_lock(m, v387)
 	mBase = m.M
 	v390 = v10 + int32(1672)
@@ -6563,7 +6563,7 @@ func F_maria_write_data_suffix(m *base.Module, l0 int32, l1 int32) int32 {
 						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49+int32(368))), 0, 4)))
 						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v53
-						F__ma_check_print_error(m, v48, int32(8638779), v7)
+						F__ma_check_print_error(m, v48, int32(8638798), v7)
 						mBase = m.M
 						v57 = m.ExcPending
 						if v57 != 0 {

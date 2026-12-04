@@ -239,7 +239,7 @@ L23:
 L24:
 	;
 	v84 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 10, 2))))
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	if base.Ui32(v86-int32(12)) <= base.Ui32(v84) {
 		goto L23
 	} else {

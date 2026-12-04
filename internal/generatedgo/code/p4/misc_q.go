@@ -703,7 +703,7 @@ func F_query_cache_invalidate_by_MyISAM_filename(m *base.Module, l0 int32) {
 	v5 = m.G0
 	v7 = v5 - int32(928)
 	m.G0 = v7
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405328, 0, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407504, 0, 4)))
 	if v10 == int32(0) {
 		goto L1
 	} else {
@@ -715,7 +715,7 @@ L1:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 400, 2))) = uint16(v13)
 	v17 = int32(2)
 	v18 = v7 + int32(400) | v17
-	v19 = int32(8951523)
+	v19 = int32(8953159)
 	v22 = F_fn_format(m, v18, l0, v19, v19, v17)
 	mBase = m.M
 	v23 = m.ExcPending

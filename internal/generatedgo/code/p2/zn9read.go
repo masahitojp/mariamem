@@ -222,7 +222,7 @@ func F__ZN9READ_INFO10read_valueEiP6String(m *base.Module, l0 int32, l1 int32, l
 	v11 = m.G0
 	v13 = v11 - int32(32)
 	m.G0 = v13
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = int32(18521900)
 	v17, v17__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v13, int32(8), v17, v17__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 2))) = uint16(v4)

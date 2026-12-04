@@ -84,14 +84,14 @@ func F__ZNK28Item_func_geometry_from_json15check_argumentsEv(m *base.Module, l0 
 	}
 }
 func F__ZNK28Item_func_geometrycollection12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18768356)
+	return int32(18770532)
 }
 func F__ZNK28Item_func_geometrycollection17func_name_cstringEv(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18768412, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18770588, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }

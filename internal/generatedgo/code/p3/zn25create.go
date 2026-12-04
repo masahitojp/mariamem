@@ -118,11 +118,11 @@ func F__ZN25Create_func_json_contains13create_nativeEP3THDPK25st_mysql_const_lex
 						return int32(0)
 					} else {
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 16, 8))) = int64(957777707015)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 12, 4))) = int32(18519836)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4))) = int32(16361128)
-						v47 = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 12, 4))) = int32(18522012)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4))) = int32(16363304)
+						v47 = int32(18521900)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 164, 4))) = v47
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 128, 4))) = int32(16722716)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 128, 4))) = int32(16724892)
 						v51, v51__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v39, int32(168), v51, v51__h)
 						v54 = int32(0)
@@ -133,8 +133,8 @@ func F__ZN25Create_func_json_contains13create_nativeEP3THDPK25st_mysql_const_lex
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 296, 4))) = v47
 						base.Simd_p_v128_store(m, v39, int32(300), v51, v51__h)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 316, 2))) = uint16(v54)
-						v71 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18519924, 0, 4))))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4))) = int32(16721816)
+						v71 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4))) = int32(16723992)
 						v76 = v71 * int64(21)
 						if base.I32_wrap_i64(int64(base.Ui64(v76)>>(uint(int64(32))%64))) != 0 {
 							v81 = int32(-1)
@@ -227,9 +227,9 @@ func F__ZN25Create_func_json_detailed13create_nativeEP3THDPK25st_mysql_const_lex
 					if v37 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 132, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 132, 4))) = int32(18521900)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 128, 4))) = int32(3)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4))) = int32(16736792)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4))) = int32(16738968)
 						v44 = int32(39)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 8, 2))) = uint16(v44)
 						v46, v46__h = 0x0, 0x0

@@ -362,7 +362,7 @@ func F__ZN18QUICK_RANGE_SELECTD2Ev(m *base.Module, l0 int32) int32 {
 	var v91 int32
 	_ = v91
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16755188)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16757364)
 	goto L1
 L1:
 	;

@@ -540,7 +540,7 @@ func F__ZN13select_export9send_dataER4ListI4ItemE(m *base.Module, l0 int32, l1 i
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 68, 2))) = uint16(v3)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 64, 4))) = v3
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 56, 8))) = int64(3289944948736)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 48, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 48, 4))) = int32(18521900)
 	v56 = l0 + int32(40)
 	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
 	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
@@ -792,7 +792,7 @@ L32:
 	}
 L33:
 	;
-	v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519740, 0, 4)))
+	v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521916, 0, 4)))
 	if v134 == v141 {
 		v222 = v127
 		goto L32
@@ -1095,7 +1095,7 @@ L73:
 L74:
 	;
 	v268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v222)), 0, 4)))
-	if v268 == int32(18519724) {
+	if v268 == int32(18521900) {
 		goto L75
 	} else {
 		goto L76
@@ -1754,7 +1754,7 @@ L181:
 	goto L182
 L182:
 	;
-	v485 = F__my_b_write(m, v56, int32(8760815), int32(4))
+	v485 = F__my_b_write(m, v56, int32(8761110), int32(4))
 	mBase = m.M
 	v486 = m.ExcPending
 	if v486 != 0 {

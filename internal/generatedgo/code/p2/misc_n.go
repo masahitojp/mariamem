@@ -53,9 +53,9 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 	if l0 == int32(14) {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 		if v9 != 0 {
-			v10 = int32(8808683)
+			v10 = int32(8810413)
 		} else {
-			v10 = int32(8764423)
+			v10 = int32(8764718)
 		}
 		return v10
 	} else {
@@ -63,13 +63,13 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 		v14 = int32(65535)
 		v15 = l0 & v14
 		if v15 != v14 {
-			v29 = int32(8951523)
+			v29 = int32(8953159)
 			switch v13 - int32(1) {
 			case 0:
 				if base.Ui32(int32(1)) < base.Ui32(v15) {
 					v72 = v29
 				} else {
-					v43 = int32(15895704)
+					v43 = int32(15897832)
 					if v15 != 0 {
 						v44 = v43
 						v46 = v15
@@ -111,7 +111,7 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 				if base.Ui32(int32(49)) < base.Ui32(v15) {
 					v72 = v29
 				} else {
-					v43 = int32(15895712)
+					v43 = int32(15897840)
 					if v15 != 0 {
 						v44 = v43
 						v46 = v15
@@ -170,7 +170,7 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 				if base.Ui32(int32(3)) < base.Ui32(v15) {
 					v72 = v29
 				} else {
-					v43 = int32(15896032)
+					v43 = int32(15898160)
 					if v15 != 0 {
 						v44 = v43
 						v46 = v15
@@ -212,13 +212,13 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 			return v72
 		} else {
 			if int32(5) < v13 {
-				v29 = int32(8951523)
+				v29 = int32(8953159)
 				switch v13 - int32(1) {
 				case 0:
 					if base.Ui32(int32(1)) < base.Ui32(v15) {
 						v72 = v29
 					} else {
-						v43 = int32(15895704)
+						v43 = int32(15897832)
 						if v15 != 0 {
 							v44 = v43
 							v46 = v15
@@ -260,7 +260,7 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 					if base.Ui32(int32(49)) < base.Ui32(v15) {
 						v72 = v29
 					} else {
-						v43 = int32(15895712)
+						v43 = int32(15897840)
 						if v15 != 0 {
 							v44 = v43
 							v46 = v15
@@ -319,7 +319,7 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 					if base.Ui32(int32(3)) < base.Ui32(v15) {
 						v72 = v29
 					} else {
-						v43 = int32(15896032)
+						v43 = int32(15898160)
 						if v15 != 0 {
 							v44 = v43
 							v46 = v15
@@ -364,7 +364,7 @@ func F___nl_langinfo_l(m *base.Module, l0 int32, l1 int32) int32 {
 				if v23 != 0 {
 					v27 = v23 + int32(8)
 				} else {
-					v27 = int32(8796173)
+					v27 = int32(8796641)
 				}
 				return v27
 			}

@@ -1099,7 +1099,7 @@ func F_wolfSSL_BIO_new_accept(m *base.Module, l0 int32) int32 {
 		v79 = v2
 		return v79
 	} else {
-		v7 = F_wolfSSL_BIO_new(m, int32(18531464))
+		v7 = F_wolfSSL_BIO_new(m, int32(18533640))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
@@ -1185,7 +1185,7 @@ func F_wolfSSL_BIO_new_accept(m *base.Module, l0 int32) int32 {
 	}
 }
 func F_wolfSSL_BIO_s_socket(m *base.Module) int32 {
-	return int32(18531464)
+	return int32(18533640)
 }
 func F_wolfSSL_BIO_set_callback_arg(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M

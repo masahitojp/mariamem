@@ -325,7 +325,7 @@ L18:
 L19:
 	;
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 28, 4)))
-	if v39 != int32(18558896) {
+	if v39 != int32(18561072) {
 		v35 = v39
 		goto L19
 	} else {
@@ -434,7 +434,7 @@ L38:
 L39:
 	;
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 28, 4)))
-	if v81 != int32(18558896) {
+	if v81 != int32(18561072) {
 		v78 = v81
 		goto L39
 	} else {
@@ -530,7 +530,7 @@ L54:
 L55:
 	;
 	v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 28, 4)))
-	if v130 != int32(18558896) {
+	if v130 != int32(18561072) {
 		v126 = v130
 		goto L55
 	} else {
@@ -622,7 +622,7 @@ L70:
 	;
 	v166 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 1))) = uint8(v166)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(16257352)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(16259480)
 	v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162)), 28, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4))) = v170
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = v170
@@ -825,7 +825,7 @@ func F__ZL28page_rec_distance_is_at_mostILb1EEbPKhS1_S1_m(m *base.Module, l0 int
 	_ = v40
 	var v41 int32
 	_ = v41
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v16 = l1
 	v18 = l3
 	goto L1

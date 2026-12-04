@@ -55,7 +55,7 @@ func F__ZNSt3__215basic_streambufIwNS_11char_traitsIwEEED2Ev(m *base.Module, l0 
 	_ = v6
 	var v9 int32
 	_ = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853804)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855980)
 	v6 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 	mBase = m.M
 	v9 = m.ExcPending

@@ -267,7 +267,7 @@ func F__ZNSt3__28ios_base4moveERS0_(m *base.Module, l0 int32, l1 int32) {
 	v11 = int32(28)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+v11)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v11)), 0, 4))) = v15
-	if v15 != int32(27462352) {
+	if v15 != int32(27464528) {
 		v21 = base.AtomicRmwAdd32(m, v15, int32(4), int32(1))
 	} else {
 	}
@@ -413,7 +413,7 @@ func F__ZNSt3__28ios_base4swapERS0_(m *base.Module, l0 int32, l1 int32) {
 	v34 = l0 + int32(28)
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v35
-	if v35 != int32(27462352) {
+	if v35 != int32(27464528) {
 		v41 = base.AtomicRmwAdd32(m, v35, int32(4), int32(1))
 	} else {
 	}

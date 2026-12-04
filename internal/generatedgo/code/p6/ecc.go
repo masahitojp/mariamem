@@ -7318,7 +7318,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 							if v27 != int32(1246332183) {
 								v59 = int32(-174)
 							} else {
-								v52 = int32(18535316)
+								v52 = int32(18537492)
 								if v31 != 0 {
 									v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 40, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v53
@@ -7333,7 +7333,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 								v59 = v57
 							}
 						} else {
-							v52 = int32(18535368)
+							v52 = int32(18537544)
 							if v31 != 0 {
 								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 40, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v53
@@ -7351,7 +7351,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 				} else {
 					switch v27 - int32(2131000840) {
 					case 0:
-						v52 = int32(18535472)
+						v52 = int32(18537648)
 						if v31 != 0 {
 							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v53
@@ -7365,7 +7365,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 						v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
 						v59 = v57
 					case 1:
-						v52 = int32(18535420)
+						v52 = int32(18537596)
 						if v31 != 0 {
 							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v53
@@ -7379,7 +7379,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 						v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
 						v59 = v57
 					case 2:
-						v52 = int32(18535264)
+						v52 = int32(18537440)
 						if v31 != 0 {
 							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v53
@@ -7455,7 +7455,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 										v117 = int32(1)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 84, 1))) = uint8(v117)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 68, 4))) = v97 + int32(31)
-										v129 = F_GetASN_Items(m, int32(15938368), v109, int32(9), v117, v63, v97+int32(24), v76)
+										v129 = F_GetASN_Items(m, int32(15940496), v109, int32(9), v117, v63, v97+int32(24), v76)
 										mBase = m.M
 										v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 31, 1))))
 										if base.Ui32(v117) < base.Ui32(v132) {
@@ -7607,7 +7607,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 104, 4))) = int32(7)
 									v221 = int32(1)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 68, 1))) = uint8(v221)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 100, 4))) = int32(15937998)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 100, 4))) = int32(15940126)
 									if v82 == v216 {
 										v231 = int32(1)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 129, 1))) = uint8(v231)
@@ -7625,7 +7625,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 									v235 = int32(1)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 169, 1))) = uint8(v235)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 149, 1))) = uint8(v235)
-									v245 = F_SizeASN_Items(m, int32(15938368), v11+int32(32), int32(8), v11+int32(28))
+									v245 = F_SizeASN_Items(m, int32(15940496), v11+int32(32), int32(8), v11+int32(28))
 									mBase = m.M
 									if v245 == int32(0) {
 										v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4)))
@@ -7709,19 +7709,19 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 													switch int32(-1198321676) {
 													case 0:
 														v328 = v309
-														v329 = int32(15937980)
+														v329 = int32(15940108)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 88, 4))) = v328
 														v333 = v329
 													case 1, 2, 3, 4:
 														v333 = v268
 													case 5:
 														v328 = v309
-														v329 = int32(15937989)
+														v329 = int32(15940117)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 88, 4))) = v328
 														v333 = v329
 													default:
 														v328 = int32(7)
-														v329 = int32(15937998)
+														v329 = int32(15940126)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 88, 4))) = v328
 														v333 = v329
 													}
@@ -7743,7 +7743,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 													v345 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 153, 1))) = uint8(v345)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 133, 1))) = uint8(int32(1))
-													v356 = F_SizeASN_Items(m, int32(15938368), v274+int32(16), int32(8), v274+int32(12))
+													v356 = F_SizeASN_Items(m, int32(15940496), v274+int32(16), int32(8), v274+int32(12))
 													mBase = m.M
 													if v356 != 0 {
 														v368 = v356
@@ -7753,7 +7753,7 @@ func F_eccToPKCS8(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 
 														if l1 == int32(0) {
 															v368 = int32(-202)
 														} else {
-															v366 = F_SetASN_Items(m, int32(15938368), v274+int32(16), int32(8), l1)
+															v366 = F_SetASN_Items(m, int32(15940496), v274+int32(16), int32(8), l1)
 															mBase = m.M
 															v367 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v274)), 12, 4)))
 															v368 = v367

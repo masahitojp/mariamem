@@ -30,7 +30,7 @@ func F__ZNSt3__28ios_base7failureC2EPKcRKNS_10error_codeE(m *base.Module, l0 int
 	if v16 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16486884)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16489060)
 		m.G0 = v8 + int32(16)
 		return v13
 	}

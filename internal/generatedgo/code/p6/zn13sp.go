@@ -52,7 +52,7 @@ func F__ZN13sp_instr_cpop5printEP6String(m *base.Module, l0 int32, l1 int32) {
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(13))), 0, 1))) = uint8(v17)
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			base.MemoryCopy(m, v24+v25, int32(8919197), int32(6))
+			base.MemoryCopy(m, v24+v25, int32(8920833), int32(6))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v28 + int32(5)
 			v31 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))))
@@ -90,7 +90,7 @@ func F__ZN13sp_instr_jumpD2Ev(m *base.Module, l0 int32) int32 {
 	var v15 int32
 	_ = v15
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17029240)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17031416)
 	F__ZN11Query_arena10free_itemsEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending

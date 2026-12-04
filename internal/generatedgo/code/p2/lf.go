@@ -75,7 +75,7 @@ func F_lf_dynarray_value(m *base.Module, l0 int32, l1 int32) int32 {
 	for {
 		v17 = v13 - int32(1)
 		v21 = v12 - int32(4)
-		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+int32(16001084))), 0, 4)))
+		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+int32(16003212))), 0, 4)))
 		if base.Ui32(l1) < base.Ui32(v22) {
 			v12 = v21
 			v13 = v17
@@ -105,7 +105,7 @@ func F_lf_dynarray_value(m *base.Module, l0 int32, l1 int32) int32 {
 			v85 = v30
 			return v85
 		} else {
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16001104))), 0, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16003232))), 0, 4)))
 			v37 = base.I32_div_u_s(v24, v36)
 			v39 = v24 - v37*v36
 			v42 = v31 + v37<<(uint(int32(2))%32)
@@ -126,7 +126,7 @@ func F_lf_dynarray_value(m *base.Module, l0 int32, l1 int32) int32 {
 					v85 = v30
 					return v85
 				} else {
-					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16001100))), 0, 4)))
+					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16003228))), 0, 4)))
 					v51 = base.I32_div_u_s(v39, v50)
 					v53 = v39 - v51*v50
 					v56 = v45 + v51<<(uint(int32(2))%32)
@@ -147,7 +147,7 @@ func F_lf_dynarray_value(m *base.Module, l0 int32, l1 int32) int32 {
 							v85 = v30
 							return v85
 						} else {
-							v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16001096))), 0, 4)))
+							v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16003224))), 0, 4)))
 							v65 = base.I32_div_u_s(v53, v64)
 							v72 = v53 - v65*v64
 							v76 = v59 + v65<<(uint(int32(2))%32)

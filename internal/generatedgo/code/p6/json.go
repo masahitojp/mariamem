@@ -14,8 +14,8 @@ func F_json_escape_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	_ = v8
 	var v11 int32
 	_ = v11
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-	v8 = F_json_escape(m, v6, l0, l1, int32(18484592), l2, l3)
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+	v8 = F_json_escape(m, v6, l0, l1, int32(18486768), l2, l3)
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {

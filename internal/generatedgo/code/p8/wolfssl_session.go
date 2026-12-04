@@ -123,13 +123,13 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 	if l0 == v2 {
 		v72 = v2
 	} else {
-		if base.Ui32(l0) < base.Ui32(int32(18978080)) {
+		if base.Ui32(l0) < base.Ui32(int32(18980256)) {
 			v72 = l0
 		} else {
-			if base.Ui32(int32(18995680)) <= base.Ui32(l0) {
+			if base.Ui32(int32(18997856)) <= base.Ui32(l0) {
 				v72 = l0
 			} else {
-				v17 = F_wc_LockMutex(m, int32(18978048))
+				v17 = F_wc_LockMutex(m, int32(18980224))
 				mBase = m.M
 				if v17 != 0 {
 					v72 = v2
@@ -143,14 +143,14 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 							v66 = v2
 						} else {
 							v24 = base.AtomicFence(m)
-							v26 = F_wc_LockMutex(m, int32(18970800))
+							v26 = F_wc_LockMutex(m, int32(18972976))
 							mBase = m.M
 							if v26 != 0 {
 								v66 = v2
 							} else {
 								v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
 								v28 = base.AtomicFence(m)
-								v35 = v18*int32(656) + int32(18970832) + v27*int32(216)
+								v35 = v18*int32(656) + int32(18973008) + v27*int32(216)
 								v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 108, 1))))
 								if v36 == int32(0) {
 									v61 = v2
@@ -171,13 +171,13 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 										v61 = v59
 									}
 								}
-								v64 = F_wc_UnLockMutex(m, int32(18970800))
+								v64 = F_wc_UnLockMutex(m, int32(18972976))
 								mBase = m.M
 								v66 = v61
 							}
 						}
 					}
-					v70 = F_wc_UnLockMutex(m, int32(18978048))
+					v70 = F_wc_UnLockMutex(m, int32(18980224))
 					mBase = m.M
 					v72 = v66
 				}
@@ -196,128 +196,128 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 			v124 = int32(1)
 			switch v83 - int32(47) {
 			case 0:
-				v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520900, 0, 4)))
+				v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523076, 0, 4)))
 				v197 = v155
 			case 1, 2, 3, 5, 7, 8, 9, 11, 12, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 57, 58, 59, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108:
 				v157 = v124
 				if v82 != int32(204) {
 					if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-						v197 = int32(8776401)
+						v197 = int32(8776696)
 					} else {
-						v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+						v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v197 = v184
 					}
 				} else {
 					switch v83 - int32(19) {
 					case 0:
-						v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+						v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 						v197 = v164
 					case 1:
-						v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+						v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 						v197 = v166
 					case 2:
-						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 						v197 = v168
 					default:
 						switch v83 - int32(168) {
 						case 0:
-							v185 = int32(18521312)
+							v185 = int32(18523488)
 							v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 							v197 = v188
 						case 1:
-							v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+							v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 							v197 = v192
 						case 2:
-							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 							v197 = v190
 						default:
 							if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-								v197 = int32(8776401)
+								v197 = int32(8776696)
 							} else {
-								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v197 = v184
 							}
 						}
 					}
 				}
 			case 4:
-				v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520932, 0, 4)))
+				v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523108, 0, 4)))
 				v197 = v151
 			case 6:
-				v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520916, 0, 4)))
+				v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523092, 0, 4)))
 				v197 = v153
 			case 10:
-				v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520948, 0, 4)))
+				v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523124, 0, 4)))
 				v197 = v149
 			case 13:
-				v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521060, 0, 4)))
+				v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523236, 0, 4)))
 				v197 = v147
 			case 14:
-				v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521076, 0, 4)))
+				v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523252, 0, 4)))
 				v197 = v145
 			case 56:
-				v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521092, 0, 4)))
+				v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523268, 0, 4)))
 				v197 = v143
 			case 60:
-				v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521108, 0, 4)))
+				v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523284, 0, 4)))
 				v197 = v141
 			case 109:
-				v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521124, 0, 4)))
+				v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523300, 0, 4)))
 				v197 = v139
 			case 110:
-				v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521140, 0, 4)))
+				v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523316, 0, 4)))
 				v197 = v137
 			case 111:
-				v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521156, 0, 4)))
+				v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523332, 0, 4)))
 				v197 = v135
 			case 112:
-				v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521172, 0, 4)))
+				v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523348, 0, 4)))
 				v197 = v133
 			default:
 				if v83 != int32(10) {
 					v157 = v124
 					if v82 != int32(204) {
 						if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-							v197 = int32(8776401)
+							v197 = int32(8776696)
 						} else {
-							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v197 = v184
 						}
 					} else {
 						switch v83 - int32(19) {
 						case 0:
-							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 							v197 = v164
 						case 1:
-							v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+							v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 							v197 = v166
 						case 2:
-							v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+							v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 							v197 = v168
 						default:
 							switch v83 - int32(168) {
 							case 0:
-								v185 = int32(18521312)
+								v185 = int32(18523488)
 								v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 								v197 = v188
 							case 1:
-								v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+								v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 								v197 = v192
 							case 2:
-								v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+								v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 								v197 = v190
 							default:
 								if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-									v197 = int32(8776401)
+									v197 = int32(8776696)
 								} else {
-									v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+									v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v197 = v184
 								}
 							}
 						}
 					}
 				} else {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520880, 4, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523056, 4, 4)))
 					v197 = v131
 				}
 			}
@@ -325,39 +325,39 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 			v157 = v84
 			if v82 != int32(204) {
 				if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-					v197 = int32(8776401)
+					v197 = int32(8776696)
 				} else {
-					v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+					v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 					v197 = v184
 				}
 			} else {
 				switch v83 - int32(19) {
 				case 0:
-					v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+					v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 					v197 = v164
 				case 1:
-					v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+					v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 					v197 = v166
 				case 2:
-					v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+					v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 					v197 = v168
 				default:
 					switch v83 - int32(168) {
 					case 0:
-						v185 = int32(18521312)
+						v185 = int32(18523488)
 						v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 						v197 = v188
 					case 1:
-						v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+						v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 						v197 = v192
 					case 2:
-						v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+						v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 						v197 = v190
 					default:
 						if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-							v197 = int32(8776401)
+							v197 = int32(8776696)
 						} else {
-							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v197 = v184
 						}
 					}
@@ -366,9 +366,9 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 		case 19:
 			v98 = (v83 - int32(1)) & int32(255)
 			if base.Ui32(int32(3)) <= base.Ui32(v98) {
-				v197 = int32(8776401)
+				v197 = int32(8776696)
 			} else {
-				v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98<<(uint(int32(2))%32)+int32(18524224))), 0, 4)))
+				v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 				v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 4, 4)))
 				v197 = v108
 			}
@@ -377,39 +377,39 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 				v157 = v84
 				if v82 != int32(204) {
 					if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-						v197 = int32(8776401)
+						v197 = int32(8776696)
 					} else {
-						v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+						v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v197 = v184
 					}
 				} else {
 					switch v83 - int32(19) {
 					case 0:
-						v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+						v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 						v197 = v164
 					case 1:
-						v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+						v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 						v197 = v166
 					case 2:
-						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 						v197 = v168
 					default:
 						switch v83 - int32(168) {
 						case 0:
-							v185 = int32(18521312)
+							v185 = int32(18523488)
 							v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 							v197 = v188
 						case 1:
-							v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+							v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 							v197 = v192
 						case 2:
-							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 							v197 = v190
 						default:
 							if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-								v197 = int32(8776401)
+								v197 = int32(8776696)
 							} else {
-								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v197 = v184
 							}
 						}
@@ -422,46 +422,46 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 						v157 = v84
 						if v82 != int32(204) {
 							if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-								v197 = int32(8776401)
+								v197 = int32(8776696)
 							} else {
-								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v197 = v184
 							}
 						} else {
 							switch v83 - int32(19) {
 							case 0:
-								v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+								v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 								v197 = v164
 							case 1:
-								v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+								v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 								v197 = v166
 							case 2:
-								v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+								v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 								v197 = v168
 							default:
 								switch v83 - int32(168) {
 								case 0:
-									v185 = int32(18521312)
+									v185 = int32(18523488)
 									v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 									v197 = v188
 								case 1:
-									v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+									v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 									v197 = v192
 								case 2:
-									v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+									v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 									v197 = v190
 								default:
 									if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-										v197 = int32(8776401)
+										v197 = int32(8776696)
 									} else {
-										v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+										v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 										v197 = v184
 									}
 								}
 							}
 						}
 					} else {
-						v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89&int32(255)<<(uint(int32(2))%32)+int32(18524236))), 0, 4)))
+						v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89&int32(255)<<(uint(int32(2))%32)+int32(18526412))), 0, 4)))
 						v185 = v123
 						v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 						v197 = v188
@@ -470,39 +470,39 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 					v157 = v84
 					if v82 != int32(204) {
 						if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-							v197 = int32(8776401)
+							v197 = int32(8776696)
 						} else {
-							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v197 = v184
 						}
 					} else {
 						switch v83 - int32(19) {
 						case 0:
-							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521364, 0, 4)))
+							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523540, 0, 4)))
 							v197 = v164
 						case 1:
-							v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521380, 0, 4)))
+							v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523556, 0, 4)))
 							v197 = v166
 						case 2:
-							v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521396, 0, 4)))
+							v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523572, 0, 4)))
 							v197 = v168
 						default:
 							switch v83 - int32(168) {
 							case 0:
-								v185 = int32(18521312)
+								v185 = int32(18523488)
 								v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 4, 4)))
 								v197 = v188
 							case 1:
-								v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521332, 0, 4)))
+								v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523508, 0, 4)))
 								v197 = v192
 							case 2:
-								v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521348, 0, 4)))
+								v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523524, 0, 4)))
 								v197 = v190
 							default:
 								if v157&base.B2i32(v83 == int32(22)) == int32(0) {
-									v197 = int32(8776401)
+									v197 = int32(8776696)
 								} else {
-									v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521408, 4, 4)))
+									v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v197 = v184
 								}
 							}
@@ -570,13 +570,13 @@ func F_wolfSSL_SESSION_get_ticket_lifetime_hint(m *base.Module, l0 int32) int32 
 	if l0 == v2 {
 		v72 = v2
 	} else {
-		if base.Ui32(l0) < base.Ui32(int32(18978080)) {
+		if base.Ui32(l0) < base.Ui32(int32(18980256)) {
 			v72 = l0
 		} else {
-			if base.Ui32(int32(18995680)) <= base.Ui32(l0) {
+			if base.Ui32(int32(18997856)) <= base.Ui32(l0) {
 				v72 = l0
 			} else {
-				v17 = F_wc_LockMutex(m, int32(18978048))
+				v17 = F_wc_LockMutex(m, int32(18980224))
 				mBase = m.M
 				if v17 != 0 {
 					v72 = v2
@@ -590,14 +590,14 @@ func F_wolfSSL_SESSION_get_ticket_lifetime_hint(m *base.Module, l0 int32) int32 
 							v66 = v2
 						} else {
 							v24 = base.AtomicFence(m)
-							v26 = F_wc_LockMutex(m, int32(18970800))
+							v26 = F_wc_LockMutex(m, int32(18972976))
 							mBase = m.M
 							if v26 != 0 {
 								v66 = v2
 							} else {
 								v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
 								v28 = base.AtomicFence(m)
-								v35 = v18*int32(656) + int32(18970832) + v27*int32(216)
+								v35 = v18*int32(656) + int32(18973008) + v27*int32(216)
 								v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 108, 1))))
 								if v36 == int32(0) {
 									v61 = v2
@@ -618,13 +618,13 @@ func F_wolfSSL_SESSION_get_ticket_lifetime_hint(m *base.Module, l0 int32) int32 
 										v61 = v59
 									}
 								}
-								v64 = F_wc_UnLockMutex(m, int32(18970800))
+								v64 = F_wc_UnLockMutex(m, int32(18972976))
 								mBase = m.M
 								v66 = v61
 							}
 						}
 					}
-					v70 = F_wc_UnLockMutex(m, int32(18978048))
+					v70 = F_wc_UnLockMutex(m, int32(18980224))
 					mBase = m.M
 					v72 = v66
 				}

@@ -209,7 +209,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 				v95 = int64(0)
 				v96 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519724)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18521900)
 				v101 = int32(4)
 				v105 = F__ZN13Binary_string7reserveEmm(m, l1+v101, v101, int32(512))
 				mBase = m.M
@@ -241,7 +241,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 24, 4))) = v125
 						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 68, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4))) = int32(6)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15988984)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15991112)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 32, 4))) = v121
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 96, 4))) = v121
 						v139 = m.G1
@@ -327,7 +327,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 												return v204
 											}
 										case 3:
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8749942)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8750167)
 											v165 = int32(0)
 											F_my_error(m, int32(3037), v165, v12)
 											mBase = m.M
@@ -404,7 +404,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 							v95 = v36
 							v96 = int32(0)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(0)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18521900)
 							v101 = int32(4)
 							v105 = F__ZN13Binary_string7reserveEmm(m, l1+v101, v101, int32(512))
 							mBase = m.M
@@ -436,7 +436,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 24, 4))) = v125
 									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 68, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4))) = int32(6)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15988984)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15991112)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 32, 4))) = v121
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 96, 4))) = v121
 									v139 = m.G1
@@ -522,7 +522,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 															return v204
 														}
 													case 3:
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8749942)
+														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8750167)
 														v165 = int32(0)
 														F_my_error(m, int32(3037), v165, v12)
 														mBase = m.M
@@ -595,7 +595,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 								v95 = v36
 								v96 = base.I32_wrap_i64(v90)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(0)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18521900)
 								v101 = int32(4)
 								v105 = F__ZN13Binary_string7reserveEmm(m, l1+v101, v101, int32(512))
 								mBase = m.M
@@ -627,7 +627,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 24, 4))) = v125
 										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 68, 4)))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4))) = int32(6)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15988984)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15991112)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 32, 4))) = v121
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 96, 4))) = v121
 										v139 = m.G1
@@ -713,7 +713,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 																return v204
 															}
 														case 3:
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8749942)
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8750167)
 															v165 = int32(0)
 															F_my_error(m, int32(3037), v165, v12)
 															mBase = m.M
@@ -784,7 +784,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 								v95 = v36
 								v96 = int32(0)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(0)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18521900)
 								v101 = int32(4)
 								v105 = F__ZN13Binary_string7reserveEmm(m, l1+v101, v101, int32(512))
 								mBase = m.M
@@ -816,7 +816,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 24, 4))) = v125
 										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 68, 4)))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4))) = int32(6)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15988984)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15991112)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 32, 4))) = v121
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 96, 4))) = v121
 										v139 = m.G1
@@ -902,7 +902,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 																return v204
 															}
 														case 3:
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8749942)
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8750167)
 															v165 = int32(0)
 															F_my_error(m, int32(3037), v165, v12)
 															mBase = m.M
@@ -975,7 +975,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 									v95 = v36
 									v96 = base.I32_wrap_i64(v90)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(0)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519724)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18521900)
 									v101 = int32(4)
 									v105 = F__ZN13Binary_string7reserveEmm(m, l1+v101, v101, int32(512))
 									mBase = m.M
@@ -1007,7 +1007,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 24, 4))) = v125
 											v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 68, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4))) = int32(6)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15988984)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 100, 4))) = int32(15991112)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 32, 4))) = v121
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 96, 4))) = v121
 											v139 = m.G1
@@ -1093,7 +1093,7 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 																	return v204
 																}
 															case 3:
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8749942)
+																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8750167)
 																v165 = int32(0)
 																F_my_error(m, int32(3037), v165, v12)
 																mBase = m.M
@@ -1174,9 +1174,9 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 										v64 = int32(0)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53+v62)), 0, 1))) = uint8(v64)
 										v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8749942)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8750167)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v67
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547854)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547873)
 										v73 = int32(0)
 										F_my_error(m, int32(1411), v73, v12+int32(16))
 										mBase = m.M
@@ -1205,9 +1205,9 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53+v62)), 0, 1))) = uint8(v64)
 											}
 											v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8749942)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8750167)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v67
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547854)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547873)
 											v73 = int32(0)
 											F_my_error(m, int32(1411), v73, v12+int32(16))
 											mBase = m.M
@@ -1238,9 +1238,9 @@ func F__ZN28Item_func_geometry_from_json7val_strEP6String(m *base.Module, l0 int
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53+v62)), 0, 1))) = uint8(v64)
 										}
 										v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8749942)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(8750167)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v67
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547854)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8547873)
 										v73 = int32(0)
 										F_my_error(m, int32(1411), v73, v12+int32(16))
 										mBase = m.M
@@ -1825,7 +1825,7 @@ func F__ZN28Item_func_spatial_collection7val_strEP6String(m *base.Module, l0 int
 	v15 = v13 - int32(48)
 	m.G0 = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v3
-	v19 = int32(18519724)
+	v19 = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v19
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = v19
 	v23, v23__h = 0x0, 0x0
@@ -2422,7 +2422,7 @@ func F__ZN28Item_real_func_args_geometryD2Ev(m *base.Module, l0 int32) int32 {
 	var v37 int32
 	_ = v37
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16483948)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16486124)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -2445,7 +2445,7 @@ func F__ZN28Item_real_func_args_geometryD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -2475,7 +2475,7 @@ func F__ZN28Item_real_func_args_geometryD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v24 == int32(1) {
 			v27 = int32(0)

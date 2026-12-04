@@ -949,7 +949,7 @@ L1:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 142, 2))) = uint16(v67)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = v62
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = l0 + int32(148)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4))) = int32(18586424)
 	return v62
 L2:
 	;
@@ -1088,10 +1088,10 @@ func F__ZN8Item_sum25check_vcol_func_processorEPv(m *base.Module, l0 int32, l1 i
 			return int32(0)
 		} else {
 			if base.Ui32(v21) <= base.Ui32(int32(29)) {
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21<<(uint(int32(2))%32))), 16634124, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21<<(uint(int32(2))%32))), 16636300, 4)))
 				v28 = v27
 			} else {
-				v28 = int32(8894286)
+				v28 = int32(8896016)
 			}
 			v30 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v18, v28, l1, int32(32))
 			mBase = m.M

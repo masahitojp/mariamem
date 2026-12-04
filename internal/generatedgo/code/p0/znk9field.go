@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK9Field_bit12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767684)
+	return int32(18769860)
 }
 func F__ZNK9Field_bit27update_data_type_statisticsEP20Data_type_statistics(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M

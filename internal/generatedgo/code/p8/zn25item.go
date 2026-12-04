@@ -31,7 +31,7 @@ func F__ZN25Item_cache_str_for_nullifD0Ev(m *base.Module, l0 int32) {
 	var v35 int32
 	_ = v35
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16311296)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16313424)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 212, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -54,7 +54,7 @@ func F__ZN25Item_cache_str_for_nullifD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -84,7 +84,7 @@ func F__ZN25Item_cache_str_for_nullifD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -154,7 +154,7 @@ func F__ZN25Item_func_cursor_rowcount25check_vcol_func_processorEPv(m *base.Modu
 			if v16 != 0 {
 				v24 = v16
 			} else {
-				v24 = int32(8951523)
+				v24 = int32(8953159)
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v24
 		} else {
@@ -352,7 +352,7 @@ func F__ZN25Item_ignore_specification5printEP6String15enum_query_type(m *base.Mo
 	_ = v6
 	var v7 int32
 	_ = v7
-	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8629897), int32(6))
+	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8629916), int32(6))
 	v7 = m.ExcPending
 	if v7 != 0 {
 		return

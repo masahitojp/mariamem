@@ -27,7 +27,7 @@ func F__Z11current_trxv(m *base.Module) int32 {
 	if v9 == int32(0) {
 		return int32(0)
 	} else {
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744484, 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746660, 0, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
 		if v16 != int32(-1) {
 			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
@@ -1354,7 +1354,7 @@ L7:
 	;
 	v50 = l1 + int32(148)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 236, 4))) = int32(0)
-	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18547548, 0, 8)))
+	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549724, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7164, 8))) = base.I64_rotl(v54, int64(32))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 624, 4))) = int32(1)
 	goto L12
@@ -1368,7 +1368,7 @@ L9:
 	return v170
 L10:
 	;
-	v150 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18547188, 0, 8)))
+	v150 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549364, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7164, 8))) = base.I64_rotl(v150, int64(32))
 	v154 = int32(0)
 	if l0 == v154 {
@@ -1464,7 +1464,7 @@ L23:
 	v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 4)))
 	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 344, 4)))
 	v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 352, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = int32(8781794)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = int32(8782262)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v96
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v95
 	F_my_error(m, int32(1347), int32(0), v11)
@@ -1914,7 +1914,7 @@ func F__Z11update_hashP14user_var_entrybPvmPK12Type_handlerPK15charset_info_st(m
 					} else {
 						v49 = v42
 					}
-					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412724, 0, 4)))
+					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414900, 0, 4)))
 					v53 = F_my_realloc(m, v49, v30, int32(69712))
 					mBase = m.M
 					v54 = m.ExcPending

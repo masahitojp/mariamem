@@ -44,7 +44,7 @@ func F__ZN8MDL_lock19lf_alloc_destructorEPh(m *base.Module, l0 int32) {
 	_ = v50
 	var v53 int64
 	_ = v53
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v7 = l0 + v6
 	v12 = F_pthread_cond_destroy(m, v7+int32(420))
 	mBase = m.M
@@ -71,12 +71,12 @@ func F__ZN8MDL_lock19lf_alloc_destructorEPh(m *base.Module, l0 int32) {
 		}
 		if v19 == int32(0) {
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v46 == int32(0) {
 			} else {
 				v50 = F_malloc_usable_size(m, v19)
 				mBase = m.M
-				v53 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v50))
+				v53 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v50))
 			}
 		}
 		F_dlfree(m, v19)
@@ -270,7 +270,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 624, 4)))
 					if v51 == int32(0) {
 					} else {
-						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 						if v55 == int32(0) {
 						} else {
 							v63 = int32(0)
@@ -287,7 +287,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 								v77 = F___pthread_mutex_unlock(m, v69)
 								mBase = m.M
 								v81 = v65 + v74
-								v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+								v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 								if base.Ui32(v81) < base.Ui32(v83) {
 									v63 = v63 - int32(-64)
 									v65 = v81
@@ -325,7 +325,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 				v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 624, 4)))
 				if v51 == int32(0) {
 				} else {
-					v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+					v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 					if v55 == int32(0) {
 					} else {
 						v63 = int32(0)
@@ -342,7 +342,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 							v77 = F___pthread_mutex_unlock(m, v69)
 							mBase = m.M
 							v81 = v65 + v74
-							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 							if base.Ui32(v81) < base.Ui32(v83) {
 								v63 = v63 - int32(-64)
 								v65 = v81

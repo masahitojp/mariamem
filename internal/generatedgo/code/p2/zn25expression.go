@@ -431,10 +431,10 @@ func F__ZN25Expression_cache_tmptable9put_valueEP4Item(m *base.Module, l0 int32,
 								v68 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 8)))
 								v76 = v67 + v68*int64(1000000)
 							} else {
-								v73 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+								v73 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 								v76 = v73 + int64(1)
 							}
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v76
+							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v76
 							m.G0 = v61 + int32(16)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 16, 8))) = v76
 							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 10640, 4)))
@@ -829,10 +829,10 @@ func F__ZN25Expression_cache_tmptable9put_valueEP4Item(m *base.Module, l0 int32,
 							v68 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 8)))
 							v76 = v67 + v68*int64(1000000)
 						} else {
-							v73 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+							v73 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 							v76 = v73 + int64(1)
 						}
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v76
+						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v76
 						m.G0 = v61 + int32(16)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 16, 8))) = v76
 						v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 10640, 4)))

@@ -158,7 +158,7 @@ func F__ZNK29Type_handler_timestamp_common14TIME_to_nativeEP3THDPK13st_mysql_tim
 					return v140
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4))) = int32(0)
-					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l3)<<(uint(int32(3))%32))), 18548192, 4)))
+					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l3)<<(uint(int32(3))%32))), 18550368, 4)))
 					v52 = base.I32_rem_s(v24, v51)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v24 - v52
 					v55 = int32(1)
@@ -220,7 +220,7 @@ func F__ZNK29Type_handler_timestamp_common14TIME_to_nativeEP3THDPK13st_mysql_tim
 					}
 				}
 			} else {
-				v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l3)<<(uint(int32(3))%32))), 18548192, 4)))
+				v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l3)<<(uint(int32(3))%32))), 18550368, 4)))
 				v52 = base.I32_rem_s(v24, v51)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v24 - v52
 				v55 = int32(1)
@@ -325,7 +325,7 @@ func F__ZNK29Type_handler_timestamp_common14make_in_vectorEP3THDPK12Item_func_in
 		}
 	} else {
 		if v8 != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16256252)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258380)
 			v22 = F_thd_calloc(m, l1, l3<<(uint(int32(7))%32))
 			mBase = m.M
 			v23 = m.ExcPending
@@ -343,7 +343,7 @@ func F__ZNK29Type_handler_timestamp_common14make_in_vectorEP3THDPK12Item_func_in
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 48, 1))) = uint8(v33)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 40, 4))) = v26
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 8))) = int64(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16213684)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16215812)
 				return v8
 			}
 		} else {

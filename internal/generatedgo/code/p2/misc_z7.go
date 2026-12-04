@@ -42,7 +42,7 @@ func F__Z7yyerrorPKc(m *base.Module) {
 			}
 		}
 	} else {
-		F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v14, int32(8602756))
+		F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v14, int32(8602775))
 		v18 = m.ExcPending
 		if v18 != 0 {
 			v19 = v14

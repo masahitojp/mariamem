@@ -36,8 +36,8 @@ func F__ZL29innodb_read_io_threads_updateP3THDP16st_mysql_sys_varPvPKv(m *base.M
 	var v11 int32
 	_ = v11
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619128, 0, 4))) = v6
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619132, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621304, 0, 4))) = v6
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621308, 0, 4)))
 	F__Z13os_aio_resizemm(m, v6, v9)
 	mBase = m.M
 	v11 = m.ExcPending

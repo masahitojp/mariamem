@@ -42,8 +42,8 @@ func F___cxa_guard_acquire(m *base.Module, l0 int32) int32 {
 	m.G0 = v6
 	v9 = base.AtomicLoad32_8u(m, l0, v2)
 	if v9 == v2 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = int32(8629998)
-		v15 = F___pthread_mutex_lock(m, int32(18888724))
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = int32(8630017)
+		v15 = F___pthread_mutex_lock(m, int32(18890900))
 		mBase = m.M
 		if v15 == int32(0) {
 			for {
@@ -53,7 +53,7 @@ func F___cxa_guard_acquire(m *base.Module, l0 int32) int32 {
 				} else {
 					v27 = v21 | int32(4)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))) = uint8(v27)
-					v32 = F___pthread_cond_timedwait(m, int32(18888748), int32(18888724), int32(0))
+					v32 = F___pthread_cond_timedwait(m, int32(18890924), int32(18890900), int32(0))
 					mBase = m.M
 					continue
 				}
@@ -64,14 +64,14 @@ func F___cxa_guard_acquire(m *base.Module, l0 int32) int32 {
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))) = uint8(v47)
 			} else {
 			}
-			v50 = F___pthread_mutex_unlock(m, int32(18888724))
+			v50 = F___pthread_mutex_unlock(m, int32(18890900))
 			mBase = m.M
 			if v50 == int32(0) {
 				v68 = base.B2i32(v21 != int32(1))
 				m.G0 = v6 + int32(32)
 				return v68
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8629998)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8630017)
 				F___abort_message(m, int32(8419289), v6)
 				mBase = m.M
 				v57 = m.ExcPending
@@ -95,7 +95,7 @@ func F___cxa_guard_acquire(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8629998)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8630017)
 			F___abort_message(m, int32(8419316), v6+int32(16))
 			mBase = m.M
 			v44 = m.ExcPending

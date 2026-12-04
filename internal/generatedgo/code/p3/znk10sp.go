@@ -63,7 +63,7 @@ func F__ZNK10Sp_handler17add_instr_preturnEP3THDP7sp_headP11sp_pcontext(m *base.
 	if v24 != 0 {
 		v26 = v24
 	} else {
-		v26 = int32(8951523)
+		v26 = int32(8953159)
 	}
 	v27 = F_strlen(m, v26)
 	mBase = m.M
@@ -74,7 +74,7 @@ func F__ZNK10Sp_handler17add_instr_preturnEP3THDP7sp_headP11sp_pcontext(m *base.
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 540, 4))) = v28
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 536, 4))) = v27
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 532, 4))) = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = int32(16058220)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = int32(16060348)
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 256, 4)))
 	v41 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v30, v32, v26, v27, v28)
 	mBase = m.M

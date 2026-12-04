@@ -11,7 +11,7 @@ func F__ZSt10unexpectedv(m *base.Module) {
 	_ = v3
 	var v5 int32
 	_ = v5
-	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18126552), int32(0), 4)))))
+	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
 	F__ZSt12__unexpectedPFvvE(m, v3)
 	v5 = m.ExcPending
 	if v5 != 0 {
@@ -32,13 +32,13 @@ func F__ZSt13set_terminatePFvvE(m *base.Module, l0 int32) int32 {
 	} else {
 		v4 = int32(12)
 	}
-	v6 = base.AtomicRmwXchg32(m, int32(0), int32(18126548), v4)
+	v6 = base.AtomicRmwXchg32(m, int32(0), int32(18128724), v4)
 	return v6
 }
 func F__ZSt14get_unexpectedv(m *base.Module) int32 {
 	var v3 int32
 	_ = v3
-	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18126552), int32(0), 4)))))
+	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
 	return v3
 }
 func F__ZSt17current_exceptionv(m *base.Module, l0 int32) {

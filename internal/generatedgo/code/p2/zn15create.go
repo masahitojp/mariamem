@@ -71,7 +71,7 @@ func F__ZN15Create_func_elt13create_nativeEP3THDPK25st_mysql_const_lex_stringP4L
 					if v35 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16569268)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16571444)
 						v38 = int32(39)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 2))) = uint16(v38)
 						v41 = v34

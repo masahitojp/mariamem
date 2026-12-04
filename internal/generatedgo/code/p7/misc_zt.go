@@ -38,7 +38,7 @@ func F__ZThn144_N27Item_func_assoc_array_countD0Ev(m *base.Module, l0 int32) {
 	_ = v20
 	var v26 int32
 	_ = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(144))), 0, 4))) = int32(16258368)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(144))), 0, 4))) = int32(16260496)
 	v9 = l0 - int32(96)
 	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))))
 	if v10 == int32(1) {
@@ -215,7 +215,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16258368)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16260496)
 					v38 = l0 - int32(36)
 					v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 					if v39 == int32(1) {
@@ -246,7 +246,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16258368)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16260496)
 				v38 = l0 - int32(36)
 				v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 				if v39 == int32(1) {
@@ -300,7 +300,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16258368)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16260496)
 				v38 = l0 - int32(36)
 				v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 				if v39 == int32(1) {
@@ -331,7 +331,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16258368)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(84))), 0, 4))) = int32(16260496)
 			v38 = l0 - int32(36)
 			v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 			if v39 == int32(1) {

@@ -74,7 +74,7 @@ func F__ZN24Item_bool_rowready_func218fix_length_and_decEP3THD(m *base.Module, l
 			} else {
 				v31 = int32(1)
 				v33 = v9 + int32(12)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(18767672)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(18769848)
 				v36 = F__ZN9Item_func46aggregate_args2_for_comparison_with_conversionEP3THDP30Type_handler_hybrid_field_type(m, l0, l1, v33)
 				mBase = m.M
 				v37 = m.ExcPending
@@ -431,7 +431,7 @@ func F__ZN24Item_func_regexp_replace16val_str_internalEP6Stringb(m *base.Module,
 	v16 = m.G0
 	v18 = v16 - int32(1600)
 	m.G0 = v18
-	v20 = int32(18519724)
+	v20 = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 40, 4))) = v20
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 56, 4))) = v4
 	v24 = int64(3289944949502)
@@ -1255,7 +1255,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4)))
 				switch v27 {
 				case 0:
-					v30 = F__ZN6String6appendEPKcm(m, l1, int32(8745208), int32(4))
+					v30 = F__ZN6String6appendEPKcm(m, l1, int32(8745433), int32(4))
 					mBase = m.M
 					v31 = m.ExcPending
 					if v31 != 0 {
@@ -1314,7 +1314,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 1:
-					v34 = F__ZN6String6appendEPKcm(m, l1, int32(8742769), int32(7))
+					v34 = F__ZN6String6appendEPKcm(m, l1, int32(8742994), int32(7))
 					mBase = m.M
 					v35 = m.ExcPending
 					if v35 != 0 {
@@ -1373,7 +1373,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 2:
-					v38 = F__ZN6String6appendEPKcm(m, l1, int32(8764573), int32(5))
+					v38 = F__ZN6String6appendEPKcm(m, l1, int32(8764868), int32(5))
 					mBase = m.M
 					v39 = m.ExcPending
 					if v39 != 0 {
@@ -1432,7 +1432,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 3:
-					v42 = F__ZN6String6appendEPKcm(m, l1, int32(8763474), int32(4))
+					v42 = F__ZN6String6appendEPKcm(m, l1, int32(8763769), int32(4))
 					mBase = m.M
 					v43 = m.ExcPending
 					if v43 != 0 {
@@ -1491,7 +1491,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 4:
-					v46 = F__ZN6String6appendEPKcm(m, l1, int32(8719906), int32(3))
+					v46 = F__ZN6String6appendEPKcm(m, l1, int32(8720061), int32(3))
 					mBase = m.M
 					v47 = m.ExcPending
 					if v47 != 0 {
@@ -1550,7 +1550,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 5:
-					v50 = F__ZN6String6appendEPKcm(m, l1, int32(8739029), int32(4))
+					v50 = F__ZN6String6appendEPKcm(m, l1, int32(8739254), int32(4))
 					mBase = m.M
 					v51 = m.ExcPending
 					if v51 != 0 {
@@ -1609,7 +1609,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 6:
-					v54 = F__ZN6String6appendEPKcm(m, l1, int32(8772910), int32(6))
+					v54 = F__ZN6String6appendEPKcm(m, l1, int32(8773205), int32(6))
 					mBase = m.M
 					v55 = m.ExcPending
 					if v55 != 0 {
@@ -1668,7 +1668,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 7:
-					v58 = F__ZN6String6appendEPKcm(m, l1, int32(8785769), int32(6))
+					v58 = F__ZN6String6appendEPKcm(m, l1, int32(8786237), int32(6))
 					mBase = m.M
 					v59 = m.ExcPending
 					if v59 != 0 {
@@ -1727,7 +1727,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 8:
-					v62 = F__ZN6String6appendEPKcm(m, l1, int32(8785741), int32(11))
+					v62 = F__ZN6String6appendEPKcm(m, l1, int32(8786209), int32(11))
 					mBase = m.M
 					v63 = m.ExcPending
 					if v63 != 0 {
@@ -2149,8 +2149,8 @@ func F__ZN24Item_sum_percentile_contC2EP3THDP4Item(m *base.Module, l0 int32, l1 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 88, 4))) = l2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 156, 4))) = v4
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 144, 1))) = uint8(v7)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16610892)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 148, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16613068)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 148, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 84, 4))) = v6 + int32(88)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 160, 4))) = v6 + int32(164)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 152, 4))) = v6 + int32(148)
@@ -2184,6 +2184,6 @@ func F__ZN24Item_sum_percentile_contC2EP3THDP4Item(m *base.Module, l0 int32, l1 
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 200, 1))) = uint8(v74)
 	v76, v76__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v6, int32(184), v76, v76__h)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(17020156)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(17022332)
 	return v6
 }

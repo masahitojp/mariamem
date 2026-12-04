@@ -111,7 +111,7 @@ func F_wolfSSL_SHA512(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if l2 != 0 {
 				v46 = l2
 			} else {
-				v46 = int32(18970736)
+				v46 = int32(18972912)
 			}
 			v48 = int32(-173)
 			if v8 == int32(0) {

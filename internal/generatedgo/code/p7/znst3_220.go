@@ -295,15 +295,15 @@ func F__ZNSt3__220__shared_ptr_emplaceI7SessionNS_9allocatorIS1_EEED0Ev(m *base.
 	_ = v11
 	var v14 int64
 	_ = v14
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963524)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965652)
 	if l0 == int32(0) {
 	} else {
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v7 == int32(0) {
 		} else {
 			v11 = F_malloc_usable_size(m, l0)
 			mBase = m.M
-			v14 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v11))
+			v14 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v11))
 		}
 	}
 	F_dlfree(m, l0)

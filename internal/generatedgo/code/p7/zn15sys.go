@@ -34,7 +34,7 @@ func F__ZN15Sys_var_charptr20session_save_defaultEP3THDP7set_var(m *base.Module,
 	var v9 int32
 	_ = v9
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27400680))), 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27402856))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v7
 	v9 = F_strlen(m, v7)
 	mBase = m.M

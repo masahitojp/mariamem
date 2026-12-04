@@ -19,7 +19,7 @@ func F_wolfSSL_ERR_error_string(m *base.Module, l0 int32, l1 int32) int32 {
 	if l1 != 0 {
 		v4 = l1
 	} else {
-		v4 = int32(18995712)
+		v4 = int32(18997888)
 	}
 	v5 = F_wolfSSL_ERR_reason_error_string(m, l0)
 	mBase = m.M
@@ -63,10 +63,10 @@ func F_wolfSSL_ERR_peek_last_error_line(m *base.Module, l0 int32, l1 int32) int3
 	_ = v60
 	var v63 int32
 	_ = v63
-	v8 = F_wc_LockMutex(m, int32(18995920))
+	v8 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v8 == int32(0) {
-		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995916, 0, 4)))
+		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998092, 0, 4)))
 		if v29 == int32(0) {
 			v52 = int32(-192)
 		} else {
@@ -82,7 +82,7 @@ func F_wolfSSL_ERR_peek_last_error_line(m *base.Module, l0 int32, l1 int32) int3
 			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 172, 4)))
 			v52 = v46
 		}
-		v54 = F_wc_UnLockMutex(m, int32(18995920))
+		v54 = F_wc_UnLockMutex(m, int32(18998096))
 		mBase = m.M
 		v59 = v52
 	} else {

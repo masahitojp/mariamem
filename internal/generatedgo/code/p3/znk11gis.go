@@ -884,7 +884,7 @@ L6:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 68, 4))) = v59
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 84, 4))) = v59
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 76, 4))) = v59
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 52, 4))) = int32(16765516)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 52, 4))) = int32(16767692)
 	v73, v73__h = 0xffefffffffffffff, 0xffefffffffffffff
 	base.Simd_p_v128_store(m, v19, int32(32), v73, v73__h)
 	v76, v76__h = 0x7fefffffffffffff, 0x7fefffffffffffff

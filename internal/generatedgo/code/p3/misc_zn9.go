@@ -25,7 +25,7 @@ func F__ZN9FT_SELECTD2Ev(m *base.Module, l0 int32) int32 {
 	var v21 int32
 	_ = v21
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16762636)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16764812)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4)))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 272, 4)))
@@ -284,7 +284,7 @@ func F__ZN9Gis_point19calculate_haversineEPK8GeometrydPi(m *base.Module, l0 int3
 				m.G0 = v13 + int32(48)
 				return v470
 			} else {
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27<<(uint(int32(2))%32))), 18559024, 4)))
+				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27<<(uint(int32(2))%32))), 18561200, 4)))
 				if v39 == int32(0) {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(2)
 					v470 = float64(-1)
@@ -863,21 +863,21 @@ func F__ZN9LockGuardD2Ev(m *base.Module, l0 int32) {
 	var v70 int32
 	_ = v70
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v6 = F___pthread_mutex_lock(m, int32(27585440))
+	v6 = F___pthread_mutex_lock(m, int32(27587616))
 	mBase = m.M
 	v10 = int32(0)
 	v11 = base.AtomicRmwSub32(m, v4&int32(-64), v10, int32(-2147483648))
-	v12 = int32(27585464)
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585464, 0, 4)))
+	v12 = int32(27587640)
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587640, 0, 4)))
 	if v14 == v10 {
 		v18 = F___private_cond_signal(m, v12, int32(1))
 		mBase = m.M
 	} else {
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585464, 12, 4)))
+		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587640, 12, 4)))
 		if v19 != 0 {
-			v21 = int32(27585472)
+			v21 = int32(27587648)
 			for {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585472, 0, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587648, 0, 4)))
 				v28 = base.AtomicRmwCmpxchg32(m, v21, int32(0), v24, v24+int32(1))
 				if v24 != v28 {
 					continue
@@ -891,12 +891,12 @@ func F__ZN9LockGuardD2Ev(m *base.Module, l0 int32) {
 		} else {
 		}
 	}
-	v39 = F___pthread_mutex_unlock(m, int32(27585440))
+	v39 = F___pthread_mutex_unlock(m, int32(27587616))
 	mBase = m.M
-	v43 = int32(27585408)
+	v43 = int32(27587584)
 	for {
-		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 4, 4)))
-		v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 0, 4)))
+		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
+		v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
 		v55 = int32(1)
 		v59 = v54 & int32(2147483647)
 		if v59 != v55 {
@@ -1000,7 +1000,7 @@ func F__ZN9Timestamp16round_or_set_maxEjPi(m *base.Module, l0 int32, l1 int32, l
 	if l1 == int32(6) {
 	} else {
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1<<(uint(int32(2))%32))), 16949776, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1<<(uint(int32(2))%32))), 16951952, 4)))
 		v15 = base.I32_div_u_s(v11+int32(500), int32(1000))
 		v16 = v8 + v15
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v16
@@ -1020,7 +1020,7 @@ func F__ZN9Timestamp16round_or_set_maxEjPi(m *base.Module, l0 int32, l1 int32, l
 		}
 	}
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l1)<<(uint(int32(3))%32))), 18548192, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l1)<<(uint(int32(3))%32))), 18550368, 4)))
 	v45 = base.I32_rem_s(v39, v44)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v39 - v45
 	return
@@ -1100,7 +1100,7 @@ func F__ZN9srw_lock_ILb1EE7rd_waitEv(m *base.Module, l0 int32) {
 	_ = v159
 	var v168 int32
 	_ = v168
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27742772, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744948, 0, 4)))
 	if v11 != 0 {
 		goto L2
 	} else {
@@ -1111,7 +1111,7 @@ L1:
 	return
 L2:
 	;
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27742776, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744952, 0, 4)))
 	v15 = v13 * int32(50)
 	v19 = v15 & int32(6)
 	v26 = v11
@@ -1500,16 +1500,16 @@ func F__ZN9store_key4copyEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 1880, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 1880, 8))) = v26&int64(-58720257) | int64(33554432)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 8))) = int64(1095216660481)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))) = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4))) = v3
 	v39 = v14 + int32(8)
 	v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 17, 1))))
 	if v40 == int32(1) {
 		v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 24, 4))) = int32(2)
-		v46 = int32(27457776)
+		v46 = int32(27459952)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4))) = v46
-		v50 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27457776, 13, 1))))
+		v50 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459952, 13, 1))))
 		if v50&int32(16) != 0 {
 			v53 = int32(223)
 		} else {

@@ -134,7 +134,7 @@ func F__ZN19Table_triggers_list18prepare_for_renameEP3THDP20TRIGGER_RENAME_PARAM
 	v9 = m.G0
 	v11 = v9 - int32(208)
 	m.G0 = v11
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412584, 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414760, 0, 4)))
 	F__Z14init_sql_allocjP11st_mem_rootjjm(m, v14, l1+int32(560), int32(8192), v6, v6)
 	mBase = m.M
 	v23 = m.ExcPending
@@ -205,7 +205,7 @@ L8:
 L9:
 	;
 	v42 = int32(0)
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403940, 0, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
 	v45 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 	v47 = int64(32)
 	v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 8)))
@@ -251,7 +251,7 @@ L13:
 	}
 L14:
 	;
-	v67 = int32(8912097)
+	v67 = int32(8913733)
 	goto L17
 L15:
 	;
@@ -410,7 +410,7 @@ L40:
 	}
 L41:
 	;
-	v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403940, 0, 4)))
+	v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
 	v152 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 8)))
 	v157 = F_strlen(m, v11)
 	mBase = m.M

@@ -47,7 +47,7 @@ func F__Z18ddl_log_delete_frmP16st_ddl_log_statePKc(m *base.Module, l0 int32, l1
 	} else {
 		v19 = v3
 	}
-	v20 = int32(27399392)
+	v20 = int32(27401568)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = v20
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 104, 4))) = v19
 	v24 = F_strlen(m, v20)
@@ -249,7 +249,7 @@ func F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv(m *base.Module, l0 int32, l1 int32
 	var v32 int32
 	_ = v32
 	if l1 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8595567), int32(8702469), int32(764))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8595586), int32(8702624), int32(764))
 		mBase = m.M
 		v13 = m.ExcPending
 		if v13 != 0 {
@@ -341,7 +341,7 @@ L2:
 	goto L1
 L3:
 	;
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v8 == int32(0) {
 		goto L2
 	} else {
@@ -351,7 +351,7 @@ L4:
 	;
 	v12 = F_malloc_usable_size(m, v4)
 	mBase = m.M
-	v15 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v12))
+	v15 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v12))
 	goto L2
 L5:
 	;
@@ -477,7 +477,7 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 	m.G0 = v9
 	v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 456, 8)))
 	if v11 != int64(1) {
-		v16 = F__ZN6String6appendEPKcm(m, l2, int32(8801999), int32(10))
+		v16 = F__ZN6String6appendEPKcm(m, l2, int32(8802467), int32(10))
 		mBase = m.M
 		v17 = m.ExcPending
 		if v17 != 0 {
@@ -485,12 +485,12 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 		} else {
 			v21 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 456, 8)))
 			if v21 == int64(5) {
-				v24 = int32(16835584)
+				v24 = int32(16837760)
 			} else {
-				v24 = int32(16835576)
+				v24 = int32(16837752)
 			}
 			if v21 == int64(9) {
-				v27 = int32(16835592)
+				v27 = int32(16837768)
 			} else {
 				v27 = v24
 			}
@@ -518,9 +518,9 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 					} else {
 						v49 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 464, 8)))
 						if v49 == int64(0) {
-							v52 = int32(8925692)
+							v52 = int32(8927328)
 						} else {
-							v52 = int32(8925670)
+							v52 = int32(8927306)
 						}
 						v54 = F__ZN6String6appendEPKcm(m, l2, v52, int32(21))
 						mBase = m.M
@@ -552,9 +552,9 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 			} else {
 				v49 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 464, 8)))
 				if v49 == int64(0) {
-					v52 = int32(8925692)
+					v52 = int32(8927328)
 				} else {
-					v52 = int32(8925670)
+					v52 = int32(8927306)
 				}
 				v54 = F__ZN6String6appendEPKcm(m, l2, v52, int32(21))
 				mBase = m.M

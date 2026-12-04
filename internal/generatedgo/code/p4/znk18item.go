@@ -35,12 +35,12 @@ func F__ZNK18Item_func_centroid17func_name_cstringEv(m *base.Module, l0 int32, l
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18553960, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18556136, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }
 func F__ZNK18Item_func_envelope12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18768308)
+	return int32(18770484)
 }
 func F__ZNK18Item_func_password17func_name_cstringEv(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -57,12 +57,12 @@ func F__ZNK18Item_func_password17func_name_cstringEv(m *base.Module, l0 int32, l
 	_ = v13
 	var v14 int64
 	_ = v14
-	v3 = int32(18554604)
+	v3 = int32(18556780)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 196, 4)))
 	if v6 == int32(1) {
 		v9 = v3
 	} else {
-		v9 = int32(18554612)
+		v9 = int32(18556788)
 	}
 	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 200, 1))))
 	if v10&int32(1) != 0 {
@@ -79,12 +79,12 @@ func F__ZNK18Item_func_unsigned17func_name_cstringEv(m *base.Module, l0 int32, l
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18550968, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18553144, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }
 func F__ZNK18Item_long_ge0_func12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767552)
+	return int32(18769728)
 }
 func F__ZNK18Item_longlong_func12type_handlerEv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
@@ -95,9 +95,9 @@ func F__ZNK18Item_longlong_func12type_handlerEv(m *base.Module, l0 int32) int32 
 	_ = v5
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10, 1))))
 	if v4 != 0 {
-		v5 = int32(18767636)
+		v5 = int32(18769812)
 	} else {
-		v5 = int32(18767576)
+		v5 = int32(18769752)
 	}
 	return v5
 }

@@ -151,7 +151,7 @@ L6:
 	goto L7
 L7:
 	;
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 48, 4)))
 	v45 = v14
 	v49 = int32(1)
@@ -821,7 +821,7 @@ L4:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 604, 4))) = v18
 	v20 = int32(300)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v20)
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v18-v24)&l1)), 64, 2))))
 	if v27 != 0 {
 		goto L7
@@ -1074,7 +1074,7 @@ func F__Z9writefilePKcS0_S0_bPKhm(m *base.Module, l0 int32, l1 int32, l2 int32, 
 							}
 						}
 					} else {
-						v56 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395737, 0, 1))))
+						v56 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27397913, 0, 1))))
 						if v56 == int32(0) {
 							v64 = v53
 							v66 = F_my_close(m, v18, int32(16))

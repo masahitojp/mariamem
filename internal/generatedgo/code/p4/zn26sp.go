@@ -15,7 +15,7 @@ func F__ZN26sp_instr_destruct_variableD0Ev(m *base.Module, l0 int32) {
 	var v13 int32
 	_ = v13
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17029240)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17031416)
 	F__ZN11Query_arena10free_itemsEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending

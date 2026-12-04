@@ -127,7 +127,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 					v168 = v45
 					v169 = v44
 					if v169 != 0 {
-						F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+						F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 						mBase = m.M
 						v177 = m.ExcPending
 						if v177 != 0 {
@@ -146,7 +146,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 						v168 = v45
 						v169 = v44
 						if v169 != 0 {
-							F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+							F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 							mBase = m.M
 							v177 = m.ExcPending
 							if v177 != 0 {
@@ -219,7 +219,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 										v168 = v159
 										v169 = v160
 										if v169 != 0 {
-											F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+											F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 											mBase = m.M
 											v177 = m.ExcPending
 											if v177 != 0 {
@@ -268,7 +268,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 												v168 = v159
 												v169 = v160
 												if v169 != 0 {
-													F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+													F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 													mBase = m.M
 													v177 = m.ExcPending
 													if v177 != 0 {
@@ -325,7 +325,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 														v168 = v159
 														v169 = v160
 														if v169 != 0 {
-															F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+															F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 															mBase = m.M
 															v177 = m.ExcPending
 															if v177 != 0 {
@@ -360,7 +360,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 															v168 = v159
 															v169 = v160
 															if v169 != 0 {
-																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																mBase = m.M
 																v177 = m.ExcPending
 																if v177 != 0 {
@@ -396,7 +396,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																v168 = v159
 																v169 = v160
 																if v169 != 0 {
-																	F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																	F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																	mBase = m.M
 																	v177 = m.ExcPending
 																	if v177 != 0 {
@@ -441,7 +441,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																		v168 = v159
 																		v169 = v160
 																		if v169 != 0 {
-																			F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																			F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																			mBase = m.M
 																			v177 = m.ExcPending
 																			if v177 != 0 {
@@ -482,7 +482,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 						v168 = v45
 						v169 = v44
 						if v169 != 0 {
-							F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+							F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 							mBase = m.M
 							v177 = m.ExcPending
 							if v177 != 0 {
@@ -501,7 +501,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 							v168 = v45
 							v169 = v44
 							if v169 != 0 {
-								F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+								F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 								mBase = m.M
 								v177 = m.ExcPending
 								if v177 != 0 {
@@ -574,7 +574,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 											v168 = v159
 											v169 = v160
 											if v169 != 0 {
-												F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+												F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 												mBase = m.M
 												v177 = m.ExcPending
 												if v177 != 0 {
@@ -623,7 +623,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 													v168 = v159
 													v169 = v160
 													if v169 != 0 {
-														F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+														F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 														mBase = m.M
 														v177 = m.ExcPending
 														if v177 != 0 {
@@ -680,7 +680,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 															v168 = v159
 															v169 = v160
 															if v169 != 0 {
-																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																mBase = m.M
 																v177 = m.ExcPending
 																if v177 != 0 {
@@ -715,7 +715,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																v168 = v159
 																v169 = v160
 																if v169 != 0 {
-																	F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																	F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																	mBase = m.M
 																	v177 = m.ExcPending
 																	if v177 != 0 {
@@ -751,7 +751,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																	v168 = v159
 																	v169 = v160
 																	if v169 != 0 {
-																		F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																		F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																		mBase = m.M
 																		v177 = m.ExcPending
 																		if v177 != 0 {
@@ -796,7 +796,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																			v168 = v159
 																			v169 = v160
 																			if v169 != 0 {
-																				F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																				F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																				mBase = m.M
 																				v177 = m.ExcPending
 																				if v177 != 0 {
@@ -850,7 +850,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 				v168 = v45
 				v169 = v44
 				if v169 != 0 {
-					F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+					F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 					mBase = m.M
 					v177 = m.ExcPending
 					if v177 != 0 {
@@ -869,7 +869,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 					v168 = v45
 					v169 = v44
 					if v169 != 0 {
-						F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+						F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 						mBase = m.M
 						v177 = m.ExcPending
 						if v177 != 0 {
@@ -942,7 +942,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 									v168 = v159
 									v169 = v160
 									if v169 != 0 {
-										F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+										F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 										mBase = m.M
 										v177 = m.ExcPending
 										if v177 != 0 {
@@ -991,7 +991,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 											v168 = v159
 											v169 = v160
 											if v169 != 0 {
-												F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+												F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 												mBase = m.M
 												v177 = m.ExcPending
 												if v177 != 0 {
@@ -1048,7 +1048,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 													v168 = v159
 													v169 = v160
 													if v169 != 0 {
-														F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+														F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 														mBase = m.M
 														v177 = m.ExcPending
 														if v177 != 0 {
@@ -1083,7 +1083,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 														v168 = v159
 														v169 = v160
 														if v169 != 0 {
-															F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+															F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 															mBase = m.M
 															v177 = m.ExcPending
 															if v177 != 0 {
@@ -1119,7 +1119,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 															v168 = v159
 															v169 = v160
 															if v169 != 0 {
-																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																mBase = m.M
 																v177 = m.ExcPending
 																if v177 != 0 {
@@ -1164,7 +1164,7 @@ func F_loadX509orX509REQFromBuffer(m *base.Module, l0 int32, l1 int32, l2 int32,
 																	v168 = v159
 																	v169 = v160
 																	if v169 != 0 {
-																		F_WOLFSSL_ERROR_LINE(m, v169, int32(8534346), int32(6145), int32(8707236), int32(0))
+																		F_WOLFSSL_ERROR_LINE(m, v169, int32(8534365), int32(6145), int32(8707391), int32(0))
 																		mBase = m.M
 																		v177 = m.ExcPending
 																		if v177 != 0 {

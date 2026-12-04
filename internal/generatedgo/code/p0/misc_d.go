@@ -37,7 +37,7 @@ func F_DecodeECC_DSA_Sig_Bin(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 68, 1))) = uint8(v19)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 84, 4))) = l5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 80, 4))) = l4
-	v34 = F_GetASN_Items(m, int32(15940024), v15, int32(3), int32(1), l0, v10+int32(12), l1)
+	v34 = F_GetASN_Items(m, int32(15942152), v15, int32(3), int32(1), l0, v10+int32(12), l1)
 	mBase = m.M
 	m.G0 = v10 + v9
 	return v34
@@ -170,7 +170,7 @@ func F_DeriveTlsKeys(m *base.Module, l0 int32) int32 {
 	v53 = (v15 + (v16 + v17)) << (uint(int32(1)) % 32)
 	v55 = v21 + int32(165)
 	v56 = int32(48)
-	v57 = int32(15919568)
+	v57 = int32(15921696)
 	v58 = int32(13)
 	v60 = v13 + v40
 	v61 = int32(64)
@@ -459,7 +459,7 @@ func F_DesSetKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v17 = v15 - int32(128)
 	v22 = v4
 	for {
-		v33 = int32(15941360)
+		v33 = int32(15943488)
 		v36 = int32(0)
 		v41, v41__h, v43, v43__h = base.Simd_p_fx46(m, v22, 0xffffffffffffffff, 0xffffffffffffffff, 0x700000007, 0x700000007)
 		v44 = int32(3)
@@ -484,7 +484,7 @@ func F_DesSetKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v128 = v4
 	for {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 112, 8))) = int64(0)
-		v138 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128+int32(15941392))), 0, 1))))
+		v138 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128+int32(15943520))), 0, 1))))
 		v140 = int32(0)
 		for {
 			v154 = v140 + v17
@@ -522,7 +522,7 @@ func F_DesSetKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		}
 		v186 = int32(0)
 		for {
-			v202 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(15941408))), 0, 1))))
+			v202 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(15943536))), 0, 1))))
 			v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17+int32(56)+v202-int32(1))), 0, 1))))
 			if v206 != 0 {
 				v207 = int32(255)
@@ -531,7 +531,7 @@ func F_DesSetKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 				v211 = v17 + int32(112) + v210
 				v212 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 1))))
 				v218 = int32(2)
-				v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v186-v210*v209)&v207<<(uint(v218)%32)+int32(15941360))), 0, 4)))
+				v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v186-v210*v209)&v207<<(uint(v218)%32)+int32(15943488))), 0, 4)))
 				v225 = v212 | int32(base.Ui32(v222)>>(uint(v218)%32))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 1))) = uint8(v225)
 			} else {
@@ -1713,7 +1713,7 @@ L57:
 	v196 = base.I32_div_s(v194, v195)
 	v197 = int32(-36)
 	v199 = int32(2)
-	v202 = int32(16035104)
+	v202 = int32(16037232)
 	v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196*v197+v194<<(uint(v199)%32)+v202)), 0, 4)))
 	v206 = base.I32_div_u_s(v192, v195)
 	v218 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206*v197+v192<<(uint(v199)%32)+v202)), 0, 4)))
@@ -1900,7 +1900,7 @@ L86:
 	v356 = int32(-9)
 	v358 = v355*v356 + v319
 	v359 = int32(2)
-	v361 = int32(16035104)
+	v361 = int32(16037232)
 	v363 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v358<<(uint(v359)%32)+v361)), 0, 4)))
 	v364 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 4, 4)))
 	v366 = base.I32_div_s(v364, v354)
@@ -1947,7 +1947,7 @@ L90:
 L91:
 	;
 	v491 = base.I32_rem_u_s((v459-int32(1))&int32(65535), int32(9))
-	v494 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v491<<(uint(int32(2))%32))), 16035024, 4)))
+	v494 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v491<<(uint(int32(2))%32))), 16037152, 4)))
 	if v460 < v494 {
 		goto L106
 	} else {
@@ -2055,7 +2055,7 @@ L109:
 	v526 = int32(1)
 	v527 = v499 - v526
 	v529 = v496 - v526
-	v534 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v529&int32(65535)<<(uint(int32(2))%32))), 16035024, 4)))
+	v534 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v529&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
 	if v460 < v534 {
 		v496 = v529
 		v499 = v527
@@ -2119,7 +2119,7 @@ L117:
 L118:
 	;
 	v640 = int32(2)
-	v644 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v621<<(uint(v640)%32)+int32(16035104))), 0, 4)))
+	v644 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v621<<(uint(v640)%32)+int32(16037232))), 0, 4)))
 	v647 = v644 + v618<<(uint(v640)%32)
 	if v615 <= v647 {
 		v653 = v607
@@ -2243,10 +2243,10 @@ L137:
 	v675 = int32(8)
 	v676 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v653)), 0, 4)))
 	v678 = v654 << (uint(int32(2)) % 32)
-	v681 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(16035024))), 0, 4)))
+	v681 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(16037152))), 0, 4)))
 	v682 = base.I32_rem_s(v676, v681)
 	v683 = v609 ^ v682
-	v686 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(16035104))), 0, 4)))
+	v686 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(16037232))), 0, 4)))
 	switch v686 - int32(1) {
 	case 0:
 		v706 = v683
@@ -2455,7 +2455,7 @@ L163:
 	goto L162
 L164:
 	;
-	v966 = v670<<(uint(int32(2))%32) + int32(16035104)
+	v966 = v670<<(uint(int32(2))%32) + int32(16037232)
 	v967 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v966)), 0, 4)))
 	if v671 < v355 {
 		goto L168
@@ -2478,7 +2478,7 @@ L167:
 	v1040 = int32(8)
 	v1041 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v348)), 12, 4)))
 	v1042 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v933)), 0, 4)))
-	v1049 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(0)-v1015)<<(uint(int32(2))%32)+int32(16035060))), 0, 4)))
+	v1049 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(0)-v1015)<<(uint(int32(2))%32)+int32(16037188))), 0, 4)))
 	v1050 = base.I32_div_s(v1042, v1049)
 	v1051 = v1041 ^ v1050
 	switch v967 - int32(1) {
@@ -2931,7 +2931,7 @@ L1:
 	goto L3
 L2:
 	;
-	v12 = int32(8960424)
+	v12 = int32(8962552)
 	goto L3
 L3:
 	;
@@ -3292,7 +3292,7 @@ func F_dump_leaf_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 40, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 20, 4))) = v28
-	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 16, 4))) = v31
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 32, 4))) = v4
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 36, 2))) = uint16(v4)

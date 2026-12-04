@@ -294,7 +294,7 @@ func F__ZNK17Gis_multi_polygon8centroidEP6String(m *base.Module, l0 int32, l1 in
 	v26 = m.G0
 	v28 = v26 - int32(32)
 	m.G0 = v28
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 20, 4))) = int32(16764648)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 20, 4))) = int32(16766824)
 	v32 = int32(1)
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v35 = v33 + int32(4)

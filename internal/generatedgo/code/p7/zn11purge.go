@@ -24,7 +24,7 @@ func F__ZN11purge_sys_t10view_guardC2ENS0_5guardE(m *base.Module, l0 int32) int3
 	goto L1
 L1:
 	;
-	v8 = int32(27584832)
+	v8 = int32(27587008)
 	goto L7
 L2:
 	;
@@ -46,7 +46,7 @@ L6:
 	goto L5
 L7:
 	;
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27584832, 0, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587008, 0, 4)))
 	switch v15&int32(2147483647) - int32(2147483646) {
 	case 0:
 		v27 = int32(6)
@@ -82,7 +82,7 @@ L13:
 	goto L14
 L14:
 	;
-	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(27584832))
+	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(27587008))
 	mBase = m.M
 	v38 = m.ExcPending
 	if v38 != 0 {

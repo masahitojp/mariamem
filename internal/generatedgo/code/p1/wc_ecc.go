@@ -1295,7 +1295,7 @@ L1:
 	return v851
 L2:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(52)+int32(18535264))), 0, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(52)+int32(18537440))), 0, 4)))
 	if l2 != 0 {
 		goto L4
 	} else {
@@ -7225,7 +7225,7 @@ func F_wc_ecc_sig_to_rs(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 68, 1))) = uint8(v31)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 84, 4))) = l5
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 80, 4))) = l4
-						v46 = F_GetASN_Items(m, int32(15940024), v27, int32(3), int32(1), l0, v22+int32(12), l1)
+						v46 = F_GetASN_Items(m, int32(15942152), v27, int32(3), int32(1), l0, v22+int32(12), l1)
 						mBase = m.M
 						m.G0 = v22 + v21
 						v50 = v46

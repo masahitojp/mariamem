@@ -31,7 +31,7 @@ func F_tree_search(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	var v35 int32
 	_ = v35
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	if v6 != int32(18539800) {
+	if v6 != int32(18541976) {
 		goto L1
 	} else {
 		goto L2
@@ -104,7 +104,7 @@ L13:
 L14:
 	;
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+int32(base.Ui32(v19)>>(uint(int32(29))%32))&int32(4))), 0, 4)))
-	if v35 != int32(18539800) {
+	if v35 != int32(18541976) {
 		v12 = v35
 		goto L4
 	} else {

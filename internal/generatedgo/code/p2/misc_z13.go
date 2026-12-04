@@ -173,19 +173,19 @@ func F__Z13btr_block_getRK12dict_index_tj14rw_lock_type_tP5mtr_tP7dberr_tPb(m *b
 							if int32(base.Ui32(v111&int32(16))>>(uint(int32(4))%32))^base.B2i32(v96 != int32(48709)) != 0 {
 								v129 = base.AtomicLoad32_16u(m, v41, int32(30))
 								if v129 == int32(0) {
-									v134 = base.AtomicLoad32_16u(m, int32(18740032), int32(0))
+									v134 = base.AtomicLoad32_16u(m, int32(18742208), int32(0))
 									base.AtomicStore32_16(m, v41, int32(30), v134)
 								} else {
 								}
 								v138 = base.AtomicLoad32_16u(m, v41, int32(178))
 								if v138&int32(16) != 0 {
 								} else {
-									v143 = base.AtomicLoad32_16u(m, int32(18740034), int32(0))
+									v143 = base.AtomicLoad32_16u(m, int32(18742210), int32(0))
 									if v143 != 0 {
 										v145 = base.AtomicLoad32_16u(m, v41, int32(30))
 										if v145 == int32(0) {
 										} else {
-											v150 = base.AtomicLoad32_16u(m, int32(18740032), int32(0))
+											v150 = base.AtomicLoad32_16u(m, int32(18742208), int32(0))
 											if base.Ui32((v150-v145)&int32(65535)) <= base.Ui32(v143) {
 											} else {
 												v158 = base.AtomicRmwOr32_16u(m, v41, int32(178), int32(16))
@@ -407,7 +407,7 @@ func F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t(m *base.Module, l0 int32, l1
 			} else {
 				v57 = base.AtomicLoad32_16u(m, l0, int32(178))
 				v59 = v57 & int32(7)
-				v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+				v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 				if v59 != 0 {
 					v63 = int32(512) << (uint(v59) % 32)
 				} else {
@@ -567,7 +567,7 @@ func F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t(m *base.Module, l0 int32, l1
 							} else {
 								v120 = base.AtomicLoad32_16u(m, l0, int32(178))
 								v122 = v120 & int32(7)
-								v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+								v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 								if v122 != 0 {
 									v126 = int32(512) << (uint(v122) % 32)
 								} else {
@@ -860,7 +860,7 @@ func F__Z13flst_add_lastP11buf_block_ttS0_tjP5mtr_t(m *base.Module, l0 int32, l1
 									} else {
 										v120 = base.AtomicLoad32_16u(m, l0, int32(178))
 										v122 = v120 & int32(7)
-										v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+										v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 										if v122 != 0 {
 											v126 = int32(512) << (uint(v122) % 32)
 										} else {

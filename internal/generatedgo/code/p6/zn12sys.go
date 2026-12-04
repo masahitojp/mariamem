@@ -88,7 +88,7 @@ func F__ZN12Sys_var_path8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1 in
 	} else {
 		base.MemoryFill(m, v13, int32(0), int32(132))
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(18519724)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(18521900)
 		v23, v23__h = 0x0, 0x0
 		base.Simd_p_v128_store(m, v9, int32(12), v23, v23__h)
 		v26 = int32(0)

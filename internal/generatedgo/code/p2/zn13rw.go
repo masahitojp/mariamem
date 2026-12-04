@@ -31,7 +31,7 @@ func F__ZN13rw_trx_hash_t23rw_trx_hash_constructorEPh(m *base.Module, l0 int32) 
 	var v42 int64
 	_ = v42
 	v3, v3__h = 0x0, 0x0
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v7 = l0 + v6
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 32, 8))) = int64(0)
 	base.Simd_p_v128_store(m, v7, int32(16), v3, v3__h)

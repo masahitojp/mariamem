@@ -339,7 +339,7 @@ func F__ZNK10Field_blob18sort_suffix_lengthEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	if v4 == int32(18519724) {
+	if v4 == int32(18521900) {
 		v7 = v2
 	} else {
 		v7 = int32(0)
@@ -519,7 +519,7 @@ func F__ZNK10Field_blob21memcpy_field_possibleEPK5Field(m *base.Module, l0 int32
 	}
 }
 func F__ZNK10Field_date12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767756)
+	return int32(18769932)
 }
 func F__ZNK10Field_enum18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoRK10Conv_param(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	mBase := m.M
@@ -840,17 +840,17 @@ func F__ZNK10Field_real18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoRK1
 			} else {
 				v47 = int32(3)
 				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-				if v48 == int32(18767696) {
+				if v48 == int32(18769872) {
 					v80 = v47
 					m.G0 = v9 + int32(16)
 					return v80
 				} else {
-					if v48 == int32(18767708) {
+					if v48 == int32(18769884) {
 						v80 = v47
 						m.G0 = v9 + int32(16)
 						return v80
 					} else {
-						if v48 == int32(18767660) {
+						if v48 == int32(18769836) {
 							v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4)))
 							v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 288, 4)))
 							v60 = m.T0[v59].(func(*base.Module, int32, int32) int32)(m, v48, l1)
@@ -892,7 +892,7 @@ func F__ZNK10Field_real18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoRK1
 								}
 							}
 						} else {
-							if v48 == int32(18767672) {
+							if v48 == int32(18769848) {
 								v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4)))
 								v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 288, 4)))
 								v60 = m.T0[v59].(func(*base.Module, int32, int32) int32)(m, v48, l1)

@@ -77,7 +77,7 @@ func F__ZNK21Field_timestamp_hires13get_timestampEPKhPm(m *base.Module, l0 int32
 	var v167 int32
 	_ = v167
 	v6 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6<<(uint(int32(2))%32))), 18768016, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6<<(uint(int32(2))%32))), 18770192, 4)))
 	switch v9 - int32(1) {
 	case 0:
 		v12 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 1))))
@@ -125,7 +125,7 @@ func F__ZNK21Field_timestamp_hires13get_timestampEPKhPm(m *base.Module, l0 int32
 	default:
 		v152 = int64(0)
 	}
-	v158 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v6)<<(uint(int32(3))%32))), 18548192, 8)))
+	v158 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v6)<<(uint(int32(3))%32))), 18550368, 8)))
 	v159 = v158 * v152
 	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = uint32(v159)
 	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
@@ -303,7 +303,7 @@ func F__ZNK21Field_timestamp_hires3cmpEPKhS1_(m *base.Module, l0 int32, l1 int32
 	v13 = int32(8)
 	v17 = int32(base.Ui32((v7^base.I32_rotr(v7, int32(16)))&int32(-16711936))>>(uint(v13)%32)) ^ base.I32_rotr(v7, v13)
 	v18 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18<<(uint(int32(2))%32))), 18768016, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18<<(uint(int32(2))%32))), 18770192, 4)))
 	switch v21 - int32(1) {
 	case 0:
 		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))

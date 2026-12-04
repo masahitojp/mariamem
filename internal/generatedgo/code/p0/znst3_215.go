@@ -124,12 +124,12 @@ func F__ZNSt3__215__thread_struct25notify_all_at_thread_exitEPNS_18condition_var
 				if v53 != 0 {
 					if v53 == int32(0) {
 					} else {
-						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v66 == int32(0) {
 						} else {
 							v70 = F_malloc_usable_size(m, v53)
 							mBase = m.M
-							v73 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v70))
+							v73 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v70))
 						}
 					}
 					F_dlfree(m, v53)

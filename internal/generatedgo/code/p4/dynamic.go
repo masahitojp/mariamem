@@ -739,7 +739,7 @@ L25:
 	v157 = base.I32_div_s(v155, v156)
 	v158 = int32(-36)
 	v160 = int32(2)
-	v163 = int32(16035104)
+	v163 = int32(16037232)
 	v165 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157*v158+v155<<(uint(v160)%32)+v163)), 0, 4)))
 	v167 = base.I32_div_u_s(v143, v156)
 	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167*v158+v143<<(uint(v160)%32)+v163)), 0, 4)))
@@ -1146,7 +1146,7 @@ L4:
 	v492 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 	v493 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v493
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v492
 	return int32(0)
 L5:
@@ -1818,7 +1818,7 @@ func F_init_dynamic_string(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int3
 			v24 = v18
 		}
 	}
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893364, 0, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895540, 0, 4)))
 	if v23 != 0 {
 		v28 = v23
 	} else {

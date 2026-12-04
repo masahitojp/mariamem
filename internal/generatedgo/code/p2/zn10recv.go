@@ -312,16 +312,16 @@ func F__ZN10recv_sys_t15garbage_collectEv(m *base.Module) {
 	_ = v415
 	var v418 int32
 	_ = v418
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737252, 0, 4)))
-	if v6 == int32(18737244) {
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739428, 0, 4)))
+	if v6 == int32(18739420) {
 		goto L1
 	} else {
 		goto L2
 	}
 L1:
 	;
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737240, 0, 4)))
-	if v18 != int32(18737244) {
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739416, 0, 4)))
+	if v18 != int32(18739420) {
 		goto L4
 	} else {
 		goto L5
@@ -336,7 +336,7 @@ L2:
 	}
 L3:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737252, 0, 4))) = int32(18737244)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739428, 0, 4))) = int32(18739420)
 	goto L1
 L4:
 	;
@@ -362,7 +362,7 @@ L8:
 	goto L6
 L9:
 	;
-	if v418 != int32(18737244) {
+	if v418 != int32(18739420) {
 		v22 = v418
 		goto L7
 	} else {
@@ -449,7 +449,7 @@ L24:
 	}
 L25:
 	;
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737240, 0, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739416, 0, 4)))
 	if v22 == v69 {
 		goto L35
 	} else {
@@ -498,17 +498,17 @@ L34:
 	goto L33
 L35:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737240, 0, 4))) = v64
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739416, 0, 4))) = v64
 	goto L37
 L36:
 	;
 	goto L37
 L37:
 	;
-	v73 = int32(18737248)
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737248, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737248, 0, 4))) = v75 - int32(1)
-	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737244, 0, 4)))
+	v73 = int32(18739424)
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739424, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739424, 0, 4))) = v75 - int32(1)
+	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739420, 0, 4)))
 	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 	if v87 != 0 {
 		goto L41
@@ -1329,7 +1329,7 @@ L173:
 	goto L172
 L174:
 	;
-	v396 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v396 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v396 == int32(0) {
 		goto L173
 	} else {
@@ -1339,7 +1339,7 @@ L175:
 	;
 	v400 = F_malloc_usable_size(m, v22)
 	mBase = m.M
-	v403 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v400))
+	v403 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v400))
 	goto L173
 L176:
 	;

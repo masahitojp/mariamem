@@ -156,9 +156,9 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 	_ = v138
 	var v139 int32
 	_ = v139
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768288, 0, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768292, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770464, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770468, 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 108, 4)))
@@ -170,11 +170,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 		return int32(0)
 	} else {
 		if v14 == int32(0) {
-			return int32(18768284)
+			return int32(18770460)
 		} else {
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768300, 0, 4)))
-			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768304, 0, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770476, 0, 4)))
+			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770480, 0, 4)))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 108, 4)))
@@ -186,11 +186,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 				return int32(0)
 			} else {
 				if v33 == int32(0) {
-					return int32(18768296)
+					return int32(18770472)
 				} else {
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768312, 0, 4)))
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768316, 0, 4)))
+					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770488, 0, 4)))
+					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770492, 0, 4)))
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 108, 4)))
@@ -202,11 +202,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 						return int32(0)
 					} else {
 						if v50 == int32(0) {
-							return int32(18768308)
+							return int32(18770484)
 						} else {
-							v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-							v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768324, 0, 4)))
-							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768328, 0, 4)))
+							v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+							v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770500, 0, 4)))
+							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770504, 0, 4)))
 							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 							v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 							v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 108, 4)))
@@ -218,11 +218,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 								return int32(0)
 							} else {
 								if v67 == int32(0) {
-									return int32(18768320)
+									return int32(18770496)
 								} else {
-									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768336, 0, 4)))
-									v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768340, 0, 4)))
+									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770512, 0, 4)))
+									v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770516, 0, 4)))
 									v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 									v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 108, 4)))
@@ -234,11 +234,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 										return int32(0)
 									} else {
 										if v84 == int32(0) {
-											return int32(18768332)
+											return int32(18770508)
 										} else {
-											v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768348, 0, 4)))
-											v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768352, 0, 4)))
+											v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770524, 0, 4)))
+											v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770528, 0, 4)))
 											v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 											v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 											v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 108, 4)))
@@ -250,11 +250,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 												return int32(0)
 											} else {
 												if v101 == int32(0) {
-													return int32(18768344)
+													return int32(18770520)
 												} else {
-													v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-													v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768276, 0, 4)))
-													v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768280, 0, 4)))
+													v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+													v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770452, 0, 4)))
+													v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770456, 0, 4)))
 													v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 													v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v108)), 108, 4)))
@@ -266,12 +266,12 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 														return int32(0)
 													} else {
 														if v118 == int32(0) {
-															return int32(18768272)
+															return int32(18770448)
 														} else {
 															v124 = int32(0)
-															v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-															v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768360, 0, 4)))
-															v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768364, 0, 4)))
+															v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+															v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770536, 0, 4)))
+															v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770540, 0, 4)))
 															v132 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 															v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 															v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 108, 4)))
@@ -285,7 +285,7 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 																if v137 != 0 {
 																	v139 = v124
 																} else {
-																	v139 = int32(18768356)
+																	v139 = int32(18770532)
 																}
 																return v139
 															}
@@ -508,7 +508,7 @@ L10:
 	return
 L11:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8705500), int32(874))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8705655), int32(874))
 	mBase = m.M
 	v125 = m.ExcPending
 	if v125 != 0 {
@@ -663,7 +663,7 @@ L35:
 	goto L32
 L36:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8705500), int32(930))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8705655), int32(930))
 	mBase = m.M
 	v283 = m.ExcPending
 	if v283 != 0 {

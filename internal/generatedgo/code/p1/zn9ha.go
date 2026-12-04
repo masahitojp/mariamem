@@ -55,13 +55,13 @@ func F__ZN9ha_myisam12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2
 	v5 = m.G0
 	v7 = v5 - int32(1024)
 	m.G0 = v7
-	v14 = F_fn_format(m, v7+int32(512), l1, int32(8951523), int32(8764322), int32(260))
+	v14 = F_fn_format(m, v7+int32(512), l1, int32(8953159), int32(8764617), int32(260))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {
 		return int32(0)
 	} else {
-		v21 = F_fn_format(m, v7, l2, int32(8951523), int32(8764322), int32(260))
+		v21 = F_fn_format(m, v7, l2, int32(8953159), int32(8764617), int32(260))
 		mBase = m.M
 		v22 = m.ExcPending
 		if v22 != 0 {
@@ -81,13 +81,13 @@ func F__ZN9ha_myisam12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2
 				} else {
 					v34 = int32(0)
 				}
-				v40 = F_fn_format(m, v7+int32(512), l1, int32(8951523), int32(8784923), int32(260))
+				v40 = F_fn_format(m, v7+int32(512), l1, int32(8953159), int32(8785391), int32(260))
 				mBase = m.M
 				v41 = m.ExcPending
 				if v41 != 0 {
 					return int32(0)
 				} else {
-					v45 = F_fn_format(m, v7, l2, int32(8951523), int32(8784923), int32(260))
+					v45 = F_fn_format(m, v7, l2, int32(8953159), int32(8785391), int32(260))
 					mBase = m.M
 					v46 = m.ExcPending
 					if v46 != 0 {
@@ -774,7 +774,7 @@ L32:
 	}
 L33:
 	;
-	v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18542144, 0, 8)))
+	v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18544320, 0, 8)))
 	v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 32, 4)))
 	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 0, 4)))
 	v132 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v131)), 88, 4)))
@@ -789,7 +789,7 @@ L35:
 	goto L36
 L36:
 	;
-	v148 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18542144, 0, 8)))
+	v148 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18544320, 0, 8)))
 	v152 = base.B2i32(base.Ui64(v148) < base.Ui64(l1*base.I64_extend_i32_u(v123)))
 	goto L31
 L37:
@@ -937,7 +937,7 @@ L54:
 	}
 L55:
 	;
-	v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997492, 0, 4)))
+	v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999668, 0, 4)))
 	v266 = F_my_malloc(m, v189*int32(340)+v233<<(uint(int32(3))%32), int32(0))
 	mBase = m.M
 	v267 = m.ExcPending
@@ -1116,7 +1116,7 @@ L77:
 	}
 L78:
 	;
-	v406 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18542144, 0, 8)))
+	v406 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18544320, 0, 8)))
 	v407 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v373)), 32, 4)))
 	v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v407)), 0, 4)))
 	v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v408)), 88, 4)))
@@ -1131,7 +1131,7 @@ L80:
 	goto L81
 L81:
 	;
-	v425 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18542144, 0, 8)))
+	v425 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18544320, 0, 8)))
 	v429 = base.B2i32(base.Ui64(v425) < base.Ui64(l1*base.I64_extend_i32_u(v400)))
 	goto L76
 L82:

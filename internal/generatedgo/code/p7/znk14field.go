@@ -22,9 +22,9 @@ func F__ZNK14Field_longlong15type_limits_intEv(m *base.Module, l0 int32) int32 {
 	_ = v13
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767636)
+		v7 = int32(18769812)
 	} else {
-		v7 = int32(18767576)
+		v7 = int32(18769752)
 	}
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 764, 4)))
@@ -38,5 +38,5 @@ func F__ZNK14Field_longlong15type_limits_intEv(m *base.Module, l0 int32) int32 {
 	}
 }
 func F__ZNK14Field_temporal12sort_charsetEv(m *base.Module, l0 int32) int32 {
-	return int32(18519724)
+	return int32(18521900)
 }

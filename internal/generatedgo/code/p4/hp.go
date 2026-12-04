@@ -1293,7 +1293,7 @@ func F_hp_find_named_heap(m *base.Module, l0 int32) int32 {
 	_ = v42
 	var v46 int32
 	_ = v46
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748296, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750472, 0, 4)))
 	if v5 == int32(0) {
 		goto L1
 	} else {

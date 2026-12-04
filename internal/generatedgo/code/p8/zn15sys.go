@@ -14,7 +14,7 @@ func F__ZN15Sys_var_integerIyLm8EL20enum_mysql_show_type4EE13global_updateEP3THD
 	_ = v7
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27400680))), 0, 8))) = v7
+	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27402856))), 0, 8))) = v7
 	return int32(0)
 }
 func F__ZN15Sys_var_integerIyLm8EL20enum_mysql_show_type4EE8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
@@ -99,7 +99,7 @@ func F__ZN15Sys_var_integerIyLm8EL20enum_mysql_show_type4EE8do_checkEP3THDP7set_
 				v47 = v33
 			} else {
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-				v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27401664))), 0, 8)))
+				v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27403840))), 0, 8)))
 				if base.Ui64(v33) <= base.Ui64(v44) {
 					v47 = v33
 				} else {

@@ -152,7 +152,7 @@ func F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m *base.Module, l
 						if v52 != 0 {
 							return
 						} else {
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 							v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 							v56 = int32(16)
 							v60 = F_my_malloc(m, v39, v55<<(uint(v56)%32)|v56)
@@ -192,7 +192,7 @@ func F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m *base.Module, l
 							}
 						}
 					} else {
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 						v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 						v56 = int32(16)
 						v60 = F_my_malloc(m, v39, v55<<(uint(v56)%32)|v56)
@@ -709,7 +709,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 						if v64 != 0 {
 							return int32(0)
 						} else {
-							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 							v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 							v68 = int32(16)
 							v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -767,7 +767,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 							}
 						}
 					} else {
-						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 						v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 						v68 = int32(16)
 						v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -933,7 +933,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 							if v64 != 0 {
 								return int32(0)
 							} else {
-								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 								v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 								v68 = int32(16)
 								v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -991,7 +991,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 								}
 							}
 						} else {
-							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 							v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 							v68 = int32(16)
 							v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1087,7 +1087,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 				return v100
 			}
 		} else {
-			if l4 == int32(18519724) {
+			if l4 == int32(18521900) {
 				v34 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 4))) = v34
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l4
@@ -1157,7 +1157,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 								if v64 != 0 {
 									return int32(0)
 								} else {
-									v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+									v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 									v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 									v68 = int32(16)
 									v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1215,7 +1215,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 									}
 								}
 							} else {
-								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 								v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 								v68 = int32(16)
 								v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1384,7 +1384,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 									if v64 != 0 {
 										return int32(0)
 									} else {
-										v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+										v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 										v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 										v68 = int32(16)
 										v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1442,7 +1442,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 										}
 									}
 								} else {
-									v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+									v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 									v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 									v68 = int32(16)
 									v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1538,7 +1538,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 						return v100
 					}
 				} else {
-					if l3 != int32(18519724) {
+					if l3 != int32(18521900) {
 						v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 88, 4)))
 						v174 = v173 * l2
 						v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
@@ -1584,7 +1584,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 										if v198 != 0 {
 											return int32(0)
 										} else {
-											v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+											v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 											v201 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 											v202 = int32(16)
 											v206 = F_my_malloc(m, v185, v201<<(uint(v202)%32)|v202)
@@ -1620,7 +1620,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 											}
 										}
 									} else {
-										v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+										v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 										v201 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 										v202 = int32(16)
 										v206 = F_my_malloc(m, v185, v201<<(uint(v202)%32)|v202)
@@ -1728,7 +1728,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 											if v134 != 0 {
 												return int32(0)
 											} else {
-												v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+												v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 												v137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 												v138 = int32(16)
 												v142 = F_my_malloc(m, v121, v137<<(uint(v138)%32)|v138)
@@ -1768,7 +1768,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 												}
 											}
 										} else {
-											v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+											v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 											v137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 											v138 = int32(16)
 											v142 = F_my_malloc(m, v121, v137<<(uint(v138)%32)|v138)
@@ -1897,7 +1897,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 											if v64 != 0 {
 												return int32(0)
 											} else {
-												v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+												v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 												v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 												v68 = int32(16)
 												v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -1955,7 +1955,7 @@ func F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m *base.Module, l0 int32, l1
 												}
 											}
 										} else {
-											v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+											v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 											v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 											v68 = int32(16)
 											v72 = F_my_malloc(m, v49, v67<<(uint(v68)%32)|v68)
@@ -2366,7 +2366,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 	if base.Ui32(l1) < base.Ui32(v31) {
 		v780 = v75
 	} else {
-		v78 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+		v78 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 		v81 = base.F64_convert_i32_u(l2)
 		v84 = float64(1.52587890625e-05)
 		if l5 != 0 {
@@ -2542,7 +2542,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v315)), 0, 4))) = v338
 							v340 = base.F64_convert_i32_u(v338)
 							v341 = base.F64_mul(v250, v340)
-							v346 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+							v346 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 							v352 = base.F64_add(v299, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v341, v341), float64(0.000244140625)), v346), base.F64_mul(l4, base.F64_mul(v340, float64(2.807354922057604)))))
 							v354 = v293 + int32(28)
 							v356 = v297 + int32(7)
@@ -2659,7 +2659,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v528)), 0, 4))) = v530
 					v548 = base.F64_convert_i32_u(v530)
 					v549 = base.F64_mul(v250, v548)
-					v554 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+					v554 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 					v562 = F_log2(m, base.F64_convert_i32_u((v537-v526)>>(uint(int32(2))%32)+int32(1)))
 					mBase = m.M
 					v566 = base.F64_add(v532, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v549, v549), float64(0.000244140625)), v554), base.F64_mul(l4, base.F64_mul(v562, v548))))
@@ -2793,7 +2793,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v315)), 0, 4))) = v338
 						v340 = base.F64_convert_i32_u(v338)
 						v341 = base.F64_mul(v250, v340)
-						v346 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+						v346 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 						v352 = base.F64_add(v299, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v341, v341), float64(0.000244140625)), v346), base.F64_mul(l4, base.F64_mul(v340, float64(2.807354922057604)))))
 						v354 = v293 + int32(28)
 						v356 = v297 + int32(7)
@@ -2910,7 +2910,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v528)), 0, 4))) = v530
 				v548 = base.F64_convert_i32_u(v530)
 				v549 = base.F64_mul(v250, v548)
-				v554 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+				v554 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 				v562 = F_log2(m, base.F64_convert_i32_u((v537-v526)>>(uint(int32(2))%32)+int32(1)))
 				mBase = m.M
 				v566 = base.F64_add(v532, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v549, v549), float64(0.000244140625)), v554), base.F64_mul(l4, base.F64_mul(v562, v548))))
@@ -3007,7 +3007,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 		v739 = float64(0.000244140625)
 		v743 = base.F64_convert_i32_u(v711)
 		v744 = base.F64_mul(v737, v743)
-		v749 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18584144, 0, 8)))
+		v749 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 18586320, 0, 8)))
 		v780 = base.F64_add(base.F64_mul(base.F64_ceil(base.F64_mul(base.F64_mul(base.F64_convert_i32_u(l1), v737), v739)), v78), base.F64_add(base.F64_add(base.F64_mul(v78, base.F64_ceil(base.F64_mul(base.F64_mul(v81, v35), v84))), base.F64_add(base.F64_mul(base.F64_mul(v78, base.F64_convert_i32_u(v32)), base.F64_ceil(base.F64_mul(base.F64_mul(v81, base.F64_convert_i32_u(v31)), v84))), v75)), base.F64_add(v578, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v744, v744), v739), v749), base.F64_mul(l4, base.F64_mul(v735, v743))))))
 	}
 	return v780

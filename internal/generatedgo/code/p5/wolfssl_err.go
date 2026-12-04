@@ -26,17 +26,17 @@ func F_wolfSSL_ERR_peek_last_error(m *base.Module) int32 {
 	_ = v65
 	var v68 int32
 	_ = v68
-	v10 = F_wc_LockMutex(m, int32(18995920))
+	v10 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v10 == int32(0) {
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995916, 0, 4)))
+		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998092, 0, 4)))
 		if v31 == int32(0) {
 			v54 = int32(-192)
 		} else {
 			v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 172, 4)))
 			v54 = v48
 		}
-		v56 = F_wc_UnLockMutex(m, int32(18995920))
+		v56 = F_wc_UnLockMutex(m, int32(18998096))
 		mBase = m.M
 		v61 = v54
 	} else {

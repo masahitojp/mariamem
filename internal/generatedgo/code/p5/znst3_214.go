@@ -322,12 +322,12 @@ func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EE
 					} else {
 						if v17 == int32(0) {
 						} else {
-							v169 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v169 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v169 == int32(0) {
 							} else {
 								v173 = F_malloc_usable_size(m, v17)
 								mBase = m.M
-								v176 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v173))
+								v176 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v173))
 							}
 						}
 						F_dlfree(m, v17)

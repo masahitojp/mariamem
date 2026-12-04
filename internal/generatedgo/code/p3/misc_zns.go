@@ -21,7 +21,7 @@ func F__ZNSt11logic_errorD0Ev(m *base.Module, l0 int32) {
 	var v28 int64
 	_ = v28
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8961272)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = base.AtomicRmwAdd32(m, v5-int32(4), v2, int32(-1))
 	if v10-int32(1) < v2 {
@@ -31,12 +31,12 @@ func F__ZNSt11logic_errorD0Ev(m *base.Module, l0 int32) {
 	}
 	if l0 == int32(0) {
 	} else {
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v21 == int32(0) {
 		} else {
 			v25 = F_malloc_usable_size(m, l0)
 			mBase = m.M
-			v28 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v25))
+			v28 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v25))
 		}
 	}
 	F_dlfree(m, l0)
@@ -61,19 +61,19 @@ func F__ZNSt11logic_errorD2Ev(m *base.Module, l0 int32) int32 {
 	var v27 int64
 	_ = v27
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8961272)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = base.AtomicRmwAdd32(m, v5-int32(4), v2, int32(-1))
 	if v10-int32(1) < v2 {
 		v16 = v5 - int32(12)
 		if v16 == int32(0) {
 		} else {
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v20 == int32(0) {
 			} else {
 				v24 = F_malloc_usable_size(m, v16)
 				mBase = m.M
-				v27 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v24))
+				v27 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v24))
 			}
 		}
 		F_dlfree(m, v16)
@@ -108,7 +108,7 @@ func F__ZNSt13runtime_errorC2ERKNSt3__212basic_stringIcNS0_11char_traitsIcEENS0_
 	var v33 int32
 	_ = v33
 	v6 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8961292)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963420)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v10 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 11, 1))))
 	if v10 < int32(0) {

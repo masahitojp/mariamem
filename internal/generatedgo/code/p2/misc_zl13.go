@@ -174,21 +174,21 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 	_ = v57
 	var v61 int32
 	_ = v61
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4)))
 	if base.Ui32(int32(4)) <= base.Ui32(v6) {
 		v11 = v6 - int32(4)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v11
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v11
 		v13 = v11
 	} else {
 		v13 = v6
 	}
 	if v13 == int32(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4))) = v13
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4))) = v13
 		return int32(0)
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
 		if v13 == v17 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4))) = v13
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4))) = v13
 			return int32(0)
 		} else {
 			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 232, 4)))
@@ -201,8 +201,8 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 					return int32(0)
 				} else {
 					v57 = int32(1)
-					v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v61
+					v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v61
 					return v57
 				}
 			} else {
@@ -216,8 +216,8 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 						return int32(0)
 					} else {
 						v57 = int32(1)
-						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v61
+						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v61
 						return v57
 					}
 				} else {
@@ -225,11 +225,11 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 					if v23 == int32(5) {
 						v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 9940, 4)))
 						if v34 != 0 {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4))) = v13
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4))) = v13
 							return int32(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v17
-							v38 = F___pthread_mutex_unlock(m, int32(27404240))
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v17
+							v38 = F___pthread_mutex_unlock(m, int32(27406416))
 							mBase = m.M
 							v41 = l1 + int32(9940)
 							v42 = F__ZN16Global_read_lock21lock_global_read_lockEP3THD(m, v41, l1)
@@ -246,7 +246,7 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 										return int32(0)
 									} else {
 										if v46 == int32(0) {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4))) = v13
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4))) = v13
 										} else {
 										}
 										F__ZN16Global_read_lock23unlock_global_read_lockEP3THD(m, v41, l1)
@@ -256,21 +256,21 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 											return int32(0)
 										} else {
 											v54 = v46
-											v56 = F___pthread_mutex_lock(m, int32(27404240))
+											v56 = F___pthread_mutex_lock(m, int32(27406416))
 											mBase = m.M
 											v57 = v54
-											v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v61
+											v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v61
 											return v57
 										}
 									}
 								} else {
 									v54 = int32(1)
-									v56 = F___pthread_mutex_lock(m, int32(27404240))
+									v56 = F___pthread_mutex_lock(m, int32(27406416))
 									mBase = m.M
 									v57 = v54
-									v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v61
+									v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v61
 									return v57
 								}
 							}
@@ -284,8 +284,8 @@ func F__ZL13fix_read_onlyP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 							return int32(0)
 						} else {
 							v57 = int32(1)
-							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395732, 0, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395728, 0, 4))) = v61
+							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397908, 0, 4)))
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397904, 0, 4))) = v61
 							return v57
 						}
 					}

@@ -117,7 +117,7 @@ func F__ZN17Histogram_json_hb9serializeEP5Field(m *base.Module, l0 int32, l1 int
 	}
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4)))
-	v17 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32) int32)(m, l1, v11, v13, int32(18519724))
+	v17 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32) int32)(m, l1, v11, v13, int32(18521900))
 	mBase = m.M
 	v18 = m.ExcPending
 	if v18 != 0 {

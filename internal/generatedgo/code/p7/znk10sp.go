@@ -10,7 +10,7 @@ func F__ZNK10Sp_handler22empty_body_lex_cstringEy(m *base.Module, l0 int32, l1 i
 	_ = mBase
 	var v5 int64
 	_ = v5
-	v5 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18559288, 0, 8)))
+	v5 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18561464, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v5
 	return
 }
@@ -173,7 +173,7 @@ func F__ZNK10Sp_handler30sp_load_for_information_schemaEP3THDP5TABLERK25st_mysql
 	v14 = m.G0
 	v16 = v14 - int32(4912)
 	m.G0 = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4888, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4888, 4))) = int32(18521900)
 	v20, v20__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v16, int32(4892), v20, v20__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4908, 2))) = uint16(v10)
@@ -224,7 +224,7 @@ L5:
 	}
 L6:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395800, 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397976, 0, 4)))
 	if v35 != 0 {
 		goto L8
 	} else {
@@ -351,7 +351,7 @@ L20:
 	goto L22
 L21:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559224, 0, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4)))
 	if base.Ui32(v82) < base.Ui32(v84) {
 		goto L18
 	} else {

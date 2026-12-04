@@ -500,7 +500,7 @@ L13:
 	;
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v25 + int32(1)
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542276, 0, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544452, 0, 4)))
 	if base.Ui32(v25) <= base.Ui32(v30) {
 		goto L17
 	} else {
@@ -1839,7 +1839,7 @@ func F_wctomb(m *base.Module, l0 int32, l1 int32) int32 {
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))) = uint8(v2)
 				v99 = int32(1)
 			} else {
-				v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18769992, 0, 4)))
+				v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772168, 0, 4)))
 				if v12 == int32(0) {
 					if v2&int32(-128) != int32(57216) {
 						v19 = m.G1

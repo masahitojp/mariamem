@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK18Type_handler_short19type_handler_signedEv(m *base.Module, l0 int32) int32 {
-	return int32(18767528)
+	return int32(18769704)
 }
 func F__ZNK18Type_handler_short9Item_sendEP4ItemP8ProtocolP8st_value(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	mBase := m.M
@@ -86,7 +86,7 @@ func F__ZNK18Type_handler_time27versionEv(m *base.Module, l0 int32, l1 int32) {
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16949824, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16952000, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }

@@ -47,7 +47,7 @@ func F__ZN22QUICK_ROR_UNION_SELECTD2Ev(m *base.Module, l0 int32) int32 {
 	var v65 int32
 	_ = v65
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16755448)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16757624)
 	goto L1
 L1:
 	;
@@ -77,7 +77,7 @@ L3:
 L4:
 	;
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-	if v12 != int32(18584248) {
+	if v12 != int32(18586424) {
 		goto L5
 	} else {
 		goto L6
@@ -92,7 +92,7 @@ L6:
 L7:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))) = l0 + int32(52)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = int32(0)
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 4, 4)))
@@ -122,7 +122,7 @@ L11:
 	goto L12
 L12:
 	;
-	if v20 != int32(18584248) {
+	if v20 != int32(18586424) {
 		v16 = v20
 		goto L8
 	} else {

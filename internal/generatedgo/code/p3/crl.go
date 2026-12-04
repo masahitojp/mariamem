@@ -141,7 +141,7 @@ L12:
 	goto L24
 L13:
 	;
-	v34 = F_strstr(m, v32, int32(8534888))
+	v34 = F_strstr(m, v32, int32(8534907))
 	mBase = m.M
 	if v34 == int32(0) {
 		goto L16
@@ -160,7 +160,7 @@ L15:
 	}
 L16:
 	;
-	v38 = F_strstr(m, v32, int32(8573835))
+	v38 = F_strstr(m, v32, int32(8573854))
 	mBase = m.M
 	if v38 == int32(0) {
 		goto L15
@@ -208,7 +208,7 @@ L23:
 	goto L5
 L24:
 	;
-	v60 = F_strstr(m, v58, int32(8572508))
+	v60 = F_strstr(m, v58, int32(8572527))
 	mBase = m.M
 	if v60 != 0 {
 		goto L26

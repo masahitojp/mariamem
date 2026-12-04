@@ -4707,7 +4707,7 @@ L28:
 L29:
 	;
 	v74 = v28
-	v75 = int32(18997424)
+	v75 = int32(18999600)
 	v76 = v43
 	goto L30
 L30:
@@ -5364,7 +5364,7 @@ L27:
 L28:
 	;
 	v81 = v41
-	v82 = int32(18997424)
+	v82 = int32(18999600)
 	v83 = v55
 	goto L29
 L29:
@@ -7397,7 +7397,7 @@ L44:
 	__sv2, __sv2__h = base.Simd_p_i8x16_replace_lane(__sv3, __sv3__h, int32(6), int32(base.Ui32(v165)>>(uint(v174)%32)))
 	__sv1, __sv1__h = base.Simd_p_i8x16_replace_lane(__sv2, __sv2__h, int32(7), v165)
 	base.Simd_p_v128_store64_lane(m, v13, v174, v181, __sv1, __sv1__h)
-	v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+	v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 	if v181 <= v185 {
 		goto L45
 	} else {
@@ -7471,7 +7471,7 @@ L52:
 	__sv10, __sv10__h = base.Simd_p_i8x16_replace_lane(__sv11, __sv11__h, int32(6), int32(base.Ui32(v241)>>(uint(v250)%32)))
 	__sv9, __sv9__h = base.Simd_p_i8x16_replace_lane(__sv10, __sv10__h, int32(7), v241)
 	base.Simd_p_v128_store64_lane(m, v13, v250, v257, __sv9, __sv9__h)
-	v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+	v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 	if v257 <= v260 {
 		goto L53
 	} else {
@@ -7532,7 +7532,7 @@ L60:
 	v278 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v277)), 200, 1))))
 	v280 = v278 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v277)), 200, 1))) = uint8(v280)
-	F__mi_report_crashed(m, l0, int32(8706978), int32(121))
+	F__mi_report_crashed(m, l0, int32(8707133), int32(121))
 	mBase = m.M
 	v285 = m.ExcPending
 	if v285 != 0 {
@@ -8132,7 +8132,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 547, 1))) = uint8(v520)
 		v627 = v4
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8152,7 +8152,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 547, 1))) = uint8(v522)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8170,7 +8170,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	default:
 		v627 = v4
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8192,7 +8192,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v64 != 0 {
 				v627 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -8220,7 +8220,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if v73 != 0 {
 							v627 = v73
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 							if int32(0) <= v635 {
 								F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 								mBase = m.M
@@ -8242,7 +8242,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if v77&int32(50) != 0 {
 								v627 = v78
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 								if int32(0) <= v635 {
 									F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 									mBase = m.M
@@ -8265,7 +8265,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								if l2 != 0 {
 									v89 = l2
 								} else {
-									v89 = int32(18126872)
+									v89 = int32(18129048)
 								}
 								v90 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 4))))
 								if base.Ui64(v87) < base.Ui64(v90) {
@@ -8298,7 +8298,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										v627 = int32(0)
 									}
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 									if int32(0) <= v635 {
 										F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 										mBase = m.M
@@ -8323,7 +8323,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if v77&int32(50) != 0 {
 						v627 = v78
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 						if int32(0) <= v635 {
 							F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 							mBase = m.M
@@ -8346,7 +8346,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if l2 != 0 {
 							v89 = l2
 						} else {
-							v89 = int32(18126872)
+							v89 = int32(18129048)
 						}
 						v90 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 4))))
 						if base.Ui64(v87) < base.Ui64(v90) {
@@ -8379,7 +8379,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v627 = int32(0)
 							}
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 							if int32(0) <= v635 {
 								F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 								mBase = m.M
@@ -8406,7 +8406,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v64 != 0 {
 					v627 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 					if int32(0) <= v635 {
 						F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 						mBase = m.M
@@ -8434,7 +8434,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if v73 != 0 {
 								v627 = v73
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 								if int32(0) <= v635 {
 									F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 									mBase = m.M
@@ -8456,7 +8456,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								if v77&int32(50) != 0 {
 									v627 = v78
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 									if int32(0) <= v635 {
 										F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 										mBase = m.M
@@ -8479,7 +8479,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if l2 != 0 {
 										v89 = l2
 									} else {
-										v89 = int32(18126872)
+										v89 = int32(18129048)
 									}
 									v90 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 4))))
 									if base.Ui64(v87) < base.Ui64(v90) {
@@ -8512,7 +8512,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v627 = int32(0)
 										}
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 										if int32(0) <= v635 {
 											F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 											mBase = m.M
@@ -8537,7 +8537,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if v77&int32(50) != 0 {
 							v627 = v78
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 							if int32(0) <= v635 {
 								F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 								mBase = m.M
@@ -8560,7 +8560,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if l2 != 0 {
 								v89 = l2
 							} else {
-								v89 = int32(18126872)
+								v89 = int32(18129048)
 							}
 							v90 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 4))))
 							if base.Ui64(v87) < base.Ui64(v90) {
@@ -8593,7 +8593,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v627 = int32(0)
 								}
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 								if int32(0) <= v635 {
 									F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 									mBase = m.M
@@ -8618,7 +8618,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = int32(2)
 				v627 = v50
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -8640,7 +8640,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v181&int32(18) == int32(0) {
 			v627 = v4
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -8665,7 +8665,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				v627 = v191
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -8687,7 +8687,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 300, 4))) = v219 & int32(-5)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8707,7 +8707,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 300, 4))) = v223 | int32(4)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8747,7 +8747,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			v627 = int32(0)
 		}
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8796,7 +8796,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 4))) = v289
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8815,7 +8815,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 344, 4))) = int32(-1)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8834,7 +8834,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 540, 4))) = int32(0)
 		v627 = v4
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8853,7 +8853,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 540, 4))) = int32(64)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -8873,7 +8873,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v147 == int32(2) {
 			v627 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -8893,7 +8893,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v151&int32(50) != 0 {
 				v627 = v4
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -8913,7 +8913,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v154 != 0 {
 					v627 = v4
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 					if int32(0) <= v635 {
 						F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 						mBase = m.M
@@ -8933,7 +8933,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if l2 != 0 {
 						v159 = l2
 					} else {
-						v159 = int32(18126872)
+						v159 = int32(18129048)
 					}
 					v160 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v159)), 0, 4)))
 					v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
@@ -8955,7 +8955,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v627 = int32(0)
 						}
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 						if int32(0) <= v635 {
 							F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 							mBase = m.M
@@ -8979,7 +8979,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v193&int32(16) == int32(0) {
 			v627 = v4
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -9004,7 +9004,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v201 == int32(0) {
 					v627 = v4
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 					if int32(0) <= v635 {
 						F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 						mBase = m.M
@@ -9032,7 +9032,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v211 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 200, 1))))
 						v213 = v211 | int32(2)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 200, 1))) = uint8(v213)
-						F__mi_report_crashed(m, l0, int32(8707197), int32(171))
+						F__mi_report_crashed(m, l0, int32(8707352), int32(171))
 						mBase = m.M
 						v218 = m.ExcPending
 						if v218 != 0 {
@@ -9040,7 +9040,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						} else {
 							v627 = v201
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 							if int32(0) <= v635 {
 								F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 								mBase = m.M
@@ -9065,7 +9065,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v300 == int32(2) {
 			v627 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -9085,7 +9085,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v304 == int64(0) {
 				v627 = v4
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -9141,7 +9141,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					v627 = v347
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 					if int32(0) <= v635 {
 						F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 						mBase = m.M
@@ -9165,7 +9165,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 300, 4))) = v252 | int32(8)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -9185,7 +9185,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v120&int32(2) == int32(0) {
 			v627 = v4
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -9223,7 +9223,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v627 = int32(0)
 				}
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -9241,7 +9241,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			}
 		}
 	case 21:
-		v349 = int32(18966484)
+		v349 = int32(18968660)
 		v350 = F___pthread_mutex_lock(m, v349)
 		mBase = m.M
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 556, 4))) = int32(0)
@@ -9249,7 +9249,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		mBase = m.M
 		v627 = v4
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -9296,7 +9296,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							mBase = m.M
 							v627 = v511
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+							v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 							if int32(0) <= v635 {
 								F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 								mBase = m.M
@@ -9317,7 +9317,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						mBase = m.M
 						v627 = v511
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 						if int32(0) <= v635 {
 							F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 							mBase = m.M
@@ -9380,7 +9380,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										mBase = m.M
 										v627 = v511
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 										if int32(0) <= v635 {
 											F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 											mBase = m.M
@@ -9401,7 +9401,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									mBase = m.M
 									v627 = v511
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 									if int32(0) <= v635 {
 										F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 										mBase = m.M
@@ -9432,7 +9432,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 									v505 = v503 | int32(2)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))) = uint8(v505)
-									F__mi_report_crashed(m, l0, int32(8707197), int32(334))
+									F__mi_report_crashed(m, l0, int32(8707352), int32(334))
 									mBase = m.M
 									v510 = m.ExcPending
 									if v510 != 0 {
@@ -9451,7 +9451,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												mBase = m.M
 												v627 = v511
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 												if int32(0) <= v635 {
 													F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 													mBase = m.M
@@ -9472,7 +9472,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											mBase = m.M
 											v627 = v511
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 											if int32(0) <= v635 {
 												F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 												mBase = m.M
@@ -9540,7 +9540,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									mBase = m.M
 									v627 = v511
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+									v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 									if int32(0) <= v635 {
 										F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 										mBase = m.M
@@ -9561,7 +9561,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								mBase = m.M
 								v627 = v511
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 								if int32(0) <= v635 {
 									F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 									mBase = m.M
@@ -9624,7 +9624,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												mBase = m.M
 												v627 = v511
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 												if int32(0) <= v635 {
 													F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 													mBase = m.M
@@ -9645,7 +9645,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											mBase = m.M
 											v627 = v511
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 											if int32(0) <= v635 {
 												F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 												mBase = m.M
@@ -9676,7 +9676,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 											v505 = v503 | int32(2)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))) = uint8(v505)
-											F__mi_report_crashed(m, l0, int32(8707197), int32(334))
+											F__mi_report_crashed(m, l0, int32(8707352), int32(334))
 											mBase = m.M
 											v510 = m.ExcPending
 											if v510 != 0 {
@@ -9695,7 +9695,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														mBase = m.M
 														v627 = v511
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 														if int32(0) <= v635 {
 															F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 															mBase = m.M
@@ -9716,7 +9716,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													mBase = m.M
 													v627 = v511
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-													v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+													v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 													if int32(0) <= v635 {
 														F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 														mBase = m.M
@@ -9797,7 +9797,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												mBase = m.M
 												v627 = v511
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+												v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 												if int32(0) <= v635 {
 													F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 													mBase = m.M
@@ -9818,7 +9818,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											mBase = m.M
 											v627 = v511
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 											if int32(0) <= v635 {
 												F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 												mBase = m.M
@@ -9881,7 +9881,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 															mBase = m.M
 															v627 = v511
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-															v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+															v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 															if int32(0) <= v635 {
 																F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 																mBase = m.M
@@ -9902,7 +9902,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														mBase = m.M
 														v627 = v511
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 														if int32(0) <= v635 {
 															F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 															mBase = m.M
@@ -9933,7 +9933,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 														v505 = v503 | int32(2)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))) = uint8(v505)
-														F__mi_report_crashed(m, l0, int32(8707197), int32(334))
+														F__mi_report_crashed(m, l0, int32(8707352), int32(334))
 														mBase = m.M
 														v510 = m.ExcPending
 														if v510 != 0 {
@@ -9952,7 +9952,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 																	mBase = m.M
 																	v627 = v511
 																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-																	v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+																	v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 																	if int32(0) <= v635 {
 																		F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 																		mBase = m.M
@@ -9973,7 +9973,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 																mBase = m.M
 																v627 = v511
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-																v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+																v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 																if int32(0) <= v635 {
 																	F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 																	mBase = m.M
@@ -10038,7 +10038,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											mBase = m.M
 											v627 = v511
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+											v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 											if int32(0) <= v635 {
 												F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 												mBase = m.M
@@ -10059,7 +10059,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										mBase = m.M
 										v627 = v511
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+										v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 										if int32(0) <= v635 {
 											F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 											mBase = m.M
@@ -10122,7 +10122,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														mBase = m.M
 														v627 = v511
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+														v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 														if int32(0) <= v635 {
 															F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 															mBase = m.M
@@ -10143,7 +10143,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													mBase = m.M
 													v627 = v511
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-													v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+													v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 													if int32(0) <= v635 {
 														F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 														mBase = m.M
@@ -10174,7 +10174,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 													v505 = v503 | int32(2)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))) = uint8(v505)
-													F__mi_report_crashed(m, l0, int32(8707197), int32(334))
+													F__mi_report_crashed(m, l0, int32(8707352), int32(334))
 													mBase = m.M
 													v510 = m.ExcPending
 													if v510 != 0 {
@@ -10193,7 +10193,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 																mBase = m.M
 																v627 = v511
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-																v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+																v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 																if int32(0) <= v635 {
 																	F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 																	mBase = m.M
@@ -10214,7 +10214,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 															mBase = m.M
 															v627 = v511
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-															v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+															v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 															if int32(0) <= v635 {
 																F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 																mBase = m.M
@@ -10252,7 +10252,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			v627 = int32(0)
 		}
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -10289,7 +10289,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 308, 4))) = v41&int32(1) | int32(48)
 				v627 = v4
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -10310,7 +10310,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 308, 4))) = v41&int32(1) | int32(48)
 			v627 = v4
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -10341,7 +10341,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v361 != 0 {
 				v627 = v4
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -10357,7 +10357,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					return v627
 				}
 			} else {
-				v363 = F___pthread_mutex_lock(m, int32(18966484))
+				v363 = F___pthread_mutex_lock(m, int32(18968660))
 				mBase = m.M
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 556, 4))) = int32(0)
 				v367 = v15 + int32(764)
@@ -10394,7 +10394,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v393 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))))
 							v395 = v393 | int32(2)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))) = uint8(v395)
-							F__mi_report_crashed(m, l0, int32(8707197), int32(289))
+							F__mi_report_crashed(m, l0, int32(8707352), int32(289))
 							mBase = m.M
 							v400 = m.ExcPending
 							if v400 != 0 {
@@ -10403,11 +10403,11 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v402 = v384
 								v403 = F___pthread_mutex_unlock(m, v367)
 								mBase = m.M
-								v405 = F___pthread_mutex_unlock(m, int32(18966484))
+								v405 = F___pthread_mutex_unlock(m, int32(18968660))
 								mBase = m.M
 								v627 = v402
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+								v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 								if int32(0) <= v635 {
 									F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 									mBase = m.M
@@ -10428,11 +10428,11 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v402 = v4
 						v403 = F___pthread_mutex_unlock(m, v367)
 						mBase = m.M
-						v405 = F___pthread_mutex_unlock(m, int32(18966484))
+						v405 = F___pthread_mutex_unlock(m, int32(18968660))
 						mBase = m.M
 						v627 = v402
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 						if int32(0) <= v635 {
 							F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 							mBase = m.M
@@ -10456,7 +10456,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v178 != int32(1) {
 			v627 = v4
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -10476,7 +10476,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v181&int32(18) == int32(0) {
 				v627 = v4
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -10501,7 +10501,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					v627 = v191
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+					v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 					if int32(0) <= v635 {
 						F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 						mBase = m.M
@@ -10524,7 +10524,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 536, 4))) = v529
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -10596,7 +10596,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			}
 		}
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -10622,7 +10622,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			mBase = m.M
 			v627 = v600
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+			v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 			if int32(0) <= v635 {
 				F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 				mBase = m.M
@@ -10659,7 +10659,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				mBase = m.M
 				v627 = v600
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -10686,7 +10686,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		mBase = m.M
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -10702,7 +10702,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			return v627
 		}
 	case 42:
-		v363 = F___pthread_mutex_lock(m, int32(18966484))
+		v363 = F___pthread_mutex_lock(m, int32(18968660))
 		mBase = m.M
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 556, 4))) = int32(0)
 		v367 = v15 + int32(764)
@@ -10739,7 +10739,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v393 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))))
 					v395 = v393 | int32(2)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))) = uint8(v395)
-					F__mi_report_crashed(m, l0, int32(8707197), int32(289))
+					F__mi_report_crashed(m, l0, int32(8707352), int32(289))
 					mBase = m.M
 					v400 = m.ExcPending
 					if v400 != 0 {
@@ -10748,11 +10748,11 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v402 = v384
 						v403 = F___pthread_mutex_unlock(m, v367)
 						mBase = m.M
-						v405 = F___pthread_mutex_unlock(m, int32(18966484))
+						v405 = F___pthread_mutex_unlock(m, int32(18968660))
 						mBase = m.M
 						v627 = v402
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+						v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 						if int32(0) <= v635 {
 							F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 							mBase = m.M
@@ -10773,11 +10773,11 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				v402 = v4
 				v403 = F___pthread_mutex_unlock(m, v367)
 				mBase = m.M
-				v405 = F___pthread_mutex_unlock(m, int32(18966484))
+				v405 = F___pthread_mutex_unlock(m, int32(18968660))
 				mBase = m.M
 				v627 = v402
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+				v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 				if int32(0) <= v635 {
 					F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 					mBase = m.M
@@ -10801,7 +10801,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 608, 4))) = v612 & int32(-3)
 		v627 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))) = uint8(v2)
-		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+		v635 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 		if int32(0) <= v635 {
 			F__myisam_log_command(m, int32(5), l0, v13+int32(15), int32(1), v627)
 			mBase = m.M
@@ -11479,9 +11479,9 @@ func F_mi_panic(m *base.Module, l0 int32) int32 {
 	var v167 int32
 	_ = v167
 	v2 = int32(0)
-	v8 = F___pthread_mutex_lock(m, int32(18966484))
+	v8 = F___pthread_mutex_lock(m, int32(18968660))
 	mBase = m.M
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997460, 0, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999636, 0, 4)))
 	if v10 == v2 {
 		v138 = v2
 		goto L3
@@ -11535,7 +11535,7 @@ L8:
 	;
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-	v22 = F___pthread_mutex_unlock(m, int32(18966484))
+	v22 = F___pthread_mutex_unlock(m, int32(18968660))
 	mBase = m.M
 	v23 = F_mi_close(m, v20)
 	mBase = m.M
@@ -11570,7 +11570,7 @@ L13:
 	goto L14
 L14:
 	;
-	v34 = F___pthread_mutex_lock(m, int32(18966484))
+	v34 = F___pthread_mutex_lock(m, int32(18968660))
 	mBase = m.M
 	if v19 != 0 {
 		v14 = v19
@@ -11865,7 +11865,7 @@ L57:
 	goto L58
 L58:
 	;
-	v150 = F___pthread_mutex_unlock(m, int32(18966484))
+	v150 = F___pthread_mutex_unlock(m, int32(18968660))
 	mBase = m.M
 	if v138 != 0 {
 		goto L1
@@ -11899,7 +11899,7 @@ L62:
 	}
 L63:
 	;
-	v161 = F___pthread_mutex_unlock(m, int32(18966484))
+	v161 = F___pthread_mutex_unlock(m, int32(18968660))
 	mBase = m.M
 	return int32(0)
 L64:
@@ -13947,7 +13947,7 @@ func F_mi_state_info_read(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = v442 << (uint(int32(2)) % 32)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 4))) = l1 + int32(128)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 12, 4))) = v444 << (uint(v456) % 32)
-		v475 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997480, 0, 4)))
+		v475 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999656, 0, 4)))
 		v477 = F_my_multi_malloc(m, v449, v18)
 		mBase = m.M
 		v480 = m.ExcPending

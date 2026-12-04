@@ -267,7 +267,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-				v52 = F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m, l2, v46, v47, v48, int32(18519836), v10+int32(572))
+				v52 = F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m, l2, v46, v47, v48, int32(18522012), v10+int32(572))
 				mBase = m.M
 				v53 = m.ExcPending
 				if v53 != 0 {
@@ -282,7 +282,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 0, 4)))
 						v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4)))
 						v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 0, 4)))
-						v62 = F___dynamic_cast(m, v58, int32(16950100), int32(16950316), int32(0))
+						v62 = F___dynamic_cast(m, v58, int32(16952276), int32(16952492), int32(0))
 						mBase = m.M
 						v63 = m.ExcPending
 						if v63 != 0 {
@@ -340,7 +340,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																v164 = v10 + int32(40)
 																v166 = int32(512)
 																base.MemoryFill(m, v164, int32(0), v166)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 																v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v170
 																v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -354,7 +354,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																	return int32(0)
 																} else {
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v164
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719211)
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719366)
 																	F_my_error(m, int32(1525), int32(0), v10)
 																	mBase = m.M
 																	v185 = m.ExcPending
@@ -407,7 +407,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 															v164 = v10 + int32(40)
 															v166 = int32(512)
 															base.MemoryFill(m, v164, int32(0), v166)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 															v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v170
 															v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -421,7 +421,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																return int32(0)
 															} else {
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v164
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719211)
+																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719366)
 																F_my_error(m, int32(1525), int32(0), v10)
 																mBase = m.M
 																v185 = m.ExcPending
@@ -441,7 +441,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 															v164 = v10 + int32(40)
 															v166 = int32(512)
 															base.MemoryFill(m, v164, int32(0), v166)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 															v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v170
 															v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -455,7 +455,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																return int32(0)
 															} else {
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v164
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719211)
+																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719366)
 																F_my_error(m, int32(1525), int32(0), v10)
 																mBase = m.M
 																v185 = m.ExcPending
@@ -482,7 +482,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																	v164 = v10 + int32(40)
 																	v166 = int32(512)
 																	base.MemoryFill(m, v164, int32(0), v166)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 																	v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v170
 																	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -496,7 +496,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																		return int32(0)
 																	} else {
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v164
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719211)
+																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719366)
 																		F_my_error(m, int32(1525), int32(0), v10)
 																		mBase = m.M
 																		v185 = m.ExcPending
@@ -514,7 +514,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																		v164 = v10 + int32(40)
 																		v166 = int32(512)
 																		base.MemoryFill(m, v164, int32(0), v166)
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 																		v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v170
 																		v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -528,7 +528,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 																			return int32(0)
 																		} else {
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v164
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719211)
+																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8719366)
 																			F_my_error(m, int32(1525), int32(0), v10)
 																			mBase = m.M
 																			v185 = m.ExcPending
@@ -587,7 +587,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 												base.MemoryFill(m, v98, int32(0), v100)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 556, 4))) = v89
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v90
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 												v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 560, 4))) = v106
 												v109 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v98, v100, v90, v89, v106)
@@ -597,7 +597,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 													return int32(0)
 												} else {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v98
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8719211)
+													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8719366)
 													F_my_error(m, int32(1525), int32(0), v10+int32(16))
 													mBase = m.M
 													v119 = m.ExcPending
@@ -616,7 +616,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 											base.MemoryFill(m, v98, int32(0), v100)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 556, 4))) = v89
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = v90
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058220)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060348)
 											v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 560, 4))) = v106
 											v109 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v98, v100, v90, v89, v106)
@@ -626,7 +626,7 @@ func F__ZNK17Field_assoc_array20copy_and_convert_keyERK6StringPS0_(m *base.Modul
 												return int32(0)
 											} else {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v98
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8719211)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8719366)
 												F_my_error(m, int32(1525), int32(0), v10+int32(16))
 												mBase = m.M
 												v119 = m.ExcPending
@@ -804,7 +804,7 @@ func F__ZNK17Field_new_decimal21memcpy_field_possibleEPK5Field(m *base.Module, l
 	}
 }
 func F__ZNK17Field_vers_trx_id12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767648)
+	return int32(18769824)
 }
 func F__ZNK17Field_vers_trx_id7size_ofEv(m *base.Module, l0 int32) int32 {
 	return int32(184)

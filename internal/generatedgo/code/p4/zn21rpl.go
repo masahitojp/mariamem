@@ -17,7 +17,7 @@ func F__ZN21rpl_binlog_state_base4initEv(m *base.Module, l0 int32) {
 	var v13 int32
 	_ = v13
 	v2 = int32(0)
-	v11 = F_my_hash_init2(m, v2, l0, v2, int32(18519724), int32(32), v2, int32(4), v2, int32(663), int32(1))
+	v11 = F_my_hash_init2(m, v2, l0, v2, int32(18521900), int32(32), v2, int32(4), v2, int32(663), int32(1))
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {

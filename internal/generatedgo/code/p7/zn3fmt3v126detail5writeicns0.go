@@ -63,7 +63,7 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 	var v96 int32
 	_ = v96
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((base.I32_clz(l1|int32(1))^int32(31))<<(uint(int32(3))%32))), 16599024, 8)))
+	v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((base.I32_clz(l1|int32(1))^int32(31))<<(uint(int32(3))%32))), 16601200, 8)))
 	v20 = base.I32_wrap_i64(int64(base.Ui64(v15+base.I64_extend_i32_u(l1)) >> (uint(int64(32)) % 64)))
 	v21 = v7 + v20
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -108,7 +108,7 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 						v44 = v20
 						for {
 							v51 = base.I64_extend_i32_u(v43) * int64(5497558139)
-							v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v51)>>(uint(int64(31))%64)))&int32(254))), 16599280, 2))))
+							v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v51)>>(uint(int64(31))%64)))&int32(254))), 16601456, 2))))
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44+(v37-int32(2)))), 0, 2))) = uint16(v57)
 							v60 = v44 - int32(2)
 							if base.Ui32(int32(-939524097)) < base.Ui32(v43) {
@@ -133,7 +133,7 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 						v74 = v20
 					}
 					if base.Ui32(int32(10)) <= base.Ui32(v73) {
-						v85 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(1))%32))), 16599538, 2))))
+						v85 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(1))%32))), 16601714, 2))))
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74+v37-int32(2))), 0, 2))) = uint16(v85)
 						return
 					} else {
@@ -165,7 +165,7 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 				v44 = v20
 				for {
 					v51 = base.I64_extend_i32_u(v43) * int64(5497558139)
-					v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v51)>>(uint(int64(31))%64)))&int32(254))), 16599280, 2))))
+					v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v51)>>(uint(int64(31))%64)))&int32(254))), 16601456, 2))))
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44+(v37-int32(2)))), 0, 2))) = uint16(v57)
 					v60 = v44 - int32(2)
 					if base.Ui32(int32(-939524097)) < base.Ui32(v43) {
@@ -190,7 +190,7 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 				v74 = v20
 			}
 			if base.Ui32(int32(10)) <= base.Ui32(v73) {
-				v85 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(1))%32))), 16599538, 2))))
+				v85 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(1))%32))), 16601714, 2))))
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74+v37-int32(2))), 0, 2))) = uint16(v85)
 				return
 			} else {

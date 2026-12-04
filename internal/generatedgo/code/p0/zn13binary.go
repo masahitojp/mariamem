@@ -123,7 +123,7 @@ func F__ZN13Binary_string4copyEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32
 					if v37 != 0 {
 						return int32(0)
 					} else {
-						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 						v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 17, 1))))
 						v41 = int32(16)
 						v45 = F_my_malloc(m, v22, v40<<(uint(v41)%32)|v41)
@@ -181,7 +181,7 @@ func F__ZN13Binary_string4copyEPKcm(m *base.Module, l0 int32, l1 int32, l2 int32
 						}
 					}
 				} else {
-					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 					v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 17, 1))))
 					v41 = int32(16)
 					v45 = F_my_malloc(m, v22, v40<<(uint(v41)%32)|v41)

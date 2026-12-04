@@ -95,7 +95,7 @@ func F__ZN11purge_sys_t17undo_truncate_tryEjj(m *base.Module, l0 int32, l1 int32
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8818891), int32(8705132), int32(559))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820621), int32(8705287), int32(559))
 	mBase = m.M
 	v145 = m.ExcPending
 	if v145 != 0 {
@@ -143,7 +143,7 @@ L8:
 	}
 L9:
 	;
-	v19 = F___pthread_mutex_lock(m, int32(18739396))
+	v19 = F___pthread_mutex_lock(m, int32(18741572))
 	mBase = m.M
 	F__ZN11fil_space_t10read_page0EPKhb(m, v11)
 	mBase = m.M
@@ -172,7 +172,7 @@ L11:
 	}
 L12:
 	;
-	v23 = F___pthread_mutex_unlock(m, int32(18739396))
+	v23 = F___pthread_mutex_unlock(m, int32(18741572))
 	mBase = m.M
 	goto L10
 L13:
@@ -182,7 +182,7 @@ L13:
 	}
 L14:
 	;
-	atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27585152), int32(0), 4))), uint32(v11))
+	atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27587328), int32(0), 4))), uint32(v11))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4)))
 	if v36 != int32(1) {
 		goto L1
@@ -194,7 +194,7 @@ L15:
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 52, 4)))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v40
-	F__Z21sql_print_informationPKcz(m, int32(8510337), v9)
+	F__Z21sql_print_informationPKcz(m, int32(8510356), v9)
 	mBase = m.M
 	v44 = m.ExcPending
 	if v44 != 0 {
@@ -208,7 +208,7 @@ L16:
 	goto L17
 L17:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49+int32(18654400))), 0, 4)))
+	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49+int32(18656576))), 0, 4)))
 	if v11 == v55 {
 		goto L19
 	} else {
@@ -235,7 +235,7 @@ L21:
 	}
 L22:
 	;
-	v58 = v49 + int32(18654404)
+	v58 = v49 + int32(18656580)
 	goto L28
 L23:
 	;
@@ -297,7 +297,7 @@ L33:
 	goto L34
 L34:
 	;
-	v89 = base.AtomicRmwOr32(m, v49+int32(18654456), int32(0), int32(1))
+	v89 = base.AtomicRmwOr32(m, v49+int32(18656632), int32(0), int32(1))
 	goto L36
 L35:
 	;

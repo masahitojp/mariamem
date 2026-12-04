@@ -226,7 +226,7 @@ L7:
 	}
 L8:
 	;
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18534308))), 0, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18536484))), 0, 4)))
 	v25 = v6
 	goto L9
 L9:
@@ -351,7 +351,7 @@ func F_wolfSSL_CTX_set_default_verify_paths(m *base.Module, l0 int32) int32 {
 	_ = v58
 	var v60 int32
 	_ = v60
-	v5 = F_getenv(m, int32(8742279))
+	v5 = F_getenv(m, int32(8742504))
 	mBase = m.M
 	v8 = m.ExcPending
 	if v8 != 0 {
@@ -363,7 +363,7 @@ func F_wolfSSL_CTX_set_default_verify_paths(m *base.Module, l0 int32) int32 {
 		if v11 != 0 {
 			return int32(0)
 		} else {
-			v14 = F_getenv(m, int32(8779163))
+			v14 = F_getenv(m, int32(8779631))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {

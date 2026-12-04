@@ -63,7 +63,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 			return v32
 		}
 	} else {
-		if l4 == int32(18519724) {
+		if l4 == int32(18521900) {
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 			v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
@@ -75,7 +75,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 				return v32
 			}
 		} else {
-			if l3 == int32(18519724) {
+			if l3 == int32(18521900) {
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 				v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)

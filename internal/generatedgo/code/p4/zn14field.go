@@ -130,7 +130,7 @@ func F__ZN14Field_longlong4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) i
 				return v27
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16007828), int32(16007984), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {
@@ -260,7 +260,7 @@ func F__ZN14field_longlong3avgEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 
 	v5 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))))
 	if v5 == l2 {
 		v8 = int32(1)
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 		v12 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l1, float64(0), v8, v10, v8)
 		mBase = m.M
 		v15 = m.ExcPending
@@ -271,7 +271,7 @@ func F__ZN14field_longlong3avgEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 
 		}
 	} else {
 		v17 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 400, 8)))
-		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 		v25 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l1, base.F64_div(v17, base.F64_convert_i64_u(l2-v5)), int32(4), v23, int32(1))
 		mBase = m.M
 		v26 = m.ExcPending

@@ -38,10 +38,10 @@ func F_default_reporter(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 	switch l0 - int32(1) {
 	case 0:
-		v17 = F_fwrite(m, int32(8927592), int32(9), int32(1), v11)
+		v17 = F_fwrite(m, int32(8929228), int32(9), int32(1), v11)
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
@@ -73,7 +73,7 @@ func F_default_reporter(m *base.Module, l0 int32, l1 int32, l2 int32) {
 			}
 		}
 	case 1:
-		v22 = F_fwrite(m, int32(8927313), int32(6), int32(1), v11)
+		v22 = F_fwrite(m, int32(8928949), int32(6), int32(1), v11)
 		mBase = m.M
 		v23 = m.ExcPending
 		if v23 != 0 {

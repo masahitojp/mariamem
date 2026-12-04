@@ -2010,7 +2010,7 @@ func F_wolfSSL_d2i_ECPrivateKey(m *base.Module, l0 int32, l1 int32, l2 int32) in
 							v76 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 68, 1))) = uint8(v76)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 52, 4))) = v37 + int32(15)
-							v86 = F_GetASN_Items(m, int32(15940048), v70, int32(8), v76, v28, v30, l2)
+							v86 = F_GetASN_Items(m, int32(15942176), v70, int32(8), v76, v28, v30, l2)
 							mBase = m.M
 							v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 15, 1))))
 							if v88 != v76 {

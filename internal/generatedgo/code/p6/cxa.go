@@ -20,7 +20,7 @@ func F___cxa_free_dependent_exception(m *base.Module, l0 int32) {
 func F___cxa_pure_virtual(m *base.Module) {
 	var v4 int32
 	_ = v4
-	F___abort_message(m, int32(8914503), int32(0))
+	F___abort_message(m, int32(8916139), int32(0))
 	v4 = m.ExcPending
 	if v4 != 0 {
 		return
@@ -65,9 +65,9 @@ func F___cxa_throw(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v8 + int32(1)
 	v12 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(36))), 0, 4))) = v12
-	v21 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126552), int32(0), 4)))))
+	v21 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(72))), 0, 4))) = v21
-	v25 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+	v25 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(24))), 0, 4))) = int32(62)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(32))), 0, 8))) = int64(4849336966747728640)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(76))), 0, 4))) = l2

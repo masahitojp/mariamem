@@ -244,7 +244,7 @@ func F__ZN11MHNSW_ShareD2Ev(m *base.Module, l0 int32) int32 {
 	var v61 int32
 	_ = v61
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853392)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855568)
 	F_free_root(m, l0+int32(260), int32(0))
 	mBase = m.M
 	v12 = m.ExcPending

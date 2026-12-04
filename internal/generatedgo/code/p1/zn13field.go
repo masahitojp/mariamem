@@ -17,7 +17,7 @@ func F__ZN13field_decimalD0Ev(m *base.Module, l0 int32) {
 	var v16 int32
 	_ = v16
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 	v9 = F_delete_tree(m, l0+int32(36), int32(0))
 	mBase = m.M
 	v10 = m.ExcPending

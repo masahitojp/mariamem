@@ -151,7 +151,7 @@ func F__ZN12ut_allocatorINSt3__211__tree_nodeINS0_12__value_typeIP12dict_table_t
 	m.G0 = v9
 	v11 = int32(48)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 152, 4))) = v11
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16856424, 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16858600, 0, 4)))
 	v16 = F___wrap_malloc(m, v11)
 	mBase = m.M
 	v19 = m.ExcPending
@@ -315,7 +315,7 @@ L24:
 	;
 	v96 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 140, 1))) = uint8(v96)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8921553)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8923189)
 	goto L25
 L25:
 	;
@@ -363,7 +363,7 @@ L28:
 	}
 L29:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8918877)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8920513)
 	v112 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v106, v9+int32(156))
 	mBase = m.M
 	v113 = m.ExcPending
@@ -374,7 +374,7 @@ L29:
 	}
 L30:
 	;
-	v115 = F__ZN2ib6loggerlsImEERS0_RKT_(m, v112, int32(16856424))
+	v115 = F__ZN2ib6loggerlsImEERS0_RKT_(m, v112, int32(16858600))
 	mBase = m.M
 	v116 = m.ExcPending
 	if v116 != 0 {
@@ -384,7 +384,7 @@ L30:
 	}
 L31:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8918818)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8920454)
 	v121 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v9+int32(156))
 	mBase = m.M
 	v122 = m.ExcPending
@@ -395,7 +395,7 @@ L31:
 	}
 L32:
 	;
-	v124 = F__ZN2ib6loggerlsImEERS0_RKT_(m, v121, int32(16856424))
+	v124 = F__ZN2ib6loggerlsImEERS0_RKT_(m, v121, int32(16858600))
 	mBase = m.M
 	v125 = m.ExcPending
 	if v125 != 0 {
@@ -405,7 +405,7 @@ L32:
 	}
 L33:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8927161)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8928797)
 	v130 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v124, v9+int32(156))
 	mBase = m.M
 	v131 = m.ExcPending
@@ -418,7 +418,7 @@ L34:
 	;
 	v132 = m.G1
 	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v132)), 0, 4)))
-	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if v137 == int32(0) {
 		goto L36
 	} else {
@@ -437,8 +437,8 @@ L35:
 	}
 L36:
 	;
-	v141 = int32(18769992)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v141
+	v141 = int32(18772168)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v141
 	v144 = v141
 	goto L38
 L37:
@@ -471,7 +471,7 @@ L41:
 	goto L35
 L42:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8896116)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8897846)
 	v169 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v163, v9+int32(156))
 	mBase = m.M
 	v170 = m.ExcPending
@@ -492,7 +492,7 @@ L43:
 	}
 L44:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8928814)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8930450)
 	v177 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v171, v9+int32(156))
 	mBase = m.M
 	v178 = m.ExcPending
@@ -503,7 +503,7 @@ L44:
 	}
 L45:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8858632)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 156, 4))) = int32(8860362)
 	v183 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v177, v9+int32(156))
 	mBase = m.M
 	v184 = m.ExcPending
@@ -535,11 +535,11 @@ L48:
 	}
 L49:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4))) = int32(8959772)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4))) = int32(8961908)
 	goto L50
 L50:
 	;
-	F___cxa_throw(m, v197, int32(8959940), int32(53))
+	F___cxa_throw(m, v197, int32(8962076), int32(53))
 	mBase = m.M
 	v204 = m.ExcPending
 	if v204 != 0 {

@@ -122,7 +122,7 @@ L14:
 L15:
 	;
 	v30 = int32(0)
-	v31 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18888168), int32(0), 4)))))
+	v31 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18890344), int32(0), 4)))))
 	if v31 == v30 {
 		goto L10
 	} else {
@@ -149,11 +149,11 @@ L19:
 	goto L11
 L20:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = int32(8959772)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = int32(8961908)
 	goto L21
 L21:
 	;
-	F___cxa_throw(m, v38, int32(8959940), int32(53))
+	F___cxa_throw(m, v38, int32(8962076), int32(53))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {

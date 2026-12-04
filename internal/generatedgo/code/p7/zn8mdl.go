@@ -47,12 +47,12 @@ func F__ZN8MDL_lock9Fast_roadD2Ev(m *base.Module, l0 int32) {
 		}
 		if v6 == int32(0) {
 		} else {
-			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v34 == int32(0) {
 			} else {
 				v38 = F_malloc_usable_size(m, v6)
 				mBase = m.M
-				v41 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v38))
+				v41 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v38))
 			}
 		}
 		F_dlfree(m, v6)
@@ -132,7 +132,7 @@ func F__ZN8MDL_wait10timed_waitEP17MDL_context_ownerP8timespecbPK19PSI_stage_inf
 	v14 = l0 + int32(28)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 8, 4)))
-	m.T0[v21].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, l1, v14, l0, l4, v10+int32(4), int32(8800430), int32(8704156), int32(1857))
+	m.T0[v21].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, l1, v14, l0, l4, v10+int32(4), int32(8800898), int32(8704311), int32(1857))
 	mBase = m.M
 	v25 = m.ExcPending
 	if v25 != 0 {
@@ -258,7 +258,7 @@ L16:
 	;
 	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 12, 4)))
-	m.T0[v84].(func(*base.Module, int32, int32, int32, int32, int32))(m, l1, v10+int32(4), int32(8800430), int32(8704156), int32(1901))
+	m.T0[v84].(func(*base.Module, int32, int32, int32, int32, int32))(m, l1, v10+int32(4), int32(8800898), int32(8704311), int32(1901))
 	mBase = m.M
 	v86 = m.ExcPending
 	if v86 != 0 {

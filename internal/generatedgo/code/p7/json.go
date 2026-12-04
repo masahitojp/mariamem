@@ -1091,7 +1091,7 @@ func F_json_normalize(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 	v24, v24__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v20, int32(24), v24, v24__h)
 	base.Simd_p_v128_store(m, v20, int32(8), v24, v24__h)
-	if l3 == int32(18484592) {
+	if l3 == int32(18486768) {
 		goto L3
 	} else {
 		goto L4
@@ -1119,7 +1119,7 @@ L3:
 L4:
 	;
 	v32 = int32(1)
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484680, 0, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486856, 0, 4)))
 	v37 = v34*l2 + v32
 	v39 = F_my_malloc(m, v37, int32(65552))
 	mBase = m.M
@@ -1135,18 +1135,18 @@ L5:
 	base.Simd_p_v128_store(m, v20, int32(8), v59, v59__h)
 	base.Simd_p_v128_store(m, v20, int32(24), v59, v59__h)
 	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 100, 4)))
-	v66 = int32(18484592)
+	v66 = int32(18486768)
 	v68 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 16, 4))) = v68
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 20, 4))) = v66
-	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484592, 104, 4)))
+	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486768, 104, 4)))
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = v54 + v58
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v58
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 24, 4))) = v72
 	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 100, 4))) = int32(15988984)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 100, 4))) = int32(15991112)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 32, 4))) = v68
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 4))) = v68
 	goto L14
@@ -1177,7 +1177,7 @@ L10:
 	goto L11
 L11:
 	;
-	v50 = F_my_convert(m, v39, v37, int32(18484592), l1, l2, l3, v20+int32(44))
+	v50 = F_my_convert(m, v39, v37, int32(18486768), l1, l2, l3, v20+int32(44))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -2663,7 +2663,7 @@ L206:
 	}
 L207:
 	;
-	v902 = F_dynstr_append_mem(m, l0, int32(8716872), int32(1))
+	v902 = F_dynstr_append_mem(m, l0, int32(8717027), int32(1))
 	mBase = m.M
 	v903 = m.ExcPending
 	if v903 != 0 {
@@ -2683,7 +2683,7 @@ L209:
 	goto L201
 L210:
 	;
-	v910 = F_dynstr_append_mem(m, l0, int32(8863027), int32(1))
+	v910 = F_dynstr_append_mem(m, l0, int32(8864757), int32(1))
 	mBase = m.M
 	v911 = m.ExcPending
 	if v911 != 0 {
@@ -2696,7 +2696,7 @@ L211:
 	goto L212
 L212:
 	;
-	v914 = F_dynstr_append_mem(m, l0, int32(8912284), int32(1))
+	v914 = F_dynstr_append_mem(m, l0, int32(8913920), int32(1))
 	mBase = m.M
 	v915 = m.ExcPending
 	if v915 != 0 {
@@ -2741,7 +2741,7 @@ L217:
 	}
 L218:
 	;
-	v924 = F_dynstr_append_mem(m, l0, int32(8807750), int32(2))
+	v924 = F_dynstr_append_mem(m, l0, int32(8809480), int32(2))
 	mBase = m.M
 	v925 = m.ExcPending
 	if v925 != 0 {
@@ -2761,7 +2761,7 @@ L220:
 	goto L201
 L221:
 	;
-	v933 = F_dynstr_append_mem(m, l0, int32(8863027), int32(1))
+	v933 = F_dynstr_append_mem(m, l0, int32(8864757), int32(1))
 	mBase = m.M
 	v934 = m.ExcPending
 	if v934 != 0 {
@@ -2792,7 +2792,7 @@ L224:
 	}
 L225:
 	;
-	v964 = F_dynstr_append_mem(m, l0, int32(8625626), int32(5))
+	v964 = F_dynstr_append_mem(m, l0, int32(8625645), int32(5))
 	mBase = m.M
 	v965 = m.ExcPending
 	if v965 != 0 {
@@ -2802,7 +2802,7 @@ L225:
 	}
 L226:
 	;
-	v958 = F_dynstr_append_mem(m, l0, int32(8616440), int32(4))
+	v958 = F_dynstr_append_mem(m, l0, int32(8616459), int32(4))
 	mBase = m.M
 	v959 = m.ExcPending
 	if v959 != 0 {
@@ -2812,7 +2812,7 @@ L226:
 	}
 L227:
 	;
-	v952 = F_dynstr_append_mem(m, l0, int32(8575170), int32(4))
+	v952 = F_dynstr_append_mem(m, l0, int32(8575189), int32(4))
 	mBase = m.M
 	v953 = m.ExcPending
 	if v953 != 0 {
@@ -2915,7 +2915,7 @@ L242:
 	goto L243
 L243:
 	;
-	v1038 = F_dynstr_append_mem(m, l0, int32(8716994), int32(1))
+	v1038 = F_dynstr_append_mem(m, l0, int32(8717149), int32(1))
 	mBase = m.M
 	v1039 = m.ExcPending
 	if v1039 != 0 {
@@ -3515,7 +3515,7 @@ func F_json_path_setup(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4))) = int32(8951523)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4))) = int32(8953159)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 8))) = int64(0)
 	v32 = l0 + int32(8)
 	v34 = l0 + int32(28)
@@ -3567,7 +3567,7 @@ L5:
 	}
 L6:
 	;
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38*int32(72)+v79<<(uint(int32(2))%32)+int32(15991136))), 0, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38*int32(72)+v79<<(uint(int32(2))%32)+int32(15993264))), 0, 4)))
 	if v85 < int32(0) {
 		goto L14
 	} else {
@@ -3608,7 +3608,7 @@ L12:
 	goto L6
 L13:
 	;
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72<<(uint(int32(2))%32))), 15990624, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72<<(uint(int32(2))%32))), 15992752, 4)))
 	v79 = v77
 	goto L6
 L14:
@@ -4268,7 +4268,7 @@ L84:
 	}
 L85:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v317)), 4, 4))) = int32(8951523)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v317)), 4, 4))) = int32(8953159)
 	v321 = v40 | int32(2)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v317)), 0, 4))) = v321
 	v323 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))

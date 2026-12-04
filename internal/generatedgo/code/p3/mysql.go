@@ -97,7 +97,7 @@ func F_mysql_init(m *base.Module, l0 int32) int32 {
 	} else {
 		if v6 == int32(0) {
 			if l0 == int32(0) {
-				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457480, 0, 4)))
+				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459656, 0, 4)))
 				v18 = F_my_malloc(m, int32(968), int32(48))
 				mBase = m.M
 				v19 = m.ExcPending
@@ -105,9 +105,9 @@ func F_mysql_init(m *base.Module, l0 int32) int32 {
 					return int32(0)
 				} else {
 					if v18 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = int32(2008)
-						v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548416, 0, 4)))
-						v28 = F___stpcpy(m, int32(27456960), v27)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = int32(2008)
+						v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550592, 0, 4)))
+						v28 = F___stpcpy(m, int32(27459136), v27)
 						mBase = m.M
 						return int32(0)
 					} else {
@@ -117,9 +117,9 @@ func F_mysql_init(m *base.Module, l0 int32) int32 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 760, 4))) = int32(0)
 						v40 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 852, 1))) = uint8(v40)
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548656, 0, 4)))
+						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550832, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 656, 4))) = v43
-						v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548648, 0, 4)))
+						v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550824, 0, 4)))
 						v49 = F___stpcpy(m, v36+int32(607), v48)
 						mBase = m.M
 						v50 = int32(1)
@@ -140,9 +140,9 @@ func F_mysql_init(m *base.Module, l0 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 760, 4))) = int32(0)
 				v40 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 852, 1))) = uint8(v40)
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548656, 0, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550832, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 656, 4))) = v43
-				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548648, 0, 4)))
+				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550824, 0, 4)))
 				v49 = F___stpcpy(m, v36+int32(607), v48)
 				mBase = m.M
 				v50 = int32(1)
@@ -185,7 +185,7 @@ func F_mysql_sqlstate(m *base.Module, l0 int32) int32 {
 	_ = v5
 	var v6 int32
 	_ = v6
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548652, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550828, 0, 4)))
 	if l0 != 0 {
 		v6 = l0 + int32(607)
 	} else {
@@ -213,9 +213,9 @@ func F_set_mysql_error(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	if l0 != 0 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = l1
 		if base.Ui32(int32(62)) <= base.Ui32(l1-int32(2000)) {
-			v16 = int32(18548384)
+			v16 = int32(18550560)
 		} else {
-			v16 = l1<<(uint(int32(2))%32) + int32(18540384)
+			v16 = l1<<(uint(int32(2))%32) + int32(18542560)
 		}
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
 		v18 = F___stpcpy(m, l0+int32(95), v17)
@@ -224,14 +224,14 @@ func F_set_mysql_error(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		mBase = m.M
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = l1
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = l1
 		if base.Ui32(int32(62)) <= base.Ui32(l1-int32(2000)) {
-			v34 = int32(18548384)
+			v34 = int32(18550560)
 		} else {
-			v34 = l1<<(uint(int32(2))%32) + int32(18540384)
+			v34 = l1<<(uint(int32(2))%32) + int32(18542560)
 		}
 		v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
-		v36 = F___stpcpy(m, int32(27456960), v35)
+		v36 = F___stpcpy(m, int32(27459136), v35)
 		mBase = m.M
 		return
 	}

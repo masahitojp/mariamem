@@ -15,7 +15,7 @@ func F__ZNK17Sys_var_vers_asof16global_value_ptrEP3THDPK25st_mysql_const_lex_str
 	var v10 int32
 	_ = v10
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-	v7 = F__ZNK17Sys_var_vers_asof9value_ptrEP3THDR21vers_asof_timestamp_t(m, l0, l1, v4+int32(27400680))
+	v7 = F__ZNK17Sys_var_vers_asof9value_ptrEP3THDR21vers_asof_timestamp_t(m, l0, l1, v4+int32(27402856))
 	mBase = m.M
 	v10 = m.ExcPending
 	if v10 != 0 {

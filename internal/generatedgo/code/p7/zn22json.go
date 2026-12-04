@@ -16,7 +16,7 @@ func F__ZN22Json_schema_propertiesD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v12
 	var v20 int32
 	_ = v20
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16746224)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16748400)
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
 	if v5 == int32(1) {
 		v8 = m.G0
@@ -85,7 +85,7 @@ func F__ZN22Json_table_nested_path8set_pathEP3THDRK25st_mysql_const_lex_string(m
 		} else {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			if v18 != 0 {
-				F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v20, l0, int32(8780549), int32(1), int32(2))
+				F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v20, l0, int32(8781017), int32(1), int32(2))
 				mBase = m.M
 				v25 = m.ExcPending
 				if v25 != 0 {

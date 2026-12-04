@@ -105,7 +105,7 @@ func F_wolfSSL_RSA_new_ex(m *base.Module, l0 int32, l1 int32) int32 {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 48, 8))) = int64(0)
 					base.Simd_p_v128_store(m, v16, int32(16), v18, v18__h)
 					base.Simd_p_v128_store(m, v16, v21, v18, v18__h)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 40, 4))) = int32(18524860)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 40, 4))) = int32(18527036)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 32, 4))) = l0
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(44))), 0, 4))) = int32(1)
 					if v7 == v21 {
@@ -193,7 +193,7 @@ func F_wolfSSL_RSA_new_ex(m *base.Module, l0 int32, l1 int32) int32 {
 											v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 56, 1))))
 											v90 = v88 & int32(251)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 56, 1))) = uint8(v90)
-											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 											if v93 == int32(0) {
 												v101 = F_wc_FreeRsaKey(m, v7)
 												mBase = m.M
@@ -218,7 +218,7 @@ func F_wolfSSL_RSA_new_ex(m *base.Module, l0 int32, l1 int32) int32 {
 													}
 												}
 											} else {
-												v114 = int32(18995684)
+												v114 = int32(18997860)
 												if v7 == int32(0) {
 												} else {
 													if v114 == int32(0) {
@@ -239,7 +239,7 @@ func F_wolfSSL_RSA_new_ex(m *base.Module, l0 int32, l1 int32) int32 {
 								v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 56, 1))))
 								v90 = v88 & int32(251)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 56, 1))) = uint8(v90)
-								v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+								v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 								if v93 == int32(0) {
 									v101 = F_wc_FreeRsaKey(m, v7)
 									mBase = m.M
@@ -264,7 +264,7 @@ func F_wolfSSL_RSA_new_ex(m *base.Module, l0 int32, l1 int32) int32 {
 										}
 									}
 								} else {
-									v114 = int32(18995684)
+									v114 = int32(18997860)
 									if v7 == int32(0) {
 									} else {
 										if v114 == int32(0) {
@@ -3539,7 +3539,7 @@ L156:
 	}
 L157:
 	;
-	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249<<(uint(int32(2))%32)+int32(15988176))), 0, 4)))
+	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249<<(uint(int32(2))%32)+int32(15990304))), 0, 4)))
 	v257 = v256
 	goto L159
 L158:
@@ -3947,7 +3947,7 @@ L228:
 	}
 L229:
 	;
-	v392 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v387+int32(15987152))), 0, 1))))
+	v392 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v387+int32(15989280))), 0, 1))))
 	v393 = v392
 	goto L231
 L230:

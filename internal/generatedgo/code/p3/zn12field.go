@@ -607,7 +607,7 @@ func F__ZN12Field_string11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1
 				} else {
 					v63 = int32(256)
 				}
-				if v50 == int32(18519724) {
+				if v50 == int32(18521900) {
 					v67 = v63
 				} else {
 					v67 = int32(0)
@@ -615,7 +615,7 @@ func F__ZN12Field_string11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1
 				v68 = v48 ^ v56 | v67
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 30, 2))) = uint16(v68)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 14, 2))) = uint16(v68)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8762854), v50, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8763149), v50, v30, v47)
 				mBase = m.M
 				v77 = m.ExcPending
 				if v77 != 0 {
@@ -652,7 +652,7 @@ func F__ZN12Field_string11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1
 				} else {
 					v63 = int32(256)
 				}
-				if v50 == int32(18519724) {
+				if v50 == int32(18521900) {
 					v67 = v63
 				} else {
 					v67 = int32(0)
@@ -660,7 +660,7 @@ func F__ZN12Field_string11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1
 				v68 = v48 ^ v56 | v67
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 30, 2))) = uint16(v68)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 14, 2))) = uint16(v68)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8762854), v50, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8763149), v50, v30, v47)
 				mBase = m.M
 				v77 = m.ExcPending
 				if v77 != 0 {

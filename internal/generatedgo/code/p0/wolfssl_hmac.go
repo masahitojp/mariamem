@@ -27,7 +27,7 @@ func F_wolfSSL_HMAC_CTX_get_md(m *base.Module, l0 int32) int32 {
 		if base.Ui32(int32(14)) < base.Ui32(v7) {
 			v16 = v2
 		} else {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32)+int32(18534248))), 0, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32)+int32(18536424))), 0, 4)))
 			v16 = v14
 		}
 	}

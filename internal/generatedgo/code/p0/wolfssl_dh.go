@@ -41,7 +41,7 @@ func F_wolfSSL_DH_6144_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15923712), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15925840), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -98,7 +98,7 @@ func F_wolfSSL_DH_6144_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15923712), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15925840), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {
@@ -564,8 +564,8 @@ func F_wolfSSL_DH_new_by_nid(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535240, 0, 4)))
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535244, 0, 4)))
+				v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537416, 0, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537420, 0, 4)))
 				v18 = F_wolfSSL_BN_bin2bn(m, v14, v16, int32(0))
 				mBase = m.M
 				v19 = m.ExcPending
@@ -649,8 +649,8 @@ func F_wolfSSL_DH_new_by_nid(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535248, 0, 4)))
-						v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535252, 0, 4)))
+						v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537424, 0, 4)))
+						v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537428, 0, 4)))
 						v28 = F_wolfSSL_BN_bin2bn(m, v24, v26, int32(0))
 						mBase = m.M
 						v29 = m.ExcPending

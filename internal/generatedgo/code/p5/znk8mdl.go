@@ -17,8 +17,8 @@ func F__ZNK8MDL_lock15MDL_scoped_lock18needs_notificationEPK10MDL_ticket(m *base
 	return base.B2i32(v3 == int32(1))
 }
 func F__ZNK8MDL_lock15MDL_scoped_lock33incompatible_granted_types_bitmapEv(m *base.Module, l0 int32) int32 {
-	return int32(16941696)
+	return int32(16943872)
 }
 func F__ZNK8MDL_lock15MDL_scoped_lock33incompatible_waiting_types_bitmapEv(m *base.Module, l0 int32) int32 {
-	return int32(16941728)
+	return int32(16943904)
 }

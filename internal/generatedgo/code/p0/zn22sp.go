@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN22sp_instr_set_case_expr12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769384)
+	return int32(18771560)
 }
 func F__ZN22sp_instr_set_case_expr8opt_moveEjP4ListI17sp_instr_opt_metaE(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	mBase := m.M
@@ -71,7 +71,7 @@ func F__ZN22sp_instr_set_case_expr8opt_moveEjP4ListI17sp_instr_opt_metaE(m *base
 				return
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4))) = l0 + int32(100)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4))) = int32(18584248)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4))) = int32(18586424)
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4))) = v14
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))

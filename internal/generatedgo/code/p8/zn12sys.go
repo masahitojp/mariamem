@@ -14,6 +14,6 @@ func F__ZN12Sys_var_enum13global_updateEP3THDP7set_var(m *base.Module, l0 int32,
 	_ = v7
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8)))
-	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27400680))), 0, 4))) = uint32(v7)
+	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27402856))), 0, 4))) = uint32(v7)
 	return int32(0)
 }

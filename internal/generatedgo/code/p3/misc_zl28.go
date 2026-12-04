@@ -246,7 +246,7 @@ L12:
 	}
 L13:
 	;
-	v57 = F__ZnwmRKSt9nothrow_t(m, int32(12), int32(16486836))
+	v57 = F__ZnwmRKSt9nothrow_t(m, int32(12), int32(16489012))
 	mBase = m.M
 	v58 = m.ExcPending
 	if v58 != 0 {
@@ -742,17 +742,17 @@ func F__ZL28start_binlog_prealloc_threadv(m *base.Module) {
 	v3 = m.G0
 	v5 = v3 - int32(16)
 	m.G0 = v5
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27612436, 0, 1))) = uint8(v1)
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27614612, 0, 1))) = uint8(v1)
 	v13 = F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_(m, v5+int32(12), int32(12473))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
 		return
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27612392, 0, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614568, 0, 4)))
 		if v16 == int32(0) {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27612392, 0, 4))) = v20
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614568, 0, 4))) = v20
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(0)
 			v24 = F__ZNSt3__26threadD2Ev(m, v13)
 			mBase = m.M
@@ -760,14 +760,14 @@ func F__ZL28start_binlog_prealloc_threadv(m *base.Module) {
 			if v25 != 0 {
 				return
 			} else {
-				v27 = F___pthread_mutex_lock(m, int32(27587176))
+				v27 = F___pthread_mutex_lock(m, int32(27589352))
 				mBase = m.M
-				v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27587352, 0, 8)))
+				v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27589528, 0, 8)))
 				if v29 == int64(-1) {
 					for {
-						v37 = F___pthread_cond_timedwait(m, int32(27587204), int32(27587176), int32(0))
+						v37 = F___pthread_cond_timedwait(m, int32(27589380), int32(27589352), int32(0))
 						mBase = m.M
-						v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27587352, 0, 8)))
+						v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27589528, 0, 8)))
 						if v39 == int64(-1) {
 							continue
 						} else {
@@ -777,7 +777,7 @@ func F__ZL28start_binlog_prealloc_threadv(m *base.Module) {
 					}
 				} else {
 				}
-				v45 = F___pthread_mutex_unlock(m, int32(27587176))
+				v45 = F___pthread_mutex_unlock(m, int32(27589352))
 				mBase = m.M
 				m.G0 = v5 + int32(16)
 				return
@@ -1061,7 +1061,7 @@ func F__ZL28store_key_cache_table_recordP3THDP5TABLEPKcmP12st_key_cachejj(m *bas
 				}
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 116, 4)))
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4)))
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 48, 4)))
 				v35 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32) int32)(m, v30, l2, l3, v32)

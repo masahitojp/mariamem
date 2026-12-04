@@ -279,7 +279,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				} else {
 					v66 = int32(256)
 				}
-				if v49 == int32(18519724) {
+				if v49 == int32(18521900) {
 					v70 = v66
 				} else {
 					v70 = int32(0)
@@ -291,7 +291,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4)))
 				v79 = base.B2i32(v30 == v74) | base.B2i32(v76 != int32(0))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 1))) = uint8(v79)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744223), v49, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v49, v30, v47)
 				mBase = m.M
 				v87 = m.ExcPending
 				if v87 != 0 {
@@ -330,7 +330,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				} else {
 					v66 = int32(256)
 				}
-				if v49 == int32(18519724) {
+				if v49 == int32(18521900) {
 					v70 = v66
 				} else {
 					v70 = int32(0)
@@ -342,7 +342,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4)))
 				v79 = base.B2i32(v30 == v74) | base.B2i32(v76 != int32(0))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 1))) = uint8(v79)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744223), v49, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v49, v30, v47)
 				mBase = m.M
 				v87 = m.ExcPending
 				if v87 != 0 {

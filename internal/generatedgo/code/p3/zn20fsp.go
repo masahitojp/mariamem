@@ -169,7 +169,7 @@ L18:
 	goto L19
 L19:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8487119), int32(8704347), int32(534))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8487119), int32(8704502), int32(534))
 	mBase = m.M
 	v82 = m.ExcPending
 	if v82 != 0 {
@@ -284,7 +284,7 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 		mBase = m.M
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 		if v9 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822893), int32(8704347), int32(277))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
 			mBase = m.M
 			v62 = m.ExcPending
 			if v62 != 0 {
@@ -364,7 +364,7 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 		v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 712, 4)))
 		if v49 != 0 {
 			if l1 != v49 {
-				F__Z15sql_print_errorPKcz(m, int32(8830094), int32(0))
+				F__Z15sql_print_errorPKcz(m, int32(8831824), int32(0))
 				mBase = m.M
 				v54 = m.ExcPending
 				if v54 != 0 {

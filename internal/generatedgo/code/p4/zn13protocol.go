@@ -89,7 +89,7 @@ func F__ZN13Protocol_text11store_floatEfj(m *base.Module, l0 int32, l1 float32, 
 			} else {
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 4, 4)))
-				v34 = m.T0[v33].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v21, v20, int32(18519836), v23)
+				v34 = m.T0[v33].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v21, v20, int32(18522012), v23)
 				mBase = m.M
 				v35 = m.ExcPending
 				if v35 != 0 {

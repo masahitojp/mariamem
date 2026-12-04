@@ -358,7 +358,7 @@ L19:
 	;
 	v90 = int32(0)
 	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 732, 4)))
-	v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v100 = v97 + v99
 	v101 = int32(-10)
 	v102 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 97, 2))))
@@ -441,7 +441,7 @@ L28:
 	v143 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 0, 1))))
 	v147 = v143&int32(240) | int32(4)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 0, 1))) = uint8(v147)
-	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 732, 4)))
 	v154 = int32(0)
 	v155 = v129
@@ -670,12 +670,12 @@ func F__ZN7Session7closeIOEi(m *base.Module, l0 int32, l1 int32) {
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 				if v25 == int32(0) {
 				} else {
-					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v29 == int32(0) {
 					} else {
 						v33 = F_malloc_usable_size(m, v25)
 						mBase = m.M
-						v36 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v33))
+						v36 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v33))
 					}
 				}
 				F_dlfree(m, v25)
@@ -717,12 +717,12 @@ func F__ZN7Session7closeIOEi(m *base.Module, l0 int32, l1 int32) {
 				v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 0, 4)))
 				if v72 == int32(0) {
 				} else {
-					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v76 == int32(0) {
 					} else {
 						v80 = F_malloc_usable_size(m, v72)
 						mBase = m.M
-						v83 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v80))
+						v83 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v80))
 					}
 				}
 				F_dlfree(m, v72)

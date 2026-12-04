@@ -21,7 +21,7 @@ func F__ZN9sp_cursorD0Ev(m *base.Module, l0 int32) {
 	var v24 int64
 	_ = v24
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17032996)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17035172)
 	F__ZN9sp_cursor7destroyEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending
@@ -41,12 +41,12 @@ func F__ZN9sp_cursorD0Ev(m *base.Module, l0 int32) {
 	} else {
 		if l0 == int32(0) {
 		} else {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v17 == int32(0) {
 			} else {
 				v21 = F_malloc_usable_size(m, l0)
 				mBase = m.M
-				v24 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v21))
+				v24 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v21))
 			}
 		}
 		F_dlfree(m, l0)

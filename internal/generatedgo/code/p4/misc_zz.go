@@ -33,7 +33,7 @@ func F__ZZN18Rows_event_factory3getI21Delete_rows_log_eventEES_vENUlP3THDP5TABLE
 	var v34 int32
 	_ = v34
 	v7 = m.G0
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470960, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473136, 0, 4)))
 	v12 = F_my_malloc(m, int32(200), int32(24))
 	mBase = m.M
 	v13 = m.ExcPending
@@ -103,7 +103,7 @@ func F__ZZN18Rows_event_factory3getI21Delete_rows_log_eventEES_vENUlP3THDP5TABLE
 				return int32(0)
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16752664)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16754840)
 			return v16
 		}
 	}

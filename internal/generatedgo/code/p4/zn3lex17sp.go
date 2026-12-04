@@ -56,7 +56,7 @@ func F__ZN3LEX17sp_exit_statementEP3THDPK25st_mysql_const_lex_stringP4ItemRS3_(m
 			} else {
 				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v20
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8728371)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8728596)
 				F_my_error(m, int32(1308), int32(0), v10)
 				mBase = m.M
 				v27 = m.ExcPending
@@ -71,7 +71,7 @@ func F__ZN3LEX17sp_exit_statementEP3THDPK25st_mysql_const_lex_stringP4ItemRS3_(m
 		} else {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v20
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8728371)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8728596)
 			F_my_error(m, int32(1308), int32(0), v10)
 			mBase = m.M
 			v27 = m.ExcPending

@@ -192,7 +192,7 @@ func F__ZN14partition_info19add_named_partitionEPKcm(m *base.Module, l0 int32, l
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 168, 4)))
 			if v24 == int32(0) {
-				v50 = int32(8951523)
+				v50 = int32(8953159)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v50
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = l1
 				F_my_error(m, int32(1735), int32(0), v10)
@@ -516,7 +516,7 @@ func F__ZN14partition_info25set_up_default_partitionsEP3THDP7handlerP14HA_CREATE
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 316, 4)))
 	switch v18 - int32(1) {
 	case 0:
-		v48 = int32(8782930)
+		v48 = int32(8783398)
 		goto L3
 	case 1:
 		goto L5
@@ -549,7 +549,7 @@ L3:
 	}
 L4:
 	;
-	v48 = int32(8724234)
+	v48 = int32(8724459)
 	goto L3
 L5:
 	;
@@ -778,7 +778,7 @@ L38:
 	;
 	v136 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 24, 4))) = v136
-	v138 = int32(18584248)
+	v138 = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 4, 4))) = v138
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 12, 4))) = v136
 	v142 = int64(0)
@@ -852,7 +852,7 @@ L46:
 L47:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 4, 4))) = v124
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(18586424)
 	v193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v193)), 0, 4))) = v176
 	v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
@@ -895,7 +895,7 @@ L49:
 	}
 L50:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 56, 8))) = int64(8598480012)
+	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 56, 8))) = int64(8598480031)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 104, 4))) = int32(1)
 	goto L48
 L51:

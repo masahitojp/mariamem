@@ -270,7 +270,7 @@ func F__ZL14myisammrg_initPv(m *base.Module, l0 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(13019)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = int32(10)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(13020)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(18761128)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(18763304)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(256)
 	return int32(0)
 }
@@ -1040,7 +1040,7 @@ L31:
 L32:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v16 + int32(16)
-	F_my_printf_error(m, int32(1064), int32(8904058), int32(0), v16)
+	F_my_printf_error(m, int32(1064), int32(8905788), int32(0), v16)
 	mBase = m.M
 	v909 = m.ExcPending
 	if v909 != 0 {
@@ -2523,17 +2523,17 @@ func F__ZL14vcol_type_name19enum_vcol_info_type(m *base.Module, l0 int32) int32 
 	_ = v13
 	switch l0 {
 	case 0, 1, 6:
-		v13 = int32(8738894)
+		v13 = int32(8739119)
 		return v13
 	case 2:
-		return int32(8728343)
+		return int32(8728568)
 	case 3, 4:
-		return int32(8763961)
+		return int32(8764256)
 	case 5:
-		return int32(8765438)
+		return int32(8765733)
 	default:
 		if l0 == int32(127) {
-			return int32(8791882)
+			return int32(8792350)
 		} else {
 			v13 = int32(0)
 			return v13

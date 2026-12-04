@@ -338,7 +338,7 @@ func F_ft_boolean_find_relevance(m *base.Module, l0 int32, l1 int32, l2 int32) f
 	}
 L1:
 	;
-	v27 = int32(18542096)
+	v27 = int32(18544272)
 	goto L3
 L2:
 	;
@@ -1063,7 +1063,7 @@ func F_ft_get_word(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 	v12 = m.G0
 	v14 = v12 - int32(16)
 	m.G0 = v14
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539908, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542084, 0, 4)))
 	v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 1))))
 	if v19 != int32(32) {
 		goto L1
@@ -1184,7 +1184,7 @@ L18:
 L19:
 	;
 	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 16, 4)))
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539908, 0, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542084, 0, 4)))
 	v74 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 11, 1))))
 	if v74 == v68 {
 		goto L23
@@ -1251,7 +1251,7 @@ L29:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v52 + int32(1)
 	v90 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 1))))
-	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539908, 0, 4)))
+	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542084, 0, 4)))
 	v93 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 10, 1))))
 	if v90 == v93 {
 		goto L33
@@ -1435,7 +1435,7 @@ L62:
 	goto L15
 L63:
 	;
-	v246 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539896, 0, 4)))
+	v246 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542072, 0, 4)))
 	if base.Ui32(v246) <= base.Ui32(v241) {
 		goto L85
 	} else {
@@ -1448,7 +1448,7 @@ L64:
 	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 4))) = v174 - v224
 	v227 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 0, 1))))
-	v229 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539908, 0, 4)))
+	v229 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542084, 0, 4)))
 	v230 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v229)), 8, 1))))
 	v231 = base.B2i32(v227 == v230)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 13, 1))) = uint8(v231)
@@ -1572,7 +1572,7 @@ L83:
 	goto L5
 L84:
 	;
-	v264 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539900, 0, 4)))
+	v264 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542076, 0, 4)))
 	if base.Ui32(v264) <= base.Ui32(v241) {
 		goto L8
 	} else {
@@ -1615,7 +1615,7 @@ L89:
 	goto L87
 L90:
 	;
-	v261 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539900, 0, 4)))
+	v261 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542076, 0, 4)))
 	if base.Ui32(v241) < base.Ui32(v261) {
 		goto L83
 	} else {

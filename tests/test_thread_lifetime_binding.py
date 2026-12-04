@@ -48,7 +48,7 @@ def test_bound_function_change_is_rejected(old_name, locations):
         binding.apply(path, text.replace(body, changed_body, 1), locations)
 
 
-@pytest.mark.parametrize('old_name,address', [('Fn151', '18771404'), ('Fn521', '18769985')])
+@pytest.mark.parametrize('old_name,address', [('Fn151', '18773580'), ('Fn521', '18772161')])
 @pytest.mark.parametrize('earlier_same_literal', [False, True])
 def test_another_address_relocation_is_not_accepted(old_name, address, earlier_same_literal, locations):
     path, name, _, _ = next(row for row in binding.function_bindings(locations) if row[2] == old_name)

@@ -56,7 +56,7 @@ func F__ZNK17Sys_var_timestamp23on_check_access_sessionEP3THD(m *base.Module, l0
 	v4 = m.G0
 	v6 = v4 - int32(1056)
 	m.G0 = v6
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396160, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398336, 0, 4)))
 	switch v9 {
 	case 0:
 		v74 = v3
@@ -74,7 +74,7 @@ L1:
 	return v74
 L2:
 	;
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18631600))), 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32)+int32(18633776))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 20, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = v14
 	v22 = int32(16)
@@ -110,7 +110,7 @@ L7:
 	;
 	v31 = v6 + int32(1055)
 	v32 = v6 + int32(32)
-	v34 = int32(8801369)
+	v34 = int32(8801837)
 	goto L8
 L8:
 	;

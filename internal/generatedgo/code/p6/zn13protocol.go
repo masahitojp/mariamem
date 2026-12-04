@@ -182,7 +182,7 @@ func F__ZN13Protocol_text10store_longEx(m *base.Module, l0 int32, l1 int64) int3
 		} else {
 			v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 4, 4)))
-			v94 = m.T0[v93].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v81, int32(18519836), v83)
+			v94 = m.T0[v93].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v81, int32(18522012), v83)
 			mBase = m.M
 			v97 = m.ExcPending
 			if v97 != 0 {
@@ -271,7 +271,7 @@ func F__ZN13Protocol_text12store_doubleEdj(m *base.Module, l0 int32, l1 float64,
 			} else {
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
-				v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v16, v15, int32(18519836), v18)
+				v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v16, v15, int32(18522012), v18)
 				mBase = m.M
 				v30 = m.ExcPending
 				if v30 != 0 {
@@ -320,7 +320,7 @@ func F__ZN13Protocol_text9store_strEPKcmPK15charset_info_stS4_(m *base.Module, l
 			return v28
 		}
 	} else {
-		if l4 == int32(18519724) {
+		if l4 == int32(18521900) {
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 4)))
 			v28 = m.T0[v27].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
@@ -332,7 +332,7 @@ func F__ZN13Protocol_text9store_strEPKcmPK15charset_info_stS4_(m *base.Module, l
 				return v28
 			}
 		} else {
-			if l3 == int32(18519724) {
+			if l3 == int32(18521900) {
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 4)))
 				v28 = m.T0[v27].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)

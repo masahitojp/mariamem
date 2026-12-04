@@ -77,7 +77,7 @@ func F__ZN14Field_datetime5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32
 	base.MemoryFill(m, v10+int32(48), int32(0), int32(516))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 576, 1))) = uint8(v3)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 568, 8))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 48, 4))) = int32(16058420)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 48, 4))) = int32(16060548)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v21 != 0 {
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 32, 4)))
@@ -164,7 +164,7 @@ func F__ZN14Field_datetime5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32
 			} else {
 				v81 = int32(1265)
 			}
-			F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v81, v10+int32(48), int32(8634776))
+			F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v81, v10+int32(48), int32(8634795))
 			mBase = m.M
 			v86 = m.ExcPending
 			if v86 != 0 {
@@ -188,7 +188,7 @@ func F__ZN14Field_datetime5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32
 		if v94 != 0 {
 			return int32(0)
 		} else {
-			v98 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v69, v10+int32(48), int32(8634776))
+			v98 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v69, v10+int32(48), int32(8634795))
 			mBase = m.M
 			v99 = m.ExcPending
 			if v99 != 0 {
@@ -323,7 +323,7 @@ func F__ZN14Field_longlong5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 			} else {
 				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4)))
 				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
-				v50 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533677), base.B2i32(l1 == v44)|base.B2i32(v46 == int32(33)), l3, l1, l2, v44)
+				v50 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l1 == v44)|base.B2i32(v46 == int32(33)), l3, l1, l2, v44)
 				mBase = m.M
 				v51 = m.ExcPending
 				if v51 != 0 {

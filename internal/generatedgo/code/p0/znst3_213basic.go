@@ -239,7 +239,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEE4swapERS3_(m *base.Module,
 	v20 = l0 + int32(4)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = v21
-	if v21 != int32(27462352) {
+	if v21 != int32(27464528) {
 		v27 = base.AtomicRmwAdd32(m, v21, int32(4), int32(1))
 	} else {
 	}
@@ -581,7 +581,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE(m *ba
 	if v7 != 0 {
 		return
 	} else {
-		v9 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, l1, int32(27462544))
+		v9 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, l1, int32(27464720))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
@@ -612,12 +612,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE(m *ba
 							} else {
 								if v34 == int32(0) {
 								} else {
-									v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+									v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 									if v40 == int32(0) {
 									} else {
 										v44 = F_malloc_usable_size(m, v34)
 										mBase = m.M
-										v47 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v44))
+										v47 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v44))
 									}
 								}
 								F_dlfree(m, v34)
@@ -2183,7 +2183,7 @@ func F__ZNSt3__213basic_istreamIcNS_11char_traitsIcEEErsERe(m *base.Module, l0 i
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24-int32(12))), 0, 4)))
 			v31 = F__ZNSt3__26localeC1ERKS0_(m, v8+int32(4), l0+v27+int32(28))
 			mBase = m.M
-			v35 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8+int32(4), int32(27462200))
+			v35 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8+int32(4), int32(27464376))
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {
@@ -2561,7 +2561,7 @@ func F__ZNSt3__213basic_istreamIcNS_11char_traitsIcEEErsERl(m *base.Module, l0 i
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24-int32(12))), 0, 4)))
 			v31 = F__ZNSt3__26localeC1ERKS0_(m, v8+int32(4), l0+v27+int32(28))
 			mBase = m.M
-			v35 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8+int32(4), int32(27462200))
+			v35 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8+int32(4), int32(27464376))
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {
@@ -2949,7 +2949,7 @@ func F__ZNSt3__213basic_istreamIcNS_11char_traitsIcEEErsERs(m *base.Module, l0 i
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22-int32(12))), 0, 4)))
 			v29 = F__ZNSt3__26localeC1ERKS0_(m, v8, l0+v25+int32(28))
 			mBase = m.M
-			v31 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8, int32(27462200))
+			v31 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8, int32(27464376))
 			mBase = m.M
 			v32 = m.ExcPending
 			if v32 != 0 {
@@ -3438,7 +3438,7 @@ func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IeEERS
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22-v20)), 0, 4)))
 			v29 = F__ZNSt3__26localeC1ERKS0_(m, v11+v20, l0+v25+int32(28))
 			mBase = m.M
-			v33 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27462216))
+			v33 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27464392))
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {
@@ -3817,7 +3817,7 @@ func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IeEERS
 					} else {
 						v62 = F__ZNSt3__26localeC1ERKS0_(m, v11+int32(12), v52+int32(28))
 						mBase = m.M
-						v66 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27462536))
+						v66 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27464712))
 						mBase = m.M
 						v67 = m.ExcPending
 						if v67 != 0 {
@@ -4535,7 +4535,7 @@ func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE25__put_num_integer_promot
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4)))
 			v30 = F__ZNSt3__26localeC1ERKS0_(m, v11+int32(12), v24+int32(28))
 			mBase = m.M
-			v34 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27462224))
+			v34 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27464400))
 			mBase = m.M
 			v35 = m.ExcPending
 			if v35 != 0 {
@@ -4920,7 +4920,7 @@ func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE25__put_num_integer_promot
 					} else {
 						v63 = F__ZNSt3__26localeC1ERKS0_(m, v11+int32(12), v53+int32(28))
 						mBase = m.M
-						v67 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27462528))
+						v67 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v11+int32(12), int32(27464704))
 						mBase = m.M
 						v68 = m.ExcPending
 						if v68 != 0 {
@@ -5674,7 +5674,7 @@ func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE9__put_numB8ne200100IdEERS
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21-v19)), 0, 4)))
 			v28 = F__ZNSt3__26localeC1ERKS0_(m, v10+v19, l0+v24+int32(28))
 			mBase = m.M
-			v32 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27462224))
+			v32 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27464400))
 			mBase = m.M
 			v33 = m.ExcPending
 			if v33 != 0 {
@@ -6053,7 +6053,7 @@ func F__ZNSt3__213basic_ostreamIwNS_11char_traitsIwEEE9__put_numB8ne200100IdEERS
 					} else {
 						v61 = F__ZNSt3__26localeC1ERKS0_(m, v10+int32(12), v51+int32(28))
 						mBase = m.M
-						v65 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27462528))
+						v65 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27464704))
 						mBase = m.M
 						v66 = m.ExcPending
 						if v66 != 0 {

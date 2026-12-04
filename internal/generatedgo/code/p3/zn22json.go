@@ -36,7 +36,7 @@ func F__ZN22Json_schema_ex_maximum14handle_keywordEP3THDP11st_mem_rootP16st_json
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4))) = int32(0)
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v14 != int32(4) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8571098)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8571117)
 		F_my_error(m, int32(4193), int32(0), v10)
 		mBase = m.M
 		v24 = m.ExcPending
@@ -95,7 +95,7 @@ func F__ZN22Json_schema_ex_minimum14handle_keywordEP3THDP11st_mem_rootP16st_json
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4))) = int32(0)
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v14 != int32(4) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8571123)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8571142)
 		F_my_error(m, int32(4193), int32(0), v10)
 		mBase = m.M
 		v24 = m.ExcPending
@@ -454,7 +454,7 @@ L3:
 	}
 L4:
 	;
-	v31 = F__ZN6String6appendEPKcm(m, l3, int32(8896039), int32(9))
+	v31 = F__ZN6String6appendEPKcm(m, l3, int32(8897769), int32(9))
 	mBase = m.M
 	v32 = m.ExcPending
 	if v32 != 0 {
@@ -481,7 +481,7 @@ L6:
 L7:
 	;
 	v392 = int32(1)
-	v395 = F__ZN6String6appendEPKcm(m, l3, int32(8895429), v392)
+	v395 = F__ZN6String6appendEPKcm(m, l3, int32(8897159), v392)
 	mBase = m.M
 	v396 = m.ExcPending
 	if v396 != 0 {
@@ -572,7 +572,7 @@ L21:
 	goto L23
 L22:
 	;
-	v91 = F__ZN6String6appendEPKcm(m, l3, int32(8929302), int32(2))
+	v91 = F__ZN6String6appendEPKcm(m, l3, int32(8930938), int32(2))
 	mBase = m.M
 	v92 = m.ExcPending
 	if v92 != 0 {
@@ -625,7 +625,7 @@ L29:
 	goto L30
 L30:
 	;
-	v331 = F__ZN6String6appendEPKcm(m, l3, int32(8925989), int32(12))
+	v331 = F__ZN6String6appendEPKcm(m, l3, int32(8927625), int32(12))
 	mBase = m.M
 	v332 = m.ExcPending
 	if v332 != 0 {
@@ -713,7 +713,7 @@ L38:
 	}
 L39:
 	;
-	v265 = F__ZNK17Json_table_column11On_response5printEPKcP6String(m, v43+int32(88), int32(8717442), l3)
+	v265 = F__ZNK17Json_table_column11On_response5printEPKcP6String(m, v43+int32(88), int32(8717597), l3)
 	mBase = m.M
 	v266 = m.ExcPending
 	if v266 != 0 {
@@ -736,7 +736,7 @@ L40:
 	}
 L41:
 	;
-	v131 = F__ZN6String6appendEPKcm(m, l3, int32(8717551), int32(14))
+	v131 = F__ZN6String6appendEPKcm(m, l3, int32(8717706), int32(14))
 	mBase = m.M
 	v132 = m.ExcPending
 	if v132 != 0 {
@@ -779,7 +779,7 @@ L45:
 	}
 L46:
 	;
-	v147 = F__ZN6String6appendEPKcm(m, l3, int32(8925770), int32(6))
+	v147 = F__ZN6String6appendEPKcm(m, l3, int32(8927406), int32(6))
 	mBase = m.M
 	v148 = m.ExcPending
 	if v148 != 0 {
@@ -910,7 +910,7 @@ L64:
 	}
 L65:
 	;
-	v205 = F__ZN6String6appendEPKcm(m, l3, int32(8925347), int32(9))
+	v205 = F__ZN6String6appendEPKcm(m, l3, int32(8926983), int32(9))
 	mBase = m.M
 	v206 = m.ExcPending
 	if v206 != 0 {
@@ -951,14 +951,14 @@ L68:
 L69:
 	;
 	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 104, 4)))
-	if v213 == int32(18519724) {
+	if v213 == int32(18521900) {
 		goto L62
 	} else {
 		goto L70
 	}
 L70:
 	;
-	v218 = F__ZN6String6appendEPKcm(m, l3, int32(8926056), int32(9))
+	v218 = F__ZN6String6appendEPKcm(m, l3, int32(8927692), int32(9))
 	mBase = m.M
 	v219 = m.ExcPending
 	if v219 != 0 {
@@ -1000,11 +1000,11 @@ L74:
 	goto L62
 L75:
 	;
-	v233 = int32(8925995)
+	v233 = int32(8927631)
 	goto L77
 L76:
 	;
-	v233 = int32(8925975)
+	v233 = int32(8927611)
 	goto L77
 L77:
 	;
@@ -1113,7 +1113,7 @@ L89:
 	}
 L90:
 	;
-	v270 = F__ZNK17Json_table_column11On_response5printEPKcP6String(m, v43+int32(80), int32(8742126), l3)
+	v270 = F__ZNK17Json_table_column11On_response5printEPKcP6String(m, v43+int32(80), int32(8742351), l3)
 	mBase = m.M
 	v271 = m.ExcPending
 	if v271 != 0 {

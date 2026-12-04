@@ -36,9 +36,9 @@ func F__ZN8MDL_lock19lf_hash_initializerEP10st_lf_hashPvPKv(m *base.Module, l0 i
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v14
 	v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 1))))
 	if v18 == int32(1) {
-		v21 = int32(18767360)
+		v21 = int32(18769536)
 	} else {
-		v21 = int32(18767364)
+		v21 = int32(18769540)
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 632, 4))) = v21
 	return
@@ -68,7 +68,7 @@ func F__ZN8MDL_lock20lf_alloc_constructorEPh(m *base.Module, l0 int32) {
 	_ = v45
 	v2 = int32(0)
 	v3, v3__h = 0x0, 0x0
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v8 = l0 + v7
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 496, 8))) = int64(0)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 492, 2))) = uint16(v2)

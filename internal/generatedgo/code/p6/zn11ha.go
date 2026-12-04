@@ -732,7 +732,7 @@ L3:
 	v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10452, 1))))
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4)))
 	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 4, 4)))
-	v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619056, 0, 1))))
+	v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621232, 0, 1))))
 	if v57 != 0 {
 		goto L19
 	} else {
@@ -748,7 +748,7 @@ L4:
 	}
 L5:
 	;
-	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619058, 0, 1))))
+	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621234, 0, 1))))
 	if v15 == int32(1) {
 		goto L7
 	} else {
@@ -950,7 +950,7 @@ L32:
 	}
 L33:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8789404), int32(8706011), int32(17132))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8789872), int32(8706166), int32(17132))
 	mBase = m.M
 	v96 = m.ExcPending
 	if v96 != 0 {
@@ -1073,7 +1073,7 @@ L51:
 	}
 L52:
 	;
-	v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55<<(uint(int32(2))%32))), 27473744, 4)))
+	v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55<<(uint(int32(2))%32))), 27475920, 4)))
 	goto L53
 L53:
 	;
@@ -1298,7 +1298,7 @@ L4:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v48
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v47
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = l1
-	F__Z15sql_print_errorPKcz(m, int32(8511037), v10)
+	F__Z15sql_print_errorPKcz(m, int32(8511056), v10)
 	mBase = m.M
 	v56 = m.ExcPending
 	if v56 != 0 {
@@ -1399,7 +1399,7 @@ L18:
 	goto L4
 L19:
 	;
-	v47 = int32(8760815)
+	v47 = int32(8761110)
 	goto L4
 L20:
 	;
@@ -1889,7 +1889,7 @@ func F__ZN11ha_innobase21multi_range_read_nextEPPv(m *base.Module, l0 int32, l1 
 	}
 }
 func F__ZN11ha_innobase24keys_to_use_for_scanningEv(m *base.Module, l0 int32) int32 {
-	return int32(27400488)
+	return int32(27402664)
 }
 func F__ZN11ha_innobase5cloneEPKcP11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M

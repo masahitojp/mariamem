@@ -12,7 +12,7 @@ func F__ZNSt11logic_errorC2ERKS_(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v5
 	var v11 int32
 	_ = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8961272)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v5
 	v11 = base.AtomicRmwAdd32(m, v5-int32(4), int32(0), int32(1))
@@ -55,12 +55,12 @@ func F__ZNSt11logic_erroraSERKS_(m *base.Module, l0 int32, l1 int32) int32 {
 		v22 = v4 - int32(12)
 		if v22 == int32(0) {
 		} else {
-			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v26 == int32(0) {
 			} else {
 				v30 = F_malloc_usable_size(m, v22)
 				mBase = m.M
-				v33 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v30))
+				v33 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v30))
 			}
 		}
 		F_dlfree(m, v22)
@@ -76,7 +76,7 @@ func F__ZNSt16nested_exceptionC2Ev(m *base.Module, l0 int32) int32 {
 	_ = v4
 	var v7 int32
 	_ = v7
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963036)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965164)
 	v4 = F___cxa_current_primary_exception(m)
 	mBase = m.M
 	v7 = m.ExcPending

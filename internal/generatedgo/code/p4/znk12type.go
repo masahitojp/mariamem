@@ -53,14 +53,14 @@ func F__ZNK12Type_handler11make_outvarEP3THDRK16Lex_ident_sys_stRK16sp_rcontext_
 			if v13 == int32(0) {
 				v39 = v8
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16900372)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16902548)
 				v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = int32(1)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 8))) = v27
 				v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4))) = l4
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4))) = l0
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16781136)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(16783312)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 8))) = v31
 				v39 = v13
 			}
@@ -395,7 +395,7 @@ func F__ZNK12Type_handler22print_item_value_csstrEP3THDP4ItemP6String(m *base.Mo
 									return int32(0)
 								}
 							} else {
-								v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8911099), int32(10))
+								v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912735), int32(10))
 								mBase = m.M
 								v76 = m.ExcPending
 								if v76 != 0 {
@@ -673,7 +673,7 @@ func F__ZNK12Type_handler22print_item_value_csstrEP3THDP4ItemP6String(m *base.Mo
 								return int32(0)
 							}
 						} else {
-							v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8911099), int32(10))
+							v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912735), int32(10))
 							mBase = m.M
 							v76 = m.ExcPending
 							if v76 != 0 {
@@ -923,7 +923,7 @@ func F__ZNK12Type_handler7versionEv(m *base.Module, l0 int32, l1 int32) {
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16949808, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16951984, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }

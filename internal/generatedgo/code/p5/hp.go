@@ -234,8 +234,8 @@ func F_hp_close(m *base.Module, l0 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 160, 4))) = int32(0)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 384, 4)))
 	if v6 != 0 {
-		v7 = int32(27748292)
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748292, 0, 4)))
+		v7 = int32(27750468)
+		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750468, 0, 4)))
 		v11 = l0 + int32(376)
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
@@ -250,7 +250,7 @@ func F_hp_close(m *base.Module, l0 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v19
 		} else {
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748292, 0, 4))) = v18
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750468, 0, 4))) = v18
 	} else {
 	}
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))

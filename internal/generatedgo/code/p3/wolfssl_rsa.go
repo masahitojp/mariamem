@@ -1679,7 +1679,7 @@ func F_wolfSSL_RSA_get0_factors(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	return
 }
 func F_wolfSSL_RSA_get_default_method(m *base.Module) int32 {
-	return int32(18524860)
+	return int32(18527036)
 }
 func F_wolfSSL_RSA_private_decrypt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	mBase := m.M
@@ -3614,7 +3614,7 @@ L132:
 	}
 L133:
 	;
-	v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v270 != 0 {
 		goto L134
 	} else {
@@ -3622,14 +3622,14 @@ L133:
 	}
 L134:
 	;
-	v297 = int32(18995684)
+	v297 = int32(18997860)
 	goto L129
 L135:
 	;
 	goto L136
 L136:
 	;
-	v275 = F___pthread_mutex_lock(m, int32(18995844))
+	v275 = F___pthread_mutex_lock(m, int32(18998020))
 	mBase = m.M
 	if v275 != 0 {
 		goto L138
@@ -3656,7 +3656,7 @@ L140:
 	goto L137
 L141:
 	;
-	v280 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v280 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v280 != 0 {
 		goto L144
 	} else {
@@ -3667,7 +3667,7 @@ L142:
 	goto L143
 L143:
 	;
-	v293 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v293 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v293 == int32(0) {
 		goto L2
 	} else {
@@ -3675,12 +3675,12 @@ L143:
 	}
 L144:
 	;
-	v290 = F___pthread_mutex_unlock(m, int32(18995844))
+	v290 = F___pthread_mutex_unlock(m, int32(18998020))
 	mBase = m.M
 	goto L149
 L145:
 	;
-	v282 = F_wc_InitRng(m, int32(18995684))
+	v282 = F_wc_InitRng(m, int32(18997860))
 	mBase = m.M
 	v283 = m.ExcPending
 	if v283 != 0 {
@@ -3697,7 +3697,7 @@ L146:
 	}
 L147:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 	goto L144
 L148:
 	;
@@ -3710,7 +3710,7 @@ L151:
 	goto L148
 L152:
 	;
-	v297 = int32(18995684)
+	v297 = int32(18997860)
 	goto L129
 L153:
 	;
@@ -4806,7 +4806,7 @@ L136:
 	goto L137
 L137:
 	;
-	v294 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v294 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v294 != 0 {
 		goto L138
 	} else {
@@ -4814,7 +4814,7 @@ L137:
 	}
 L138:
 	;
-	v322 = int32(18995684)
+	v322 = int32(18997860)
 	v323 = v278
 	goto L131
 L139:
@@ -4822,7 +4822,7 @@ L139:
 	goto L140
 L140:
 	;
-	v299 = F___pthread_mutex_lock(m, int32(18995844))
+	v299 = F___pthread_mutex_lock(m, int32(18998020))
 	mBase = m.M
 	if v299 != 0 {
 		goto L142
@@ -4849,7 +4849,7 @@ L144:
 	goto L141
 L145:
 	;
-	v304 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v304 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v304 != 0 {
 		goto L148
 	} else {
@@ -4860,7 +4860,7 @@ L146:
 	goto L147
 L147:
 	;
-	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v317 == int32(0) {
 		v862 = int32(0)
 		goto L130
@@ -4869,12 +4869,12 @@ L147:
 	}
 L148:
 	;
-	v314 = F___pthread_mutex_unlock(m, int32(18995844))
+	v314 = F___pthread_mutex_unlock(m, int32(18998020))
 	mBase = m.M
 	goto L153
 L149:
 	;
-	v306 = F_wc_InitRng(m, int32(18995684))
+	v306 = F_wc_InitRng(m, int32(18997860))
 	mBase = m.M
 	v307 = m.ExcPending
 	if v307 != 0 {
@@ -4891,7 +4891,7 @@ L150:
 	}
 L151:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 	goto L148
 L152:
 	;
@@ -4904,7 +4904,7 @@ L155:
 	goto L152
 L156:
 	;
-	v322 = int32(18995684)
+	v322 = int32(18997860)
 	v323 = v278
 	goto L131
 L157:
@@ -7139,7 +7139,7 @@ L549:
 	}
 L550:
 	;
-	v792 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v785<<(uint(int32(2))%32)+int32(15988176))), 0, 4)))
+	v792 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v785<<(uint(int32(2))%32)+int32(15990304))), 0, 4)))
 	v793 = v792
 	goto L552
 L551:
@@ -7233,7 +7233,7 @@ L566:
 	}
 L567:
 	;
-	v825 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v820+int32(15987152))), 0, 1))))
+	v825 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v820+int32(15989280))), 0, 1))))
 	v826 = v825
 	goto L569
 L568:

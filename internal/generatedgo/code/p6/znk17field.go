@@ -87,7 +87,7 @@ func F__ZNK17Field_assoc_array14element_by_keyEP3THDP6String(m *base.Module, l0 
 		m.G0 = v7 + int32(32)
 		return v91
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = int32(18519724)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = int32(18521900)
 		v13, v13__h = 0x0, 0x0
 		base.Simd_p_v128_store(m, v7, int32(12), v13, v13__h)
 		v16 = int32(0)
@@ -341,7 +341,7 @@ func F__ZNK17Field_assoc_array14element_by_keyEP3THDP6String(m *base.Module, l0 
 									}
 								}
 							} else {
-								v70 = F___dynamic_cast(m, v64, int32(16884552), int32(16277932), int32(-2))
+								v70 = F___dynamic_cast(m, v64, int32(16886728), int32(16280060), int32(-2))
 								mBase = m.M
 								v71 = m.ExcPending
 								if v71 != 0 {

@@ -726,7 +726,7 @@ func F__ZN13Item_func_mod6int_opEv(m *base.Module, l0 int32) int64 {
 								v107 = v70
 								return v107
 							} else {
-								v97 = int32(8792778)
+								v97 = int32(8793246)
 								F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v97)
 								mBase = m.M
 								v99 = m.ExcPending
@@ -742,7 +742,7 @@ func F__ZN13Item_func_mod6int_opEv(m *base.Module, l0 int32) int64 {
 								if v70 < int64(0) {
 									v82 = int64(-9223372036854775807 - 1)
 									if base.B2i32(v70 == v82) == int32(0) {
-										v97 = int32(8725797)
+										v97 = int32(8726022)
 										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v97)
 										mBase = m.M
 										v99 = m.ExcPending
@@ -764,7 +764,7 @@ func F__ZN13Item_func_mod6int_opEv(m *base.Module, l0 int32) int64 {
 									v107 = v70
 									return v107
 								} else {
-									v97 = int32(8725797)
+									v97 = int32(8726022)
 									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v97)
 									mBase = m.M
 									v99 = m.ExcPending
@@ -965,7 +965,7 @@ func F__ZN13Item_str_func17make_empty_resultEP6String(m *base.Module, l0 int32, 
 	if v3 == int32(0) {
 		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8))) = int64(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8951523)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8953159)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v6
 		return l1
 	} else {
@@ -1011,7 +1011,7 @@ func F__ZN13Item_sum_rank7cleanupEv(m *base.Module, l0 int32) {
 L1:
 	;
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
-	if v6 != int32(18584248) {
+	if v6 != int32(18586424) {
 		goto L4
 	} else {
 		goto L5
@@ -1072,7 +1072,7 @@ L10:
 	goto L11
 L11:
 	;
-	if v14 != int32(18584248) {
+	if v14 != int32(18586424) {
 		v10 = v14
 		goto L7
 	} else {
@@ -1098,7 +1098,7 @@ L16:
 	goto L15
 L17:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v28 == int32(0) {
 		goto L16
 	} else {
@@ -1108,7 +1108,7 @@ L18:
 	;
 	v32 = F_malloc_usable_size(m, v5)
 	mBase = m.M
-	v35 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v32))
+	v35 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v32))
 	goto L16
 L19:
 	;

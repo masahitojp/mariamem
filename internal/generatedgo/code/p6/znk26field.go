@@ -154,7 +154,7 @@ func F__ZNK26Field_varstring_compressed3cmpEPKhS1_(m *base.Module, l0 int32, l1 
 	v9 = m.G0
 	v11 = v9 - int32(48)
 	m.G0 = v11
-	v13 = int32(18519724)
+	v13 = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 4))) = v13
 	base.Simd_p_v128_store(m, v11, int32(28), v6, v6__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 44, 2))) = uint16(v4)
@@ -686,12 +686,12 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v27
 			if v23 != 0 {
-				v32 = int32(8536213)
+				v32 = int32(8536232)
 			} else {
 				v32 = int32(8412709)
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v32
-			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8866977), v12)
+			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868707), v12)
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {
@@ -700,7 +700,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v35
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 1882, 1))))
 				if v38&int32(3) == int32(0) {
-					v64 = F__ZN6String6appendEPKcm(m, l1, int32(8825317), int32(24))
+					v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
 					mBase = m.M
 					v65 = m.ExcPending
 					if v65 != 0 {
@@ -719,7 +719,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 						return
 					} else {
 						if v45 == int32(0) {
-							v64 = F__ZN6String6appendEPKcm(m, l1, int32(8825317), int32(24))
+							v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
 							mBase = m.M
 							v65 = m.ExcPending
 							if v65 != 0 {
@@ -739,7 +739,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 							} else {
 								v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 12, 1))))
 								if v53&int32(16) == int32(0) {
-									v64 = F__ZN6String6appendEPKcm(m, l1, int32(8825317), int32(24))
+									v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
 									mBase = m.M
 									v65 = m.ExcPending
 									if v65 != 0 {
@@ -755,7 +755,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 									if v61 != 0 {
 										return
 									} else {
-										v64 = F__ZN6String6appendEPKcm(m, l1, int32(8825317), int32(24))
+										v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
 										mBase = m.M
 										v65 = m.ExcPending
 										if v65 != 0 {

@@ -92,7 +92,7 @@ class DictionarySourceTests(unittest.TestCase):
                     tree.mkdir(parents=True)
                     if target.name == 'mariadb':
                         for name, data in {
-                            guard.FILE: body, 'auth.h': b'auth', 'routine.h': b'routine',
+                            guard.FILE: body, 'auth.h': b'auth', 'routine.h': b'routine', 'stat.h': b'stat',
                             'wasm/CMakeLists.txt': b'  TARGET_LINK_OPTIONS(lite4mariadb-wasix PRIVATE\n',
                             'cmake/pcre.cmake': lock['inputs'][0]['url'].encode(),
                             'cmake/libfmt.cmake': lock['inputs'][1]['url'].encode(),
@@ -110,7 +110,8 @@ class DictionarySourceTests(unittest.TestCase):
                      patch.object(prepare_guest, 'instrument', return_value=[]), \
                      patch.object(prepare_guest, 'prepare_auth_source', return_value=[]), \
                      patch.object(prepare_guest, 'write_header', return_value='auth.h'), \
-                     patch.object(prepare_guest, 'prepare_routine_schema', return_value={'header': 'routine.h'}):
+                     patch.object(prepare_guest, 'prepare_routine_schema', return_value={'header': 'routine.h'}), \
+                     patch.object(prepare_guest, 'prepare_stat_schema', return_value={'header': 'stat.h'}):
                     manifest = prepare_guest.prepare(
                         root, lock, build, lambda _name: archive, features=[],
                         selected=guest_input if selected else None)

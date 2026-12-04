@@ -996,7 +996,7 @@ func F_ParseCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 280, 4))) = v64
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 308, 4))) = v23
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 336, 4))) = v23
-	v78 = F_GetASN_Items(m, int32(15940176), v34, int32(20), v40, l2, v23+int32(8), l3)
+	v78 = F_GetASN_Items(m, int32(15942304), v34, int32(20), v40, l2, v23+int32(8), l3)
 	mBase = m.M
 	v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 15, 1))))
 	if v80 != v40 {
@@ -1636,7 +1636,7 @@ L98:
 	v318 = v23 + int32(864)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 644, 4))) = v318
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 672, 4))) = v318
-	v330 = F_GetASN_Items(m, int32(15940960), v299, v303, int32(1), l2, v23+int32(860), v264)
+	v330 = F_GetASN_Items(m, int32(15943088), v299, v303, int32(1), l2, v23+int32(860), v264)
 	mBase = m.M
 	if v330 != 0 {
 		goto L91
@@ -2607,7 +2607,7 @@ L238:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 816, 1))) = uint8(v1009)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 780, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 800, 4))) = v988 + int32(735)
-	v1023 = F_GetASN_Items(m, int32(15940736), v1005, int32(4), v1002, v984, v988+int32(860), v991)
+	v1023 = F_GetASN_Items(m, int32(15942864), v1005, int32(4), v1002, v984, v988+int32(860), v991)
 	mBase = m.M
 	if v1023 != 0 {
 		v1706 = v983
@@ -2709,7 +2709,7 @@ L247:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 864, 4))) = v1043
 	v1046 = v988 + int32(576)
 	base.MemoryFill(m, v1046, v1043, int32(112))
-	v1058 = F_GetASN_Items(m, int32(15938656), v1046, int32(4), int32(1), v984+v1024, v988+int32(864), v1026)
+	v1058 = F_GetASN_Items(m, int32(15940784), v1046, int32(4), int32(1), v984+v1024, v988+int32(864), v1026)
 	mBase = m.M
 	if v1058 != 0 {
 		v1097 = v1058
@@ -3250,7 +3250,7 @@ L326:
 	v1621 = int32(10)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 888, 1))) = uint8(v1621)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v988)), 872, 4))) = v988 + int32(576)
-	v1633 = F_GetASN_Items(m, int32(15937800), v988+v1617, int32(1), v1614, v984, v988+int32(728), v991)
+	v1633 = F_GetASN_Items(m, int32(15939928), v988+v1617, int32(1), v1614, v984, v988+int32(728), v991)
 	mBase = m.M
 	if v1633 != 0 {
 		v1659 = v1633

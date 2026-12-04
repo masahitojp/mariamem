@@ -48,10 +48,10 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v2
-	v14 = F___pthread_mutex_lock(m, int32(18637888))
+	v14 = F___pthread_mutex_lock(m, int32(18640064))
 	mBase = m.M
-	v15 = int32(18637952)
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637952, 0, 4)))
+	v15 = int32(18640128)
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18640128, 0, 4)))
 	if v16 != v15 {
 		v21 = v16
 		for {
@@ -81,7 +81,7 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 			default:
 			}
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
-			if v40 != int32(18637952) {
+			if v40 != int32(18640128) {
 				v21 = v40
 				continue
 			} else {
@@ -91,7 +91,7 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 		}
 	} else {
 	}
-	v48 = F___pthread_mutex_unlock(m, int32(18637888))
+	v48 = F___pthread_mutex_unlock(m, int32(18640064))
 	mBase = m.M
 	if l0 != 0 {
 		v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))

@@ -36,7 +36,7 @@ func F__ZN10JOIN_CACHE14realloc_bufferEv(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(0)
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412516, 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414692, 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 		v15 = F_my_malloc(m, v13, int32(65536))
 		mBase = m.M
@@ -5965,7 +5965,7 @@ L545:
 L546:
 	;
 	v2573 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
-	v2575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412516, 0, 4)))
+	v2575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414692, 0, 4)))
 	v2576 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	v2578 = F_my_malloc(m, v2576, int32(65536))
 	mBase = m.M
@@ -6062,7 +6062,7 @@ L558:
 	goto L559
 L559:
 	;
-	v2686 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412516, 0, 4)))
+	v2686 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414692, 0, 4)))
 	v2688 = F_my_malloc(m, v2613, int32(65536))
 	mBase = m.M
 	v2689 = m.ExcPending

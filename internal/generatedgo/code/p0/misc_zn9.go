@@ -114,7 +114,7 @@ func F__ZN9Opt_hints5printEP3THDP6String(m *base.Module, l0 int32, l1 int32, l2 
 	v12 = v10 - int32(16)
 	m.G0 = v12
 	v18 = int32(0)
-	v19 = int32(27750176)
+	v19 = int32(27752352)
 	v20 = int64(0)
 	goto L1
 L1:
@@ -199,7 +199,7 @@ L9:
 	}
 L10:
 	;
-	v50 = F__ZN6String6appendEPKcm(m, l2, int32(8714216), int32(3))
+	v50 = F__ZN6String6appendEPKcm(m, l2, int32(8714371), int32(3))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -227,7 +227,7 @@ L13:
 	goto L12
 L14:
 	;
-	v60 = F__ZN6String6appendEPKcm(m, l2, int32(8896120), int32(1))
+	v60 = F__ZN6String6appendEPKcm(m, l2, int32(8897850), int32(1))
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -317,7 +317,7 @@ L26:
 	goto L27
 L27:
 	;
-	v92 = F__ZN6String6appendEPKcm(m, l2, int32(8929319), int32(2))
+	v92 = F__ZN6String6appendEPKcm(m, l2, int32(8930955), int32(2))
 	mBase = m.M
 	v93 = m.ExcPending
 	if v93 != 0 {

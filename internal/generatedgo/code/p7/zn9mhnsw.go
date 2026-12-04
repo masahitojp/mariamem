@@ -207,7 +207,7 @@ L3:
 	goto L4
 L4:
 	;
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18631920, 0, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18634096, 0, 4)))
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v26<<(uint(int32(5))%32))), 7552, 4)))
 	goto L7
 L5:
@@ -279,7 +279,7 @@ L14:
 	v74 = v51 - v52 - v73
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 56, 4))) = v74
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 36, 8))) = base.I64_extend_i32_u(v62) | base.I64_extend_i32_u(v74)<<(uint(v68)%64)
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v16+int32(764), int32(2), v65, v62, v73, int32(1), int32(8595233), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v16+int32(764), int32(2), v65, v62, v73, int32(1), int32(8595252), int32(2687))
 	mBase = m.M
 	v90 = m.ExcPending
 	if v90 != 0 {
@@ -681,7 +681,7 @@ L78:
 	goto L12
 L79:
 	;
-	F_thd_set_ha_data(m, v324, int32(18631920), int32(0))
+	F_thd_set_ha_data(m, v324, int32(18634096), int32(0))
 	mBase = m.M
 	v328 = m.ExcPending
 	if v328 != 0 {

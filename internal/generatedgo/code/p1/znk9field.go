@@ -16,28 +16,28 @@ func F__ZNK9Field_bit11dtcollationEv(m *base.Module, l0 int32) int32 {
 	_ = v11
 	var v22 int32
 	_ = v22
-	v4 = base.AtomicLoad32_8u(m, int32(27458016), int32(0))
+	v4 = base.AtomicLoad32_8u(m, int32(27460192), int32(0))
 	if v4&int32(1) != 0 {
-		return int32(27458004)
+		return int32(27460180)
 	} else {
-		v8 = F___cxa_guard_acquire(m, int32(27458016))
+		v8 = F___cxa_guard_acquire(m, int32(27460192))
 		mBase = m.M
 		v11 = m.ExcPending
 		if v11 != 0 {
 			return int32(0)
 		} else {
 			if v8 == int32(0) {
-				return int32(27458004)
+				return int32(27460180)
 			} else {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27458008, 0, 8))) = int64(1095216660482)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27458004, 0, 4))) = int32(18519724)
-				F___cxa_guard_release(m, int32(27458016))
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27460184, 0, 8))) = int64(1095216660482)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27460180, 0, 4))) = int32(18521900)
+				F___cxa_guard_release(m, int32(27460192))
 				mBase = m.M
 				v22 = m.ExcPending
 				if v22 != 0 {
 					return int32(0)
 				} else {
-					return int32(27458004)
+					return int32(27460180)
 				}
 			}
 		}
@@ -637,11 +637,11 @@ func F__ZNK9Field_row12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = mBase
 	var v3 int32
 	_ = v3
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16992796, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16994972, 0, 4)))
 	return v3
 }
 func F__ZNK9Field_set12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767852)
+	return int32(18770028)
 }
 func F__ZNK9Field_set8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -748,7 +748,7 @@ L1:
 	return
 L2:
 	;
-	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8895472), int32(4))
+	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8897202), int32(4))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {

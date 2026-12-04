@@ -73,9 +73,9 @@ func F__ZN12Type_handler15handler_by_nameEP3THDRK25st_mysql_const_lex_string(m *
 					v31 = v15
 					return v31
 				} else {
-					v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768424, 0, 4)))
-					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768428, 0, 4)))
+					v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770600, 0, 4)))
+					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770604, 0, 4)))
 					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 					v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 108, 4)))
@@ -89,7 +89,7 @@ func F__ZN12Type_handler15handler_by_nameEP3THDRK25st_mysql_const_lex_string(m *
 						if v28 != 0 {
 							v31 = v15
 						} else {
-							v31 = int32(18768420)
+							v31 = int32(18770596)
 						}
 						return v31
 					}
@@ -109,14 +109,14 @@ func F__ZN12Type_handler29type_handler_long_or_longlongEjb(m *base.Module, l0 in
 	_ = v11
 	v6 = base.B2i32(base.Ui32(l0) < base.Ui32(int32(10)))
 	if base.Ui32(l0) < base.Ui32(int32(10)) {
-		v7 = int32(18767612)
+		v7 = int32(18769788)
 	} else {
-		v7 = int32(18767636)
+		v7 = int32(18769812)
 	}
 	if base.Ui32(l0) < base.Ui32(int32(10)) {
-		v10 = int32(18767540)
+		v10 = int32(18769716)
 	} else {
-		v10 = int32(18767576)
+		v10 = int32(18769752)
 	}
 	if l1 != 0 {
 		v11 = v7

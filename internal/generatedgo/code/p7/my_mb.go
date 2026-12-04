@@ -374,7 +374,7 @@ func F_my_mb_ctype_mb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 			if base.Ui32(int32(65535)) < base.Ui32(v21) {
 				v38 = v5
 			} else {
-				v29 = int32(base.Ui32(v21)>>(uint(int32(5))%32))&int32(134217720) + int32(13657696)
+				v29 = int32(base.Ui32(v21)>>(uint(int32(5))%32))&int32(134217720) + int32(13659824)
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 4, 4)))
 				if v30 != 0 {
 					v34 = v30 + v21&int32(255)

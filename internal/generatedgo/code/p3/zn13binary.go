@@ -59,7 +59,7 @@ func F__ZN13Binary_string11realloc_rawEm(m *base.Module, l0 int32, l1 int32) int
 			return int32(1)
 		} else {
 			v18 = int32(1)
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 1))))
 			if v21 == v18 {
 				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
@@ -152,7 +152,7 @@ func F__ZN13Binary_string5c_ptrEv(m *base.Module, l0 int32) int32 {
 	_ = v31
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	if v4 == int32(0) {
-		return int32(8951523)
+		return int32(8953159)
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 		v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 1))))

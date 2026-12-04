@@ -41,7 +41,7 @@ func F__ZN12Sys_var_enum13check_maximumEP3THDP7set_varPKcx(m *base.Module, l0 in
 		return v32
 	} else {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-		v16 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(27401664))), 0, 4))))
+		v16 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(27403840))), 0, 4))))
 		v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8)))
 		if base.Ui64(v17) <= base.Ui64(v16) {
 			v32 = v6

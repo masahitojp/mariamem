@@ -33,7 +33,7 @@ func F__ZZN18Rows_event_factory3getI31Write_rows_compressed_log_eventEES_vENUlP3
 	var v36 int32
 	_ = v36
 	v7 = m.G0
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470960, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473136, 0, 4)))
 	v12 = F_my_malloc(m, int32(200), int32(24))
 	mBase = m.M
 	v13 = m.ExcPending
@@ -104,7 +104,7 @@ func F__ZZN18Rows_event_factory3getI31Write_rows_compressed_log_eventEES_vENUlP3
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 184, 4))) = int32(166)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16752600)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16754776)
 			return v16
 		}
 	}
@@ -137,7 +137,7 @@ func F__ZZN18Rows_event_factory3getI32Delete_rows_compressed_log_eventEES_vENUlP
 	var v36 int32
 	_ = v36
 	v7 = m.G0
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470960, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473136, 0, 4)))
 	v12 = F_my_malloc(m, int32(200), int32(24))
 	mBase = m.M
 	v13 = m.ExcPending
@@ -208,7 +208,7 @@ func F__ZZN18Rows_event_factory3getI32Delete_rows_compressed_log_eventEES_vENUlP
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 184, 4))) = int32(168)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16752728)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(16754904)
 			return v16
 		}
 	}

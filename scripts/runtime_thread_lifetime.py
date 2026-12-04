@@ -12,10 +12,10 @@ from named_go_functions import function_body, resolve, restore_numeric_names
 # Exact MariaDB 12.3.4 guest binding, preserving the reviewed P6/J1 ownership
 # transforms. Full bodies/data are checked against pinned fixtures; the prior
 # guest is not an alternate accepted identity. No fuzzy matching is permitted.
-GUEST_SHA256 = "8e10bc39d017a18dd6043c0e77678cf2061486a3006c5ab236d8e1df2e4b1bb0"
+GUEST_SHA256 = "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf"
 FUNCTIONS = {
-    "code/p3/p3_pure.go": ("Fn151", "d496e35714b67ddf2c8299234ad70e928d3433dfe444154e49b0702ac9f41a65"),
-    "code/p5/p5_pure.go": ("Fn521", "bcd1689dba81db0ca7bc5b3b77347a638cf81be94a113e4a4948f0f3d4e90a49"),
+    "code/p3/p3_pure.go": ("Fn151", "f03105c90016291e796a16c25274ba2fc4324cbb0a4ac9a182e5c95aed576307"),
+    "code/p5/p5_pure.go": ("Fn521", "d209f70a2a58f8897dfbe5428463ae978b1a337dca4d2e243502ec30f2ee25db"),
     "code/p8/p8_pure.go": ("Fn129", "8dde085a66cd7422bd9974506308d77fbdf3a6d4ebe386fb1b9b0649d203b707"),
 }
 

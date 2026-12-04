@@ -348,7 +348,7 @@ L26:
 	goto L25
 L27:
 	;
-	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v100 == int32(0) {
 		goto L26
 	} else {
@@ -358,7 +358,7 @@ L28:
 	;
 	v104 = F_malloc_usable_size(m, v96)
 	mBase = m.M
-	v107 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v104))
+	v107 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v104))
 	goto L26
 L29:
 	;
@@ -427,7 +427,7 @@ L36:
 	goto L35
 L37:
 	;
-	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v138 == int32(0) {
 		goto L36
 	} else {
@@ -437,7 +437,7 @@ L38:
 	;
 	v142 = F_malloc_usable_size(m, v134)
 	mBase = m.M
-	v145 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v142))
+	v145 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v142))
 	goto L36
 L39:
 	;
@@ -503,7 +503,7 @@ L48:
 	goto L47
 L49:
 	;
-	v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v181 == int32(0) {
 		goto L48
 	} else {
@@ -513,7 +513,7 @@ L50:
 	;
 	v185 = F_malloc_usable_size(m, v177)
 	mBase = m.M
-	v188 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v185))
+	v188 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v185))
 	goto L48
 L51:
 	;
@@ -540,7 +540,7 @@ L55:
 	goto L54
 L56:
 	;
-	v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v215 == int32(0) {
 		goto L55
 	} else {
@@ -550,7 +550,7 @@ L57:
 	;
 	v219 = F_malloc_usable_size(m, v209)
 	mBase = m.M
-	v222 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v219))
+	v222 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v219))
 	goto L55
 L58:
 	;
@@ -569,7 +569,7 @@ func F__ZN10dict_sys_t4lockEv(m *base.Module) {
 	var v15 int32
 	_ = v15
 	v5 = int32(0)
-	v9 = base.AtomicRmwCmpxchg32(m, int32(18739648), v5, v5, int32(2147483647))
+	v9 = base.AtomicRmwCmpxchg32(m, int32(18741824), v5, v5, int32(2147483647))
 	if v9 != 0 {
 		F__ZN10dict_sys_t9lock_waitEv(m)
 		v15 = m.ExcPending

@@ -119,7 +119,7 @@ L10:
 	v77 = int32(1)
 	v78 = v72 - v40 + v77
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 2))) = uint16(v78)
-	v85 = F_my_hash_sort(m, int32(18519724), v12, v78&int32(65535)-v77)
+	v85 = F_my_hash_sort(m, int32(18521900), v12, v78&int32(65535)-v77)
 	mBase = m.M
 	v86 = m.ExcPending
 	if v86 != 0 {

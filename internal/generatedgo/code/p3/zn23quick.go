@@ -65,7 +65,7 @@ func F__ZN23QUICK_INDEX_SORT_SELECTD2Ev(m *base.Module, l0 int32) int32 {
 	var v85 int32
 	_ = v85
 	v6 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16755276)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16757452)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
 	if v9 != 0 {
 		goto L1
@@ -112,7 +112,7 @@ L7:
 	goto L8
 L8:
 	;
-	if v29 != int32(18584248) {
+	if v29 != int32(18586424) {
 		goto L12
 	} else {
 		goto L13
@@ -147,7 +147,7 @@ L13:
 L14:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v15
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = int32(0)
 	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	if v58 != 0 {
@@ -184,7 +184,7 @@ L18:
 	goto L19
 L19:
 	;
-	if v41 != int32(18584248) {
+	if v41 != int32(18586424) {
 		v36 = v41
 		goto L15
 	} else {

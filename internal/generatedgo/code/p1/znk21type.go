@@ -216,14 +216,14 @@ func F__ZNK21Type_handler_long_ge034Item_func_round_fix_length_and_decEP15Item_f
 		v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10, 1))))
 		v58 = base.B2i32(base.Ui32(v53) < base.Ui32(int32(10)))
 		if base.Ui32(v53) < base.Ui32(int32(10)) {
-			v59 = int32(18767612)
+			v59 = int32(18769788)
 		} else {
-			v59 = int32(18767636)
+			v59 = int32(18769812)
 		}
 		if base.Ui32(v53) < base.Ui32(int32(10)) {
-			v62 = int32(18767540)
+			v62 = int32(18769716)
 		} else {
-			v62 = int32(18767576)
+			v62 = int32(18769752)
 		}
 		if v54 != 0 {
 			v63 = v59
@@ -253,14 +253,14 @@ func F__ZNK21Type_handler_long_ge034Item_func_round_fix_length_and_decEP15Item_f
 				v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10, 1))))
 				v58 = base.B2i32(base.Ui32(v53) < base.Ui32(int32(10)))
 				if base.Ui32(v53) < base.Ui32(int32(10)) {
-					v59 = int32(18767612)
+					v59 = int32(18769788)
 				} else {
-					v59 = int32(18767636)
+					v59 = int32(18769812)
 				}
 				if base.Ui32(v53) < base.Ui32(int32(10)) {
-					v62 = int32(18767540)
+					v62 = int32(18769716)
 				} else {
-					v62 = int32(18767576)
+					v62 = int32(18769752)
 				}
 				if v54 != 0 {
 					v63 = v59
@@ -289,14 +289,14 @@ func F__ZNK21Type_handler_long_ge034Item_func_round_fix_length_and_decEP15Item_f
 						v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10, 1))))
 						v58 = base.B2i32(base.Ui32(v53) < base.Ui32(int32(10)))
 						if base.Ui32(v53) < base.Ui32(int32(10)) {
-							v59 = int32(18767612)
+							v59 = int32(18769788)
 						} else {
-							v59 = int32(18767636)
+							v59 = int32(18769812)
 						}
 						if base.Ui32(v53) < base.Ui32(int32(10)) {
-							v62 = int32(18767540)
+							v62 = int32(18769716)
 						} else {
-							v62 = int32(18767576)
+							v62 = int32(18769752)
 						}
 						if v54 != 0 {
 							v63 = v59
@@ -342,14 +342,14 @@ func F__ZNK21Type_handler_long_ge034Item_func_round_fix_length_and_decEP15Item_f
 							v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10, 1))))
 							v58 = base.B2i32(base.Ui32(v53) < base.Ui32(int32(10)))
 							if base.Ui32(v53) < base.Ui32(int32(10)) {
-								v59 = int32(18767612)
+								v59 = int32(18769788)
 							} else {
-								v59 = int32(18767636)
+								v59 = int32(18769812)
 							}
 							if base.Ui32(v53) < base.Ui32(int32(10)) {
-								v62 = int32(18767540)
+								v62 = int32(18769716)
 							} else {
-								v62 = int32(18767576)
+								v62 = int32(18769752)
 							}
 							if v54 != 0 {
 								v63 = v59

@@ -533,7 +533,7 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 	_ = v66
 	v5 = m.G0
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1464, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744484, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746660, 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+v9<<(uint(int32(5))%32))), 7552, 4))) = int32(0)
 	F__ZN5trx_t4freeEv(m, l0)
@@ -546,7 +546,7 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17+int32(368))), 0, 4))) = l1
 		v22 = m.G1
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22+int32(372))), 0, 4))) = int32(0)
-		F__ZNSt3__25mutex4lockEv(m, int32(27743736))
+		F__ZNSt3__25mutex4lockEv(m, int32(27745912))
 		mBase = m.M
 		v28 = m.ExcPending
 		if v28 != 0 {
@@ -562,7 +562,7 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 				m.ExcPending = 0
 				m.G0 = v5
 				if v57 != 0 {
-					F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+					F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 					mBase = m.M
 					v66 = m.ExcPending
 					if v66 != 0 {
@@ -582,17 +582,17 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 				}
 				return
 			} else {
-				v33 = int32(27743724)
+				v33 = int32(27745900)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = v33
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 8, 4))) = v6
-				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743724, 0, 4)))
+				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745900, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v38
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 4, 4))) = v31
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743724, 0, 4))) = v31
-				v43 = int32(27743732)
-				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743732, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743732, 0, 4))) = v45 + int32(1)
-				F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745900, 0, 4))) = v31
+				v43 = int32(27745908)
+				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4)))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4))) = v45 + int32(1)
+				F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 				mBase = m.M
 				v51 = m.ExcPending
 				if v51 != 0 {
@@ -602,7 +602,7 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 					m.ExcPending = 0
 					m.G0 = v5
 					if v57 != 0 {
-						F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+						F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 						mBase = m.M
 						v66 = m.ExcPending
 						if v66 != 0 {

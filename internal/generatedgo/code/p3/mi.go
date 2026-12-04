@@ -2497,9 +2497,9 @@ func F__mi_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int64) int32 {
 						v32 = v26
 					} else {
 						if v20 != 0 {
-							v29 = int32(15993916)
+							v29 = int32(15996044)
 						} else {
-							v29 = int32(15993932)
+							v29 = int32(15996060)
 						}
 						v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v21)), 0, 1))))
 						v32 = v31
@@ -2746,9 +2746,9 @@ func F__mi_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int64) int32 {
 			v32 = v26
 		} else {
 			if v20 != 0 {
-				v29 = int32(15993916)
+				v29 = int32(15996044)
 			} else {
-				v29 = int32(15993932)
+				v29 = int32(15996060)
 			}
 			v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v21)), 0, 1))))
 			v32 = v31
@@ -5857,7 +5857,7 @@ func F_mi_checksum(m *base.Module, l0 int32, l1 int32) int32 {
 					if v80 != 0 {
 						v82 = v80
 					} else {
-						v82 = int32(8951523)
+						v82 = int32(8953159)
 					}
 					v83 = F_crc32_z(m, v25, v82, v78)
 					mBase = m.M
@@ -5938,7 +5938,7 @@ func F_mi_checksum(m *base.Module, l0 int32, l1 int32) int32 {
 				if v144 != 0 {
 					v148 = v144
 				} else {
-					v148 = int32(8951523)
+					v148 = int32(8953159)
 				}
 				v149 = F_crc32_z(m, v100, v148, v142)
 				mBase = m.M
@@ -7016,7 +7016,7 @@ L23:
 	goto L22
 L24:
 	;
-	v1397 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+	v1397 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 	if int32(0) <= v1397 {
 		goto L335
 	} else {
@@ -8341,7 +8341,7 @@ L214:
 	}
 L215:
 	;
-	v880 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+	v880 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 	if v880 != 0 {
 		goto L218
 	} else {
@@ -8817,7 +8817,7 @@ L286:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 308, 4))) = v967 | int32(1027)
 	v1119 = int32(0)
-	v1121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542124, 0, 4)))
+	v1121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
 	if v1119 <= v1121 {
 		goto L287
 	} else {
@@ -9136,7 +9136,7 @@ L333:
 	v1329 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1328)), 200, 1))))
 	v1331 = v1329 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1328)), 200, 1))) = uint8(v1331)
-	F__mi_report_crashed(m, l0, int32(8707018), int32(227))
+	F__mi_report_crashed(m, l0, int32(8707173), int32(227))
 	mBase = m.M
 	v1336 = m.ExcPending
 	if v1336 != 0 {

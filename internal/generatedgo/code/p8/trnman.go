@@ -18,14 +18,14 @@ func F_trnman_get_max_trid(m *base.Module) int64 {
 	_ = v11
 	var v13 int32
 	_ = v13
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998436, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000612, 0, 4)))
 	if v3 == int32(0) {
 		return int64(0)
 	} else {
-		v8 = int32(18999032)
+		v8 = int32(19001208)
 		v9 = F___pthread_mutex_lock(m, v8)
 		mBase = m.M
-		v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18998904, 0, 8)))
+		v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001080, 0, 8)))
 		v13 = F___pthread_mutex_unlock(m, v8)
 		mBase = m.M
 		return v11

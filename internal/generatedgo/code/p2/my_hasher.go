@@ -39,12 +39,12 @@ func F_my_hasher_xxh3_finalize(m *base.Module, l0 int32) int64 {
 		v10 = v3 - v9
 		if v10 == int32(0) {
 		} else {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v14 == int32(0) {
 			} else {
 				v18 = F_malloc_usable_size(m, v10)
 				mBase = m.M
-				v21 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v18))
+				v21 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v18))
 			}
 		}
 		F_dlfree(m, v10)

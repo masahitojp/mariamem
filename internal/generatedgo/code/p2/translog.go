@@ -270,7 +270,7 @@ func F_translog_first_file(m *base.Module, l0 int64, l1 int32) int32 {
 	}
 L1:
 	;
-	v15 = F___pthread_mutex_lock(m, int32(27393308))
+	v15 = F___pthread_mutex_lock(m, int32(27395484))
 	mBase = m.M
 	goto L3
 L2:
@@ -278,7 +278,7 @@ L2:
 	goto L3
 L3:
 	;
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27393304, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395480, 0, 4)))
 	if v18 == int32(0) {
 		v151 = int32(1)
 		goto L5
@@ -291,7 +291,7 @@ L4:
 	return v425
 L5:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8820887)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8822617)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = int32(0)
 	v159 = int32(16)
 	v163 = m.G0
@@ -300,7 +300,7 @@ L5:
 	goto L38
 L6:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8820887)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8822617)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(0)
 	v32 = m.G0
 	v34 = v32 - int32(16)
@@ -320,7 +320,7 @@ L8:
 	;
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 12, 4)))
 	v37 = v10 + int32(48)
-	v38 = int32(19001940)
+	v38 = int32(19004116)
 	v39 = v36
 	goto L11
 L10:
@@ -478,7 +478,7 @@ L33:
 	}
 L34:
 	;
-	v148 = F___pthread_mutex_unlock(m, int32(27393308))
+	v148 = F___pthread_mutex_unlock(m, int32(27395484))
 	mBase = m.M
 	goto L36
 L35:
@@ -486,7 +486,7 @@ L35:
 	goto L36
 L36:
 	;
-	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27393304, 0, 4)))
+	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395480, 0, 4)))
 	v425 = v150
 	goto L4
 L37:
@@ -504,7 +504,7 @@ L38:
 	;
 	v167 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v165)), 12, 4)))
 	v168 = v10 + int32(48)
-	v169 = int32(19001940)
+	v169 = int32(19004116)
 	v170 = v167
 	goto L41
 L40:
@@ -678,7 +678,7 @@ L66:
 	goto L67
 L67:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27393304, 0, 4))) = v412
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395480, 0, 4))) = v412
 	if l1 != 0 {
 		v425 = v412
 		goto L4
@@ -687,7 +687,7 @@ L67:
 	}
 L68:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8820887)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8822617)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = int32(0)
 	v292 = m.G0
 	v294 = v292 - int32(16)
@@ -712,7 +712,7 @@ L71:
 	;
 	v296 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v294)), 12, 4)))
 	v297 = v10 + int32(48)
-	v298 = int32(19001940)
+	v298 = int32(19004116)
 	v299 = v296
 	goto L74
 L73:
@@ -894,13 +894,13 @@ L101:
 	goto L69
 L102:
 	;
-	v419 = F___pthread_mutex_unlock(m, int32(27393308))
+	v419 = F___pthread_mutex_unlock(m, int32(27395484))
 	mBase = m.M
 	v425 = v412
 	goto L4
 L103:
 	;
-	v421 = F___pthread_mutex_unlock(m, int32(27393308))
+	v421 = F___pthread_mutex_unlock(m, int32(27395484))
 	mBase = m.M
 	v425 = v192
 	goto L4
@@ -1005,12 +1005,12 @@ func F_translog_next_LSN(m *base.Module, l0 int64, l1 int64) int64 {
 	}
 L1:
 	;
-	v14 = int32(27392998)
-	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-	v19 = v15*int32(1048800) + int32(20051232)
+	v14 = int32(27395174)
+	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+	v19 = v15*int32(1048800) + int32(20053408)
 	v20 = F___pthread_mutex_lock(m, v19)
 	mBase = m.M
-	v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+	v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 	if v22 != v15 {
 		goto L4
 	} else {
@@ -1037,8 +1037,8 @@ L5:
 	goto L6
 L6:
 	;
-	v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27392960, 0, 8)))
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27392988, 0, 4)))
+	v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27395136, 0, 8)))
+	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395164, 0, 4)))
 	v55 = F___pthread_mutex_unlock(m, v52+int32(1048704))
 	mBase = m.M
 	v57 = v50
@@ -1047,12 +1047,12 @@ L7:
 	;
 	v31 = F___pthread_mutex_unlock(m, v27)
 	mBase = m.M
-	v32 = int32(27392998)
-	v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
-	v37 = v33*int32(1048800) + int32(20051232)
+	v32 = int32(27395174)
+	v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
+	v37 = v33*int32(1048800) + int32(20053408)
 	v38 = F___pthread_mutex_lock(m, v37)
 	mBase = m.M
-	v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27392998, 0, 1))))
+	v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395174, 0, 1))))
 	if v33 != v40 {
 		v27 = v37
 		goto L7
@@ -1159,7 +1159,7 @@ L24:
 L25:
 	;
 	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8224, 4)))
-	if v97 != int32(27393420) {
+	if v97 != int32(27395596) {
 		v100 = v97
 		goto L15
 	} else {
@@ -1232,7 +1232,7 @@ L35:
 L36:
 	;
 	v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8224, 4)))
-	if v130 != int32(27393420) {
+	if v130 != int32(27395596) {
 		v105 = v130
 		goto L27
 	} else {
@@ -1256,7 +1256,7 @@ L40:
 	goto L14
 L41:
 	;
-	v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001904, 0, 4)))
+	v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19004080, 0, 4)))
 	v152 = int64(0)
 	F_pagecache_unlock_by_link(m, v149, v145, int32(5), int32(3), v152, v152, int32(0))
 	mBase = m.M
@@ -1354,7 +1354,7 @@ L8:
 L9:
 	;
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8216, 4)))
-	if v19 == int32(27393420) {
+	if v19 == int32(27395596) {
 		goto L10
 	} else {
 		goto L11
@@ -1411,7 +1411,7 @@ func F_translog_unlock(m *base.Module) {
 	_ = v2
 	var v5 int32
 	_ = v5
-	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27392988, 0, 4)))
+	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395164, 0, 4)))
 	v5 = F___pthread_mutex_unlock(m, v2+int32(1048704))
 	mBase = m.M
 	return

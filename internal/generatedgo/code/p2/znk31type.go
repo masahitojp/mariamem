@@ -89,14 +89,14 @@ func F__ZNK31Type_handler_temporal_with_date30make_const_item_for_comparisonEP3T
 					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 52, 4)))
 					v52 = F__ZN4ItemC2EP3THD(m, v18, l1)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 80, 4))) = int32(16278920)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4))) = int32(16278044)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 80, 4))) = int32(16281048)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4))) = int32(16280172)
 					v57 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 74, 1))) = uint8(v57)
 					if v51 != 0 {
 						v60 = v51
 					} else {
-						v60 = int32(8760815)
+						v60 = int32(8761110)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 52, 4))) = v60
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4))) = int32(0)
@@ -106,7 +106,7 @@ func F__ZNK31Type_handler_temporal_with_date30make_const_item_for_comparisonEP3T
 					v68 = F_strlen(m, v60)
 					mBase = m.M
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 16, 8))) = int64(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 12, 4))) = int32(18519724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 12, 4))) = int32(18521900)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 56, 4))) = v68
 					return v52
 				}
@@ -132,13 +132,13 @@ func F__ZNK31Type_handler_temporal_with_date30make_const_item_for_comparisonEP3T
 				if v27 == int32(0) {
 					return int32(0)
 				} else {
-					v40 = F__ZN19Item_cache_temporalC2EP3THDPK12Type_handler(m, v27, l1, int32(18767828))
+					v40 = F__ZN19Item_cache_temporalC2EP3THDPK12Type_handler(m, v27, l1, int32(18770004))
 					mBase = m.M
 					v41 = m.ExcPending
 					if v41 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4))) = int32(16304752)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4))) = int32(16306880)
 						F__ZN19Item_cache_temporal12store_packedExP4Item(m, v40, v9, l2)
 						mBase = m.M
 						v45 = m.ExcPending

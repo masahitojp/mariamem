@@ -23,11 +23,11 @@ func F__ZNK29Item_func_spatial_precise_rel17func_name_cstringEv(m *base.Module, 
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 132, 4)))
 	v6 = v4 - int32(20)
 	if base.Ui32(int32(8)) < base.Ui32(v6) {
-		v15 = int32(8544605)
+		v15 = int32(8544624)
 		v16 = int32(10)
 	} else {
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6<<(uint(int32(2))%32))), 16486732, 4)))
-		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16486768, 1))))
+		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6<<(uint(int32(2))%32))), 16488908, 4)))
+		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16488944, 1))))
 		v15 = v13
 		v16 = v14
 	}

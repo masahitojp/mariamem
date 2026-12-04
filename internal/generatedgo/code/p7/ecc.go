@@ -62,12 +62,12 @@ func F_EccMakeKey(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if v8 != int32(1246332183) {
 								v41 = int32(-174)
 							} else {
-								v34 = int32(18535316)
+								v34 = int32(18537492)
 								v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 								v41 = v39
 							}
 						} else {
-							v34 = int32(18535368)
+							v34 = int32(18537544)
 							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 							v41 = v39
 						}
@@ -75,15 +75,15 @@ func F_EccMakeKey(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					switch v8 - int32(2131000840) {
 					case 0:
-						v34 = int32(18535472)
+						v34 = int32(18537648)
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 						v41 = v39
 					case 1:
-						v34 = int32(18535420)
+						v34 = int32(18537596)
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 						v41 = v39
 					case 2:
-						v34 = int32(18535264)
+						v34 = int32(18537440)
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 						v41 = v39
 					default:
@@ -109,12 +109,12 @@ func F_EccMakeKey(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if v8 != int32(1246332183) {
 							v41 = int32(-174)
 						} else {
-							v34 = int32(18535316)
+							v34 = int32(18537492)
 							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 							v41 = v39
 						}
 					} else {
-						v34 = int32(18535368)
+						v34 = int32(18537544)
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 						v41 = v39
 					}
@@ -122,15 +122,15 @@ func F_EccMakeKey(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				switch v8 - int32(2131000840) {
 				case 0:
-					v34 = int32(18535472)
+					v34 = int32(18537648)
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 					v41 = v39
 				case 1:
-					v34 = int32(18535420)
+					v34 = int32(18537596)
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 					v41 = v39
 				case 2:
-					v34 = int32(18535264)
+					v34 = int32(18537440)
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
 					v41 = v39
 				default:
@@ -1192,8 +1192,8 @@ func F_SetEccPublicKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 72, 4))) = v64
 							v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 124, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 112, 4))) = v74
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 48, 4))) = int32(15937998)
-							v82 = F_SizeASN_Items(m, int32(15940080), v13, int32(6), v13+int32(120))
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 48, 4))) = int32(15940126)
+							v82 = F_SizeASN_Items(m, int32(15942208), v13, int32(6), v13+int32(120))
 							mBase = m.M
 							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 120, 4)))
 							v84 = v83
@@ -1224,7 +1224,7 @@ func F_SetEccPublicKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 							v103 = l0
 							v104 = v6
 						} else {
-							v98 = F_SetASN_Items(m, int32(15940080), v13, int32(6), l0)
+							v98 = F_SetASN_Items(m, int32(15942208), v13, int32(6), l0)
 							mBase = m.M
 							v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 124, 4)))
 							v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 68, 4)))

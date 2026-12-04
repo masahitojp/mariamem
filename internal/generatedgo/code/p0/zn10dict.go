@@ -76,11 +76,11 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 	v8 = v6 - int32(432)
 	m.G0 = v8
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l1 + int32(296)
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401008, 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403184, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(-1)
 	v21 = int32(2)
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v21, int32(8573890), int32(8464903), int32(1), v21, int32(8702390), int32(1096))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v21, int32(8573909), int32(8464903), int32(1), v21, int32(8702545), int32(1096))
 	mBase = m.M
 	v29 = m.ExcPending
 	if v29 != 0 {
@@ -124,7 +124,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v36
 				v40 = int32(2)
-				F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v40, int32(8573890), int32(8464825), int32(1), v40, int32(8702390), int32(1101))
+				F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v40, int32(8573909), int32(8464825), int32(1), v40, int32(8702545), int32(1101))
 				mBase = m.M
 				v48 = m.ExcPending
 				if v48 != 0 {

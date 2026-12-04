@@ -398,9 +398,9 @@ func F__ZN7ha_heap12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2 i
 	_ = v49
 	var v52 int32
 	_ = v52
-	v5 = F___pthread_mutex_lock(m, int32(18966540))
+	v5 = F___pthread_mutex_lock(m, int32(18968716))
 	mBase = m.M
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748296, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750472, 0, 4)))
 	if v9 == int32(0) {
 		goto L3
 	} else {
@@ -460,7 +460,7 @@ L10:
 	goto L8
 L11:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748300, 0, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750476, 0, 4)))
 	v30 = F_my_strdup(m, l2, int32(16))
 	mBase = m.M
 	v33 = m.ExcPending
@@ -474,7 +474,7 @@ L12:
 	goto L13
 L13:
 	;
-	v49 = F___pthread_mutex_unlock(m, int32(18966540))
+	v49 = F___pthread_mutex_unlock(m, int32(18968716))
 	mBase = m.M
 	v52 = int32(0)
 	goto L1
@@ -490,7 +490,7 @@ L15:
 	}
 L16:
 	;
-	v37 = F___pthread_mutex_unlock(m, int32(18966540))
+	v37 = F___pthread_mutex_unlock(m, int32(18968716))
 	mBase = m.M
 	v38 = m.G1
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+int32(368))), 0, 4)))
@@ -777,11 +777,11 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 	v7 = m.G0
 	v9 = v7 - int32(752)
 	m.G0 = v9
-	v12 = F___pthread_mutex_lock(m, int32(27748200))
+	v12 = F___pthread_mutex_lock(m, int32(27750376))
 	mBase = m.M
 	v14 = F_strlen(m, l1)
 	mBase = m.M
-	v15 = F_my_hash_search(m, int32(27748228), l1, v14)
+	v15 = F_my_hash_search(m, int32(27750404), l1, v14)
 	mBase = m.M
 	v18 = m.ExcPending
 	if v18 != 0 {
@@ -792,7 +792,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 			v216 = v15
 			v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-			v222 = F___pthread_mutex_unlock(m, int32(27748200))
+			v222 = F___pthread_mutex_unlock(m, int32(27750376))
 			mBase = m.M
 			v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223
@@ -959,7 +959,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 				return int32(0)
 			} else {
 				if v36 == int32(0) {
-					v41 = F___pthread_mutex_unlock(m, int32(27748200))
+					v41 = F___pthread_mutex_unlock(m, int32(27750376))
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = int32(0)
 					v305 = int32(128)
@@ -982,13 +982,13 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 					v60 = F___stpcpy(m, v59, l1)
 					mBase = m.M
 					v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
-					v67 = F_fn_format(m, v61+int32(4), l1, int32(8951523), int32(8722027), int32(6))
+					v67 = F_fn_format(m, v61+int32(4), l1, int32(8953159), int32(8722252), int32(6))
 					mBase = m.M
 					v68 = m.ExcPending
 					if v68 != 0 {
 						return int32(0)
 					} else {
-						v74 = F_fn_format(m, v9+int32(176), l1, int32(8951523), int32(8757367), int32(6))
+						v74 = F_fn_format(m, v9+int32(176), l1, int32(8953159), int32(8757662), int32(6))
 						mBase = m.M
 						v75 = m.ExcPending
 						if v75 != 0 {
@@ -1002,7 +1002,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 								return int32(0)
 							} else {
 								if v82 == int32(0) {
-									v202 = F___pthread_mutex_unlock(m, int32(27748200))
+									v202 = F___pthread_mutex_unlock(m, int32(27750376))
 									mBase = m.M
 									v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 									F_my_free(m, v203)
@@ -1020,14 +1020,14 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 									v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 									v87 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 8)))
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 528, 8))) = v87
-									v90 = F_my_hash_insert(m, int32(27748228), v86)
+									v90 = F_my_hash_insert(m, int32(27750404), v86)
 									mBase = m.M
 									v91 = m.ExcPending
 									if v91 != 0 {
 										return int32(0)
 									} else {
 										if v90 != 0 {
-											v202 = F___pthread_mutex_unlock(m, int32(27748200))
+											v202 = F___pthread_mutex_unlock(m, int32(27750376))
 											mBase = m.M
 											v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 											F_my_free(m, v203)
@@ -1052,15 +1052,15 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 60, 4))) = v92 + int32(620)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 44, 4))) = v92 + int32(604)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 52, 4))) = v92 + int32(612)
-											v114 = int32(18966456)
+											v114 = int32(18968632)
 											v115 = F___pthread_mutex_lock(m, v114)
 											mBase = m.M
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 8, 4))) = v94
-											v117 = int32(18997688)
-											v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4)))
+											v117 = int32(18999864)
+											v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 											v120 = F_list_add(m, v119, v94)
 											mBase = m.M
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4))) = v120
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4))) = v120
 											v123 = F___pthread_mutex_unlock(m, v114)
 											mBase = m.M
 											v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
@@ -1112,7 +1112,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																v216 = v197
 																v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-																v222 = F___pthread_mutex_unlock(m, int32(27748200))
+																v222 = F___pthread_mutex_unlock(m, int32(27750376))
 																mBase = m.M
 																v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223
@@ -1281,7 +1281,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																	v216 = v197
 																	v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-																	v222 = F___pthread_mutex_unlock(m, int32(27748200))
+																	v222 = F___pthread_mutex_unlock(m, int32(27750376))
 																	mBase = m.M
 																	v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223
@@ -1448,7 +1448,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																			v216 = v214
 																			v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-																			v222 = F___pthread_mutex_unlock(m, int32(27748200))
+																			v222 = F___pthread_mutex_unlock(m, int32(27750376))
 																			mBase = m.M
 																			v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223
@@ -1614,7 +1614,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																		v216 = v197
 																		v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-																		v222 = F___pthread_mutex_unlock(m, int32(27748200))
+																		v222 = F___pthread_mutex_unlock(m, int32(27750376))
 																		mBase = m.M
 																		v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223
@@ -1780,7 +1780,7 @@ func F__ZN7ha_tina4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 													v216 = v197
 													v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 520, 4))) = v217 + int32(1)
-													v222 = F___pthread_mutex_unlock(m, int32(27748200))
+													v222 = F___pthread_mutex_unlock(m, int32(27750376))
 													mBase = m.M
 													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 700, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1284, 4))) = v223

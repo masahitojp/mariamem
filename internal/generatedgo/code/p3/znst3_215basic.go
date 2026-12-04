@@ -182,11 +182,11 @@ func F__ZNSt3__215basic_streambufIcNS_11char_traitsIcEEEC2ERKS3_(m *base.Module,
 	_ = v18
 	var v20 int64
 	_ = v20
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 	v5 = int32(4)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+v5)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v5)), 0, 4))) = v9
-	if v9 != int32(27462352) {
+	if v9 != int32(27464528) {
 		v15 = base.AtomicRmwAdd32(m, v9, int32(4), int32(1))
 	} else {
 	}
@@ -207,7 +207,7 @@ func F__ZNSt3__215basic_streambufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 
 	_ = v9
 	var v12 int64
 	_ = v12
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 	v6 = F__ZNSt3__26localeC2Ev(m, l0+int32(4))
 	mBase = m.M
 	v9 = m.ExcPending
@@ -242,12 +242,12 @@ func F__ZNSt3__215basic_streambufIcNS_11char_traitsIcEEED0Ev(m *base.Module, l0 
 	} else {
 		if l0 == int32(0) {
 		} else {
-			v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v7 == int32(0) {
 			} else {
 				v11 = F_malloc_usable_size(m, l0)
 				mBase = m.M
-				v14 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v11))
+				v14 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v11))
 			}
 		}
 		F_dlfree(m, l0)
@@ -270,11 +270,11 @@ func F__ZNSt3__215basic_streambufIwNS_11char_traitsIwEEEC2ERKS3_(m *base.Module,
 	_ = v18
 	var v20 int64
 	_ = v20
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853804)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855980)
 	v5 = int32(4)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+v5)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v5)), 0, 4))) = v9
-	if v9 != int32(27462352) {
+	if v9 != int32(27464528) {
 		v15 = base.AtomicRmwAdd32(m, v9, int32(4), int32(1))
 	} else {
 	}

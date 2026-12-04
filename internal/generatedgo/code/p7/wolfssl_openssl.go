@@ -278,7 +278,7 @@ func F_wolfSSL_OpenSSL_add_all_algorithms_noconf(m *base.Module) int32 {
 	_ = v10
 	var v15 int32
 	_ = v15
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995708, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997884, 0, 4)))
 	if v3 == int32(0) {
 		v7 = F_wolfSSL_Init(m)
 		mBase = m.M

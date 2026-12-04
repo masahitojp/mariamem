@@ -407,7 +407,7 @@ L22:
 L23:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v275
-	v289 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18916944, 0, 4)))
+	v289 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919120, 0, 4)))
 	v290 = F_my_large_malloc(m, l0+int32(8), v289)
 	mBase = m.M
 	v293 = m.ExcPending
@@ -463,7 +463,7 @@ L30:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35+int32(40))), 0, 8))) = base.I64_extend_i32_u(v295 << (uint(int32(2)) % 32))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 16, 4))) = v118
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 24, 8))) = base.I64_extend_i32_u(v274)
-	v322 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893372, 0, 4)))
+	v322 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895548, 0, 4)))
 	v325 = F_my_multi_malloc_large(m, v322, v35+int32(16))
 	mBase = m.M
 	v326 = m.ExcPending

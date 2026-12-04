@@ -4026,8 +4026,8 @@ L45:
 	}
 L46:
 	;
-	v166 = int32(15928816)
-	v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15928816, 32, 2))))
+	v166 = int32(15930944)
+	v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15930944, 32, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 96, 2))) = uint16(v167)
 	base.Simd_p_fx228(m, v136)
 	goto L48
@@ -4059,8 +4059,8 @@ L51:
 	}
 L52:
 	;
-	v186 = int32(15928864)
-	v187 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15928864, 32, 2))))
+	v186 = int32(15930992)
+	v187 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15930992, 32, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 96, 2))) = uint16(v187)
 	base.Simd_p_fx229(m, v136)
 	goto L54

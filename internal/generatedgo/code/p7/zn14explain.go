@@ -44,7 +44,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 	_ = v36
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 500, 1))))
 	if v5 == int32(1) {
-		v9 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8580808))
+		v9 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8580827))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
@@ -56,7 +56,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 			if v12 != 0 {
 				return
 			} else {
-				v14 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8666938))
+				v14 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8666957))
 				mBase = m.M
 				v15 = m.ExcPending
 				if v15 != 0 {
@@ -68,7 +68,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 					if v18 != 0 {
 						return
 					} else {
-						v20 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8647193))
+						v20 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8647212))
 						mBase = m.M
 						v21 = m.ExcPending
 						if v21 != 0 {
@@ -80,13 +80,13 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 							if v23 != 0 {
 								return
 							} else {
-								v25 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8653847))
+								v25 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8653866))
 								mBase = m.M
 								v26 = m.ExcPending
 								if v26 != 0 {
 									return
 								} else {
-									v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18767380, 0, 4)))
+									v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18769556, 0, 4)))
 									F__ZN11Json_writer7add_strEPKc(m, v25, v28)
 									mBase = m.M
 									v30 = m.ExcPending
@@ -167,7 +167,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 	var v61 int32
 	_ = v61
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16949216)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16951392)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -234,7 +234,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 							F_delete_dynamic(m, l0+int32(16))
 							mBase = m.M
 							v55 = m.ExcPending
@@ -256,7 +256,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 						F_delete_dynamic(m, l0+int32(16))
 						mBase = m.M
 						v55 = m.ExcPending
@@ -301,7 +301,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 						F_delete_dynamic(m, l0+int32(16))
 						mBase = m.M
 						v55 = m.ExcPending
@@ -323,7 +323,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 					F_delete_dynamic(m, l0+int32(16))
 					mBase = m.M
 					v55 = m.ExcPending
@@ -391,7 +391,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 						F_delete_dynamic(m, l0+int32(16))
 						mBase = m.M
 						v55 = m.ExcPending
@@ -413,7 +413,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 					F_delete_dynamic(m, l0+int32(16))
 					mBase = m.M
 					v55 = m.ExcPending
@@ -458,7 +458,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 					F_delete_dynamic(m, l0+int32(16))
 					mBase = m.M
 					v55 = m.ExcPending
@@ -480,7 +480,7 @@ func F__ZN14Explain_updateD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16783576)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16785752)
 				F_delete_dynamic(m, l0+int32(16))
 				mBase = m.M
 				v55 = m.ExcPending

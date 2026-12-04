@@ -131,12 +131,12 @@ func F__ZN11MHNSW_ShareC2EP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 	v8 = m.G0
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 296, 8))) = int64(4603579539098121011)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 256, 4))) = v3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853392)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855568)
 	base.Simd_p_v128_store(m, l0, int32(304), v5, v5__h)
 	base.Simd_p_v128_store(m, l0, int32(320), v5, v5__h)
 	base.Simd_p_v128_store(m, l0, int32(336), v5, v5__h)
 	v24 = l0 + int32(352)
-	v33 = F_my_hash_init2(m, v3, v24, v3, int32(18519724), int32(8), v3, v3, int32(12209), v3, int32(1))
+	v33 = F_my_hash_init2(m, v3, v24, v3, int32(18521900), int32(8), v3, v3, int32(12209), v3, int32(1))
 	mBase = m.M
 	v36 = m.ExcPending
 	if v36 != 0 {

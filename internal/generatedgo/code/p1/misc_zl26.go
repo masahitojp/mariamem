@@ -23,19 +23,19 @@ func F__ZL26binlog_checkpoint_callbackPv(m *base.Module, l0 int32) {
 	var v26 int32
 	_ = v26
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-	v6 = F___pthread_mutex_lock(m, int32(27465680))
+	v6 = F___pthread_mutex_lock(m, int32(27467856))
 	mBase = m.M
-	v9 = int32(27467360)
+	v9 = int32(27469536)
 	goto L2
 L1:
 	;
-	v26 = F___pthread_mutex_unlock(m, int32(27465680))
+	v26 = F___pthread_mutex_unlock(m, int32(27467856))
 	mBase = m.M
 	return
 L2:
 	;
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
-	if v11 == int32(27467364) {
+	if v11 == int32(27469540) {
 		goto L1
 	} else {
 		goto L4
@@ -362,7 +362,7 @@ L20:
 	v156 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 80, 4)))
 	switch v156 {
 	case 0:
-		v163 = int32(8749509)
+		v163 = int32(8749734)
 		goto L36
 	case 1:
 		goto L37
@@ -391,7 +391,7 @@ L24:
 	v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 80, 4)))
 	switch v115 {
 	case 0:
-		v122 = int32(8749509)
+		v122 = int32(8749734)
 		goto L26
 	case 1:
 		goto L27
@@ -418,12 +418,12 @@ L26:
 	}
 L27:
 	;
-	v122 = int32(8722012)
+	v122 = int32(8722237)
 	goto L26
 L28:
 	;
 	v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v115)), 0, 4)))
-	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116<<(uint(int32(2))%32))), 27458080, 4)))
+	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116<<(uint(int32(2))%32))), 27460256, 4)))
 	v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119)), 0, 4)))
 	v122 = v120
 	goto L26
@@ -502,12 +502,12 @@ L36:
 	}
 L37:
 	;
-	v163 = int32(8722012)
+	v163 = int32(8722237)
 	goto L36
 L38:
 	;
 	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v156)), 0, 4)))
-	v160 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157<<(uint(int32(2))%32))), 27458080, 4)))
+	v160 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157<<(uint(int32(2))%32))), 27460256, 4)))
 	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v160)), 0, 4)))
 	v163 = v161
 	goto L36

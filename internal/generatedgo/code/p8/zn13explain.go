@@ -171,10 +171,10 @@ func F__ZN13Explain_queryC2EP3THDP11st_mem_root(m *base.Module, l0 int32, l1 int
 						v57 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 8)))
 						v65 = v56 + v57*int64(1000000)
 					} else {
-						v62 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+						v62 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 						v65 = v62 + int64(1)
 					}
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v65
+					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v65
 					m.G0 = v50 + int32(16)
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 8))) = v65
 					v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10640, 4)))

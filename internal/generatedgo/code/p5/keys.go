@@ -12,7 +12,7 @@ func F_free_keys(m *base.Module, l0 int32) int32 {
 	_ = v3
 	var v7 int32
 	_ = v7
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18970532, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
 	F_wolfSSL_EVP_PKEY_free(m, v3)
 	mBase = m.M
 	v7 = m.ExcPending
@@ -190,7 +190,7 @@ L9:
 	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 4)))
 	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 84, 4)))
 	v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 100852, 4)))
-	v60 = F_open_cached_file(m, l4, v54, int32(8724403), int32(524288), v59)
+	v60 = F_open_cached_file(m, l4, v54, int32(8724628), int32(524288), v59)
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -632,7 +632,7 @@ L8:
 	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 4)))
 	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 88, 4)))
 	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 100852, 4)))
-	v65 = F_open_cached_file(m, l4, v59, int32(8724403), int32(524288), v64)
+	v65 = F_open_cached_file(m, l4, v59, int32(8724628), int32(524288), v64)
 	mBase = m.M
 	v66 = m.ExcPending
 	if v66 != 0 {

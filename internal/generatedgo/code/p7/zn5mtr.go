@@ -538,7 +538,7 @@ L1:
 	}
 L2:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739424, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741600, 0, 4)))
 	v20 = v12
 	goto L1
 L3:
@@ -1428,7 +1428,7 @@ L42:
 	goto L41
 L43:
 	;
-	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v104 == int32(0) {
 		goto L42
 	} else {
@@ -1438,7 +1438,7 @@ L44:
 	;
 	v108 = F_malloc_usable_size(m, v94)
 	mBase = m.M
-	v111 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v108))
+	v111 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v108))
 	goto L42
 }
 func F__ZN5mtr_t5writeILj1ELNS_10write_typeE1EjEEbRK11buf_block_tPvT1_(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {

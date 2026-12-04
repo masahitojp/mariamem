@@ -95,9 +95,9 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 		v29 = v16
 		v30 = l3
 		for {
-			v42 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v29)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
-			v52 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(8))%32)+int32(16121536)+v29&int32(127)<<(uint(int32(1))%32))), 0, 2))))
-			v56 = v52*int32(12) + int32(16085360)
+			v42 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v29)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
+			v52 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(8))%32)+int32(16123664)+v29&int32(127)<<(uint(int32(1))%32))), 0, 2))))
+			v56 = v52*int32(12) + int32(16087488)
 			switch l0 {
 			case 0:
 				v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
@@ -109,7 +109,7 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 				}
 			case 1:
 				v63 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-				v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63<<(uint(int32(2))%32))), 16073616, 4)))
+				v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63<<(uint(int32(2))%32))), 16075744, 4)))
 				v207 = base.B2i32(v66 == l1)
 			case 2:
 				v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
@@ -123,12 +123,12 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 					v207 = int32(1)
 				} else {
 					v75 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 8, 2))))
-					v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16081920)+v75&int32(1023)<<(uint(int32(2))%32))), 0, 4)))
+					v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16084048)+v75&int32(1023)<<(uint(int32(2))%32))), 0, 4)))
 					v207 = int32(base.Ui32(v81)>>(uint(v15)%32)) & int32(1)
 				}
 			case 5:
 				v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-				v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v85<<(uint(int32(2))%32))), 16073616, 4)))
+				v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v85<<(uint(int32(2))%32))), 16075744, 4)))
 				v207 = base.B2i32(v88&int32(-3) == int32(1))
 			case 6, 7:
 				v93 = int32(1)
@@ -141,7 +141,7 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 							v207 = v93
 						} else {
 							v200 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-							v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v200<<(uint(int32(2))%32))), 16073616, 4)))
+							v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v200<<(uint(int32(2))%32))), 16075744, 4)))
 							v207 = base.B2i32(v203 == int32(6))
 						}
 					}
@@ -154,7 +154,7 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 								v207 = v93
 							} else {
 								v200 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-								v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v200<<(uint(int32(2))%32))), 16073616, 4)))
+								v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v200<<(uint(int32(2))%32))), 16075744, 4)))
 								v207 = base.B2i32(v203 == int32(6))
 							}
 						}
@@ -164,7 +164,7 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 				}
 			case 8:
 				v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-				v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104<<(uint(int32(2))%32))), 16073616, 4)))
+				v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104<<(uint(int32(2))%32))), 16075744, 4)))
 				v207 = base.B2i32(v104 == int32(16)) | (base.B2i32(v104 == int32(12)) | base.B2i32(v111&int32(-3) == int32(1)))
 			default:
 				v188 = int32(6)
@@ -176,23 +176,23 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 				v207 = base.B2i32(l1 == int32(base.Ui32(v128)>>(uint(int32(11))%32)))
 			case 12:
 				v132 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 10, 2))))
-				v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16083824)+v132&int32(4095)<<(uint(int32(2))%32))), 0, 4)))
+				v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+int32(16085952)+v132&int32(4095)<<(uint(int32(2))%32))), 0, 4)))
 				v207 = int32(base.Ui32(v138)>>(uint(v15)%32)) & int32(1)
 			case 14:
 				v142 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-				v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142<<(uint(int32(2))%32))), 16073616, 4)))
+				v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142<<(uint(int32(2))%32))), 16075744, 4)))
 				v207 = base.B2i32(v145 != int32(6)) & (base.B2i32(v142 == int32(1)) | base.B2i32(v145 != int32(0)))
 			case 15:
 				v154 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
 				if base.Ui32(int32(253)) < base.Ui32((v154-int32(29))&int32(255)) {
 					v207 = int32(0)
 				} else {
-					v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154<<(uint(int32(2))%32))), 16073616, 4)))
+					v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154<<(uint(int32(2))%32))), 16075744, 4)))
 					v207 = base.B2i32(v154 == int32(1)) | base.B2i32(v166 != int32(0))
 				}
 			case 16:
 				v170 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 1, 1))))
-				v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170<<(uint(int32(2))%32))), 16073616, 4)))
+				v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170<<(uint(int32(2))%32))), 16075744, 4)))
 				v207 = base.B2i32(v173 == int32(4)) | base.B2i32(v173 == int32(5))&base.B2i32(base.Ui32(v29) < base.Ui32(int32(128)))
 			}
 			v210 = v29 & int32(7)

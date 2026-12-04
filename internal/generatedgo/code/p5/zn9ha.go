@@ -170,15 +170,15 @@ func F__ZN9ha_myisam29multi_range_read_explain_infoEjPcm(m *base.Module, l0 int3
 	} else {
 		v9 = int32(1536)
 		if l1&v9 == v9 {
-			v21 = int32(8570425)
+			v21 = int32(8570444)
 		} else {
 			if l1&int32(512) != 0 {
-				v21 = int32(8570408)
+				v21 = int32(8570427)
 			} else {
 				if l1&int32(1024) != 0 {
-					v20 = int32(8570437)
+					v20 = int32(8570456)
 				} else {
-					v20 = int32(8951523)
+					v20 = int32(8953159)
 				}
 				v21 = v20
 			}
@@ -726,7 +726,7 @@ func F__ZN9ha_myisam4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 	v12 = v10 - int32(1056)
 	m.G0 = v12
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 1048, 4))) = v5
-	v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395750, 0, 1))))
+	v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27397926, 0, 1))))
 	if v19 != 0 {
 		goto L1
 	} else {
@@ -1590,7 +1590,7 @@ L128:
 	;
 	v557 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
 	v558 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v557)), 160, 4)))
-	v562 = F_fn_format(m, v12+int32(16), v558, int32(8951523), int32(8784923), int32(260))
+	v562 = F_fn_format(m, v12+int32(16), v558, int32(8953159), int32(8785391), int32(260))
 	mBase = m.M
 	v563 = m.ExcPending
 	if v563 != 0 {
@@ -1635,7 +1635,7 @@ L133:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1256, 4))) = v584
 	v588 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
 	v589 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v588)), 160, 4)))
-	v593 = F_fn_format(m, v12+int32(16), v589, int32(8951523), int32(8764322), int32(260))
+	v593 = F_fn_format(m, v12+int32(16), v589, int32(8953159), int32(8764617), int32(260))
 	mBase = m.M
 	v594 = m.ExcPending
 	if v594 != 0 {
@@ -1950,7 +1950,7 @@ L174:
 	}
 L175:
 	;
-	v764 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395792, 0, 4)))
+	v764 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397968, 0, 4)))
 	switch v764 - int32(1) {
 	case 0:
 		goto L178
@@ -1984,9 +1984,9 @@ L178:
 	goto L176
 L179:
 	;
-	v782 = int32(27396088)
-	v784 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396088, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396088, 0, 4))) = v784 + int32(1)
+	v782 = int32(27398264)
+	v784 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398264, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398264, 0, 4))) = v784 + int32(1)
 	goto L16
 L180:
 	;
@@ -2065,7 +2065,7 @@ func F__ZN9ha_myisam7ft_readEPh(m *base.Module, l0 int32, l1 int32) int32 {
 	if v4 == int32(0) {
 		return int32(-1)
 	} else {
-		v9 = int32(27404044)
+		v9 = int32(27406220)
 		v10 = F___pthread_mutex_lock(m, v9)
 		mBase = m.M
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))

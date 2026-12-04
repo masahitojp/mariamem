@@ -134,7 +134,7 @@ func F__ZN5tpool19thread_pool_generic13timer_genericD0Ev(m *base.Module, l0 int3
 	var v38 int64
 	_ = v38
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856284)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16858460)
 	F__ZN5tpool19thread_pool_generic13timer_generic6disarmEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending
@@ -158,7 +158,7 @@ func F__ZN5tpool19thread_pool_generic13timer_genericD0Ev(m *base.Module, l0 int3
 		if v17 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = int32(16856024)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = int32(16858200)
 			v22 = F__ZNSt3__218condition_variableD2Ev(m, l0+int32(100))
 			mBase = m.M
 			v23 = m.ExcPending
@@ -173,12 +173,12 @@ func F__ZN5tpool19thread_pool_generic13timer_genericD0Ev(m *base.Module, l0 int3
 				} else {
 					if l0 == int32(0) {
 					} else {
-						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v31 == int32(0) {
 						} else {
 							v35 = F_malloc_usable_size(m, l0)
 							mBase = m.M
-							v38 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v35))
+							v38 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v35))
 						}
 					}
 					F_dlfree(m, l0)

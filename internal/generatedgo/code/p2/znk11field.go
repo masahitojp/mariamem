@@ -14,9 +14,9 @@ func F__ZNK11Field_short12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767600)
+		v7 = int32(18769776)
 	} else {
-		v7 = int32(18767528)
+		v7 = int32(18769704)
 	}
 	return v7
 }

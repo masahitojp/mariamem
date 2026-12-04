@@ -105,18 +105,18 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 			if v29&int32(2) == int32(0) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 336, 4))) = v29 | int32(393)
 				v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(16))), 0, 4)))
-				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394356, 0, 4)))
+				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4)))
 				if base.Ui32(v57) < base.Ui32(v55) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394356, 0, 4))) = v55
-					v61 = int32(27394352)
-					v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394352, 0, 4)))
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4))) = v55
+					v61 = int32(27396528)
+					v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 					v65 = F_my_realloc(m, v63, v55, int32(80))
 					mBase = m.M
 					v66 = m.ExcPending
 					if v66 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394352, 0, 4))) = v65
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4))) = v65
 						v70 = v65
 						if v70 != 0 {
 							v72 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
@@ -131,7 +131,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 								v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 4)))
 								if v77 == v79 {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = l1
-									v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394352, 0, 4)))
+									v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 									v92 = int32(9)
 									v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 4)))
 									v98 = F__ma_apply_undo_key_delete(m, v13, v27, v91+v92, v94-v92, int32(0))
@@ -145,8 +145,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = uint32(v102)
 										v105 = int64(base.Ui64(v102) >> (uint(int64(32)) % 64))
 										*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = uint32(v105)
-										v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-										F_tprint(m, v108, int32(8949170), v11)
+										v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+										F_tprint(m, v108, int32(8950806), v11)
 										mBase = m.M
 										v111 = m.ExcPending
 										if v111 != 0 {
@@ -158,8 +158,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 										}
 									}
 								} else {
-									v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_eprint(m, v83, int32(8661284), int32(0))
+									v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_eprint(m, v83, int32(8661303), int32(0))
 									mBase = m.M
 									v87 = m.ExcPending
 									if v87 != 0 {
@@ -172,8 +172,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 								}
 							}
 						} else {
-							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-							F_eprint(m, v83, int32(8661284), int32(0))
+							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+							F_eprint(m, v83, int32(8661303), int32(0))
 							mBase = m.M
 							v87 = m.ExcPending
 							if v87 != 0 {
@@ -186,7 +186,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 						}
 					}
 				} else {
-					v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394352, 0, 4)))
+					v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 					v70 = v69
 					if v70 != 0 {
 						v72 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
@@ -201,7 +201,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 							v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 4)))
 							if v77 == v79 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = l1
-								v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394352, 0, 4)))
+								v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 								v92 = int32(9)
 								v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 4)))
 								v98 = F__ma_apply_undo_key_delete(m, v13, v27, v91+v92, v94-v92, int32(0))
@@ -215,8 +215,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = uint32(v102)
 									v105 = int64(base.Ui64(v102) >> (uint(int64(32)) % 64))
 									*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = uint32(v105)
-									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-									F_tprint(m, v108, int32(8949170), v11)
+									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+									F_tprint(m, v108, int32(8950806), v11)
 									mBase = m.M
 									v111 = m.ExcPending
 									if v111 != 0 {
@@ -228,8 +228,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 									}
 								}
 							} else {
-								v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-								F_eprint(m, v83, int32(8661284), int32(0))
+								v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+								F_eprint(m, v83, int32(8661303), int32(0))
 								mBase = m.M
 								v87 = m.ExcPending
 								if v87 != 0 {
@@ -242,8 +242,8 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 							}
 						}
 					} else {
-						v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
-						F_eprint(m, v83, int32(8661284), int32(0))
+						v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+						F_eprint(m, v83, int32(8661303), int32(0))
 						mBase = m.M
 						v87 = m.ExcPending
 						if v87 != 0 {
@@ -262,9 +262,9 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v39 << (uint(int64(56)) % 64)
 				} else {
 				}
-				v44 = int32(27394328)
-				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394328, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394328, 0, 4))) = v46 + int32(1)
+				v44 = int32(27396504)
+				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396504, 0, 4)))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396504, 0, 4))) = v46 + int32(1)
 				v112 = int32(0)
 				m.G0 = v11 + int32(16)
 				return v112
@@ -276,9 +276,9 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v39 << (uint(int64(56)) % 64)
 			} else {
 			}
-			v44 = int32(27394328)
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394328, 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394328, 0, 4))) = v46 + int32(1)
+			v44 = int32(27396504)
+			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396504, 0, 4)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396504, 0, 4))) = v46 + int32(1)
 			v112 = int32(0)
 			m.G0 = v11 + int32(16)
 			return v112

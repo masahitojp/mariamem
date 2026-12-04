@@ -111,7 +111,7 @@ L1:
 	v17 = v7 + int32(188)
 	v19 = v7 + int32(184)
 	v21 = v7 + int32(180)
-	v25 = F_wc_LockMutex(m, int32(18995920))
+	v25 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v25 == int32(0) {
 		goto L5
@@ -144,7 +144,7 @@ L7:
 	goto L4
 L8:
 	;
-	v71 = F_wc_UnLockMutex(m, int32(18995920))
+	v71 = F_wc_UnLockMutex(m, int32(18998096))
 	mBase = m.M
 	v76 = v69
 	goto L7
@@ -158,7 +158,7 @@ L9:
 	}
 L10:
 	;
-	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995908, 0, 4)))
+	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998084, 0, 4)))
 	goto L9
 L18:
 	;
@@ -217,7 +217,7 @@ L29:
 	goto L30
 L30:
 	;
-	v230 = F_wolfSSL_BIO_write(m, l0, int32(8951523), int32(1))
+	v230 = F_wolfSSL_BIO_write(m, l0, int32(8953159), int32(1))
 	mBase = m.M
 	v231 = m.ExcPending
 	if v231 != 0 {
@@ -245,7 +245,7 @@ L33:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v140
 	v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 180, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v142
-	v148 = F_snprintf(m, v7+int32(16), int32(160), int32(8937593), v7)
+	v148 = F_snprintf(m, v7+int32(16), int32(160), int32(8939229), v7)
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {
@@ -285,7 +285,7 @@ L38:
 	}
 L39:
 	;
-	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89<<(uint(int32(2))%32)+int32(18521908))), 0, 4)))
+	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89<<(uint(int32(2))%32)+int32(18524084))), 0, 4)))
 	v137 = v104
 	goto L33
 L40:
@@ -306,7 +306,7 @@ L42:
 	}
 L43:
 	;
-	v137 = int32(8579752)
+	v137 = int32(8579771)
 	goto L33
 L44:
 	;
@@ -320,14 +320,14 @@ L45:
 	}
 L46:
 	;
-	v137 = int32(8534982)
+	v137 = int32(8535001)
 	goto L33
 L47:
 	;
 	goto L48
 L48:
 	;
-	v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107<<(uint(int32(2))%32)+int32(18524224))), 0, 4)))
+	v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 	v137 = v134
 	goto L33
 L49:
@@ -361,7 +361,7 @@ L52:
 	v162 = v7 + int32(188)
 	v164 = v7 + int32(184)
 	v166 = v7 + int32(180)
-	v170 = F_wc_LockMutex(m, int32(18995920))
+	v170 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v170 == int32(0) {
 		goto L54
@@ -388,7 +388,7 @@ L56:
 	goto L53
 L57:
 	;
-	v216 = F_wc_UnLockMutex(m, int32(18995920))
+	v216 = F_wc_UnLockMutex(m, int32(18998096))
 	mBase = m.M
 	v221 = v214
 	goto L56
@@ -402,7 +402,7 @@ L58:
 	}
 L59:
 	;
-	v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995908, 0, 4)))
+	v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998084, 0, 4)))
 	goto L58
 L67:
 	;

@@ -1219,7 +1219,7 @@ L2:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 8))) = int64(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = v18 + int32(432)
 	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if v56 != 0 {
 		goto L4
 	} else {
@@ -1249,7 +1249,7 @@ L6:
 	}
 L7:
 	;
-	v64 = int32(18769992)
+	v64 = int32(18772168)
 	goto L9
 L8:
 	;
@@ -1257,7 +1257,7 @@ L8:
 	goto L9
 L9:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v64
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v64
 	goto L6
 L10:
 	;
@@ -1269,7 +1269,7 @@ L11:
 	goto L12
 L12:
 	;
-	if v68 == int32(18769992) {
+	if v68 == int32(18772168) {
 		goto L13
 	} else {
 		goto L14
@@ -1312,7 +1312,7 @@ L21:
 	}
 L22:
 	;
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if v71 != 0 {
 		goto L26
 	} else {
@@ -1339,7 +1339,7 @@ L28:
 	goto L32
 L29:
 	;
-	v91 = int32(18769992)
+	v91 = int32(18772168)
 	goto L31
 L30:
 	;
@@ -1347,7 +1347,7 @@ L30:
 	goto L31
 L31:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v91
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v91
 	goto L28
 L32:
 	;
@@ -1375,7 +1375,7 @@ L39:
 	goto L40
 L40:
 	;
-	F__ZNSt3__221__throw_runtime_errorEPKc(m, int32(8670873))
+	F__ZNSt3__221__throw_runtime_errorEPKc(m, int32(8670892))
 	mBase = m.M
 	v1858 = m.ExcPending
 	if v1858 != 0 {
@@ -4354,7 +4354,7 @@ L460:
 	goto L459
 L461:
 	;
-	v1798 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v1798 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v1798 == int32(0) {
 		goto L460
 	} else {
@@ -4364,7 +4364,7 @@ L462:
 	;
 	v1802 = F_malloc_usable_size(m, v1794)
 	mBase = m.M
-	v1805 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v1802))
+	v1805 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v1802))
 	goto L460
 L463:
 	;

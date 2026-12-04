@@ -17,7 +17,7 @@ func F__ZN10buf_page_t10make_youngEv(m *base.Module, l0 int32) {
 	_ = v22
 	v3 = m.G0
 	v6 = base.AtomicRmwAnd32_16u(m, l0, int32(178), int32(-17))
-	v9 = base.AtomicLoad32_16u(m, int32(18740032), int32(0))
+	v9 = base.AtomicLoad32_16u(m, int32(18742208), int32(0))
 	base.AtomicStore32_16(m, l0, int32(30), v9)
 	F__ZL20buf_LRU_remove_blockP10buf_page_t(m, l0)
 	v13 = m.ExcPending
@@ -70,19 +70,19 @@ func F__ZN10buf_page_t5touchEv(m *base.Module, l0 int32) int32 {
 	_ = v35
 	v6 = base.AtomicLoad32_16u(m, l0, int32(30))
 	if v6 == int32(0) {
-		v11 = base.AtomicLoad32_16u(m, int32(18740032), int32(0))
+		v11 = base.AtomicLoad32_16u(m, int32(18742208), int32(0))
 		base.AtomicStore32_16(m, l0, int32(30), v11)
 	} else {
 	}
 	v15 = base.AtomicLoad32_16u(m, l0, int32(178))
 	if v15&int32(16) != 0 {
 	} else {
-		v20 = base.AtomicLoad32_16u(m, int32(18740034), int32(0))
+		v20 = base.AtomicLoad32_16u(m, int32(18742210), int32(0))
 		if v20 != 0 {
 			v22 = base.AtomicLoad32_16u(m, l0, int32(30))
 			if v22 == int32(0) {
 			} else {
-				v27 = base.AtomicLoad32_16u(m, int32(18740032), int32(0))
+				v27 = base.AtomicLoad32_16u(m, int32(18742208), int32(0))
 				if base.Ui32((v27-v22)&int32(65535)) <= base.Ui32(v20) {
 				} else {
 					v35 = base.AtomicRmwOr32_16u(m, l0, int32(178), int32(16))

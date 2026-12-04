@@ -1905,7 +1905,7 @@ L3:
 L4:
 	;
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18543060, 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18545236, 0, 4)))
 	if v27 != v29 {
 		v650 = v19
 		goto L1
@@ -2450,8 +2450,8 @@ func F_atan(m *base.Module, l0 float64) float64 {
 					return base.F64_sub(v56, base.F64_mul(v56, base.F64_add(v73, v90)))
 				} else {
 					v98 = v57 << (uint(int32(3)) % 32)
-					v99 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16353920, 8)))
-					v102 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16353952, 8)))
+					v99 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16356096, 8)))
+					v102 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16356128, 8)))
 					v105 = base.F64_sub(v99, base.F64_sub(base.F64_sub(base.F64_mul(v56, base.F64_add(v73, v90)), v102), v56))
 					if v8 < int64(0) {
 						v109 = base.F64_neg(v105)
@@ -2492,8 +2492,8 @@ func F_atan(m *base.Module, l0 float64) float64 {
 				return base.F64_sub(v56, base.F64_mul(v56, base.F64_add(v73, v90)))
 			} else {
 				v98 = v57 << (uint(int32(3)) % 32)
-				v99 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16353920, 8)))
-				v102 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16353952, 8)))
+				v99 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16356096, 8)))
+				v102 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16356128, 8)))
 				v105 = base.F64_sub(v99, base.F64_sub(base.F64_sub(base.F64_mul(v56, base.F64_add(v73, v90)), v102), v56))
 				if v8 < int64(0) {
 					v109 = base.F64_neg(v105)

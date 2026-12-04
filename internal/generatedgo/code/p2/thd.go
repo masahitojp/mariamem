@@ -93,9 +93,9 @@ func F_thd_key_create(m *base.Module, l0 int32) int32 {
 	v5 = m.G0
 	v7 = v5 - int32(272)
 	m.G0 = v7
-	v9 = int32(18620648)
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18620648, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18620648, 0, 4))) = v11 + int32(1)
+	v9 = int32(18622824)
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18622824, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18622824, 0, 4))) = v11 + int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v11
 	v20 = F_snprintf(m, v7+int32(16), int32(256), int32(8432008), v7)
 	mBase = m.M
@@ -103,17 +103,17 @@ func F_thd_key_create(m *base.Module, l0 int32) int32 {
 	if v23 != 0 {
 		return int32(0)
 	} else {
-		v24 = int32(27404784)
+		v24 = int32(27406960)
 		v26 = F___pthread_mutex_lock(m, v24)
 		mBase = m.M
-		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 		if v27 != 0 {
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4))) = v28 + int32(1)
+			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4))) = v28 + int32(1)
 			for {
-				v36 = F_pthread_cond_wait(m, int32(27404808), v24)
+				v36 = F_pthread_cond_wait(m, int32(27406984), v24)
 				mBase = m.M
-				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 				if v37 != 0 {
 					continue
 				} else {
@@ -121,41 +121,41 @@ func F_thd_key_create(m *base.Module, l0 int32) int32 {
 				}
 				break
 			}
-			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4))) = v38 - int32(1)
+			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4))) = v38 - int32(1)
 		} else {
 		}
 		v44 = int32(1)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v44)
-		v50 = F__ZL12register_varPKcS0_i(m, int32(8929516), v7+int32(16), int32(3333))
+		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v44)
+		v50 = F__ZL12register_varPKcS0_i(m, int32(8931152), v7+int32(16), int32(3333))
 		mBase = m.M
 		v51 = m.ExcPending
 		if v51 != 0 {
 			return int32(0)
 		} else {
-			v52 = int32(27404784)
-			v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))))
+			v52 = int32(27406960)
+			v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 			if v54 != 0 {
 				v55 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v55)
-				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v55)
+				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 				if v57 != 0 {
-					v69 = F_pthread_cond_signal(m, int32(27404808))
+					v69 = F_pthread_cond_signal(m, int32(27406984))
 					mBase = m.M
 				} else {
 				}
 			} else {
 				v58 = F___pthread_mutex_lock(m, v52)
 				mBase = m.M
-				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 				v61 = v59 - int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v61
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v61
 				if v61 != 0 {
 				} else {
-					v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+					v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 					if v63 == int32(0) {
 					} else {
-						v69 = F_pthread_cond_signal(m, int32(27404808))
+						v69 = F_pthread_cond_signal(m, int32(27406984))
 						mBase = m.M
 					}
 				}
@@ -247,11 +247,11 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v58 = int32(0)
 						return v58
 					} else {
-						v20 = int32(27404784)
+						v20 = int32(27406960)
 						v21 = F___pthread_mutex_lock(m, v20)
 						mBase = m.M
-						v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v22 + int32(1)
+						v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v22 + int32(1)
 						v26 = F___pthread_mutex_unlock(m, v20)
 						mBase = m.M
 						F__Z30sync_dynamic_session_variablesP3THDb(m, v16, int32(1))
@@ -260,29 +260,29 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if v31 != 0 {
 							return int32(0)
 						} else {
-							v32 = int32(27404784)
-							v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))))
+							v32 = int32(27406960)
+							v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 							if v34 != 0 {
 								v35 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v35)
-								v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v35)
+								v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 								if v37 != 0 {
-									v49 = F_pthread_cond_signal(m, int32(27404808))
+									v49 = F_pthread_cond_signal(m, int32(27406984))
 									mBase = m.M
 								} else {
 								}
 							} else {
 								v38 = F___pthread_mutex_lock(m, v32)
 								mBase = m.M
-								v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+								v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 								v41 = v39 - int32(1)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v41
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v41
 								if v41 != 0 {
 								} else {
-									v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+									v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 									if v43 == int32(0) {
 									} else {
-										v49 = F_pthread_cond_signal(m, int32(27404808))
+										v49 = F_pthread_cond_signal(m, int32(27406984))
 										mBase = m.M
 									}
 								}
@@ -297,11 +297,11 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						}
 					}
 				} else {
-					v20 = int32(27404784)
+					v20 = int32(27406960)
 					v21 = F___pthread_mutex_lock(m, v20)
 					mBase = m.M
-					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v22 + int32(1)
+					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v22 + int32(1)
 					v26 = F___pthread_mutex_unlock(m, v20)
 					mBase = m.M
 					F__Z30sync_dynamic_session_variablesP3THDb(m, v16, int32(1))
@@ -310,29 +310,29 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if v31 != 0 {
 						return int32(0)
 					} else {
-						v32 = int32(27404784)
-						v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))))
+						v32 = int32(27406960)
+						v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 						if v34 != 0 {
 							v35 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v35)
-							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v35)
+							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 							if v37 != 0 {
-								v49 = F_pthread_cond_signal(m, int32(27404808))
+								v49 = F_pthread_cond_signal(m, int32(27406984))
 								mBase = m.M
 							} else {
 							}
 						} else {
 							v38 = F___pthread_mutex_lock(m, v32)
 							mBase = m.M
-							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 							v41 = v39 - int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v41
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v41
 							if v41 != 0 {
 							} else {
-								v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+								v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 								if v43 == int32(0) {
 								} else {
-									v49 = F_pthread_cond_signal(m, int32(27404808))
+									v49 = F_pthread_cond_signal(m, int32(27406984))
 									mBase = m.M
 								}
 							}
@@ -358,11 +358,11 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v58 = int32(0)
 					return v58
 				} else {
-					v20 = int32(27404784)
+					v20 = int32(27406960)
 					v21 = F___pthread_mutex_lock(m, v20)
 					mBase = m.M
-					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v22 + int32(1)
+					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v22 + int32(1)
 					v26 = F___pthread_mutex_unlock(m, v20)
 					mBase = m.M
 					F__Z30sync_dynamic_session_variablesP3THDb(m, v16, int32(1))
@@ -371,29 +371,29 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if v31 != 0 {
 						return int32(0)
 					} else {
-						v32 = int32(27404784)
-						v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))))
+						v32 = int32(27406960)
+						v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 						if v34 != 0 {
 							v35 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v35)
-							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v35)
+							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 							if v37 != 0 {
-								v49 = F_pthread_cond_signal(m, int32(27404808))
+								v49 = F_pthread_cond_signal(m, int32(27406984))
 								mBase = m.M
 							} else {
 							}
 						} else {
 							v38 = F___pthread_mutex_lock(m, v32)
 							mBase = m.M
-							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 							v41 = v39 - int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v41
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v41
 							if v41 != 0 {
 							} else {
-								v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+								v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 								if v43 == int32(0) {
 								} else {
-									v49 = F_pthread_cond_signal(m, int32(27404808))
+									v49 = F_pthread_cond_signal(m, int32(27406984))
 									mBase = m.M
 								}
 							}
@@ -408,11 +408,11 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					}
 				}
 			} else {
-				v20 = int32(27404784)
+				v20 = int32(27406960)
 				v21 = F___pthread_mutex_lock(m, v20)
 				mBase = m.M
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v22 + int32(1)
+				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v22 + int32(1)
 				v26 = F___pthread_mutex_unlock(m, v20)
 				mBase = m.M
 				F__Z30sync_dynamic_session_variablesP3THDb(m, v16, int32(1))
@@ -421,29 +421,29 @@ func F_thd_setspecific(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v31 != 0 {
 					return int32(0)
 				} else {
-					v32 = int32(27404784)
-					v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))))
+					v32 = int32(27406960)
+					v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 					if v34 != 0 {
 						v35 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 80, 1))) = uint8(v35)
-						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v35)
+						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 						if v37 != 0 {
-							v49 = F_pthread_cond_signal(m, int32(27404808))
+							v49 = F_pthread_cond_signal(m, int32(27406984))
 							mBase = m.M
 						} else {
 						}
 					} else {
 						v38 = F___pthread_mutex_lock(m, v32)
 						mBase = m.M
-						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4)))
+						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
 						v41 = v39 - int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 72, 4))) = v41
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v41
 						if v41 != 0 {
 						} else {
-							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27404784, 76, 4)))
+							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
 							if v43 == int32(0) {
 							} else {
-								v49 = F_pthread_cond_signal(m, int32(27404808))
+								v49 = F_pthread_cond_signal(m, int32(27406984))
 								mBase = m.M
 							}
 						}

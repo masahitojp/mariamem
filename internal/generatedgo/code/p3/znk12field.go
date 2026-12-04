@@ -13,7 +13,7 @@ func F__ZNK12Field_string25value_depends_on_sql_modeEv(m *base.Module, l0 int32)
 	var v7 int64
 	_ = v7
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	if v4 != int32(18519724) {
+	if v4 != int32(18521900) {
 		v7 = int64(2147483648)
 	} else {
 		v7 = int64(0)
@@ -49,13 +49,13 @@ func F__ZNK12Field_vector18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoR
 	_ = v23
 	v6 = int32(4)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	if v7 != int32(18767888) {
+	if v7 != int32(18770064) {
 		v23 = v6
 		return v23
 	} else {
 		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-		v11 = int32(18767888)
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18767888, 0, 4)))
+		v11 = int32(18770064)
+		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770064, 0, 4)))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 288, 4)))
 		v15 = m.T0[v14].(func(*base.Module, int32, int32) int32)(m, v11, l1)
 		mBase = m.M

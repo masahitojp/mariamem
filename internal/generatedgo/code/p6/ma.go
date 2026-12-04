@@ -220,7 +220,7 @@ func F__ma_check_status(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		v9 = int32(1)
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18543080, 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18545256, 0, 4)))
 		if v11 != int32(2) {
 			v20 = v9
 		} else {
@@ -5801,8 +5801,8 @@ L66:
 	v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1200, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 40, 8))) = v164
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4))) = v242 + int32(1)
-	v248 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8963616, 0, 4)))
-	F_my_fprintf(m, v248, int32(8931911), v22+int32(32))
+	v248 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+	F_my_fprintf(m, v248, int32(8933547), v22+int32(32))
 	mBase = m.M
 	v253 = m.ExcPending
 	if v253 != 0 {
@@ -6249,12 +6249,12 @@ L132:
 	mBase = m.M
 	v529 = F_pthread_cond_destroy(m, v516+int32(4))
 	mBase = m.M
-	v531 = F___pthread_mutex_lock(m, int32(18966624))
+	v531 = F___pthread_mutex_lock(m, int32(18968800))
 	mBase = m.M
-	v532 = int32(18966424)
-	v534 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966424, 0, 4)))
+	v532 = int32(18968600)
+	v534 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4)))
 	v536 = v534 - int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966424, 0, 4))) = v536
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4))) = v536
 	if v536 == int32(0) {
 		goto L133
 	} else {
@@ -6262,7 +6262,7 @@ L132:
 	}
 L133:
 	;
-	v541 = F_pthread_cond_signal(m, int32(18966680))
+	v541 = F_pthread_cond_signal(m, int32(18968856))
 	mBase = m.M
 	goto L135
 L134:
@@ -6270,7 +6270,7 @@ L134:
 	goto L135
 L135:
 	;
-	v543 = F___pthread_mutex_unlock(m, int32(18966624))
+	v543 = F___pthread_mutex_unlock(m, int32(18968800))
 	mBase = m.M
 	F___wrap_free(m, v516)
 	mBase = m.M
@@ -6725,7 +6725,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 		} else {
 			v27 = int32(4160)
 		}
-		F_my_printf_error(m, int32(138), int32(8697687), v27, v10)
+		F_my_printf_error(m, int32(138), int32(8697842), v27, v10)
 		mBase = m.M
 		v31 = m.ExcPending
 		if v31 != 0 {
@@ -6769,7 +6769,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 				v78 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(1356))), 0, 1))))
 				if v78&int32(16) != 0 {
 					v81 = int32(2)
-					v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4)))
+					v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4)))
 					v85 = m.T0[v84].(func(*base.Module, int32) int32)(m, v81)
 					mBase = m.M
 					v86 = m.ExcPending
@@ -6789,7 +6789,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 						v97, v97__h = base.Simd_p_fx798(m, l1, v36, v98)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2132, 4))) = v36
 						v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 80, 4)))
-						v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4)))
+						v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4)))
 						v105 = m.T0[v104].(func(*base.Module, int32) int32)(m, v102)
 						mBase = m.M
 						v106 = m.ExcPending
@@ -6813,7 +6813,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 								} else {
 									v121 = int32(4160)
 								}
-								F_my_printf_error(m, v113, int32(8508277), v121, v10+int32(16))
+								F_my_printf_error(m, v113, int32(8508296), v121, v10+int32(16))
 								mBase = m.M
 								v125 = m.ExcPending
 								if v125 != 0 {
@@ -6836,7 +6836,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 					v97, v97__h = base.Simd_p_fx798(m, l1, v36, v98)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2132, 4))) = v36
 					v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 80, 4)))
-					v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4)))
+					v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4)))
 					v105 = m.T0[v104].(func(*base.Module, int32) int32)(m, v102)
 					mBase = m.M
 					v106 = m.ExcPending
@@ -6860,7 +6860,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 							} else {
 								v121 = int32(4160)
 							}
-							F_my_printf_error(m, v113, int32(8508277), v121, v10+int32(16))
+							F_my_printf_error(m, v113, int32(8508296), v121, v10+int32(16))
 							mBase = m.M
 							v125 = m.ExcPending
 							if v125 != 0 {

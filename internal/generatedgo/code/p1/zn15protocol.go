@@ -266,7 +266,7 @@ func F__ZN15Protocol_binary13store_decimalEPK10my_decimal(m *base.Module, l0 int
 	v9 = v7 - int32(112)
 	m.G0 = v9
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(18521900)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 2))) = uint16(v3)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 8))) = int64(356482285568)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v9 + int32(26)
@@ -404,7 +404,7 @@ func F__ZN15Protocol_binary13store_decimalEPK10my_decimal(m *base.Module, l0 int
 				}
 			}
 		} else {
-			if v30 == int32(18519724) {
+			if v30 == int32(18521900) {
 				v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 0, 4)))
 				v58 = m.T0[v57].(func(*base.Module, int32, int32, int32) int32)(m, l0, v36, v35)
@@ -486,7 +486,7 @@ func F__ZN15Protocol_binary13store_decimalEPK10my_decimal(m *base.Module, l0 int
 				}
 			} else {
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4)))
-				if v41 == int32(18519724) {
+				if v41 == int32(18521900) {
 					v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 0, 4)))
 					v58 = m.T0[v57].(func(*base.Module, int32, int32, int32) int32)(m, l0, v36, v35)
@@ -822,7 +822,7 @@ func F__ZN15Protocol_binary14store_datetimeEP13st_mysql_timei(m *base.Module, l0
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))) = uint8(v30)
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
 	if l2 != int32(39) {
-		v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l2)<<(uint(int32(3))%32))), 18548192, 4)))
+		v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l2)<<(uint(int32(3))%32))), 18550368, 4)))
 		v40 = base.I32_rem_s(v32, v39)
 		v41 = v32 - v40
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v41

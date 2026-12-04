@@ -268,7 +268,7 @@ func F__ZN21rpl_binlog_state_base20alloc_element_nolockEPK8rpl_gtid(m *base.Modu
 					v23 = int32(0)
 					v24 = int32(4)
 					v25 = v9 + v24
-					v34 = F_my_hash_init2(m, v23, v25, v23, int32(18519724), int32(32), v24, v24, v23, int32(663), int32(1))
+					v34 = F_my_hash_init2(m, v23, v25, v23, int32(18521900), int32(32), v24, v24, v23, int32(663), int32(1))
 					mBase = m.M
 					v35 = m.ExcPending
 					if v35 != 0 {

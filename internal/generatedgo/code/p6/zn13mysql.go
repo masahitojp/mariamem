@@ -672,9 +672,9 @@ func F__ZN13MYSQL_BIN_LOG20checkpoint_and_purgeEm(m *base.Module, l0 int32) {
 	_ = v19
 	var v23 int32
 	_ = v23
-	v5 = F___pthread_mutex_lock(m, int32(27465680))
+	v5 = F___pthread_mutex_lock(m, int32(27467856))
 	mBase = m.M
-	v8 = int32(27467360)
+	v8 = int32(27469536)
 	for {
 		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4)))
@@ -686,7 +686,7 @@ func F__ZN13MYSQL_BIN_LOG20checkpoint_and_purgeEm(m *base.Module, l0 int32) {
 		}
 		break
 	}
-	v16 = F___pthread_mutex_unlock(m, int32(27465680))
+	v16 = F___pthread_mutex_unlock(m, int32(27467856))
 	mBase = m.M
 	F__Z28ha_commit_checkpoint_requestPvPFvS_E(m, v10, int32(9371))
 	mBase = m.M
@@ -694,7 +694,7 @@ func F__ZN13MYSQL_BIN_LOG20checkpoint_and_purgeEm(m *base.Module, l0 int32) {
 	if v19 != 0 {
 		return
 	} else {
-		F__ZN13MYSQL_BIN_LOG13mark_xid_doneEmb(m, int32(27464512), l0, int32(1))
+		F__ZN13MYSQL_BIN_LOG13mark_xid_doneEmb(m, int32(27466688), l0, int32(1))
 		mBase = m.M
 		v23 = m.ExcPending
 		if v23 != 0 {
@@ -722,7 +722,7 @@ func F__ZN13MYSQL_BIN_LOG20xid_count_per_binlogD2Ev(m *base.Module, l0 int32) in
 	var v21 int32
 	_ = v21
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16750416)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16752592)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	F_my_free(m, v7)
 	mBase = m.M
@@ -893,7 +893,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 		}
 		return
 	} else {
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27468592, 0, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470768, 0, 4)))
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 44, 4)))
 		if v20 == int32(3) {
 			v23 = v18
@@ -967,13 +967,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 					}
 					v103 = F___pthread_mutex_unlock(m, v73)
 					mBase = m.M
-					v109 = int32(27468704)
+					v109 = int32(27470880)
 					v110 = F___pthread_mutex_lock(m, v109)
 					mBase = m.M
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 					v113 = F___pthread_mutex_unlock(m, v109)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 					v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 					F_my_free(m, v129)
 					mBase = m.M
@@ -992,7 +992,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 						v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 						if v140 == int32(0) {
 							m.G0 = v11 - int32(-64)
@@ -1027,7 +1027,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 						}
 					}
 				} else {
-					F__Z15sql_print_errorPKcz(m, int32(8596852), int32(0))
+					F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
 					mBase = m.M
 					v107 = m.ExcPending
 					if v107 != 0 {
@@ -1049,13 +1049,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 						}
 						return
 					} else {
-						v109 = int32(27468704)
+						v109 = int32(27470880)
 						v110 = F___pthread_mutex_lock(m, v109)
 						mBase = m.M
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 						v113 = F___pthread_mutex_unlock(m, v109)
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 						F_my_free(m, v129)
 						mBase = m.M
@@ -1074,7 +1074,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 							v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 							if v140 == int32(0) {
 								m.G0 = v11 - int32(-64)
@@ -1177,13 +1177,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 							}
 							v103 = F___pthread_mutex_unlock(m, v73)
 							mBase = m.M
-							v109 = int32(27468704)
+							v109 = int32(27470880)
 							v110 = F___pthread_mutex_lock(m, v109)
 							mBase = m.M
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 							v113 = F___pthread_mutex_unlock(m, v109)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 							v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 							F_my_free(m, v129)
 							mBase = m.M
@@ -1202,7 +1202,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 								v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 								if v140 == int32(0) {
 									m.G0 = v11 - int32(-64)
@@ -1237,7 +1237,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 								}
 							}
 						} else {
-							F__Z15sql_print_errorPKcz(m, int32(8596852), int32(0))
+							F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
 							mBase = m.M
 							v107 = m.ExcPending
 							if v107 != 0 {
@@ -1259,13 +1259,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 								}
 								return
 							} else {
-								v109 = int32(27468704)
+								v109 = int32(27470880)
 								v110 = F___pthread_mutex_lock(m, v109)
 								mBase = m.M
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 								v113 = F___pthread_mutex_unlock(m, v109)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 								v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 								F_my_free(m, v129)
 								mBase = m.M
@@ -1284,7 +1284,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 									v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 									if v140 == int32(0) {
 										m.G0 = v11 - int32(-64)
@@ -1368,13 +1368,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 								}
 								v103 = F___pthread_mutex_unlock(m, v73)
 								mBase = m.M
-								v109 = int32(27468704)
+								v109 = int32(27470880)
 								v110 = F___pthread_mutex_lock(m, v109)
 								mBase = m.M
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 								v113 = F___pthread_mutex_unlock(m, v109)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 								v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 								F_my_free(m, v129)
 								mBase = m.M
@@ -1393,7 +1393,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 									v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 									if v140 == int32(0) {
 										m.G0 = v11 - int32(-64)
@@ -1428,7 +1428,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 									}
 								}
 							} else {
-								F__Z15sql_print_errorPKcz(m, int32(8596852), int32(0))
+								F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
 								mBase = m.M
 								v107 = m.ExcPending
 								if v107 != 0 {
@@ -1450,13 +1450,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 									}
 									return
 								} else {
-									v109 = int32(27468704)
+									v109 = int32(27470880)
 									v110 = F___pthread_mutex_lock(m, v109)
 									mBase = m.M
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 									v113 = F___pthread_mutex_unlock(m, v109)
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 									F_my_free(m, v129)
 									mBase = m.M
@@ -1475,7 +1475,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 										v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 										if v140 == int32(0) {
 											m.G0 = v11 - int32(-64)
@@ -1559,13 +1559,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 									}
 									v103 = F___pthread_mutex_unlock(m, v73)
 									mBase = m.M
-									v109 = int32(27468704)
+									v109 = int32(27470880)
 									v110 = F___pthread_mutex_lock(m, v109)
 									mBase = m.M
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 									v113 = F___pthread_mutex_unlock(m, v109)
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 									F_my_free(m, v129)
 									mBase = m.M
@@ -1584,7 +1584,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 										v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 										if v140 == int32(0) {
 											m.G0 = v11 - int32(-64)
@@ -1619,7 +1619,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 									}
 								} else {
-									F__Z15sql_print_errorPKcz(m, int32(8596852), int32(0))
+									F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
 									mBase = m.M
 									v107 = m.ExcPending
 									if v107 != 0 {
@@ -1641,13 +1641,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 										return
 									} else {
-										v109 = int32(27468704)
+										v109 = int32(27470880)
 										v110 = F___pthread_mutex_lock(m, v109)
 										mBase = m.M
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 										v113 = F___pthread_mutex_unlock(m, v109)
 										mBase = m.M
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 										F_my_free(m, v129)
 										mBase = m.M
@@ -1666,7 +1666,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 												}
 											}
 										} else {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 											v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 											if v140 == int32(0) {
 												m.G0 = v11 - int32(-64)
@@ -1769,13 +1769,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 										v103 = F___pthread_mutex_unlock(m, v73)
 										mBase = m.M
-										v109 = int32(27468704)
+										v109 = int32(27470880)
 										v110 = F___pthread_mutex_lock(m, v109)
 										mBase = m.M
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 										v113 = F___pthread_mutex_unlock(m, v109)
 										mBase = m.M
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 										F_my_free(m, v129)
 										mBase = m.M
@@ -1794,7 +1794,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 												}
 											}
 										} else {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 											v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 											if v140 == int32(0) {
 												m.G0 = v11 - int32(-64)
@@ -1829,7 +1829,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 											}
 										}
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8596852), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
 										mBase = m.M
 										v107 = m.ExcPending
 										if v107 != 0 {
@@ -1851,13 +1851,13 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 											}
 											return
 										} else {
-											v109 = int32(27468704)
+											v109 = int32(27470880)
 											v110 = F___pthread_mutex_lock(m, v109)
 											mBase = m.M
 											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3536, 8))) = v69
 											v113 = F___pthread_mutex_unlock(m, v109)
 											mBase = m.M
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752328)
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16754504)
 											v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 4)))
 											F_my_free(m, v129)
 											mBase = m.M
@@ -1876,7 +1876,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 													}
 												}
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16749940)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(16752116)
 												v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4)))
 												if v140 == int32(0) {
 													m.G0 = v11 - int32(-64)

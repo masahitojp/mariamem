@@ -44,19 +44,19 @@ func F__ZNK10Field_blob12type_handlerEv(m *base.Module, l0 int32) int32 {
 		if v3 != 0 {
 			v9 = v7 - int32(1)
 			if base.Ui32(v9) <= base.Ui32(int32(2)) {
-				v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32))), 17000128, 4)))
+				v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(2))%32))), 17002304, 4)))
 				v16 = v14
 			} else {
-				v16 = int32(18768256)
+				v16 = int32(18770432)
 			}
 			return v16
 		} else {
 			v19 = v7 - int32(1)
 			if base.Ui32(v19) <= base.Ui32(int32(2)) {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19<<(uint(int32(2))%32))), 16060856, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19<<(uint(int32(2))%32))), 16062984, 4)))
 				v26 = v24
 			} else {
-				v26 = int32(18767948)
+				v26 = int32(18770124)
 			}
 			return v26
 		}
@@ -430,9 +430,9 @@ func F__ZNK10Field_long12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767612)
+		v7 = int32(18769788)
 	} else {
-		v7 = int32(18767540)
+		v7 = int32(18769716)
 	}
 	return v7
 }
@@ -528,12 +528,12 @@ func F__ZNK10Field_year13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 int
 						if v26 != 0 {
 							return int32(0)
 						} else {
-							if v25 == int32(18767852) {
+							if v25 == int32(18770028) {
 								v29 = v20
 							} else {
 								v29 = int32(1967)
 							}
-							if v25 == int32(18767840) {
+							if v25 == int32(18770016) {
 								v32 = v20
 							} else {
 								v32 = v29

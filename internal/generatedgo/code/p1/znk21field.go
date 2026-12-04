@@ -20,7 +20,7 @@ func F__ZNK21Field_blob_compressed8sql_typeER6String(m *base.Module, l0 int32, l
 	if v4 != 0 {
 		return
 	} else {
-		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8825317), int32(24))
+		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
 		v8 = m.ExcPending
 		if v8 != 0 {
 			return
@@ -37,6 +37,6 @@ func F__ZNK21Field_timestamp_hires11pack_lengthEv(m *base.Module, l0 int32) int3
 	var v5 int32
 	_ = v5
 	v2 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2<<(uint(int32(2))%32))), 18768016, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2<<(uint(int32(2))%32))), 18770192, 4)))
 	return v5 + int32(4)
 }

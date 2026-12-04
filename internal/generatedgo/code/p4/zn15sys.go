@@ -62,7 +62,7 @@ func F__ZN15Sys_var_charptr14session_updateEP3THDP7set_var(m *base.Module, l0 in
 			return v46
 		}
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412560, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414736, 0, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
 		v19 = F_my_memdup(m, v10, v15+int32(1), int32(65552))
 		mBase = m.M
@@ -180,7 +180,7 @@ func F__ZN15Sys_var_integerIiLm3EL20enum_mysql_show_type10EE8do_checkEP3THDP7set
 				v48 = v32
 			} else {
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40+int32(27401664))), 0, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40+int32(27403840))), 0, 4)))
 				if base.I32_wrap_i64(v32) <= v43 {
 					v48 = v32
 				} else {

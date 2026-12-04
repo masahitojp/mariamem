@@ -740,7 +740,7 @@ L1:
 	return
 L2:
 	;
-	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8895607), int32(5))
+	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8897337), int32(5))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -1150,7 +1150,7 @@ func F__ZNK10Field_geom13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module, 
 					m.G0 = v10 + int32(16)
 					return v186
 				} else {
-					v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65<<(uint(int32(2))%32))), 18559024, 4)))
+					v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65<<(uint(int32(2))%32))), 18561200, 4)))
 					if v72 == int32(0) {
 						v101, v101__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, l1, int32(16), v101, v101__h)
@@ -1674,7 +1674,7 @@ func F__ZNK10Field_geom8is_equalERK17Column_definition(m *base.Module, l0 int32,
 			v37 = v8
 			return v37
 		} else {
-			v14 = F___dynamic_cast(m, v5, int32(16950100), int32(17000192), int32(0))
+			v14 = F___dynamic_cast(m, v5, int32(16952276), int32(17002368), int32(0))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {
@@ -1726,7 +1726,7 @@ func F__ZNK10Field_geom8is_equalERK17Column_definition(m *base.Module, l0 int32,
 func F__ZNK10Field_null8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	var v6 int32
 	_ = v6
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8575170), int32(4))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8575189), int32(4))
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return
@@ -1862,7 +1862,7 @@ func F__ZNK10Field_time18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoRK1
 						v59 = int32(4)
 					} else {
 						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-						if v53 != int32(18767804) {
+						if v53 != int32(18769980) {
 							v59 = int32(4)
 						} else {
 							v59 = int32(1)
@@ -1884,9 +1884,9 @@ func F__ZNK10Field_tiny12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767588)
+		v7 = int32(18769764)
 	} else {
-		v7 = int32(18767516)
+		v7 = int32(18769692)
 	}
 	return v7
 }

@@ -47,11 +47,11 @@ func F__ZL21change_keycache_paramP3THDP12st_key_cachely(m *base.Module, l0 int32
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+l2)), 0, 8))) = l3
 	v8 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 66, 1))) = uint8(v8)
-	v11 = F___pthread_mutex_unlock(m, int32(27404240))
+	v11 = F___pthread_mutex_unlock(m, int32(27406416))
 	mBase = m.M
 	v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 1))))
 	if v12 != 0 {
-		v13 = int32(27404240)
+		v13 = int32(27406416)
 		v14 = F___pthread_mutex_lock(m, v13)
 		mBase = m.M
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
@@ -75,21 +75,21 @@ func F__ZL21change_keycache_paramP3THDP12st_key_cachely(m *base.Module, l0 int32
 				v30 = F___pthread_mutex_unlock(m, v21)
 				mBase = m.M
 				v35 = int32(0)
-				v37 = F___pthread_mutex_lock(m, int32(27404240))
+				v37 = F___pthread_mutex_lock(m, int32(27406416))
 				mBase = m.M
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 66, 1))) = uint8(v35)
 				return int32(0)
 			}
 		} else {
 			v35 = int32(0)
-			v37 = F___pthread_mutex_lock(m, int32(27404240))
+			v37 = F___pthread_mutex_lock(m, int32(27406416))
 			mBase = m.M
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 66, 1))) = uint8(v35)
 			return int32(0)
 		}
 	} else {
 		v35 = int32(0)
-		v37 = F___pthread_mutex_lock(m, int32(27404240))
+		v37 = F___pthread_mutex_lock(m, int32(27406416))
 		mBase = m.M
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 66, 1))) = uint8(v35)
 		return int32(0)
@@ -238,7 +238,7 @@ func F__ZL21mysql_drop_partitionsP18st_lock_param_type(m *base.Module, l0 int32)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
-	v14 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v6, int32(512), v10, v11, int32(8951523), int32(0))
+	v14 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v6, int32(512), v10, v11, int32(8953159), int32(0))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {

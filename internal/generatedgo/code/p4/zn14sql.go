@@ -159,7 +159,7 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 				v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 132, 4)))
 				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4)))
 				if v80 != 0 {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18584248)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18586424)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4))) = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 364, 4))) = v79 + int32(360)
 				} else {
@@ -185,15 +185,15 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 					if v90 != 0 {
 						v98 = F__ZN4ItemC2EP3THD(m, v90, l1)
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16278920)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16278044)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16281048)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16280172)
 						v103 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 74, 1))) = uint8(v103)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 56, 4))) = int32(4)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8760815)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8761110)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 4, 4))) = int32(0)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16, 8))) = int64(8)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18521900)
 						v115 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))))
 						v117 = v115 | v103
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))) = uint16(v117)
@@ -234,7 +234,7 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 					v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 132, 4)))
 					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4)))
 					if v80 != 0 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18584248)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18586424)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4))) = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 364, 4))) = v79 + int32(360)
 					} else {
@@ -260,15 +260,15 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 						if v90 != 0 {
 							v98 = F__ZN4ItemC2EP3THD(m, v90, l1)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16278920)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16278044)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16281048)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16280172)
 							v103 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 74, 1))) = uint8(v103)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 56, 4))) = int32(4)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8760815)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8761110)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 4, 4))) = int32(0)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16, 8))) = int64(8)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18521900)
 							v115 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))))
 							v117 = v115 | v103
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))) = uint16(v117)
@@ -316,7 +316,7 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 						v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 132, 4)))
 						v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4)))
 						if v80 != 0 {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18584248)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 360, 4))) = int32(18586424)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 368, 4))) = int32(0)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 364, 4))) = v79 + int32(360)
 						} else {
@@ -342,15 +342,15 @@ func F__ZN14Sql_cmd_delete8precheckEP3THD(m *base.Module, l0 int32, l1 int32) in
 							if v90 != 0 {
 								v98 = F__ZN4ItemC2EP3THD(m, v90, l1)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16278920)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16278044)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 80, 4))) = int32(16281048)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4))) = int32(16280172)
 								v103 = int32(1)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 74, 1))) = uint8(v103)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 56, 4))) = int32(4)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8760815)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 52, 4))) = int32(8761110)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 4, 4))) = int32(0)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 16, 8))) = int64(8)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 12, 4))) = int32(18521900)
 								v115 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))))
 								v117 = v115 | v103
 								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 68, 2))) = uint16(v117)

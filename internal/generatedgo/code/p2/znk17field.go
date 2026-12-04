@@ -59,7 +59,7 @@ func F__ZNK17Field_new_decimal25pack_length_from_metadataEj(m *base.Module, l0 i
 	v12 = base.I32_div_s(v10, v11)
 	v13 = int32(-36)
 	v15 = int32(2)
-	v18 = int32(16035104)
+	v18 = int32(16037232)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12*v13+v10<<(uint(v15)%32)+v18)), 0, 4)))
 	v22 = base.I32_div_u_s(v8, v11)
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22*v13+v8<<(uint(v15)%32)+v18)), 0, 4)))

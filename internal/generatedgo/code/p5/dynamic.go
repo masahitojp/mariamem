@@ -456,7 +456,7 @@ func F_dynamic_column_update_copy(m *base.Module, l0 int32, l1 int32, l2 int32, 
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 28, 4)))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 36, 4)))
 	v42 = v40 * int32(48)
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 16213472, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 16215600, 4)))
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 24, 4)))
 	v48 = int32(80)
 	v51 = F_init_dynamic_string(m, v31+int32(96), v7, v38+(v39+(v43+v44))+v48, v48)
@@ -499,7 +499,7 @@ L6:
 	goto L7
 L7:
 	;
-	v61 = v42 + int32(16213472)
+	v61 = v42 + int32(16215600)
 	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 28, 4)))
 	m.T0[v62].(func(*base.Module, int32, int32))(m, v31+int32(96), l4)
 	mBase = m.M
@@ -714,7 +714,7 @@ L34:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 44, 4))) = v493
 	v497 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 4)))
 	v498 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
-	v501 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v498*int32(48))), 16213516, 4)))
+	v501 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v498*int32(48))), 16215644, 4)))
 	v502 = m.T0[v501].(func(*base.Module, int32, int32, int32, int32) int32)(m, l3-int32(-64), v77, v493+int32(2), v497)
 	mBase = m.M
 	v503 = m.ExcPending
@@ -726,7 +726,7 @@ L34:
 L35:
 	;
 	v471 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 4)))
-	v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33*int32(48)+int32(16213472))), 44, 4)))
+	v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33*int32(48)+int32(16215600))), 44, 4)))
 	v473 = m.T0[v472].(func(*base.Module, int32, int32, int32, int32) int32)(m, v31+int32(76), v31+int32(84), v334+int32(2), v471)
 	mBase = m.M
 	v474 = m.ExcPending

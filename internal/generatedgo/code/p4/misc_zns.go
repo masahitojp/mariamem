@@ -64,7 +64,7 @@ func F__ZNSt16nested_exceptionD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v6
 	var v9 int32
 	_ = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963036)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965164)
 	v6 = F__ZNSt13exception_ptrD2Ev(m, l0+int32(4))
 	mBase = m.M
 	v9 = m.ExcPending
@@ -77,7 +77,7 @@ func F__ZNSt16nested_exceptionD2Ev(m *base.Module, l0 int32) int32 {
 func F__ZNSt8bad_castC2Ev(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8957408)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8959544)
 	return l0
 }
 func F__ZNSt9type_infoD0Ev(m *base.Module, l0 int32) {
@@ -91,12 +91,12 @@ func F__ZNSt9type_infoD0Ev(m *base.Module, l0 int32) {
 	_ = v12
 	if l0 == int32(0) {
 	} else {
-		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v5 == int32(0) {
 		} else {
 			v9 = F_malloc_usable_size(m, l0)
 			mBase = m.M
-			v12 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v9))
+			v12 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v9))
 		}
 	}
 	F_dlfree(m, l0)

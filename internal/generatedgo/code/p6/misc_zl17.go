@@ -276,7 +276,7 @@ L4:
 	return v198
 L5:
 	;
-	v195 = F__ZN6String6appendEPKcm(m, l0, int32(8575170), int32(4))
+	v195 = F__ZN6String6appendEPKcm(m, l0, int32(8575189), int32(4))
 	mBase = m.M
 	v196 = m.ExcPending
 	if v196 != 0 {
@@ -327,11 +327,11 @@ L10:
 	}
 L11:
 	;
-	v31 = int32(8625626)
+	v31 = int32(8625645)
 	goto L13
 L12:
 	;
-	v31 = int32(8616440)
+	v31 = int32(8616459)
 	goto L13
 L13:
 	;
@@ -466,7 +466,7 @@ L29:
 	}
 L30:
 	;
-	v68 = F___dynamic_cast(m, v61, int32(16263628), int32(16584008), int32(0))
+	v68 = F___dynamic_cast(m, v61, int32(16265756), int32(16586184), int32(0))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {
@@ -1284,7 +1284,7 @@ func F__ZL17thd_send_progressP3THD(m *base.Module, l0 int32) {
 	} else {
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2328, 4)))
 		v29 = int32(1)
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401208, 0, 4)))
+		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403384, 0, 4)))
 		if base.Ui32(v31) <= base.Ui32(v29) {
 			v34 = v29
 		} else {
@@ -1314,7 +1314,7 @@ func F__ZL17thd_send_progressP3THD(m *base.Module, l0 int32) {
 					if v54 != 0 {
 						v56 = v54
 					} else {
-						v56 = int32(8951523)
+						v56 = int32(8953159)
 					}
 					v57 = F_strlen(m, v56)
 					mBase = m.M
@@ -1357,7 +1357,7 @@ func F__ZL17thd_send_progressP3THD(m *base.Module, l0 int32) {
 								base.MemoryCopy(m, v52|int32(7), v56, v83)
 							}
 						}
-						v101 = F_net_write_command(m, l0+int32(576), int32(255), int32(16762907), int32(2), v52, v83+int32(7))
+						v101 = F_net_write_command(m, l0+int32(576), int32(255), int32(16765083), int32(2), v52, v83+int32(7))
 						mBase = m.M
 						v102 = m.ExcPending
 						if v102 != 0 {

@@ -331,7 +331,7 @@ L12:
 	;
 	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
-	base.MemoryCopy(m, v68+v69, int32(8929302), int32(3))
+	base.MemoryCopy(m, v68+v69, int32(8930938), int32(3))
 	goto L14
 L14:
 	;

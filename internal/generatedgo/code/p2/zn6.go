@@ -83,7 +83,7 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 			v10 = m.G1
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(372))), 0, 4)))
 			v14 = int32(0)
-			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582697), v14)
+			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582716), v14)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -99,10 +99,10 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 				v30 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 8, 4))))
 				m.G0 = v25 + v24
 				v37 = base.I64_div_u_s(v30, int64(1000))
-				v40 = F___pthread_mutex_lock(m, int32(27748856))
+				v40 = F___pthread_mutex_lock(m, int32(27751032))
 				mBase = m.M
-				v41 = int32(27748848)
-				v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27748848, 0, 8)))
+				v41 = int32(27751024)
+				v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751024, 0, 8)))
 				v45 = v43 + int64(1)
 				v47 = (v29*int64(1000000) + v37) << (uint(int64(2)) % 64)
 				if base.Ui64(v47) < base.Ui64(v45) {
@@ -110,8 +110,8 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 				} else {
 					v49 = v47
 				}
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27748848, 0, 8))) = v49
-				v52 = F___pthread_mutex_unlock(m, int32(27748856))
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751024, 0, 8))) = v49
+				v52 = F___pthread_mutex_unlock(m, int32(27751032))
 				mBase = m.M
 				v53 = int64(4000)
 				v54 = base.I64_div_u_s(v49, v53)
@@ -145,10 +145,10 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 			v30 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 8, 4))))
 			m.G0 = v25 + v24
 			v37 = base.I64_div_u_s(v30, int64(1000))
-			v40 = F___pthread_mutex_lock(m, int32(27748856))
+			v40 = F___pthread_mutex_lock(m, int32(27751032))
 			mBase = m.M
-			v41 = int32(27748848)
-			v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27748848, 0, 8)))
+			v41 = int32(27751024)
+			v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751024, 0, 8)))
 			v45 = v43 + int64(1)
 			v47 = (v29*int64(1000000) + v37) << (uint(int64(2)) % 64)
 			if base.Ui64(v47) < base.Ui64(v45) {
@@ -156,8 +156,8 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 			} else {
 				v49 = v47
 			}
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27748848, 0, 8))) = v49
-			v52 = F___pthread_mutex_unlock(m, int32(27748856))
+			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751024, 0, 8))) = v49
+			v52 = F___pthread_mutex_unlock(m, int32(27751032))
 			mBase = m.M
 			v53 = int64(4000)
 			v54 = base.I64_div_u_s(v49, v53)

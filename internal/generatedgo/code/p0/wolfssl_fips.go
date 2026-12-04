@@ -19,9 +19,9 @@ func F_wolfSSL_FIPS_drbg_free(m *base.Module, l0 int32) {
 	var v17 int32
 	_ = v17
 	if l0 != 0 {
-		v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995820, 0, 4)))
+		v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4)))
 		if v4 == l0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995820, 0, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4))) = int32(0)
 		} else {
 		}
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))

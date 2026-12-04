@@ -48,7 +48,7 @@ func F__ZNK11ha_innobase11table_flagsEv(m *base.Module, l0 int32) int64 {
 		v8 = v7
 	}
 	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1600, 8)))
-	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27742798, 0, 1))))
+	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744974, 0, 1))))
 	if v11 != 0 {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 48, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))

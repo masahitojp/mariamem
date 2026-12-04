@@ -162,7 +162,7 @@ func F__ZN6Unique5mergeEP5TABLEPhmb(m *base.Module, l0 int32, l1 int32, l2 int32
 	v18 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 172, 4))) = v17 - v18
 	base.MemoryFill(m, v14+int32(32), int32(0), int32(136))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 116, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 116, 4))) = int32(18521900)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 137, 1))) = uint8(v18)
 	v31 = l0 + int32(608)
 	goto L2
@@ -202,8 +202,8 @@ L4:
 	}
 L5:
 	;
-	v35 = int32(27403808)
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 36, 4)))
+	v35 = int32(27405984)
+	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 36, 4)))
 	if v39 == int32(0) {
 		goto L9
 	} else {
@@ -241,7 +241,7 @@ L7:
 	}
 L8:
 	;
-	v68 = F_open_cached_file(m, v31, v64, int32(8718449), int32(65536), int32(2097168))
+	v68 = F_open_cached_file(m, v31, v64, int32(8718604), int32(65536), int32(2097168))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {
@@ -251,7 +251,7 @@ L8:
 	}
 L9:
 	;
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 28, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 28, 4)))
 	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4)))
 	v64 = v43
 	goto L8
@@ -260,13 +260,13 @@ L10:
 	goto L11
 L11:
 	;
-	v45 = int32(27403848)
+	v45 = int32(27406024)
 	v46 = F___pthread_mutex_lock(m, v45)
 	mBase = m.M
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 28, 4)))
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 32, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 28, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 32, 4)))
 	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+v48<<(uint(int32(2))%32))), 0, 4)))
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 36, 4)))
+	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 36, 4)))
 	if v48 != v56 {
 		goto L12
 	} else {
@@ -282,7 +282,7 @@ L13:
 	goto L14
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 32, 4))) = v58
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 32, 4))) = v58
 	v60 = F___pthread_mutex_unlock(m, v45)
 	mBase = m.M
 	v64 = v52

@@ -55,9 +55,9 @@ func F__ZN30Frame_range_current_row_bottomD0Ev(m *base.Module, l0 int32) {
 	var v75 int32
 	_ = v75
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17023124)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17025300)
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
-	if v8 != int32(18584248) {
+	if v8 != int32(18586424) {
 		goto L1
 	} else {
 		goto L2
@@ -71,10 +71,10 @@ L2:
 	goto L3
 L3:
 	;
-	v27 = int32(18584248)
+	v27 = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v27
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(17023216)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(17025392)
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
 	if v33 != v27 {
 		goto L12
@@ -110,7 +110,7 @@ L7:
 	goto L8
 L8:
 	;
-	if v16 != int32(18584248) {
+	if v16 != int32(18586424) {
 		v12 = v16
 		goto L4
 	} else {
@@ -134,9 +134,9 @@ L13:
 	goto L14
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(17023368)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(17025544)
 	goto L23
 L15:
 	;
@@ -167,7 +167,7 @@ L18:
 	goto L19
 L19:
 	;
-	if v41 != int32(18584248) {
+	if v41 != int32(18586424) {
 		v37 = v41
 		goto L15
 	} else {

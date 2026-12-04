@@ -107,7 +107,7 @@ L8:
 L9:
 	;
 	v62 = base.AtomicFence(m)
-	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18888808, 0, 4)))
+	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890984, 0, 4)))
 	if v64 == int32(0) {
 		goto L23
 	} else {
@@ -205,10 +205,10 @@ L23:
 	}
 L24:
 	;
-	v68 = int32(18889924)
-	F___wait(m, int32(18888808), v68, v64)
+	v68 = int32(18892100)
+	F___wait(m, int32(18890984), v68, v64)
 	mBase = m.M
-	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18889924, 0, 4)))
+	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18892100, 0, 4)))
 	if v71 == int32(0) {
 		goto L23
 	} else {
@@ -216,7 +216,7 @@ L24:
 	}
 L25:
 	;
-	F___wasilibc_futex_wake_wasix(m, int32(18888808), int32(1))
+	F___wasilibc_futex_wake_wasix(m, int32(18890984), int32(1))
 	mBase = m.M
 	goto L23
 L26:

@@ -93,7 +93,7 @@ func F__ZN23Item_func_case_searched5printEP6String15enum_query_type(m *base.Modu
 	v9 = m.G0
 	v11 = v9 - int32(16)
 	m.G0 = v11
-	v15 = F__ZN6String6appendEPKcm(m, l1, int32(8921615), int32(5))
+	v15 = F__ZN6String6appendEPKcm(m, l1, int32(8923251), int32(5))
 	mBase = m.M
 	v16 = m.ExcPending
 	if v16 != 0 {
@@ -133,7 +133,7 @@ L5:
 	}
 L6:
 	;
-	v33 = F__ZN6String6appendEPKcm(m, l1, int32(8920261), int32(5))
+	v33 = F__ZN6String6appendEPKcm(m, l1, int32(8921897), int32(5))
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -163,7 +163,7 @@ L8:
 	}
 L9:
 	;
-	v42 = F__ZN6String6appendEPKcm(m, l1, int32(8920267), int32(6))
+	v42 = F__ZN6String6appendEPKcm(m, l1, int32(8921903), int32(6))
 	mBase = m.M
 	v43 = m.ExcPending
 	if v43 != 0 {
@@ -211,7 +211,7 @@ L13:
 	goto L7
 L14:
 	;
-	v101 = F__ZN6String6appendEPKcm(m, l1, int32(8663713), int32(3))
+	v101 = F__ZN6String6appendEPKcm(m, l1, int32(8663732), int32(3))
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {
@@ -230,7 +230,7 @@ L15:
 L16:
 	;
 	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4)))
-	v85 = F__ZN6String6appendEPKcm(m, l1, int32(8921609), int32(5))
+	v85 = F__ZN6String6appendEPKcm(m, l1, int32(8923245), int32(5))
 	mBase = m.M
 	v86 = m.ExcPending
 	if v86 != 0 {
@@ -296,7 +296,7 @@ func F__ZN23Item_func_case_searchedD0Ev(m *base.Module, l0 int32) {
 	var v35 int32
 	_ = v35
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16240764)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16242892)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -319,7 +319,7 @@ func F__ZN23Item_func_case_searchedD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -349,7 +349,7 @@ func F__ZN23Item_func_case_searchedD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -462,7 +462,7 @@ func F__ZN23Item_func_curtime_local17store_now_in_TIMEEP3THDP13st_mysql_time(m *
 			v26 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 2))))
 			if base.Ui32(int32(5)) < base.Ui32(v26) {
 			} else {
-				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v26)&int32(65535)<<(uint(int32(3))%32))), 18548192, 4)))
+				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v26)&int32(65535)<<(uint(int32(3))%32))), 18550368, 4)))
 				v36 = base.I32_rem_s(v24, v35)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 24, 4))) = v24 - v36
 			}
@@ -578,7 +578,7 @@ func F__ZN23Item_func_geometry_type13val_str_asciiEP6String(m *base.Module, l0 i
 							return int32(0)
 						} else {
 							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18519836)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(18522012)
 							v49 = F__ZN13Binary_string4copyEPKcm(m, l1+int32(4), v39, v44)
 							mBase = m.M
 							v50 = m.ExcPending
@@ -611,7 +611,7 @@ func F__ZN23Item_join_operator_plus5printEP6String15enum_query_type(m *base.Modu
 	_ = v6
 	var v7 int32
 	_ = v7
-	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8890864), int32(3))
+	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8892594), int32(3))
 	v7 = m.ExcPending
 	if v7 != 0 {
 		return

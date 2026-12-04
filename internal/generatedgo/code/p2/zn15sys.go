@@ -31,7 +31,7 @@ func F__ZN15Sys_var_charptr7cleanupEv(m *base.Module, l0 int32) {
 		return
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(27400680))), 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(27402856))), 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
 		if v12 == v13 {
 			v23 = v4
@@ -45,7 +45,7 @@ func F__ZN15Sys_var_charptr7cleanupEv(m *base.Module, l0 int32) {
 				return
 			} else {
 				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17+int32(27400680))), 0, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17+int32(27402856))), 0, 4))) = int32(0)
 				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
 				v23 = v22
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v23 & int32(-2049)

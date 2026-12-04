@@ -37,7 +37,7 @@ func F__ZN12cmp_item_rowD0Ev(m *base.Module, l0 int32) {
 	var v31 int32
 	_ = v31
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16213792)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215920)
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	if v8 == v2 {
 		goto L1

@@ -247,14 +247,14 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 					switch v47 - int32(2025223203) {
 					case 0:
 						v110 = v91
-						v111 = int32(15937980)
+						v111 = int32(15940108)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 88, 4))) = v110
 						v115 = v111
 					case 1, 2, 3, 4:
 						v115 = v44
 					case 5:
 						v110 = v91
-						v111 = int32(15937989)
+						v111 = int32(15940117)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 88, 4))) = v110
 						v115 = v111
 					default:
@@ -262,7 +262,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							v115 = v44
 						} else {
 							v110 = int32(7)
-							v111 = int32(15937998)
+							v111 = int32(15940126)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 88, 4))) = v110
 							v115 = v111
 						}
@@ -270,7 +270,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				} else {
 					if v47 == int32(2058777635) {
 						v110 = v91
-						v111 = int32(15938008)
+						v111 = int32(15940136)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 88, 4))) = v110
 						v115 = v111
 					} else {
@@ -278,7 +278,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							v115 = v44
 						} else {
 							v110 = int32(3)
-							v111 = int32(15938005)
+							v111 = int32(15940133)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 88, 4))) = v110
 							v115 = v111
 						}
@@ -302,7 +302,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v127 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 153, 1))) = uint8(v127)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 133, 1))) = uint8(base.B2i32(v47 != int32(2025223203)))
-				v138 = F_SizeASN_Items(m, int32(15938368), v56+int32(16), int32(8), v56+int32(12))
+				v138 = F_SizeASN_Items(m, int32(15940496), v56+int32(16), int32(8), v56+int32(12))
 				mBase = m.M
 				if v138 != 0 {
 					v150 = v138
@@ -382,14 +382,14 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								switch v168 - int32(2025223203) {
 								case 0:
 									v231 = v212
-									v232 = int32(15937980)
+									v232 = int32(15940108)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								case 1, 2, 3, 4:
 									v236 = v171
 								case 5:
 									v231 = v212
-									v232 = int32(15937989)
+									v232 = int32(15940117)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								default:
@@ -397,7 +397,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 										v236 = v171
 									} else {
 										v231 = int32(7)
-										v232 = int32(15937998)
+										v232 = int32(15940126)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									}
@@ -405,7 +405,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							} else {
 								if v168 == int32(2058777635) {
 									v231 = v212
-									v232 = int32(15938008)
+									v232 = int32(15940136)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								} else {
@@ -413,7 +413,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 										v236 = v171
 									} else {
 										v231 = int32(3)
-										v232 = int32(15938005)
+										v232 = int32(15940133)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									}
@@ -437,7 +437,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							v248 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 153, 1))) = uint8(v248)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 133, 1))) = uint8(base.B2i32(v168 != int32(2025223203)))
-							v259 = F_SizeASN_Items(m, int32(15938368), v177+int32(16), int32(8), v177+int32(12))
+							v259 = F_SizeASN_Items(m, int32(15940496), v177+int32(16), int32(8), v177+int32(12))
 							mBase = m.M
 							if v259 != 0 {
 								v271 = v259
@@ -447,7 +447,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								if v161 == int32(0) {
 									v271 = int32(-202)
 								} else {
-									v269 = F_SetASN_Items(m, int32(15938368), v177+int32(16), int32(8), v161)
+									v269 = F_SetASN_Items(m, int32(15940496), v177+int32(16), int32(8), v161)
 									mBase = m.M
 									v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 12, 4)))
 									v271 = v270
@@ -873,14 +873,14 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 									switch v168 - int32(2025223203) {
 									case 0:
 										v231 = v212
-										v232 = int32(15937980)
+										v232 = int32(15940108)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									case 1, 2, 3, 4:
 										v236 = v171
 									case 5:
 										v231 = v212
-										v232 = int32(15937989)
+										v232 = int32(15940117)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									default:
@@ -888,7 +888,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 											v236 = v171
 										} else {
 											v231 = int32(7)
-											v232 = int32(15937998)
+											v232 = int32(15940126)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 											v236 = v232
 										}
@@ -896,7 +896,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								} else {
 									if v168 == int32(2058777635) {
 										v231 = v212
-										v232 = int32(15938008)
+										v232 = int32(15940136)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									} else {
@@ -904,7 +904,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 											v236 = v171
 										} else {
 											v231 = int32(3)
-											v232 = int32(15938005)
+											v232 = int32(15940133)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 											v236 = v232
 										}
@@ -928,7 +928,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								v248 = int32(1)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 153, 1))) = uint8(v248)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 133, 1))) = uint8(base.B2i32(v168 != int32(2025223203)))
-								v259 = F_SizeASN_Items(m, int32(15938368), v177+int32(16), int32(8), v177+int32(12))
+								v259 = F_SizeASN_Items(m, int32(15940496), v177+int32(16), int32(8), v177+int32(12))
 								mBase = m.M
 								if v259 != 0 {
 									v271 = v259
@@ -938,7 +938,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 									if v161 == int32(0) {
 										v271 = int32(-202)
 									} else {
-										v269 = F_SetASN_Items(m, int32(15938368), v177+int32(16), int32(8), v161)
+										v269 = F_SetASN_Items(m, int32(15940496), v177+int32(16), int32(8), v161)
 										mBase = m.M
 										v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 12, 4)))
 										v271 = v270
@@ -1366,14 +1366,14 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								switch v168 - int32(2025223203) {
 								case 0:
 									v231 = v212
-									v232 = int32(15937980)
+									v232 = int32(15940108)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								case 1, 2, 3, 4:
 									v236 = v171
 								case 5:
 									v231 = v212
-									v232 = int32(15937989)
+									v232 = int32(15940117)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								default:
@@ -1381,7 +1381,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 										v236 = v171
 									} else {
 										v231 = int32(7)
-										v232 = int32(15937998)
+										v232 = int32(15940126)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									}
@@ -1389,7 +1389,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							} else {
 								if v168 == int32(2058777635) {
 									v231 = v212
-									v232 = int32(15938008)
+									v232 = int32(15940136)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 									v236 = v232
 								} else {
@@ -1397,7 +1397,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 										v236 = v171
 									} else {
 										v231 = int32(3)
-										v232 = int32(15938005)
+										v232 = int32(15940133)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 88, 4))) = v231
 										v236 = v232
 									}
@@ -1421,7 +1421,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 							v248 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 153, 1))) = uint8(v248)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 133, 1))) = uint8(base.B2i32(v168 != int32(2025223203)))
-							v259 = F_SizeASN_Items(m, int32(15938368), v177+int32(16), int32(8), v177+int32(12))
+							v259 = F_SizeASN_Items(m, int32(15940496), v177+int32(16), int32(8), v177+int32(12))
 							mBase = m.M
 							if v259 != 0 {
 								v271 = v259
@@ -1431,7 +1431,7 @@ func F_TraditionalEnc_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 								if v161 == int32(0) {
 									v271 = int32(-202)
 								} else {
-									v269 = F_SetASN_Items(m, int32(15938368), v177+int32(16), int32(8), v161)
+									v269 = F_SetASN_Items(m, int32(15940496), v177+int32(16), int32(8), v161)
 									mBase = m.M
 									v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v177)), 12, 4)))
 									v271 = v270
@@ -2139,7 +2139,7 @@ func F_truncate_io_cache(m *base.Module, l0 int32) {
 							return
 						} else {
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 8))) = int64(0)
-							v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997296, 0, 4)))
+							v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999472, 0, 4)))
 							v31 = m.T0[v30].(func(*base.Module, int32, int32) int32)(m, l0+int32(80), int32(1))
 							mBase = m.M
 							v32 = m.ExcPending

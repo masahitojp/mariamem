@@ -90,8 +90,8 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4)))
 		if v17 != 0 {
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
-			if v18 != int32(18966860) {
-				v62 = F__ZNK45Lex_exact_charset_extended_collation_attrs_st25resolved_to_character_setEP8Sql_usedRK24Charset_collation_map_stPK15charset_info_st(m, l4, l1+int32(180), l1+int32(2576), int32(18484480))
+			if v18 != int32(18969036) {
+				v62 = F__ZNK45Lex_exact_charset_extended_collation_attrs_st25resolved_to_character_setEP8Sql_usedRK24Charset_collation_map_stPK15charset_info_st(m, l4, l1+int32(180), l1+int32(2576), int32(18486656))
 				mBase = m.M
 				v63 = m.ExcPending
 				if v63 != 0 {
@@ -122,7 +122,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 							} else {
 								v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 								if v83 != 0 {
-									F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v85, v78, int32(8780549), int32(1), int32(2))
+									F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v85, v78, int32(8781017), int32(1), int32(2))
 									mBase = m.M
 									v90 = m.ExcPending
 									if v90 != 0 {
@@ -137,7 +137,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 									} else {
 										v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 										v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 0, 4)))
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v97 == int32(18768256)))
+										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v97 == int32(18770432)))
 										v103 = v70
 									}
 									return v103
@@ -169,7 +169,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 					} else {
 						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 						if v36 != 0 {
-							F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8780549), int32(1), int32(2))
+							F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8781017), int32(1), int32(2))
 							mBase = m.M
 							v43 = m.ExcPending
 							if v43 != 0 {
@@ -185,7 +185,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 							} else {
 								v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 								v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v51 == int32(18768256)))
+								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v51 == int32(18770432)))
 								return int32(0)
 							}
 						}
@@ -215,7 +215,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 				} else {
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 					if v36 != 0 {
-						F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8780549), int32(1), int32(2))
+						F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8781017), int32(1), int32(2))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {
@@ -231,7 +231,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 						} else {
 							v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v51 == int32(18768256)))
+							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(base.B2i32(v51 == int32(18770432)))
 							return int32(0)
 						}
 					}
@@ -254,7 +254,7 @@ func F__ZN17Json_writer_arrayD2Ev(m *base.Module, l0 int32) int32 {
 	var v22 int32
 	_ = v22
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16762568)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16764744)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v7 == int32(0) {
 		return l0

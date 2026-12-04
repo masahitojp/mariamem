@@ -277,7 +277,7 @@ L6:
 	v42 = int32(0)
 	base.Simd_p_v128_store(m, v27, v42, v41, v41__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 16, 2))) = uint16(v42)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = int32(18521900)
 	v49 = F__ZN13Binary_string10real_allocEm(m, v27, v42)
 	mBase = m.M
 	v52 = m.ExcPending
@@ -374,7 +374,7 @@ L16:
 	}
 L17:
 	;
-	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74<<(uint(int32(2))%32))), 18559024, 4)))
+	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74<<(uint(int32(2))%32))), 18561200, 4)))
 	if v81 == int32(0) {
 		v137 = v69
 		v139 = v68
@@ -810,7 +810,7 @@ L8:
 	v84 = int32(0)
 	base.Simd_p_v128_store(m, v72, v84, v83, v83__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 16, 2))) = uint16(v84)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(18521900)
 	v91 = F__ZN13Binary_string10real_allocEm(m, v72, v84)
 	mBase = m.M
 	v92 = m.ExcPending
@@ -892,7 +892,7 @@ L17:
 	}
 L18:
 	;
-	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(2))%32))), 18559024, 4)))
+	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(2))%32))), 18561200, 4)))
 	if v119 == int32(0) {
 		goto L12
 	} else {

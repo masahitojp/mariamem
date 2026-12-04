@@ -238,7 +238,7 @@ func F__ZN15Field_timestamp14store_time_decEPK13st_mysql_timej(m *base.Module, l
 	m.G0 = v10
 	base.MemoryFill(m, v10+int32(40), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16058372)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = int32(16060500)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v20 != 0 {
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 32, 4)))
@@ -275,7 +275,7 @@ func F__ZN15Field_timestamp14store_time_decEPK13st_mysql_timej(m *base.Module, l
 				if v69 != int32(1) {
 				} else {
 					v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 24, 4)))
-					v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v36)<<(uint(int32(3))%32))), 18548192, 4)))
+					v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v36)<<(uint(int32(3))%32))), 18550368, 4)))
 					v78 = base.I32_rem_s(v72, v77)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 24, 4))) = v72 - v78
 				}
@@ -337,7 +337,7 @@ func F__ZN15Field_timestamp14store_time_decEPK13st_mysql_timej(m *base.Module, l
 				if v57 != int32(1) {
 				} else {
 					v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 24, 4)))
-					v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v36)<<(uint(int32(3))%32))), 18548192, 4)))
+					v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v36)<<(uint(int32(3))%32))), 18550368, 4)))
 					v66 = base.I32_rem_s(v60, v65)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 24, 4))) = v60 - v66
 				}

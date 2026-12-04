@@ -1136,7 +1136,7 @@ L26:
 	;
 	v182 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v183 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v185 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v182, v183, int32(8579755))
+	v185 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v182, v183, int32(8579774))
 	mBase = m.M
 	v186 = m.ExcPending
 	if v186 != 0 {
@@ -1216,7 +1216,7 @@ L37:
 	;
 	v257 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v258 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v260 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v257, v258, int32(8579755))
+	v260 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v257, v258, int32(8579774))
 	mBase = m.M
 	v261 = m.ExcPending
 	if v261 != 0 {
@@ -1279,7 +1279,7 @@ L46:
 	;
 	v326 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v327 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v329 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v326, v327, int32(8579755))
+	v329 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v326, v327, int32(8579774))
 	mBase = m.M
 	v330 = m.ExcPending
 	if v330 != 0 {
@@ -1342,7 +1342,7 @@ L55:
 	;
 	v395 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v396 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v398 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v395, v396, int32(8579755))
+	v398 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v395, v396, int32(8579774))
 	mBase = m.M
 	v399 = m.ExcPending
 	if v399 != 0 {
@@ -1407,7 +1407,7 @@ L64:
 	;
 	v466 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v467 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v469 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v466, v467, int32(8579755))
+	v469 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v466, v467, int32(8579774))
 	mBase = m.M
 	v470 = m.ExcPending
 	if v470 != 0 {
@@ -1472,7 +1472,7 @@ L73:
 	;
 	v537 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v538 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v540 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v537, v538, int32(8579755))
+	v540 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v537, v538, int32(8579774))
 	mBase = m.M
 	v541 = m.ExcPending
 	if v541 != 0 {
@@ -1545,7 +1545,7 @@ L83:
 	;
 	v610 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v611 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v613 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v610, v611, int32(8579755))
+	v613 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v610, v611, int32(8579774))
 	mBase = m.M
 	v614 = m.ExcPending
 	if v614 != 0 {
@@ -1608,7 +1608,7 @@ L92:
 	;
 	v679 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v680 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v682 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v679, v680, int32(8579755))
+	v682 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v679, v680, int32(8579774))
 	mBase = m.M
 	v683 = m.ExcPending
 	if v683 != 0 {
@@ -1671,7 +1671,7 @@ L101:
 	;
 	v748 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v749 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v751 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v748, v749, int32(8579755))
+	v751 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v748, v749, int32(8579774))
 	mBase = m.M
 	v752 = m.ExcPending
 	if v752 != 0 {
@@ -1736,7 +1736,7 @@ L110:
 	;
 	v819 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
 	v820 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4))))
-	v822 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v819, v820, int32(8579755))
+	v822 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v819, v820, int32(8579774))
 	mBase = m.M
 	v823 = m.ExcPending
 	if v823 != 0 {
@@ -1929,7 +1929,7 @@ L137:
 L138:
 	;
 	v880 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
-	v882 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+	v882 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 	if base.Ui32(v880) < base.Ui32(v882-int32(7)) {
 		v43 = v866
 		v54 = v868
@@ -2113,7 +2113,7 @@ L158:
 	;
 	v999 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1000 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1002 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v999, v1000, int32(8631463))
+	v1002 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v999, v1000, int32(8631482))
 	mBase = m.M
 	v1003 = m.ExcPending
 	if v1003 != 0 {
@@ -2139,7 +2139,7 @@ L162:
 	;
 	v1006 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1007 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1009 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1006, v1007, int32(8579844))
+	v1009 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1006, v1007, int32(8579863))
 	mBase = m.M
 	v1010 = m.ExcPending
 	if v1010 != 0 {
@@ -2204,7 +2204,7 @@ L171:
 	;
 	v1079 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1080 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1082 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1079, v1080, int32(8579755))
+	v1082 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1079, v1080, int32(8579774))
 	mBase = m.M
 	v1083 = m.ExcPending
 	if v1083 != 0 {
@@ -2267,7 +2267,7 @@ L180:
 	;
 	v1148 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1149 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1151 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1148, v1149, int32(8579755))
+	v1151 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1148, v1149, int32(8579774))
 	mBase = m.M
 	v1152 = m.ExcPending
 	if v1152 != 0 {
@@ -2331,7 +2331,7 @@ L189:
 	;
 	v1218 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1219 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1221 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1218, v1219, int32(8579755))
+	v1221 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1218, v1219, int32(8579774))
 	mBase = m.M
 	v1222 = m.ExcPending
 	if v1222 != 0 {
@@ -2395,7 +2395,7 @@ L198:
 	;
 	v1288 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1289 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1291 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1288, v1289, int32(8579755))
+	v1291 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1288, v1289, int32(8579774))
 	mBase = m.M
 	v1292 = m.ExcPending
 	if v1292 != 0 {
@@ -2461,7 +2461,7 @@ L207:
 	;
 	v1361 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
 	v1362 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))))
-	v1364 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1361, v1362, int32(8579755))
+	v1364 = F__ZN19binlog_chunk_reader21read_error_corruptionEyyPKc(m, v1361, v1362, int32(8579774))
 	mBase = m.M
 	v1365 = m.ExcPending
 	if v1365 != 0 {
@@ -2854,7 +2854,7 @@ L261:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v1665
 	v1667 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 	v1668 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
-	v1670 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4)))
+	v1670 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = base.I64_extend_i32_u(v1667 + v1668<<(uint(v1670)%32))
 	return v1632
 }
@@ -2892,16 +2892,16 @@ func F__ZN23ha_innodb_binlog_readerD0Ev(m *base.Module, l0 int32) {
 	var v57 int64
 	_ = v57
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16873400)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16875576)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1336, 4)))
 	if v7 == int32(0) {
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v11 == int32(0) {
 		} else {
 			v15 = F_malloc_usable_size(m, v7)
 			mBase = m.M
-			v18 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v15))
+			v18 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v15))
 		}
 	}
 	F_dlfree(m, v7)
@@ -2931,7 +2931,7 @@ func F__ZN23ha_innodb_binlog_readerD0Ev(m *base.Module, l0 int32) {
 			if v35 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16873732)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16875908)
 				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 				F_my_free(m, v38)
 				mBase = m.M
@@ -2952,12 +2952,12 @@ func F__ZN23ha_innodb_binlog_readerD0Ev(m *base.Module, l0 int32) {
 				} else {
 					if l0 == int32(0) {
 					} else {
-						v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v50 == int32(0) {
 						} else {
 							v54 = F_malloc_usable_size(m, l0)
 							mBase = m.M
-							v57 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v54))
+							v57 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v54))
 						}
 					}
 					F_dlfree(m, l0)
@@ -2973,7 +2973,7 @@ func F__ZN23ha_innodb_binlog_readerD0Ev(m *base.Module, l0 int32) {
 		if v35 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16873732)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16875908)
 			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 			F_my_free(m, v38)
 			mBase = m.M
@@ -2994,12 +2994,12 @@ func F__ZN23ha_innodb_binlog_readerD0Ev(m *base.Module, l0 int32) {
 			} else {
 				if l0 == int32(0) {
 				} else {
-					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v50 == int32(0) {
 					} else {
 						v54 = F_malloc_usable_size(m, l0)
 						mBase = m.M
-						v57 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v54))
+						v57 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v54))
 					}
 				}
 				F_dlfree(m, l0)

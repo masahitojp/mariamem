@@ -267,7 +267,7 @@ L2:
 	goto L3
 L3:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v26 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 1))))
 	v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+v26)), 1, 1))))
 	if v28&int32(8) == int32(0) {
@@ -312,7 +312,7 @@ L8:
 	}
 L9:
 	;
-	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412512, 0, 4)))
+	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414688, 0, 4)))
 	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v61 = F_my_realloc(m, v58, int32(26), int32(64))
 	mBase = m.M
@@ -344,9 +344,9 @@ L12:
 L13:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v61
-	v67 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8674263, 0, 2))))
+	v67 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8674282, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 24, 2))) = uint16(v67)
-	v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674255, 0, 8)))
+	v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674274, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 16, 8))) = v70
 	v73 = int32(0)
 	base.Simd_p_fx763(m, v61)

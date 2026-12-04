@@ -10,6 +10,6 @@ func F__ZL17create_func_falseP11my_xpath_stPP4Itemj(m *base.Module, l0 int32, l1
 	_ = mBase
 	var v5 int32
 	_ = v5
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459044, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27461220, 0, 4)))
 	return v5
 }

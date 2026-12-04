@@ -16,12 +16,12 @@ func F__ZdlPvSt11align_val_tRKSt9nothrow_t(m *base.Module, l0 int32, l1 int32, l
 	_ = v14
 	if l0 == int32(0) {
 	} else {
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v7 == int32(0) {
 		} else {
 			v11 = F_malloc_usable_size(m, l0)
 			mBase = m.M
-			v14 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v11))
+			v14 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v11))
 		}
 	}
 	F_dlfree(m, l0)

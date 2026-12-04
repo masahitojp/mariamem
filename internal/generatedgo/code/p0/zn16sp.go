@@ -24,7 +24,7 @@ func F__ZN16sp_instr_freturn21on_after_expr_parsingEP3THD(m *base.Module, l0 int
 	return base.B2i32(v6 == int32(0))
 }
 func F__ZN16sp_instr_preturn12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769204)
+	return int32(18771380)
 }
 func F__ZN16sp_instr_preturn8opt_markEP7sp_headP4ListI8sp_instrE(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M

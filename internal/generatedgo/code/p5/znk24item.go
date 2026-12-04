@@ -52,12 +52,12 @@ func F__ZNK24Item_func_get_system_var12type_handlerEv(m *base.Module, l0 int32) 
 		if v28 != 0 {
 			return int32(0)
 		} else {
-			v33 = int32(18767888)
+			v33 = int32(18770064)
 			m.G0 = v6 + int32(16)
 			return v33
 		}
 	} else {
-		v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11<<(uint(int32(2))%32))), 16435992, 4)))
+		v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11<<(uint(int32(2))%32))), 16438168, 4)))
 		v33 = v32
 		m.G0 = v6 + int32(16)
 		return v33
@@ -68,7 +68,7 @@ func F__ZNK24Item_func_is_ipv4_mapped17func_name_cstringEv(m *base.Module, l0 in
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18762500, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18764676, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }

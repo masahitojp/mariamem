@@ -87,9 +87,9 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 					m.G0 = v9 + int32(544)
 					return v65
 				} else {
-					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
-					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768424, 0, 4)))
-					v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18768428, 0, 4)))
+					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770600, 0, 4)))
+					v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770604, 0, 4)))
 					v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 					v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 108, 4)))
@@ -104,14 +104,14 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 							v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 							v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 							v42 = int32(0)
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 							v46 = v9 + int32(20)
 							v48 = int32(512)
 							base.MemoryFill(m, v46, v42, v48)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 540, 4))) = v44
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 536, 4))) = v41
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 532, 4))) = v40
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16058220)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16060348)
 							v56 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v46, v48, v40, v41, v44)
 							mBase = m.M
 							v57 = m.ExcPending
@@ -131,7 +131,7 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 								}
 							}
 						} else {
-							v65 = int32(18768420)
+							v65 = int32(18770596)
 							m.G0 = v9 + int32(544)
 							return v65
 						}
@@ -156,14 +156,14 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 					v42 = int32(0)
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 					v46 = v9 + int32(20)
 					v48 = int32(512)
 					base.MemoryFill(m, v46, v42, v48)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 540, 4))) = v44
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 536, 4))) = v41
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 532, 4))) = v40
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16058220)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16060348)
 					v56 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v46, v48, v40, v41, v44)
 					mBase = m.M
 					v57 = m.ExcPending

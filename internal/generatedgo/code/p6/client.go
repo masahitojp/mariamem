@@ -4408,8 +4408,8 @@ L27:
 L28:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 88, 4))) = int32(2027)
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548492, 0, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550668, 0, 4)))
 	v90 = F___stpcpy(m, v25+int32(95), v89)
 	mBase = m.M
 	goto L31
@@ -4448,7 +4448,7 @@ L36:
 	goto L38
 L37:
 	;
-	v108 = int32(8951523)
+	v108 = int32(8953159)
 	goto L38
 L38:
 	;
@@ -4941,8 +4941,8 @@ L112:
 L113:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 0, 4))) = int32(8451607)
-	v355 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v357 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548488, 0, 4)))
+	v355 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v357 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550664, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2026), v355, v357, v257)
 	mBase = m.M
 	v359 = m.ExcPending
@@ -5012,12 +5012,12 @@ L121:
 	goto L122
 L122:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 96, 4))) = int32(8527402)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 96, 4))) = int32(8527421)
 	v375 = m.G1
 	v376 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v375)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 100, 4))) = v376
-	v380 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v382 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548604, 0, 4)))
+	v380 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v382 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550780, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2013), v380, v382, v257+int32(96))
 	mBase = m.M
 	v386 = m.ExcPending
@@ -5074,10 +5074,10 @@ L130:
 	}
 L131:
 	;
-	v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548488, 0, 4)))
-	v410 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550664, 0, 4)))
+	v410 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	v411 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 636, 4)))
-	v414 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v411<<(uint(int32(2))%32))), 16018352, 4)))
+	v414 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v411<<(uint(int32(2))%32))), 16020480, 4)))
 	goto L134
 L132:
 	;
@@ -5140,10 +5140,10 @@ L139:
 L140:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 80, 4))) = v257 + int32(112)
-	v459 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548488, 0, 4)))
+	v459 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550664, 0, 4)))
 	v460 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 623, 1))) = uint8(v460)
-	v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+	v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2026), v464, v459, v257+int32(80))
 	mBase = m.M
 	v468 = m.ExcPending
@@ -5169,7 +5169,7 @@ L145:
 	goto L147
 L146:
 	;
-	v440 = int32(18995712)
+	v440 = int32(18997888)
 	goto L147
 L147:
 	;
@@ -5197,7 +5197,7 @@ L154:
 	}
 L155:
 	;
-	v478 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818319, 0, 1))))
+	v478 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8820049, 0, 1))))
 	v479 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v470)), 0, 1))))
 	if v479 == int32(0) {
 		v502 = v478
@@ -5229,7 +5229,7 @@ L158:
 L159:
 	;
 	v487 = v470 + int32(1)
-	v488 = int32(8818320)
+	v488 = int32(8820050)
 	goto L160
 L160:
 	;
@@ -5262,7 +5262,7 @@ L163:
 	goto L161
 L164:
 	;
-	v510 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817754, 0, 1))))
+	v510 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819484, 0, 1))))
 	v511 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v470)), 0, 1))))
 	if v511 == int32(0) {
 		v534 = v510
@@ -5290,7 +5290,7 @@ L167:
 L168:
 	;
 	v519 = v470 + int32(1)
-	v520 = int32(8817755)
+	v520 = int32(8819485)
 	goto L169
 L169:
 	;
@@ -5373,7 +5373,7 @@ L179:
 	}
 L180:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8662927)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8662946)
 	v613 = v544
 	goto L179
 L181:
@@ -5389,7 +5389,7 @@ L182:
 	}
 L183:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8688586)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8688741)
 	v613 = v544
 	goto L179
 L184:
@@ -5414,7 +5414,7 @@ L186:
 	}
 L187:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8623621)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8623640)
 	v613 = int32(0)
 	goto L179
 L188:
@@ -5429,7 +5429,7 @@ L189:
 	}
 L190:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8623654)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8623673)
 	v613 = v556
 	goto L179
 L191:
@@ -5473,7 +5473,7 @@ L196:
 	goto L193
 L197:
 	;
-	v584 = int32(8682155)
+	v584 = int32(8682310)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = v584
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 936, 4))) = v584
 	F_wolfSSL_X509_free(m, v556)
@@ -5517,7 +5517,7 @@ L202:
 	goto L178
 L203:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8628297)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543)), 0, 4))) = int32(8628316)
 	F_wolfSSL_X509_free(m, v556)
 	mBase = m.M
 	v610 = m.ExcPending
@@ -5575,8 +5575,8 @@ L210:
 	;
 	v623 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 632, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 64, 4))) = v623
-	v627 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v629 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548488, 0, 4)))
+	v627 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v629 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550664, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2026), v627, v629, v257-int32(-64))
 	mBase = m.M
 	v633 = m.ExcPending
@@ -5613,8 +5613,8 @@ L215:
 L216:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 48, 4))) = v638
-	v654 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v656 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548488, 0, 4)))
+	v654 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v656 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550664, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2026), v654, v656, v257+int32(48))
 	mBase = m.M
 	v660 = m.ExcPending
@@ -5946,7 +5946,7 @@ L273:
 	goto L276
 L274:
 	;
-	v813 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457480, 0, 4)))
+	v813 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459656, 0, 4)))
 	v814 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 	v816 = F_my_strdup(m, v814, int32(16))
 	mBase = m.M
@@ -6009,12 +6009,12 @@ L283:
 	goto L271
 L284:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 16, 4))) = int32(8556237)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 16, 4))) = int32(8556256)
 	v922 = m.G1
 	v923 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 20, 4))) = v923
-	v927 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v929 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548604, 0, 4)))
+	v927 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v929 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550780, 0, 4)))
 	F_set_mysql_extended_error(m, v259, int32(2013), v927, v929, v257+int32(16))
 	mBase = m.M
 	v933 = m.ExcPending
@@ -6245,12 +6245,12 @@ L319:
 L320:
 	;
 	v962 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(8556237)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(8556256)
 	v965 = m.G1
 	v966 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v965)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = v966
-	v970 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v972 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548604, 0, 4)))
+	v970 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v972 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550780, 0, 4)))
 	F_set_mysql_extended_error(m, v962, int32(2013), v970, v972, v18)
 	mBase = m.M
 	v974 = m.ExcPending

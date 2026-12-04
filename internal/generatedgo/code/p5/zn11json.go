@@ -25,7 +25,7 @@ func F__ZN11Json_writer10add_doubleEd(m *base.Module, l0 int32, l1 float64) {
 	m.G0 = v6
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = l1
 	v10 = v6 + int32(16)
-	v15 = F_my_snprintf(m, v10, int32(64), int32(8607973), v6)
+	v15 = F_my_snprintf(m, v10, int32(64), int32(8607992), v6)
 	mBase = m.M
 	v16 = m.ExcPending
 	if v16 != 0 {
@@ -488,7 +488,7 @@ func F__ZN11Json_writer7add_strERK6String(m *base.Module, l0 int32, l1 int32) {
 func F__ZN11Json_writer8add_nullEv(m *base.Module, l0 int32) {
 	var v5 int32
 	_ = v5
-	F__ZN11Json_writer16add_unquoted_strEPKcm(m, l0, int32(8575170), int32(4))
+	F__ZN11Json_writer16add_unquoted_strEPKcm(m, l0, int32(8575189), int32(4))
 	v5 = m.ExcPending
 	if v5 != 0 {
 		return

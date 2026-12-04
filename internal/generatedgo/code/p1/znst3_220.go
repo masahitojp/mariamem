@@ -50,9 +50,9 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 	if v10 != 0 {
 		return
 	} else {
-		v13 = base.AtomicLoad32_8u(m, int32(18890704), int32(0))
+		v13 = base.AtomicLoad32_8u(m, int32(18892880), int32(0))
 		if v13&int32(1) != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18126704)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
 			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
@@ -77,7 +77,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 				}
 				return
 			} else {
-				F___cxa_throw(m, v9, int32(8963328), int32(104))
+				F___cxa_throw(m, v9, int32(8965456), int32(104))
 				mBase = m.M
 				v41 = m.ExcPending
 				if v41 != 0 {
@@ -89,14 +89,14 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 				}
 			}
 		} else {
-			v17 = F___cxa_guard_acquire(m, int32(18890704))
+			v17 = F___cxa_guard_acquire(m, int32(18892880))
 			mBase = m.M
 			v18 = m.ExcPending
 			if v18 != 0 {
 				return
 			} else {
 				if v17 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18126704)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
 					v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
@@ -121,7 +121,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 						}
 						return
 					} else {
-						F___cxa_throw(m, v9, int32(8963328), int32(104))
+						F___cxa_throw(m, v9, int32(8965456), int32(104))
 						mBase = m.M
 						v41 = m.ExcPending
 						if v41 != 0 {
@@ -133,13 +133,13 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 						}
 					}
 				} else {
-					F___cxa_guard_release(m, int32(18890704))
+					F___cxa_guard_release(m, int32(18892880))
 					mBase = m.M
 					v23 = m.ExcPending
 					if v23 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18126704)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
 						v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
@@ -164,7 +164,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 							}
 							return
 						} else {
-							F___cxa_throw(m, v9, int32(8963328), int32(104))
+							F___cxa_throw(m, v9, int32(8965456), int32(104))
 							mBase = m.M
 							v41 = m.ExcPending
 							if v41 != 0 {

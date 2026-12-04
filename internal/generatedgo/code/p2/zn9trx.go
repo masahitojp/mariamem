@@ -72,7 +72,7 @@ func F__ZN9trx_sys_t11register_rwEP5trx_t(m *base.Module, l0 int32) {
 	goto L1
 L1:
 	;
-	v6 = int32(18637760)
+	v6 = int32(18639936)
 	goto L7
 L2:
 	;
@@ -94,7 +94,7 @@ L6:
 	goto L5
 L7:
 	;
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637760, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 0, 4)))
 	switch v13&int32(2147483647) - int32(2147483646) {
 	case 0:
 		v25 = int32(6)
@@ -121,7 +121,7 @@ L10:
 	goto L8
 L11:
 	;
-	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(18637760))
+	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(18639936))
 	mBase = m.M
 	v33 = m.ExcPending
 	if v33 != 0 {
@@ -134,12 +134,12 @@ L12:
 	goto L13
 L13:
 	;
-	v34 = int32(18637568)
+	v34 = int32(18639744)
 	v35 = int64(1)
 	v36 = int32(0)
 	v37 = base.AtomicRmwAdd64(m, v34, v36, v35)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 8))) = v37
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637696, 0, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639872, 0, 4)))
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, v40+v41<<(uint(int32(4))%32), int32(0), 8))), uint64(v37))
 	v50 = base.AtomicRmwAdd64(m, v34, int32(64), v35)
@@ -152,7 +152,7 @@ L15:
 	goto L13
 L16:
 	;
-	v51 = int32(18637760)
+	v51 = int32(18639936)
 	goto L20
 L17:
 	;
@@ -167,8 +167,8 @@ L19:
 	goto L17
 L20:
 	;
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637760, 4, 4)))
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637760, 0, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 0, 4)))
 	v63 = int32(1)
 	v67 = v62 & int32(2147483647)
 	if v67 != v63 {
@@ -235,7 +235,7 @@ L31:
 	goto L29
 L32:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823308), int32(8594895), int32(665))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825038), int32(8594914), int32(665))
 	mBase = m.M
 	v109 = m.ExcPending
 	if v109 != 0 {
@@ -245,7 +245,7 @@ L32:
 	}
 L33:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477196), int32(8594895), int32(456))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477196), int32(8594914), int32(456))
 	mBase = m.M
 	v104 = m.ExcPending
 	if v104 != 0 {
@@ -255,7 +255,7 @@ L33:
 	}
 L34:
 	;
-	v91 = F_lf_pinbox_get_pins(m, int32(18670804))
+	v91 = F_lf_pinbox_get_pins(m, int32(18672980))
 	mBase = m.M
 	v92 = m.ExcPending
 	if v92 != 0 {
@@ -269,7 +269,7 @@ L35:
 	goto L36
 L36:
 	;
-	v98 = F_lf_hash_insert(m, int32(18670784), v96, l0)
+	v98 = F_lf_hash_insert(m, int32(18672960), v96, l0)
 	mBase = m.M
 	v99 = m.ExcPending
 	if v99 != 0 {

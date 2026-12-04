@@ -3493,9 +3493,9 @@ func F__ma_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64
 			v41 = v35
 		} else {
 			if v29 != 0 {
-				v38 = int32(16003612)
+				v38 = int32(16005740)
 			} else {
-				v38 = int32(16003628)
+				v38 = int32(16005756)
 			}
 			v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v30)), 0, 1))))
 			v41 = v40
@@ -3780,9 +3780,9 @@ func F__ma_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64
 						v41 = v35
 					} else {
 						if v29 != 0 {
-							v38 = int32(16003612)
+							v38 = int32(16005740)
 						} else {
-							v38 = int32(16003628)
+							v38 = int32(16005756)
 						}
 						v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v30)), 0, 1))))
 						v41 = v40
@@ -7254,7 +7254,7 @@ func F__ma_redo_not_needed_for_page(m *base.Module, l0 int32, l1 int64, l2 int64
 	v6 = m.G0
 	v8 = v6 - int32(48)
 	m.G0 = v8
-	v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18999208, 0, 8)))
+	v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001384, 0, 8)))
 	if v12 <= l1 {
 		v47 = int32(0)
 		m.G0 = v8 + int32(48)
@@ -7262,7 +7262,7 @@ func F__ma_redo_not_needed_for_page(m *base.Module, l0 int32, l1 int64, l2 int64
 	} else {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = base.I64_extend_i32_u(l3)<<(uint(int64(56))%64) | base.I64_extend_i32_u(l0)<<(uint(int64(40))%64) | l2
 		v24 = int32(8)
-		v27 = F_my_hash_search(m, int32(18999220), v8+v24, v24)
+		v27 = F_my_hash_search(m, int32(19001396), v8+v24, v24)
 		mBase = m.M
 		v30 = m.ExcPending
 		if v30 != 0 {
@@ -7275,12 +7275,12 @@ func F__ma_redo_not_needed_for_page(m *base.Module, l0 int32, l1 int64, l2 int64
 					m.G0 = v8 + int32(48)
 					return v47
 				} else {
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 					v37 = v8 + int32(16)
 					v39 = F_longlong10_to_str(m, l2, v37, int32(-10))
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v37
-					F_tprint(m, v35, int32(8931522), v8)
+					F_tprint(m, v35, int32(8933158), v8)
 					mBase = m.M
 					v43 = m.ExcPending
 					if v43 != 0 {
@@ -7292,12 +7292,12 @@ func F__ma_redo_not_needed_for_page(m *base.Module, l0 int32, l1 int64, l2 int64
 					}
 				}
 			} else {
-				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999284, 0, 4)))
+				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
 				v37 = v8 + int32(16)
 				v39 = F_longlong10_to_str(m, l2, v37, int32(-10))
 				mBase = m.M
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v37
-				F_tprint(m, v35, int32(8931522), v8)
+				F_tprint(m, v35, int32(8933158), v8)
 				mBase = m.M
 				v43 = m.ExcPending
 				if v43 != 0 {

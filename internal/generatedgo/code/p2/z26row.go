@@ -49,7 +49,7 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 	var v65 int32
 	_ = v65
 	v3 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8645084)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8645103)
 	v10 = F__Z26mem_heap_create_block_funcP16mem_block_info_tmm(m, v3, int32(512), v3)
 	mBase = m.M
 	v13 = m.ExcPending
@@ -119,7 +119,7 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 									if v57 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8951523)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
 										return v45
 									}
 								}
@@ -132,13 +132,13 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 							if v57 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8951523)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
 								return v45
 							}
 						}
 					}
 				} else {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891121), int32(8703928), int32(2080))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8892851), int32(8704083), int32(2080))
 					mBase = m.M
 					v65 = m.ExcPending
 					if v65 != 0 {

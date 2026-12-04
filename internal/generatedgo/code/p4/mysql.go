@@ -347,7 +347,7 @@ func F_mysql_errno(m *base.Module, l0 int32) int32 {
 	if l0 != 0 {
 		v5 = l0 + int32(88)
 	} else {
-		v5 = int32(27456944)
+		v5 = int32(27459120)
 	}
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
 	return v6

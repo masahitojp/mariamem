@@ -20,8 +20,8 @@ func F__ZSt17__throw_bad_allocv(m *base.Module) {
 	if v3 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 0, 4))) = int32(8959772)
-		F___cxa_throw(m, v2, int32(8959940), int32(53))
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 0, 4))) = int32(8961908)
+		F___cxa_throw(m, v2, int32(8962076), int32(53))
 		mBase = m.M
 		v9 = m.ExcPending
 		if v9 != 0 {

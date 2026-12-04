@@ -257,7 +257,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 				return v311
 			}
 		} else {
-			v20 = int32(18584248)
+			v20 = int32(18586424)
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 			if v21 == v20 {
 				v35 = v20
@@ -283,7 +283,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 				v93 = v36
 				v94 = v5
 			} else {
-				v40 = int32(18584248)
+				v40 = int32(18586424)
 				if v35 == v40 {
 					v55 = v40
 					v56 = int32(0)
@@ -306,7 +306,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 					v93 = v55
 					v94 = v5
 				} else {
-					v59 = int32(18584248)
+					v59 = int32(18586424)
 					if v55 == v59 {
 						v73 = v59
 						v74 = v5
@@ -331,7 +331,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 						v93 = v75
 						v94 = v74
 					} else {
-						if v73 == int32(18584248) {
+						if v73 == int32(18586424) {
 							v92 = v56
 							v93 = v75
 							v94 = int32(0)
@@ -388,21 +388,21 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 92, 4))) = v92
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 88, 4))) = v37
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 120, 8))) = v119
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 0, 4))) = int32(16360184)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 0, 4))) = int32(16362360)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 84, 4))) = v112 + int32(88)
 						v130 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 2))))
 						v132 = v130 & int32(65531)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 2))) = uint16(v132)
 						v134 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 70, 2))))
 						v135 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 70, 2))))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 128, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 128, 4))) = int32(18521900)
 						v138 = int32(39)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 8, 2))) = uint16(v138)
 						v140, v140__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v112, int32(132), v140, v140__h)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 148, 2))) = uint16(v115)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 152, 4))) = v117
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 0, 4))) = int32(16532124)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 0, 4))) = int32(16534300)
 						v149 = v134 | v135
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 70, 2))) = uint16(v149)
 						v311 = v112
@@ -439,7 +439,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 						v165 = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 96, 4))) = v165
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 80, 4))) = v165
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16277044)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16279172)
 						v171 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 68, 2))))
 						v173 = v171 & int32(65531)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 68, 2))) = uint16(v173)
@@ -479,11 +479,11 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 							v281 = int64(0)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 104, 8))) = v281
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 120, 8))) = v281
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16360184)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16362360)
 							v287 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 70, 2))))
 							v288 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 70, 2))))
 							v289 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 70, 2))))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 128, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 128, 4))) = int32(18521900)
 							v292 = int32(39)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 8, 2))) = uint16(v292)
 							v294, v294__h = 0x0, 0x0
@@ -491,7 +491,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 							v297 = int32(0)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 148, 2))) = uint16(v297)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 152, 4))) = v279
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16532124)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16534300)
 							v303 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 70, 2))))
 							v306 = v303 | (v287 | (v289 | v288))
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 70, 2))) = uint16(v306)
@@ -530,7 +530,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 						v212 = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 96, 4))) = v212
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 80, 4))) = v212
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16277044)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16279172)
 						v218 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 68, 2))))
 						v220 = v218 & int32(65531)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 68, 2))) = uint16(v220)
@@ -572,12 +572,12 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 							v244 = int64(0)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 104, 8))) = v244
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 120, 8))) = v244
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16360184)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16362360)
 							v250 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 70, 2))))
 							v251 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 70, 2))))
 							v252 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 70, 2))))
 							v253 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 70, 2))))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 128, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 128, 4))) = int32(18521900)
 							v256 = int32(39)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 8, 2))) = uint16(v256)
 							v258, v258__h = 0x0, 0x0
@@ -585,7 +585,7 @@ func F__ZN23Create_func_aes_encrypt13create_nativeEP3THDPK25st_mysql_const_lex_s
 							v261 = int32(0)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 148, 2))) = uint16(v261)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 152, 4))) = v242
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16532124)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 0, 4))) = int32(16534300)
 							v269 = v250 | (v251 | (v252 | v253))
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v211)), 70, 2))) = uint16(v269)
 							v311 = v211
@@ -774,7 +774,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 		case 0:
 			v17 = int32(0)
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-			if v18 == int32(18584248) {
+			if v18 == int32(18586424) {
 				v35 = v17
 				v37 = int32(0)
 			} else {
@@ -782,7 +782,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(1)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v22
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4)))
-				if v22 == int32(18584248) {
+				if v22 == int32(18586424) {
 					v35 = v17
 					v37 = v26
 				} else {
@@ -828,7 +828,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 92, 4))) = v35
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 88, 4))) = v37
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 120, 8))) = v171
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16360184)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16362360)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 84, 4))) = v164 + int32(88)
 					v182 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 68, 2))))
 					v184 = v182 & int32(65531)
@@ -837,9 +837,9 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 					v187 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 70, 2))))
 					v188 = int32(39)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 8, 2))) = uint16(v188)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 136, 4))) = int32(18519724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 136, 4))) = int32(18521900)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 128, 4))) = v167
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16664164)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 0, 4))) = int32(16666340)
 					v196, v196__h = 0x0, 0x0
 					base.Simd_p_v128_store(m, v164, int32(140), v196, v196__h)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 156, 2))) = uint16(v167)
@@ -854,7 +854,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 		case 1:
 			v57 = int32(0)
 			v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-			if v58 == int32(18584248) {
+			if v58 == int32(18586424) {
 				v61 = int32(0)
 				v84 = v57
 				v85 = v61
@@ -864,7 +864,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(2)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v63
 				v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4)))
-				if v63 == int32(18584248) {
+				if v63 == int32(18586424) {
 					v84 = v57
 					v85 = int32(0)
 					v86 = v67
@@ -873,7 +873,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(1)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v71
 					v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 4, 4)))
-					if v71 == int32(18584248) {
+					if v71 == int32(18586424) {
 						v84 = v57
 						v85 = v75
 						v86 = v67
@@ -917,7 +917,7 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 					v102 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 96, 4))) = v102
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 80, 4))) = v102
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16277044)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16279172)
 					v108 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 68, 2))))
 					v110 = v108 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 68, 2))) = uint16(v110)
@@ -957,16 +957,16 @@ func F__ZN23Create_func_date_format13create_nativeEP3THDPK25st_mysql_const_lex_s
 						v132 = int64(0)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 104, 8))) = v132
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 120, 8))) = v132
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16360184)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16362360)
 						v138 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 70, 2))))
 						v139 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v85)), 70, 2))))
 						v140 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 70, 2))))
 						v141 = int32(39)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 8, 2))) = uint16(v141)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 136, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 136, 4))) = int32(18521900)
 						v145 = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 128, 4))) = v145
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16664164)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 4))) = int32(16666340)
 						v149, v149__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v101, int32(140), v149, v149__h)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 156, 2))) = uint16(v145)
@@ -1111,14 +1111,14 @@ func F__ZN23Create_func_json_object13create_nativeEP3THDPK25st_mysql_const_lex_s
 					if v35 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 128, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 128, 4))) = int32(18521900)
 						v38 = int32(39)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 2))) = uint16(v38)
 						v40, v40__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v34, int32(132), v40, v40__h)
 						v43 = int32(0)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 148, 2))) = uint16(v43)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16725628)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16727804)
 						v91 = v34
 						v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3696, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3696, 4))) = v92 + int32(1)
@@ -1161,14 +1161,14 @@ func F__ZN23Create_func_json_object13create_nativeEP3THDPK25st_mysql_const_lex_s
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 96, 4))) = v67
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 80, 8))) = v61
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 70, 2))) = uint16(v67)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 128, 4))) = int32(18519724)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 128, 4))) = int32(18521900)
 				v75 = int32(39)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 8, 2))) = uint16(v75)
 				v77, v77__h = 0x0, 0x0
 				base.Simd_p_v128_store(m, v60, int32(132), v77, v77__h)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 148, 2))) = uint16(v67)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 152, 4))) = v67
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = int32(16725628)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = int32(16727804)
 				v86 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 68, 2))))
 				v88 = v86 & int32(65531)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 68, 2))) = uint16(v88)

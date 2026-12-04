@@ -2874,7 +2874,7 @@ func F_wc_ecc_get_curve_id(m *base.Module, l0 int32) int32 {
 	var v11 int32
 	_ = v11
 	if base.Ui32(l0) <= base.Ui32(int32(4)) {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(52)+int32(18535264))), 4, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(52)+int32(18537440))), 4, 4)))
 		v11 = v10
 	} else {
 		v11 = int32(-1)
@@ -3062,7 +3062,7 @@ L2:
 L3:
 	;
 	v6 = int32(0)
-	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817288, 0, 1))))
+	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819018, 0, 1))))
 	if v11 == v6 {
 		v34 = l0
 		v36 = v6
@@ -3072,7 +3072,7 @@ L3:
 	}
 L4:
 	;
-	v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196*int32(52)+int32(18535264))), 4, 4)))
+	v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196*int32(52)+int32(18537440))), 4, 4)))
 	return v201
 L5:
 	;
@@ -3092,7 +3092,7 @@ L6:
 	goto L5
 L7:
 	;
-	v16 = int32(8817289)
+	v16 = int32(8819019)
 	v17 = l0
 	v18 = v11
 	goto L8
@@ -3159,7 +3159,7 @@ L16:
 L17:
 	;
 	v46 = int32(0)
-	v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817247, 0, 1))))
+	v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818977, 0, 1))))
 	if v49 == v46 {
 		v72 = l0
 		v74 = v46
@@ -3185,7 +3185,7 @@ L19:
 	goto L18
 L20:
 	;
-	v54 = int32(8817248)
+	v54 = int32(8818978)
 	v55 = l0
 	v56 = v49
 	goto L21
@@ -3252,7 +3252,7 @@ L29:
 L30:
 	;
 	v84 = int32(0)
-	v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817268, 0, 1))))
+	v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818998, 0, 1))))
 	if v87 == v84 {
 		v110 = l0
 		v112 = v84
@@ -3278,7 +3278,7 @@ L32:
 	goto L31
 L33:
 	;
-	v92 = int32(8817269)
+	v92 = int32(8818999)
 	v93 = l0
 	v94 = v87
 	goto L34
@@ -3345,7 +3345,7 @@ L42:
 L43:
 	;
 	v122 = int32(0)
-	v125 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817278, 0, 1))))
+	v125 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819008, 0, 1))))
 	if v125 == v122 {
 		v148 = l0
 		v150 = v122
@@ -3371,7 +3371,7 @@ L45:
 	goto L44
 L46:
 	;
-	v130 = int32(8817279)
+	v130 = int32(8819009)
 	v131 = l0
 	v132 = v125
 	goto L47
@@ -3438,7 +3438,7 @@ L55:
 L56:
 	;
 	v159 = int32(0)
-	v162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817298, 0, 1))))
+	v162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819028, 0, 1))))
 	if v162 == v159 {
 		v185 = l0
 		v187 = v159
@@ -3463,7 +3463,7 @@ L58:
 	goto L57
 L59:
 	;
-	v167 = int32(8817299)
+	v167 = int32(8819029)
 	v168 = l0
 	v169 = v162
 	goto L60
@@ -3580,7 +3580,7 @@ func F_wc_ecc_get_curve_id_from_oid(m *base.Module, l0 int32, l1 int32) int32 {
 				v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 1))))
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				if v37^int32(295211)|(v33^int32(34)) == int32(0) {
-					v59 = int32(18535420)
+					v59 = int32(18537596)
 					v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4)))
 					v63 = v60
 				} else {
@@ -3589,13 +3589,13 @@ func F_wc_ecc_get_curve_id_from_oid(m *base.Module, l0 int32, l1 int32) int32 {
 					if v46^int32(295211)|(v51^int32(35)) != 0 {
 						v63 = v9
 					} else {
-						v59 = int32(18535472)
+						v59 = int32(18537648)
 						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4)))
 						v63 = v60
 					}
 				}
 			} else {
-				v59 = int32(18535264)
+				v59 = int32(18537440)
 				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4)))
 				v63 = v60
 			}
@@ -3604,7 +3604,7 @@ func F_wc_ecc_get_curve_id_from_oid(m *base.Module, l0 int32, l1 int32) int32 {
 		case 3:
 			v25 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 			if v25 == int64(288515415117170218) {
-				v59 = int32(18535316)
+				v59 = int32(18537492)
 				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4)))
 				v63 = v60
 			} else {
@@ -3612,7 +3612,7 @@ func F_wc_ecc_get_curve_id_from_oid(m *base.Module, l0 int32, l1 int32) int32 {
 				if v28 != int64(504688197230954026) {
 					v63 = v9
 				} else {
-					v59 = int32(18535368)
+					v59 = int32(18537544)
 					v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4)))
 					v63 = v60
 				}
@@ -3642,8 +3642,8 @@ func F_wc_ecc_get_curve_size_from_id(m *base.Module, l0 int32) int32 {
 		if int32(base.Ui32(int32(7177))>>(uint(v5)%32))&int32(1) == int32(0) {
 			v22 = v3
 		} else {
-			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(15954432))), 0, 1))))
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16*int32(52)+int32(18535264))), 0, 4)))
+			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(15956560))), 0, 1))))
+			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16*int32(52)+int32(18537440))), 0, 4)))
 			v22 = v21
 		}
 	}
@@ -3830,7 +3830,7 @@ L2:
 L3:
 	;
 	v6 = int32(0)
-	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817288, 0, 1))))
+	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819018, 0, 1))))
 	if v11 == v6 {
 		v34 = l0
 		v36 = v6
@@ -3840,7 +3840,7 @@ L3:
 	}
 L4:
 	;
-	v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196*int32(52)+int32(18535264))), 0, 4)))
+	v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196*int32(52)+int32(18537440))), 0, 4)))
 	return v201
 L5:
 	;
@@ -3860,7 +3860,7 @@ L6:
 	goto L5
 L7:
 	;
-	v16 = int32(8817289)
+	v16 = int32(8819019)
 	v17 = l0
 	v18 = v11
 	goto L8
@@ -3927,7 +3927,7 @@ L16:
 L17:
 	;
 	v46 = int32(0)
-	v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817247, 0, 1))))
+	v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818977, 0, 1))))
 	if v49 == v46 {
 		v72 = l0
 		v74 = v46
@@ -3953,7 +3953,7 @@ L19:
 	goto L18
 L20:
 	;
-	v54 = int32(8817248)
+	v54 = int32(8818978)
 	v55 = l0
 	v56 = v49
 	goto L21
@@ -4020,7 +4020,7 @@ L29:
 L30:
 	;
 	v84 = int32(0)
-	v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817268, 0, 1))))
+	v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818998, 0, 1))))
 	if v87 == v84 {
 		v110 = l0
 		v112 = v84
@@ -4046,7 +4046,7 @@ L32:
 	goto L31
 L33:
 	;
-	v92 = int32(8817269)
+	v92 = int32(8818999)
 	v93 = l0
 	v94 = v87
 	goto L34
@@ -4113,7 +4113,7 @@ L42:
 L43:
 	;
 	v122 = int32(0)
-	v125 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817278, 0, 1))))
+	v125 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819008, 0, 1))))
 	if v125 == v122 {
 		v148 = l0
 		v150 = v122
@@ -4139,7 +4139,7 @@ L45:
 	goto L44
 L46:
 	;
-	v130 = int32(8817279)
+	v130 = int32(8819009)
 	v131 = l0
 	v132 = v125
 	goto L47
@@ -4206,7 +4206,7 @@ L55:
 L56:
 	;
 	v159 = int32(0)
-	v162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817298, 0, 1))))
+	v162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819028, 0, 1))))
 	if v162 == v159 {
 		v185 = l0
 		v187 = v159
@@ -4231,7 +4231,7 @@ L58:
 	goto L57
 L59:
 	;
-	v167 = int32(8817299)
+	v167 = int32(8819029)
 	v168 = l0
 	v169 = v162
 	goto L60
@@ -4751,7 +4751,7 @@ func F_wc_ecc_import_point_der_ex(m *base.Module, l0 int32, l1 int32, l2 int32, 
 						} else {
 							v156 = int32(1)
 							v159 = int32(base.Ui32(l1-v156) >> (uint(v156) % 32))
-							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2*int32(52)+int32(18535264))), 0, 4)))
+							v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2*int32(52)+int32(18537440))), 0, 4)))
 							if v159 != v164 {
 								v581 = int32(-170)
 								if l3 != 0 {

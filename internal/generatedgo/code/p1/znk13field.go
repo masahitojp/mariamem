@@ -232,7 +232,7 @@ func F__ZNK13Field_longstr18can_optimize_rangeEPK14Item_bool_funcPK4Itemb(m *bas
 	}
 }
 func F__ZNK13Field_newdate12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767816)
+	return int32(18769992)
 }
 func F__ZNK13Field_newdate3cmpEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
@@ -282,14 +282,14 @@ func F__ZNK13Field_xmltype18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_info
 	_ = v24
 	v7 = int32(0)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	if v10 != int32(18767912) {
+	if v10 != int32(18770088) {
 		v13 = int32(4)
 	} else {
 		v13 = v7
 	}
 	v14, v14__h = base.Simd_p_i32x4_splat(v10)
 	v17, v17__h = 0xffff0000ffff, 0xffff0000ffff
-	__sv1, __sv1__h = base.Simd_p_fx341(m, v14, v14__h, 0x11e6040011e6034, 0x11e6058011e604c, v17, v17__h, 0x11e5ff8011e6064, 0x11e6010011e6004)
+	__sv1, __sv1__h = base.Simd_p_fx341(m, v14, v14__h, 0x11e68c0011e68b4, 0x11e68d8011e68cc, v17, v17__h, 0x11e6878011e68e4, 0x11e6890011e6884)
 	if base.Simd_p_v128_any_true(__sv1, __sv1__h) != 0 {
 		v24 = v7
 	} else {

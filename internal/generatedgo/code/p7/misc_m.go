@@ -351,11 +351,11 @@ func F_multi_global_cache_writes(m *base.Module) int64 {
 	var v78 int64
 	_ = v78
 	v1 = int32(0)
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27393936, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396112, 0, 4)))
 	if v9 == v1 {
 		return int64(0)
 	} else {
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27393920, 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396096, 0, 4)))
 		if v9 != int32(1) {
 			v21 = v9 & int32(-2)
 			v22 = v15 + int32(512)

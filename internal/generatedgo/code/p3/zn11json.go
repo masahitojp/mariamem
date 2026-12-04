@@ -85,7 +85,7 @@ func F__ZN11Json_writer7add_strEP4Item(m *base.Module, l0 int32, l1 int32) {
 		v18 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = v18
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v8 + int32(30)
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v24
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 2))) = uint16(v18)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(1099511627776)
@@ -1204,7 +1204,7 @@ L54:
 	}
 L55:
 	;
-	v189 = F__ZN6String6appendEPKcm(m, v181, int32(8928217), int32(3))
+	v189 = F__ZN6String6appendEPKcm(m, v181, int32(8929853), int32(3))
 	mBase = m.M
 	v190 = m.ExcPending
 	if v190 != 0 {
@@ -1228,7 +1228,7 @@ L58:
 L59:
 	;
 	v193 = v182 - v183
-	v194 = F__ZN6String6appendEPKcm(m, v181, int32(8928217), v193)
+	v194 = F__ZN6String6appendEPKcm(m, v181, int32(8929853), v193)
 	mBase = m.M
 	v195 = m.ExcPending
 	if v195 != 0 {
@@ -1274,7 +1274,7 @@ L66:
 	goto L36
 L67:
 	;
-	v235 = F__ZN6String6appendEPKcm(m, v227, int32(8929302), int32(2))
+	v235 = F__ZN6String6appendEPKcm(m, v227, int32(8930938), int32(2))
 	mBase = m.M
 	v236 = m.ExcPending
 	if v236 != 0 {
@@ -1298,7 +1298,7 @@ L70:
 L71:
 	;
 	v239 = v228 - v229
-	v240 = F__ZN6String6appendEPKcm(m, v227, int32(8929302), v239)
+	v240 = F__ZN6String6appendEPKcm(m, v227, int32(8930938), v239)
 	mBase = m.M
 	v241 = m.ExcPending
 	if v241 != 0 {

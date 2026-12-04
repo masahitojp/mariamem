@@ -27,7 +27,7 @@ func F__ZNK10Field_blob39information_schema_character_attributesEv(m *base.Modul
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
 	v7 = v5 - int32(1)
 	if base.Ui32(v7) <= base.Ui32(int32(3)) {
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32))), 16060984, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32))), 16063112, 4)))
 		v13 = v12
 	} else {
 		v13 = int32(0)
@@ -42,7 +42,7 @@ func F__ZNK10Field_blob39information_schema_character_attributesEv(m *base.Modul
 	return
 }
 func F__ZNK10Field_enum12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767840)
+	return int32(18770016)
 }
 func F__ZNK10Field_enum21type_extra_attributesEv(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M

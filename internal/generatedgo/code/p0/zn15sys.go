@@ -89,7 +89,7 @@ func F__ZN15Sys_var_integerImLm6EL20enum_mysql_show_type3EE8do_checkEP3THDP7set_
 				v49 = v33
 			} else {
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27401664))), 0, 4)))
+				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27403840))), 0, 4)))
 				if base.Ui32(base.I32_wrap_i64(v33)) <= base.Ui32(v44) {
 					v49 = v33
 				} else {

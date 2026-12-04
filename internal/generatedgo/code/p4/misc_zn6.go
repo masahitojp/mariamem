@@ -30,7 +30,7 @@ func F__ZN6String16needs_conversionEmPK15charset_info_stS2_Pj(m *base.Module, l0
 		if l2 == int32(0) {
 			v30 = v5
 		} else {
-			if l2 == int32(18519724) {
+			if l2 == int32(18521900) {
 				v30 = v5
 			} else {
 				v13 = int32(16)
@@ -39,7 +39,7 @@ func F__ZN6String16needs_conversionEmPK15charset_info_stS2_Pj(m *base.Module, l0
 				if v15 == v18 {
 					v30 = v5
 				} else {
-					if l1 == int32(18519724) {
+					if l1 == int32(18521900) {
 						v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 84, 4)))
 						v23 = base.I32_rem_u_s(l0, v22)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v23
@@ -128,7 +128,7 @@ func F__ZN6in_rowD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v119
 	var v123 int32
 	_ = v123
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16213612)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215740)
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v12 == int32(0) {
 		goto L1
@@ -137,7 +137,7 @@ func F__ZN6in_rowD2Ev(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(16213792)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(16215920)
 	v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
 	if v94 == int32(0) {
 		goto L18
@@ -159,7 +159,7 @@ L3:
 L4:
 	;
 	v33 = v29 - int32(16)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(16213792)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(16215920)
 	v37 = v29 - int32(8)
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
 	if v38 == int32(0) {

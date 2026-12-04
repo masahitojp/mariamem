@@ -60,8 +60,8 @@ func F_X509PrintSerial_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	v13 = v11 - int32(144)
 	m.G0 = v13
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 48, 4))) = l4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))) = int32(8951523)
-	v24 = F_snprintf(m, v13-int32(-64), int32(80), int32(8806924), v13+int32(48))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))) = int32(8953159)
+	v24 = F_snprintf(m, v13-int32(-64), int32(80), int32(8808654), v13+int32(48))
 	mBase = m.M
 	v25 = m.ExcPending
 	if v25 != 0 {
@@ -119,9 +119,9 @@ L7:
 	}
 L8:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = int32(8951523)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = int32(8953159)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = l4 + int32(4)
-	v47 = F_snprintf(m, v13-int32(-64), int32(80), int32(8505375), v13+int32(16))
+	v47 = F_snprintf(m, v13-int32(-64), int32(80), int32(8505394), v13+int32(16))
 	mBase = m.M
 	v48 = m.ExcPending
 	if v48 != 0 {
@@ -137,7 +137,7 @@ L10:
 	v89 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 36, 4))) = v89
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = base.I32_extend8_s(v89)
-	v99 = F_snprintf(m, v13-int32(-64), int32(80), int32(8949422), v13+int32(32))
+	v99 = F_snprintf(m, v13-int32(-64), int32(80), int32(8951058), v13+int32(32))
 	mBase = m.M
 	v100 = m.ExcPending
 	if v100 != 0 {
@@ -161,11 +161,11 @@ L12:
 	}
 L13:
 	;
-	v53 = int32(8807751)
+	v53 = int32(8809481)
 	goto L15
 L14:
 	;
-	v53 = int32(8951523)
+	v53 = int32(8953159)
 	goto L15
 L15:
 	;
@@ -190,14 +190,14 @@ L18:
 	goto L20
 L19:
 	;
-	v72 = int32(8951472)
+	v72 = int32(8953108)
 	goto L20
 L20:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v72
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v68
 	v79 = int32(80) - v61
-	v82 = F_snprintf(m, v13-int32(-64)+v61, v79, int32(8505476), v13)
+	v82 = F_snprintf(m, v13-int32(-64)+v61, v79, int32(8505495), v13)
 	mBase = m.M
 	v83 = m.ExcPending
 	if v83 != 0 {

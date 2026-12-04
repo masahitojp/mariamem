@@ -118,7 +118,7 @@ func F__ZN6ha_seq4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v11 + int32(-4)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = v11 + int32(-32)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = v11 + int32(-8)
-		v59 = F_sscanf(m, v27, int32(8570516), v13)
+		v59 = F_sscanf(m, v27, int32(8570535), v13)
 		mBase = m.M
 		v62 = m.ExcPending
 		if v62 != 0 {
@@ -159,7 +159,7 @@ func F__ZN6ha_seq4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 136, 8))) = v80
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 128, 8))) = v75
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 4, 8))) = v86
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 0, 4))) = int32(16880848)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 0, 4))) = int32(16883024)
 				v96 = v83 + int32(12)
 				v97 = int32(0)
 				base.MemoryFill(m, v96, v97, int32(116))
@@ -169,15 +169,15 @@ func F__ZN6ha_seq4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 60, 4))) = v83 + int32(68)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 44, 4))) = v83 + int32(52)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 52, 4))) = v83 + int32(60)
-				v116 = int32(18966456)
+				v116 = int32(18968632)
 				v117 = F___pthread_mutex_lock(m, v116)
 				mBase = m.M
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 8, 4))) = v96
-				v119 = int32(18997688)
-				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4)))
+				v119 = int32(18999864)
+				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 				v122 = F_list_add(m, v121, v96)
 				mBase = m.M
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4))) = v122
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4))) = v122
 				v125 = F___pthread_mutex_unlock(m, v116)
 				mBase = m.M
 				v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1216, 4)))

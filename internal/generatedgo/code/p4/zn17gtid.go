@@ -181,7 +181,7 @@ L9:
 	}
 L10:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412608, 0, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414784, 0, 4)))
 	v58 = F_my_malloc(m, v52<<(uint(int32(4))%32), int32(0))
 	mBase = m.M
 	v59 = m.ExcPending

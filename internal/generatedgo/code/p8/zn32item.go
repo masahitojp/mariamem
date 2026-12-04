@@ -155,7 +155,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 8))) = int64(274877906944)
 					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
 					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
-					v53 = F__ZN6String6appendEPKcmPK15charset_info_st(m, v10+int32(4), v50, v51, int32(18483248))
+					v53 = F__ZN6String6appendEPKcmPK15charset_info_st(m, v10+int32(4), v50, v51, int32(18485424))
 					mBase = m.M
 					v54 = m.ExcPending
 					if v54 != 0 {
@@ -236,7 +236,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 								}
 							}
 						} else {
-							v58 = F__ZN6String6appendEPKcm(m, l2, int32(8895740), int32(11))
+							v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897470), int32(11))
 							mBase = m.M
 							v59 = m.ExcPending
 							if v59 != 0 {
@@ -686,7 +686,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 8))) = int64(274877906944)
 			v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
 			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
-			v53 = F__ZN6String6appendEPKcmPK15charset_info_st(m, v10+int32(4), v50, v51, int32(18483248))
+			v53 = F__ZN6String6appendEPKcmPK15charset_info_st(m, v10+int32(4), v50, v51, int32(18485424))
 			mBase = m.M
 			v54 = m.ExcPending
 			if v54 != 0 {
@@ -767,7 +767,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 						}
 					}
 				} else {
-					v58 = F__ZN6String6appendEPKcm(m, l2, int32(8895740), int32(11))
+					v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897470), int32(11))
 					mBase = m.M
 					v59 = m.ExcPending
 					if v59 != 0 {

@@ -190,7 +190,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 	_ = v67
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 196, 4)))
 	if v6 == int32(0) {
-		v10 = F_lf_pinbox_get_pins(m, int32(27749072))
+		v10 = F_lf_pinbox_get_pins(m, int32(27751248))
 		mBase = m.M
 		v13 = m.ExcPending
 		if v13 != 0 {
@@ -199,7 +199,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 196, 4))) = v10
 			v15 = v10
 			v19 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 2))))
-			v20 = F_lf_hash_search(m, int32(27749052), v15, l1+int32(8), v19)
+			v20 = F_lf_hash_search(m, int32(27751228), v15, l1+int32(8), v19)
 			mBase = m.M
 			v21 = m.ExcPending
 			if v21 != 0 {
@@ -301,7 +301,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 	} else {
 		v15 = v6
 		v19 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 2))))
-		v20 = F_lf_hash_search(m, int32(27749052), v15, l1+int32(8), v19)
+		v20 = F_lf_hash_search(m, int32(27751228), v15, l1+int32(8), v19)
 		mBase = m.M
 		v21 = m.ExcPending
 		if v21 != 0 {

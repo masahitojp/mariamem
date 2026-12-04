@@ -242,7 +242,7 @@ func F__ZN10Field_blob7val_intEv(m *base.Module, l0 int32) int64 {
 			v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4)))
 			v70 = base.B2i32(v16 == v65) | base.B2i32(v67 != int32(0))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 1))) = uint8(v70)
-			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744223), v31, v16, v46)
+			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v31, v16, v46)
 			mBase = m.M
 			v78 = m.ExcPending
 			if v78 != 0 {
@@ -330,7 +330,7 @@ func F__ZN10Field_long4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) int32
 				return v30
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16007828), int32(16007984), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {
@@ -394,7 +394,7 @@ func F__ZN10Field_null5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) in
 	var v5 int32
 	_ = v5
 	v5 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18549028, 0, 1))) = uint8(v5)
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18551204, 0, 1))) = uint8(v5)
 	return int32(0)
 }
 func F__ZN10Field_real20get_equal_const_itemEP3THDRKN12Value_source7ContextEP4Item(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
@@ -517,11 +517,11 @@ func F__ZN10Field_real20get_equal_const_itemEP3THDRKN12Value_source7ContextEP4It
 									v50 = F__ZN4ItemC2EP3THD(m, v37, l1)
 									mBase = m.M
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 16, 8))) = int64(957777707015)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 12, 4))) = int32(18519836)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 12, 4))) = int32(18522012)
 									*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 88, 8))) = v33
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 84, 4))) = int32(0)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 80, 4))) = int32(16269372)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4))) = int32(16268496)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 80, 4))) = int32(16271500)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4))) = int32(16270624)
 									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 8, 2))) = uint16(v49)
 									v65 = v50
 									return v65
@@ -689,7 +689,7 @@ func F__ZN10field_infoD2Ev(m *base.Module, l0 int32) int32 {
 	var v18 int32
 	_ = v18
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 	v9 = F_delete_tree(m, l0+int32(36), int32(0))
 	mBase = m.M
 	v10 = m.ExcPending
@@ -910,7 +910,7 @@ L11:
 L12:
 	;
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 8))) = v17
-	v45 = F_snprintf(m, v12+int32(48), int32(766), int32(8608952), v12)
+	v45 = F_snprintf(m, v12+int32(48), int32(766), int32(8608971), v12)
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -927,7 +927,7 @@ L14:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 813, 1))) = uint8(v51)
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 8))) = v17
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = v36
-	v61 = F_snprintf(m, v12+int32(48), int32(765), int32(8610281), v12+int32(16))
+	v61 = F_snprintf(m, v12+int32(48), int32(765), int32(8610300), v12+int32(16))
 	mBase = m.M
 	v62 = m.ExcPending
 	if v62 != 0 {
@@ -1199,7 +1199,7 @@ func F__ZN10field_real3stdEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 int6
 	v9 = base.F64_sub(base.F64_convert_i64_u(l2), base.F64_convert_i32_u(v7))
 	if base.F64_eq(v9, float64(0)) != 0 {
 		v13 = int32(1)
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 		v17 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l1, float64(0), v13, v15, v13)
 		mBase = m.M
 		v20 = m.ExcPending
@@ -1220,7 +1220,7 @@ func F__ZN10field_real3stdEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 int6
 		}
 		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 376, 4)))
 		v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 8, 2))))
-		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 		v38 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l1, v32, v34, v36, int32(1))
 		mBase = m.M
 		v39 = m.ExcPending

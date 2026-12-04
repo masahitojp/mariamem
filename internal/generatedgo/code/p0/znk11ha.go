@@ -307,6 +307,6 @@ func F__ZNK11ha_innobase29autoinc_lock_mode_stmt_unsafeEv(m *base.Module, l0 int
 	_ = mBase
 	var v3 int32
 	_ = v3
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744548, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746724, 0, 4)))
 	return base.B2i32(v3 == int32(2))
 }

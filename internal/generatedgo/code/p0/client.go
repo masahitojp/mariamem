@@ -73,13 +73,13 @@ func F_ClientSessionToSession(m *base.Module, l0 int32) int32 {
 	if l0 == v2 {
 		v103 = v2
 	} else {
-		if base.Ui32(l0) < base.Ui32(int32(18978080)) {
+		if base.Ui32(l0) < base.Ui32(int32(18980256)) {
 			v103 = l0
 		} else {
-			if base.Ui32(int32(18995680)) <= base.Ui32(l0) {
+			if base.Ui32(int32(18997856)) <= base.Ui32(l0) {
 				v103 = l0
 			} else {
-				v19 = F___pthread_mutex_lock(m, int32(18978048))
+				v19 = F___pthread_mutex_lock(m, int32(18980224))
 				mBase = m.M
 				if v19 != 0 {
 					v103 = v2
@@ -93,14 +93,14 @@ func F_ClientSessionToSession(m *base.Module, l0 int32) int32 {
 							v94 = v2
 						} else {
 							v27 = base.AtomicFence(m)
-							v31 = F___pthread_mutex_lock(m, int32(18970800))
+							v31 = F___pthread_mutex_lock(m, int32(18972976))
 							mBase = m.M
 							if v31 != 0 {
 								v94 = v2
 							} else {
 								v33 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
 								v34 = base.AtomicFence(m)
-								v41 = v21*int32(656) + int32(18970832) + v33*int32(216)
+								v41 = v21*int32(656) + int32(18973008) + v33*int32(216)
 								v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 108, 1))))
 								if v42 == int32(0) {
 									v86 = v2
@@ -140,13 +140,13 @@ func F_ClientSessionToSession(m *base.Module, l0 int32) int32 {
 										v86 = v84
 									}
 								}
-								v91 = F___pthread_mutex_unlock(m, int32(18970800))
+								v91 = F___pthread_mutex_unlock(m, int32(18972976))
 								mBase = m.M
 								v94 = v86
 							}
 						}
 					}
-					v100 = F___pthread_mutex_unlock(m, int32(18978048))
+					v100 = F___pthread_mutex_unlock(m, int32(18980224))
 					mBase = m.M
 					v103 = v94
 				}
@@ -1323,11 +1323,11 @@ L79:
 	goto L94
 L80:
 	;
-	v177 = int32(18535420)
+	v177 = int32(18537596)
 	goto L79
 L81:
 	;
-	v177 = int32(18535472)
+	v177 = int32(18537648)
 	goto L79
 L82:
 	;
@@ -1351,7 +1351,7 @@ L85:
 	case 1:
 		goto L80
 	case 2:
-		v177 = int32(18535264)
+		v177 = int32(18537440)
 		goto L79
 	default:
 		goto L82
@@ -1382,11 +1382,11 @@ L90:
 	goto L91
 L91:
 	;
-	v177 = int32(18535368)
+	v177 = int32(18537544)
 	goto L79
 L92:
 	;
-	v177 = int32(18535316)
+	v177 = int32(18537492)
 	goto L79
 L94:
 	;

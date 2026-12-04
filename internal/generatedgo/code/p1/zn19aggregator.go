@@ -811,7 +811,7 @@ func F__ZN19Aggregator_distinctD2Ev(m *base.Module, l0 int32) int32 {
 	var v68 int32
 	_ = v68
 	v7 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16613728)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16615904)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	if v10 != 0 {
 		goto L1

@@ -287,7 +287,7 @@ func F__ZN20Json_schema_required8validateEPK16st_json_engine_tP11st_mem_rootPKhS
 	v9 = v7 - int32(192)
 	m.G0 = v9
 	base.MemoryCopy(m, v9+int32(88), l1, int32(104))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 84, 4))) = v6
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 124, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4))) = v9 + int32(76)
@@ -339,7 +339,7 @@ L5:
 L6:
 	;
 	v333 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 4)))
-	if v333 != int32(18584248) {
+	if v333 != int32(18586424) {
 		goto L88
 	} else {
 		goto L89
@@ -843,7 +843,7 @@ L78:
 L79:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v264)), 4, 4))) = v75
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v264)), 0, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v264)), 0, 4))) = int32(18586424)
 	v280 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v280)), 0, 4))) = v264
 	v282 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4)))
@@ -936,7 +936,7 @@ L91:
 	}
 L92:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 76, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 84, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4))) = v9 + int32(76)
 	goto L90
@@ -965,7 +965,7 @@ L97:
 	goto L96
 L98:
 	;
-	v346 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v346 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v346 == int32(0) {
 		goto L97
 	} else {
@@ -975,7 +975,7 @@ L99:
 	;
 	v350 = F_malloc_usable_size(m, v342)
 	mBase = m.M
-	v353 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v350))
+	v353 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v350))
 	goto L97
 L100:
 	;

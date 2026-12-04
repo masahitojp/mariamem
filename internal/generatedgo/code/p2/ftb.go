@@ -286,7 +286,7 @@ func F__ftb_climb_the_tree_1(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 	}
 L1:
 	;
-	v30 = int32(18542096)
+	v30 = int32(18544272)
 	goto L3
 L2:
 	;
@@ -1840,11 +1840,11 @@ L6:
 	}
 L7:
 	;
-	v24 = int32(16003704)
+	v24 = int32(16005832)
 	goto L9
 L8:
 	;
-	v24 = int32(16003800)
+	v24 = int32(16005928)
 	goto L9
 L9:
 	;

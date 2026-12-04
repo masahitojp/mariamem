@@ -353,7 +353,7 @@ func F__ZNK9Field_int8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v27
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 8))) = base.I64_rotl(v22, int64(32))
-			v33 = m.T0[v26].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v13, v24, v23, int32(8881346), v11)
+			v33 = m.T0[v26].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v13, v24, v23, int32(8883076), v11)
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {
@@ -362,7 +362,7 @@ func F__ZNK9Field_int8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v33
 				v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 139, 1))))
 				if v36 == int32(1) {
-					v41 = F__ZN6String6appendEPKcm(m, l1, int32(8682130), int32(9))
+					v41 = F__ZN6String6appendEPKcm(m, l1, int32(8682285), int32(9))
 					mBase = m.M
 					v42 = m.ExcPending
 					if v42 != 0 {
@@ -370,7 +370,7 @@ func F__ZNK9Field_int8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 					} else {
 						v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 138, 1))))
 						if v43 == int32(1) {
-							v48 = F__ZN6String6appendEPKcm(m, l1, int32(8575434), int32(9))
+							v48 = F__ZN6String6appendEPKcm(m, l1, int32(8575453), int32(9))
 							mBase = m.M
 							v49 = m.ExcPending
 							if v49 != 0 {
@@ -387,7 +387,7 @@ func F__ZNK9Field_int8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 				} else {
 					v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 138, 1))))
 					if v43 == int32(1) {
-						v48 = F__ZN6String6appendEPKcm(m, l1, int32(8575434), int32(9))
+						v48 = F__ZN6String6appendEPKcm(m, l1, int32(8575453), int32(9))
 						mBase = m.M
 						v49 = m.ExcPending
 						if v49 != 0 {
@@ -605,5 +605,5 @@ func F__ZNK9Field_str6binaryEv(m *base.Module, l0 int32) int32 {
 	var v2 int32
 	_ = v2
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	return base.B2i32(v2 == int32(18519724))
+	return base.B2i32(v2 == int32(18521900))
 }

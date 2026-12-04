@@ -5,7 +5,7 @@
 #include <string.h>
 typedef struct { int unused; } MYSQL;
 typedef char **MYSQL_ROW;
-typedef struct { unsigned long long nr; unsigned nc, index; char *rows[22][4]; } MYSQL_RES;
+typedef struct { unsigned long long nr; unsigned nc, index; char *rows[48][5]; } MYSQL_RES;
 static int mysql_query(MYSQL *, const char *);
 static MYSQL_RES *mysql_store_result(MYSQL *);
 static MYSQL_ROW mysql_fetch_row(MYSQL_RES *);
@@ -49,19 +49,48 @@ static MYSQL_RES *mysql_store_result(MYSQL *c)
   if (strstr(last_sql,"SELECT DATABASE()")) r->rows[0][0]=(char *)database;
   else if (strstr(last_sql,"SCHEMATA")) r->rows[0][0]=schema_exists ? "1" : "0";
   else if (strstr(last_sql,"information_schema.COLUMNS")) {
-    r->nr=22;r->nc=4;
-    for(unsigned i=0;i<22;i++)for(unsigned j=0;j<4;j++) r->rows[i][j]=(char *)routine_schema_columns[i][j];
-    if(mutation==1)r->rows[15][3]="YES";
-    if(mutation==2)r->rows[0][1]="char(63)";
-    if(mutation==3)r->rows[0][2]=NULL;
-    if(mutation==4)r->nr=21;
-    if(mutation==5)r->rows[0][0]="name";
+    const size_t proc_n= sizeof(routine_schema_columns)/sizeof(routine_schema_columns[0]);
+    const size_t stat_n= sizeof(stat_schema_columns)/sizeof(stat_schema_columns[0]);
+    r->nr= proc_n + stat_n; r->nc= 5;
+    size_t idx= 0;
+    for(size_t i=0;i<proc_n;i++,idx++){
+      r->rows[idx][0]=(char *)"proc";
+      for(size_t j=0;j<4;j++) r->rows[idx][j+1]=(char *)routine_schema_columns[i][j];
+    }
+    for(size_t i=0;i<stat_n;i++,idx++){
+      for(size_t j=0;j<5;j++) r->rows[idx][j]=(char *)stat_schema_columns[i][j];
+    }
+    if(mutation==1)r->rows[15][4]="YES";
+    if(mutation==2)r->rows[0][2]="char(63)";
+    if(mutation==3)r->rows[0][3]=NULL;
+    if(mutation==4)r->nr=proc_n+stat_n-1;
+    if(mutation==5)r->rows[0][1]="name";
+    if(mutation==9)r->rows[proc_n][2]="varchar(63)";
   } else if (strstr(last_sql,"information_schema.STATISTICS")) {
-    r->nr=3;for(unsigned i=0;i<3;i++)r->rows[i][0]=(char *)routine_schema_key[i];
-    if(mutation==6)r->rows[0][0]="name";
-    if(mutation==7)r->nr=2;
-  } else if (strstr(last_sql,"information_schema.TABLES")) r->rows[0][0]=mutation==8 ? "InnoDB" : "Aria";
-  else { assert(!"unexpected result request"); }
+    const size_t proc_k= sizeof(routine_schema_key)/sizeof(routine_schema_key[0]);
+    const size_t stat_k= sizeof(stat_schema_keys)/sizeof(stat_schema_keys[0]);
+    r->nr= proc_k + stat_k; r->nc= 2;
+    size_t idx= 0;
+    for(size_t i=0;i<proc_k;i++,idx++){
+      r->rows[idx][0]=(char *)"proc";
+      r->rows[idx][1]=(char *)routine_schema_key[i];
+    }
+    for(size_t i=0;i<stat_k;i++,idx++){
+      r->rows[idx][0]=(char *)stat_schema_keys[i][0];
+      r->rows[idx][1]=(char *)stat_schema_keys[i][1];
+    }
+    if(mutation==6)r->rows[0][1]="name";
+    if(mutation==7)r->nr=proc_k+stat_k-1;
+    if(mutation==10)r->rows[proc_k][1]="wrong_col";
+  } else if (strstr(last_sql,"information_schema.TABLES")) {
+    const size_t stat_e= sizeof(stat_schema_engines)/sizeof(stat_schema_engines[0]);
+    r->nr= 1 + stat_e; r->nc= 2;
+    r->rows[0][0]=(char *)"proc"; r->rows[0][1]=(char *)(mutation==8 ? "InnoDB" : routine_schema_engine);
+    for(size_t i=0;i<stat_e;i++){
+      r->rows[i+1][0]=(char *)stat_schema_engines[i][0];
+      r->rows[i+1][1]=(char *)(mutation==11 && i==0 ? "InnoDB" : stat_schema_engines[i][1]);
+    }
+  } else { assert(!"unexpected result request"); }
   return r;
 }
 static MYSQL_ROW mysql_fetch_row(MYSQL_RES *r) { return r->index < r->nr ? r->rows[r->index++] : NULL; }
@@ -81,10 +110,10 @@ int main(void)
   assert(routine_boot_mode("other",0)<0);assert(routine_boot_mode("fresh",1)<0);
   assert(routine_boot_mode("fresh",0)==0);assert(routine_boot_mode("restore",0)==1);
   assert(routine_boot_mode("restore",1)==1);
-  reset();assert(routine_bootstrap(&c,0)==0);assert(creates==2 && mode_restored && !strcmp(database,"test"));
+  reset();assert(routine_bootstrap(&c,0)==0);assert(creates==5 && mode_restored && !strcmp(database,"test"));
   int fresh_queries=queries;
   reset();assert(routine_bootstrap(&c,1)==0);assert(creates==0 && changes==0 && queries==3);
-  for(int i=1;i<=8;i++){reset();mutation=i;assert(routine_bootstrap(&c,1)<0);assert(creates==0 && changes==0);}
+  for(int i=1;i<=11;i++){reset();mutation=i;assert(routine_bootstrap(&c,1)<0);assert(creates==0 && changes==0);}
   reset();schema_exists=1;assert(routine_bootstrap(&c,0)<0);assert(creates==0);
   reset();database="other";assert(routine_bootstrap(&c,0)<0);assert(creates==0);
   for(int i=1;i<=fresh_queries;i++){reset();fail_at=i;assert(routine_bootstrap(&c,0)<0);assert(queries==i);}

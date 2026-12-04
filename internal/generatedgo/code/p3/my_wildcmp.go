@@ -290,7 +290,7 @@ func F_my_wildcmp_utf8mb3_general_ci_impl(m *base.Module, l0 int32, l1 int32, l2
 	v21 = m.G0
 	v23 = v21 - int32(16)
 	m.G0 = v23
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966744, 0, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968920, 0, 4)))
 	if v26 == int32(0) {
 		goto L2
 	} else {

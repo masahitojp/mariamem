@@ -61,7 +61,7 @@ func F_wolfSSL_EC_GROUP_get_order(m *base.Module, l0 int32, l1 int32, l2 int32) 
 							return int32(0)
 						} else {
 							v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34*int32(52)+int32(18535264))), 24, 4)))
+							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34*int32(52)+int32(18537440))), 24, 4)))
 							v41 = F_sp_read_radix(m, v20, v39, int32(16))
 							mBase = m.M
 							if v41 == int32(0) {
@@ -211,7 +211,7 @@ L14:
 	goto L13
 L15:
 	;
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535264, 0, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537440, 0, 4)))
 	if v44 == int32(0) {
 		goto L14
 	} else {
@@ -220,7 +220,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = int32(-1)
-	v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25<<(uint(int32(1))%32)+int32(15928232))), 0, 2))))
+	v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = v34
 	v42 = v13
 	goto L15
@@ -250,7 +250,7 @@ L20:
 	goto L21
 L21:
 	;
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18535224))), 0, 4)))
+	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18537400))), 0, 4)))
 	if v42 == v56 {
 		goto L23
 	} else {
@@ -262,7 +262,7 @@ L22:
 L23:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v51
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18535264))), 0, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18537440))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4))) = v61
 	goto L13
 L24:
@@ -270,7 +270,7 @@ L24:
 	goto L25
 L25:
 	;
-	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18535272))), 0, 4)))
+	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50+int32(18537448))), 0, 4)))
 	if v71 != 0 {
 		v50 = v50 + int32(52)
 		v51 = v51 + int32(1)
@@ -892,7 +892,7 @@ L72:
 	v160 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v159)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 4, 4))) = v160
 	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 16, 4))) = v162*int32(52) + int32(18535264)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 16, 4))) = v162*int32(52) + int32(18537440)
 	v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v168 != 0 {
 		goto L73
@@ -1862,7 +1862,7 @@ L100:
 	goto L97
 L101:
 	;
-	v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v204*int32(52)+int32(18535264))), 12, 4)))
+	v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v204*int32(52)+int32(18537440))), 12, 4)))
 	v224 = F_sp_read_radix(m, v9, v222, int32(16))
 	mBase = m.M
 	if v224 != 0 {

@@ -33,7 +33,7 @@ func F_wolfSSL_OBJ_nid2sn(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	return int32(8811604)
+	return int32(8813334)
 L2:
 	;
 	goto L3
@@ -43,15 +43,15 @@ L3:
 	goto L6
 L4:
 	;
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529416))), 12, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531592))), 12, 4)))
 	return v47
 L5:
 	;
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529396))), 12, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531572))), 12, 4)))
 	return v43
 L6:
 	;
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529376))), 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531552))), 0, 4)))
 	if l0 == v13 {
 		goto L8
 	} else {
@@ -59,11 +59,11 @@ L6:
 	}
 L7:
 	;
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529436))), 12, 4)))
+	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531612))), 12, 4)))
 	return v39
 L8:
 	;
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529376))), 12, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531552))), 12, 4)))
 	return v17
 L9:
 	;
@@ -83,7 +83,7 @@ L12:
 	goto L13
 L13:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529396))), 0, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531572))), 0, 4)))
 	if v25 == l0 {
 		goto L5
 	} else {
@@ -91,7 +91,7 @@ L13:
 	}
 L14:
 	;
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529416))), 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531592))), 0, 4)))
 	if v29 == l0 {
 		goto L4
 	} else {
@@ -99,7 +99,7 @@ L14:
 	}
 L15:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18529436))), 0, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(18531612))), 0, 4)))
 	if l0 != v33 {
 		goto L16
 	} else {

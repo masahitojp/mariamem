@@ -30,13 +30,13 @@ func F__ZN13select_exportD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v25
 	var v33 int32
 	_ = v33
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16780072)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16782248)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10080, 8))) = v7
 	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10088, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10088, 8))) = v7 + v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16779992)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16782168)
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	if int32(0) <= v14 {
 		v17 = m.G0
@@ -620,7 +620,7 @@ L35:
 	goto L36
 L36:
 	;
-	v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27465452, 0, 4)))
+	v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467628, 0, 4)))
 	if v114 != int32(1) {
 		goto L42
 	} else {
@@ -739,7 +739,7 @@ L50:
 	}
 L51:
 	;
-	v129 = F_thd_get_ha_data(m, v122, int32(27468872))
+	v129 = F_thd_get_ha_data(m, v122, int32(27471048))
 	mBase = m.M
 	goto L52
 L52:
@@ -766,7 +766,7 @@ L55:
 	goto L54
 L56:
 	;
-	v138 = F_thd_get_ha_data(m, v122, int32(27468872))
+	v138 = F_thd_get_ha_data(m, v122, int32(27471048))
 	mBase = m.M
 	v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 9620, 4)))
 	if v139 == int32(2) {

@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK22Type_handler_composite13default_valueEv(m *base.Module, l0 int32) int32 {
-	return int32(18768172)
+	return int32(18770348)
 }
 func F__ZNK22Type_handler_composite18key_to_lex_cstringEP3THDRK16sp_rcontext_addrPP4ItemP6String(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) {
 	mBase := m.M
@@ -78,15 +78,15 @@ func F__ZNK22Type_handler_datetime227make_conversion_table_fieldEP11st_mem_rootP
 		if v8 != 0 {
 			v18 = int32(0)
 			v20 = v4 & int32(65535)
-			v26 = int32(8951523)
+			v26 = int32(8953159)
 			v27 = int32(1)
 			v30, v30__h = 0x0, 0x0
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = v18
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 8))) = int64(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v26
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v18
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16038456)
-			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16784352, 0, 8)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16040584)
+			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16786528, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v8, int32(40), v30, v30__h)
 			base.Simd_p_v128_store(m, v8, int32(56), v30, v30__h)
@@ -112,7 +112,7 @@ func F__ZNK22Type_handler_datetime227make_conversion_table_fieldEP11st_mem_rootP
 			} else {
 			}
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 136, 2))) = uint16(v4)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16053076)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16055204)
 		} else {
 		}
 		return v8

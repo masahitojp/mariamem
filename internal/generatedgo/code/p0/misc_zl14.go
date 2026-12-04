@@ -886,9 +886,9 @@ L29:
 	;
 	v62 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 168, 4))) = v62
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 128, 4))) = int32(16250380)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = int32(16249480)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 160, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 128, 4))) = int32(16252508)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = int32(16251608)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 160, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 156, 4))) = v62
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 164, 4))) = v60 + int32(160)
 	v73 = v60
@@ -1010,14 +1010,14 @@ func F__ZL14yy_fatal_errorPKcPv_2(m *base.Module, l0 int32) {
 	v5 = v3 - int32(16)
 	m.G0 = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4))) = l0
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-	v11 = F_fprintf(m, v9, int32(8934758), v5)
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+	v11 = F_fprintf(m, v9, int32(8936394), v5)
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {
 		return
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701397), int32(1807))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701552), int32(1807))
 		mBase = m.M
 		v17 = m.ExcPending
 		if v17 != 0 {

@@ -18,7 +18,7 @@ func F__ZN12multi_delete7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Modu
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v4)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l2
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18547356, 0, 8)))
+	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549532, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 7164, 8))) = base.I64_rotl(v9, int64(32))
 	return int32(0)
 }
@@ -657,7 +657,7 @@ L49:
 	}
 L50:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v201
+	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v201
 	m.G0 = v186 + int32(16)
 	goto L49
 L51:
@@ -671,7 +671,7 @@ L52:
 	goto L53
 L53:
 	;
-	v198 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+	v198 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 	v201 = v198 + int64(1)
 	goto L50
 L54:
@@ -2267,7 +2267,7 @@ L108:
 	v475 = int32(0)
 	base.Simd_p_v128_store(m, v136, v475, v474, v474__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 16, 2))) = uint16(v475)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 4))) = int32(18521900)
 	goto L110
 L109:
 	;

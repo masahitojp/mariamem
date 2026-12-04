@@ -51,7 +51,7 @@ func F__Z27dtype_get_at_most_n_mbcharsmmmmmPKc(m *base.Module, l0 int32, l1 int3
 				v14 = int32(0)
 			}
 			if v14 != 0 {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8889329), int32(8704908), int32(60))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891059), int32(8705063), int32(60))
 				mBase = m.M
 				v52 = m.ExcPending
 				if v52 != 0 {
@@ -108,7 +108,7 @@ func F__Z27dtype_get_at_most_n_mbcharsmmmmmPKc(m *base.Module, l0 int32, l1 int3
 			return v41
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8875250), int32(8704908), int32(56))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8876980), int32(8705063), int32(56))
 		mBase = m.M
 		v47 = m.ExcPending
 		if v47 != 0 {
@@ -207,31 +207,31 @@ func F__Z27fil_space_create_crypt_data16fil_encryption_tj(m *base.Module, l0 int
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(116))), 0, 8))) = v44
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 88, 4))) = int32(12465)
 				if l0 != int32(2) {
-					v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27586848, 0, 4)))
+					v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589024, 0, 4)))
 					if v54|l0 != 0 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 84, 4))) = int32(1)
 						v61 = int32(-1)
 						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 128, 4)))
 						if v62 != v61 {
 							v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 80, 4)))
-							v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4)))
+							v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4)))
 							v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v65)
 							mBase = m.M
 							v69 = m.ExcPending
 							if v69 != 0 {
 								return int32(0)
 							} else {
-								v72 = base.AtomicLoad32_8u(m, int32(27586864), int32(0))
+								v72 = base.AtomicLoad32_8u(m, int32(27589040), int32(0))
 								if v72 != 0 {
 								} else {
-									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27586860, 0, 4)))
+									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589036, 0, 4)))
 									if base.Ui32(v68) <= base.Ui32(v74) {
 									} else {
 										v77 = int32(1)
-										base.AtomicStore32_8(m, int32(27586864), int32(0), v77)
+										base.AtomicStore32_8(m, int32(27589040), int32(0), v77)
 									}
 								}
-								v83 = base.AtomicRmwAdd32(m, int32(27709440), int32(0), int32(1))
+								v83 = base.AtomicRmwAdd32(m, int32(27711616), int32(0), int32(1))
 								v84 = v68
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 92, 4))) = v84
 								v86 = v84
@@ -316,7 +316,7 @@ L5:
 	goto L9
 L6:
 	;
-	v10 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743872), v5+int64(1), int32(0))
+	v10 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746048), v5+int64(1), int32(0))
 	v11 = m.ExcPending
 	if v11 != 0 {
 		goto L3
@@ -347,7 +347,7 @@ L10:
 	return
 L11:
 	;
-	v19 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743936), v14+int64(1), int32(0))
+	v19 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746112), v14+int64(1), int32(0))
 	v20 = m.ExcPending
 	if v20 != 0 {
 		goto L3

@@ -73,8 +73,8 @@ func F__ZNSt3__220__throw_length_errorB8ne200100EPKc(m *base.Module, l0 int32) {
 			}
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8961448)
-			F___cxa_throw(m, v8, int32(8961460), int32(67))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8963576)
+			F___cxa_throw(m, v8, int32(8963588), int32(67))
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {

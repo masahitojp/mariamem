@@ -900,7 +900,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 										if v67 != 0 {
 											v76 = v67
 										} else {
-											v69 = F_sp_read_radix(m, v42, int32(8818202), int32(16))
+											v69 = F_sp_read_radix(m, v42, int32(8819932), int32(16))
 											mBase = m.M
 											if v69 != 0 {
 												v76 = v69
@@ -943,7 +943,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 											if v116 != 0 {
 												v125 = v116
 											} else {
-												v118 = F_sp_read_radix(m, v91, int32(8783309), int32(16))
+												v118 = F_sp_read_radix(m, v91, int32(8783777), int32(16))
 												mBase = m.M
 												if v118 != 0 {
 													v125 = v118
@@ -986,7 +986,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 												if v165 != 0 {
 													v174 = v165
 												} else {
-													v167 = F_sp_read_radix(m, v140, int32(8812283), int32(16))
+													v167 = F_sp_read_radix(m, v140, int32(8814013), int32(16))
 													mBase = m.M
 													if v167 != 0 {
 														v174 = v167
@@ -1029,7 +1029,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 													if v214 != 0 {
 														v223 = v214
 													} else {
-														v216 = F_sp_read_radix(m, v189, int32(8794806), int32(16))
+														v216 = F_sp_read_radix(m, v189, int32(8795274), int32(16))
 														mBase = m.M
 														if v216 != 0 {
 															v223 = v216
@@ -1072,7 +1072,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if v263 != 0 {
 															v272 = v263
 														} else {
-															v265 = F_sp_read_radix(m, v238, int32(8817985), int32(16))
+															v265 = F_sp_read_radix(m, v238, int32(8819715), int32(16))
 															mBase = m.M
 															if v265 != 0 {
 																v272 = v265
@@ -1115,7 +1115,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 															if v313 != 0 {
 																v322 = v313
 															} else {
-																v315 = F_sp_read_radix(m, v288, int32(8813088), int32(16))
+																v315 = F_sp_read_radix(m, v288, int32(8814818), int32(16))
 																mBase = m.M
 																if v315 != 0 {
 																	v322 = v315
@@ -1144,7 +1144,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if l13 != int32(1) {
 															v1535 = v29
 														} else {
-															v1532 = int32(18535264)
+															v1532 = int32(18537440)
 															v1533 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1532)), 4, 4)))
 															v1535 = v1533
 														}
@@ -1174,7 +1174,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 										if v366 != 0 {
 											v375 = v366
 										} else {
-											v368 = F_sp_read_radix(m, v341, int32(8769481), int32(16))
+											v368 = F_sp_read_radix(m, v341, int32(8769776), int32(16))
 											mBase = m.M
 											if v368 != 0 {
 												v375 = v368
@@ -1217,7 +1217,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 											if v415 != 0 {
 												v424 = v415
 											} else {
-												v417 = F_sp_read_radix(m, v390, int32(8795678), int32(16))
+												v417 = F_sp_read_radix(m, v390, int32(8796146), int32(16))
 												mBase = m.M
 												if v417 != 0 {
 													v424 = v417
@@ -1260,7 +1260,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 												if v464 != 0 {
 													v473 = v464
 												} else {
-													v466 = F_sp_read_radix(m, v439, int32(8799918), int32(16))
+													v466 = F_sp_read_radix(m, v439, int32(8800386), int32(16))
 													mBase = m.M
 													if v466 != 0 {
 														v473 = v466
@@ -1303,7 +1303,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 													if v513 != 0 {
 														v522 = v513
 													} else {
-														v515 = F_sp_read_radix(m, v488, int32(8797735), int32(16))
+														v515 = F_sp_read_radix(m, v488, int32(8798203), int32(16))
 														mBase = m.M
 														if v515 != 0 {
 															v522 = v515
@@ -1346,7 +1346,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if v562 != 0 {
 															v571 = v562
 														} else {
-															v564 = F_sp_read_radix(m, v537, int32(8769983), int32(16))
+															v564 = F_sp_read_radix(m, v537, int32(8770278), int32(16))
 															mBase = m.M
 															if v564 != 0 {
 																v571 = v564
@@ -1389,7 +1389,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 															if v612 != 0 {
 																v621 = v612
 															} else {
-																v614 = F_sp_read_radix(m, v587, int32(8784734), int32(16))
+																v614 = F_sp_read_radix(m, v587, int32(8785202), int32(16))
 																mBase = m.M
 																if v614 != 0 {
 																	v621 = v614
@@ -1418,7 +1418,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if l13 != int32(1) {
 															v1535 = v29
 														} else {
-															v1532 = int32(18535316)
+															v1532 = int32(18537492)
 															v1533 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1532)), 4, 4)))
 															v1535 = v1533
 														}
@@ -1446,7 +1446,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 										if v665 != 0 {
 											v674 = v665
 										} else {
-											v667 = F_sp_read_radix(m, v640, int32(8769416), int32(16))
+											v667 = F_sp_read_radix(m, v640, int32(8769711), int32(16))
 											mBase = m.M
 											if v667 != 0 {
 												v674 = v667
@@ -1489,7 +1489,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 											if v714 != 0 {
 												v723 = v714
 											} else {
-												v716 = F_sp_read_radix(m, v689, int32(8795613), int32(16))
+												v716 = F_sp_read_radix(m, v689, int32(8796081), int32(16))
 												mBase = m.M
 												if v716 != 0 {
 													v723 = v716
@@ -1532,7 +1532,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 												if v763 != 0 {
 													v772 = v763
 												} else {
-													v765 = F_sp_read_radix(m, v738, int32(8797670), int32(16))
+													v765 = F_sp_read_radix(m, v738, int32(8798138), int32(16))
 													mBase = m.M
 													if v765 != 0 {
 														v772 = v765
@@ -1575,7 +1575,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 													if v812 != 0 {
 														v821 = v812
 													} else {
-														v814 = F_sp_read_radix(m, v787, int32(8817831), int32(16))
+														v814 = F_sp_read_radix(m, v787, int32(8819561), int32(16))
 														mBase = m.M
 														if v814 != 0 {
 															v821 = v814
@@ -1618,7 +1618,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if v861 != 0 {
 															v870 = v861
 														} else {
-															v863 = F_sp_read_radix(m, v836, int32(8809253), int32(16))
+															v863 = F_sp_read_radix(m, v836, int32(8810983), int32(16))
 															mBase = m.M
 															if v863 != 0 {
 																v870 = v863
@@ -1661,7 +1661,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 															if v911 != 0 {
 																v920 = v911
 															} else {
-																v913 = F_sp_read_radix(m, v886, int32(8811535), int32(16))
+																v913 = F_sp_read_radix(m, v886, int32(8813265), int32(16))
 																mBase = m.M
 																if v913 != 0 {
 																	v920 = v913
@@ -1690,7 +1690,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if l13 != int32(1) {
 															v1535 = v29
 														} else {
-															v1532 = int32(18535368)
+															v1532 = int32(18537544)
 															v1533 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1532)), 4, 4)))
 															v1535 = v1533
 														}
@@ -1718,7 +1718,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 										if v964 != 0 {
 											v973 = v964
 										} else {
-											v966 = F_sp_read_radix(m, v939, int32(8769542), int32(16))
+											v966 = F_sp_read_radix(m, v939, int32(8769837), int32(16))
 											mBase = m.M
 											if v966 != 0 {
 												v973 = v966
@@ -1761,7 +1761,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 											if v1013 != 0 {
 												v1022 = v1013
 											} else {
-												v1015 = F_sp_read_radix(m, v988, int32(8795739), int32(16))
+												v1015 = F_sp_read_radix(m, v988, int32(8796207), int32(16))
 												mBase = m.M
 												if v1015 != 0 {
 													v1022 = v1015
@@ -1804,7 +1804,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 												if v1062 != 0 {
 													v1071 = v1062
 												} else {
-													v1064 = F_sp_read_radix(m, v1037, int32(8769815), int32(16))
+													v1064 = F_sp_read_radix(m, v1037, int32(8770110), int32(16))
 													mBase = m.M
 													if v1064 != 0 {
 														v1071 = v1064
@@ -1847,7 +1847,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 													if v1111 != 0 {
 														v1120 = v1111
 													} else {
-														v1113 = F_sp_read_radix(m, v1086, int32(8813686), int32(16))
+														v1113 = F_sp_read_radix(m, v1086, int32(8815416), int32(16))
 														mBase = m.M
 														if v1113 != 0 {
 															v1120 = v1113
@@ -1890,7 +1890,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if v1160 != 0 {
 															v1169 = v1160
 														} else {
-															v1162 = F_sp_read_radix(m, v1135, int32(8808808), int32(16))
+															v1162 = F_sp_read_radix(m, v1135, int32(8810538), int32(16))
 															mBase = m.M
 															if v1162 != 0 {
 																v1169 = v1162
@@ -1933,7 +1933,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 															if v1210 != 0 {
 																v1219 = v1210
 															} else {
-																v1212 = F_sp_read_radix(m, v1185, int32(8770044), int32(16))
+																v1212 = F_sp_read_radix(m, v1185, int32(8770339), int32(16))
 																mBase = m.M
 																if v1212 != 0 {
 																	v1219 = v1212
@@ -1962,7 +1962,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if l13 != int32(1) {
 															v1535 = v29
 														} else {
-															v1532 = int32(18535420)
+															v1532 = int32(18537596)
 															v1533 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1532)), 4, 4)))
 															v1535 = v1533
 														}
@@ -1990,7 +1990,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 										if v1263 != 0 {
 											v1272 = v1263
 										} else {
-											v1265 = F_sp_read_radix(m, v1238, int32(8769284), int32(16))
+											v1265 = F_sp_read_radix(m, v1238, int32(8769579), int32(16))
 											mBase = m.M
 											if v1265 != 0 {
 												v1272 = v1265
@@ -2033,7 +2033,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 											if v1312 != 0 {
 												v1321 = v1312
 											} else {
-												v1314 = F_sp_read_radix(m, v1287, int32(8795481), int32(16))
+												v1314 = F_sp_read_radix(m, v1287, int32(8795949), int32(16))
 												mBase = m.M
 												if v1314 != 0 {
 													v1321 = v1314
@@ -2076,7 +2076,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 												if v1361 != 0 {
 													v1370 = v1361
 												} else {
-													v1363 = F_sp_read_radix(m, v1336, int32(8820432), int32(16))
+													v1363 = F_sp_read_radix(m, v1336, int32(8822162), int32(16))
 													mBase = m.M
 													if v1363 != 0 {
 														v1370 = v1363
@@ -2119,7 +2119,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 													if v1410 != 0 {
 														v1419 = v1410
 													} else {
-														v1412 = F_sp_read_radix(m, v1385, int32(8807995), int32(16))
+														v1412 = F_sp_read_radix(m, v1385, int32(8809725), int32(16))
 														mBase = m.M
 														if v1412 != 0 {
 															v1419 = v1412
@@ -2162,7 +2162,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if v1459 != 0 {
 															v1468 = v1459
 														} else {
-															v1461 = F_sp_read_radix(m, v1434, int32(8809472), int32(16))
+															v1461 = F_sp_read_radix(m, v1434, int32(8811202), int32(16))
 															mBase = m.M
 															if v1461 != 0 {
 																v1468 = v1461
@@ -2205,7 +2205,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 															if v1509 != 0 {
 																v1518 = v1509
 															} else {
-																v1511 = F_sp_read_radix(m, v1484, int32(8820092), int32(16))
+																v1511 = F_sp_read_radix(m, v1484, int32(8821822), int32(16))
 																mBase = m.M
 																if v1511 != 0 {
 																	v1518 = v1511
@@ -2234,7 +2234,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 														if l13 != int32(1) {
 															v1535 = v29
 														} else {
-															v1532 = int32(18535472)
+															v1532 = int32(18537648)
 															v1533 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1532)), 4, 4)))
 															v1535 = v1533
 														}
@@ -2254,7 +2254,7 @@ func F_wc_ecc_get_curve_id_from_params(m *base.Module, l0 int32, l1 int32, l2 in
 	return v1535
 }
 func F_wc_ecc_get_sets(m *base.Module) int32 {
-	return int32(18535264)
+	return int32(18537440)
 }
 func F_wc_ecc_import_raw_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	mBase := m.M
@@ -2366,9 +2366,9 @@ func F_wc_ecc_import_raw_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 								v128 = v29
 								v145 = v128
 							} else {
-								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4<<(uint(int32(2))%32)+int32(18535628))), 0, 4)))
+								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4<<(uint(int32(2))%32)+int32(18537804))), 0, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v42
-								v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(15954448))), 0, 1))))
+								v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(15956576))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v46
 								v50 = l0 + int32(6208)
 								v52 = l0 + int32(24)
@@ -3525,14 +3525,14 @@ L51:
 	}
 L52:
 	;
-	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122<<(uint(int32(2))%32)+int32(18535576))), 0, 4)))
-	v138 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122+int32(15954432))), 0, 1))))
+	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122<<(uint(int32(2))%32)+int32(18537752))), 0, 4)))
+	v138 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122+int32(15956560))), 0, 1))))
 	v163 = v135
 	v164 = v138
 	goto L47
 L53:
 	;
-	v163 = int32(18535264)
+	v163 = int32(18537440)
 	v164 = v113
 	goto L47
 L54:
@@ -3547,7 +3547,7 @@ L55:
 	}
 L56:
 	;
-	v163 = int32(18535316)
+	v163 = int32(18537492)
 	v164 = int32(1)
 	goto L47
 L57:
@@ -3562,7 +3562,7 @@ L58:
 	}
 L59:
 	;
-	v163 = int32(18535368)
+	v163 = int32(18537544)
 	v164 = int32(2)
 	goto L47
 L60:
@@ -3578,11 +3578,11 @@ L61:
 	}
 L62:
 	;
-	v158 = int32(18535472)
+	v158 = int32(18537648)
 	goto L64
 L63:
 	;
-	v158 = int32(18535420)
+	v158 = int32(18537596)
 	goto L64
 L64:
 	;
@@ -4178,7 +4178,7 @@ L148:
 	goto L141
 L149:
 	;
-	v630 = v590*int32(52) + int32(18535264)
+	v630 = v590*int32(52) + int32(18537440)
 	goto L151
 L150:
 	;
@@ -4973,7 +4973,7 @@ L8:
 	}
 L9:
 	;
-	v40 = l1*int32(52) + int32(18535264)
+	v40 = l1*int32(52) + int32(18537440)
 	goto L11
 L10:
 	;
@@ -6124,7 +6124,7 @@ func F_wc_ecc_sign_hash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v190)), 44, 4))) = v65
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v190)), 72, 1))) = uint8(v203)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v190)), 64, 4))) = v75
-											v215 = F_SizeASN_Items(m, int32(15940024), v190+int32(16), int32(3), v190+int32(12))
+											v215 = F_SizeASN_Items(m, int32(15942152), v190+int32(16), int32(3), v190+int32(12))
 											mBase = m.M
 											if v215 != 0 {
 												v231 = v215
@@ -6134,7 +6134,7 @@ func F_wc_ecc_sign_hash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 												if base.Ui32(v217) < base.Ui32(v216) {
 													v231 = int32(-132)
 												} else {
-													v224 = F_SetASN_Items(m, int32(15940024), v190+int32(16), int32(3), l2)
+													v224 = F_SetASN_Items(m, int32(15942152), v190+int32(16), int32(3), l2)
 													mBase = m.M
 													if v224 < int32(0) {
 														v231 = v224

@@ -31,22 +31,22 @@ func F__ZNSt3__26__clocEv(m *base.Module) int32 {
 	var v33 int32
 	_ = v33
 	v2 = m.G0
-	v5 = base.AtomicLoad32_8u(m, int32(27462348), int32(0))
+	v5 = base.AtomicLoad32_8u(m, int32(27464524), int32(0))
 	if v5&int32(1) != 0 {
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 		return v33
 	} else {
-		v9 = F___cxa_guard_acquire(m, int32(27462348))
+		v9 = F___cxa_guard_acquire(m, int32(27464524))
 		mBase = m.M
 		v12 = m.ExcPending
 		if v12 != 0 {
 			return int32(0)
 		} else {
 			if v9 == int32(0) {
-				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 				return v33
 			} else {
-				v16 = F___newlocale(m, int32(8796173))
+				v16 = F___newlocale(m, int32(8796641))
 				mBase = m.M
 				v17 = m.ExcPending
 				if v17 != 0 {
@@ -54,7 +54,7 @@ func F__ZNSt3__26__clocEv(m *base.Module) int32 {
 					v19 = int64(m.ExcVals[0])
 					m.ExcPending = 0
 					m.G0 = v2
-					F___cxa_guard_abort(m, int32(27462348))
+					F___cxa_guard_abort(m, int32(27464524))
 					mBase = m.M
 					v24 = m.ExcPending
 					if v24 != 0 {
@@ -67,14 +67,14 @@ func F__ZNSt3__26__clocEv(m *base.Module) int32 {
 					}
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4))) = v16
-					F___cxa_guard_release(m, int32(27462348))
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4))) = v16
+					F___cxa_guard_release(m, int32(27464524))
 					mBase = m.M
 					v30 = m.ExcPending
 					if v30 != 0 {
 						return int32(0)
 					} else {
-						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 						return v33
 					}
 				}
@@ -181,12 +181,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIKjN3_x24_04itemEEENS_19__map_value_com
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 			if v30 == int32(0) {
 			} else {
-				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v34 == int32(0) {
 				} else {
 					v38 = F_malloc_usable_size(m, v30)
 					mBase = m.M
-					v41 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v38))
+					v41 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v38))
 				}
 			}
 			F_dlfree(m, v30)
@@ -195,12 +195,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIKjN3_x24_04itemEEENS_19__map_value_com
 		}
 		if l0 == int32(0) {
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v46 == int32(0) {
 			} else {
 				v50 = F_malloc_usable_size(m, l0)
 				mBase = m.M
-				v53 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v50))
+				v53 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v50))
 			}
 		}
 		F_dlfree(m, l0)
@@ -257,12 +257,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIjjEENS_19__map_value_compareIjS2_NS_4l
 		}
 		if l1 == int32(0) {
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v18 == int32(0) {
 			} else {
 				v22 = F_malloc_usable_size(m, l1)
 				mBase = m.M
-				v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+				v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 			}
 		}
 		F_dlfree(m, l1)
@@ -319,12 +319,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIy15page_zip_stat_tEENS_19__map_value_c
 		}
 		if l1 == int32(0) {
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v18 == int32(0) {
 			} else {
 				v22 = F_malloc_usable_size(m, l1)
 				mBase = m.M
-				v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+				v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 			}
 		}
 		F_dlfree(m, l1)
@@ -381,12 +381,12 @@ func F__ZNSt3__26__treeIP14dict_foreign_tNS_4lessIS2_EENS_9allocatorIS2_EEE7dest
 		}
 		if l1 == int32(0) {
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v18 == int32(0) {
 			} else {
 				v22 = F_malloc_usable_size(m, l1)
 				mBase = m.M
-				v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+				v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 			}
 		}
 		F_dlfree(m, l1)

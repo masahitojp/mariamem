@@ -29,7 +29,7 @@ func F_GetCertNameId(m *base.Module, l0 int32) int32 {
 	var v10 int32
 	_ = v10
 	if l0 <= int32(12) {
-		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(3)+int32(15939952))), 2, 1))))
+		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0*int32(3)+int32(15942080))), 2, 1))))
 		v10 = v9
 	} else {
 		v10 = int32(0)

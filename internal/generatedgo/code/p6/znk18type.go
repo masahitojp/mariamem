@@ -62,19 +62,19 @@ func F__ZNK18Type_handler_float20create_typecast_itemEP3THDP4ItemRK20Type_cast_a
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 104, 8))) = v25
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 88, 4))) = l2
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 120, 8))) = v25
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16360184)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16362360)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 84, 4))) = v18 + int32(88)
 			v35 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 68, 2))))
 			v37 = v35 & int32(65531)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 68, 2))) = uint16(v37)
 			v39 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 70, 2))))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 16, 8))) = int64(957777707015)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 12, 4))) = int32(18519836)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 12, 4))) = int32(18522012)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 70, 2))) = uint16(v39)
 			v45 = int32(39)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 2))) = uint16(v45)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = int32(12)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16955476)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16957652)
 		} else {
 		}
 		return v8
@@ -115,7 +115,7 @@ func F__ZNK18Type_handler_float25Item_func_min_max_val_strEP17Item_func_min_maxP
 			return v20
 		} else {
 			v15 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 2))))
-			v18 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l2, base.F64_promote_f32(base.F32_demote_f64(v7)), v15, int32(18519836), int32(0))
+			v18 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l2, base.F64_promote_f32(base.F32_demote_f64(v7)), v15, int32(18522012), int32(0))
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -243,7 +243,7 @@ func F__ZNK18Type_handler_short27make_conversion_table_fieldEP11st_mem_rootP5TAB
 	} else {
 		if v9 != 0 {
 			v19 = int32(0)
-			v21 = int32(8951523)
+			v21 = int32(8953159)
 			v22 = int32(1)
 			v28 = v7 & v22
 			v29, v29__h = 0x0, 0x0
@@ -251,8 +251,8 @@ func F__ZNK18Type_handler_short27make_conversion_table_fieldEP11st_mem_rootP5TAB
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 8))) = int64(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v21
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v19
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16038456)
-			v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16784352, 0, 8)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16040584)
+			v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16786528, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 8))) = v38
 			base.Simd_p_v128_store(m, v9, int32(40), v29, v29__h)
 			base.Simd_p_v128_store(m, v9, int32(56), v29, v29__h)
@@ -274,7 +274,7 @@ func F__ZNK18Type_handler_short27make_conversion_table_fieldEP11st_mem_rootP5TAB
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 139, 1))) = uint8(v28)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 138, 1))) = uint8(v19)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 136, 2))) = uint16(v19)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16037864)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16039992)
 			if v19|v28 != 0 {
 				if v28 != 0 {
 					v82 = int32(32)
@@ -284,7 +284,7 @@ func F__ZNK18Type_handler_short27make_conversion_table_fieldEP11st_mem_rootP5TAB
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 96, 4))) = v82
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16042172)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(16044300)
 		} else {
 		}
 		return v9
@@ -301,30 +301,30 @@ func F__ZNK18Type_handler_ulong15type_limits_intEv(m *base.Module, l0 int32) int
 	_ = v11
 	var v28 int32
 	_ = v28
-	v4 = base.AtomicLoad32_8u(m, int32(27749592), int32(0))
+	v4 = base.AtomicLoad32_8u(m, int32(27751768), int32(0))
 	if v4&int32(1) != 0 {
-		return int32(27749560)
+		return int32(27751736)
 	} else {
-		v8 = F___cxa_guard_acquire(m, int32(27749592))
+		v8 = F___cxa_guard_acquire(m, int32(27751768))
 		mBase = m.M
 		v11 = m.ExcPending
 		if v11 != 0 {
 			return int32(0)
 		} else {
 			if v8 == int32(0) {
-				return int32(27749560)
+				return int32(27751736)
 			} else {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749584, 0, 8))) = int64(42949672970)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749576, 0, 8))) = int64(4294967295)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749568, 0, 8))) = int64(2147483647)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27749560, 0, 8))) = int64(-2147483648)
-				F___cxa_guard_release(m, int32(27749592))
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751760, 0, 8))) = int64(42949672970)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751752, 0, 8))) = int64(4294967295)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751744, 0, 8))) = int64(2147483647)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27751736, 0, 8))) = int64(-2147483648)
+				F___cxa_guard_release(m, int32(27751768))
 				mBase = m.M
 				v28 = m.ExcPending
 				if v28 != 0 {
 					return int32(0)
 				} else {
-					return int32(27749560)
+					return int32(27751736)
 				}
 			}
 		}

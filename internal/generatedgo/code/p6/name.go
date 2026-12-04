@@ -54,7 +54,7 @@ func F_GetNameHash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	base.Simd_p_v128_store(m, v9, int32(32), v6, v6__h)
 	base.Simd_p_v128_store(m, v9, v5, v6, v6__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(21)
-	v25 = F_GetASN_Items(m, int32(15940160), v9, int32(2), v5, l0, l1, l3)
+	v25 = F_GetASN_Items(m, int32(15942288), v9, int32(2), v5, l0, l1, l3)
 	mBase = m.M
 	if v25 == v5 {
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))

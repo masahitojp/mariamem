@@ -302,7 +302,7 @@ L1:
 	goto L3
 L2:
 	;
-	v23 = int32(18519836)
+	v23 = int32(18522012)
 	goto L3
 L3:
 	;
@@ -587,7 +587,7 @@ L45:
 	goto L46
 L46:
 	;
-	v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 48, 4)))
 	v200 = v157
 	v212 = int32(1)
@@ -835,24 +835,24 @@ func F__Z8rbt_freeP8ib_rbt_t(m *base.Module, l0 int32) {
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	if v10 == int32(0) {
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v14 == int32(0) {
 		} else {
 			v18 = F_malloc_usable_size(m, v10)
 			mBase = m.M
-			v21 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v18))
+			v21 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v18))
 		}
 	}
 	F_dlfree(m, v10)
 	mBase = m.M
 	if l0 == int32(0) {
 	} else {
-		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 		if v26 == int32(0) {
 		} else {
 			v30 = F_malloc_usable_size(m, l0)
 			mBase = m.M
-			v33 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v30))
+			v33 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v30))
 		}
 	}
 	F_dlfree(m, l0)

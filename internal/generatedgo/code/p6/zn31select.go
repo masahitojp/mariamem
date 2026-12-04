@@ -125,7 +125,7 @@ func F__ZN31select_max_min_finder_subselect7cmp_strEv(m *base.Module, l0 int32) 
 	v8 = m.G0
 	v10 = v8 - int32(48)
 	m.G0 = v10
-	v12 = int32(18519724)
+	v12 = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v12
 	base.Simd_p_v128_store(m, v10, int32(28), v6, v6__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 44, 2))) = uint16(v2)

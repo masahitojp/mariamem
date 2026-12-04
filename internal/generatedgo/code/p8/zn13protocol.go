@@ -129,7 +129,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 		mBase = m.M
 		v36 = v29
 	} else {
-		v32 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18<<(uint(int32(1))%32))), 16017632, 2))))
+		v32 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18<<(uint(int32(1))%32))), 16019760, 2))))
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 2))) = uint16(v32)
 		v36 = v24 + int32(2)
 	}
@@ -150,16 +150,16 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 	v47 = int32(58)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 3, 1))) = uint8(v47)
 	v49 = int32(1)
-	v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46<<(uint(v49)%32))), 16017632, 2))))
+	v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46<<(uint(v49)%32))), 16019760, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 1, 2))) = uint16(v51)
 	v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 1))))
-	v56 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53<<(uint(v49)%32))), 16017632, 2))))
+	v56 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53<<(uint(v49)%32))), 16019760, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 2))) = uint16(v56)
 	if v45 != 0 {
 		v58 = int32(46)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 6, 1))) = uint8(v58)
 		v60 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))))
-		v65 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v45)<<(uint(int32(3))%32))), 18548192, 8)))
+		v65 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v45)<<(uint(int32(3))%32))), 18550368, 8)))
 		v66 = base.I64_div_s(v60, v65)
 		v70 = F_fmt_usec(m, base.I32_wrap_i64(v66), v36+int32(7), v45)
 		mBase = m.M
@@ -203,7 +203,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 		} else {
 			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 4, 4)))
-			v89 = m.T0[v88].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v7, v76, int32(18519836), v78)
+			v89 = m.T0[v88].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v7, v76, int32(18522012), v78)
 			mBase = m.M
 			v92 = m.ExcPending
 			if v92 != 0 {

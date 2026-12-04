@@ -52,7 +52,7 @@ func F__ZN13sp_instr_hpop5printEP6String(m *base.Module, l0 int32, l1 int32) {
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(13))), 0, 1))) = uint8(v17)
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			base.MemoryCopy(m, v24+v25, int32(8919191), int32(6))
+			base.MemoryCopy(m, v24+v25, int32(8920827), int32(6))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v28 + int32(5)
 			v31 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))))
@@ -1215,7 +1215,7 @@ L62:
 L63:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 236, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 228, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 228, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 232, 4))) = v158 + int32(228)
 	v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4)))
 	if v204 != 0 {
@@ -1382,7 +1382,7 @@ L89:
 L90:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 208, 4))) = int32(16780264)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 208, 4))) = int32(16782440)
 	v298 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 92, 4)))
 	if v298 == int32(0) {
 		goto L92
@@ -1391,7 +1391,7 @@ L90:
 	}
 L91:
 	;
-	v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412700, 0, 4)))
+	v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414876, 0, 4)))
 	v315 = int32(8192)
 	F__Z14init_sql_allocjP11st_mem_rootjjm(m, v314, v312, v315, v315, int32(0))
 	mBase = m.M
@@ -1533,7 +1533,7 @@ L105:
 L106:
 	;
 	v381 = v356
-	v382 = int32(8951523)
+	v382 = int32(8953159)
 	goto L105
 L107:
 	;
@@ -1762,7 +1762,7 @@ L137:
 	goto L121
 L138:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v429)), 0, 4))) = int32(16826896)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v429)), 0, 4))) = int32(16829072)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4))) = v429
 	v434 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 236, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v429)), 4800, 4))) = v434
@@ -1848,7 +1848,7 @@ L145:
 	}
 L146:
 	;
-	v505 = int32(8951523)
+	v505 = int32(8953159)
 	goto L145
 L147:
 	;
@@ -1959,7 +1959,7 @@ L161:
 	goto L162
 L162:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(16780264)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(16782440)
 	v749 = v158 + int32(208)
 	v750 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 8, 4))) = v750
@@ -2263,7 +2263,7 @@ L208:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = v674
 	v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 4792, 4)))
-	if v677 == int32(18584248) {
+	if v677 == int32(18586424) {
 		goto L205
 	} else {
 		goto L209
@@ -2279,7 +2279,7 @@ L210:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = v700
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700)), 24, 4))) = v699
 	v703 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v685)), 0, 4)))
-	if v703 != int32(18584248) {
+	if v703 != int32(18586424) {
 		v685 = v703
 		goto L210
 	} else {
@@ -2361,7 +2361,7 @@ L225:
 	}
 L226:
 	;
-	v859 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v854<<(uint(int32(2))%32))), 27473744, 4)))
+	v859 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v854<<(uint(int32(2))%32))), 27475920, 4)))
 	if v859&int32(32) == int32(0) {
 		v875 = v851
 		v876 = v36

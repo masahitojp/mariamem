@@ -182,7 +182,7 @@ func F_wolfSSL_HMAC(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			if l5 == int32(0) {
 				v224 = v8
 			} else {
-				v27 = F_strcmp(m, l0, int32(8810609))
+				v27 = F_strcmp(m, l0, int32(8812339))
 				mBase = m.M
 				if v27 == int32(0) {
 					v59 = int32(6)
@@ -190,42 +190,42 @@ func F_wolfSSL_HMAC(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v62 = int32(0)
 				} else {
 					v31 = int32(4)
-					v33 = F_strcmp(m, l0, int32(8799805))
+					v33 = F_strcmp(m, l0, int32(8800273))
 					mBase = m.M
 					if v33 == int32(0) {
 						v59 = v31
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(556))), 0, 4))) = v59
 						v62 = int32(0)
 					} else {
-						v37 = F_strcmp(m, l0, int32(8817347))
+						v37 = F_strcmp(m, l0, int32(8819077))
 						mBase = m.M
 						if v37 == int32(0) {
 							v59 = v31
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(556))), 0, 4))) = v59
 							v62 = int32(0)
 						} else {
-							v41 = F_strcmp(m, l0, int32(8813221))
+							v41 = F_strcmp(m, l0, int32(8814951))
 							mBase = m.M
 							if v41 == int32(0) {
 								v59 = int32(5)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(556))), 0, 4))) = v59
 								v62 = int32(0)
 							} else {
-								v46 = F_strcmp(m, l0, int32(8812810))
+								v46 = F_strcmp(m, l0, int32(8814540))
 								mBase = m.M
 								if v46 == int32(0) {
 									v59 = int32(7)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(556))), 0, 4))) = v59
 									v62 = int32(0)
 								} else {
-									v51 = F_strcmp(m, l0, int32(8816124))
+									v51 = F_strcmp(m, l0, int32(8817854))
 									mBase = m.M
 									if v51 == int32(0) {
 										v59 = int32(8)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(556))), 0, 4))) = v59
 										v62 = int32(0)
 									} else {
-										v57 = F_strcmp(m, l0, int32(8811604))
+										v57 = F_strcmp(m, l0, int32(8813334))
 										mBase = m.M
 										if v57 != 0 {
 											v62 = int32(-173)
@@ -248,7 +248,7 @@ func F_wolfSSL_HMAC(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					if base.Ui32(int32(5)) < base.Ui32(v67) {
 						v224 = v8
 					} else {
-						v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67+int32(15928184))), 0, 1))))
+						v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67+int32(15930312))), 0, 1))))
 						v73 = int32(0)
 						if v13 == v73 {
 							v83 = int32(-173)

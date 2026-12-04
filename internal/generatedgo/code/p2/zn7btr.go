@@ -104,7 +104,7 @@ L7:
 	goto L6
 L8:
 	;
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v18 == int32(0) {
 		goto L7
 	} else {
@@ -114,7 +114,7 @@ L9:
 	;
 	v22 = F_malloc_usable_size(m, v14)
 	mBase = m.M
-	v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+	v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 	goto L7
 L10:
 	;
@@ -160,7 +160,7 @@ L18:
 	}
 L19:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822287), int32(8594848), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {

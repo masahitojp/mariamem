@@ -1034,7 +1034,7 @@ L74:
 L75:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v326
-	v351 = F_fprintf(m, l0, int32(8519065), v8)
+	v351 = F_fprintf(m, l0, int32(8519084), v8)
 	mBase = m.M
 	v352 = m.ExcPending
 	if v352 != 0 {

@@ -16,7 +16,7 @@ func F_OSSL_Malloc(m *base.Module, l0 int32) int32 {
 	_ = v11
 	var v14 int32
 	_ = v14
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995828, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998004, 0, 4)))
 	if v4 == int32(0) {
 		return int32(0)
 	} else {

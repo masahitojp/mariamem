@@ -38,9 +38,9 @@ func F__ZL27innodb_cmp_per_index_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 	_ = v34
 	var v36 int32
 	_ = v36
-	v5 = int32(27742733)
+	v5 = int32(27744909)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 1))))
-	v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27742733, 0, 1))))
+	v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744909, 0, 1))))
 	if v8 != 0 {
 		v36 = v6
 	} else {
@@ -48,12 +48,12 @@ func F__ZL27innodb_cmp_per_index_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 		if v6 == v9 {
 			v36 = v9
 		} else {
-			v13 = F___pthread_mutex_unlock(m, int32(27404240))
+			v13 = F___pthread_mutex_unlock(m, int32(27406416))
 			mBase = m.M
-			v15 = F___pthread_mutex_lock(m, int32(27742804))
+			v15 = F___pthread_mutex_lock(m, int32(27744980))
 			mBase = m.M
-			v16 = int32(27617088)
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27617092, 0, 4)))
+			v16 = int32(27619264)
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619268, 0, 4)))
 			if v18 != 0 {
 				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4)))
 				F__ZNSt3__26__treeINS_12__value_typeIy15page_zip_stat_tEENS_19__map_value_compareIyS3_NS_4lessIyEELb1EEE12ut_allocatorIS3_Lb1EEE7destroyEPNS_11__tree_nodeIS3_PvEE(m, v16, v19)
@@ -65,17 +65,17 @@ func F__ZL27innodb_cmp_per_index_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 				mBase = m.M
 			} else {
 			}
-			v25 = int32(27617092)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27617088, 0, 4))) = v25
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27617092, 0, 8))) = int64(0)
-			v31 = F___pthread_mutex_unlock(m, int32(27742804))
+			v25 = int32(27619268)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619264, 0, 4))) = v25
+			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27619268, 0, 8))) = int64(0)
+			v31 = F___pthread_mutex_unlock(m, int32(27744980))
 			mBase = m.M
-			v33 = F___pthread_mutex_lock(m, int32(27404240))
+			v33 = F___pthread_mutex_lock(m, int32(27406416))
 			mBase = m.M
 			v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 1))))
 			v36 = v34
 		}
 	}
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27742733, 0, 1))) = uint8(base.B2i32(v36 != int32(0)))
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744909, 0, 1))) = uint8(base.B2i32(v36 != int32(0)))
 	return
 }

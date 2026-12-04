@@ -256,7 +256,7 @@ L19:
 	goto L21
 L20:
 	;
-	v51 = int32(18484592)
+	v51 = int32(18486768)
 	goto L21
 L21:
 	;
@@ -333,7 +333,7 @@ L30:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 24, 4))) = v91
 	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 100, 4))) = int32(15988984)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 100, 4))) = int32(15991112)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 32, 4))) = v87
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 96, 4))) = v87
 	goto L31
@@ -478,7 +478,7 @@ func F__ZN19Json_schema_patternD2Ev(m *base.Module, l0 int32) int32 {
 	var v20 int32
 	_ = v20
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16745788)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16747964)
 	v8 = l0 + int32(32)
 	F__ZN21Regexp_processor_pcre7cleanupEv(m, v8)
 	mBase = m.M

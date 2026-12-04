@@ -142,7 +142,7 @@ func F__Z26row_create_index_for_mysqlP12dict_index_tP5trx_tPKm16fil_encryption_t
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891287), int32(8703928), int32(2172))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8893017), int32(8704083), int32(2172))
 	mBase = m.M
 	v228 = m.ExcPending
 	if v228 != 0 {
@@ -425,7 +425,7 @@ L43:
 	}
 L44:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8951523)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
 	v212 = v173
 	goto L2
 L45:

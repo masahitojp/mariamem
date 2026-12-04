@@ -545,9 +545,9 @@ func F__ZN23Item_func_weight_string18fix_length_and_decEP3THD(m *base.Module, l0
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v11
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519736, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
 	if v18&int32(4096) != 0 {
 		v21 = int32(223)
 	} else {
@@ -581,7 +581,7 @@ func F__ZN23Item_func_weight_string18fix_length_and_decEP3THD(m *base.Module, l0
 		}
 	}
 	if v23&int32(63) == int32(0) {
-		v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32)+int32(8964148))), 0, 4)))
+		v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32)+int32(8966276))), 0, 4)))
 		v160 = v58 | v23&int32(192)
 	} else {
 		v68 = v23 & (int32(0) - v23&int32(1)) & int32(65793)
@@ -733,7 +733,7 @@ func F__ZN23Item_json_str_multipathD2Ev(m *base.Module, l0 int32) int32 {
 	var v74 int32
 	_ = v74
 	v7 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16711316)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16713492)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
 	if v10 == int32(0) {
 		goto L1
@@ -742,7 +742,7 @@ func F__ZN23Item_json_str_multipathD2Ev(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258368)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16260496)
 	v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 	if v61 == int32(1) {
 		goto L16
@@ -898,7 +898,7 @@ func F__ZN23Item_static_string_func25check_vcol_func_processorEPv(m *base.Module
 		if v4 != 0 {
 			v12 = v4
 		} else {
-			v12 = int32(8951523)
+			v12 = int32(8953159)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v12
 	} else {

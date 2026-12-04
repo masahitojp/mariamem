@@ -277,7 +277,7 @@ func F__ZNK10Field_blob7key_cmpEPKhj(m *base.Module, l0 int32, l1 int32, l2 int3
 		if v25 != 0 {
 			v33 = v25
 		} else {
-			v33 = int32(8951523)
+			v33 = int32(8953159)
 		}
 		if v25 != 0 {
 			v36 = base.I32_wrap_i64(v23)
@@ -320,7 +320,7 @@ func F__ZNK10Field_blob7size_ofEv(m *base.Module, l0 int32) int32 {
 func F__ZNK10Field_date8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	var v6 int32
 	_ = v6
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8623518), int32(4))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8623537), int32(4))
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return
@@ -422,7 +422,7 @@ func F__ZNK10Field_enum8key_typeEv(m *base.Module, l0 int32) int32 {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 	v6 = v4 - v3
 	if base.Ui32(v6) <= base.Ui32(int32(6)) {
-		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16060884, 1))))
+		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16063012, 1))))
 		v10 = v9
 	} else {
 		v10 = v3
@@ -491,7 +491,7 @@ func F__ZNK10Field_geom13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 int
 			v38 = v5
 			return v38
 		} else {
-			v17 = F___dynamic_cast(m, v8, int32(16950100), int32(17000192), int32(0))
+			v17 = F___dynamic_cast(m, v8, int32(16952276), int32(17002368), int32(0))
 			mBase = m.M
 			v18 = m.ExcPending
 			if v18 != 0 {
@@ -578,9 +578,9 @@ func F__ZNK10Field_year12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	if v4 == int32(2) {
-		v7 = int32(18767732)
+		v7 = int32(18769908)
 	} else {
-		v7 = int32(18767720)
+		v7 = int32(18769896)
 	}
 	return v7
 }

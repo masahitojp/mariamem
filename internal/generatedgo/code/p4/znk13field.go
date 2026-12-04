@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK13Field_decimal12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767696)
+	return int32(18769872)
 }
 func F__ZNK13Field_decimal8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -60,7 +60,7 @@ func F__ZNK13Field_decimal8sql_typeER6String(m *base.Module, l0 int32, l1 int32)
 	v22 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v22
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v20 - (v21 ^ int32(1)) - base.B2i32(v22 != int32(0))
-	v32 = m.T0[v19].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v17, v16, v15, int32(8825274), v13)
+	v32 = m.T0[v19].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v17, v16, v15, int32(8827004), v13)
 	mBase = m.M
 	v33 = m.ExcPending
 	if v33 != 0 {
@@ -69,7 +69,7 @@ func F__ZNK13Field_decimal8sql_typeER6String(m *base.Module, l0 int32, l1 int32)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v32
 		v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 139, 1))))
 		if v35 == int32(1) {
-			v40 = F__ZN6String6appendEPKcm(m, l1, int32(8682130), int32(9))
+			v40 = F__ZN6String6appendEPKcm(m, l1, int32(8682285), int32(9))
 			mBase = m.M
 			v41 = m.ExcPending
 			if v41 != 0 {
@@ -77,7 +77,7 @@ func F__ZNK13Field_decimal8sql_typeER6String(m *base.Module, l0 int32, l1 int32)
 			} else {
 				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 138, 1))))
 				if v42 == int32(1) {
-					v47 = F__ZN6String6appendEPKcm(m, l1, int32(8575434), int32(9))
+					v47 = F__ZN6String6appendEPKcm(m, l1, int32(8575453), int32(9))
 					mBase = m.M
 					v48 = m.ExcPending
 					if v48 != 0 {
@@ -94,7 +94,7 @@ func F__ZNK13Field_decimal8sql_typeER6String(m *base.Module, l0 int32, l1 int32)
 		} else {
 			v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 138, 1))))
 			if v42 == int32(1) {
-				v47 = F__ZN6String6appendEPKcm(m, l1, int32(8575434), int32(9))
+				v47 = F__ZN6String6appendEPKcm(m, l1, int32(8575453), int32(9))
 				mBase = m.M
 				v48 = m.ExcPending
 				if v48 != 0 {

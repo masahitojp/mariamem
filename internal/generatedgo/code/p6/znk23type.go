@@ -79,10 +79,10 @@ func F__ZNK23Type_handler_hex_hybrid31Item_hybrid_func_fix_attributesEP3THDRK25s
 	}
 L1:
 	;
-	v13 = int32(18519724)
+	v13 = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4))) = v13
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 16, 4))) = int32(6)
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519736, 0, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
 	v20 = int32(0)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 2))) = uint16(v20)
 	v22 = int32(1)
@@ -323,14 +323,14 @@ func F__ZNK23Type_handler_int_result30make_const_item_for_comparisonEP3THDP4Item
 					v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 52, 4)))
 					v67 = F__ZN4ItemC2EP3THD(m, v19, l1)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 80, 4))) = int32(16278920)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4))) = int32(16278044)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 80, 4))) = int32(16281048)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4))) = int32(16280172)
 					v72 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 74, 1))) = uint8(v72)
 					if v66 != 0 {
 						v75 = v66
 					} else {
-						v75 = int32(8760815)
+						v75 = int32(8761110)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 52, 4))) = v75
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 4, 4))) = int32(0)
@@ -340,7 +340,7 @@ func F__ZNK23Type_handler_int_result30make_const_item_for_comparisonEP3THDP4Item
 					v83 = F_strlen(m, v75)
 					mBase = m.M
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 16, 8))) = int64(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 12, 4))) = int32(18519724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 12, 4))) = int32(18521900)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 56, 4))) = v83
 					return v67
 				}
@@ -371,10 +371,10 @@ func F__ZNK23Type_handler_int_result30make_const_item_for_comparisonEP3THDP4Item
 					v42 = F__ZN4ItemC2EP3THD(m, v28, l1)
 					mBase = m.M
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 16, 8))) = int64(957777707015)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 12, 4))) = int32(18519836)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 12, 4))) = int32(18522012)
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 88, 8))) = v10
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 80, 4))) = int32(16265600)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(16264724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 80, 4))) = int32(16267728)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(16266852)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 52, 4))) = v41
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 4, 4))) = v40
 					if v41 == int32(0) {
@@ -457,14 +457,14 @@ func F__ZNK23Type_handler_int_result34Item_func_minus_fix_length_and_decEP15Item
 		v23 = base.I32_div_u_s(v20, v22)
 		v25 = base.B2i32(base.Ui32(v23) < base.Ui32(int32(10)))
 		if base.Ui32(v23) < base.Ui32(int32(10)) {
-			v26 = int32(18767612)
+			v26 = int32(18769788)
 		} else {
-			v26 = int32(18767636)
+			v26 = int32(18769812)
 		}
 		if base.Ui32(v23) < base.Ui32(int32(10)) {
-			v29 = int32(18767540)
+			v29 = int32(18769716)
 		} else {
-			v29 = int32(18767576)
+			v29 = int32(18769752)
 		}
 		v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10, 1))))
 		if v30 != 0 {
@@ -1221,7 +1221,7 @@ func F__ZNK23Type_handler_int_result39Item_func_hybrid_field_type_val_decimalEP2
 				v541 = v540
 			}
 			if v541&int32(30) != 0 {
-				v546 = F__Z25decimal_operation_resultsiPKcS0_(m, v541, int32(8951523), int32(8762854))
+				v546 = F__Z25decimal_operation_resultsiPKcS0_(m, v541, int32(8953159), int32(8763149))
 				mBase = m.M
 				v547 = m.ExcPending
 				if v547 != 0 {

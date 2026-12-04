@@ -1302,7 +1302,7 @@ func F_wolfSSL_BN_value_one(m *base.Module) int32 {
 	_ = v63
 	var v64 int32
 	_ = v64
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995700, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997876, 0, 4)))
 	if v4 != 0 {
 		v64 = v4
 		return v64
@@ -1346,13 +1346,13 @@ func F_wolfSSL_BN_value_one(m *base.Module) int32 {
 					if v47 != 0 {
 						return int32(0)
 					} else {
-						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995700, 0, 4)))
+						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997876, 0, 4)))
 						return v49
 					}
 				} else {
-					v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995700, 0, 4)))
+					v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997876, 0, 4)))
 					if v52 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995700, 0, 4))) = v6
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997876, 0, 4))) = v6
 						return v6
 					} else {
 						if v6 == v52 {
@@ -1366,7 +1366,7 @@ func F_wolfSSL_BN_value_one(m *base.Module) int32 {
 							if v61 != 0 {
 								return int32(0)
 							} else {
-								v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995700, 0, 4)))
+								v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997876, 0, 4)))
 								v64 = v63
 								return v64
 							}

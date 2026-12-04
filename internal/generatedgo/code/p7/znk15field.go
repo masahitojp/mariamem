@@ -208,22 +208,22 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 	v14 = m.G0
 	v16 = v14 + int32(-64)
 	m.G0 = v16
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27458000, 0, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27460176, 0, 4)))
 	if v21 != 0 {
-		v22 = int32(8825483)
+		v22 = int32(8827213)
 	} else {
-		v22 = int32(8951523)
+		v22 = int32(8953159)
 	}
 	if v21 != 0 {
-		v25 = int32(8929314)
+		v25 = int32(8930950)
 	} else {
-		v25 = int32(8951523)
+		v25 = int32(8953159)
 	}
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457996, 0, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27460172, 0, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18767836, 0, 4)))
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18767832, 0, 4)))
+	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770012, 0, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770008, 0, 4)))
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 104, 4)))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 40, 4)))
@@ -236,7 +236,7 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 40, 4))) = v37
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 36, 4))) = v33
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 32, 4))) = v31
-		v54 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505560), v14+int32(-32))
+		v54 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505579), v14+int32(-32))
 		mBase = m.M
 		v55 = m.ExcPending
 		if v55 != 0 {
@@ -254,7 +254,7 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = v25
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4))) = v33
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v31
-		v67 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505547), v16)
+		v67 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505566), v16)
 		mBase = m.M
 		v68 = m.ExcPending
 		if v68 != 0 {
@@ -291,9 +291,9 @@ func F__ZNK15Field_varstring12type_handlerEv(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		if v4 != 0 {
-			v8 = int32(18768208)
+			v8 = int32(18770384)
 		} else {
-			v8 = int32(18767888)
+			v8 = int32(18770064)
 		}
 		return v8
 	}

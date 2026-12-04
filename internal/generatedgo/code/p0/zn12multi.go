@@ -313,7 +313,7 @@ func F__ZN12multi_delete8send_eofEv(m *base.Module, l0 int32) int32 {
 	v2 = int32(0)
 	v10 = m.G0
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18547368, 0, 8)))
+	v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549544, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 7164, 8))) = base.I64_rotl(v13, int64(32))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v2)
 	v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 8)))
@@ -324,7 +324,7 @@ func F__ZN12multi_delete8send_eofEv(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	v108 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18547404, 0, 8)))
+	v108 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549580, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 7164, 8))) = base.I64_rotl(v108, int64(32))
 	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 9936, 4)))
@@ -551,7 +551,7 @@ L32:
 	goto L33
 L33:
 	;
-	v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27465452, 0, 4)))
+	v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467628, 0, 4)))
 	if v180 == int32(1) {
 		v322 = v101
 		goto L29
@@ -572,7 +572,7 @@ L35:
 	goto L36
 L36:
 	;
-	v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27465452, 0, 4)))
+	v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467628, 0, 4)))
 	if v149 == int32(1) {
 		v322 = v101
 		goto L29
@@ -770,7 +770,7 @@ L69:
 L70:
 	;
 	v242 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 73, 1))))
-	v244 = F_thd_get_ha_data(m, v233, int32(27468872))
+	v244 = F_thd_get_ha_data(m, v233, int32(27471048))
 	mBase = m.M
 	goto L71
 L71:
@@ -817,7 +817,7 @@ L76:
 	goto L75
 L77:
 	;
-	v250 = F_thd_get_ha_data(m, v233, int32(27468872))
+	v250 = F_thd_get_ha_data(m, v233, int32(27471048))
 	mBase = m.M
 	v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v233)), 9620, 4)))
 	if v251 == int32(2) {

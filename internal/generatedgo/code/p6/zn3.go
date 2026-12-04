@@ -37,7 +37,7 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 	var v51 int32
 	_ = v51
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16434936)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16437112)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2744, 4)))
 	if v7 != 0 {
 		F_free_root(m, v7, int32(0))
@@ -61,12 +61,12 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 			if v11 != 0 {
 				if v11 == int32(0) {
 				} else {
-					v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v15 == int32(0) {
 					} else {
 						v19 = F_malloc_usable_size(m, v11)
 						mBase = m.M
-						v22 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v19))
+						v22 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v19))
 					}
 				}
 				F_dlfree(m, v11)

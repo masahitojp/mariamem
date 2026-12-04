@@ -3634,7 +3634,7 @@ func F__Z26row_rename_table_for_mysqlPKcS0_P5trx_t9rename_fk(m *base.Module, l0 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 808, 4))) = l0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 804, 4))) = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 800, 4))) = v5
-	v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619058, 0, 1))))
+	v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621234, 0, 1))))
 	if v38 == v5 {
 		goto L1
 	} else {
@@ -3642,8 +3642,8 @@ func F__Z26row_rename_table_for_mysqlPKcS0_P5trx_t9rename_fk(m *base.Module, l0 
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1428, 4))) = int32(8645314)
-	v43 = int32(8573954)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1428, 4))) = int32(8645333)
+	v43 = int32(8573973)
 	v44 = F_strstr(m, l0, v43)
 	mBase = m.M
 	v46 = F_strstr(m, l1, v43)
@@ -3668,8 +3668,8 @@ L3:
 	return v6878
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6831)), 1428, 4))) = int32(8951523)
-	v6860 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27586856), int32(0), 4)))))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6831)), 1428, 4))) = int32(8953159)
+	v6860 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589032), int32(0), 4)))))
 	if v6860 != 0 {
 		goto L1705
 	} else {
@@ -3699,7 +3699,7 @@ L7:
 	}
 L8:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395800, 0, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397976, 0, 4)))
 	if v54 != int32(1) {
 		v101 = v49
 		goto L5
@@ -3780,7 +3780,7 @@ L21:
 	goto L22
 L22:
 	;
-	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v81 = F_strlen(m, l0)
 	mBase = m.M
 	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 104, 4)))
@@ -3870,7 +3870,7 @@ L30:
 	}
 L31:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 768, 4))) = int32(8923829)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 768, 4))) = int32(8925465)
 	goto L32
 L32:
 	;
@@ -3908,7 +3908,7 @@ L35:
 	}
 L36:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 768, 4))) = int32(8928281)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 768, 4))) = int32(8929917)
 	v136 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v130, v29+int32(768))
 	mBase = m.M
 	v137 = m.ExcPending
@@ -3919,7 +3919,7 @@ L36:
 	}
 L37:
 	;
-	v139 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v136, int32(18753704))
+	v139 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v136, int32(18755880))
 	mBase = m.M
 	v140 = m.ExcPending
 	if v140 != 0 {
@@ -4061,7 +4061,7 @@ L52:
 	goto L53
 L53:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8668063), int32(8702390), int32(3179))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8668082), int32(8702545), int32(3179))
 	mBase = m.M
 	v464 = m.ExcPending
 	if v464 != 0 {
@@ -4485,7 +4485,7 @@ L115:
 	goto L116
 L116:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8590054), int32(8702390), int32(3080))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8590073), int32(8702545), int32(3080))
 	mBase = m.M
 	v506 = m.ExcPending
 	if v506 != 0 {
@@ -4508,12 +4508,12 @@ L119:
 	goto L112
 L120:
 	;
-	v2187 = F___pthread_mutex_unlock(m, int32(27616828))
+	v2187 = F___pthread_mutex_unlock(m, int32(27619004))
 	mBase = m.M
 	goto L119
 L121:
 	;
-	v2137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619056, 0, 1))))
+	v2137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621232, 0, 1))))
 	if v2137 != 0 {
 		goto L119
 	} else {
@@ -4528,7 +4528,7 @@ L122:
 	goto L124
 L123:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820834), int32(8702390), int32(3288))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822564), int32(8702545), int32(3288))
 	mBase = m.M
 	v2109 = m.ExcPending
 	if v2109 != 0 {
@@ -4548,7 +4548,7 @@ L124:
 	}
 L125:
 	;
-	v953 = int32(8719241)
+	v953 = int32(8719396)
 	v955 = v173 + int32(40)
 	v956 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v955)), 0, 4))) = v956
@@ -4558,7 +4558,7 @@ L125:
 	goto L246
 L126:
 	;
-	v654 = int32(8747399)
+	v654 = int32(8747624)
 	v656 = v173 + int32(40)
 	v657 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656)), 0, 4))) = v657
@@ -4930,7 +4930,7 @@ L195:
 	}
 L196:
 	;
-	v721 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8747399, 0, 1))))
+	v721 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8747624, 0, 1))))
 	if v721 == int32(0) {
 		goto L185
 	} else {
@@ -5017,7 +5017,7 @@ L209:
 	}
 L210:
 	;
-	v803 = int32(8756175)
+	v803 = int32(8756470)
 	v805 = v173 + int32(40)
 	v806 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v805)), 0, 4))) = v806
@@ -5157,7 +5157,7 @@ L229:
 	}
 L230:
 	;
-	v870 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8756175, 0, 1))))
+	v870 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8756470, 0, 1))))
 	if v870 == int32(0) {
 		goto L219
 	} else {
@@ -5374,7 +5374,7 @@ L263:
 	}
 L264:
 	;
-	v1020 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8719241, 0, 1))))
+	v1020 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8719396, 0, 1))))
 	if v1020 == int32(0) {
 		goto L253
 	} else {
@@ -5446,7 +5446,7 @@ L275:
 	goto L249
 L276:
 	;
-	v1095 = int32(8768665)
+	v1095 = int32(8768960)
 	v1097 = v173 + int32(40)
 	v1098 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1097)), 0, 4))) = v1098
@@ -5585,7 +5585,7 @@ L295:
 	}
 L296:
 	;
-	v1162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8768665, 0, 1))))
+	v1162 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8768960, 0, 1))))
 	if v1162 == int32(0) {
 		goto L285
 	} else {
@@ -5674,7 +5674,7 @@ L309:
 	}
 L310:
 	;
-	v1244 = int32(8732017)
+	v1244 = int32(8732242)
 	v1246 = v173 + int32(40)
 	v1247 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1246)), 0, 4))) = v1247
@@ -5811,7 +5811,7 @@ L329:
 	}
 L330:
 	;
-	v1311 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8732017, 0, 1))))
+	v1311 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8732242, 0, 1))))
 	if v1311 == int32(0) {
 		goto L319
 	} else {
@@ -6392,7 +6392,7 @@ L416:
 L417:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1845+int32(36))), 0, 4))) = v1847
-	v1852 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v1852 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v1853 = v1845 + v1846
 	v1856 = F__Z10strconvertPK15charset_info_stPKcmS1_PcmPj(m, v176, v1801, v1795, v1852, v1853, v1816, v173+int32(44))
 	mBase = m.M
@@ -6411,7 +6411,7 @@ L418:
 	}
 L419:
 	;
-	v1835 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v1835 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v1839 = F__Z10strconvertPK15charset_info_stPKcmS1_PcmPj(m, v176, v1801, v1795, v1835, int32(0), v1816, v173+int32(44))
 	mBase = m.M
 	v1840 = m.ExcPending
@@ -6499,9 +6499,9 @@ L431:
 	;
 	v1917 = F_strlen(m, v1914)
 	mBase = m.M
-	v1920 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18483244, 0, 4)))
+	v1920 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485420, 0, 4)))
 	v1921 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1920)), 4, 4)))
-	v1922 = m.T0[v1921].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18483136), v1853, v1858, v1914, v1917, int32(0))
+	v1922 = m.T0[v1921].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), v1853, v1858, v1914, v1917, int32(0))
 	mBase = m.M
 	v1923 = m.ExcPending
 	if v1923 != 0 {
@@ -6647,7 +6647,7 @@ L459:
 	goto L427
 L460:
 	;
-	v2038 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619056, 0, 1))))
+	v2038 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621232, 0, 1))))
 	if v2038 != 0 {
 		goto L119
 	} else {
@@ -6655,8 +6655,8 @@ L460:
 	}
 L461:
 	;
-	v2040 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27616824, 0, 4)))
-	v2042 = F___pthread_mutex_lock(m, int32(27616828))
+	v2040 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619000, 0, 4)))
+	v2042 = F___pthread_mutex_lock(m, int32(27619004))
 	mBase = m.M
 	F_rewind(m, v2040)
 	mBase = m.M
@@ -6678,7 +6678,7 @@ L462:
 	}
 L463:
 	;
-	v2050 = F_fwrite(m, int32(8922983), int32(56), int32(1), v2040)
+	v2050 = F_fwrite(m, int32(8924619), int32(56), int32(1), v2040)
 	mBase = m.M
 	v2051 = m.ExcPending
 	if v2051 != 0 {
@@ -6701,7 +6701,7 @@ L465:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 20, 4))) = v1853
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 16, 4))) = v220
-	v2061 = F_fprintf(m, v2040, int32(8947358), v173+int32(16))
+	v2061 = F_fprintf(m, v2040, int32(8948994), v173+int32(16))
 	mBase = m.M
 	v2062 = m.ExcPending
 	if v2062 != 0 {
@@ -6733,8 +6733,8 @@ L469:
 	}
 L470:
 	;
-	v2139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27616824, 0, 4)))
-	v2141 = F___pthread_mutex_lock(m, int32(27616828))
+	v2139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619000, 0, 4)))
+	v2141 = F___pthread_mutex_lock(m, int32(27619004))
 	mBase = m.M
 	F_rewind(m, v2139)
 	mBase = m.M
@@ -6756,7 +6756,7 @@ L471:
 	}
 L472:
 	;
-	v2149 = F_fwrite(m, int32(8922919), int32(63), int32(1), v2139)
+	v2149 = F_fwrite(m, int32(8924555), int32(63), int32(1), v2139)
 	mBase = m.M
 	v2150 = m.ExcPending
 	if v2150 != 0 {
@@ -6779,7 +6779,7 @@ L474:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 4, 4))) = v220
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 0, 4))) = v2114
-	v2158 = F_fprintf(m, v2139, int32(8934727), v173)
+	v2158 = F_fprintf(m, v2139, int32(8936363), v173)
 	mBase = m.M
 	v2159 = m.ExcPending
 	if v2159 != 0 {
@@ -6810,7 +6810,7 @@ L477:
 	goto L476
 L478:
 	;
-	v2244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v2244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v2244 == int32(0) {
 		goto L477
 	} else {
@@ -6820,7 +6820,7 @@ L479:
 	;
 	v2248 = F_malloc_usable_size(m, v220)
 	mBase = m.M
-	v2251 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v2248))
+	v2251 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v2248))
 	goto L477
 L480:
 	;
@@ -6853,7 +6853,7 @@ L482:
 	}
 L483:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2284, int32(8637243), l1)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2284, int32(8637262), l1)
 	mBase = m.M
 	v2288 = m.ExcPending
 	if v2288 != 0 {
@@ -6863,7 +6863,7 @@ L483:
 	}
 L484:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2284, int32(8637278), l0)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2284, int32(8637297), l0)
 	mBase = m.M
 	v2291 = m.ExcPending
 	if v2291 != 0 {
@@ -6873,7 +6873,7 @@ L484:
 	}
 L485:
 	;
-	v2293 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2284, int32(8940869), v2258)
+	v2293 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2284, int32(8942505), v2258)
 	mBase = m.M
 	v2294 = m.ExcPending
 	if v2294 != 0 {
@@ -7024,7 +7024,7 @@ L502:
 	goto L493
 L503:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2297, int32(8637063), l1)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2297, int32(8637082), l1)
 	mBase = m.M
 	v2301 = m.ExcPending
 	if v2301 != 0 {
@@ -7034,7 +7034,7 @@ L503:
 	}
 L504:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2297, int32(8637340), l0)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2297, int32(8637359), l0)
 	mBase = m.M
 	v2304 = m.ExcPending
 	if v2304 != 0 {
@@ -7044,7 +7044,7 @@ L504:
 	}
 L505:
 	;
-	v2307 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2297, int32(8943128), v2258)
+	v2307 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2297, int32(8944764), v2258)
 	mBase = m.M
 	v2308 = m.ExcPending
 	if v2308 != 0 {
@@ -7092,7 +7092,7 @@ L510:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 20, 4))) = v2348
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 16, 4))) = l0
-	v2392 = F_snprintf(m, v2386, v2353, int32(8505470), v2263+int32(16))
+	v2392 = F_snprintf(m, v2386, v2353, int32(8505489), v2263+int32(16))
 	mBase = m.M
 	v2393 = m.ExcPending
 	if v2393 != 0 {
@@ -7167,7 +7167,7 @@ L522:
 	goto L493
 L523:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2394, int32(8668052), v2386)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2394, int32(8668071), v2386)
 	mBase = m.M
 	v2398 = m.ExcPending
 	if v2398 != 0 {
@@ -7180,7 +7180,7 @@ L524:
 	goto L521
 L525:
 	;
-	v2401 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2394, int32(8942596), v2258)
+	v2401 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2394, int32(8944232), v2258)
 	mBase = m.M
 	v2402 = m.ExcPending
 	if v2402 != 0 {
@@ -7247,7 +7247,7 @@ L536:
 L537:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 0, 4))) = v2415
-	v2418 = F_snprintf(m, v2386, v2353, int32(8505570), v2263)
+	v2418 = F_snprintf(m, v2386, v2353, int32(8505589), v2263)
 	mBase = m.M
 	v2419 = m.ExcPending
 	if v2419 != 0 {
@@ -7281,7 +7281,7 @@ L541:
 	goto L493
 L542:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2420, int32(8668052), v2386)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2420, int32(8668071), v2386)
 	mBase = m.M
 	v2424 = m.ExcPending
 	if v2424 != 0 {
@@ -7291,7 +7291,7 @@ L542:
 	}
 L543:
 	;
-	v2426 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2420, int32(8942596), v2258)
+	v2426 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2420, int32(8944232), v2258)
 	mBase = m.M
 	v2427 = m.ExcPending
 	if v2427 != 0 {
@@ -7366,7 +7366,7 @@ L555:
 	goto L493
 L556:
 	;
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2440, int32(8668052), v2348)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v2440, int32(8668071), v2348)
 	mBase = m.M
 	v2444 = m.ExcPending
 	if v2444 != 0 {
@@ -7376,7 +7376,7 @@ L556:
 	}
 L557:
 	;
-	v2446 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2440, int32(8942596), v2258)
+	v2446 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2440, int32(8944232), v2258)
 	mBase = m.M
 	v2447 = m.ExcPending
 	if v2447 != 0 {
@@ -7446,7 +7446,7 @@ L568:
 	v2500 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2267)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 672, 8))) = v2500
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(0)
-	v2505 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637424, 0, 4)))
+	v2505 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639600, 0, 4)))
 	if v2505 != 0 {
 		goto L572
 	} else {
@@ -7474,7 +7474,7 @@ L571:
 L572:
 	;
 	v2511 = v2505
-	v2515 = int32(18637428)
+	v2515 = int32(18639604)
 	goto L575
 L573:
 	;
@@ -8329,7 +8329,7 @@ L696:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 692, 4))) = v2990
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 672, 8))) = v2991
 	v2994 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2966)), 0, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8817081)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8818811)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 680, 8))) = v2994
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
@@ -9140,7 +9140,7 @@ L812:
 	}
 L813:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8815363)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8817093)
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
 	v3394 = m.ExcPending
@@ -9937,7 +9937,7 @@ L927:
 	}
 L928:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8813598)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8815328)
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
 	v3784 = m.ExcPending
@@ -10734,7 +10734,7 @@ L1042:
 	}
 L1043:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8812197)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8813927)
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
 	v4174 = m.ExcPending
@@ -11531,7 +11531,7 @@ L1157:
 	}
 L1158:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8811505)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8813235)
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
 	v4564 = m.ExcPending
@@ -12328,7 +12328,7 @@ L1272:
 	}
 L1273:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8809207)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2495)), 688, 4))) = int32(8810937)
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v2495+int32(664), v2495, int32(1))
 	mBase = m.M
 	v4954 = m.ExcPending
@@ -14026,7 +14026,7 @@ L1519:
 	goto L1520
 L1520:
 	;
-	v5842 = F_strstr(m, v5635, int32(8911874))
+	v5842 = F_strstr(m, v5635, int32(8913510))
 	mBase = m.M
 	if v5842 == int32(0) {
 		goto L1507
@@ -14189,7 +14189,7 @@ L1542:
 	;
 	v5938 = int32(base.Ui32(v5930)>>(uint(int32(3))%32)) & int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5933)), 140, 1))) = uint8(v5938)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 36, 4))) = int32(8926159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 36, 4))) = int32(8927795)
 	goto L1543
 L1543:
 	;
@@ -14252,7 +14252,7 @@ L1550:
 	}
 L1551:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 812, 4))) = int32(8839199)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 812, 4))) = int32(8840929)
 	v5958 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v5952, v2263+int32(812))
 	mBase = m.M
 	v5959 = m.ExcPending
@@ -14294,7 +14294,7 @@ L1557:
 	goto L1556
 L1558:
 	;
-	v5973 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v5973 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v5973 == int32(0) {
 		goto L1557
 	} else {
@@ -14304,7 +14304,7 @@ L1559:
 	;
 	v5977 = F_malloc_usable_size(m, v5969)
 	mBase = m.M
-	v5980 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v5977))
+	v5980 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v5977))
 	goto L1557
 L1560:
 	;
@@ -14316,7 +14316,7 @@ L1560:
 	goto L493
 L1561:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 36, 4))) = int32(8923712)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 36, 4))) = int32(8925348)
 	goto L1562
 L1562:
 	;
@@ -14379,7 +14379,7 @@ L1569:
 	}
 L1570:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 812, 4))) = int32(8839206)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2263)), 812, 4))) = int32(8840936)
 	v6019 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v6013, v2263+int32(812))
 	mBase = m.M
 	v6020 = m.ExcPending
@@ -14421,7 +14421,7 @@ L1576:
 	goto L1575
 L1577:
 	;
-	v6034 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6034 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6034 == int32(0) {
 		goto L1576
 	} else {
@@ -14431,7 +14431,7 @@ L1578:
 	;
 	v6038 = F_malloc_usable_size(m, v6030)
 	mBase = m.M
-	v6041 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6038))
+	v6041 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6038))
 	goto L1576
 L1579:
 	;
@@ -14899,7 +14899,7 @@ L1649:
 	goto L1648
 L1650:
 	;
-	v6430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6430 == int32(0) {
 		goto L1649
 	} else {
@@ -14909,7 +14909,7 @@ L1651:
 	;
 	v6434 = F_malloc_usable_size(m, v6426)
 	mBase = m.M
-	v6437 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6434))
+	v6437 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6434))
 	goto L1649
 L1652:
 	;
@@ -14946,7 +14946,7 @@ L1657:
 	goto L1656
 L1658:
 	;
-	v6488 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6488 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6488 == int32(0) {
 		goto L1657
 	} else {
@@ -14956,7 +14956,7 @@ L1659:
 	;
 	v6492 = F_malloc_usable_size(m, v6484)
 	mBase = m.M
-	v6495 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6492))
+	v6495 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6492))
 	goto L1657
 L1660:
 	;
@@ -14994,7 +14994,7 @@ L1665:
 	goto L1664
 L1666:
 	;
-	v6507 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6507 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6507 == int32(0) {
 		goto L1665
 	} else {
@@ -15004,7 +15004,7 @@ L1667:
 	;
 	v6511 = F_malloc_usable_size(m, v6503)
 	mBase = m.M
-	v6514 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6511))
+	v6514 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6511))
 	goto L1665
 L1668:
 	;
@@ -15067,7 +15067,7 @@ L1675:
 	goto L1674
 L1676:
 	;
-	v6589 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6589 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6589 == int32(0) {
 		goto L1675
 	} else {
@@ -15077,7 +15077,7 @@ L1677:
 	;
 	v6593 = F_malloc_usable_size(m, v6585)
 	mBase = m.M
-	v6596 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6593))
+	v6596 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6593))
 	goto L1675
 L1678:
 	;
@@ -15147,7 +15147,7 @@ L1687:
 	goto L1686
 L1688:
 	;
-	v6672 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6672 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6672 == int32(0) {
 		goto L1687
 	} else {
@@ -15157,7 +15157,7 @@ L1689:
 	;
 	v6676 = F_malloc_usable_size(m, v6668)
 	mBase = m.M
-	v6679 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6676))
+	v6679 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6676))
 	goto L1687
 L1690:
 	;
@@ -15188,7 +15188,7 @@ L1694:
 	goto L1693
 L1695:
 	;
-	v6726 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v6726 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v6726 == int32(0) {
 		goto L1694
 	} else {
@@ -15198,7 +15198,7 @@ L1696:
 	;
 	v6730 = F_malloc_usable_size(m, v6720)
 	mBase = m.M
-	v6733 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v6730))
+	v6733 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v6730))
 	goto L1694
 L1697:
 	;
@@ -15253,10 +15253,10 @@ L1704:
 	goto L3
 L1705:
 	;
-	v6862 = F___pthread_mutex_lock(m, int32(27586872))
+	v6862 = F___pthread_mutex_lock(m, int32(27589048))
 	mBase = m.M
 	v6864 = int32(0)
-	v6865 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27586856), int32(0), 4)))))
+	v6865 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589032), int32(0), 4)))))
 	if v6865 == v6864 {
 		goto L1708
 	} else {
@@ -15270,7 +15270,7 @@ L1707:
 	goto L1704
 L1708:
 	;
-	v6873 = F___pthread_mutex_unlock(m, int32(27586872))
+	v6873 = F___pthread_mutex_unlock(m, int32(27589048))
 	mBase = m.M
 	goto L1707
 L1709:
@@ -15281,7 +15281,7 @@ L1711:
 	goto L1712
 L1712:
 	;
-	v6871 = F_pthread_cond_signal(m, int32(27586900))
+	v6871 = F_pthread_cond_signal(m, int32(27589076))
 	mBase = m.M
 	goto L1708
 }

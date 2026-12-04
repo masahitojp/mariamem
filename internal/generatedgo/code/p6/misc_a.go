@@ -24,7 +24,7 @@ func F_AllocDer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 		return int32(-173)
 	} else {
 		if base.Ui32(l2) <= base.Ui32(int32(42)) {
-			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(15941028))), 0, 1))))
+			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(15943156))), 0, 1))))
 			v18 = v17
 		} else {
 			v18 = int32(3)
@@ -336,7 +336,7 @@ L18:
 	}
 L19:
 	;
-	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519688, 0, 4)))
+	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521864, 0, 4)))
 	v82 = int32(0)
 	v84 = (v73 + v78 - int32(1)) & (v82 - v78)
 	v86 = F_my_virtual_mem_commit(m, v82, v84)
@@ -374,7 +374,7 @@ L23:
 L24:
 	;
 	v93 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 26, 2))))
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519720, 0, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521896, 0, 4)))
 	m.T0[v97].(func(*base.Module, int64, int32))(m, base.I64_extend_i32_u(v84), v93&int32(1))
 	mBase = m.M
 	v99 = m.ExcPending

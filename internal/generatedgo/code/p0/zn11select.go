@@ -231,10 +231,10 @@ func F__ZN11select_unit12write_recordEv(m *base.Module, l0 int32) int32 {
 					v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 8)))
 					v62 = v53 + v54*int64(1000000)
 				} else {
-					v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+					v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 					v62 = v59 + int64(1)
 				}
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v62
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v62
 				m.G0 = v47 + int32(16)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 8))) = v62
 				v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 10640, 4)))
@@ -405,10 +405,10 @@ func F__ZN11select_unit12write_recordEv(m *base.Module, l0 int32) int32 {
 				v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 8)))
 				v62 = v53 + v54*int64(1000000)
 			} else {
-				v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8)))
+				v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8)))
 				v62 = v59 + int64(1)
 			}
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27394680, 0, 8))) = v62
+			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396856, 0, 8))) = v62
 			m.G0 = v47 + int32(16)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 8))) = v62
 			v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 10640, 4)))

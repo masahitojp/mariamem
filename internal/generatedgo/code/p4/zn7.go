@@ -451,9 +451,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 			}
 			return
 		} else {
-			v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649075, 0, 1))))
+			v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649071, 0, 4)))
+			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = v98
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 4))) = v60
 			v102 = v60 + int32(5)
@@ -473,12 +473,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 					v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 					if v113 == int32(0) {
 					} else {
-						v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v119 == int32(0) {
 						} else {
 							v123 = F_malloc_usable_size(m, v113)
 							mBase = m.M
-							v126 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v123))
+							v126 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v123))
 						}
 					}
 					F_dlfree(m, v113)
@@ -513,12 +513,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 					v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 					if v140 == int32(0) {
 					} else {
-						v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v146 == int32(0) {
 						} else {
 							v150 = F_malloc_usable_size(m, v140)
 							mBase = m.M
-							v153 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v150))
+							v153 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v150))
 						}
 					}
 					F_dlfree(m, v140)
@@ -598,9 +598,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 				}
 				return
 			} else {
-				v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649075, 0, 1))))
+				v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-				v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649071, 0, 4)))
+				v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = v98
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 4))) = v60
 				v102 = v60 + int32(5)
@@ -620,12 +620,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 						v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 						if v113 == int32(0) {
 						} else {
-							v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v119 == int32(0) {
 							} else {
 								v123 = F_malloc_usable_size(m, v113)
 								mBase = m.M
-								v126 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v123))
+								v126 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v123))
 							}
 						}
 						F_dlfree(m, v113)
@@ -660,12 +660,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 						v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 						if v140 == int32(0) {
 						} else {
-							v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v146 == int32(0) {
 							} else {
 								v150 = F_malloc_usable_size(m, v140)
 								mBase = m.M
-								v153 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v150))
+								v153 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v150))
 							}
 						}
 						F_dlfree(m, v140)
@@ -746,9 +746,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 					}
 					return
 				} else {
-					v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649075, 0, 1))))
+					v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-					v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649071, 0, 4)))
+					v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = v98
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 4))) = v60
 					v102 = v60 + int32(5)
@@ -768,12 +768,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 							v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 							if v113 == int32(0) {
 							} else {
-								v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v119 == int32(0) {
 								} else {
 									v123 = F_malloc_usable_size(m, v113)
 									mBase = m.M
-									v126 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v123))
+									v126 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v123))
 								}
 							}
 							F_dlfree(m, v113)
@@ -808,12 +808,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 							v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 							if v140 == int32(0) {
 							} else {
-								v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v146 == int32(0) {
 								} else {
 									v150 = F_malloc_usable_size(m, v140)
 									mBase = m.M
-									v153 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v150))
+									v153 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v150))
 								}
 							}
 							F_dlfree(m, v140)
@@ -904,9 +904,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 						}
 						return
 					} else {
-						v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649075, 0, 1))))
+						v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-						v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649071, 0, 4)))
+						v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = v98
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 4))) = v60
 						v102 = v60 + int32(5)
@@ -926,12 +926,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 								v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 								if v113 == int32(0) {
 								} else {
-									v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+									v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 									if v119 == int32(0) {
 									} else {
 										v123 = F_malloc_usable_size(m, v113)
 										mBase = m.M
-										v126 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v123))
+										v126 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v123))
 									}
 								}
 								F_dlfree(m, v113)
@@ -966,12 +966,12 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 								v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 4)))
 								if v140 == int32(0) {
 								} else {
-									v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+									v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 									if v146 == int32(0) {
 									} else {
 										v150 = F_malloc_usable_size(m, v140)
 										mBase = m.M
-										v153 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v150))
+										v153 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v150))
 									}
 								}
 								F_dlfree(m, v140)
@@ -1225,12 +1225,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 660, 4)))
 		if v9 == int32(0) {
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v13 == int32(0) {
 			} else {
 				v17 = F_malloc_usable_size(m, v9)
 				mBase = m.M
-				v20 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v17))
+				v20 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v17))
 			}
 		}
 		F_dlfree(m, v9)
@@ -1261,12 +1261,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 536, 4)))
 					if v38 == int32(0) {
 					} else {
-						v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v42 == int32(0) {
 						} else {
 							v46 = F_malloc_usable_size(m, v38)
 							mBase = m.M
-							v49 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v46))
+							v49 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v46))
 						}
 					}
 					F_dlfree(m, v38)
@@ -1288,12 +1288,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 							if v62 == int32(0) {
 							} else {
-								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v66 == int32(0) {
 								} else {
 									v70 = F_malloc_usable_size(m, v62)
 									mBase = m.M
-									v73 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v70))
+									v73 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v70))
 								}
 							}
 							F_dlfree(m, v62)
@@ -1324,12 +1324,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 						v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 516, 4)))
 						if v92 == int32(0) {
 						} else {
-							v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v97 == int32(0) {
 							} else {
 								v101 = F_malloc_usable_size(m, v92)
 								mBase = m.M
-								v104 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v101))
+								v104 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v101))
 							}
 						}
 						F_dlfree(m, v92)
@@ -1345,12 +1345,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 							v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v106)), 48, 4)))
 							if v109 == int32(0) {
 							} else {
-								v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v115 == int32(0) {
 								} else {
 									v119 = F_malloc_usable_size(m, v109)
 									mBase = m.M
-									v122 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v119))
+									v122 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v119))
 								}
 							}
 							F_dlfree(m, v109)
@@ -1359,12 +1359,12 @@ func F__ZN7ManagerD2Ev(m *base.Module, l0 int32) {
 						}
 						if v106 == int32(0) {
 						} else {
-							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v127 == int32(0) {
 							} else {
 								v131 = F_malloc_usable_size(m, v106)
 								mBase = m.M
-								v134 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v131))
+								v134 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v131))
 							}
 						}
 						F_dlfree(m, v106)

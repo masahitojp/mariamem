@@ -297,14 +297,14 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if l1 != 0 {
 		if l1 == int32(-1) {
-			v17 = int32(18769992)
+			v17 = int32(18772168)
 		} else {
 			v17 = l1
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v17
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v17
 	} else {
 	}
 	v19 = int32(-1)
@@ -313,27 +313,27 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 	} else {
 		v21 = v19
 	}
-	if v21 == int32(18769992) {
+	if v21 == int32(18772168) {
 		v24 = v19
 	} else {
 		v24 = v21
 	}
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
-	v27 = F_vsscanf(m, l0, int32(8541476), v26)
+	v27 = F_vsscanf(m, l0, int32(8541495), v26)
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
 		return int32(0)
 	} else {
 		if v24 != 0 {
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 			if v24 != 0 {
 				if v24 == int32(-1) {
-					v38 = int32(18769992)
+					v38 = int32(18772168)
 				} else {
 					v38 = v24
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v38
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v38
 			} else {
 			}
 		} else {
