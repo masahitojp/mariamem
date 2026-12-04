@@ -160,7 +160,7 @@ func F_wolfSSL_EC_KEY_LoadDer(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 							v84 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 68, 1))) = uint8(v84)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 52, 4))) = v45 + int32(15)
-							v94 = F_GetASN_Items(m, int32(15940048), v78, int32(8), v84, l1, v38, l2)
+							v94 = F_GetASN_Items(m, int32(15942176), v78, int32(8), v84, l1, v38, l2)
 							mBase = m.M
 							v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 15, 1))))
 							if v96 != v84 {
@@ -292,7 +292,7 @@ func F_wolfSSL_EC_KEY_LoadDer(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 								v84 = int32(1)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 68, 1))) = uint8(v84)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 52, 4))) = v45 + int32(15)
-								v94 = F_GetASN_Items(m, int32(15940048), v78, int32(8), v84, l1, v38, l2)
+								v94 = F_GetASN_Items(m, int32(15942176), v78, int32(8), v84, l1, v38, l2)
 								mBase = m.M
 								v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 15, 1))))
 								if v96 != v84 {
@@ -653,7 +653,7 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 					v102 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 68, 1))) = uint8(v102)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 52, 4))) = v63 + int32(15)
-					v112 = F_GetASN_Items(m, int32(15940048), v96, int32(8), v102, l1, v57, l2)
+					v112 = F_GetASN_Items(m, int32(15942176), v96, int32(8), v102, l1, v57, l2)
 					mBase = m.M
 					v114 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 15, 1))))
 					if v114 != v102 {
@@ -774,10 +774,10 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 								base.MemoryFill(m, v153, v164, int32(168))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 100, 4))) = int32(3)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 68, 4))) = int32(7)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 64, 4))) = int32(15937998)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 64, 4))) = int32(15940126)
 								v173 = int32(6)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 80, 1))) = uint8(v173)
-								v178 = F_GetASN_Items(m, int32(15940080), v153, v173, int32(1), l1, v148, l2)
+								v178 = F_GetASN_Items(m, int32(15942208), v153, v173, int32(1), l1, v148, l2)
 								mBase = m.M
 								if v178 == v164 {
 									v199 = v153 + int32(140)
@@ -814,7 +814,7 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 								} else {
 									base.MemoryFill(m, v153, int32(0), int32(224))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 128, 4))) = int32(3)
-									v193 = F_GetASN_Items(m, int32(15940048), v153, int32(8), int32(1), l1, v148, l2)
+									v193 = F_GetASN_Items(m, int32(15942176), v153, int32(8), int32(1), l1, v148, l2)
 									mBase = m.M
 									if v193 != 0 {
 										v224 = int32(-140)
@@ -1106,7 +1106,7 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 						v102 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 68, 1))) = uint8(v102)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 52, 4))) = v63 + int32(15)
-						v112 = F_GetASN_Items(m, int32(15940048), v96, int32(8), v102, l1, v57, l2)
+						v112 = F_GetASN_Items(m, int32(15942176), v96, int32(8), v102, l1, v57, l2)
 						mBase = m.M
 						v114 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 15, 1))))
 						if v114 != v102 {
@@ -1227,10 +1227,10 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 									base.MemoryFill(m, v153, v164, int32(168))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 100, 4))) = int32(3)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 68, 4))) = int32(7)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 64, 4))) = int32(15937998)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 64, 4))) = int32(15940126)
 									v173 = int32(6)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 80, 1))) = uint8(v173)
-									v178 = F_GetASN_Items(m, int32(15940080), v153, v173, int32(1), l1, v148, l2)
+									v178 = F_GetASN_Items(m, int32(15942208), v153, v173, int32(1), l1, v148, l2)
 									mBase = m.M
 									if v178 == v164 {
 										v199 = v153 + int32(140)
@@ -1267,7 +1267,7 @@ func F_wolfSSL_EC_KEY_LoadDer_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l
 									} else {
 										base.MemoryFill(m, v153, int32(0), int32(224))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 128, 4))) = int32(3)
-										v193 = F_GetASN_Items(m, int32(15940048), v153, int32(8), int32(1), l1, v148, l2)
+										v193 = F_GetASN_Items(m, int32(15942176), v153, int32(8), int32(1), l1, v148, l2)
 										mBase = m.M
 										if v193 != 0 {
 											v224 = int32(-140)
@@ -3768,7 +3768,7 @@ L101:
 L102:
 	;
 	v229 = int32(0)
-	F_WOLFSSL_ERROR_LINE(m, int32(-132), int32(15927514), int32(1617), int32(8707150), v229)
+	F_WOLFSSL_ERROR_LINE(m, int32(-132), int32(15929642), int32(1617), int32(8707305), v229)
 	mBase = m.M
 	v238 = m.ExcPending
 	if v238 != 0 {

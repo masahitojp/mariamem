@@ -37,7 +37,7 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 	var v53 int64
 	_ = v53
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856468)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16858644)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v7 != int32(-1) {
 		v10 = F__Z18os_file_close_funci(m, v7)
@@ -63,12 +63,12 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 				if v27 != 0 {
 					if v27 == int32(0) {
 					} else {
-						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v31 == int32(0) {
 						} else {
 							v35 = F_malloc_usable_size(m, v27)
 							mBase = m.M
-							v38 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v35))
+							v38 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v35))
 						}
 					}
 					F_dlfree(m, v27)
@@ -79,19 +79,19 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 				v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 				if v42 == int32(0) {
 				} else {
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v46 == int32(0) {
 					} else {
 						v50 = F_malloc_usable_size(m, v42)
 						mBase = m.M
-						v53 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v50))
+						v53 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v50))
 					}
 				}
 				F_dlfree(m, v42)
 				mBase = m.M
 				return l0
 			} else {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705000), int32(156))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705155), int32(156))
 				mBase = m.M
 				v16 = m.ExcPending
 				if v16 != 0 {
@@ -119,12 +119,12 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 		if v27 != 0 {
 			if v27 == int32(0) {
 			} else {
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v31 == int32(0) {
 				} else {
 					v35 = F_malloc_usable_size(m, v27)
 					mBase = m.M
-					v38 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v35))
+					v38 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v35))
 				}
 			}
 			F_dlfree(m, v27)
@@ -135,12 +135,12 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 		v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 		if v42 == int32(0) {
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v46 == int32(0) {
 			} else {
 				v50 = F_malloc_usable_size(m, v42)
 				mBase = m.M
-				v53 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v50))
+				v53 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v50))
 			}
 		}
 		F_dlfree(m, v42)

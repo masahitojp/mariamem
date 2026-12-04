@@ -9,7 +9,7 @@ import (
 func F__ZSt13get_terminatev(m *base.Module) int32 {
 	var v3 int32
 	_ = v3
-	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+	v3 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 	return v3
 }
 func F__ZSt18uncaught_exceptionv(m *base.Module) int32 {
@@ -47,7 +47,7 @@ func F__ZSt9terminatev(m *base.Module) {
 	v4 = m.G1
 	v6 = v4 + int32(348)
 	if v6 == int32(0) {
-		v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+		v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 		F__ZSt11__terminatePFvvE(m, v26)
 		mBase = m.M
 		v28 = m.ExcPending
@@ -61,7 +61,7 @@ func F__ZSt9terminatev(m *base.Module) {
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
 		if v9 == int32(0) {
-			v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+			v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 			F__ZSt11__terminatePFvvE(m, v26)
 			mBase = m.M
 			v28 = m.ExcPending
@@ -87,7 +87,7 @@ func F__ZSt9terminatev(m *base.Module) {
 					}
 				}
 			} else {
-				v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18126548), int32(0), 4)))))
+				v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 				F__ZSt11__terminatePFvvE(m, v26)
 				mBase = m.M
 				v28 = m.ExcPending

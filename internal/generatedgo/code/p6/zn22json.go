@@ -78,14 +78,14 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 	v10 = v8 - int32(32)
 	m.G0 = v10
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	if v12 == int32(18557680) {
+	if v12 == int32(18559856) {
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 		if v21 == int32(3) {
 			v108 = int32(0)
 			m.G0 = v10 + int32(32)
 			return v108
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 			v52, v52__h = 0x0, 0x0
 			v53 = int32(12)
 			base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -228,14 +228,14 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 			}
 		}
 	} else {
-		if v12 == int32(18557696) {
+		if v12 == int32(18559872) {
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 			if v21 == int32(3) {
 				v108 = int32(0)
 				m.G0 = v10 + int32(32)
 				return v108
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 				v52, v52__h = 0x0, 0x0
 				v53 = int32(12)
 				base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -378,14 +378,14 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 				}
 			}
 		} else {
-			if v12 == int32(18557712) {
+			if v12 == int32(18559888) {
 				v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 				if v21 == int32(3) {
 					v108 = int32(0)
 					m.G0 = v10 + int32(32)
 					return v108
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 					v52, v52__h = 0x0, 0x0
 					v53 = int32(12)
 					base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -528,11 +528,11 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 					}
 				}
 			} else {
-				if v12 != int32(18557728) {
-					if v12 == int32(18557744) {
+				if v12 != int32(18559904) {
+					if v12 == int32(18559920) {
 						v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 						if base.Ui32(int32(2)) <= base.Ui32(v30-int32(5)) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 							v52, v52__h = 0x0, 0x0
 							v53 = int32(12)
 							base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -679,10 +679,10 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							return v108
 						}
 					} else {
-						if v12 == int32(18557760) {
+						if v12 == int32(18559936) {
 							v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 							if base.Ui32(int32(2)) <= base.Ui32(v30-int32(5)) {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 								v52, v52__h = 0x0, 0x0
 								v53 = int32(12)
 								base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -829,8 +829,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 								return v108
 							}
 						} else {
-							if v12 != int32(18557776) {
-								if v12 != int32(18557792) {
+							if v12 != int32(18559952) {
+								if v12 != int32(18559968) {
 									v108 = int32(0)
 									m.G0 = v10 + int32(32)
 									return v108
@@ -854,7 +854,7 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 												m.G0 = v10 + int32(32)
 												return v108
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 												v52, v52__h = 0x0, 0x0
 												v53 = int32(12)
 												base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -1002,7 +1002,7 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							} else {
 								v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 								if base.Ui32(int32(2)) <= base.Ui32(v30-int32(5)) {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 									v52, v52__h = 0x0, 0x0
 									v53 = int32(12)
 									base.Simd_p_v128_store(m, v10, v53, v52, v52__h)
@@ -1158,7 +1158,7 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 						m.G0 = v10 + int32(32)
 						return v108
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(18521900)
 						v52, v52__h = 0x0, 0x0
 						v53 = int32(12)
 						base.Simd_p_v128_store(m, v10, v53, v52, v52__h)

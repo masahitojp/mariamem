@@ -26,7 +26,7 @@ func F__ZN11Json_writer6add_llEx(m *base.Module, l0 int32, l1 int64) {
 	v6 = v4 - int32(80)
 	m.G0 = v6
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = l1
-	v13 = F_my_snprintf(m, v6+int32(16), int32(64), int32(8664894), v6)
+	v13 = F_my_snprintf(m, v6+int32(16), int32(64), int32(8664913), v6)
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {

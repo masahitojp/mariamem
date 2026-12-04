@@ -195,7 +195,7 @@ func F___wasilibc_nocwd_fstatat(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 		if base.Ui32(int32(8)) < base.Ui32(v96) {
 			v106 = v37
 		} else {
-			v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96<<(uint(int32(2))%32))), 8952720, 4)))
+			v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96<<(uint(int32(2))%32))), 8954352, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(24))), 0, 4))) = v103
 			v106 = v37
 		}
@@ -1416,7 +1416,7 @@ func F_wt_resource_destroy(m *base.Module, l0 int32) {
 	_ = v108
 	var v118 int32
 	_ = v118
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v4 = l0 + v3
 	v6 = v4 + int32(24)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))

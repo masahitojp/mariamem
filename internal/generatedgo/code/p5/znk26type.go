@@ -77,7 +77,7 @@ func F__ZNK26Type_handler_string_result13Item_get_dateEP3THDP4ItemPN8Temporal4Wa
 	v11 = v9 + int32(-64)
 	m.G0 = v11
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = v7
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(18521900)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 2))) = uint16(v7)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 8))) = int64(171798691840)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v9 + int32(-42)
@@ -266,7 +266,7 @@ func F__ZNK26Type_handler_string_result13Item_get_dateEP3THDP4ItemPN8Temporal4Wa
 							return
 						}
 					} else {
-						v62 = F__Z8err_convPcjPKcjPK15charset_info_st(m, l3, int32(512), v36, v37, int32(18519724))
+						v62 = F__Z8err_convPcjPKcjPK15charset_info_st(m, l3, int32(512), v36, v37, int32(18521900))
 						mBase = m.M
 						v63 = m.ExcPending
 						if v63 != 0 {
@@ -379,7 +379,7 @@ func F__ZNK26Type_handler_string_result13Item_get_dateEP3THDP4ItemPN8Temporal4Wa
 	}
 }
 func F__ZNK26Type_handler_string_result13default_valueEv(m *base.Module, l0 int32) int32 {
-	return int32(18768116)
+	return int32(18770292)
 }
 func F__ZNK26Type_handler_string_result18Item_save_in_fieldEP4ItemP5Fieldb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	var v5 int32
@@ -888,8 +888,8 @@ func F__ZNK26Type_handler_sys_refcursor16make_table_fieldEP11st_mem_rootPK25st_m
 	v7 = m.G0
 	v9 = v7 - int32(16)
 	m.G0 = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(8781766)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8519874)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(8782234)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8519893)
 	F_my_error(m, int32(4079), int32(0), v9)
 	mBase = m.M
 	v20 = m.ExcPending

@@ -18,7 +18,7 @@ func F__ZN13rw_trx_hash_t31rw_trx_hash_shutdown_destructorEPh(m *base.Module, l0
 	_ = v10
 	var v15 int32
 	_ = v15
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v7 = l0 + v6
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
 	if v8 != 0 {

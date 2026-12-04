@@ -71,15 +71,15 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 	var v99 int32
 	_ = v99
 	v7 = m.G0
-	F__ZNSt3__25mutex4lockEv(m, int32(27743736))
+	F__ZNSt3__25mutex4lockEv(m, int32(27745912))
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {
 		return int32(0)
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743732, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4)))
 		if v14 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8892566), int32(8701563), int32(1499))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894296), int32(8701718), int32(1499))
 			mBase = m.M
 			v21 = m.ExcPending
 			if v21 != 0 {
@@ -88,7 +88,7 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 				m.ExcPending = 0
 				m.G0 = v7
 				if v14 == int32(0) {
-					F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+					F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 					mBase = m.M
 					v99 = m.ExcPending
 					if v99 != 0 {
@@ -113,29 +113,29 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743728, 0, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745904, 0, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 4, 4))) = v26
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 4))) = v28
-			v30 = int32(27743732)
-			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743732, 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27743732, 0, 4))) = v32 - int32(1)
+			v30 = int32(27745908)
+			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4)))
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4))) = v32 - int32(1)
 			if v23 == int32(0) {
 			} else {
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v39 == int32(0) {
 				} else {
 					v43 = F_malloc_usable_size(m, v23)
 					mBase = m.M
-					v46 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v43))
+					v46 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v43))
 				}
 			}
 			F_dlfree(m, v23)
 			mBase = m.M
-			F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+			F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 			mBase = m.M
 			v50 = m.ExcPending
 			if v50 != 0 {
@@ -144,7 +144,7 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 				m.ExcPending = 0
 				m.G0 = v7
 				if v14 == int32(0) {
-					F__ZNSt3__25mutex6unlockEv(m, int32(27743736))
+					F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 					mBase = m.M
 					v99 = m.ExcPending
 					if v99 != 0 {
@@ -191,7 +191,7 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 				v73 = F___pthread_self_internal(m)
 				mBase = m.M
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 10308, 4))) = v73
-				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519696, 0, 4)))
+				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 				F_my_get_stack_bounds(m, v24+int32(5428), v70+int32(108), v80)
 				mBase = m.M
 				v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 576, 4)))
@@ -402,7 +402,7 @@ func F__ZL11sec_to_TIMEP13st_mysql_timell(m *base.Module, l0 int32, l1 int32, l2
 				v95 = base.B2i32(v92 == int32(0))
 			}
 		}
-		v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95<<(uint(int32(2))%32))), 16843136, 4)))
+		v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95<<(uint(int32(2))%32))), 16845312, 4)))
 		if v79 < v98 {
 			break
 		} else {
@@ -426,13 +426,13 @@ func F__ZL11sec_to_TIMEP13st_mysql_timell(m *base.Module, l0 int32, l1 int32, l2
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v77
 	v135 = v95 * int32(48)
-	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 16843152, 4)))
+	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 16845328, 4)))
 	if v79 < v136 {
 		v157 = v79
 		v158 = int32(1)
 	} else {
 		v143 = v136
-		v144 = v135 + int32(16843156)
+		v144 = v135 + int32(16845332)
 		v145 = v79
 		v146 = int32(1)
 		for {

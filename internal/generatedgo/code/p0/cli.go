@@ -808,18 +808,18 @@ func F_cli_read_statistics(m *base.Module, l0 int32) int32 {
 		v48 = v8
 	} else {
 		v10 = int32(2009)
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 		if l0 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v10
-			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548420, 0, 4)))
+			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550596, 0, 4)))
 			v27 = F_strcpy(m, l0+int32(95), v26)
 			mBase = m.M
 			v30 = F_strcpy(m, l0+int32(607), v12)
 			mBase = m.M
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = v10
-			v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548420, 0, 4)))
-			v45 = F_strcpy(m, int32(27456960), v44)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = v10
+			v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550596, 0, 4)))
+			v45 = F_strcpy(m, int32(27459136), v44)
 			mBase = m.M
 		}
 		v48 = l0 + int32(95)

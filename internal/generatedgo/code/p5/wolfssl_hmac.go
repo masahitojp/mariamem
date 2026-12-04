@@ -512,7 +512,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 1))))
 					v107 = (v103 - int32(3)) & int32(255)
 					if base.Ui32(v107) <= base.Ui32(int32(5)) {
-						v112 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15928184))), 0, 1))))
+						v112 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15930312))), 0, 1))))
 						v113 = v112
 					} else {
 						v113 = int32(0)
@@ -542,7 +542,7 @@ func F_wolfSSL_HMAC_size(m *base.Module, l0 int32) int32 {
 		v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))))
 		v10 = v6 - int32(1)
 		if base.Ui32(v10) <= base.Ui32(int32(19)) {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(2))%32)+int32(15988176))), 0, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(2))%32)+int32(15990304))), 0, 4)))
 			v18 = v17
 		} else {
 			v18 = int32(-173)

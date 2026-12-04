@@ -365,7 +365,7 @@ func F__ZNSt3__210__stdinbufIwED0Ev(m *base.Module, l0 int32) {
 	_ = v15
 	var v18 int64
 	_ = v18
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853804)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855980)
 	v6 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 	mBase = m.M
 	v7 = m.ExcPending
@@ -374,12 +374,12 @@ func F__ZNSt3__210__stdinbufIwED0Ev(m *base.Module, l0 int32) {
 	} else {
 		if l0 == int32(0) {
 		} else {
-			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v11 == int32(0) {
 			} else {
 				v15 = F_malloc_usable_size(m, l0)
 				mBase = m.M
-				v18 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v15))
+				v18 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v15))
 			}
 		}
 		F_dlfree(m, l0)

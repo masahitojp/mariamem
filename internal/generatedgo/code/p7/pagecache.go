@@ -342,7 +342,7 @@ L12:
 L13:
 	;
 	v97 = int32(0)
-	v108 = F_my_hash_init2(m, v97, l0+int32(244), v97, int32(18519724), int32(32), v97, int32(4), v97, v97, v97)
+	v108 = F_my_hash_init2(m, v97, l0+int32(244), v97, int32(18521900), int32(32), v97, int32(4), v97, v97, v97)
 	mBase = m.M
 	v111 = m.ExcPending
 	if v111 != 0 {
@@ -670,7 +670,7 @@ L69:
 	goto L70
 L70:
 	;
-	F_my_message(m, int32(48), int32(8497877), int32(0))
+	F_my_message(m, int32(48), int32(8497896), int32(0))
 	mBase = m.M
 	v497 = m.ExcPending
 	if v497 != 0 {
@@ -741,7 +741,7 @@ L77:
 	v412 = v400 + int32(1)
 	v413 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v412 * v413
-	v417 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18916944, 0, 4)))
+	v417 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919120, 0, 4)))
 	v420 = F_my_large_malloc(m, l0, v417|int32(16))
 	mBase = m.M
 	v421 = m.ExcPending
@@ -1165,8 +1165,8 @@ func F_pagecache_read(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4
 	v23 = v21 - int32(32)
 	m.G0 = v23
 	v31 = base.B2i32(l4 == int32(0))<<(uint(int32(6))%32) + l6<<(uint(int32(3))%32)
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16001380, 4)))
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16001376, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16003508, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16003504, 4)))
 	if l7 != 0 {
 		goto L1
 	} else {
@@ -1219,7 +1219,7 @@ L6:
 L7:
 	;
 	v44 = l0 + int32(108)
-	v48 = l6*int32(12) + int32(16001568)
+	v48 = l6*int32(12) + int32(16003696)
 	goto L8
 L8:
 	;

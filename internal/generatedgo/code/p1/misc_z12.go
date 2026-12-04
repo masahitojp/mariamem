@@ -357,10 +357,10 @@ func F__Z12create_indexP5trx_tPK5TABLERK22ha_table_option_structP12dict_table_tj
 	v29 = v26 + l4*int32(120)
 	v30 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 56, 8)))
 	v32 = int64(32)
-	v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16878160, 0, 8)))
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18483244, 0, 4)))
+	v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16880336, 0, 8)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485420, 0, 4)))
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 4, 4)))
-	v45 = m.T0[v44].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18483136), base.I32_wrap_i64(v30), base.I32_wrap_i64(int64(base.Ui64(v30)>>(uint(v32)%64))), base.I32_wrap_i64(v36), base.I32_wrap_i64(int64(base.Ui64(v36)>>(uint(v32)%64))), v6)
+	v45 = m.T0[v44].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v30), base.I32_wrap_i64(int64(base.Ui64(v30)>>(uint(v32)%64))), base.I32_wrap_i64(v36), base.I32_wrap_i64(int64(base.Ui64(v36)>>(uint(v32)%64))), v6)
 	mBase = m.M
 	v48 = m.ExcPending
 	if v48 != 0 {
@@ -370,7 +370,7 @@ func F__Z12create_indexP5trx_tPK5TABLERK22ha_table_option_structP12dict_table_tj
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706011), int32(11293))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706166), int32(11293))
 	mBase = m.M
 	v409 = m.ExcPending
 	if v409 != 0 {
@@ -402,7 +402,7 @@ L5:
 	goto L6
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8883758), int32(8706011), int32(11215))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8885488), int32(8706166), int32(11215))
 	mBase = m.M
 	v404 = m.ExcPending
 	if v404 != 0 {
@@ -641,7 +641,7 @@ L34:
 	v274 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v273)), 24, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = v274
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v272
-	F__Z15sql_print_errorPKcz(m, int32(8836945), v23)
+	F__Z15sql_print_errorPKcz(m, int32(8838675), v23)
 	mBase = m.M
 	v279 = m.ExcPending
 	if v279 != 0 {
@@ -865,16 +865,16 @@ func F__Z12ddl_log_syncv(m *base.Module) {
 	_ = v7
 	var v9 int32
 	_ = v9
-	v2 = F___pthread_mutex_lock(m, int32(27498744))
+	v2 = F___pthread_mutex_lock(m, int32(27500920))
 	mBase = m.M
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27498784, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500960, 0, 4)))
 	v6 = F_my_sync(m, v4, int32(16))
 	mBase = m.M
 	v7 = m.ExcPending
 	if v7 != 0 {
 		return
 	} else {
-		v9 = F___pthread_mutex_unlock(m, int32(27498744))
+		v9 = F___pthread_mutex_unlock(m, int32(27500920))
 		mBase = m.M
 		return
 	}
@@ -904,7 +904,7 @@ func F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m *base.Module, l0 int32, l1 int32) 
 	} else {
 	}
 	if v8 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8876190), int32(8703975), int32(164))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8877920), int32(8704130), int32(164))
 		mBase = m.M
 		v22 = m.ExcPending
 		if v22 != 0 {
@@ -1412,7 +1412,7 @@ L44:
 L45:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v152)), 4, 4))) = v133
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v152)), 0, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v152)), 0, 4))) = int32(18586424)
 	v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168)), 0, 4))) = v152
 	v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 4, 4)))

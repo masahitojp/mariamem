@@ -319,8 +319,8 @@ L2:
 L3:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4))) = l0
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-	v37 = F_fprintf(m, v35, int32(8949694), v29)
+	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+	v37 = F_fprintf(m, v35, int32(8951330), v29)
 	mBase = m.M
 	v38 = m.ExcPending
 	if v38 != 0 {
@@ -838,7 +838,7 @@ L75:
 	goto L76
 L76:
 	;
-	v442 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v323<<(uint(int32(2))%32)+int32(8959968))), 0, 4)))
+	v442 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v323<<(uint(int32(2))%32)+int32(8962104))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 12, 4))) = v145 + v442*v413
 	v449 = F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m, v50+int32(12), v90, int32(0))
 	mBase = m.M

@@ -1869,7 +1869,7 @@ func F__ZN18st_select_lex_unit10init_queryEv(m *base.Module, l0 int32) {
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1432, 8))) = v2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1368, 4))) = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1352, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1448, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1448, 4))) = int32(18586424)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1472, 1))) = uint8(v4)
 	v28, v28__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, l0, int32(1408), v28, v28__h)

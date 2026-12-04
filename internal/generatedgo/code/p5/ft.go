@@ -26,7 +26,7 @@ func F_FT_STOPWORD_cmp(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	_ = v12
 	var v15 int32
 	_ = v15
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997456, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999632, 0, 4)))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
@@ -933,7 +933,7 @@ func F_ft_free_stopwords(m *base.Module) {
 	_ = v8
 	var v10 int32
 	_ = v10
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997452, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999628, 0, 4)))
 	if v3 != 0 {
 		v5 = F_delete_tree(m, v3, int32(0))
 		mBase = m.M
@@ -941,20 +941,20 @@ func F_ft_free_stopwords(m *base.Module) {
 		if v6 != 0 {
 			return
 		} else {
-			v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997452, 0, 4)))
+			v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999628, 0, 4)))
 			F_my_free(m, v8)
 			mBase = m.M
 			v10 = m.ExcPending
 			if v10 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997452, 0, 4))) = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997448, 0, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999628, 0, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999624, 0, 4))) = int32(0)
 				return
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997448, 0, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999624, 0, 4))) = int32(0)
 		return
 	}
 }

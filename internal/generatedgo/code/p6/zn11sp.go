@@ -127,9 +127,9 @@ func F__ZN11sp_expr_lex21case_stmt_action_exprEv(m *base.Module, l0 int32) int32
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 44, 8))) = v56
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 40, 1))) = uint8(v54)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 36, 4))) = l0
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(17029304)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(17031480)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4057, 1))) = uint8(v54)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 56, 4))) = int32(18519724)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 56, 4))) = int32(18521900)
 					v71, v71__h = 0x0, 0x0
 					base.Simd_p_v128_store(m, v34, int32(60), v71, v71__h)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 76, 2))) = uint16(v46)
@@ -141,8 +141,8 @@ func F__ZN11sp_expr_lex21case_stmt_action_exprEv(m *base.Module, l0 int32) int32
 					base.Simd_p_v128_store(m, v34, int32(104), v8, v8__h)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 124, 4))) = v42
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 120, 4))) = v15
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 100, 4))) = int32(17032916)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(17032824)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 100, 4))) = int32(17035092)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(17035000)
 					v93 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4812, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 128, 8))) = v93
 				} else {

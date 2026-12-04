@@ -87,7 +87,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 	v6 = m.G0
 	v8 = v6 - int32(16)
 	m.G0 = v8
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 	v14 = F__ZNSt3__26localeC2Ev(m, l0+int32(4))
 	mBase = m.M
 	v17 = m.ExcPending
@@ -102,7 +102,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 		v30 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v30
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8))) = v20
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16854028)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856204)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(60))), 0, 8))) = v20
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(68))), 0, 8))) = v20
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(76))), 0, 8))) = v20
@@ -113,11 +113,11 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 		v59 = v8 + int32(12)
 		v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = v60
-		if v60 != int32(27462352) {
+		if v60 != int32(27464528) {
 			v66 = base.AtomicRmwAdd32(m, v60, int32(4), int32(1))
 		} else {
 		}
-		v68 = F__ZNKSt3__26locale9has_facetERNS0_2idE(m, v59, int32(27462544))
+		v68 = F__ZNKSt3__26locale9has_facetERNS0_2idE(m, v59, int32(27464720))
 		mBase = m.M
 		v69 = m.ExcPending
 		if v69 != 0 {
@@ -144,11 +144,11 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 					v79 = v8 + int32(8)
 					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4))) = v80
-					if v80 != int32(27462352) {
+					if v80 != int32(27464528) {
 						v86 = base.AtomicRmwAdd32(m, v80, int32(4), int32(1))
 					} else {
 					}
-					v88 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v79, int32(27462544))
+					v88 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v79, int32(27464720))
 					mBase = m.M
 					v89 = m.ExcPending
 					if v89 != 0 {
@@ -171,7 +171,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 						v117 = int64(m.ExcVals[0])
 						m.ExcPending = 0
 						m.G0 = v8
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 						v122 = F__ZNSt3__26localeD1Ev(m, v14)
 						mBase = m.M
 						v123 = m.ExcPending
@@ -194,7 +194,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 							v117 = int64(m.ExcVals[0])
 							m.ExcPending = 0
 							m.G0 = v8
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 							v122 = F__ZNSt3__26localeD1Ev(m, v14)
 							mBase = m.M
 							v123 = m.ExcPending
@@ -219,7 +219,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 								v117 = int64(m.ExcVals[0])
 								m.ExcPending = 0
 								m.G0 = v8
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 								v122 = F__ZNSt3__26localeD1Ev(m, v14)
 								mBase = m.M
 								v123 = m.ExcPending
@@ -244,7 +244,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 									v117 = int64(m.ExcVals[0])
 									m.ExcPending = 0
 									m.G0 = v8
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 									v122 = F__ZNSt3__26localeD1Ev(m, v14)
 									mBase = m.M
 									v123 = m.ExcPending
@@ -275,7 +275,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEEC2Ev(m *base.Module, l0 in
 						v117 = int64(m.ExcVals[0])
 						m.ExcPending = 0
 						m.G0 = v8
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 						v122 = F__ZNSt3__26localeD1Ev(m, v14)
 						mBase = m.M
 						v123 = m.ExcPending
@@ -368,7 +368,7 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 	_ = v95
 	var v96 int32
 	_ = v96
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16854028)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856204)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4)))
 	if v6 != 0 {
 		v7 = m.G0
@@ -440,12 +440,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 									} else {
 										if v56 == int32(0) {
 										} else {
-											v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+											v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 											if v62 == int32(0) {
 											} else {
 												v66 = F_malloc_usable_size(m, v56)
 												mBase = m.M
-												v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+												v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 											}
 										}
 										F_dlfree(m, v56)
@@ -460,19 +460,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 									} else {
 										if v75 == int32(0) {
 										} else {
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 											if v81 == int32(0) {
 											} else {
 												v85 = F_malloc_usable_size(m, v75)
 												mBase = m.M
-												v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+												v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 											}
 										}
 										F_dlfree(m, v75)
 										mBase = m.M
 									}
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 								v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 								mBase = m.M
 								v96 = m.ExcPending
@@ -552,12 +552,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 								} else {
 									if v56 == int32(0) {
 									} else {
-										v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+										v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 										if v62 == int32(0) {
 										} else {
 											v66 = F_malloc_usable_size(m, v56)
 											mBase = m.M
-											v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+											v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 										}
 									}
 									F_dlfree(m, v56)
@@ -572,19 +572,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 								} else {
 									if v75 == int32(0) {
 									} else {
-										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 										if v81 == int32(0) {
 										} else {
 											v85 = F_malloc_usable_size(m, v75)
 											mBase = m.M
-											v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+											v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 										}
 									}
 									F_dlfree(m, v75)
 									mBase = m.M
 								}
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 							v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 							mBase = m.M
 							v96 = m.ExcPending
@@ -680,12 +680,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 										} else {
 											if v56 == int32(0) {
 											} else {
-												v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+												v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 												if v62 == int32(0) {
 												} else {
 													v66 = F_malloc_usable_size(m, v56)
 													mBase = m.M
-													v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+													v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 												}
 											}
 											F_dlfree(m, v56)
@@ -700,19 +700,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 										} else {
 											if v75 == int32(0) {
 											} else {
-												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 												if v81 == int32(0) {
 												} else {
 													v85 = F_malloc_usable_size(m, v75)
 													mBase = m.M
-													v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+													v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 												}
 											}
 											F_dlfree(m, v75)
 											mBase = m.M
 										}
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 									v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 									mBase = m.M
 									v96 = m.ExcPending
@@ -792,12 +792,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 									} else {
 										if v56 == int32(0) {
 										} else {
-											v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+											v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 											if v62 == int32(0) {
 											} else {
 												v66 = F_malloc_usable_size(m, v56)
 												mBase = m.M
-												v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+												v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 											}
 										}
 										F_dlfree(m, v56)
@@ -812,19 +812,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 									} else {
 										if v75 == int32(0) {
 										} else {
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 											if v81 == int32(0) {
 											} else {
 												v85 = F_malloc_usable_size(m, v75)
 												mBase = m.M
-												v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+												v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 											}
 										}
 										F_dlfree(m, v75)
 										mBase = m.M
 									}
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 								v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 								mBase = m.M
 								v96 = m.ExcPending
@@ -924,12 +924,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 											} else {
 												if v56 == int32(0) {
 												} else {
-													v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+													v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 													if v62 == int32(0) {
 													} else {
 														v66 = F_malloc_usable_size(m, v56)
 														mBase = m.M
-														v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+														v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 													}
 												}
 												F_dlfree(m, v56)
@@ -944,19 +944,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 											} else {
 												if v75 == int32(0) {
 												} else {
-													v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+													v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 													if v81 == int32(0) {
 													} else {
 														v85 = F_malloc_usable_size(m, v75)
 														mBase = m.M
-														v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+														v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 													}
 												}
 												F_dlfree(m, v75)
 												mBase = m.M
 											}
 										}
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 										v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 										mBase = m.M
 										v96 = m.ExcPending
@@ -1036,12 +1036,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 										} else {
 											if v56 == int32(0) {
 											} else {
-												v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+												v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 												if v62 == int32(0) {
 												} else {
 													v66 = F_malloc_usable_size(m, v56)
 													mBase = m.M
-													v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+													v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 												}
 											}
 											F_dlfree(m, v56)
@@ -1056,19 +1056,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 										} else {
 											if v75 == int32(0) {
 											} else {
-												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 												if v81 == int32(0) {
 												} else {
 													v85 = F_malloc_usable_size(m, v75)
 													mBase = m.M
-													v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+													v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 												}
 											}
 											F_dlfree(m, v75)
 											mBase = m.M
 										}
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 									v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 									mBase = m.M
 									v96 = m.ExcPending
@@ -1104,12 +1104,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 						} else {
 							if v56 == int32(0) {
 							} else {
-								v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v62 == int32(0) {
 								} else {
 									v66 = F_malloc_usable_size(m, v56)
 									mBase = m.M
-									v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+									v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 								}
 							}
 							F_dlfree(m, v56)
@@ -1124,19 +1124,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 						} else {
 							if v75 == int32(0) {
 							} else {
-								v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v81 == int32(0) {
 								} else {
 									v85 = F_malloc_usable_size(m, v75)
 									mBase = m.M
-									v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+									v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 								}
 							}
 							F_dlfree(m, v75)
 							mBase = m.M
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 					v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 					mBase = m.M
 					v96 = m.ExcPending
@@ -1157,12 +1157,12 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 			} else {
 				if v56 == int32(0) {
 				} else {
-					v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v62 == int32(0) {
 					} else {
 						v66 = F_malloc_usable_size(m, v56)
 						mBase = m.M
-						v69 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v66))
+						v69 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v66))
 					}
 				}
 				F_dlfree(m, v56)
@@ -1177,19 +1177,19 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m *base.Module, l0 in
 			} else {
 				if v75 == int32(0) {
 				} else {
-					v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v81 == int32(0) {
 					} else {
 						v85 = F_malloc_usable_size(m, v75)
 						mBase = m.M
-						v88 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v85))
+						v88 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v85))
 					}
 				}
 				F_dlfree(m, v75)
 				mBase = m.M
 			}
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16853556)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16855732)
 		v95 = F__ZNSt3__26localeD1Ev(m, l0+int32(4))
 		mBase = m.M
 		v96 = m.ExcPending
@@ -3416,7 +3416,7 @@ func F__ZNSt3__213basic_istreamIwNS_11char_traitsIwEEErsERi(m *base.Module, l0 i
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22-int32(12))), 0, 4)))
 			v29 = F__ZNSt3__26localeC1ERKS0_(m, v8, l0+v25+int32(28))
 			mBase = m.M
-			v31 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8, int32(27462208))
+			v31 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v8, int32(27464384))
 			mBase = m.M
 			v32 = m.ExcPending
 			if v32 != 0 {
@@ -4652,7 +4652,7 @@ func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IbEERS
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21-v19)), 0, 4)))
 			v28 = F__ZNSt3__26localeC1ERKS0_(m, v10+v19, l0+v24+int32(28))
 			mBase = m.M
-			v32 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27462216))
+			v32 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27464392))
 			mBase = m.M
 			v33 = m.ExcPending
 			if v33 != 0 {
@@ -5031,7 +5031,7 @@ func F__ZNSt3__213basic_ostreamIcNS_11char_traitsIcEEE9__put_numB8ne200100IbEERS
 					} else {
 						v61 = F__ZNSt3__26localeC1ERKS0_(m, v10+int32(12), v51+int32(28))
 						mBase = m.M
-						v65 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27462536))
+						v65 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, v10+int32(12), int32(27464712))
 						mBase = m.M
 						v66 = m.ExcPending
 						if v66 != 0 {

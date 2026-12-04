@@ -54,7 +54,7 @@ func F__Z9deletefrmPKc(m *base.Module, l0 int32) {
 	v3 = m.G0
 	v5 = v3 - int32(528)
 	m.G0 = v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4))) = int32(27399392)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4))) = int32(27401568)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v2
 	v11 = int32(16)
 	v12 = v5 + v11

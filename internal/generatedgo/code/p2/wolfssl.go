@@ -374,7 +374,7 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 												v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4))) = v50
 												v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))) = v52*int32(52) + int32(18535264)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))) = v52*int32(52) + int32(18537440)
 												v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
 												if v58 != 0 {
 													v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 12, 4)))
@@ -1015,9 +1015,9 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 										return v202
 									}
 								} else {
-									v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+									v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 									if v157 != 0 {
-										v183 = int32(18995684)
+										v183 = int32(18997860)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 8268, 4))) = v183
 										v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
 										v188 = F_wc_ecc_shared_secret_ex(m, v143, v185, l0, v9+int32(12))
@@ -1037,7 +1037,7 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 											return v202
 										}
 									} else {
-										v161 = F___pthread_mutex_lock(m, int32(18995844))
+										v161 = F___pthread_mutex_lock(m, int32(18998020))
 										mBase = m.M
 										if v161 != 0 {
 											v162 = int32(-106)
@@ -1045,13 +1045,13 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 											v162 = int32(0)
 										}
 										if v162 == int32(0) {
-											v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+											v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 											if v166 != 0 {
-												v176 = F___pthread_mutex_unlock(m, int32(18995844))
+												v176 = F___pthread_mutex_unlock(m, int32(18998020))
 												mBase = m.M
-												v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+												v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 												if v181 != 0 {
-													v182 = int32(18995684)
+													v182 = int32(18997860)
 												} else {
 													v182 = int32(0)
 												}
@@ -1075,7 +1075,7 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 													return v202
 												}
 											} else {
-												v168 = F_wc_InitRng(m, int32(18995684))
+												v168 = F_wc_InitRng(m, int32(18997860))
 												mBase = m.M
 												v169 = m.ExcPending
 												if v169 != 0 {
@@ -1083,13 +1083,13 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 												} else {
 													if v168 != 0 {
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 													}
-													v176 = F___pthread_mutex_unlock(m, int32(18995844))
+													v176 = F___pthread_mutex_unlock(m, int32(18998020))
 													mBase = m.M
-													v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+													v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 													if v181 != 0 {
-														v182 = int32(18995684)
+														v182 = int32(18997860)
 													} else {
 														v182 = int32(0)
 													}
@@ -1115,9 +1115,9 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 												}
 											}
 										} else {
-											v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+											v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 											if v181 != 0 {
-												v182 = int32(18995684)
+												v182 = int32(18997860)
 											} else {
 												v182 = int32(0)
 											}
@@ -1165,9 +1165,9 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 									return v202
 								}
 							} else {
-								v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+								v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 								if v157 != 0 {
-									v183 = int32(18995684)
+									v183 = int32(18997860)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 8268, 4))) = v183
 									v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
 									v188 = F_wc_ecc_shared_secret_ex(m, v143, v185, l0, v9+int32(12))
@@ -1187,7 +1187,7 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 										return v202
 									}
 								} else {
-									v161 = F___pthread_mutex_lock(m, int32(18995844))
+									v161 = F___pthread_mutex_lock(m, int32(18998020))
 									mBase = m.M
 									if v161 != 0 {
 										v162 = int32(-106)
@@ -1195,13 +1195,13 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 										v162 = int32(0)
 									}
 									if v162 == int32(0) {
-										v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+										v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 										if v166 != 0 {
-											v176 = F___pthread_mutex_unlock(m, int32(18995844))
+											v176 = F___pthread_mutex_unlock(m, int32(18998020))
 											mBase = m.M
-											v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+											v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 											if v181 != 0 {
-												v182 = int32(18995684)
+												v182 = int32(18997860)
 											} else {
 												v182 = int32(0)
 											}
@@ -1225,7 +1225,7 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 												return v202
 											}
 										} else {
-											v168 = F_wc_InitRng(m, int32(18995684))
+											v168 = F_wc_InitRng(m, int32(18997860))
 											mBase = m.M
 											v169 = m.ExcPending
 											if v169 != 0 {
@@ -1233,13 +1233,13 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 											} else {
 												if v168 != 0 {
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 												}
-												v176 = F___pthread_mutex_unlock(m, int32(18995844))
+												v176 = F___pthread_mutex_unlock(m, int32(18998020))
 												mBase = m.M
-												v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+												v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 												if v181 != 0 {
-													v182 = int32(18995684)
+													v182 = int32(18997860)
 												} else {
 													v182 = int32(0)
 												}
@@ -1265,9 +1265,9 @@ func F_wolfSSL_ECDH_compute_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 											}
 										}
 									} else {
-										v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+										v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 										if v181 != 0 {
-											v182 = int32(18995684)
+											v182 = int32(18997860)
 										} else {
 											v182 = int32(0)
 										}
@@ -1807,10 +1807,10 @@ L16:
 	;
 	v45 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 3, 1))) = uint8(v45)
-	v47 = int32(8813825)
-	v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8813825, 2, 1))))
+	v47 = int32(8815555)
+	v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8815555, 2, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 2, 1))) = uint8(v48)
-	v50 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8813825, 0, 2))))
+	v50 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8815555, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 2))) = uint16(v50)
 	v63 = v39
 	v64 = l0 + int32(5)
@@ -1883,7 +1883,7 @@ L26:
 	goto L28
 L27:
 	;
-	v89 = int32(8825485)
+	v89 = int32(8827215)
 	goto L28
 L28:
 	;
@@ -2247,7 +2247,7 @@ func F_wolfSSL_add_all_algorithms(m *base.Module) int32 {
 	_ = v13
 	var v14 int32
 	_ = v14
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995708, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997884, 0, 4)))
 	if v4 != 0 {
 		v14 = int32(1)
 		return v14
@@ -2659,7 +2659,7 @@ func F_wolfSSL_clear(m *base.Module, l0 int32) int32 {
 										if base.Ui32(int32(8)) < base.Ui32(v194) {
 											v203 = int32(0)
 										} else {
-											v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v194<<(uint(int32(2))%32)+int32(15919408))), 0, 4)))
+											v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v194<<(uint(int32(2))%32)+int32(15921536))), 0, 4)))
 											v203 = v201
 										}
 									}
@@ -3030,7 +3030,7 @@ func F_wolfSSL_clear(m *base.Module, l0 int32) int32 {
 							if base.Ui32(int32(8)) < base.Ui32(v194) {
 								v203 = int32(0)
 							} else {
-								v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v194<<(uint(int32(2))%32)+int32(15919408))), 0, 4)))
+								v201 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v194<<(uint(int32(2))%32)+int32(15921536))), 0, 4)))
 								v203 = v201
 							}
 						}
@@ -3324,13 +3324,13 @@ func F_wolfSSL_get1_session(m *base.Module, l0 int32) int32 {
 				if v6 == v12 {
 					v82 = v12
 				} else {
-					if base.Ui32(v6) < base.Ui32(int32(18978080)) {
+					if base.Ui32(v6) < base.Ui32(int32(18980256)) {
 						v82 = v6
 					} else {
-						if base.Ui32(int32(18995680)) <= base.Ui32(v6) {
+						if base.Ui32(int32(18997856)) <= base.Ui32(v6) {
 							v82 = v6
 						} else {
-							v27 = F_wc_LockMutex(m, int32(18978048))
+							v27 = F_wc_LockMutex(m, int32(18980224))
 							mBase = m.M
 							if v27 != 0 {
 								v82 = v12
@@ -3344,14 +3344,14 @@ func F_wolfSSL_get1_session(m *base.Module, l0 int32) int32 {
 										v76 = v12
 									} else {
 										v34 = base.AtomicFence(m)
-										v36 = F_wc_LockMutex(m, int32(18970800))
+										v36 = F_wc_LockMutex(m, int32(18972976))
 										mBase = m.M
 										if v36 != 0 {
 											v76 = v12
 										} else {
 											v37 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 2, 2))))
 											v38 = base.AtomicFence(m)
-											v45 = v28*int32(656) + int32(18970832) + v37*int32(216)
+											v45 = v28*int32(656) + int32(18973008) + v37*int32(216)
 											v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 1))))
 											if v46 == int32(0) {
 												v71 = v12
@@ -3372,13 +3372,13 @@ func F_wolfSSL_get1_session(m *base.Module, l0 int32) int32 {
 													v71 = v69
 												}
 											}
-											v74 = F_wc_UnLockMutex(m, int32(18970800))
+											v74 = F_wc_UnLockMutex(m, int32(18972976))
 											mBase = m.M
 											v76 = v71
 										}
 									}
 								}
-								v80 = F_wc_UnLockMutex(m, int32(18978048))
+								v80 = F_wc_UnLockMutex(m, int32(18980224))
 								mBase = m.M
 								v82 = v76
 							}
@@ -3568,7 +3568,7 @@ L3:
 	;
 	v14 = l0
 	v15 = l1
-	v17 = int32(18520832)
+	v17 = int32(18523008)
 	v18 = v3
 	goto L4
 L4:
@@ -4110,7 +4110,7 @@ func F_wolfSSL_get_sigalg_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v67
 				v107 = v11
 			} else {
-				v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57<<(uint(int32(2))%32)+int32(15928536))), 0, 4)))
+				v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57<<(uint(int32(2))%32)+int32(15930664))), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v75
 				v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 13, 1))))
 				switch v77 {
@@ -5250,7 +5250,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 						} else {
 						}
 						if v63 < int32(0) {
-							F_WOLFSSL_ERROR_LINE(m, v63, int32(8544864), int32(4083), int32(8706683), int32(0))
+							F_WOLFSSL_ERROR_LINE(m, v63, int32(8544883), int32(4083), int32(8706838), int32(0))
 							mBase = m.M
 							v83 = m.ExcPending
 							if v83 != 0 {
@@ -5321,7 +5321,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 								if v117 == int32(0) {
 									return int32(2)
 								} else {
-									F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+									F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 									mBase = m.M
 									v127 = m.ExcPending
 									if v127 != 0 {
@@ -5358,7 +5358,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 										if v117 == int32(0) {
 											return int32(2)
 										} else {
-											F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+											F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 											mBase = m.M
 											v127 = m.ExcPending
 											if v127 != 0 {
@@ -5416,7 +5416,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 							} else {
 							}
 							if v63 < int32(0) {
-								F_WOLFSSL_ERROR_LINE(m, v63, int32(8544864), int32(4083), int32(8706683), int32(0))
+								F_WOLFSSL_ERROR_LINE(m, v63, int32(8544883), int32(4083), int32(8706838), int32(0))
 								mBase = m.M
 								v83 = m.ExcPending
 								if v83 != 0 {
@@ -5487,7 +5487,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 									if v117 == int32(0) {
 										return int32(2)
 									} else {
-										F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+										F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 										mBase = m.M
 										v127 = m.ExcPending
 										if v127 != 0 {
@@ -5524,7 +5524,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 											if v117 == int32(0) {
 												return int32(2)
 											} else {
-												F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+												F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 												mBase = m.M
 												v127 = m.ExcPending
 												if v127 != 0 {
@@ -5570,7 +5570,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 								v138 = v12
 								return v138
 							} else {
-								F_WOLFSSL_ERROR_LINE(m, v19, int32(8544864), int32(4049), int32(8706683), int32(0))
+								F_WOLFSSL_ERROR_LINE(m, v19, int32(8544883), int32(4049), int32(8706838), int32(0))
 								mBase = m.M
 								v31 = m.ExcPending
 								if v31 != 0 {
@@ -5606,7 +5606,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 										} else {
 										}
 										if v63 < int32(0) {
-											F_WOLFSSL_ERROR_LINE(m, v63, int32(8544864), int32(4083), int32(8706683), int32(0))
+											F_WOLFSSL_ERROR_LINE(m, v63, int32(8544883), int32(4083), int32(8706838), int32(0))
 											mBase = m.M
 											v83 = m.ExcPending
 											if v83 != 0 {
@@ -5677,7 +5677,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 												if v117 == int32(0) {
 													return int32(2)
 												} else {
-													F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+													F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 													mBase = m.M
 													v127 = m.ExcPending
 													if v127 != 0 {
@@ -5714,7 +5714,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 														if v117 == int32(0) {
 															return int32(2)
 														} else {
-															F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+															F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 															mBase = m.M
 															v127 = m.ExcPending
 															if v127 != 0 {
@@ -5775,7 +5775,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 											} else {
 											}
 											if v63 < int32(0) {
-												F_WOLFSSL_ERROR_LINE(m, v63, int32(8544864), int32(4083), int32(8706683), int32(0))
+												F_WOLFSSL_ERROR_LINE(m, v63, int32(8544883), int32(4083), int32(8706838), int32(0))
 												mBase = m.M
 												v83 = m.ExcPending
 												if v83 != 0 {
@@ -5846,7 +5846,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 													if v117 == int32(0) {
 														return int32(2)
 													} else {
-														F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+														F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 														mBase = m.M
 														v127 = m.ExcPending
 														if v127 != 0 {
@@ -5883,7 +5883,7 @@ func F_wolfSSL_shutdown(m *base.Module, l0 int32) int32 {
 															if v117 == int32(0) {
 																return int32(2)
 															} else {
-																F_WOLFSSL_ERROR_LINE(m, v117, int32(8544864), int32(4128), int32(8706683), int32(0))
+																F_WOLFSSL_ERROR_LINE(m, v117, int32(8544883), int32(4128), int32(8706838), int32(0))
 																mBase = m.M
 																v127 = m.ExcPending
 																if v127 != 0 {
@@ -6200,7 +6200,7 @@ func F_wolfSSL_version(m *base.Module, l0 int32) int32 {
 		if base.Ui32(v15) <= base.Ui32(int32(251)) {
 			v28 = v2
 		} else {
-			v26 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v15+int32(4))&int32(255)<<(uint(int32(1))%32)+int32(15928732))), 0, 2))))
+			v26 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v15+int32(4))&int32(255)<<(uint(int32(1))%32)+int32(15930860))), 0, 2))))
 			v28 = v26
 		}
 		return v28
@@ -6392,7 +6392,7 @@ L6:
 	}
 L7:
 	;
-	v41 = F_wc_LockMutex(m, int32(18995920))
+	v41 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v41 == int32(0) {
 		goto L9
@@ -6418,7 +6418,7 @@ L11:
 	goto L8
 L12:
 	;
-	v87 = F_wc_UnLockMutex(m, int32(18995920))
+	v87 = F_wc_UnLockMutex(m, int32(18998096))
 	mBase = m.M
 	v92 = v85
 	goto L11
@@ -6435,7 +6435,7 @@ L15:
 	goto L16
 L16:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995916, 0, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998092, 0, 4)))
 	goto L13
 L22:
 	;
@@ -6563,7 +6563,7 @@ L50:
 	goto L2
 L51:
 	;
-	v145 = F_wc_LockMutex(m, int32(18995920))
+	v145 = F_wc_LockMutex(m, int32(18998096))
 	mBase = m.M
 	if v145 == int32(0) {
 		goto L53
@@ -6589,7 +6589,7 @@ L55:
 	goto L52
 L56:
 	;
-	v191 = F_wc_UnLockMutex(m, int32(18995920))
+	v191 = F_wc_UnLockMutex(m, int32(18998096))
 	mBase = m.M
 	v196 = v189
 	goto L55
@@ -6606,7 +6606,7 @@ L59:
 	goto L60
 L60:
 	;
-	v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995916, 0, 4)))
+	v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998092, 0, 4)))
 	goto L57
 L66:
 	;
@@ -6889,7 +6889,7 @@ L115:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279)), 52, 1))) = uint8(v291)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279)), 36, 4))) = v270
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279)), 64, 4))) = v270 + int32(2060)
-	v302 = F_GetASN_Items(m, int32(15938576), v279, int32(4), int32(1), v262, v274, v263)
+	v302 = F_GetASN_Items(m, int32(15940704), v279, int32(4), int32(1), v262, v274, v263)
 	mBase = m.M
 	v303 = v302
 	goto L112

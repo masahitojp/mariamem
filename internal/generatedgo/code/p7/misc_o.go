@@ -16,7 +16,7 @@ func F_OSSL_Realloc(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v12
 	var v15 int32
 	_ = v15
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995836, 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998012, 0, 4)))
 	if v5 == int32(0) {
 		return int32(0)
 	} else {
@@ -32,6 +32,6 @@ func F_OSSL_Realloc(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 }
 func F___ofl_lock(m *base.Module) int32 {
-	F___lock(m, int32(18770020))
-	return int32(18770024)
+	F___lock(m, int32(18772196))
+	return int32(18772200)
 }

@@ -141,7 +141,7 @@ func F_wolfSSL_i2d_ECPKParameters(m *base.Module, l0 int32, l1 int32) int32 {
 							if v28 != int32(1246332183) {
 								v60 = int32(-174)
 							} else {
-								v53 = int32(18535316)
+								v53 = int32(18537492)
 								if v32 != 0 {
 									v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 40, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v54
@@ -156,7 +156,7 @@ func F_wolfSSL_i2d_ECPKParameters(m *base.Module, l0 int32, l1 int32) int32 {
 								v60 = v58
 							}
 						} else {
-							v53 = int32(18535368)
+							v53 = int32(18537544)
 							if v32 != 0 {
 								v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 40, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v54
@@ -174,7 +174,7 @@ func F_wolfSSL_i2d_ECPKParameters(m *base.Module, l0 int32, l1 int32) int32 {
 				} else {
 					switch v28 - int32(2131000840) {
 					case 0:
-						v53 = int32(18535472)
+						v53 = int32(18537648)
 						if v32 != 0 {
 							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v54
@@ -188,7 +188,7 @@ func F_wolfSSL_i2d_ECPKParameters(m *base.Module, l0 int32, l1 int32) int32 {
 						v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 4, 4)))
 						v60 = v58
 					case 1:
-						v53 = int32(18535420)
+						v53 = int32(18537596)
 						if v32 != 0 {
 							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v54
@@ -202,7 +202,7 @@ func F_wolfSSL_i2d_ECPKParameters(m *base.Module, l0 int32, l1 int32) int32 {
 						v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 4, 4)))
 						v60 = v58
 					case 2:
-						v53 = int32(18535264)
+						v53 = int32(18537440)
 						if v32 != 0 {
 							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 40, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = v54

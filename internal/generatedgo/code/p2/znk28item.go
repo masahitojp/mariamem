@@ -18,7 +18,7 @@ func F__ZNK28Item_func_assoc_array_delete17func_name_cstringEv(m *base.Module, l
 	_ = mBase
 	var v4 int64
 	_ = v4
-	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18761316, 0, 8)))
+	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18763492, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v4
 	return
 }

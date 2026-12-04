@@ -38,7 +38,7 @@ func F__ZNK22Type_handler_timestamp16calc_pack_lengthEj(m *base.Module, l0 int32
 	var v13 int32
 	_ = v13
 	if base.Ui32(int32(20)) <= base.Ui32(l1) {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1<<(uint(int32(2))%32)+int32(18767936))), 0, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1<<(uint(int32(2))%32)+int32(18770112))), 0, 4)))
 		v13 = v10 + int32(4)
 	} else {
 		v13 = int32(4)

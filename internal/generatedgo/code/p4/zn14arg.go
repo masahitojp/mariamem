@@ -1774,7 +1774,7 @@ L71:
 	;
 	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v223)), 0, 4)))
 	v308 = int32(2)
-	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v225<<(uint(v308)%32)+(v108^int32(-1))<<(uint(v308)%32)+int32(16035024))), 0, 4)))
+	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v225<<(uint(v308)%32)+(v108^int32(-1))<<(uint(v308)%32)+int32(16037152))), 0, 4)))
 	v318 = base.I32_div_s(v307, v317)
 	v319 = int32(10)
 	v320 = base.I32_div_s(v318, v319)
@@ -2244,7 +2244,7 @@ L148:
 L149:
 	;
 	v615 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v565)), 0, 4)))
-	v620 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v612<<(uint(int32(2))%32)+int32(16035024))), 0, 4)))
+	v620 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v612<<(uint(int32(2))%32)+int32(16037152))), 0, 4)))
 	if v615 < v620 {
 		goto L148
 	} else {
@@ -2269,7 +2269,7 @@ L153:
 	goto L57
 L154:
 	;
-	v680 = F__Z25decimal_operation_resultsiPKcS0_(m, v675, int32(8951523), int32(8762854))
+	v680 = F__Z25decimal_operation_resultsiPKcS0_(m, v675, int32(8953159), int32(8763149))
 	mBase = m.M
 	v681 = m.ExcPending
 	if v681 != 0 {
@@ -2702,7 +2702,7 @@ L225:
 	;
 	v968 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v884)), 0, 4)))
 	v969 = int32(2)
-	v978 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v886<<(uint(v969)%32)+(v769^int32(-1))<<(uint(v969)%32)+int32(16035024))), 0, 4)))
+	v978 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v886<<(uint(v969)%32)+(v769^int32(-1))<<(uint(v969)%32)+int32(16037152))), 0, 4)))
 	v979 = base.I32_div_s(v968, v978)
 	v980 = int32(10)
 	v981 = base.I32_div_s(v979, v980)
@@ -3172,7 +3172,7 @@ L302:
 L303:
 	;
 	v1276 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1226)), 0, 4)))
-	v1281 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1273<<(uint(int32(2))%32)+int32(16035024))), 0, 4)))
+	v1281 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1273<<(uint(int32(2))%32)+int32(16037152))), 0, 4)))
 	if v1276 < v1281 {
 		goto L302
 	} else {
@@ -3197,7 +3197,7 @@ L307:
 	goto L211
 L308:
 	;
-	v1341 = F__Z25decimal_operation_resultsiPKcS0_(m, v1336, int32(8951523), int32(8762854))
+	v1341 = F__Z25decimal_operation_resultsiPKcS0_(m, v1336, int32(8953159), int32(8763149))
 	mBase = m.M
 	v1342 = m.ExcPending
 	if v1342 != 0 {

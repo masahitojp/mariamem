@@ -63,7 +63,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 		v44 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 		return v42
 	} else {
 		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 324, 1))))
@@ -78,7 +78,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 				v44 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 				return v42
 			}
 		} else {
@@ -95,7 +95,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 					v44 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 					return v42
 				}
 			} else {
@@ -130,7 +130,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 									v44 = int32(0)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 									return v42
 								}
 							} else {
@@ -153,7 +153,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 										v44 = int32(0)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 										return v42
 									}
 								}
@@ -181,7 +181,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 								v44 = int32(0)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 								return v42
 							}
 						} else {
@@ -204,7 +204,7 @@ func F_delete_tree(m *base.Module, l0 int32, l1 int32) int32 {
 									v44 = int32(0)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v44
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v44
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18539800)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18541976)
 									return v42
 								}
 							}
@@ -239,7 +239,7 @@ func F_tree_search_edge(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) 
 	var v37 int32
 	_ = v37
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v7 = int32(18539800)
+	v7 = int32(18541976)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v7
 	if v6 != v7 {
 		v12 = l1
@@ -248,7 +248,7 @@ func F_tree_search_edge(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) 
 			v17 = v12 + int32(4)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = v15
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3+v15)), 0, 4)))
-			if v20 != int32(18539800) {
+			if v20 != int32(18541976) {
 				v12 = v17
 				v15 = v20
 				continue
@@ -263,7 +263,7 @@ func F_tree_search_edge(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) 
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v24
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
-	if v29 == int32(18539800) {
+	if v29 == int32(18541976) {
 		return int32(0)
 	} else {
 		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 260, 4)))

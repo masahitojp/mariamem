@@ -130,15 +130,15 @@ func F__ZNK14Field_datetime18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_inf
 				} else {
 					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 					if v24 != v51 {
-						if v53 == int32(18767816) {
+						if v53 == int32(18769992) {
 							v62 = int32(2)
 						} else {
 							v62 = int32(4)
 						}
 						v64 = v62
 					} else {
-						if v53 != int32(18767828) {
-							if v53 == int32(18767816) {
+						if v53 != int32(18770004) {
+							if v53 == int32(18769992) {
 								v62 = int32(2)
 							} else {
 								v62 = int32(4)

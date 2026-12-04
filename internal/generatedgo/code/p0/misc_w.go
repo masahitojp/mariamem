@@ -322,21 +322,21 @@ func F___wasm_signal(m *base.Module, l0 int32) {
 			m.G0 = v7 + int32(32)
 			return
 		} else {
-			v17 = int32(18770048)
+			v17 = int32(18772224)
 			F___lock(m, v17)
 			mBase = m.M
 			v20 = l0 * int32(20)
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 18770064, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 18772240, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 28, 4))) = v21
-			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20+int32(18770076))), 0, 8)))
+			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20+int32(18772252))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+int32(16))), 0, 8))) = v27
-			v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 18770068, 8)))
+			v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 18772244, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 8))) = v29
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770048, 0, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772224, 0, 4)))
 			if int32(0) <= v33 {
 			} else {
 				for {
-					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770048, 0, 4)))
+					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772224, 0, 4)))
 					v42 = base.AtomicRmwCmpxchg32(m, v17, int32(0), v38, v38+int32(2147483647))
 					if v38 != v42 {
 						continue
@@ -363,18 +363,18 @@ func F___wasm_signal(m *base.Module, l0 int32) {
 				}
 			} else {
 				v52 = base.AtomicFence(m)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770048, 0, 4))) = int32(1)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772224, 0, 4))) = int32(1)
 				v56 = base.AtomicFence(m)
-				F___wasi_callback_signal(m, int32(8688161))
+				F___wasi_callback_signal(m, int32(8688316))
 				mBase = m.M
-				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771364, 0, 4)))
+				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 				m.T0[v60].(func(*base.Module, int32))(m, l0)
 				mBase = m.M
 				v62 = m.ExcPending
 				if v62 != 0 {
 					return
 				} else {
-					F___wasi_callback_signal(m, int32(8578662))
+					F___wasi_callback_signal(m, int32(8578681))
 					mBase = m.M
 					m.G0 = v7 + int32(32)
 					return
@@ -423,13 +423,13 @@ func F_wait_for_free_space(m *base.Module, l0 int32, l1 int32) {
 			return
 		} else {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = int64(2576980377660)
-			F_my_printf_error(m, int32(20), int32(8501945), int32(2116), v6)
+			F_my_printf_error(m, int32(20), int32(8501964), int32(2116), v6)
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {
 				return
 			} else {
-				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18491900, 0, 4)))
+				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18494076, 0, 4)))
 				m.T0[v38].(func(*base.Module, int32))(m, int32(60))
 				mBase = m.M
 				v40 = m.ExcPending
@@ -444,7 +444,7 @@ func F_wait_for_free_space(m *base.Module, l0 int32, l1 int32) {
 	} else {
 		v26 = base.I32_rem_s(l1, int32(10))
 		if v26 != 0 {
-			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18491900, 0, 4)))
+			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18494076, 0, 4)))
 			m.T0[v38].(func(*base.Module, int32))(m, int32(60))
 			mBase = m.M
 			v40 = m.ExcPending
@@ -456,13 +456,13 @@ func F_wait_for_free_space(m *base.Module, l0 int32, l1 int32) {
 			}
 		} else {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = int64(2576980377660)
-			F_my_printf_error(m, int32(20), int32(8501945), int32(2116), v6)
+			F_my_printf_error(m, int32(20), int32(8501964), int32(2116), v6)
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {
 				return
 			} else {
-				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18491900, 0, 4)))
+				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18494076, 0, 4)))
 				m.T0[v38].(func(*base.Module, int32))(m, int32(60))
 				mBase = m.M
 				v40 = m.ExcPending
@@ -676,9 +676,9 @@ L2:
 	goto L1
 L3:
 	;
-	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27458064, 0, 1))))
-	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18549393, 0, 1))))
-	v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18549392, 0, 1))))
+	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27460240, 0, 1))))
+	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18551569, 0, 1))))
+	v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18551568, 0, 1))))
 	if l2 != 0 {
 		goto L5
 	} else {
@@ -1457,7 +1457,7 @@ func F_wolfCrypt_Cleanup(m *base.Module) int32 {
 	_ = v27
 	v1 = int32(0)
 	v4 = int32(1)
-	v6 = base.AtomicRmwSub32(m, int32(18995960), v1, v4)
+	v6 = base.AtomicRmwSub32(m, int32(18998136), v1, v4)
 	v8 = v6 - v4
 	if v8 == v4 {
 		v12 = F_wc_LoggingCleanup(m)
@@ -1465,12 +1465,12 @@ func F_wolfCrypt_Cleanup(m *base.Module) int32 {
 		if v15 != 0 {
 			return int32(0)
 		} else {
-			v18 = base.AtomicRmwSub32(m, int32(18995960), int32(0), int32(1))
+			v18 = base.AtomicRmwSub32(m, int32(18998136), int32(0), int32(1))
 			return v12
 		}
 	} else {
 		if v8 < int32(0) {
-			v25 = base.AtomicRmwAdd32(m, int32(18995960), int32(0), int32(1))
+			v25 = base.AtomicRmwAdd32(m, int32(18998136), int32(0), int32(1))
 			v27 = int32(-1007)
 		} else {
 			v27 = v1
@@ -7786,7 +7786,7 @@ func F_wt_resource_create(m *base.Module, l0 int32) {
 	_ = v162
 	var v163 int32
 	_ = v163
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16001360, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
 	v4 = l0 + v3
 	base.MemoryFill(m, v4, int32(0), int32(184))
 	v8 = int32(24)

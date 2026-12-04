@@ -2401,8 +2401,8 @@ func F_wolfSSL_ASN1_UTCTIME_print(m *base.Module, l0 int32, l1 int32) int32 {
 						} else {
 							v28 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 1))) = uint8(v28)
-							v31 = int32(15927960)
-							v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15927960, 0, 8)))
+							v31 = int32(15930088)
+							v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15930088, 0, 8)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 8))) = v32
 							v34 = int32(8)
 							v35, v35__h = base.Simd_p_fx119(m, v31, v34, v8)
@@ -2429,8 +2429,8 @@ func F_wolfSSL_ASN1_UTCTIME_print(m *base.Module, l0 int32, l1 int32) int32 {
 				} else {
 					v28 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 1))) = uint8(v28)
-					v31 = int32(15927960)
-					v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15927960, 0, 8)))
+					v31 = int32(15930088)
+					v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15930088, 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 8))) = v32
 					v34 = int32(8)
 					v35, v35__h = base.Simd_p_fx119(m, v31, v34, v8)

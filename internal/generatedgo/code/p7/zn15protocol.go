@@ -148,7 +148,7 @@ func F__ZN15Protocol_binary10store_timeEP13st_mysql_timei(m *base.Module, l0 int
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))) = uint8(v44)
 	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
 	if l2 != int32(39) {
-		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l2)<<(uint(int32(3))%32))), 18548192, 4)))
+		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-l2)<<(uint(int32(3))%32))), 18550368, 4)))
 		v54 = base.I32_rem_s(v46, v53)
 		v55 = v46 - v54
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v55

@@ -60,12 +60,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIK9page_id_t11page_recv_tEENS_19__map_v
 		}
 		if l1 == int32(0) {
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v18 == int32(0) {
 			} else {
 				v22 = F_malloc_usable_size(m, l1)
 				mBase = m.M
-				v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+				v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 			}
 		}
 		F_dlfree(m, l1)
@@ -122,12 +122,12 @@ func F__ZNSt3__26__treeINS_12__value_typeIjjEENS_19__map_value_compareIjS2_NS_4l
 		}
 		if l1 == int32(0) {
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v18 == int32(0) {
 			} else {
 				v22 = F_malloc_usable_size(m, l1)
 				mBase = m.M
-				v25 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v22))
+				v25 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v22))
 			}
 		}
 		F_dlfree(m, l1)

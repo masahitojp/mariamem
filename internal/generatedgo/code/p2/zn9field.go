@@ -312,7 +312,7 @@ func F__ZN9Field_bit11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 int
 			v158 = v143
 		}
 		if v158&int32(30) != 0 {
-			v163 = F__Z25decimal_operation_resultsiPKcS0_(m, v158, int32(8951523), int32(8762854))
+			v163 = F__Z25decimal_operation_resultsiPKcS0_(m, v158, int32(8953159), int32(8763149))
 			mBase = m.M
 			v164 = m.ExcPending
 			if v164 != 0 {
@@ -915,7 +915,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 						} else {
 							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 							v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4)))
-							v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533677), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+							v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 							mBase = m.M
 							v61 = m.ExcPending
 							if v61 != 0 {
@@ -1116,7 +1116,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 					} else {
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4)))
-						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533677), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 						mBase = m.M
 						v61 = m.ExcPending
 						if v61 != 0 {
@@ -1399,7 +1399,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 					} else {
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4)))
-						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533677), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 						mBase = m.M
 						v61 = m.ExcPending
 						if v61 != 0 {
@@ -2132,7 +2132,7 @@ func F__ZN9field_strD0Ev(m *base.Module, l0 int32) {
 	var v46 int32
 	_ = v46
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16826980)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829156)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 428, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -2177,7 +2177,7 @@ func F__ZN9field_strD0Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 					v39 = F_delete_tree(m, l0+int32(36), int32(0))
 					mBase = m.M
 					v40 = m.ExcPending
@@ -2199,7 +2199,7 @@ func F__ZN9field_strD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 				v39 = F_delete_tree(m, l0+int32(36), int32(0))
 				mBase = m.M
 				v40 = m.ExcPending
@@ -2244,7 +2244,7 @@ func F__ZN9field_strD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 				v39 = F_delete_tree(m, l0+int32(36), int32(0))
 				mBase = m.M
 				v40 = m.ExcPending
@@ -2266,7 +2266,7 @@ func F__ZN9field_strD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 			v39 = F_delete_tree(m, l0+int32(36), int32(0))
 			mBase = m.M
 			v40 = m.ExcPending
@@ -2321,7 +2321,7 @@ func F__ZN9field_strD2Ev(m *base.Module, l0 int32) int32 {
 	var v48 int32
 	_ = v48
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16826980)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829156)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 428, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -2366,7 +2366,7 @@ func F__ZN9field_strD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 					v41 = F_delete_tree(m, l0+int32(36), int32(0))
 					mBase = m.M
 					v42 = m.ExcPending
@@ -2388,7 +2388,7 @@ func F__ZN9field_strD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 				v41 = F_delete_tree(m, l0+int32(36), int32(0))
 				mBase = m.M
 				v42 = m.ExcPending
@@ -2433,7 +2433,7 @@ func F__ZN9field_strD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 				v41 = F_delete_tree(m, l0+int32(36), int32(0))
 				mBase = m.M
 				v42 = m.ExcPending
@@ -2455,7 +2455,7 @@ func F__ZN9field_strD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16827476)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16829652)
 			v41 = F_delete_tree(m, l0+int32(36), int32(0))
 			mBase = m.M
 			v42 = m.ExcPending

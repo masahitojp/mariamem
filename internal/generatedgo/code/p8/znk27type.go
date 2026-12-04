@@ -39,7 +39,7 @@ func F__ZNK27Type_handler_decimal_result11sort_lengthEP3THDPK19Type_std_attribut
 	v15 = base.I32_div_s(v13, v14)
 	v16 = int32(-36)
 	v18 = int32(2)
-	v21 = int32(16035104)
+	v21 = int32(16037232)
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15*v16+v13<<(uint(v18)%32)+v21)), 0, 4)))
 	v25 = base.I32_div_u_s(v6, v14)
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25*v16+v6<<(uint(v18)%32)+v21)), 0, 4)))
@@ -178,7 +178,7 @@ func F__ZNK27Type_handler_decimal_result34Item_sum_hybrid_fix_length_and_decEP15
 	_ = v4
 	var v7 int32
 	_ = v7
-	v4 = F__ZN15Item_sum_hybrid26fix_length_and_dec_numericEPK12Type_handler(m, l1, int32(18767708))
+	v4 = F__ZN15Item_sum_hybrid26fix_length_and_dec_numericEPK12Type_handler(m, l1, int32(18769884))
 	v7 = m.ExcPending
 	if v7 != 0 {
 		return int32(0)

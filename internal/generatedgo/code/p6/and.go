@@ -167,7 +167,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 				v166 = F___pthread_mutex_unlock(m, v121)
 				mBase = m.M
 				v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
-				v170 = F_lf_hash_delete(m, int32(18997708), v168, l1, int32(12))
+				v170 = F_lf_hash_delete(m, int32(18999884), v168, l1, int32(12))
 				mBase = m.M
 				v171 = m.ExcPending
 				if v171 != 0 {
@@ -176,7 +176,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 					return base.B2i32(v170 == int32(-1))
 				}
 			} else {
-				v63 = F_lf_pinbox_get_pins(m, int32(18997728))
+				v63 = F_lf_pinbox_get_pins(m, int32(18999904))
 				mBase = m.M
 				v66 = m.ExcPending
 				if v66 != 0 {
@@ -249,7 +249,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 						v166 = F___pthread_mutex_unlock(m, v121)
 						mBase = m.M
 						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
-						v170 = F_lf_hash_delete(m, int32(18997708), v168, l1, int32(12))
+						v170 = F_lf_hash_delete(m, int32(18999884), v168, l1, int32(12))
 						mBase = m.M
 						v171 = m.ExcPending
 						if v171 != 0 {

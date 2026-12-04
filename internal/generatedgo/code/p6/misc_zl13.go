@@ -132,7 +132,7 @@ func F__ZL13find_bookmarkPKcS0_i(m *base.Module, l0 int32, l1 int32, l2 int32) i
 			m.G0 = v21
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = l1
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8714276)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8714431)
 			v29 = v21 + int32(1)
 			v32 = m.G0
 			v34 = v32 - int32(16)
@@ -205,7 +205,7 @@ func F__ZL13find_bookmarkPKcS0_i(m *base.Module, l0 int32, l1 int32, l2 int32) i
 		}
 		v103 = int32(base.Ui32(l2)>>(uint(int32(8))%32))&int32(128) | l2&int32(127)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 0, 1))) = uint8(v103)
-		v106 = F_my_hash_search(m, int32(27476144), v96, v93)
+		v106 = F_my_hash_search(m, int32(27478320), v96, v93)
 		mBase = m.M
 		v109 = m.ExcPending
 		if v109 != 0 {
@@ -227,9 +227,9 @@ func F__ZL13fix_server_idP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 	var v7 int32
 	_ = v7
 	if l2 == int32(2) {
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401232, 0, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403408, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2352, 4))) = v7
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27395832, 0, 4))) = v7
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398008, 0, 4))) = v7
 	} else {
 	}
 	return int32(0)

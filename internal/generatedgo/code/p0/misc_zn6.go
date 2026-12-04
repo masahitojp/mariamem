@@ -254,7 +254,7 @@ func F__ZN6String6appendEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 in
 					}
 				}
 			} else {
-				if v21 == int32(18519724) {
+				if v21 == int32(18521900) {
 					v154 = l0 + int32(4)
 					v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 					v156 = v155 + l2
@@ -347,7 +347,7 @@ func F__ZN6String6appendEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 in
 							}
 						}
 					} else {
-						if l3 == int32(18519724) {
+						if l3 == int32(18521900) {
 							v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 84, 4)))
 							v37 = base.I32_rem_u_s(l2, v36)
 							if v37 == int32(0) {
@@ -431,7 +431,7 @@ func F__ZN6String6appendEPKcmPK15charset_info_st(m *base.Module, l0 int32, l1 in
 										m.G0 = v17 + int32(16)
 										return v182
 									} else {
-										v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+										v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 										v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 1))))
 										if v57 == int32(1) {
 											v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))

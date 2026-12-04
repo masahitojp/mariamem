@@ -1,7 +1,7 @@
 {
   "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af",
   "compiled_guest_source_scope": "MariaDB 12.3.4 B1 native-wire guest, existing WASIX owners, prepared UCA and lexer, bundled PCRE2 10.49",
-  "guest_sha256": "8e10bc39d017a18dd6043c0e77678cf2061486a3006c5ab236d8e1df2e4b1bb0",
+  "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
   "prepared_source": {
     "guest_input": {
       "candidate": "MariaDB 12.3.4",
@@ -219,10 +219,11 @@
       "wasm/prepared_api.inc": "1016496a2f431cb648bb13501996b960c1300b5b20a4501c371d8754a3c97e45",
       "wasm/prepared_auth_keys.inc": "3a7ffe8899bdc4f45243e35347155221cd1373d6856fa9d6bcdf2be7e26df4af",
       "wasm/resident.inc": "f26c16193e6ac48a17d0a5ccebbd78dc889118f34e6056c1348f9b6a1c142643",
-      "wasm/routine_bootstrap.inc": "faecba66b2bd271b370a373317fc9f33809d539c9818d0a92f69cf434ee0d18b",
+      "wasm/routine_bootstrap.inc": "06ea17014f369cc9c3407b68754c09a4fa40f9a0fce39b64ff19e1f61cad3b23",
       "wasm/routine_schema_sql.inc": "2b4f6cd41edf8359b1a2523bcd1d34ac4246209d84d5f494c589e9784560f4d1",
       "wasm/snapshot_fs.inc": "017551d0daef7718edf3e58ada1a50686b098e7d3d9be7023398c40a69ec22bd",
       "wasm/startup_timing.inc": "03b744cdd3164b821a2852aef06cc1419ec88b82e4fecc191edbe510ec0749f2",
+      "wasm/stat_schema_sql.inc": "a17e120deb3fbb16a2af9796c4913c3df7be73ca99dfec359dd2ae352aec2777",
       "wasm/wire_api.inc": "d1f20b50ca23f470873d383513d8f927e85ece2173dec65f8ea6a9f24b31c24a"
     },
     "native_glue": {
@@ -289,11 +290,12 @@
       "prepared_auth_keys.inc": "3a7ffe8899bdc4f45243e35347155221cd1373d6856fa9d6bcdf2be7e26df4af",
       "prepared_source_patch.json": "59ae2e658478cfe03a67587f74b51103ba9917b1a0f295b2bb7d230dd6c736e9",
       "resident.inc": "f26c16193e6ac48a17d0a5ccebbd78dc889118f34e6056c1348f9b6a1c142643",
-      "routine_bootstrap.inc": "faecba66b2bd271b370a373317fc9f33809d539c9818d0a92f69cf434ee0d18b",
+      "routine_bootstrap.inc": "06ea17014f369cc9c3407b68754c09a4fa40f9a0fce39b64ff19e1f61cad3b23",
       "routine_schema.json": "68da307fd6193cd2f2a1a4be6a45ff9610e96a6b5b09ec7456803de3474a9224",
       "snapshot_fs.inc": "017551d0daef7718edf3e58ada1a50686b098e7d3d9be7023398c40a69ec22bd",
       "source.patch": "0826197caa46c8d1e389e9883e752749b99eb84a56b0afee48b7ba6dd2465288",
       "startup_timing.inc": "03b744cdd3164b821a2852aef06cc1419ec88b82e4fecc191edbe510ec0749f2",
+      "stat_schema.json": "0476c29b559bdf0648491c676beeab942944426837956cbfcc27b3ed644c52d7",
       "test-auth-keypair.json": "5f5d6458175ab6151da27957c67e8304f14e42e680d85abbc49b979d54fa21be",
       "wire_core.inc": "c2d26e0829967fa916498046d9a88f7042677ea6c8ebcb7ab67055612ab38d7a"
     },
@@ -422,6 +424,18 @@
       },
       "selection": "existing-default-with-existing-clamps"
     },
+    "stat_schema": {
+      "header": "wasm/stat_schema_sql.inc",
+      "header_sha256": "a17e120deb3fbb16a2af9796c4913c3df7be73ca99dfec359dd2ae352aec2777",
+      "metadata_sha256": "f50a19bcfbaaaa181d7e5b772ffa70c13fdf7b2346d32319e466952376d7a5b6",
+      "source_commit": "e4549ea60c98a8743ed4743d7f92174d8a0005d9",
+      "source_file_sha256": "22e23166715ef17156ae2c6e2d8ae20a699ee5c6192cedfd85a367e22e39893d",
+      "tables_ddl_sha256": {
+        "column_stats": "c332cab80c441d66feb9c6bc758536d9677239b99af6d9cb553eab9a783d0ead",
+        "index_stats": "de129c0d0a47c1079cd59ef31ce7ffd1f823bc015336024c4bb94ce0f25ef182",
+        "table_stats": "6532c368ea2e6b57d7edb681be93d6a5d3865e6b4df294bcc086c91aa04b9e40"
+      }
+    },
     "uca_prepared": {
       "contract": "prepared-uca1400-v1",
       "header": "strings/mariamem_uca_prepared.h",
@@ -441,7 +455,7 @@
   "toolchain": {
     "archives_sha256": {
       "binaryen": "02ac4342e030c85a1849f3d0094c04cfa04c9ec11e5978f70349a588a659eac5",
-      "converter": "1adc74bb1594ed1d300d9382b9da27402728939fc021024d977e9c98afd2467f",
+      "converter": "0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192",
       "icu": "ac68372cf4a976e6a206858fd9b28c68e49d37d650b9b8653270038a6e7bc174",
       "llvm": "cfb31bfc713ef453248bf5bd026312f838ad6c52c25623e987cb6a340f3050d4",
       "sysroot": "8c54240afabda1106c19f284bdfff77f29932caa55f82756f87d01f69ffd50f4",
@@ -467,7 +481,7 @@
       "TZ": "UTC"
     },
     "host": "linux-arm64",
-    "pins_sha256": "fee780309797b772691105cd7309c51492ea1d4898c29d1c4f86997528f05076",
+    "pins_sha256": "f3d9cb20d91f461c4b9a8eb71aeaab996711ac2f852a9e863f718e87d87058ac",
     "sysroot": {
       "entries": 4985,
       "inventory_sha256": "ec9f4eec4cc3f5d019531a8b3d6dbfb524b2661ba5a2046b9d8ce89378bf29dc"
@@ -483,10 +497,16 @@
       "wasixcc": "wasixcc 0.4.7"
     }
   },
-  "source_commit": "619aa7f6f9bcfd2771a6b91e4a6c555437ff8526",
-  "guest_size": 21988436,
-  "linked_guest_sha256": "764393a3dcf632d0573727cd8eaeb7c3f9db3b278ebf8b30ef9732cb3dfc5a78",
-  "repetitions": 2,
+  "source_commit": "383cc3183232faa3c2707b2920f1efc4c085c27a",
+  "guest_size": 21991721,
+  "linked_guest_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
+  "repetitions": [
+    {
+      "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
+      "linked_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
+      "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af"
+    }
+  ],
   "completed": true,
   "full_guest_regeneration": "PASS: two fresh Linux arm64 source builds produced identical linked and optimized WASM. Both-OS CI qualification pending.",
   "ci_evidence": null,

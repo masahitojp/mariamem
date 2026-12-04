@@ -216,7 +216,7 @@ L11:
 	goto L22
 L12:
 	;
-	v9 = int32(27585408)
+	v9 = int32(27587584)
 	goto L18
 L15:
 	;
@@ -231,7 +231,7 @@ L17:
 	goto L16
 L18:
 	;
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 0, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
 	switch v16&int32(2147483647) - int32(2147483646) {
 	case 0:
 		v28 = int32(6)
@@ -259,7 +259,7 @@ L21:
 L22:
 	;
 	v36 = int32(0)
-	v40 = base.AtomicRmwCmpxchg32(m, int32(27585408), v36, v36, int32(2147483647))
+	v40 = base.AtomicRmwCmpxchg32(m, int32(27587584), v36, v36, int32(2147483647))
 	goto L26
 L23:
 	;
@@ -297,7 +297,7 @@ L31:
 	}
 L32:
 	;
-	v46 = F___pthread_mutex_unlock(m, int32(27585536))
+	v46 = F___pthread_mutex_unlock(m, int32(27587712))
 	mBase = m.M
 	goto L35
 L33:
@@ -311,7 +311,7 @@ L34:
 L35:
 	;
 	v49 = int32(0)
-	v53 = base.AtomicRmwCmpxchg32(m, int32(27585408), v49, v49, int32(2147483647))
+	v53 = base.AtomicRmwCmpxchg32(m, int32(27587584), v49, v49, int32(2147483647))
 	goto L39
 L38:
 	;
@@ -324,7 +324,7 @@ L41:
 	goto L38
 L42:
 	;
-	F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(27585408))
+	F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(27587584))
 	mBase = m.M
 	v62 = m.ExcPending
 	if v62 != 0 {
@@ -337,7 +337,7 @@ L43:
 	goto L44
 L44:
 	;
-	v64 = F___pthread_mutex_lock(m, int32(27585536))
+	v64 = F___pthread_mutex_lock(m, int32(27587712))
 	mBase = m.M
 	v66 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(128), 4)))))
 	if v66 != 0 {
@@ -367,15 +367,15 @@ L48:
 	goto L29
 L49:
 	;
-	v76 = int32(27585408)
+	v76 = int32(27587584)
 	goto L53
 L52:
 	;
 	goto L1
 L53:
 	;
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 4, 4)))
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 0, 4)))
+	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
+	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
 	v88 = int32(1)
 	v92 = v87 & int32(2147483647)
 	if v92 != v88 {
@@ -445,12 +445,12 @@ L65:
 	goto L82
 L66:
 	;
-	v115 = F___pthread_mutex_unlock(m, int32(27585536))
+	v115 = F___pthread_mutex_unlock(m, int32(27587712))
 	mBase = m.M
 	goto L67
 L67:
 	;
-	v116 = int32(27585408)
+	v116 = int32(27587584)
 	goto L73
 L68:
 	;
@@ -472,7 +472,7 @@ L72:
 	goto L71
 L73:
 	;
-	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 0, 4)))
+	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
 	switch v123&int32(2147483647) - int32(2147483646) {
 	case 0:
 		v135 = int32(6)
@@ -499,7 +499,7 @@ L76:
 	goto L74
 L77:
 	;
-	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(27585408))
+	F__ZN9srw_lock_ILb1EE7rd_waitEv(m, int32(27587584))
 	mBase = m.M
 	v143 = m.ExcPending
 	if v143 != 0 {
@@ -512,7 +512,7 @@ L78:
 	goto L79
 L79:
 	;
-	v145 = F___pthread_mutex_lock(m, int32(27585536))
+	v145 = F___pthread_mutex_lock(m, int32(27587712))
 	mBase = m.M
 	v147 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(128), 4)))))
 	if v147 != 0 {
@@ -559,7 +559,7 @@ L89:
 	}
 L90:
 	;
-	v164 = F___pthread_mutex_unlock(m, int32(27585536))
+	v164 = F___pthread_mutex_unlock(m, int32(27587712))
 	mBase = m.M
 	goto L93
 L91:
@@ -599,7 +599,7 @@ L101:
 	goto L102
 L102:
 	;
-	v180 = F___pthread_mutex_lock(m, int32(27585536))
+	v180 = F___pthread_mutex_lock(m, int32(27587712))
 	mBase = m.M
 	goto L6
 L103:
@@ -708,7 +708,7 @@ L124:
 	goto L122
 L125:
 	;
-	v240 = int32(27585408)
+	v240 = int32(27587584)
 	goto L129
 L126:
 	;
@@ -718,8 +718,8 @@ L128:
 	goto L126
 L129:
 	;
-	v250 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 4, 4)))
-	v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585408, 0, 4)))
+	v250 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
+	v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
 	v252 = int32(1)
 	v256 = v251 & int32(2147483647)
 	if v256 != v252 {
@@ -793,9 +793,9 @@ func F__ZN10lock_sys_t7wr_lockEv(m *base.Module) {
 	var v16 int32
 	_ = v16
 	v5 = int32(0)
-	v9 = base.AtomicRmwCmpxchg32(m, int32(27585408), v5, v5, int32(2147483647))
+	v9 = base.AtomicRmwCmpxchg32(m, int32(27587584), v5, v5, int32(2147483647))
 	if v9 != 0 {
-		F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(27585408))
+		F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(27587584))
 		v16 = m.ExcPending
 		if v16 != 0 {
 			return

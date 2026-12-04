@@ -7,7 +7,7 @@ import (
 )
 
 func F__ZNK8MDL_lock15MDL_object_lock33incompatible_waiting_types_bitmapEv(m *base.Module, l0 int32) int32 {
-	return int32(16941792)
+	return int32(16943968)
 }
 func F__ZNK8MDL_lock15MDL_scoped_lock17conflicting_locksEPK10MDL_ticket(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M
@@ -80,7 +80,7 @@ func F__ZNK8MDL_lock9Fast_road5closeE13enum_mdl_type(m *base.Module, l0 int32, l
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 		if v12 == int32(0) {
 		} else {
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 			if v16 == int32(0) {
 			} else {
 				v23 = int32(0)
@@ -131,7 +131,7 @@ func F__ZNK8MDL_lock9Fast_road5closeE13enum_mdl_type(m *base.Module, l0 int32, l
 					v84 = F___pthread_mutex_unlock(m, v29)
 					mBase = m.M
 					v86 = v23 + int32(1)
-					v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749044, 0, 4)))
+					v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751220, 0, 4)))
 					if base.Ui32(v86) < base.Ui32(v88) {
 						v23 = v86
 						continue

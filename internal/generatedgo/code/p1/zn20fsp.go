@@ -92,12 +92,12 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 		m.G0 = v7
 		if v16 == int32(0) {
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v24 == int32(0) {
 			} else {
 				v28 = F_malloc_usable_size(m, v16)
 				mBase = m.M
-				v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+				v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 			}
 		}
 		F_dlfree(m, v16)
@@ -120,12 +120,12 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 			m.G0 = v7
 			if v16 == int32(0) {
 			} else {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v24 == int32(0) {
 				} else {
 					v28 = F_malloc_usable_size(m, v16)
 					mBase = m.M
-					v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+					v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 				}
 			}
 			F_dlfree(m, v16)
@@ -246,7 +246,7 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 							}
 						}
 					} else {
-						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683714))
+						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683869))
 						mBase = m.M
 						v53 = m.ExcPending
 						if v53 != 0 {

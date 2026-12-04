@@ -560,7 +560,7 @@ func F__Z28compare_table_with_partitionP3THDP5TABLES2_P17partition_elementj(m *b
 	base.Simd_p_v128_store(m, v23, int32(3296), v27, v27__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3332, 4))) = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3316, 4))) = v23 + int32(3312)
-	v35 = int32(18584248)
+	v35 = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3312, 4))) = v35
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3344, 4))) = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3328, 4))) = v23 + int32(3324)
@@ -608,7 +608,7 @@ func F__Z28compare_table_with_partitionP3THDP5TABLES2_P17partition_elementj(m *b
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 1308, 1))) = uint8(v6)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 584, 8))) = v17
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 591, 4))) = v6
-	v143 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16784344, 0, 8)))
+	v143 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16786520, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 60, 8))) = v143
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 52, 8))) = v143
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 44, 8))) = v143
@@ -624,7 +624,7 @@ L1:
 	base.MemoryFill(m, v23+int32(3496), v150, v155)
 	v157 = int32(11)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3716, 4))) = v157
-	v159 = int32(8777238)
+	v159 = int32(8777533)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 3712, 4))) = v159
 	v161, v161__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v23, int32(3720), v161, v161__h)
@@ -860,7 +860,7 @@ L21:
 	}
 L22:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 48, 4))) = int32(8730597)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 48, 4))) = int32(8730822)
 	F_my_error(m, int32(1731), int32(0), v23+int32(48))
 	mBase = m.M
 	v346 = m.ExcPending
@@ -1199,9 +1199,9 @@ L64:
 	v552 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v479)), 24, 8)))
 	v554 = int64(32)
 	v557 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v493)), 40, 8)))
-	v564 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18483244, 0, 4)))
+	v564 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485420, 0, 4)))
 	v565 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v564)), 4, 4)))
-	v566 = m.T0[v565].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18483136), base.I32_wrap_i64(v552), base.I32_wrap_i64(int64(base.Ui64(v552)>>(uint(v554)%64))), base.I32_wrap_i64(v557), base.I32_wrap_i64(int64(base.Ui64(v557)>>(uint(v554)%64))), int32(0))
+	v566 = m.T0[v565].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v552), base.I32_wrap_i64(int64(base.Ui64(v552)>>(uint(v554)%64))), base.I32_wrap_i64(v557), base.I32_wrap_i64(int64(base.Ui64(v557)>>(uint(v554)%64))), int32(0))
 	mBase = m.M
 	v567 = m.ExcPending
 	if v567 != 0 {
@@ -1778,7 +1778,7 @@ L155:
 	goto L13
 L156:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 32, 4))) = int32(8764601)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 32, 4))) = int32(8764896)
 	F_my_error(m, int32(1731), int32(0), v23+int32(32))
 	mBase = m.M
 	v1007 = m.ExcPending
@@ -1805,7 +1805,7 @@ L159:
 	goto L13
 L160:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 4))) = int32(8750689)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 4))) = int32(8750914)
 	F_my_error(m, int32(1731), int32(0), v23+int32(16))
 	mBase = m.M
 	v1018 = m.ExcPending
@@ -1832,7 +1832,7 @@ L163:
 	goto L13
 L164:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(8729401)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(8729626)
 	F_my_error(m, int32(1731), int32(0), v23)
 	mBase = m.M
 	v1027 = m.ExcPending
@@ -1895,7 +1895,7 @@ L173:
 	goto L174
 L174:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1030)), 16, 4))) = int32(8731338)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1030)), 16, 4))) = int32(8731563)
 	v1047 = v1030 + int32(16) | int32(4)
 	v1048 = int32(2)
 	goto L171
@@ -1915,7 +1915,7 @@ L176:
 	goto L181
 L177:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1047)), 0, 4))) = int32(8731392)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1047)), 0, 4))) = int32(8731617)
 	v1058 = v1048
 	goto L176
 L178:
@@ -1998,25 +1998,25 @@ func F__Z28fil_space_destroy_crypt_dataPP17fil_space_crypt_t(m *base.Module, l0 
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 		if v7 == int32(0) {
 		} else {
-			v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27587024, 0, 1))))
+			v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27589200, 0, 1))))
 			if v11 == int32(0) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
 				v25 = v7
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+int32(100))), 0, 4)))
 				if v25 == int32(0) {
 				} else {
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v40 == int32(0) {
 					} else {
 						v44 = F_malloc_usable_size(m, v25)
 						mBase = m.M
-						v47 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v44))
+						v47 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v44))
 					}
 				}
 				F_dlfree(m, v25)
 				mBase = m.M
 			} else {
-				v16 = int32(27586872)
+				v16 = int32(27589048)
 				v17 = F___pthread_mutex_lock(m, v16)
 				mBase = m.M
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
@@ -2030,12 +2030,12 @@ func F__Z28fil_space_destroy_crypt_dataPP17fil_space_crypt_t(m *base.Module, l0 
 					v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+int32(100))), 0, 4)))
 					if v25 == int32(0) {
 					} else {
-						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v40 == int32(0) {
 						} else {
 							v44 = F_malloc_usable_size(m, v25)
 							mBase = m.M
-							v47 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v44))
+							v47 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v44))
 						}
 					}
 					F_dlfree(m, v25)
@@ -2109,26 +2109,26 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 	v9 = v7 - int32(16)
 	m.G0 = v9
 	v11 = int32(1)
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 	if v13 != 0 {
 		v77 = v11
 		m.G0 = v9 + int32(16)
 		return v77
 	} else {
-		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456933, 0, 1))))
+		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459109, 0, 1))))
 		if v15 == int32(0) {
 			v19 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456933, 0, 1))) = uint8(v19)
+			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459109, 0, 1))) = uint8(v19)
 			v23 = F_wolfSSL_OPENSSL_init_ssl(m, int64(0), int32(0))
 			mBase = m.M
 			v26 = m.ExcPending
 			if v26 != 0 {
 				return int32(0)
 			} else {
-				v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456934, 0, 1))))
+				v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459110, 0, 1))))
 				if v28 == int32(0) {
 					v32 = int32(1)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456934, 0, 1))) = uint8(v32)
+					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459110, 0, 1))) = uint8(v32)
 				} else {
 				}
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -2150,13 +2150,13 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 						} else {
 							v58 = int32(16406)
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749928, 0, 4))) = v58
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
 						v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
 						v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749908, 0, 4))) = v68
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = v49
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = v49
 						v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4))) = v73
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = v73
 						v77 = v47
 						m.G0 = v9 + int32(16)
 						return v77
@@ -2185,13 +2185,13 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 								} else {
 									v58 = int32(16406)
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749928, 0, 4))) = v58
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
 								v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
 								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749908, 0, 4))) = v68
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = v49
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = v49
 								v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4))) = v73
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = v73
 								v77 = v47
 								m.G0 = v9 + int32(16)
 								return v77
@@ -2199,7 +2199,7 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 						} else {
 							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v42
-							F__Z15sql_print_errorPKcz(m, int32(8837669), v9)
+							F__Z15sql_print_errorPKcz(m, int32(8839399), v9)
 							mBase = m.M
 							v46 = m.ExcPending
 							if v46 != 0 {
@@ -2214,10 +2214,10 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456934, 0, 1))))
+			v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459110, 0, 1))))
 			if v28 == int32(0) {
 				v32 = int32(1)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27456934, 0, 1))) = uint8(v32)
+				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459110, 0, 1))) = uint8(v32)
 			} else {
 			}
 			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -2239,13 +2239,13 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 					} else {
 						v58 = int32(16406)
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749928, 0, 4))) = v58
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
 					v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
 					v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749908, 0, 4))) = v68
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = v49
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = v49
 					v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4))) = v73
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = v73
 					v77 = v47
 					m.G0 = v9 + int32(16)
 					return v77
@@ -2274,13 +2274,13 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 							} else {
 								v58 = int32(16406)
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749928, 0, 4))) = v58
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
 							v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
 							v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749908, 0, 4))) = v68
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749932, 0, 4))) = v49
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4))) = v49
 							v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749904, 0, 4))) = v73
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = v73
 							v77 = v47
 							m.G0 = v9 + int32(16)
 							return v77
@@ -2288,7 +2288,7 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 					} else {
 						v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v42
-						F__Z15sql_print_errorPKcz(m, int32(8837669), v9)
+						F__Z15sql_print_errorPKcz(m, int32(8839399), v9)
 						mBase = m.M
 						v46 = m.ExcPending
 						if v46 != 0 {

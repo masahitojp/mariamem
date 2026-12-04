@@ -29,7 +29,7 @@ func F__ZN14Sys_var_plugin20session_save_defaultEP3THDP7set_var(m *base.Module, 
 	var v13 int32
 	_ = v13
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27400680))), 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(27402856))), 0, 4)))
 	if v7 == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = int32(0)
 		return

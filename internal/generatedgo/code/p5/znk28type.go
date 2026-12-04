@@ -75,5 +75,5 @@ func F__ZNK28Type_handler_temporal_result36subquery_type_allows_materializationE
 	}
 }
 func F__ZNK28Type_handler_temporal_result4versEv(m *base.Module, l0 int32) int32 {
-	return int32(18767996)
+	return int32(18770172)
 }

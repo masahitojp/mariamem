@@ -769,8 +769,8 @@ L76:
 	v308 = int32(11)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 124, 1))) = uint8(v308)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 88, 4))) = int32(21)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 108, 4))) = int32(15940404)
-	v321 = F_GetASN_Items(m, int32(15940416), v22+int32(16), int32(4), int32(1), l4, v22+int32(12), l6)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 108, 4))) = int32(15942532)
+	v321 = F_GetASN_Items(m, int32(15942544), v22+int32(16), int32(4), int32(1), l4, v22+int32(12), l6)
 	mBase = m.M
 	if v321 != 0 {
 		goto L78
@@ -907,7 +907,7 @@ L91:
 	}
 L92:
 	;
-	v344 = v334*int32(24) + int32(18534464)
+	v344 = v334*int32(24) + int32(18536640)
 	v347 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v344-int32(68))), 0, 1))))
 	if v347 == int32(0) {
 		goto L83
@@ -937,14 +937,14 @@ L95:
 	v467 = int32(14)
 	v468 = int32(48)
 	v469 = int32(256)
-	v470 = int32(8801277)
+	v470 = int32(8801745)
 	goto L85
 L96:
 	;
 	v467 = int32(5)
 	v468 = int32(458)
 	v469 = int32(18)
-	v470 = int32(8802165)
+	v470 = int32(8802633)
 	goto L85
 L97:
 	;
@@ -963,7 +963,7 @@ L99:
 	v467 = int32(4)
 	v468 = int32(25)
 	v469 = int32(258)
-	v470 = int32(8802198)
+	v470 = int32(8802666)
 	goto L85
 L100:
 	;
@@ -982,7 +982,7 @@ L102:
 	v467 = int32(15)
 	v468 = int32(460)
 	v469 = int32(20)
-	v470 = int32(8801132)
+	v470 = int32(8801600)
 	goto L85
 L103:
 	;
@@ -1001,7 +1001,7 @@ L105:
 	v467 = int32(16)
 	v468 = int32(462)
 	v469 = int32(19)
-	v470 = int32(8801520)
+	v470 = int32(8801988)
 	goto L85
 L106:
 	;
@@ -1040,7 +1040,7 @@ L110:
 		v467 = int32(15)
 		v468 = int32(12)
 		v469 = v458
-		v470 = int32(8802182)
+		v470 = int32(8802650)
 		goto L85
 	default:
 		goto L83
@@ -1050,7 +1050,7 @@ L111:
 	v467 = int32(16)
 	v468 = int32(13)
 	v469 = v458
-	v470 = int32(8801780)
+	v470 = int32(8802248)
 	goto L85
 L112:
 	;
@@ -1088,8 +1088,8 @@ L116:
 L117:
 	;
 	v486 = v469 * int32(24)
-	v488 = v486 + int32(18534464)
-	v491 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v486+int32(18534400))), 0, 4)))
+	v488 = v486 + int32(18536640)
+	v491 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v486+int32(18536576))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v491)), 0, 4))) = v474
 	v496 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v488-int32(60))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v496)), 0, 4))) = v473

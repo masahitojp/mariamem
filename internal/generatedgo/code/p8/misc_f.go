@@ -2760,7 +2760,7 @@ func F_filecopy(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32
 	v13 = m.G0
 	v15 = v13 - int32(4112)
 	m.G0 = v15
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997536, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999712, 0, 4)))
 	v19 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2868, 4))))
 	if base.Ui64(l3) < base.Ui64(v19) {
 		goto L1
@@ -2993,7 +2993,7 @@ L35:
 	v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = v106
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = l4
-	F_mi_check_print_error(m, l0, int32(8696377), v15)
+	F_mi_check_print_error(m, l0, int32(8696532), v15)
 	mBase = m.M
 	v111 = m.ExcPending
 	if v111 != 0 {
@@ -3125,7 +3125,7 @@ L1:
 	}
 L2:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v30 = l1
 	goto L3
 L3:
@@ -3217,7 +3217,7 @@ L17:
 	goto L18
 L18:
 	;
-	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v92 = v75
 	goto L19
 L19:
@@ -3269,7 +3269,7 @@ L26:
 	goto L27
 L27:
 	;
-	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v133 = v131 + int32(1)
 	v143 = int32(0)
 	v144 = v122
@@ -3380,7 +3380,7 @@ L44:
 	}
 L45:
 	;
-	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v192 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v115)), 0, 1))))
 	v194 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191+v192)), 1, 1))))
 	if v194&int32(4) != 0 {
@@ -3635,7 +3635,7 @@ L7:
 	}
 L8:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519884, 0, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
 	v39 = v23
 	v40 = v5
 	v41 = v5
@@ -5002,14 +5002,14 @@ func F_free_charsets(m *base.Module) {
 	_ = v6
 	var v9 int32
 	_ = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966400, 0, 4))) = int32(0)
-	F_my_hash_free(m, int32(18933504))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968576, 0, 4))) = int32(0)
+	F_my_hash_free(m, int32(18935680))
 	mBase = m.M
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return
 	} else {
-		F_my_hash_free(m, int32(18933568))
+		F_my_hash_free(m, int32(18935744))
 		mBase = m.M
 		v9 = m.ExcPending
 		if v9 != 0 {

@@ -24,7 +24,7 @@ func F__ZN8ha_maria10start_stmtEP3THD13thr_lock_type(m *base.Module, l0 int32, l
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 992, 1))))
 	if v6 != 0 {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394480, 0, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396656, 0, 4)))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+v9<<(uint(int32(5))%32))), 7552, 4)))
 	} else {
@@ -233,7 +233,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8726086)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8726311)
 			F_my_error(m, int32(1178), int32(0), v9)
 			mBase = m.M
 			v31 = m.ExcPending

@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK8MDL_lock15MDL_backup_lock33incompatible_waiting_types_bitmapEv(m *base.Module, l0 int32) int32 {
-	return int32(16941856)
+	return int32(16944032)
 }
 func F__ZNK8MDL_lock15MDL_object_lock17conflicting_locksEPK10MDL_ticket(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M

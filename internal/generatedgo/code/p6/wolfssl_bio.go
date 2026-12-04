@@ -232,7 +232,7 @@ L25:
 	return v73 + (v69 - v68)
 }
 func F_wolfSSL_BIO_f_buffer(m *base.Module) int32 {
-	return int32(18530004)
+	return int32(18532180)
 }
 func F_wolfSSL_BIO_free(m *base.Module, l0 int32) int32 {
 	mBase := m.M
@@ -1089,7 +1089,7 @@ func F_wolfSSL_BIO_nwrite(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	}
 }
 func F_wolfSSL_BIO_s_file(m *base.Module) int32 {
-	return int32(18530588)
+	return int32(18532764)
 }
 func F_wolfSSL_BIO_set_fd(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M

@@ -998,7 +998,7 @@ L39:
 	}
 L40:
 	;
-	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539896, 0, 4)))
+	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542072, 0, 4)))
 	if base.Ui32(v115) < base.Ui32(v123) {
 		goto L39
 	} else {
@@ -1014,7 +1014,7 @@ L42:
 	goto L1
 L43:
 	;
-	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539900, 0, 4)))
+	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542076, 0, 4)))
 	if base.Ui32(v126) <= base.Ui32(v115) {
 		goto L39
 	} else {

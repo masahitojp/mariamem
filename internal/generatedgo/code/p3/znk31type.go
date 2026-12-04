@@ -65,7 +65,7 @@ func F__ZNK31Type_handler_geometrycollection21make_constructor_itemEP3THDP4ListI
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 128, 8))) = int64(4294967303)
 					v27 = int32(39)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 2))) = uint16(v27)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(17005880)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(17008056)
 					v31 = v23
 					return v31
 				}

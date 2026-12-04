@@ -20,7 +20,7 @@ func F__ZN18Json_writer_object14add_table_nameEPK13st_join_table(m *base.Module,
 	_ = v10
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v4 != 0 {
-		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8647193))
+		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8647212))
 		mBase = m.M
 		v7 = m.ExcPending
 		if v7 != 0 {
@@ -59,7 +59,7 @@ func F__ZN18Json_writer_object17add_select_numberEj(m *base.Module, l0 int32, l1
 	_ = v20
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v4 != 0 {
-		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8666938))
+		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8666957))
 		mBase = m.M
 		v9 = m.ExcPending
 		if v9 != 0 {
@@ -67,7 +67,7 @@ func F__ZN18Json_writer_object17add_select_numberEj(m *base.Module, l0 int32, l1
 		} else {
 			if l1 == int32(-1) {
 				v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-				F__ZN11Json_writer7add_strEPKc(m, v12, int32(8649255))
+				F__ZN11Json_writer7add_strEPKc(m, v12, int32(8649274))
 				mBase = m.M
 				v15 = m.ExcPending
 				if v15 != 0 {
@@ -140,7 +140,7 @@ func F__ZN18Json_writer_objectD2Ev(m *base.Module, l0 int32) int32 {
 	var v22 int32
 	_ = v22
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16257352)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v7 == int32(0) {
 		return l0

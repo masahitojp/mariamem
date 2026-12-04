@@ -67,7 +67,7 @@ func F_wolfSSL_FIPS_get_default_drbg(m *base.Module) int32 {
 	var v30 int32
 	_ = v30
 	v2, v2__h = 0x0, 0x0
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995820, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4)))
 	if v4 == int32(0) {
 		v8 = F_wolfSSL_Malloc(m, int32(40))
 		mBase = m.M
@@ -77,13 +77,13 @@ func F_wolfSSL_FIPS_get_default_drbg(m *base.Module) int32 {
 		} else {
 			if v8 == int32(0) {
 				v14 = int32(0)
-				F_WOLFSSL_ERROR_LINE(m, v14, int32(8422918), int32(20439), int32(8706683), v14)
+				F_WOLFSSL_ERROR_LINE(m, v14, int32(8422918), int32(20439), int32(8706838), v14)
 				mBase = m.M
 				v20 = m.ExcPending
 				if v20 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995820, 0, 4))) = v8
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4))) = v8
 					v30 = v8
 					return v30
 				}
@@ -92,7 +92,7 @@ func F_wolfSSL_FIPS_get_default_drbg(m *base.Module) int32 {
 				v23, v23__h = 0x0, 0x0
 				base.Simd_p_v128_store(m, v8, int32(16), v23, v23__h)
 				base.Simd_p_v128_store(m, v8, int32(0), v2, v2__h)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995820, 0, 4))) = v8
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4))) = v8
 				v30 = v8
 				return v30
 			}

@@ -23,7 +23,7 @@ func F_thd_TIME_to_gmt_sec(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	if l0 != 0 {
 		v7 = l0 + int32(2524)
 	} else {
-		v7 = int32(27401404)
+		v7 = int32(27403580)
 	}
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))

@@ -271,9 +271,9 @@ func F__ZNK31Type_handler_varchar_compressed16show_binlog_typeERK11Conv_sourceRK
 					return
 				} else {
 					if v29 != 0 {
-						v31 = int32(8678808)
+						v31 = int32(8678827)
 					} else {
-						v31 = int32(8678783)
+						v31 = int32(8678802)
 					}
 					v32 = v31
 					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4)))
@@ -294,7 +294,7 @@ func F__ZNK31Type_handler_varchar_compressed16show_binlog_typeERK11Conv_sourceRK
 					}
 				}
 			} else {
-				v32 = int32(8678808)
+				v32 = int32(8678827)
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 104, 4)))

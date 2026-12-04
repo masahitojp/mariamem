@@ -323,7 +323,7 @@ L3:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 52, 4))) = int32(0)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 40, 8))) = int64(0)
-	v37 = l5*int32(48) + int32(16213472)
+	v37 = l5*int32(48) + int32(16215600)
 	if l1 != 0 {
 		goto L5
 	} else {
@@ -1216,7 +1216,7 @@ L135:
 	goto L134
 L136:
 	;
-	v547 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v547 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v547 == int32(0) {
 		goto L135
 	} else {
@@ -1226,7 +1226,7 @@ L137:
 	;
 	v551 = F_malloc_usable_size(m, v268)
 	mBase = m.M
-	v554 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v551))
+	v554 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v551))
 	goto L135
 }
 func F_pop_dynamic(m *base.Module, l0 int32) int32 {

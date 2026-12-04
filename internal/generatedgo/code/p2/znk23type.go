@@ -60,7 +60,7 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 68, 2))))
 			v22 = v20 & int32(1)
 			if v22 != 0 {
-				v23 = int32(8951523)
+				v23 = int32(8953159)
 			} else {
 				v23 = v16
 			}
@@ -71,7 +71,7 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 8))) = int64(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v23
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v16
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16038456)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16040584)
 			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(52))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v6, int32(40), v30, v30__h)
@@ -90,13 +90,13 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 8))) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 100, 2))) = uint16(v24)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4))) = v24
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8951523)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8953159)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 139, 1))) = uint8(v29)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 138, 1))) = uint8(v24)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 136, 2))) = uint16(v24)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16037864)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16039992)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 96, 4))) = v60 | int32(32)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16044044)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16046172)
 		} else {
 		}
 		return v6
@@ -310,7 +310,7 @@ func F__ZNK23Type_handler_int_result25Item_param_set_from_valueEP3THDP10Item_par
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 108, 4))) = int32(2)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 128, 8))) = v8
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8))) = int64(957777707015)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = int32(18519836)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = int32(18522012)
 	v17 = int32(0)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 2))) = uint16(v17)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v9
@@ -346,9 +346,9 @@ func F__ZNK23Type_handler_int_result34Item_sum_hybrid_fix_length_and_decEP15Item
 		return int32(0)
 	} else {
 		if v7&int32(32) != 0 {
-			v13 = int32(18767636)
+			v13 = int32(18769812)
 		} else {
-			v13 = int32(18767576)
+			v13 = int32(18769752)
 		}
 		v14 = F__ZN15Item_sum_hybrid26fix_length_and_dec_numericEPK12Type_handler(m, l1, v13)
 		mBase = m.M
@@ -417,7 +417,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 68, 2))))
 			v22 = v20 & int32(1)
 			if v22 != 0 {
-				v23 = int32(8951523)
+				v23 = int32(8953159)
 			} else {
 				v23 = v16
 			}
@@ -428,7 +428,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 8))) = int64(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v23
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v16
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16038456)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16040584)
 			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(52))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v6, int32(40), v30, v30__h)
@@ -447,11 +447,11 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 8))) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 100, 2))) = uint16(v24)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4))) = v24
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8951523)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8953159)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 139, 1))) = uint8(v29)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 138, 1))) = uint8(v24)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 136, 2))) = uint16(v24)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16037864)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16039992)
 			if v24|v29 != 0 {
 				if v29 != 0 {
 					v83 = v60 | int32(32)
@@ -461,7 +461,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 96, 4))) = v83
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16044044)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16046172)
 		} else {
 		}
 		return v6
@@ -662,7 +662,7 @@ func F__ZNK23Type_handler_newdecimal16make_table_fieldEP11st_mem_rootPK25st_mysq
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 12, 8))) = int64(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 8, 4))) = v68
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4))) = v67
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = int32(16038456)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = int32(16040584)
 				v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 24, 8))) = v89
 				v91, v91__h = 0x0, 0x0
@@ -692,7 +692,7 @@ func F__ZNK23Type_handler_newdecimal16make_table_fieldEP11st_mem_rootPK25st_mysq
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 104, 8))) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 100, 2))) = uint16(v122)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 36, 4))) = v122
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 32, 4))) = int32(8951523)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 32, 4))) = int32(8953159)
 				if v76|v80 != 0 {
 					if v80 != 0 {
 						v138 = v113 | int32(32)
@@ -702,7 +702,7 @@ func F__ZNK23Type_handler_newdecimal16make_table_fieldEP11st_mem_rootPK25st_mysq
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 96, 4))) = v138
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = int32(16947256)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = int32(16949432)
 				v144 = int32(1)
 				v152 = v56&int32(65535) - base.B2i32(v78 != int32(0)) - (v80 ^ v144)
 				if v152 <= v144 {
@@ -767,7 +767,7 @@ func F__ZNK23Type_handler_olddecimal16show_binlog_typeERK11Conv_sourceRK5FieldP6
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 40, 4)))
 	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v17
-	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8825296), v10)
+	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8827026), v10)
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {
@@ -803,21 +803,21 @@ func F__ZNK23Type_handler_var_string26type_handler_for_tmp_tableEPK4Item(m *base
 	_ = v23
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	if v3 == int32(0) {
-		return int32(18767864)
+		return int32(18770040)
 	} else {
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 88, 4)))
 		v10 = base.I32_div_u_s(v3, v9)
 		if base.Ui32(v10) < base.Ui32(int32(513)) {
-			return int32(18767888)
+			return int32(18770064)
 		} else {
 			if base.Ui32(v3) < base.Ui32(int32(65536)) {
-				return int32(18767960)
+				return int32(18770136)
 			} else {
 				if base.Ui32(v3) < base.Ui32(int32(16777216)) {
-					v23 = int32(18767936)
+					v23 = int32(18770112)
 				} else {
-					v23 = int32(18767948)
+					v23 = int32(18770124)
 				}
 				return v23
 			}

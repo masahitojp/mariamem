@@ -2720,7 +2720,7 @@ func F_write_key_2(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 4)))
 		v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 88, 4)))
 		v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 100852, 4)))
-		v53 = F_open_cached_file(m, l2, v47, int32(8724403), int32(524288), v52)
+		v53 = F_open_cached_file(m, l2, v47, int32(8724628), int32(524288), v52)
 		mBase = m.M
 		v56 = m.ExcPending
 		if v56 != 0 {

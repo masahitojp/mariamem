@@ -1572,7 +1572,7 @@ func F_wolfSSL_i2d_X509_ALGOR(m *base.Module, l0 int32, l1 int32) int32 {
 			v37, v37__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v31, v28, v37, v37__h)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16, 4))) = v26
-			v44 = F_GetASN_Items(m, int32(15938354), v31, int32(1), v28, v21, v9+int32(8), v27)
+			v44 = F_GetASN_Items(m, int32(15940482), v31, int32(1), v28, v21, v9+int32(8), v27)
 			mBase = m.M
 			if v44 == v28 {
 				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 20, 4)))

@@ -26,7 +26,7 @@ func F_json_get_path_start(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int3
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v10
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(15988984)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(15991112)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 60, 4))) = int32(-1)
@@ -290,9 +290,9 @@ L17:
 	v44 = v43 + v29
 	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44-v37)), 0, 4)))
 	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44-v40)), 0, 4)))
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484700, 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486876, 0, 4)))
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 4, 4)))
-	v55 = m.T0[v54].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18484592), v39, v42, v47, v50, int32(0))
+	v55 = m.T0[v54].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18486768), v39, v42, v47, v50, int32(0))
 	mBase = m.M
 	v58 = m.ExcPending
 	if v58 != 0 {
@@ -437,9 +437,9 @@ L40:
 	;
 	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484700, 0, 4)))
+	v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486876, 0, 4)))
 	v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v113)), 4, 4)))
-	v115 = m.T0[v114].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18484592), v109, v100, v110, v100, int32(0))
+	v115 = m.T0[v114].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18486768), v109, v100, v110, v100, int32(0))
 	mBase = m.M
 	v116 = m.ExcPending
 	if v116 != 0 {

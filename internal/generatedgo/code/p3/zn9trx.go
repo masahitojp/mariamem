@@ -26,12 +26,12 @@ func F__ZN9trx_sys_t18recovery_prune_lowEv(m *base.Module) int32 {
 	var v28 int32
 	_ = v28
 	v1 = int32(0)
-	v6 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18637848), int32(0), 4)))))
+	v6 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18640024), int32(0), 4)))))
 	if v6 == v1 {
 		return int32(0)
 	} else {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4)))
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744388, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746564, 0, 4)))
 		if v12|v14 != 0 {
 			v28 = v1
 		} else {
@@ -41,7 +41,7 @@ func F__ZN9trx_sys_t18recovery_prune_lowEv(m *base.Module) int32 {
 				v28 = v1
 			} else {
 				v24 = int32(0)
-				atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18637848), int32(0), 4))), uint32(v24))
+				atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18640024), int32(0), 4))), uint32(v24))
 				v28 = v6
 			}
 		}
@@ -65,7 +65,7 @@ func F__ZN9trx_sys_t22find_same_or_older_lowEP5trx_ty(m *base.Module, l0 int32, 
 	v6 = v4 - int32(16)
 	m.G0 = v6
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8))) = l1
-	v13 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18670784), l0, int32(12436), v6+int32(8))
+	v13 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), l0, int32(12436), v6+int32(8))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {

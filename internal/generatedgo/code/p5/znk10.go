@@ -41,7 +41,7 @@ func F__ZNK10__cxxabiv129__pointer_to_member_type_info16can_catch_nestedEPKNS_16
 		v31 = v3
 		return v31
 	} else {
-		v9 = F___dynamic_cast(m, l1, int32(8957532), int32(8957776), int32(0))
+		v9 = F___dynamic_cast(m, l1, int32(8959668), int32(8959912), int32(0))
 		mBase = m.M
 		v12 = m.ExcPending
 		if v12 != 0 {

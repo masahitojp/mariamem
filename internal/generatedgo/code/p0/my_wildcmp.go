@@ -118,7 +118,7 @@ func F_my_wildcmp_bin_impl(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int3
 	_ = v222
 	var v248 int32
 	_ = v248
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966744, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968920, 0, 4)))
 	if v13 == int32(0) {
 		goto L1
 	} else {
@@ -753,7 +753,7 @@ func F_my_wildcmp_mb2_or_mb4_general_ci_impl(m *base.Module, l0 int32, l1 int32,
 	v20 = m.G0
 	v22 = v20 - int32(16)
 	m.G0 = v22
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18966744, 0, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968920, 0, 4)))
 	if v25 != 0 {
 		goto L2
 	} else {

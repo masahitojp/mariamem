@@ -1839,7 +1839,7 @@ L12:
 	v151 = v38 - v40
 	v152 = v151 + v41
 	v154 = base.I32_rem_u_s(v128, int32(9))
-	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154<<(uint(int32(2))%32))), 16035024, 4)))
+	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154<<(uint(int32(2))%32))), 16037152, 4)))
 	if v132 < v157 {
 		goto L20
 	} else {
@@ -1889,7 +1889,7 @@ L19:
 L20:
 	;
 	v162 = base.I32_div_u_s(v128, int32(9))
-	v173 = v128<<(uint(int32(2))%32) - v162*int32(36) + int32(16035020)
+	v173 = v128<<(uint(int32(2))%32) - v162*int32(36) + int32(16037148)
 	v174 = v127
 	goto L23
 L21:
@@ -1926,7 +1926,7 @@ L25:
 L26:
 	;
 	v364 = base.I32_rem_u_s(v338, int32(9))
-	v367 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v364<<(uint(int32(2))%32))), 16035024, 4)))
+	v367 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v364<<(uint(int32(2))%32))), 16037152, 4)))
 	if v342 < v367 {
 		goto L39
 	} else {
@@ -2005,7 +2005,7 @@ L38:
 L39:
 	;
 	v372 = base.I32_div_u_s(v338, int32(9))
-	v383 = v338<<(uint(int32(2))%32) - v372*int32(36) + int32(16035020)
+	v383 = v338<<(uint(int32(2))%32) - v372*int32(36) + int32(16037148)
 	v388 = v343
 	goto L42
 L40:

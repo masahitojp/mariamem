@@ -24,22 +24,22 @@ func F___wasm_init_memory(m *base.Module) {
 	var v36 int32
 	_ = v36
 	v2 = int32(0)
-	v5 = base.AtomicRmwCmpxchg32(m, int32(27750576), v2, v2, int32(1))
+	v5 = base.AtomicRmwCmpxchg32(m, int32(27752752), v2, v2, int32(1))
 	switch v5 {
 	case 0:
 		v7 = int32(0)
-		base.MemoryInit(m, 0, int32(8388608), v7, int32(9737778))
-		base.MemoryInit(m, 1, int32(18126400), v7, int32(643068))
-		v14 = int32(18769472)
+		base.MemoryInit(m, 0, int32(8388608), v7, int32(9739954))
+		base.MemoryInit(m, 1, int32(18128576), v7, int32(643068))
+		v14 = int32(18771648)
 		m.G1 = v14
 		base.MemoryInit(m, 2, v14, v7, int32(489))
-		base.MemoryFill(m, int32(18769984), v7, int32(8980592))
-		v24 = int32(27750576)
+		base.MemoryFill(m, int32(18772160), v7, int32(8980592))
+		v24 = int32(27752752)
 		v25 = int32(2)
 		atomic.StoreUint32((*uint32)(unsafe.Add(m.M, base.AtomicEA(m, v24, int32(0), 4))), uint32(v25))
 		v31 = base.AtomicNotify(m, v24, v7, int32(-1))
 	case 1:
-		v36 = base.AtomicWait32(m, int32(27750576), int32(0), int32(1), int64(-1))
+		v36 = base.AtomicWait32(m, int32(27752752), int32(0), int32(1), int64(-1))
 	default:
 	}
 	base.DataDrop(m, 0)
@@ -86,9 +86,9 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = int64(268435456)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v12
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771364, 0, 4)))
+		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 		if v19 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771364, 0, 4))) = int32(8)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4))) = int32(8)
 		} else {
 		}
 		v26 = v8 + int32(12)
@@ -108,14 +108,14 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 			} else {
 				F___block_all_sigs(m)
 				mBase = m.M
-				v52 = int32(18770028)
+				v52 = int32(18772204)
 				F___lock(m, v52)
 				mBase = m.M
 				v55 = F___libc_sigaction(m, int32(6), v26, v27)
 				mBase = m.M
 				F___unlock(m, v52)
 				mBase = m.M
-				F___wasi_callback_signal(m, int32(8578662))
+				F___wasi_callback_signal(m, int32(8578681))
 				mBase = m.M
 				v60 = v55
 			}
@@ -127,9 +127,9 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = int64(268435456)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v12
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771364, 0, 4)))
+		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 		if v19 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771364, 0, 4))) = int32(8)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4))) = int32(8)
 		} else {
 		}
 		v26 = v8 + int32(12)
@@ -149,14 +149,14 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 			} else {
 				F___block_all_sigs(m)
 				mBase = m.M
-				v52 = int32(18770028)
+				v52 = int32(18772204)
 				F___lock(m, v52)
 				mBase = m.M
 				v55 = F___libc_sigaction(m, int32(6), v26, v27)
 				mBase = m.M
 				F___unlock(m, v52)
 				mBase = m.M
-				F___wasi_callback_signal(m, int32(8578662))
+				F___wasi_callback_signal(m, int32(8578681))
 				mBase = m.M
 				v60 = v55
 			}
@@ -207,7 +207,7 @@ func F_wctob(m *base.Module, l0 int32) int32 {
 	_ = v16
 	if base.Ui32(int32(128)) <= base.Ui32(l0) {
 		v4 = int32(-1)
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18769992, 0, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772168, 0, 4)))
 		if v9 != 0 {
 			v10 = v4
 		} else {
@@ -323,5 +323,5 @@ func F_wolfSSLv23_server_method_ex(m *base.Module, l0 int32) int32 {
 	}
 }
 func F_wsrep_thd_query(m *base.Module, l0 int32) int32 {
-	return int32(8760815)
+	return int32(8761110)
 }

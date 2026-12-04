@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK11Gis_polygon14get_class_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18559104)
+	return int32(18561280)
 }
 func F__ZNK11Gis_polygon17num_interior_ringEPj(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M
@@ -699,7 +699,7 @@ func F__ZNK11Gis_polygon8simplifyEP6Stringd(m *base.Module, l0 int32, l1 int32, 
 	v15 = v13 - int32(80)
 	m.G0 = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 76, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 36, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 36, 4))) = int32(18521900)
 	v22 = int32(40)
 	base.Simd_p_v128_store(m, v15, v22, v11, v11__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 56, 2))) = uint16(v4)
@@ -804,7 +804,7 @@ L11:
 	}
 L12:
 	;
-	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59<<(uint(int32(2))%32))), 18559024, 4)))
+	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59<<(uint(int32(2))%32))), 18561200, 4)))
 	if v66 == int32(0) {
 		v376 = v48
 		goto L3
@@ -873,7 +873,7 @@ L18:
 	}
 L19:
 	;
-	v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91<<(uint(int32(2))%32))), 18559024, 4)))
+	v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91<<(uint(int32(2))%32))), 18561200, 4)))
 	if v98 == int32(0) {
 		v376 = v48
 		goto L3
@@ -1044,7 +1044,7 @@ L37:
 	v192 = int32(0)
 	base.Simd_p_v128_store(m, v175, v192, v11, v11__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v175)), 16, 2))) = uint16(v192)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = int32(18521900)
 	goto L40
 L38:
 	;
@@ -1147,7 +1147,7 @@ L51:
 	}
 L52:
 	;
-	v227 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v220<<(uint(int32(2))%32))), 18559024, 4)))
+	v227 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v220<<(uint(int32(2))%32))), 18561200, 4)))
 	if v227 == int32(0) {
 		goto L48
 	} else {

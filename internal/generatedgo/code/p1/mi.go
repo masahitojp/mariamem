@@ -345,7 +345,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 344, 4)))
 		v15 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 640, 1))) = uint8(v15)
-		v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+		v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 		if v18 == v15 {
 			v22 = F_mi_lock_database(m, l0, int32(1))
 			mBase = m.M
@@ -372,7 +372,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 							m.G0 = v10 + int32(16)
 							return
 						} else {
-							v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+							v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 							if v44 != 0 {
 								m.G0 = v10 + int32(16)
 								return
@@ -394,7 +394,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 						m.G0 = v10 + int32(16)
 						return
 					} else {
-						v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+						v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 						if v44 != 0 {
 							m.G0 = v10 + int32(16)
 							return
@@ -432,7 +432,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 						m.G0 = v10 + int32(16)
 						return
 					} else {
-						v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+						v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 						if v44 != 0 {
 							m.G0 = v10 + int32(16)
 							return
@@ -454,7 +454,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 					m.G0 = v10 + int32(16)
 					return
 				} else {
-					v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18893356, 0, 1))))
+					v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18895532, 0, 1))))
 					if v44 != 0 {
 						m.G0 = v10 + int32(16)
 						return
@@ -2158,7 +2158,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if l1 != int32(-1) {
 			v48 = l1
 			v51 = int32(0)
-			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 			v57 = v27 & int32(1)
 			if v57 != 0 {
 				v58 = int32(-24)
@@ -2224,7 +2224,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v12 == int32(0) {
 				v48 = v43
 				v51 = int32(0)
-				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 				v57 = v27 & int32(1)
 				if v57 != 0 {
 					v58 = int32(-24)
@@ -2266,7 +2266,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v43 != v26 {
 					v48 = v43
 					v51 = int32(0)
-					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 					v57 = v27 & int32(1)
 					if v57 != 0 {
 						v58 = int32(-24)
@@ -2318,7 +2318,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if l1 != int32(-1) {
 				v48 = l1
 				v51 = int32(0)
-				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 				v57 = v27 & int32(1)
 				if v57 != 0 {
 					v58 = int32(-24)
@@ -2384,7 +2384,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v12 == int32(0) {
 					v48 = v43
 					v51 = int32(0)
-					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 					v57 = v27 & int32(1)
 					if v57 != 0 {
 						v58 = int32(-24)
@@ -2426,7 +2426,7 @@ func F_mi_alloc_rec_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if v43 != v26 {
 						v48 = v43
 						v51 = int32(0)
-						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997496, 0, 4)))
+						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999672, 0, 4)))
 						v57 = v27 & int32(1)
 						if v57 != 0 {
 							v58 = int32(-24)
@@ -3333,7 +3333,7 @@ L35:
 	goto L37
 L36:
 	;
-	v95 = int32(8951523)
+	v95 = int32(8953159)
 	goto L37
 L37:
 	;
@@ -3561,7 +3561,7 @@ func F_mi_update_status(m *base.Module, l0 int32) {
 							v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))))
 							v50 = v48 | int32(2)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))) = uint8(v50)
-							F__mi_report_crashed(m, l0, int32(8706860), int32(354))
+							F__mi_report_crashed(m, l0, int32(8707015), int32(354))
 							mBase = m.M
 							v55 = m.ExcPending
 							if v55 != 0 {
@@ -3608,7 +3608,7 @@ func F_mi_update_status(m *base.Module, l0 int32) {
 						v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))))
 						v50 = v48 | int32(2)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))) = uint8(v50)
-						F__mi_report_crashed(m, l0, int32(8706860), int32(354))
+						F__mi_report_crashed(m, l0, int32(8707015), int32(354))
 						mBase = m.M
 						v55 = m.ExcPending
 						if v55 != 0 {
@@ -3715,7 +3715,7 @@ func F_mi_yield_and_check_if_killed(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v114
 	var v123 int32
 	_ = v123
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542168, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544344, 0, 4)))
 	v5 = m.T0[v4].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
 	v8 = m.ExcPending

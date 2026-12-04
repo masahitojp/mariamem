@@ -93,9 +93,9 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
 		v21 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = v21
-		v25 = base.AtomicLoad32_8u(m, int32(27462348), v21)
+		v25 = base.AtomicLoad32_8u(m, int32(27464524), v21)
 		if v25&int32(1) != 0 {
-			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 			v55 = v16 + int32(28)
 			v56 = m.G0
 			v58 = v56 - int32(160)
@@ -171,14 +171,14 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 				return
 			}
 		} else {
-			v29 = F___cxa_guard_acquire(m, int32(27462348))
+			v29 = F___cxa_guard_acquire(m, int32(27464524))
 			mBase = m.M
 			v30 = m.ExcPending
 			if v30 != 0 {
 				return
 			} else {
 				if v29 == int32(0) {
-					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 					v55 = v16 + int32(28)
 					v56 = m.G0
 					v58 = v56 - int32(160)
@@ -254,7 +254,7 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 						return
 					}
 				} else {
-					v34 = F___newlocale(m, int32(8796173))
+					v34 = F___newlocale(m, int32(8796641))
 					mBase = m.M
 					v35 = m.ExcPending
 					if v35 != 0 {
@@ -262,7 +262,7 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 						v37 = int64(m.ExcVals[0])
 						m.ExcPending = 0
 						m.G0 = v16
-						F___cxa_guard_abort(m, int32(27462348))
+						F___cxa_guard_abort(m, int32(27464524))
 						mBase = m.M
 						v42 = m.ExcPending
 						if v42 != 0 {
@@ -275,14 +275,14 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 						}
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4))) = v34
-						F___cxa_guard_release(m, int32(27462348))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4))) = v34
+						F___cxa_guard_release(m, int32(27464524))
 						mBase = m.M
 						v50 = m.ExcPending
 						if v50 != 0 {
 							return
 						} else {
-							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4)))
+							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 							v55 = v16 + int32(28)
 							v56 = m.G0
 							v58 = v56 - int32(160)

@@ -124,16 +124,16 @@ func F__ZNK17Field_new_decimal18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_
 			} else {
 				v47 = int32(3)
 				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-				if v48 == int32(18767660) {
+				if v48 == int32(18769836) {
 					v62 = v47
 				} else {
-					if v48 == int32(18767696) {
+					if v48 == int32(18769872) {
 						v62 = v47
 					} else {
-						if v48 == int32(18767708) {
+						if v48 == int32(18769884) {
 							v62 = v47
 						} else {
-							if v48 == int32(18767672) {
+							if v48 == int32(18769848) {
 								v59 = int32(3)
 							} else {
 								v59 = int32(4)

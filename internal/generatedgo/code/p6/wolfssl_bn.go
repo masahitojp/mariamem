@@ -736,9 +736,9 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 						}
 					}
 				} else {
-					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 					if v33 != 0 {
-						v62 = int32(18995684)
+						v62 = int32(18997860)
 						v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 						v68 = F_sp_prime_is_prime_ex(m, v65, l1, v9+int32(12), v62)
 						mBase = m.M
@@ -791,7 +791,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 							}
 						}
 					} else {
-						v37 = F___pthread_mutex_lock(m, int32(18995844))
+						v37 = F___pthread_mutex_lock(m, int32(18998020))
 						mBase = m.M
 						if v37 != 0 {
 							v38 = int32(-106)
@@ -799,11 +799,11 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 							v38 = int32(0)
 						}
 						if v38 == int32(0) {
-							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 							if v42 != 0 {
-								v52 = F___pthread_mutex_unlock(m, int32(18995844))
+								v52 = F___pthread_mutex_unlock(m, int32(18998020))
 								mBase = m.M
-								v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+								v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 								if v56 == int32(0) {
 									v73 = int32(-1)
 									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
@@ -820,7 +820,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 									}
 									return v86
 								} else {
-									v62 = int32(18995684)
+									v62 = int32(18997860)
 									v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 									v68 = F_sp_prime_is_prime_ex(m, v65, l1, v9+int32(12), v62)
 									mBase = m.M
@@ -874,7 +874,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 									}
 								}
 							} else {
-								v44 = F_wc_InitRng(m, int32(18995684))
+								v44 = F_wc_InitRng(m, int32(18997860))
 								mBase = m.M
 								v45 = m.ExcPending
 								if v45 != 0 {
@@ -882,11 +882,11 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 								} else {
 									if v44 != 0 {
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 									}
-									v52 = F___pthread_mutex_unlock(m, int32(18995844))
+									v52 = F___pthread_mutex_unlock(m, int32(18998020))
 									mBase = m.M
-									v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+									v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 									if v56 == int32(0) {
 										v73 = int32(-1)
 										v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
@@ -903,7 +903,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 										}
 										return v86
 									} else {
-										v62 = int32(18995684)
+										v62 = int32(18997860)
 										v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 										v68 = F_sp_prime_is_prime_ex(m, v65, l1, v9+int32(12), v62)
 										mBase = m.M
@@ -959,7 +959,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 								}
 							}
 						} else {
-							v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+							v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 							if v56 == int32(0) {
 								v73 = int32(-1)
 								v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
@@ -976,7 +976,7 @@ func F_wolfSSL_BN_is_prime_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 								}
 								return v86
 							} else {
-								v62 = int32(18995684)
+								v62 = int32(18997860)
 								v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 								v68 = F_sp_prime_is_prime_ex(m, v65, l1, v9+int32(12), v62)
 								mBase = m.M

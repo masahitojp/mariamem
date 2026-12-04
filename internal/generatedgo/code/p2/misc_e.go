@@ -95,7 +95,7 @@ func F_ec_point_convert_to_affine(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 	if v25 == int32(0) {
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28*int32(52)+int32(18535264))), 12, 4)))
+		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28*int32(52)+int32(18537440))), 12, 4)))
 		v35 = F_sp_read_radix(m, v8, v33, int32(16))
 		mBase = m.M
 		if v35 != 0 {

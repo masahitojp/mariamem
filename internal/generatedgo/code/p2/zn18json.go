@@ -60,17 +60,17 @@ func F__ZN18Json_writer_objectD0Ev(m *base.Module, l0 int32) {
 	var v31 int64
 	_ = v31
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16257352)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v7 == int32(0) {
 		if l0 == int32(0) {
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v24 == int32(0) {
 			} else {
 				v28 = F_malloc_usable_size(m, l0)
 				mBase = m.M
-				v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+				v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 			}
 		}
 		F_dlfree(m, l0)
@@ -81,12 +81,12 @@ func F__ZN18Json_writer_objectD0Ev(m *base.Module, l0 int32) {
 		if v10&int32(1) != 0 {
 			if l0 == int32(0) {
 			} else {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v24 == int32(0) {
 				} else {
 					v28 = F_malloc_usable_size(m, l0)
 					mBase = m.M
-					v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+					v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 				}
 			}
 			F_dlfree(m, l0)
@@ -112,12 +112,12 @@ func F__ZN18Json_writer_objectD0Ev(m *base.Module, l0 int32) {
 			} else {
 				if l0 == int32(0) {
 				} else {
-					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v24 == int32(0) {
 					} else {
 						v28 = F_malloc_usable_size(m, l0)
 						mBase = m.M
-						v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+						v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 					}
 				}
 				F_dlfree(m, l0)

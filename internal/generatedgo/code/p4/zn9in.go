@@ -54,7 +54,7 @@ func F__ZN9in_stringD0Ev(m *base.Module, l0 int32) {
 	_ = v69
 	v2 = int32(0)
 	v7 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16213576)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215704)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v10 == v2 {
 		goto L1

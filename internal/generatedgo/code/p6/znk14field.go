@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK14Field_datetime12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767792)
+	return int32(18769968)
 }
 func F__ZNK14Field_longlong17get_max_int_valueEv(m *base.Module, l0 int32) int64 {
 	mBase := m.M

@@ -303,7 +303,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v54
-	v58 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 17029024, 0, 8)))
+	v58 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 17031200, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 8))) = v58
 	v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 0, 4)))
 	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 568, 4)))
@@ -454,7 +454,7 @@ L32:
 L33:
 	;
 	v134 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 0, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 8, 4))) = int32(8756301)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 8, 4))) = int32(8756596)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 0, 8))) = base.I64_rotl(v134, int64(32))
 	F_my_error(m, int32(1243), int32(0), v124)
 	mBase = m.M
@@ -481,7 +481,7 @@ L36:
 	goto L31
 L37:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 16, 4))) = int32(8756301)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 16, 4))) = int32(8756596)
 	F_my_error(m, int32(1210), int32(0), v124+int32(16))
 	mBase = m.M
 	v154 = m.ExcPending
@@ -543,8 +543,8 @@ func F__ZN27sp_instr_set_ps_placeholderD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v25
 	var v26 int32
 	_ = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(17029748)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17029644)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(17031924)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17031820)
 	v7 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 220, 1))))
 	if v7 == int32(1) {
 		v10 = m.G0

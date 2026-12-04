@@ -41,8 +41,8 @@ func F__Unwind_DeleteException(m *base.Module, l0 int32) {
 	} else {
 		if v8 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = l0
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
-			v14 = F_fprintf(m, v12, int32(8949807), v6)
+			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+			v14 = F_fprintf(m, v12, int32(8951443), v6)
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {

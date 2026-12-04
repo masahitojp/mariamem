@@ -36,7 +36,7 @@ func F_my_wc_mb_cp932(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 			v41 = v13
 			return v41
 		} else {
-			v18 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2<<(uint(int32(1))%32))), 13926912, 2))))
+			v18 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2<<(uint(int32(1))%32))), 13929040, 2))))
 			if v18 == int32(0) {
 				v41 = v13
 				return v41
@@ -93,7 +93,7 @@ func F_my_wc_mb_utf8_null_terminated(m *base.Module, l0 int32, l1 int32, l2 int3
 			return v10
 		}
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13659768, 0, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13661896, 0, 4)))
 		v17 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, l1, l2, l3)
 		mBase = m.M
 		v18 = m.ExcPending

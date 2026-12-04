@@ -16,7 +16,7 @@ func F__ZN10Sp_handler7handlerE16enum_sql_command(m *base.Module, l0 int32) int3
 	_ = v10
 	v4 = l0 - int32(43)
 	if base.Ui32(v4) <= base.Ui32(int32(115)) {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4<<(uint(int32(2))%32))), 16825632, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4<<(uint(int32(2))%32))), 16827808, 4)))
 		v10 = v9
 	} else {
 		v10 = int32(0)
@@ -146,7 +146,7 @@ func F__ZN10sp_package26add_routine_implementationEP3LEX(m *base.Module, l0 int3
 						v71 = int32(1)
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 4, 4))) = l1
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(18584248)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(18586424)
 						v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2524, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = v42
 						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2524, 4)))

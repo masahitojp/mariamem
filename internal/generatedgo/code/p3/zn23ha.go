@@ -284,8 +284,8 @@ L1:
 L2:
 	;
 	v32 = l0 + int32(40)
-	v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27612440, 0, 8)))
-	v36 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4))))
+	v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27614616, 0, 8)))
+	v36 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4))))
 	F__ZN19binlog_chunk_reader4seekEyy(m, v32, v34, v36)
 	mBase = m.M
 	v38 = m.ExcPending
@@ -302,7 +302,7 @@ L3:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v555
 	v557 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 	v558 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
-	v560 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4)))
+	v560 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = base.I64_extend_i32_u(v557 + v558<<(uint(v560)%32))
 	v566 = v552
 	goto L1
@@ -344,7 +344,7 @@ L7:
 	v47 = m.G0
 	v49 = v47 - int32(384)
 	m.G0 = v49
-	v53 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27587336), int32(0), 8)))))
+	v53 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589512), int32(0), 8)))))
 	goto L10
 L8:
 	;
@@ -367,7 +367,7 @@ L9:
 	}
 L10:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 	v56 = F___wrap_malloc(m, v55)
 	mBase = m.M
 	v57 = m.ExcPending
@@ -406,7 +406,7 @@ L13:
 	}
 L14:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4))) = v62
 	F_my_error(m, int32(1037), int32(0), v49)
 	mBase = m.M
@@ -432,7 +432,7 @@ L16:
 	v78 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 84, 1))) = uint8(v78)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 80, 4))) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 76, 4))) = int32(27587360)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 76, 4))) = int32(27589536)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 72, 4))) = v78
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 64, 8))) = v73
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 56, 8))) = v71
@@ -497,7 +497,7 @@ L23:
 L24:
 	;
 	v212 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 40, 8)))
-	v216 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4))))
+	v216 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4))))
 	v219 = base.I32_wrap_i64(int64(base.Ui64(v212-int64(1))>>(uint(v216)%64)) + v171)
 	v220 = base.I32_wrap_i64(v171)
 	v221 = base.I32_rem_u_s(v219, v220)
@@ -657,7 +657,7 @@ L43:
 L44:
 	;
 	v171 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 40, 8)))
-	v173 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4))))
+	v173 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4))))
 	F__ZN19binlog_chunk_reader4seekEyy(m, v69, v113, v173)
 	mBase = m.M
 	v175 = m.ExcPending
@@ -717,7 +717,7 @@ L51:
 L52:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 8))) = int64(0)
-	v193 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4))))
+	v193 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 0, 8))) = v193
 	v438 = int32(1)
 	goto L9
@@ -733,7 +733,7 @@ L54:
 	goto L42
 L55:
 	;
-	v208 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27612440, 0, 8)))
+	v208 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27614616, 0, 8)))
 	if base.Ui64(v113) <= base.Ui64(v208) {
 		v438 = int32(0)
 		goto L9
@@ -833,7 +833,7 @@ L67:
 	}
 L68:
 	;
-	v298 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4)))
+	v298 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4)))
 	F__ZN19binlog_chunk_reader4seekEyy(m, v69, v113, base.I64_extend_i32_u(v265<<(uint(v298)%32)))
 	mBase = m.M
 	v302 = m.ExcPending
@@ -1005,7 +1005,7 @@ L93:
 	goto L92
 L94:
 	;
-	v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v409 == int32(0) {
 		goto L93
 	} else {
@@ -1015,7 +1015,7 @@ L95:
 	;
 	v413 = F_malloc_usable_size(m, v393)
 	mBase = m.M
-	v416 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v413))
+	v416 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v413))
 	goto L93
 L96:
 	;
@@ -1027,7 +1027,7 @@ L97:
 	goto L98
 L98:
 	;
-	v427 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18737088, 0, 4))))
+	v427 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 0, 8))) = base.I64_extend_i32_u(v424) << (uint(v427) % 64)
 	v438 = v420
 	goto L9
@@ -1079,7 +1079,7 @@ L104:
 	goto L103
 L105:
 	;
-	v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v467 == int32(0) {
 		goto L104
 	} else {
@@ -1089,7 +1089,7 @@ L106:
 	;
 	v471 = F_malloc_usable_size(m, v56)
 	mBase = m.M
-	v474 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v471))
+	v474 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v471))
 	goto L104
 L107:
 	;

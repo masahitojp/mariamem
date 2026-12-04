@@ -113,7 +113,7 @@ func F__ZN18QUICK_RANGE_SELECT20add_keys_and_lengthsEP6StringS1_(m *base.Module,
 				for {
 					v60 = v55 - int32(1)
 					v62 = base.I64_div_u_s(v52, int64(10))
-					v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v52+v62*int64(4294967286)))), 9690384, 1))))
+					v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v52+v62*int64(4294967286)))), 9692512, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 1))) = uint8(v67)
 					if base.Ui64(int64(21474836479)) < base.Ui64(v52) {
 						v52 = v62
@@ -134,7 +134,7 @@ func F__ZN18QUICK_RANGE_SELECT20add_keys_and_lengthsEP6StringS1_(m *base.Module,
 					for {
 						v89 = v84 - int32(1)
 						v91 = base.I32_div_u_s(v83, int32(10))
-						v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v91*int32(246)+v83)&int32(255))), 9690384, 1))))
+						v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v91*int32(246)+v83)&int32(255))), 9692512, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 1))) = uint8(v97)
 						if base.Ui32(int32(9)) < base.Ui32(v83) {
 							v83 = v91
@@ -155,7 +155,7 @@ func F__ZN18QUICK_RANGE_SELECT20add_keys_and_lengthsEP6StringS1_(m *base.Module,
 				for {
 					v89 = v84 - int32(1)
 					v91 = base.I32_div_u_s(v83, int32(10))
-					v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v91*int32(246)+v83)&int32(255))), 9690384, 1))))
+					v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v91*int32(246)+v83)&int32(255))), 9692512, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v89)), 0, 1))) = uint8(v97)
 					if base.Ui32(int32(9)) < base.Ui32(v83) {
 						v83 = v91

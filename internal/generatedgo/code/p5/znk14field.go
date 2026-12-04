@@ -14,9 +14,9 @@ func F__ZNK14Field_longlong12type_handlerEv(m *base.Module, l0 int32) int32 {
 	_ = v7
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767636)
+		v7 = int32(18769812)
 	} else {
-		v7 = int32(18767576)
+		v7 = int32(18769752)
 	}
 	return v7
 }
@@ -181,7 +181,7 @@ func F__ZNK14Field_temporal13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1
 												if base.Ui32(int32(7)) < base.Ui32(v49) {
 													return int32(2972)
 												} else {
-													v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32))), 16061032, 4)))
+													v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32))), 16063160, 4)))
 													v58 = v56
 													return v58
 												}

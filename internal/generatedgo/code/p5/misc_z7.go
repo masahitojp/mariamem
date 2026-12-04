@@ -48,7 +48,7 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = int32(0)
 	if l0 != 0 {
 		if l3 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824033), int32(8706011), int32(21470))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825763), int32(8706166), int32(21470))
 			mBase = m.M
 			v60 = m.ExcPending
 			if v60 != 0 {
@@ -92,12 +92,12 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 								v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
 								if v35 == int32(0) {
 								} else {
-									v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+									v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 									if v39 == int32(0) {
 									} else {
 										v43 = F_malloc_usable_size(m, v35)
 										mBase = m.M
-										v46 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v43))
+										v46 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v43))
 									}
 								}
 								F_dlfree(m, v35)
@@ -119,12 +119,12 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 						v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
 						if v35 == int32(0) {
 						} else {
-							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v39 == int32(0) {
 							} else {
 								v43 = F_malloc_usable_size(m, v35)
 								mBase = m.M
-								v46 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v43))
+								v46 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v43))
 							}
 						}
 						F_dlfree(m, v35)
@@ -136,7 +136,7 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824151), int32(8706011), int32(21469))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825881), int32(8706166), int32(21469))
 		mBase = m.M
 		v55 = m.ExcPending
 		if v55 != 0 {

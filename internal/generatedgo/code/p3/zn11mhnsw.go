@@ -90,7 +90,7 @@ func F__ZN11MHNSW_Share7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int
 		}
 	} else {
 	}
-	v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27547696, 0, 8)))
+	v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27549872, 0, 8)))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
 	v42 = int32(base.Ui32(v40) >> (uint(int32(2)) % 32))
 	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4)))

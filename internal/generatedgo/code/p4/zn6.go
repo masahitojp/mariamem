@@ -146,7 +146,7 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v35)), 0, 4)))
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	if v26 == int64(0)-base.I64_extend_i32_s(v37-v38) {
-		v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412508, 0, 4)))
+		v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414684, 0, 4)))
 		v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4)))
 		v49 = F_my_malloc(m, v46*v19, int32(65536))
 		mBase = m.M
@@ -228,7 +228,7 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 									return int32(0)
 								} else {
 									v105 = int32(1)
-									v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412592, 0, 4)))
+									v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414768, 0, 4)))
 									v108 = int32(16)
 									v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 									v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 4)))
@@ -331,7 +331,7 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 							return int32(0)
 						} else {
 							v105 = int32(1)
-							v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412592, 0, 4)))
+							v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414768, 0, 4)))
 							v108 = int32(16)
 							v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 							v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 4)))

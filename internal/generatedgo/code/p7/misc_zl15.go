@@ -305,7 +305,7 @@ L28:
 L29:
 	;
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 28, 4)))
-	if v80 != int32(18558896) {
+	if v80 != int32(18561072) {
 		v79 = v80
 		goto L29
 	} else {
@@ -385,7 +385,7 @@ L42:
 L43:
 	;
 	v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v115)), 28, 4)))
-	if v116 != int32(18558896) {
+	if v116 != int32(18561072) {
 		v115 = v116
 		goto L43
 	} else {
@@ -925,8 +925,8 @@ L29:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 8))) = v85
 	v99 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 8))) = v99
-	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749896, 0, 4)))
-	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749900, 0, 4)))
+	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752072, 0, 4)))
+	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752076, 0, 4)))
 	v108 = F__ZL16encryption_cryptPKhjPhPjS0_jS0_jijj_2(m, v79, v95, v29+int32(56), v18+int32(28), v29+int32(32), v18, int32(1), v105, v107)
 	mBase = m.M
 	v109 = m.ExcPending
@@ -996,7 +996,7 @@ L39:
 	}
 L40:
 	;
-	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997296, 0, 4)))
+	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999472, 0, 4)))
 	if v133 == int32(0) {
 		v162 = v126
 		goto L39
@@ -1284,7 +1284,7 @@ func F__ZL15print_key_valueP6StringPK16st_key_part_infoPKhj(m *base.Module, l0 i
 	v7 = m.G0
 	v9 = v7 - int32(160)
 	m.G0 = v9
-	v13 = F__ZN6String6appendEPKcm(m, l0, int32(8896120), int32(1))
+	v13 = F__ZN6String6appendEPKcm(m, l0, int32(8897850), int32(1))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -1300,7 +1300,7 @@ L2:
 	v15 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 4))) = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = v9 + int32(30)
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v21
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 2))) = uint16(v15)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 8))) = int64(549755813888)
@@ -1340,7 +1340,7 @@ L6:
 	}
 L7:
 	;
-	v50 = F__ZN6String6appendEPKcm(m, l0, int32(8895429), int32(1))
+	v50 = F__ZN6String6appendEPKcm(m, l0, int32(8897159), int32(1))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -1377,7 +1377,7 @@ L11:
 	}
 L12:
 	;
-	v44 = F__ZN6String6appendEPKcm(m, l0, int32(8863027), int32(1))
+	v44 = F__ZN6String6appendEPKcm(m, l0, int32(8864757), int32(1))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -1508,7 +1508,7 @@ func F__ZL15user_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14938)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18765728)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18767904)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(14939)
 	return int32(0)
 }

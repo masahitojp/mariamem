@@ -867,7 +867,7 @@ L18:
 	;
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 12, 4)))
-	F__ZL21lock_rec_add_to_queueRK21conflicting_lock_infojRK11hash_cell_t9page_id_tPKhmP12dict_index_tP5trx_tbb(m, int32(16872520), v65|int32(512), v79, l1, l4, l5, v80, v56, int32(0))
+	F__ZL21lock_rec_add_to_queueRK21conflicting_lock_infojRK11hash_cell_t9page_id_tPKhmP12dict_index_tP5trx_tbb(m, int32(16874696), v65|int32(512), v79, l1, l4, l5, v80, v56, int32(0))
 	mBase = m.M
 	v83 = m.ExcPending
 	if v83 != 0 {
@@ -1085,11 +1085,11 @@ L6:
 L7:
 	;
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(2))%32))), 27458080, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(2))%32))), 27460256, 4)))
 	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = v46
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = v36
-	F__Z21sql_print_informationPKcz(m, int32(8509585), v13+int32(16))
+	F__Z21sql_print_informationPKcz(m, int32(8509604), v13+int32(16))
 	mBase = m.M
 	v53 = m.ExcPending
 	if v53 != 0 {
@@ -1227,7 +1227,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(32)
-	F__Z15sql_print_errorPKcz(m, int32(8866993), v13)
+	F__Z15sql_print_errorPKcz(m, int32(8868723), v13)
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {

@@ -343,7 +343,7 @@ func F_wolfSSL_ASN1_TIME_diff(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 				return v134
 			} else {
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-				v38 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33<<(uint(int32(2))%32)+int32(15927440))), 0, 4))))
+				v38 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33<<(uint(int32(2))%32)+int32(15929568))), 0, 4))))
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4)))
 				v40 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4))))
 				v41 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))))
@@ -375,7 +375,7 @@ func F_wolfSSL_ASN1_TIME_diff(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 						v76 = int64(24)
 						v83 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))))
 						v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-						v89 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84<<(uint(v52)%32)+int32(15927440))), 0, 4))))
+						v89 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84<<(uint(v52)%32)+int32(15929568))), 0, 4))))
 						v90 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4))))
 						v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4)))
 						v103 = v92 - base.B2i32(v84 < v52) + v55

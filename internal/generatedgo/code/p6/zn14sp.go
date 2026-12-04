@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN14sp_instr_copen12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769276)
+	return int32(18771452)
 }
 func F__ZN14sp_instr_cpushD2Ev(m *base.Module, l0 int32) int32 {
 	mBase := m.M
@@ -22,7 +22,7 @@ func F__ZN14sp_instr_cpushD2Ev(m *base.Module, l0 int32) int32 {
 	var v19 int32
 	_ = v19
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(17032996)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(17035172)
 	F__ZN9sp_cursor7destroyEv(m, l0+int32(104))
 	mBase = m.M
 	v9 = m.ExcPending

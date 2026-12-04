@@ -991,7 +991,7 @@ func F__Z20fsp_log_binlog_writeP5mtr_tP21fsp_binlog_page_entryyjjj(m *base.Modul
 	var v38 int32
 	_ = v38
 	v8 = l4 + l5
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 	if base.Ui32(v10-int32(4)) <= base.Ui32(v8) {
 		v14 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 5, 1))) = uint8(v14)
@@ -1102,7 +1102,7 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 	if v19 != 0 {
 		return int32(0)
 	} else {
-		F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v16, int32(8637830), l2, v15)
+		F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v16, int32(8637849), l2, v15)
 		mBase = m.M
 		v22 = m.ExcPending
 		if v22 != 0 {
@@ -1110,7 +1110,7 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 		} else {
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
-			F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v16, int32(8618674), v24, v25)
+			F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v16, int32(8618693), v24, v25)
 			mBase = m.M
 			v27 = m.ExcPending
 			if v27 != 0 {
@@ -1119,7 +1119,7 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 4)))
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 340, 4)))
 				v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 1))))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = int32(8768171)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = int32(8768466)
 				v34 = v30 & int32(2)
 				F__Z18fts_get_table_namePK11fts_table_tPcb(m, l1, v13, int32(base.Ui32(v34)>>(uint(int32(1))%32)))
 				mBase = m.M
@@ -1127,19 +1127,19 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 				if v38 != 0 {
 					return int32(0)
 				} else {
-					F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v16, int32(8637282), v13)
+					F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v16, int32(8637301), v13)
 					mBase = m.M
 					v41 = m.ExcPending
 					if v41 != 0 {
 						return int32(0)
 					} else {
-						v43 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v16, int32(8802249))
+						v43 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v16, int32(8802717))
 						mBase = m.M
 						v44 = m.ExcPending
 						if v44 != 0 {
 							return int32(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8617666)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8617685)
 							v47 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1512, 8)))
 							v48 = F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m, l0, v43)
 							mBase = m.M
@@ -1170,7 +1170,7 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 											if v55 != 0 {
 												return int32(0)
 											} else {
-												F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v54, int32(8637830), l2, v15)
+												F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v54, int32(8637849), l2, v15)
 												mBase = m.M
 												v58 = m.ExcPending
 												if v58 != 0 {
@@ -1178,7 +1178,7 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 												} else {
 													v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 													v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
-													F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v54, int32(8618674), v60, v61)
+													F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v54, int32(8618693), v60, v61)
 													mBase = m.M
 													v63 = m.ExcPending
 													if v63 != 0 {
@@ -1190,19 +1190,19 @@ func F__Z20fts_config_set_valueP5trx_tP11fts_table_tPKcPK12fts_string_t(m *base.
 														if v67 != 0 {
 															return int32(0)
 														} else {
-															F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v54, int32(8637282), v13)
+															F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v54, int32(8637301), v13)
 															mBase = m.M
 															v70 = m.ExcPending
 															if v70 != 0 {
 																return int32(0)
 															} else {
-																v72 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v54, int32(8806114))
+																v72 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v54, int32(8806582))
 																mBase = m.M
 																v73 = m.ExcPending
 																if v73 != 0 {
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8617716)
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8617735)
 																	v76 = F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m, l0, v72)
 																	mBase = m.M
 																	v77 = m.ExcPending
@@ -1449,7 +1449,7 @@ L10:
 L11:
 	;
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34<<(uint(int32(2))%32))), 27458080, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34<<(uint(int32(2))%32))), 27460256, 4)))
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v38
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v28
@@ -1520,7 +1520,7 @@ func F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob(m *base.Modul
 	base.Simd_p_v128_store(m, v11, v16, v15, v15__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 44, 4))) = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4))) = v11 + int32(24)
-	v23 = int32(18584248)
+	v23 = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 4))) = v23
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 56, 4))) = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 40, 4))) = v11 + int32(36)
@@ -1564,7 +1564,7 @@ func F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob(m *base.Modul
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 184, 4))) = v23
 	base.MemoryFill(m, v11+int32(208), v5, int32(216))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 428, 4))) = int32(11)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 424, 4))) = int32(8777238)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 424, 4))) = int32(8777533)
 	base.Simd_p_v128_store(m, v11, int32(432), v15, v15__h)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 448, 1))) = uint8(v5)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 452, 8))) = v46
@@ -1602,7 +1602,7 @@ func F__Z20mysql_recreate_tableP3THDP10TABLE_LISTP13Recreate_infob(m *base.Modul
 			v181 = v180
 		}
 	}
-	v182 = int32(16784344)
+	v182 = int32(16786520)
 	v188 = int32(0)
 	v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 4, 4)))
 	v194 = F__Z17mysql_alter_tableP3THDPK25st_mysql_const_lex_stringS3_P22Table_specification_stP10TABLE_LISTP13Recreate_infoP10Alter_infojP8st_orderbb(m, l0, v182, v182, v11+int32(208), l1, l2, v11+int32(8), v188, v188, base.B2i32(v190 == int32(39)), v188)
@@ -1667,7 +1667,7 @@ func F__Z20trx_commit_for_mysqlP5trx_t(m *base.Module, l0 int32) {
 	case 2, 3, 4:
 		v22 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1438, 1))) = uint8(v22)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8600383)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8600402)
 		F__ZN5trx_t14commit_persistEv(m, l0)
 		mBase = m.M
 		v27 = m.ExcPending
@@ -1680,12 +1680,12 @@ func F__Z20trx_commit_for_mysqlP5trx_t(m *base.Module, l0 int32) {
 			if v29 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8951523)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1428, 4))) = int32(8953159)
 				return
 			}
 		}
 	case 5:
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701352), int32(1997))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701507), int32(1997))
 		mBase = m.M
 		v15 = m.ExcPending
 		if v15 != 0 {

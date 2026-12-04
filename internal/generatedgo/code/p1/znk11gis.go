@@ -346,7 +346,7 @@ L38:
 	goto L37
 L39:
 	;
-	v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v120 == int32(0) {
 		goto L38
 	} else {
@@ -356,7 +356,7 @@ L40:
 	;
 	v124 = F_malloc_usable_size(m, v77)
 	mBase = m.M
-	v127 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v124))
+	v127 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v124))
 	goto L38
 L41:
 	;
@@ -752,7 +752,7 @@ func F__ZNK11Gis_polygon14make_clockwiseEP6String(m *base.Module, l0 int32, l1 i
 	v11 = m.G0
 	v13 = v11 - int32(80)
 	m.G0 = v13
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 56, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 56, 4))) = int32(18521900)
 	v18 = int32(60)
 	base.Simd_p_v128_store(m, v13, v18, v8, v8__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 76, 2))) = uint16(v3)
@@ -980,7 +980,7 @@ L24:
 	}
 L25:
 	;
-	v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136<<(uint(int32(2))%32))), 18559024, 4)))
+	v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136<<(uint(int32(2))%32))), 18561200, 4)))
 	if v143 == int32(0) {
 		goto L20
 	} else {
@@ -1094,7 +1094,7 @@ L39:
 	v201 = int32(0)
 	base.Simd_p_v128_store(m, v103, v201, v8, v8__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 16, 2))) = uint16(v201)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = int32(18521900)
 	v208 = F__ZN13Binary_string10real_allocEm(m, v103, v201)
 	mBase = m.M
 	v209 = m.ExcPending

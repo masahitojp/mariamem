@@ -53,7 +53,7 @@ func F__ZN15Sys_var_charptr13global_updateEP3THDP7set_var(m *base.Module, l0 int
 			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v37 | int32(2048)
 			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27400680))), 0, 4))) = v28
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27402856))), 0, 4))) = v28
 			if v28 != 0 {
 				v48 = v4
 			} else {
@@ -63,7 +63,7 @@ func F__ZN15Sys_var_charptr13global_updateEP3THDP7set_var(m *base.Module, l0 int
 			return v48
 		}
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412560, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414736, 0, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
 		v19 = F_my_memdup(m, v10, v15+int32(1), int32(16))
 		mBase = m.M
@@ -89,7 +89,7 @@ func F__ZN15Sys_var_charptr13global_updateEP3THDP7set_var(m *base.Module, l0 int
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v37 | int32(2048)
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27400680))), 0, 4))) = v28
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(27402856))), 0, 4))) = v28
 				if v28 != 0 {
 					v48 = v4
 				} else {
@@ -458,7 +458,7 @@ func F__ZN15Sys_var_charptr8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1
 					if v14 == int32(0) {
 						v82 = v57
 					} else {
-						if v14 == int32(18519724) {
+						if v14 == int32(18521900) {
 							v82 = v57
 						} else {
 							v65 = int32(16)
@@ -467,7 +467,7 @@ func F__ZN15Sys_var_charptr8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1
 							if v67 == v70 {
 								v82 = v57
 							} else {
-								if v54 == int32(18519724) {
+								if v54 == int32(18521900) {
 									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 84, 4)))
 									v75 = base.I32_rem_u_s(v53, v74)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 0, 4))) = v75

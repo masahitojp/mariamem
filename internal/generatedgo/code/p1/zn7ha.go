@@ -914,7 +914,7 @@ func F__ZN7ha_tina10update_rowEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int
 				v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 680, 1))))
 				if v18 == int32(0) {
 					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
-					v25 = F_fn_format(m, v8, v21, int32(8951523), int32(8749624), int32(6))
+					v25 = F_fn_format(m, v8, v21, int32(8953159), int32(8749849), int32(6))
 					mBase = m.M
 					v26 = m.ExcPending
 					if v26 != 0 {
@@ -1160,7 +1160,7 @@ L4:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 7168, 4))) = int32(0)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 7164, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 7164, 4))) = int32(8645344)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 7164, 4))) = int32(8645363)
 	goto L1
 L5:
 	;
@@ -1527,12 +1527,12 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 				} else {
 					if v10 == int32(0) {
 					} else {
-						v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v24 == int32(0) {
 						} else {
 							v28 = F_malloc_usable_size(m, v10)
 							mBase = m.M
-							v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+							v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 						}
 					}
 					F_dlfree(m, v10)
@@ -1666,12 +1666,12 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 			} else {
 				if v10 == int32(0) {
 				} else {
-					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v24 == int32(0) {
 					} else {
 						v28 = F_malloc_usable_size(m, v10)
 						mBase = m.M
-						v31 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v28))
+						v31 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v28))
 					}
 				}
 				F_dlfree(m, v10)

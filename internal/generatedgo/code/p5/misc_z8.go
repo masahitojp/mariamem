@@ -44,7 +44,7 @@ func F__Z8tc_purgev(m *base.Module) {
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = int32(0)
-	v12 = F_lf_pinbox_get_pins(m, int32(27749792))
+	v12 = F_lf_pinbox_get_pins(m, int32(27751968))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -68,7 +68,7 @@ L3:
 	}
 L4:
 	;
-	v20 = F_lf_hash_iterate(m, int32(27749772), v12, int32(16397), v7+int32(12))
+	v20 = F_lf_hash_iterate(m, int32(27751948), v12, int32(16397), v7+int32(12))
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {

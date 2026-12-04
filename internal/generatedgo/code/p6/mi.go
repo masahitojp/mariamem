@@ -1007,7 +1007,7 @@ L2:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 60, 4))) = l2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 56, 4))) = l1
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 8))) = v16
-	F__Z15sql_print_errorPKcz(m, int32(8695840), v9+int32(48))
+	F__Z15sql_print_errorPKcz(m, int32(8695995), v9+int32(48))
 	mBase = m.M
 	v24 = m.ExcPending
 	if v24 != 0 {
@@ -1022,7 +1022,7 @@ L4:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 36, 4))) = l2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4))) = l1
-	F__Z15sql_print_errorPKcz(m, int32(8695880), v9+int32(32))
+	F__Z15sql_print_errorPKcz(m, int32(8696035), v9+int32(32))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {
@@ -1078,12 +1078,12 @@ L13:
 	}
 L14:
 	;
-	v49 = int32(8645099)
+	v49 = int32(8645118)
 	goto L15
 L15:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v49
-	F__Z15sql_print_errorPKcz(m, int32(8519065), v9)
+	F__Z15sql_print_errorPKcz(m, int32(8519084), v9)
 	mBase = m.M
 	v53 = m.ExcPending
 	if v53 != 0 {
@@ -1632,7 +1632,7 @@ func F_mi_check_print_error(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2812, 1))))
 	if v16&int32(32) == v4 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-		F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(15999952), l1, l2)
+		F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16002080), l1, l2)
 		mBase = m.M
 		v24 = m.ExcPending
 		if v24 != 0 {
@@ -2638,7 +2638,7 @@ L43:
 	v128 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 200, 1))))
 	v130 = v128 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 200, 1))) = uint8(v130)
-	F__mi_report_crashed(m, l0, int32(8706860), int32(354))
+	F__mi_report_crashed(m, l0, int32(8707015), int32(354))
 	mBase = m.M
 	v135 = m.ExcPending
 	if v135 != 0 {
@@ -2698,7 +2698,7 @@ L52:
 	v165 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 200, 1))))
 	v167 = v165 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v164)), 200, 1))) = uint8(v167)
-	F__mi_report_crashed(m, l0, int32(8706860), int32(354))
+	F__mi_report_crashed(m, l0, int32(8707015), int32(354))
 	mBase = m.M
 	v172 = m.ExcPending
 	if v172 != 0 {
@@ -3293,7 +3293,7 @@ L135:
 	;
 	v440 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 639, 1))) = uint8(v440)
-	v443 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18997464, 0, 1))))
+	v443 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999640, 0, 1))))
 	if v443 != 0 {
 		goto L138
 	} else {
@@ -3818,7 +3818,7 @@ L212:
 	v671 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670)), 200, 1))))
 	v673 = v671 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670)), 200, 1))) = uint8(v673)
-	F__mi_report_crashed(m, l0, int32(8706860), int32(268))
+	F__mi_report_crashed(m, l0, int32(8707015), int32(268))
 	mBase = m.M
 	v678 = m.ExcPending
 	if v678 != 0 {
@@ -3854,7 +3854,7 @@ func F_mi_state_info_read_dsk(m *base.Module, l0 int32, l1 int32) int32 {
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 208, 4)))
 	v12 = v6 - (v7+int32(15))&int32(-16)
 	m.G0 = v12
-	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18997466, 0, 1))))
+	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999642, 0, 1))))
 	if v15 == int32(0) {
 		v20 = F_my_pread(m, l0, v12, v7, int64(0), int32(4))
 		mBase = m.M

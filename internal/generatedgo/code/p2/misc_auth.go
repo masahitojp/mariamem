@@ -377,7 +377,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 									return v522
 								} else {
 									v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-									v64 = m.T0[v63].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18520724), int32(1))
+									v64 = m.T0[v63].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18522900), int32(1))
 									mBase = m.M
 									v65 = m.ExcPending
 									if v65 != 0 {
@@ -488,9 +488,9 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																	}
 																}
 															} else {
-																v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18970532, 0, 4)))
+																v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
 																if v85 != 0 {
-																	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18970528, 0, 4)))
+																	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972704, 0, 4)))
 																	if v87 != 0 {
 																		v96 = int32(1)
 																		if v71 == v96 {
@@ -1309,7 +1309,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																				}
 																			} else {
 																				v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																				v105 = m.T0[v104].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18969504), v87)
+																				v105 = m.T0[v104].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18971680), v87)
 																				mBase = m.M
 																				v106 = m.ExcPending
 																				if v106 != 0 {
@@ -1338,7 +1338,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																									m.G0 = v16 + int32(624)
 																									return v522
 																								} else {
-																									v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18970532, 0, 4)))
+																									v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
 																									v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
 																									v123 = v120
 																									v124 = v114
@@ -2163,7 +2163,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																				m.G0 = v16 + int32(624)
 																				return v522
 																			} else {
-																				v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18970532, 0, 4)))
+																				v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
 																				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
 																				v123 = v120
 																				v124 = v114

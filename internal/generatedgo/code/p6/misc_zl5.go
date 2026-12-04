@@ -16,28 +16,28 @@ func F__ZL5inet6v(m *base.Module) int32 {
 	_ = v10
 	var v21 int32
 	_ = v21
-	v3 = base.AtomicLoad32_8u(m, int32(27748728), int32(0))
+	v3 = base.AtomicLoad32_8u(m, int32(27750904), int32(0))
 	if v3&int32(1) != 0 {
-		return int32(27748716)
+		return int32(27750892)
 	} else {
-		v7 = F___cxa_guard_acquire(m, int32(27748728))
+		v7 = F___cxa_guard_acquire(m, int32(27750904))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
 			return int32(0)
 		} else {
 			if v7 == int32(0) {
-				return int32(27748716)
+				return int32(27750892)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748716, 0, 4))) = int32(16916312)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27748720, 0, 8))) = int64(0)
-				F___cxa_guard_release(m, int32(27748728))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750892, 0, 4))) = int32(16918488)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27750896, 0, 8))) = int64(0)
+				F___cxa_guard_release(m, int32(27750904))
 				mBase = m.M
 				v21 = m.ExcPending
 				if v21 != 0 {
 					return int32(0)
 				} else {
-					return int32(27748716)
+					return int32(27750892)
 				}
 			}
 		}

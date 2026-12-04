@@ -60,92 +60,92 @@ func F_WOLFSSL_CIPHER_mode(m *base.Module, l0 int32) int32 {
 	if l0 == v2 {
 		v96 = int32(0)
 	} else {
-		v7 = F_strcmp(m, l0, int32(15927349))
+		v7 = F_strcmp(m, l0, int32(15929477))
 		mBase = m.M
 		if v7 == int32(0) {
 			v96 = int32(10)
 		} else {
-			v12 = F_strcmp(m, l0, int32(15927357))
+			v12 = F_strcmp(m, l0, int32(15929485))
 			mBase = m.M
 			if v12 == int32(0) {
 				v96 = int32(12)
 			} else {
-				v17 = F_strcmp(m, l0, int32(15919744))
+				v17 = F_strcmp(m, l0, int32(15921872))
 				mBase = m.M
 				if v17 == int32(0) {
 					v96 = int32(11)
 				} else {
-					v22 = F_strcmp(m, l0, int32(15919752))
+					v22 = F_strcmp(m, l0, int32(15921880))
 					mBase = m.M
 					if v22 == int32(0) {
 						v96 = int32(13)
 					} else {
-						v27 = F_strcmp(m, l0, int32(15927313))
+						v27 = F_strcmp(m, l0, int32(15929441))
 						mBase = m.M
 						if v27 == int32(0) {
 							v96 = int32(1)
 						} else {
-							v32 = F_strcmp(m, l0, int32(15927325))
+							v32 = F_strcmp(m, l0, int32(15929453))
 							mBase = m.M
 							if v32 == int32(0) {
 								v96 = int32(2)
 							} else {
-								v37 = F_strcmp(m, l0, int32(15927337))
+								v37 = F_strcmp(m, l0, int32(15929465))
 								mBase = m.M
 								if v37 == int32(0) {
 									v96 = int32(3)
 								} else {
-									v42 = F_strcmp(m, l0, int32(15919765))
+									v42 = F_strcmp(m, l0, int32(15921893))
 									mBase = m.M
 									if v42 == int32(0) {
 										v96 = int32(21)
 									} else {
-										v47 = F_strcmp(m, l0, int32(15919777))
+										v47 = F_strcmp(m, l0, int32(15921905))
 										mBase = m.M
 										if v47 == int32(0) {
 											v96 = int32(22)
 										} else {
-											v52 = F_strcmp(m, l0, int32(15919789))
+											v52 = F_strcmp(m, l0, int32(15921917))
 											mBase = m.M
 											if v52 == int32(0) {
 												v96 = int32(23)
 											} else {
-												v57 = F_strcmp(m, l0, int32(15919801))
+												v57 = F_strcmp(m, l0, int32(15921929))
 												mBase = m.M
 												if v57 == int32(0) {
 													v96 = int32(4)
 												} else {
-													v62 = F_strcmp(m, l0, int32(15919813))
+													v62 = F_strcmp(m, l0, int32(15921941))
 													mBase = m.M
 													if v62 == int32(0) {
 														v96 = int32(5)
 													} else {
-														v67 = F_strcmp(m, l0, int32(15919825))
+														v67 = F_strcmp(m, l0, int32(15921953))
 														mBase = m.M
 														if v67 == int32(0) {
 															v96 = int32(6)
 														} else {
-															v72 = F_strcmp(m, l0, int32(15919837))
+															v72 = F_strcmp(m, l0, int32(15921965))
 															mBase = m.M
 															if v72 == int32(0) {
 																v96 = int32(7)
 															} else {
-																v77 = F_strcmp(m, l0, int32(15919849))
+																v77 = F_strcmp(m, l0, int32(15921977))
 																mBase = m.M
 																if v77 == int32(0) {
 																	v96 = int32(8)
 																} else {
-																	v82 = F_strcmp(m, l0, int32(15919861))
+																	v82 = F_strcmp(m, l0, int32(15921989))
 																	mBase = m.M
 																	if v82 == int32(0) {
 																		v96 = int32(9)
 																	} else {
-																		v87 = F_strcmp(m, l0, int32(15919888))
+																		v87 = F_strcmp(m, l0, int32(15922016))
 																		mBase = m.M
 																		if v87 == int32(0) {
 																			v96 = int32(38)
 																		} else {
-																			v94 = F_strcmp(m, l0, int32(15919906))
+																			v94 = F_strcmp(m, l0, int32(15922034))
 																			mBase = m.M
 																			if v94 != 0 {
 																				v95 = int32(0)
@@ -173,7 +173,7 @@ func F_WOLFSSL_CIPHER_mode(m *base.Module, l0 int32) int32 {
 	}
 	v98 = v96 - int32(1)
 	if base.Ui32(v98) <= base.Ui32(int32(37)) {
-		v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98+int32(15928128))), 0, 1))))
+		v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98+int32(15930256))), 0, 1))))
 		v104 = v103
 	} else {
 		v104 = v2
@@ -291,7 +291,7 @@ L11:
 	goto L6
 L12:
 	;
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18521424))), 0, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18523600))), 0, 4)))
 	v38 = F_strncmp(m, l0, v37, v24)
 	mBase = m.M
 	if v38 == int32(0) {
@@ -332,7 +332,7 @@ L17:
 	goto L18
 L18:
 	;
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18521428))), 0, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18523604))), 0, 4)))
 	v48 = F_strncmp(m, l0, v47, v24)
 	mBase = m.M
 	if v48 != 0 {
@@ -356,7 +356,7 @@ L21:
 	goto L15
 L22:
 	;
-	v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18521432))), 0, 1))))
+	v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18523608))), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v54)
 	goto L24
 L23:
@@ -371,7 +371,7 @@ L24:
 	}
 L25:
 	;
-	v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18521433))), 0, 1))))
+	v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+int32(18523609))), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))) = uint8(v58)
 	goto L27
 L26:

@@ -224,7 +224,7 @@ func F_maria_ft_boolean_find_relevance(m *base.Module, l0 int32, l1 int32, l2 in
 	}
 L1:
 	;
-	v27 = int32(18542096)
+	v27 = int32(18544272)
 	goto L3
 L2:
 	;

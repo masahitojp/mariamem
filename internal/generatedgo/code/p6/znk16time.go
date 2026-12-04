@@ -194,7 +194,7 @@ func F__ZNK16Time_zone_system24get_timezone_informationEP5my_tzPK13st_mysql_time
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v48
 		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 48, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = v50
-		v56 = F_snprintf(m, l1+int32(4), int32(64), int32(8519065), v19)
+		v56 = F_snprintf(m, l1+int32(4), int32(64), int32(8519084), v19)
 		mBase = m.M
 		v57 = m.ExcPending
 		if v57 != 0 {
@@ -207,5 +207,5 @@ func F__ZNK16Time_zone_system24get_timezone_informationEP5my_tzPK13st_mysql_time
 	}
 }
 func F__ZNK16Time_zone_system8get_nameEv(m *base.Module, l0 int32) int32 {
-	return int32(27498868)
+	return int32(27501044)
 }

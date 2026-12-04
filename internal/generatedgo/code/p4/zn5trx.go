@@ -45,8 +45,8 @@ func F__ZN5trx_t11evict_tableEyb(m *base.Module, l0 int32, l1 int64, l2 int32) {
 	_ = v62
 	var v66 int32
 	_ = v66
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739692, 0, 4)))
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739688, 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741868, 0, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741864, 0, 4)))
 	v17 = base.I32_rem_u_s(base.I32_wrap_i64(int64(base.Ui64(l1)>>(uint(int64(32))%64)))+base.I32_wrap_i64(l1)*int32(31), v16)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+v17<<(uint(int32(2))%32))), 0, 4)))
 	if v21 != 0 {
@@ -126,7 +126,7 @@ L13:
 	}
 L14:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8818698), int32(8701352), int32(1579))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820428), int32(8701507), int32(1579))
 	mBase = m.M
 	v43 = m.ExcPending
 	if v43 != 0 {

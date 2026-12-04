@@ -41,11 +41,11 @@ func F__ZN8Datetime4zeroEv(m *base.Module, l0 int32) {
 	v7 = m.G0
 	v9 = v7 - int32(16)
 	m.G0 = v9
-	v13 = base.AtomicLoad32_8u(m, int32(27458040), int32(0))
+	v13 = base.AtomicLoad32_8u(m, int32(27460216), int32(0))
 	if v13&int32(1) != 0 {
 		v30 = int32(-2)
-		v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27458032, 0, 1))))
-		v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27458024, 0, 8)))
+		v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27460208, 0, 1))))
+		v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27460200, 0, 8)))
 		if base.B2i32(v32&int32(1) == int32(0))&base.B2i32(v38 < int64(0)) != 0 {
 			v58 = v30
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v58
@@ -73,7 +73,7 @@ func F__ZN8Datetime4zeroEv(m *base.Module, l0 int32) {
 		m.G0 = v9 + int32(16)
 		return
 	} else {
-		v17 = F___cxa_guard_acquire(m, int32(27458040))
+		v17 = F___cxa_guard_acquire(m, int32(27460216))
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
@@ -81,8 +81,8 @@ func F__ZN8Datetime4zeroEv(m *base.Module, l0 int32) {
 		} else {
 			if v17 == int32(0) {
 				v30 = int32(-2)
-				v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27458032, 0, 1))))
-				v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27458024, 0, 8)))
+				v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27460208, 0, 1))))
+				v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27460200, 0, 8)))
 				if base.B2i32(v32&int32(1) == int32(0))&base.B2i32(v38 < int64(0)) != 0 {
 					v58 = v30
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v58
@@ -110,18 +110,18 @@ func F__ZN8Datetime4zeroEv(m *base.Module, l0 int32) {
 				m.G0 = v9 + int32(16)
 				return
 			} else {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27458024, 0, 8))) = int64(0)
+				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27460200, 0, 8))) = int64(0)
 				v25 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27458032, 0, 1))) = uint8(v25)
-				F___cxa_guard_release(m, int32(27458040))
+				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27460208, 0, 1))) = uint8(v25)
+				F___cxa_guard_release(m, int32(27460216))
 				mBase = m.M
 				v29 = m.ExcPending
 				if v29 != 0 {
 					return
 				} else {
 					v30 = int32(-2)
-					v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27458032, 0, 1))))
-					v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27458024, 0, 8)))
+					v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27460208, 0, 1))))
+					v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27460200, 0, 8)))
 					if base.B2i32(v32&int32(1) == int32(0))&base.B2i32(v38 < int64(0)) != 0 {
 						v58 = v30
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v58
@@ -190,14 +190,14 @@ func F__ZN8DeadlockL5printEPKc(m *base.Module, l0 int32) {
 	v5 = v3 - int32(144)
 	m.G0 = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 140, 4))) = l0
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27585612, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587788, 0, 4)))
 	v10 = F_fputs(m, l0, v9)
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {
 		return
 	} else {
-		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27742732, 0, 1))))
+		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744908, 0, 1))))
 		if v13 != 0 {
 			base.MemoryFill(m, v5, int32(0), int32(140))
 			v17 = F__ZNSt3__219basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8ne200100Ev(m, v5)
@@ -481,7 +481,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 					if v68 != 0 {
 						v69 = int32(0)
 						v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
-						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 						v79 = v76 + v78
 						v80 = int32(-10)
 						v81 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 97, 2))))
@@ -511,7 +511,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 									v122 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))))
 									v126 = v122&int32(240) | int32(4)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))) = uint8(v126)
-									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 									v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
 									v133 = int32(0)
 									v134 = v108
@@ -672,7 +672,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 						if v68 != 0 {
 							v69 = int32(0)
 							v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
-							v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+							v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 							v79 = v76 + v78
 							v80 = int32(-10)
 							v81 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 97, 2))))
@@ -702,7 +702,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 										v122 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))))
 										v126 = v122&int32(240) | int32(4)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))) = uint8(v126)
-										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 										v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
 										v133 = int32(0)
 										v134 = v108
@@ -879,7 +879,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 					if v68 != 0 {
 						v69 = int32(0)
 						v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
-						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 						v79 = v76 + v78
 						v80 = int32(-10)
 						v81 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 97, 2))))
@@ -909,7 +909,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 									v122 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))))
 									v126 = v122&int32(240) | int32(4)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))) = uint8(v126)
-									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 									v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
 									v133 = int32(0)
 									v134 = v108
@@ -1082,7 +1082,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 						if v68 != 0 {
 							v69 = int32(0)
 							v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
-							v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+							v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 							v79 = v76 + v78
 							v80 = int32(-10)
 							v81 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 97, 2))))
@@ -1112,7 +1112,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 										v122 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))))
 										v126 = v122&int32(240) | int32(4)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))) = uint8(v126)
-										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+										v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 										v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
 										v133 = int32(0)
 										v134 = v108
@@ -1258,7 +1258,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 		if v68 != 0 {
 			v69 = int32(0)
 			v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
-			v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+			v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 			v79 = v76 + v78
 			v80 = int32(-10)
 			v81 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 97, 2))))
@@ -1288,7 +1288,7 @@ func F__ZN8PageBulk6commitEb(m *base.Module, l0 int32) {
 						v122 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))))
 						v126 = v122&int32(240) | int32(4)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 1))) = uint8(v126)
-						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 732, 4)))
 						v133 = int32(0)
 						v134 = v108

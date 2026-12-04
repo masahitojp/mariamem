@@ -544,7 +544,7 @@ func F_walk_and_push(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v6 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 8, 8)))
 	v8 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8)))
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = base.F64_add(base.F64_mul(v4, v6), v8)
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18539904, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542080, 0, 4)))
 	v14 = v12 - int32(1)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
 	if base.Ui32(v14) < base.Ui32(v15) {

@@ -254,7 +254,7 @@ L12:
 	}
 L13:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456904, 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4)))
 	if v53 == int32(0) {
 		goto L12
 	} else {
@@ -300,7 +300,7 @@ L20:
 	}
 L21:
 	;
-	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 	if v71 == int32(0) {
 		goto L20
 	} else {
@@ -668,7 +668,7 @@ L13:
 	}
 L14:
 	;
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456904, 0, 4)))
+	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4)))
 	if v63 == int32(0) {
 		goto L13
 	} else {
@@ -716,7 +716,7 @@ L21:
 	}
 L22:
 	;
-	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 	if v81 == int32(0) {
 		goto L21
 	} else {

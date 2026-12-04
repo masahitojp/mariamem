@@ -47,7 +47,7 @@ func F__ZNSt3__219__thread_local_dataEv(m *base.Module) int32 {
 	var v82 int32
 	_ = v82
 	v3 = m.G0
-	v6 = base.AtomicLoad32_8u(m, int32(18890716), int32(0))
+	v6 = base.AtomicLoad32_8u(m, int32(18892892), int32(0))
 	if v6&int32(1) != 0 {
 		goto L1
 	} else {
@@ -55,11 +55,11 @@ func F__ZNSt3__219__thread_local_dataEv(m *base.Module) int32 {
 	}
 L1:
 	;
-	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890712, 0, 4)))
+	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18892888, 0, 4)))
 	return v82
 L2:
 	;
-	v10 = F___cxa_guard_acquire(m, int32(18890716))
+	v10 = F___cxa_guard_acquire(m, int32(18892892))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -92,8 +92,8 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890712, 0, 4))) = int32(18890708)
-	F___cxa_guard_release(m, int32(18890716))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18892888, 0, 4))) = int32(18892884)
+	F___cxa_guard_release(m, int32(18892892))
 	mBase = m.M
 	v79 = m.ExcPending
 	if v79 != 0 {
@@ -107,7 +107,7 @@ L8:
 	v67 = int64(m.ExcVals[0])
 	m.ExcPending = 0
 	m.G0 = v3
-	F___cxa_guard_abort(m, int32(18890716))
+	F___cxa_guard_abort(m, int32(18892892))
 	mBase = m.M
 	v72 = m.ExcPending
 	if v72 != 0 {
@@ -124,14 +124,14 @@ L9:
 	}
 L10:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 68, 4))) = int32(18888816)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 68, 4))) = int32(18890992)
 	goto L12
 L11:
 	;
 	goto L12
 L12:
 	;
-	F___pthread_rwlock_wrlock(m, int32(18889328))
+	F___pthread_rwlock_wrlock(m, int32(18891504))
 	mBase = m.M
 	goto L13
 L13:
@@ -139,18 +139,18 @@ L13:
 	goto L15
 L15:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18889360, 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18891536, 0, 4)))
 	v37 = v35
 	goto L17
 L16:
 	;
-	F___pthread_rwlock_unlock(m, int32(18889328))
+	F___pthread_rwlock_unlock(m, int32(18891504))
 	mBase = m.M
 	goto L9
 L17:
 	;
 	v42 = v37 << (uint(int32(2)) % 32)
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 18889376, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 18891552, 4)))
 	if v43 == int32(0) {
 		goto L19
 	} else {
@@ -162,9 +162,9 @@ L18:
 	goto L16
 L19:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890708, 0, 4))) = v37
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42+int32(18889376))), 0, 4))) = int32(114)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18889360, 0, 4))) = v37
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18892884, 0, 4))) = v37
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42+int32(18891552))), 0, 4))) = int32(114)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18891536, 0, 4))) = v37
 	v60 = int32(0)
 	goto L16
 L20:
@@ -184,7 +184,7 @@ L22:
 	goto L18
 L23:
 	;
-	F__ZNSt3__220__throw_system_errorEiPKc(m, v60, int32(8684129))
+	F__ZNSt3__220__throw_system_errorEiPKc(m, v60, int32(8684284))
 	mBase = m.M
 	v65 = m.ExcPending
 	if v65 != 0 {

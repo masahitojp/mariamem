@@ -367,7 +367,7 @@ func F__ZN7SEL_ARG23store_next_min_max_keysEP8KEY_PARTPPhPjS3_S4_PiS5_(m *base.M
 			v53 = v17
 			for {
 				v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 28, 4)))
-				if v63 != int32(18558896) {
+				if v63 != int32(18561072) {
 					v53 = v63
 					continue
 				} else {
@@ -552,7 +552,7 @@ func F__ZN7SEL_ARG23store_next_min_max_keysEP8KEY_PARTPPhPjS3_S4_PiS5_(m *base.M
 			v182 = v17
 			for {
 				v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 32, 4)))
-				if v192 != int32(18558896) {
+				if v192 != int32(18561072) {
 					v182 = v192
 					continue
 				} else {
@@ -675,7 +675,7 @@ func F__ZN7SEL_ARG23store_next_min_max_keysEP8KEY_PARTPPhPjS3_S4_PiS5_(m *base.M
 			v333 = v322
 			for {
 				v343 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v333)), 32, 4)))
-				if v343 != int32(18558896) {
+				if v343 != int32(18561072) {
 					v333 = v343
 					continue
 				} else {
@@ -786,7 +786,7 @@ func F__ZN7SEL_ARG23store_next_min_max_keysEP8KEY_PARTPPhPjS3_S4_PiS5_(m *base.M
 			v465 = v452
 			for {
 				v475 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v465)), 28, 4)))
-				if v475 != int32(18558896) {
+				if v475 != int32(18561072) {
 					v465 = v475
 					continue
 				} else {
@@ -1059,7 +1059,7 @@ func F__ZN7SEL_ARGC2ERS_(m *base.Module, l0 int32, l1 int32) int32 {
 				v49 = v40
 				for {
 					v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 28, 4)))
-					if v50 != int32(18558896) {
+					if v50 != int32(18561072) {
 						v49 = v50
 						continue
 					} else {

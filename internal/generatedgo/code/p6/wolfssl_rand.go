@@ -104,7 +104,7 @@ L2:
 	}
 L3:
 	;
-	v19 = F___pthread_mutex_lock(m, int32(18995868))
+	v19 = F___pthread_mutex_lock(m, int32(18998044))
 	mBase = m.M
 	if v19 != 0 {
 		goto L5
@@ -131,7 +131,7 @@ L7:
 	goto L4
 L8:
 	;
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995892, 0, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998068, 0, 4)))
 	if v24 == int32(0) {
 		goto L11
 	} else {
@@ -142,7 +142,7 @@ L9:
 	goto L10
 L10:
 	;
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v48 != 0 {
 		goto L25
 	} else {
@@ -150,7 +150,7 @@ L10:
 	}
 L11:
 	;
-	v44 = F___pthread_mutex_unlock(m, int32(18995868))
+	v44 = F___pthread_mutex_unlock(m, int32(18998044))
 	mBase = m.M
 	goto L21
 L12:
@@ -176,7 +176,7 @@ L14:
 	return int32(0)
 L15:
 	;
-	v38 = F___pthread_mutex_unlock(m, int32(18995868))
+	v38 = F___pthread_mutex_unlock(m, int32(18998044))
 	mBase = m.M
 	goto L17
 L16:
@@ -208,7 +208,7 @@ L24:
 	}
 L25:
 	;
-	v53 = F___pthread_mutex_lock(m, int32(18995844))
+	v53 = F___pthread_mutex_lock(m, int32(18998020))
 	mBase = m.M
 	goto L29
 L26:
@@ -240,7 +240,7 @@ L31:
 	goto L28
 L32:
 	;
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v56 != 0 {
 		goto L33
 	} else {
@@ -249,14 +249,14 @@ L32:
 L33:
 	;
 	v70 = int32(1)
-	v71 = int32(18995684)
+	v71 = int32(18997860)
 	goto L24
 L34:
 	;
 	goto L35
 L35:
 	;
-	v63 = F___pthread_mutex_unlock(m, int32(18995844))
+	v63 = F___pthread_mutex_unlock(m, int32(18998020))
 	mBase = m.M
 	goto L37
 L36:
@@ -386,7 +386,7 @@ L59:
 	goto L44
 L60:
 	;
-	v116 = F___pthread_mutex_unlock(m, int32(18995844))
+	v116 = F___pthread_mutex_unlock(m, int32(18998020))
 	mBase = m.M
 	goto L64
 L61:

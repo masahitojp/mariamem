@@ -2314,7 +2314,7 @@ func F_inflateInit2_(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v189
 	var v195 int32
 	_ = v195
-	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8816366, 0, 1))))
+	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818096, 0, 1))))
 	if v10 == int32(49) {
 		if l0 == int32(0) {
 			return int32(-2)

@@ -153,13 +153,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 						if v11 == v70 {
 							v140 = v70
 						} else {
-							if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+							if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 								v140 = v11
 							} else {
-								if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+								if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 									v140 = v11
 								} else {
-									v85 = F_wc_LockMutex(m, int32(18978048))
+									v85 = F_wc_LockMutex(m, int32(18980224))
 									mBase = m.M
 									if v85 != 0 {
 										v140 = v70
@@ -173,14 +173,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 												v134 = v70
 											} else {
 												v92 = base.AtomicFence(m)
-												v94 = F_wc_LockMutex(m, int32(18970800))
+												v94 = F_wc_LockMutex(m, int32(18972976))
 												mBase = m.M
 												if v94 != 0 {
 													v134 = v70
 												} else {
 													v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 													v96 = base.AtomicFence(m)
-													v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+													v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 													v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 													if v104 == int32(0) {
 														v129 = v70
@@ -201,13 +201,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 															v129 = v127
 														}
 													}
-													v132 = F_wc_UnLockMutex(m, int32(18970800))
+													v132 = F_wc_UnLockMutex(m, int32(18972976))
 													mBase = m.M
 													v134 = v129
 												}
 											}
 										}
-										v138 = F_wc_UnLockMutex(m, int32(18978048))
+										v138 = F_wc_UnLockMutex(m, int32(18980224))
 										mBase = m.M
 										v140 = v134
 									}
@@ -259,13 +259,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 					if v11 == v70 {
 						v140 = v70
 					} else {
-						if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+						if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 							v140 = v11
 						} else {
-							if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+							if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 								v140 = v11
 							} else {
-								v85 = F_wc_LockMutex(m, int32(18978048))
+								v85 = F_wc_LockMutex(m, int32(18980224))
 								mBase = m.M
 								if v85 != 0 {
 									v140 = v70
@@ -279,14 +279,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 											v134 = v70
 										} else {
 											v92 = base.AtomicFence(m)
-											v94 = F_wc_LockMutex(m, int32(18970800))
+											v94 = F_wc_LockMutex(m, int32(18972976))
 											mBase = m.M
 											if v94 != 0 {
 												v134 = v70
 											} else {
 												v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 												v96 = base.AtomicFence(m)
-												v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+												v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 												v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 												if v104 == int32(0) {
 													v129 = v70
@@ -307,13 +307,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 														v129 = v127
 													}
 												}
-												v132 = F_wc_UnLockMutex(m, int32(18970800))
+												v132 = F_wc_UnLockMutex(m, int32(18972976))
 												mBase = m.M
 												v134 = v129
 											}
 										}
 									}
-									v138 = F_wc_UnLockMutex(m, int32(18978048))
+									v138 = F_wc_UnLockMutex(m, int32(18980224))
 									mBase = m.M
 									v140 = v134
 								}
@@ -386,13 +386,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 							if v11 == v70 {
 								v140 = v70
 							} else {
-								if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+								if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 									v140 = v11
 								} else {
-									if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+									if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 										v140 = v11
 									} else {
-										v85 = F_wc_LockMutex(m, int32(18978048))
+										v85 = F_wc_LockMutex(m, int32(18980224))
 										mBase = m.M
 										if v85 != 0 {
 											v140 = v70
@@ -406,14 +406,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 													v134 = v70
 												} else {
 													v92 = base.AtomicFence(m)
-													v94 = F_wc_LockMutex(m, int32(18970800))
+													v94 = F_wc_LockMutex(m, int32(18972976))
 													mBase = m.M
 													if v94 != 0 {
 														v134 = v70
 													} else {
 														v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 														v96 = base.AtomicFence(m)
-														v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+														v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 														v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 														if v104 == int32(0) {
 															v129 = v70
@@ -434,13 +434,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 																v129 = v127
 															}
 														}
-														v132 = F_wc_UnLockMutex(m, int32(18970800))
+														v132 = F_wc_UnLockMutex(m, int32(18972976))
 														mBase = m.M
 														v134 = v129
 													}
 												}
 											}
-											v138 = F_wc_UnLockMutex(m, int32(18978048))
+											v138 = F_wc_UnLockMutex(m, int32(18980224))
 											mBase = m.M
 											v140 = v134
 										}
@@ -492,13 +492,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 						if v11 == v70 {
 							v140 = v70
 						} else {
-							if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+							if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 								v140 = v11
 							} else {
-								if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+								if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 									v140 = v11
 								} else {
-									v85 = F_wc_LockMutex(m, int32(18978048))
+									v85 = F_wc_LockMutex(m, int32(18980224))
 									mBase = m.M
 									if v85 != 0 {
 										v140 = v70
@@ -512,14 +512,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 												v134 = v70
 											} else {
 												v92 = base.AtomicFence(m)
-												v94 = F_wc_LockMutex(m, int32(18970800))
+												v94 = F_wc_LockMutex(m, int32(18972976))
 												mBase = m.M
 												if v94 != 0 {
 													v134 = v70
 												} else {
 													v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 													v96 = base.AtomicFence(m)
-													v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+													v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 													v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 													if v104 == int32(0) {
 														v129 = v70
@@ -540,13 +540,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 															v129 = v127
 														}
 													}
-													v132 = F_wc_UnLockMutex(m, int32(18970800))
+													v132 = F_wc_UnLockMutex(m, int32(18972976))
 													mBase = m.M
 													v134 = v129
 												}
 											}
 										}
-										v138 = F_wc_UnLockMutex(m, int32(18978048))
+										v138 = F_wc_UnLockMutex(m, int32(18980224))
 										mBase = m.M
 										v140 = v134
 									}
@@ -617,13 +617,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 								if v11 == v70 {
 									v140 = v70
 								} else {
-									if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+									if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 										v140 = v11
 									} else {
-										if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+										if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 											v140 = v11
 										} else {
-											v85 = F_wc_LockMutex(m, int32(18978048))
+											v85 = F_wc_LockMutex(m, int32(18980224))
 											mBase = m.M
 											if v85 != 0 {
 												v140 = v70
@@ -637,14 +637,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 														v134 = v70
 													} else {
 														v92 = base.AtomicFence(m)
-														v94 = F_wc_LockMutex(m, int32(18970800))
+														v94 = F_wc_LockMutex(m, int32(18972976))
 														mBase = m.M
 														if v94 != 0 {
 															v134 = v70
 														} else {
 															v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 															v96 = base.AtomicFence(m)
-															v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+															v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 															v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 															if v104 == int32(0) {
 																v129 = v70
@@ -665,13 +665,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 																	v129 = v127
 																}
 															}
-															v132 = F_wc_UnLockMutex(m, int32(18970800))
+															v132 = F_wc_UnLockMutex(m, int32(18972976))
 															mBase = m.M
 															v134 = v129
 														}
 													}
 												}
-												v138 = F_wc_UnLockMutex(m, int32(18978048))
+												v138 = F_wc_UnLockMutex(m, int32(18980224))
 												mBase = m.M
 												v140 = v134
 											}
@@ -723,13 +723,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 							if v11 == v70 {
 								v140 = v70
 							} else {
-								if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+								if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 									v140 = v11
 								} else {
-									if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+									if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 										v140 = v11
 									} else {
-										v85 = F_wc_LockMutex(m, int32(18978048))
+										v85 = F_wc_LockMutex(m, int32(18980224))
 										mBase = m.M
 										if v85 != 0 {
 											v140 = v70
@@ -743,14 +743,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 													v134 = v70
 												} else {
 													v92 = base.AtomicFence(m)
-													v94 = F_wc_LockMutex(m, int32(18970800))
+													v94 = F_wc_LockMutex(m, int32(18972976))
 													mBase = m.M
 													if v94 != 0 {
 														v134 = v70
 													} else {
 														v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 														v96 = base.AtomicFence(m)
-														v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+														v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 														v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 														if v104 == int32(0) {
 															v129 = v70
@@ -771,13 +771,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 																v129 = v127
 															}
 														}
-														v132 = F_wc_UnLockMutex(m, int32(18970800))
+														v132 = F_wc_UnLockMutex(m, int32(18972976))
 														mBase = m.M
 														v134 = v129
 													}
 												}
 											}
-											v138 = F_wc_UnLockMutex(m, int32(18978048))
+											v138 = F_wc_UnLockMutex(m, int32(18980224))
 											mBase = m.M
 											v140 = v134
 										}
@@ -864,13 +864,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 										if v11 == v70 {
 											v140 = v70
 										} else {
-											if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+											if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 												v140 = v11
 											} else {
-												if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+												if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 													v140 = v11
 												} else {
-													v85 = F_wc_LockMutex(m, int32(18978048))
+													v85 = F_wc_LockMutex(m, int32(18980224))
 													mBase = m.M
 													if v85 != 0 {
 														v140 = v70
@@ -884,14 +884,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 																v134 = v70
 															} else {
 																v92 = base.AtomicFence(m)
-																v94 = F_wc_LockMutex(m, int32(18970800))
+																v94 = F_wc_LockMutex(m, int32(18972976))
 																mBase = m.M
 																if v94 != 0 {
 																	v134 = v70
 																} else {
 																	v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 																	v96 = base.AtomicFence(m)
-																	v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+																	v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 																	v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 																	if v104 == int32(0) {
 																		v129 = v70
@@ -912,13 +912,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 																			v129 = v127
 																		}
 																	}
-																	v132 = F_wc_UnLockMutex(m, int32(18970800))
+																	v132 = F_wc_UnLockMutex(m, int32(18972976))
 																	mBase = m.M
 																	v134 = v129
 																}
 															}
 														}
-														v138 = F_wc_UnLockMutex(m, int32(18978048))
+														v138 = F_wc_UnLockMutex(m, int32(18980224))
 														mBase = m.M
 														v140 = v134
 													}
@@ -970,13 +970,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 									if v11 == v70 {
 										v140 = v70
 									} else {
-										if base.Ui32(v11) < base.Ui32(int32(18978080)) {
+										if base.Ui32(v11) < base.Ui32(int32(18980256)) {
 											v140 = v11
 										} else {
-											if base.Ui32(int32(18995680)) <= base.Ui32(v11) {
+											if base.Ui32(int32(18997856)) <= base.Ui32(v11) {
 												v140 = v11
 											} else {
-												v85 = F_wc_LockMutex(m, int32(18978048))
+												v85 = F_wc_LockMutex(m, int32(18980224))
 												mBase = m.M
 												if v85 != 0 {
 													v140 = v70
@@ -990,14 +990,14 @@ func F_AddSession(m *base.Module, l0 int32) {
 															v134 = v70
 														} else {
 															v92 = base.AtomicFence(m)
-															v94 = F_wc_LockMutex(m, int32(18970800))
+															v94 = F_wc_LockMutex(m, int32(18972976))
 															mBase = m.M
 															if v94 != 0 {
 																v134 = v70
 															} else {
 																v95 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 2, 2))))
 																v96 = base.AtomicFence(m)
-																v103 = v86*int32(656) + int32(18970832) + v95*int32(216)
+																v103 = v86*int32(656) + int32(18973008) + v95*int32(216)
 																v104 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 108, 1))))
 																if v104 == int32(0) {
 																	v129 = v70
@@ -1018,13 +1018,13 @@ func F_AddSession(m *base.Module, l0 int32) {
 																		v129 = v127
 																	}
 																}
-																v132 = F_wc_UnLockMutex(m, int32(18970800))
+																v132 = F_wc_UnLockMutex(m, int32(18972976))
 																mBase = m.M
 																v134 = v129
 															}
 														}
 													}
-													v138 = F_wc_UnLockMutex(m, int32(18978048))
+													v138 = F_wc_UnLockMutex(m, int32(18980224))
 													mBase = m.M
 													v140 = v134
 												}
@@ -1535,9 +1535,9 @@ func F_add_entry(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 	var v486 int32
 	_ = v486
 	v16 = l0 * int32(44)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(27412840))), 0, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(27412836))), 0, 4))) = l3
-	v24 = v16 + int32(27412832)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(27415016))), 0, 4))) = l2
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(27415012))), 0, 4))) = l3
+	v24 = v16 + int32(27415008)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = l1
 	v26 = F_strlen(m, l1)
 	mBase = m.M
@@ -1874,8 +1874,8 @@ func F_add_entry(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 	v231 = v216 - (v226 + v221) ^ v226<<(uint(int32(10))%32)
 	v236 = v221 - (v226 + v231) ^ int32(base.Ui32(v231)>>(uint(int32(15))%32))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 40, 4))) = v236
-	v239 = v16 + int32(27412844)
-	v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412828, 0, 4)))
+	v239 = v16 + int32(27415020)
+	v241 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27415004, 0, 4)))
 	if v241 == int32(0) {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 16, 8))) = int64(0)
 		v248 = F___wrap_calloc(m, int32(1), int32(44))
@@ -1920,7 +1920,7 @@ func F_add_entry(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412828, 0, 4))) = v24
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27415004, 0, 4))) = v24
 						v283 = v248
 						v284 = v260
 						v285 = int32(32)
@@ -2037,12 +2037,12 @@ func F_add_entry(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 										}
 										if v284 == int32(0) {
 										} else {
-											v430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+											v430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 											if v430 == int32(0) {
 											} else {
 												v434 = F_malloc_usable_size(m, v284)
 												mBase = m.M
-												v437 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v434))
+												v437 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v434))
 											}
 										}
 										F_dlfree(m, v284)
@@ -2204,12 +2204,12 @@ func F_add_entry(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 						}
 						if v284 == int32(0) {
 						} else {
-							v430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v430 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v430 == int32(0) {
 							} else {
 								v434 = F_malloc_usable_size(m, v284)
 								mBase = m.M
-								v437 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v434))
+								v437 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v434))
 							}
 						}
 						F_dlfree(m, v284)

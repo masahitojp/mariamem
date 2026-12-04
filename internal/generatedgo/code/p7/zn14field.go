@@ -57,7 +57,7 @@ func F__ZN14field_longlong11get_max_argEP6String(m *base.Module, l0 int32, l1 in
 	var v10 int32
 	_ = v10
 	v3 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 392, 8)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519684, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521860, 0, 4)))
 	v7 = F__ZN6String7set_intExbPK15charset_info_st(m, l1, v3, int32(0), v6)
 	mBase = m.M
 	v10 = m.ExcPending

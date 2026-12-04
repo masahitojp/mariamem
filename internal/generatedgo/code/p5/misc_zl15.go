@@ -34,9 +34,9 @@ func F__ZL15cmp_table_namesPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519832, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522008, 0, 4)))
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
-	v14 = m.T0[v13].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18519724), v5, v6, v8, v9, int32(0))
+	v14 = m.T0[v13].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18521900), v5, v6, v8, v9, int32(0))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {
@@ -257,7 +257,7 @@ func F__ZL15pack_expressionP6StringP19Virtual_column_infoj19enum_vcol_info_type(
 				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 				v81 = v80 - v73
 				if base.Ui32(int32(65536)) <= base.Ui32(v81) {
-					v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4<<(uint(int32(2))%32))), 16843280, 4)))
+					v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4<<(uint(int32(2))%32))), 16845456, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v86
 					F_my_error(m, int32(4026), int32(0), v12)
 					mBase = m.M

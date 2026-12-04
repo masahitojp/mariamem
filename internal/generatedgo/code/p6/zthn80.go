@@ -22,8 +22,8 @@ func F__ZThn80_N12Item_decimalD0Ev(m *base.Module, l0 int32) {
 	_ = v22
 	var v28 int32
 	_ = v28
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16267440)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(80))), 0, 4))) = int32(16258368)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16269568)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(80))), 0, 4))) = int32(16260496)
 	v11 = l0 - int32(32)
 	v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 1))))
 	if v12 == int32(1) {

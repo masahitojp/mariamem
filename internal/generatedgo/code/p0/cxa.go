@@ -8,7 +8,7 @@ import (
 func F___cxa_deleted_virtual(m *base.Module) {
 	var v4 int32
 	_ = v4
-	F___abort_message(m, int32(8914533), int32(0))
+	F___abort_message(m, int32(8916169), int32(0))
 	v4 = m.ExcPending
 	if v4 != 0 {
 		return
@@ -60,28 +60,28 @@ func F___cxa_guard_abort(m *base.Module, l0 int32) {
 	v4 = m.G0
 	v6 = v4 - int32(48)
 	m.G0 = v6
-	v9 = F___pthread_mutex_lock(m, int32(18888724))
+	v9 = F___pthread_mutex_lock(m, int32(18890900))
 	mBase = m.M
 	if v9 == int32(0) {
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))))
 		v13 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))) = uint8(v13)
-		v16 = F___pthread_mutex_unlock(m, int32(18888724))
+		v16 = F___pthread_mutex_unlock(m, int32(18890900))
 		mBase = m.M
 		if v16 == int32(0) {
 			if v12&int32(4) != 0 {
-				v34 = int32(18888748)
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18888748, 0, 4)))
+				v34 = int32(18890924)
+				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890924, 0, 4)))
 				if v36 == int32(0) {
 					v40 = F___private_cond_signal(m, v34, int32(-1))
 					mBase = m.M
 					v59 = v40
 				} else {
-					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18888748, 12, 4)))
+					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890924, 12, 4)))
 					if v41 != 0 {
-						v43 = int32(18888756)
+						v43 = int32(18890932)
 						for {
-							v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18888756, 0, 4)))
+							v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18890932, 0, 4)))
 							v50 = base.AtomicRmwCmpxchg32(m, v43, int32(0), v46, v46+int32(1))
 							if v46 != v50 {
 								continue

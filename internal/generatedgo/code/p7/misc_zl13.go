@@ -423,7 +423,7 @@ func F__ZL13send_header_2P8Protocolb(m *base.Module, l0 int32, l1 int32) int32 {
 	v4 = m.G0
 	v6 = v4 - int32(16)
 	m.G0 = v6
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(0)
 	v13 = v6 + int32(4)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v13
@@ -469,10 +469,10 @@ func F__ZL13update_localeP7sys_varP3THD13enum_var_type(m *base.Module, l0 int32,
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2516, 4))) = v8
 		return int32(0)
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401392, 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403568, 0, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 60, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401396, 0, 4))) = v16
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403572, 0, 4))) = v16
 		return int32(0)
 	}
 }

@@ -136,7 +136,7 @@ func F__ZN14Sql_cmd_signal7executeEP3THD(m *base.Module, l0 int32, l1 int32) int
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8))) = int64(0)
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 1))))
-	v15 = int32(18483248)
+	v15 = int32(18485424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v15
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = int64(8589934592)
 	base.Simd_p_v128_store(m, v9, int32(24), v4, v4__h)
@@ -158,7 +158,7 @@ func F__ZN14Sql_cmd_signal7executeEP3THD(m *base.Module, l0 int32, l1 int32) int
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = v43
 	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 	base.Simd_p_v128_store(m, v9, int32(120), v4, v4__h)
-	v48 = int32(18483248)
+	v48 = int32(18485424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 116, 4))) = v48
 	v50 = int32(0)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 136, 2))) = uint16(v50)
@@ -179,7 +179,7 @@ func F__ZN14Sql_cmd_signal7executeEP3THD(m *base.Module, l0 int32, l1 int32) int
 	base.Simd_p_v128_store(m, v9, int32(240), v4, v4__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 256, 2))) = uint16(v50)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 284, 2))) = uint16(v50)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 264, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 264, 4))) = int32(18521900)
 	base.Simd_p_v128_store(m, v9, int32(268), v4, v4__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 296, 4))) = v45
 	v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16248, 4)))

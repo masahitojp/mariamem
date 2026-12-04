@@ -26,7 +26,7 @@ func F__ZNK23Sp_handler_package_spec24sp_find_and_drop_routineEP3THDP5TABLEPK23D
 			v18 = int32(-1)
 			return v18
 		} else {
-			v12 = F__ZNK10Sp_handler24sp_find_and_drop_routineEP3THDP5TABLEPK23Database_qualified_name(m, int32(18559240), l1, l2, l3)
+			v12 = F__ZNK10Sp_handler24sp_find_and_drop_routineEP3THDP5TABLEPK23Database_qualified_name(m, int32(18561416), l1, l2, l3)
 			v13 = m.ExcPending
 			if v13 != 0 {
 				return int32(0)

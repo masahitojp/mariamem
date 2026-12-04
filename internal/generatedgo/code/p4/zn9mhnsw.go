@@ -56,7 +56,7 @@ L1:
 	return int32(0)
 L2:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18631920, 0, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18634096, 0, 4)))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v27<<(uint(int32(5))%32))), 7552, 4)))
 	goto L13
 L3:
@@ -72,7 +72,7 @@ L4:
 	}
 L5:
 	;
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18631920, 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18634096, 0, 4)))
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v9<<(uint(int32(5))%32))), 7552, 4)))
 	goto L6
 L6:
@@ -164,7 +164,7 @@ L20:
 	goto L18
 L21:
 	;
-	F_thd_set_ha_data(m, v44, int32(18631920), int32(0))
+	F_thd_set_ha_data(m, v44, int32(18634096), int32(0))
 	mBase = m.M
 	v48 = m.ExcPending
 	if v48 != 0 {

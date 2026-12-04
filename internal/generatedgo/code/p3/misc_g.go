@@ -804,7 +804,7 @@ func F_GetNameHash_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 	v18 = int32(0)
 	base.Simd_p_v128_store(m, v9, v18, v6, v6__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(21)
-	v25 = F_GetASN_Items(m, int32(15940160), v9, int32(2), v18, l0, l1, l3)
+	v25 = F_GetASN_Items(m, int32(15942288), v9, int32(2), v18, l0, l1, l3)
 	mBase = m.M
 	if v25 == v18 {
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
@@ -1386,7 +1386,7 @@ func F_GetSigAlgFromName(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v180
 	var v181 int32
 	_ = v181
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520788, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522964, 0, 4)))
 	v7 = F_strlen(m, v6)
 	mBase = m.M
 	if v7 == l1 {
@@ -1416,7 +1416,7 @@ L4:
 	goto L5
 L5:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520796, 0, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522972, 0, 4)))
 	v42 = F_strlen(m, v41)
 	mBase = m.M
 	if v42 != l1 {
@@ -1427,7 +1427,7 @@ L5:
 L6:
 	;
 	if v34 == int32(0) {
-		v178 = int32(18520784)
+		v178 = int32(18522960)
 		goto L2
 	} else {
 		goto L15
@@ -1481,7 +1481,7 @@ L15:
 	goto L5
 L16:
 	;
-	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520804, 0, 4)))
+	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522980, 0, 4)))
 	v77 = F_strlen(m, v76)
 	mBase = m.M
 	if v77 != l1 {
@@ -1551,11 +1551,11 @@ L26:
 	goto L19
 L27:
 	;
-	v178 = int32(18520792)
+	v178 = int32(18522968)
 	goto L2
 L28:
 	;
-	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520812, 0, 4)))
+	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522988, 0, 4)))
 	v112 = F_strlen(m, v111)
 	mBase = m.M
 	if v112 != l1 {
@@ -1625,12 +1625,12 @@ L38:
 	goto L31
 L39:
 	;
-	v178 = int32(18520800)
+	v178 = int32(18522976)
 	goto L2
 L40:
 	;
 	v145 = int32(0)
-	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18520820, 0, 4)))
+	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522996, 0, 4)))
 	v148 = F_strlen(m, v147)
 	mBase = m.M
 	if v148 != l1 {
@@ -1701,7 +1701,7 @@ L50:
 	goto L43
 L51:
 	;
-	v178 = int32(18520808)
+	v178 = int32(18522984)
 	goto L2
 L52:
 	;
@@ -1766,7 +1766,7 @@ L61:
 	goto L54
 L62:
 	;
-	v178 = int32(18520816)
+	v178 = int32(18522992)
 	goto L2
 }
 func F_ge_scalarmult_base(m *base.Module, l0 int32, l1 int32) {
@@ -4605,7 +4605,7 @@ func F_get_collation_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	return v6
 }
 func F_get_global_errmsgs(m *base.Module, l0 int32) int32 {
-	return int32(18491728)
+	return int32(18493904)
 }
 func F_get_type(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M
@@ -4620,7 +4620,7 @@ func F_get_type(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v13
 	var v15 int32
 	_ = v15
-	v4 = int32(8800240)
+	v4 = int32(8800708)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	if base.Ui32(v5) <= base.Ui32(l1) {
 		v15 = v4

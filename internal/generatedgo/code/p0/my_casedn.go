@@ -18,7 +18,7 @@ func F_my_casedn_str_8bit(m *base.Module, l0 int32) {
 	_ = v12
 	var v14 int32
 	_ = v14
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519880, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522056, 0, 4)))
 	v9 = int32(0)
 	for {
 		v11 = l0 + v9

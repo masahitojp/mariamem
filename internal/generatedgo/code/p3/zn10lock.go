@@ -17,12 +17,12 @@ func F__ZN10lock_sys_t10hash_latch4waitEv(m *base.Module, l0 int32) {
 	_ = v16
 	var v19 int32
 	_ = v19
-	v3 = F___pthread_mutex_lock(m, int32(27585440))
+	v3 = F___pthread_mutex_lock(m, int32(27587616))
 	v4 = int32(0)
 	v7 = base.AtomicRmwCmpxchg32(m, l0, v4, v4, int32(-2147483648))
 	if v7 != 0 {
 		for {
-			v12 = F___pthread_cond_timedwait(m, int32(27585464), int32(27585440), int32(0))
+			v12 = F___pthread_cond_timedwait(m, int32(27587640), int32(27587616), int32(0))
 			v13 = int32(0)
 			v16 = base.AtomicRmwCmpxchg32(m, l0, v13, v13, int32(-2147483648))
 			if v16 != 0 {
@@ -34,6 +34,6 @@ func F__ZN10lock_sys_t10hash_latch4waitEv(m *base.Module, l0 int32) {
 		}
 	} else {
 	}
-	v19 = F___pthread_mutex_unlock(m, int32(27585440))
+	v19 = F___pthread_mutex_unlock(m, int32(27587616))
 	return
 }

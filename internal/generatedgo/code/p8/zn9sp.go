@@ -247,7 +247,7 @@ L6:
 	}
 L7:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16992796, 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16994972, 0, 4)))
 	if v32 != v35 {
 		goto L2
 	} else {
@@ -525,7 +525,7 @@ func F__ZN9sp_cursorD2Ev(m *base.Module, l0 int32) int32 {
 	var v15 int32
 	_ = v15
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17032996)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17035172)
 	F__ZN9sp_cursor7destroyEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending

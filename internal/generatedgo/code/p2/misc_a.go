@@ -107,7 +107,7 @@ func F_add_init_command(m *base.Module, l0 int32, l1 int32) {
 	m.G0 = v9
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
 	if v11 == int32(0) {
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 		v18 = F_my_malloc(m, int32(28), int32(16))
 		mBase = m.M
 		v19 = m.ExcPending
@@ -115,7 +115,7 @@ func F_add_init_command(m *base.Module, l0 int32, l1 int32) {
 			return
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = v18
-			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 			v24 = int32(0)
 			v25 = int32(5)
 			v28 = F_init_dynamic_array2(m, v22, v18, int32(4), v24, v25, v25, v24)
@@ -124,7 +124,7 @@ func F_add_init_command(m *base.Module, l0 int32, l1 int32) {
 			if v29 != 0 {
 				return
 			} else {
-				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 				v36 = F_my_strdup(m, l1, int32(16))
 				mBase = m.M
 				v37 = m.ExcPending
@@ -173,7 +173,7 @@ func F_add_init_command(m *base.Module, l0 int32, l1 int32) {
 			}
 		}
 	} else {
-		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 		v36 = F_my_strdup(m, l1, int32(16))
 		mBase = m.M
 		v37 = m.ExcPending

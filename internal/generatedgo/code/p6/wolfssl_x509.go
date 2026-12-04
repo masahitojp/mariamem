@@ -741,7 +741,7 @@ L6:
 	}
 L7:
 	;
-	v52 = F_wolfSSL_EVP_get_digestbyname(m, int32(8810609))
+	v52 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
 	mBase = m.M
 	if v52 == l2 {
 		v66 = int32(1280016919)
@@ -751,7 +751,7 @@ L7:
 	}
 L8:
 	;
-	v33 = F_wolfSSL_EVP_get_digestbyname(m, int32(8810609))
+	v33 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
 	mBase = m.M
 	if v33 == l2 {
 		v47 = int32(2025223209)
@@ -769,7 +769,7 @@ L9:
 	goto L6
 L10:
 	;
-	v37 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812810))
+	v37 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
 	mBase = m.M
 	if v37 == l2 {
 		v47 = int32(2025223214)
@@ -779,7 +779,7 @@ L10:
 	}
 L11:
 	;
-	v41 = F_wolfSSL_EVP_get_digestbyname(m, int32(8816124))
+	v41 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
 	mBase = m.M
 	if v41 == l2 {
 		v47 = int32(2025223215)
@@ -789,7 +789,7 @@ L11:
 	}
 L12:
 	;
-	v44 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817347))
+	v44 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
 	mBase = m.M
 	if v44 != l2 {
 		v995 = v18
@@ -811,7 +811,7 @@ L14:
 	goto L6
 L15:
 	;
-	v56 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812810))
+	v56 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
 	mBase = m.M
 	if v56 == l2 {
 		v66 = int32(1296794135)
@@ -821,7 +821,7 @@ L15:
 	}
 L16:
 	;
-	v60 = F_wolfSSL_EVP_get_digestbyname(m, int32(8816124))
+	v60 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
 	mBase = m.M
 	if v60 == l2 {
 		v66 = int32(1246462487)
@@ -831,7 +831,7 @@ L16:
 	}
 L17:
 	;
-	v63 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817347))
+	v63 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
 	mBase = m.M
 	if v63 != l2 {
 		v995 = v18
@@ -1936,7 +1936,7 @@ L179:
 	m.G0 = v693
 	base.MemoryFill(m, v693, v690, int32(84))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v693)), 44, 4))) = int32(1)
-	v702 = F_GetASN_Items(m, int32(15940256), v693, int32(3), v690, v248, v16+int32(12), v270)
+	v702 = F_GetASN_Items(m, int32(15942384), v693, int32(3), v690, v248, v16+int32(12), v270)
 	mBase = m.M
 	if v702 == v690 {
 		goto L183
@@ -3206,7 +3206,7 @@ func F_wolfSSL_X509_NAME_print_ex_fp(m *base.Module, l0 int32, l1 int32, l2 int3
 	var v30 int32
 	_ = v30
 	v5 = int32(0)
-	v8 = F_wolfSSL_BIO_new(m, int32(18530588))
+	v8 = F_wolfSSL_BIO_new(m, int32(18532764))
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {
@@ -5452,7 +5452,7 @@ L135:
 	v713, v713__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v707, v704, v713, v713__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v707)), 16, 4))) = int32(6)
-	v720 = F_GetASN_Items(m, int32(15938354), v707, int32(1), v704, v80, v14+int32(1428), v83)
+	v720 = F_GetASN_Items(m, int32(15940482), v707, int32(1), v704, v80, v14+int32(1428), v83)
 	mBase = m.M
 	if v720 == v704 {
 		goto L137
@@ -5629,19 +5629,19 @@ L163:
 	goto L141
 L164:
 	;
-	v801 = v766 + int32(18527236)
+	v801 = v766 + int32(18529412)
 	goto L163
 L165:
 	;
-	v801 = v766 + int32(18527256)
+	v801 = v766 + int32(18529432)
 	goto L163
 L166:
 	;
-	v801 = v766 + int32(18527276)
+	v801 = v766 + int32(18529452)
 	goto L163
 L167:
 	;
-	v774 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18527220))), 0, 4)))
+	v774 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18529396))), 0, 4)))
 	if v731 != v774 {
 		goto L169
 	} else {
@@ -5649,7 +5649,7 @@ L167:
 	}
 L168:
 	;
-	v801 = v766 + int32(18527216)
+	v801 = v766 + int32(18529392)
 	goto L163
 L169:
 	;
@@ -5673,7 +5673,7 @@ L173:
 	goto L174
 L174:
 	;
-	v781 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18527240))), 0, 4)))
+	v781 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18529416))), 0, 4)))
 	if v781 == v731 {
 		goto L164
 	} else {
@@ -5681,7 +5681,7 @@ L174:
 	}
 L175:
 	;
-	v785 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18527260))), 0, 4)))
+	v785 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18529436))), 0, 4)))
 	if v785 == v731 {
 		goto L165
 	} else {
@@ -5689,7 +5689,7 @@ L175:
 	}
 L176:
 	;
-	v789 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18527280))), 0, 4)))
+	v789 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v766+int32(18529456))), 0, 4)))
 	if v789 == v731 {
 		goto L166
 	} else {
@@ -6599,7 +6599,7 @@ L2:
 	}
 L3:
 	;
-	v12 = F_wolfSSL_BIO_new(m, int32(18530588))
+	v12 = F_wolfSSL_BIO_new(m, int32(18532764))
 	mBase = m.M
 	v15 = m.ExcPending
 	if v15 != 0 {
@@ -6629,7 +6629,7 @@ L6:
 L7:
 	;
 	v27 = int32(0)
-	v29 = F_fopen(m, l1, int32(8707508))
+	v29 = F_fopen(m, l1, int32(8707663))
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
@@ -6717,7 +6717,7 @@ L17:
 	goto L11
 L18:
 	;
-	v46 = F_fopen(m, l1, int32(8707508))
+	v46 = F_fopen(m, l1, int32(8707663))
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {

@@ -195,7 +195,7 @@ func F__ZN14Rows_log_eventD2Ev(m *base.Module, l0 int32) int32 {
 	var v42 int32
 	_ = v42
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16750712)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16752888)
 	F_my_bitmap_free(m, l0+int32(72))
 	mBase = m.M
 	v10 = m.ExcPending
@@ -249,7 +249,7 @@ func F__ZN14Rows_log_eventD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16749940)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16752116)
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 				if v27 == int32(0) {
 					return l0

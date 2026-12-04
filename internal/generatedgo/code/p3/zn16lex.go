@@ -466,7 +466,7 @@ L41:
 	;
 	v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
 	v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2484, 4)))
-	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v180 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10456, 1))))
 	if v180 == int32(0) {
 		goto L43
@@ -497,7 +497,7 @@ L44:
 	goto L45
 L45:
 	;
-	if v177 == int32(18519724) {
+	if v177 == int32(18521900) {
 		goto L47
 	} else {
 		goto L48

@@ -89,7 +89,7 @@ func F__ZNK32Type_handler_general_purpose_int28partition_field_append_valueEP6St
 	v9 = v7 - int32(48)
 	m.G0 = v9
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v6
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(18521900)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 2))) = uint16(v6)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 8))) = int64(90194313216)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v9 + int32(26)
@@ -141,7 +141,7 @@ func F__ZNK32Type_handler_general_purpose_int28partition_field_append_valueEP6St
 			return int32(0)
 		}
 	} else {
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 		v31 = F__ZN6String7set_intExbPK15charset_info_st(m, v9+int32(4), v26, int32(0), v30)
 		mBase = m.M
 		v32 = m.ExcPending

@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN26sp_instr_destruct_variable12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769168)
+	return int32(18771344)
 }
 func F__ZN26sp_instr_set_trigger_field10invalidateEv(m *base.Module, l0 int32) {
 	mBase := m.M

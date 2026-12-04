@@ -26,12 +26,12 @@ func F__ZN17Gtid_index_writerD0Ev(m *base.Module, l0 int32) {
 	} else {
 		if v2 == int32(0) {
 		} else {
-			v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v7 == int32(0) {
 			} else {
 				v11 = F_malloc_usable_size(m, v2)
 				mBase = m.M
-				v14 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v11))
+				v14 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v11))
 			}
 		}
 		F_dlfree(m, v2)
@@ -115,7 +115,7 @@ func F__ZN17Gtid_index_writerD2Ev(m *base.Module, l0 int32) int32 {
 	var v147 int32
 	_ = v147
 	v7 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16948680)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16950856)
 	goto L2
 L1:
 	;
@@ -152,7 +152,7 @@ L4:
 	}
 L5:
 	;
-	v14 = F___pthread_mutex_lock(m, int32(27749188))
+	v14 = F___pthread_mutex_lock(m, int32(27751364))
 	mBase = m.M
 	F__ZN17Gtid_index_writer5closeEv(m, l0)
 	mBase = m.M
@@ -175,7 +175,7 @@ L7:
 	}
 L8:
 	;
-	v18 = F___pthread_mutex_unlock(m, int32(27749188))
+	v18 = F___pthread_mutex_unlock(m, int32(27751364))
 	mBase = m.M
 	goto L7
 L9:
@@ -392,7 +392,7 @@ L43:
 	goto L42
 L44:
 	;
-	v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v90 == int32(0) {
 		goto L43
 	} else {
@@ -402,7 +402,7 @@ L45:
 	;
 	v94 = F_malloc_usable_size(m, v38)
 	mBase = m.M
-	v97 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v94))
+	v97 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v94))
 	goto L43
 L46:
 	;
@@ -420,7 +420,7 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16948700)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16950876)
 	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	if v138 != 0 {
 		goto L51

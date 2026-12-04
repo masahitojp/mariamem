@@ -74,7 +74,7 @@ func F__ZN16Create_func_arg311create_funcEP3THDPK25st_mysql_const_lex_stringP4Li
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(2)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v27
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 4, 4)))
-			if v27 == int32(18584248) {
+			if v27 == int32(18586424) {
 				v48 = int32(0)
 				v50 = v5
 			} else {
@@ -82,7 +82,7 @@ func F__ZN16Create_func_arg311create_funcEP3THDPK25st_mysql_const_lex_stringP4Li
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(1)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v35
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
-				if v35 == int32(18584248) {
+				if v35 == int32(18586424) {
 					v48 = v39
 					v50 = v5
 				} else {

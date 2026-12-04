@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN19sp_instr_agg_cfetch12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769312)
+	return int32(18771488)
 }
 func F__ZN19sp_instr_agg_cfetch5printEP6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -43,7 +43,7 @@ func F__ZN19sp_instr_agg_cfetch5printEP6String(m *base.Module, l0 int32, l1 int3
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+v5+int32(19))), 0, 1))) = uint8(v16)
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4)))
-			base.MemoryCopy(m, v23+v24, int32(8592704), int32(11))
+			base.MemoryCopy(m, v23+v24, int32(8592723), int32(11))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v27 + int32(10)
 		} else {

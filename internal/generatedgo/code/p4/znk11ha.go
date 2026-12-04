@@ -25,7 +25,7 @@ func F__ZNK11ha_innobase24max_supported_key_lengthEv(m *base.Module, l0 int32) i
 	_ = v9
 	var v12 int32
 	_ = v12
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	if v6 == int32(8192) {
 		v9 = int32(1536)
 	} else {

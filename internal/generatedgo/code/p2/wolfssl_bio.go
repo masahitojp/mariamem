@@ -489,7 +489,7 @@ func F_wolfSSL_BIO_new_fd(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v10
 	var v17 int32
 	_ = v17
-	v5 = F_wolfSSL_BIO_new(m, int32(18530588))
+	v5 = F_wolfSSL_BIO_new(m, int32(18532764))
 	mBase = m.M
 	v8 = m.ExcPending
 	if v8 != 0 {
@@ -559,7 +559,7 @@ func F_wolfSSL_BIO_new_ssl_connect(m *base.Module, l0 int32) int32 {
 					return int32(0)
 				}
 			} else {
-				v14 = F_wolfSSL_BIO_new(m, int32(18531464))
+				v14 = F_wolfSSL_BIO_new(m, int32(18533640))
 				mBase = m.M
 				v15 = m.ExcPending
 				if v15 != 0 {

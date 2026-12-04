@@ -72,11 +72,11 @@ func F_thr_lock_init(m *base.Module, l0 int32) {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = l0 + int32(56)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = l0 + int32(40)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = l0 + int32(48)
-	v50 = F___pthread_mutex_lock(m, int32(18966456))
+	v50 = F___pthread_mutex_lock(m, int32(18968632))
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l0
-	v52 = int32(18997688)
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4)))
+	v52 = int32(18999864)
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 	if v54 != 0 {
 		v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 0, 4)))
 		if v56 != 0 {
@@ -93,8 +93,8 @@ func F_thr_lock_init(m *base.Module, l0 int32) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v54
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4))) = l0
-	v70 = F___pthread_mutex_unlock(m, int32(18966456))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4))) = l0
+	v70 = F___pthread_mutex_unlock(m, int32(18968632))
 	mBase = m.M
 	return
 }
@@ -115,12 +115,12 @@ func F_thr_timer_end(m *base.Module, l0 int32) {
 	_ = v11
 	var v14 int32
 	_ = v14
-	v3 = F___pthread_mutex_lock(m, int32(27394528))
+	v3 = F___pthread_mutex_lock(m, int32(27396704))
 	mBase = m.M
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 1))))
 	if v4 == int32(0) {
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
-		v9 = F_queue_remove(m, int32(27394492), v8)
+		v9 = F_queue_remove(m, int32(27396668), v8)
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
@@ -128,12 +128,12 @@ func F_thr_timer_end(m *base.Module, l0 int32) {
 		} else {
 			v11 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 1))) = uint8(v11)
-			v14 = F___pthread_mutex_unlock(m, int32(27394528))
+			v14 = F___pthread_mutex_unlock(m, int32(27396704))
 			mBase = m.M
 			return
 		}
 	} else {
-		v14 = F___pthread_mutex_unlock(m, int32(27394528))
+		v14 = F___pthread_mutex_unlock(m, int32(27396704))
 		mBase = m.M
 		return
 	}

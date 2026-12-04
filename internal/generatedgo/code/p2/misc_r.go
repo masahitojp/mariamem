@@ -93,7 +93,7 @@ func F_ReEncodeSig(m *base.Module, l0 int32) int32 {
 					v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 821, 1))))
 					v26 = (v22 - int32(2)) & int32(255)
 					if base.Ui32(v26) <= base.Ui32(int32(4)) {
-						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(int32(2))%32)+int32(15919484))), 0, 4)))
+						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(int32(2))%32)+int32(15921612))), 0, 4)))
 						v34 = v33
 					} else {
 						v34 = v2
@@ -106,13 +106,13 @@ func F_ReEncodeSig(m *base.Module, l0 int32) int32 {
 					base.MemoryFill(m, v39+int32(80), v35, int32(100))
 					switch v34 - int32(2092137208) {
 					case 0:
-						v65 = int32(15937839)
+						v65 = int32(15939967)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 						v70 = v67
 					case 1:
-						v65 = int32(15937866)
+						v65 = int32(15939994)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
@@ -120,32 +120,32 @@ func F_ReEncodeSig(m *base.Module, l0 int32) int32 {
 					case 2, 5:
 						v70 = v35
 					case 3:
-						v65 = int32(15937830)
+						v65 = int32(15939958)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 						v70 = v67
 					case 4:
-						v65 = int32(15937857)
+						v65 = int32(15939985)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 						v70 = v67
 					case 6:
-						v65 = int32(15937821)
+						v65 = int32(15939949)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 						v70 = v67
 					case 7:
-						v65 = int32(15937848)
+						v65 = int32(15939976)
 						v67 = v65
 						v68 = int32(9)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 						v70 = v67
 					default:
 						if v34 == int32(55217117) {
-							v67 = int32(15937808)
+							v67 = int32(15939936)
 							v68 = int32(8)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 							v70 = v67
@@ -153,7 +153,7 @@ func F_ReEncodeSig(m *base.Module, l0 int32) int32 {
 							if v34 != int32(2097410353) {
 								v70 = v35
 							} else {
-								v67 = int32(15937816)
+								v67 = int32(15939944)
 								v68 = int32(5)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 132, 4))) = v68
 								v70 = v67
@@ -173,10 +173,10 @@ func F_ReEncodeSig(m *base.Module, l0 int32) int32 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 172, 4))) = v21
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 168, 4))) = v74
 					v77 = int32(0)
-					v84 = F_SizeASN_Items(m, int32(15938624), v39+int32(80), int32(5), v39+int32(76))
+					v84 = F_SizeASN_Items(m, int32(15940752), v39+int32(80), int32(5), v39+int32(76))
 					mBase = m.M
 					if v84 == v77 {
-						v91 = F_SetASN_Items(m, int32(15938624), v39+int32(80), int32(5), v12)
+						v91 = F_SetASN_Items(m, int32(15940752), v39+int32(80), int32(5), v12)
 						mBase = m.M
 						v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 76, 4)))
 						v93 = v92
@@ -421,7 +421,7 @@ func F_resolve_collation(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 136, 4))) = int32(666)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 156, 4))) = int32(667)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 1))) = uint8(v5)
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519680, 0, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521856, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 152, 4))) = v23
 	v27 = F_my_collation_get_by_name(m, v8+int32(8), l0, l3)
 	mBase = m.M

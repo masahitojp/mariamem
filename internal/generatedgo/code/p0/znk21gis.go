@@ -203,7 +203,7 @@ L20:
 	goto L1
 }
 func F__ZNK21Gis_multi_line_string14get_class_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18559152)
+	return int32(18561328)
 }
 func F__ZNK21Gis_multi_line_string7get_mbrEP3MBRPPKc(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M

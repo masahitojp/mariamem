@@ -448,9 +448,9 @@ func F_vio_ssl_close(m *base.Module, l0 int32) int32 {
 			if v14 != 0 {
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 8))) = int64(12884901888)
 				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16017568, 0, 8)))
+				v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16019696, 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v19
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16017576, 0, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16019704, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v22
 				v25 = F___wrap_close(m, v17)
 				mBase = m.M
@@ -469,9 +469,9 @@ func F_vio_ssl_close(m *base.Module, l0 int32) int32 {
 		if v14 != 0 {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 8))) = int64(12884901888)
 			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-			v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16017568, 0, 8)))
+			v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16019696, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v19
-			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16017576, 0, 4)))
+			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16019704, 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v22
 			v25 = F___wrap_close(m, v17)
 			mBase = m.M

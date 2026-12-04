@@ -877,7 +877,7 @@ L17:
 	goto L16
 L18:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8675994), int32(8574831), int32(130))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8676013), int32(8574850), int32(130))
 	mBase = m.M
 	v103 = m.ExcPending
 	if v103 != 0 {
@@ -1087,7 +1087,7 @@ L37:
 	goto L36
 L38:
 	;
-	v291 = int32(16875155)
+	v291 = int32(16877331)
 	v292 = int32(7)
 	goto L37
 L39:
@@ -1101,7 +1101,7 @@ L39:
 	}
 L40:
 	;
-	v291 = int32(16875147)
+	v291 = int32(16877323)
 	v292 = int32(8)
 	goto L37
 L41:
@@ -1134,7 +1134,7 @@ L43:
 	base.Simd_p_v128_store(m, v30, int32(120), v318, v318__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 136, 4))) = v328
 	v338 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 156, 4)))
-	v340 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v340 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	switch v338&(v340-int32(1))&int32(65535) - int32(99) {
 	case 0, 2:
 		goto L5
@@ -1391,7 +1391,7 @@ L74:
 	goto L73
 L75:
 	;
-	v575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v575 == int32(0) {
 		goto L74
 	} else {
@@ -1401,11 +1401,11 @@ L76:
 	;
 	v579 = F_malloc_usable_size(m, v571)
 	mBase = m.M
-	v582 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v579))
+	v582 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v579))
 	goto L74
 L77:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8675994), int32(8574831), int32(130))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8676013), int32(8574850), int32(130))
 	mBase = m.M
 	v591 = m.ExcPending
 	if v591 != 0 {
@@ -1670,7 +1670,7 @@ L110:
 	goto L106
 L111:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 1132, 4))) = int32(8919445)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 1132, 4))) = int32(8921081)
 	goto L112
 L112:
 	;
@@ -1974,7 +1974,7 @@ L151:
 	}
 L152:
 	;
-	v948 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27568140, 0, 1))))
+	v948 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27570316, 0, 1))))
 	if v948 == int32(0) {
 		goto L153
 	} else {
@@ -1985,7 +1985,7 @@ L153:
 	v951 = int32(0)
 	v952 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 124, 4)))
 	v953 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 128, 4)))
-	v957 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27568136), int32(0), 4)))))
+	v957 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27570312), int32(0), 4)))))
 	v959 = base.I32_div_u_s(v957, int32(10))
 	if base.Ui32(v952-v953) <= base.Ui32(v959) {
 		v964 = v951
@@ -2010,7 +2010,7 @@ L157:
 	v968 = m.G0
 	v970 = v968 - int32(144)
 	m.G0 = v970
-	v973 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27567800, 0, 4)))
+	v973 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27569976, 0, 4)))
 	if v973 != 0 {
 		goto L160
 	} else {
@@ -2043,7 +2043,7 @@ L160:
 	;
 	v974 = F___pthread_mutex_lock(m, v973)
 	mBase = m.M
-	v976 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27568040, 0, 1))))
+	v976 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27570216, 0, 1))))
 	if v976 != 0 {
 		goto L165
 	} else {
@@ -2058,7 +2058,7 @@ L162:
 	goto L159
 L163:
 	;
-	v1077 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27567800, 0, 4)))
+	v1077 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27569976, 0, 4)))
 	v1078 = F___pthread_mutex_unlock(m, v1077)
 	mBase = m.M
 	goto L162
@@ -2099,7 +2099,7 @@ L167:
 	}
 L168:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8923634)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8925270)
 	goto L169
 L169:
 	;
@@ -2138,7 +2138,7 @@ L172:
 	}
 L173:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8843968)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8845698)
 	v996 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v990, v970+int32(140))
 	mBase = m.M
 	v997 = m.ExcPending
@@ -2229,7 +2229,7 @@ L184:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1049)), 8, 4))) = v1011
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1049)), 0, 4))) = int32(3)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1049)), 4, 4))) = v598
-	v1055 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27567800, 0, 4)))
+	v1055 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27569976, 0, 4)))
 	F__Z13ib_wqueue_addP11ib_wqueue_tPvP16mem_block_info_tb(m, v1055, v1049, v1011, int32(1))
 	mBase = m.M
 	v1058 = m.ExcPending
@@ -2248,10 +2248,10 @@ L185:
 	goto L184
 L186:
 	;
-	v1060 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619116, 0, 4)))
+	v1060 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621292, 0, 4)))
 	v1062 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1060)), 0, 4)))
 	v1063 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1062)), 4, 4)))
-	m.T0[v1063].(func(*base.Module, int32, int32))(m, v1060, int32(27567936))
+	m.T0[v1063].(func(*base.Module, int32, int32))(m, v1060, int32(27570112))
 	mBase = m.M
 	v1065 = m.ExcPending
 	if v1065 != 0 {
@@ -2372,7 +2372,7 @@ L205:
 	goto L203
 L206:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8718674), int32(8702557), int32(2587))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8718829), int32(8702712), int32(2587))
 	mBase = m.M
 	v1206 = m.ExcPending
 	if v1206 != 0 {
@@ -2421,7 +2421,7 @@ L213:
 	goto L212
 L214:
 	;
-	v1242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v1242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v1242 == int32(0) {
 		goto L213
 	} else {
@@ -2431,7 +2431,7 @@ L215:
 	;
 	v1246 = F_malloc_usable_size(m, v1238)
 	mBase = m.M
-	v1249 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v1246))
+	v1249 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v1246))
 	goto L213
 L216:
 	;

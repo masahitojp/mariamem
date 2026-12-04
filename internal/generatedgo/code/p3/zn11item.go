@@ -60,7 +60,7 @@ func F__ZN11Item_string8val_realEv(m *base.Module, l0 int32) float64 {
 		return float64(0)
 	} else {
 		*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = v21
-		v26 = int32(8779917)
+		v26 = int32(8780385)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v26
 		v28 = int32(257)
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 46, 2))) = uint16(v28)

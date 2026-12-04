@@ -1255,14 +1255,14 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 			switch l2 - int32(16) {
 			case 0:
 				v257 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				v258 = int32(15929008)
-				v259 = int32(15931056)
+				v258 = int32(15931136)
+				v259 = int32(15933184)
 				v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 				v261 = int32(14)
 				v263 = int32(1020)
 				v266 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259+int32(base.Ui32(v260)>>(uint(v261)%32))&v263)), 3, 1))))
 				v267 = int32(24)
-				v271 = int32(15932080)
+				v271 = int32(15934208)
 				v272 = int32(6)
 				v277 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v271+int32(base.Ui32(v260)>>(uint(v272)%32))&v263)), 2, 1))))
 				v278 = int32(16)
@@ -1270,7 +1270,7 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v283 = int32(2)
 				v286 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v258+v260&v281<<(uint(v283)%32))), 1, 1))))
 				v287 = int32(8)
-				v291 = int32(15930032)
+				v291 = int32(15932160)
 				v292 = int32(22)
 				v297 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v291+int32(base.Ui32(v260)>>(uint(v292)%32))&v263)), 0, 1))))
 				v298 = v257 ^ v266<<(uint(v267)%32) ^ v277<<(uint(v278)%32) ^ v286<<(uint(v287)%32) ^ v297
@@ -1395,7 +1395,7 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v1165 = int32(-771751936)
 				v1167 = int32(160)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v1164)), 0, 4))) = v1156
-				v1171 = int32(15929008)
+				v1171 = int32(15931136)
 				v1174 = int32(1020)
 				v1177 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1171+int32(base.Ui32(v1156)>>(uint(int32(6))%32))&v1174)), 3074, 1))))
 				v1185 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1171+int32(base.Ui32(v1156)>>(uint(int32(14))%32))&v1174)), 2051, 1))))
@@ -1410,14 +1410,14 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 			default:
 			case 8:
 				v808 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				v809 = int32(15929008)
-				v810 = int32(15931056)
+				v809 = int32(15931136)
+				v810 = int32(15933184)
 				v811 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 				v812 = int32(14)
 				v814 = int32(1020)
 				v817 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v810+int32(base.Ui32(v811)>>(uint(v812)%32))&v814)), 3, 1))))
 				v818 = int32(24)
-				v822 = int32(15932080)
+				v822 = int32(15934208)
 				v823 = int32(6)
 				v828 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v822+int32(base.Ui32(v811)>>(uint(v823)%32))&v814)), 2, 1))))
 				v829 = int32(16)
@@ -1425,7 +1425,7 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v834 = int32(2)
 				v837 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v809+v811&v832<<(uint(v834)%32))), 1, 1))))
 				v838 = int32(8)
-				v842 = int32(15930032)
+				v842 = int32(15932160)
 				v843 = int32(22)
 				v848 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v842+int32(base.Ui32(v811)>>(uint(v843)%32))&v814)), 0, 1))))
 				v849 = v808 ^ v817<<(uint(v818)%32) ^ v828<<(uint(v829)%32) ^ v837<<(uint(v838)%32) ^ v848
@@ -1548,7 +1548,7 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v1165 = int32(-16777216)
 				v1167 = int32(192)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v1164)), 0, 4))) = v1156
-				v1171 = int32(15929008)
+				v1171 = int32(15931136)
 				v1174 = int32(1020)
 				v1177 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1171+int32(base.Ui32(v1156)>>(uint(int32(6))%32))&v1174)), 3074, 1))))
 				v1185 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1171+int32(base.Ui32(v1156)>>(uint(int32(14))%32))&v1174)), 2051, 1))))
@@ -1564,11 +1564,11 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 				v660 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				v663 = v660
 				v664 = int32(-192)
-				v670 = int32(15933104)
+				v670 = int32(15935232)
 				for {
 					v678 = l0 + v664
 					v681 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670)), 0, 4)))
-					v682 = int32(15929008)
+					v682 = int32(15931136)
 					v685 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(220))), 0, 4)))
 					v688 = int32(1020)
 					v691 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v682+int32(base.Ui32(v685)>>(uint(int32(14))%32))&v688)), 2051, 1))))
@@ -1590,7 +1590,7 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 						break
 					} else {
 						v749 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v678+int32(208))), 0, 4)))
-						v750 = int32(15929008)
+						v750 = int32(15931136)
 						v753 = int32(1020)
 						v756 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v750+int32(base.Ui32(v741)>>(uint(int32(22))%32))&v753)), 2051, 1))))
 						v765 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v750+int32(base.Ui32(v741)>>(uint(int32(14))%32))&v753)), 3074, 1))))
@@ -1653,23 +1653,23 @@ func F_wc_AesSetKeyLocal(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 					v1304 = int32(1)
 					v1306 = l0 + int32(28)
 					for {
-						v1316 = int32(15934176)
-						v1317 = int32(15930032)
+						v1316 = int32(15936304)
+						v1317 = int32(15932160)
 						v1318 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1306)), 0, 4)))
 						v1319 = int32(14)
 						v1321 = int32(1020)
 						v1324 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1317+int32(base.Ui32(v1318)>>(uint(v1319)%32))&v1321)), 0, 1))))
 						v1325 = int32(2)
 						v1328 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1316+v1324<<(uint(v1325)%32))), 0, 4)))
-						v1329 = int32(15933152)
+						v1329 = int32(15935280)
 						v1330 = int32(22)
 						v1335 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1317+int32(base.Ui32(v1318)>>(uint(v1330)%32))&v1321)), 0, 1))))
 						v1339 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1329+v1335<<(uint(v1325)%32))), 0, 4)))
-						v1342 = int32(15935200)
+						v1342 = int32(15937328)
 						v1343 = int32(6)
 						v1348 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1317+int32(base.Ui32(v1318)>>(uint(v1343)%32))&v1321)), 0, 1))))
 						v1352 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1342+v1348<<(uint(v1325)%32))), 0, 4)))
-						v1355 = int32(15936224)
+						v1355 = int32(15938352)
 						v1356 = int32(255)
 						v1361 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1317+v1318&v1356<<(uint(v1325)%32))), 0, 1))))
 						v1365 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1355+v1361<<(uint(v1325)%32))), 0, 4)))
@@ -2244,7 +2244,7 @@ func F_wc_FileLoad(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 				v13 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v13
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v13
-				v18 = F_fopen(m, l0, int32(8707508))
+				v18 = F_fopen(m, l0, int32(8707663))
 				mBase = m.M
 				v21 = m.ExcPending
 				if v21 != 0 {
@@ -2387,9 +2387,9 @@ func F_wc_GetErrorString(m *base.Module, l0 int32) int32 {
 	v2 = int32(1008)
 	v3 = l0 + v2
 	if base.Ui32(v2) < base.Ui32(v3) {
-		return int32(8534982)
+		return int32(8535001)
 	} else {
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3<<(uint(int32(2))%32)+int32(18535696))), 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3<<(uint(int32(2))%32)+int32(18537872))), 0, 4)))
 		return v12
 	}
 }
@@ -2536,7 +2536,7 @@ func F_wc_HKDF_Extract(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 	v16 = l0 - int32(3)
 	if base.Ui32(v16) <= base.Ui32(int32(5)) {
 		if l1 == int32(0) {
-			v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(15986344))), 0, 1))))
+			v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+int32(15988472))), 0, 1))))
 			if v23 != 0 {
 				base.MemoryFill(m, v12+int32(560), int32(0), v23)
 			} else {
@@ -16374,27 +16374,27 @@ func F_wc_RsaPrivateKeyDecode(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 208, 1))) = uint8(v37)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 236, 1))) = uint8(v37)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 264, 1))) = uint8(v37)
-						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534432, 0, 4)))
+						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536608, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 80, 4))) = l2 + v52
-						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534436, 0, 4)))
+						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536612, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 108, 4))) = l2 + v56
-						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534440, 0, 4)))
+						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536616, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 136, 4))) = l2 + v60
-						v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534444, 0, 4)))
+						v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536620, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 164, 4))) = l2 + v64
-						v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534448, 0, 4)))
+						v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536624, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 192, 4))) = l2 + v68
-						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534452, 0, 4)))
+						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536628, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 220, 4))) = l2 + v72
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 292, 1))) = uint8(v37)
-						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534456, 0, 4)))
+						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536632, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 248, 4))) = l2 + v78
-						v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18534460, 0, 4)))
+						v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536636, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 276, 4))) = l2 + v82
 					} else {
 					}
 					v91 = int32(1)
-					v92 = F_GetASN_Items(m, int32(15939904), v13+int32(16), int32(10), v91, l0, l1, l3)
+					v92 = F_GetASN_Items(m, int32(15942032), v13+int32(16), int32(10), v91, l0, l1, l3)
 					mBase = m.M
 					v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 15, 1))))
 					v105 = v92
@@ -16578,7 +16578,7 @@ func F_wc_RsaPrivateKeyValidate(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 						v45 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 84, 1))) = uint8(v45)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 68, 4))) = v25 + int32(31)
-						v57 = F_GetASN_Items(m, int32(15938368), v37, int32(9), v45, l0, v25+int32(24), l3)
+						v57 = F_GetASN_Items(m, int32(15940496), v37, int32(9), v45, l0, v25+int32(24), l3)
 						mBase = m.M
 						v60 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 31, 1))))
 						if base.Ui32(v45) < base.Ui32(v60) {
@@ -16711,7 +16711,7 @@ func F_wc_RsaPrivateKeyValidate(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 				v145 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 68, 1))) = uint8(v145)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 52, 4))) = v8 + int32(15)
-				v155 = F_GetASN_Items(m, int32(15939904), v141, int32(10), v145, l0, l1, l3)
+				v155 = F_GetASN_Items(m, int32(15942032), v141, int32(10), v145, l0, l1, l3)
 				mBase = m.M
 				v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 15, 1))))
 				v166 = v155
@@ -16884,7 +16884,7 @@ func F_wc_SetIssuerBuffer(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 func F_wc_SetMutexCb(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995964, 0, 4))) = l0
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998140, 0, 4))) = l0
 	return int32(0)
 }
 func F_wc_Sha224Hash_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {

@@ -124,7 +124,7 @@ func F__ZL10write_itemP11Json_writerP4Item(m *base.Module, l0 int32, l1 int32) {
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 1904, 8))) = v14 & int64(-2049)
 	v18 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = v18
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(18521900)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 2))) = uint16(v18)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(1099511627776)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v8 + int32(32)
@@ -716,8 +716,8 @@ L4:
 	}
 L5:
 	;
-	v33 = int32(27403808)
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 36, 4)))
+	v33 = int32(27405984)
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 36, 4)))
 	if v37 == int32(0) {
 		goto L7
 	} else {
@@ -725,7 +725,7 @@ L5:
 	}
 L6:
 	;
-	v66 = F_open_cached_file(m, l4, v62, int32(8718449), int32(65536), int32(2097168))
+	v66 = F_open_cached_file(m, l4, v62, int32(8718604), int32(65536), int32(2097168))
 	mBase = m.M
 	v67 = m.ExcPending
 	if v67 != 0 {
@@ -735,7 +735,7 @@ L6:
 	}
 L7:
 	;
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 28, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 28, 4)))
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4)))
 	v62 = v41
 	goto L6
@@ -744,13 +744,13 @@ L8:
 	goto L9
 L9:
 	;
-	v43 = int32(27403848)
+	v43 = int32(27406024)
 	v44 = F___pthread_mutex_lock(m, v43)
 	mBase = m.M
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 28, 4)))
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 32, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 28, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 32, 4)))
 	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45+v46<<(uint(int32(2))%32))), 0, 4)))
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 36, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 36, 4)))
 	if v46 != v54 {
 		goto L10
 	} else {
@@ -766,7 +766,7 @@ L11:
 	goto L12
 L12:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403808, 32, 4))) = v56
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27405984, 32, 4))) = v56
 	v58 = F___pthread_mutex_unlock(m, v43)
 	mBase = m.M
 	v62 = v50

@@ -636,7 +636,7 @@ L57:
 	;
 	v267 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 0, 4)))
 	v268 = int32(2)
-	v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v184<<(uint(v268)%32)+(v66^int32(-1))<<(uint(v268)%32)+int32(16035024))), 0, 4)))
+	v277 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v184<<(uint(v268)%32)+(v66^int32(-1))<<(uint(v268)%32)+int32(16037152))), 0, 4)))
 	v278 = base.I32_div_s(v267, v277)
 	v279 = int32(10)
 	v280 = base.I32_div_s(v278, v279)
@@ -1141,7 +1141,7 @@ L134:
 L135:
 	;
 	v576 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v526)), 0, 4)))
-	v581 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v573<<(uint(int32(2))%32)+int32(16035024))), 0, 4)))
+	v581 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v573<<(uint(int32(2))%32)+int32(16037152))), 0, 4)))
 	if v576 < v581 {
 		goto L134
 	} else {

@@ -1098,7 +1098,7 @@ L2:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l0
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	if v15 == int32(18539800) {
+	if v15 == int32(18541976) {
 		v373 = v10
 		goto L1
 	} else {
@@ -1122,7 +1122,7 @@ L5:
 	v50 = v24 - int32(4)
 	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4)))
-	if v52 == int32(18539800) {
+	if v52 == int32(18541976) {
 		goto L18
 	} else {
 		goto L19
@@ -1166,7 +1166,7 @@ L12:
 	v42 = v27 + int32(base.Ui32(v34)>>(uint(int32(29))%32))&v40
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = v42
 	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4)))
-	if v46 != int32(18539800) {
+	if v46 != int32(18541976) {
 		v24 = v24 + v40
 		v27 = v46
 		goto L4
@@ -1206,7 +1206,7 @@ L19:
 	goto L20
 L20:
 	;
-	if v51 == int32(18539800) {
+	if v51 == int32(18541976) {
 		goto L21
 	} else {
 		goto L22
@@ -1225,7 +1225,7 @@ L23:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = v62
 	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 4)))
 	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-	if v65 == int32(18539800) {
+	if v65 == int32(18541976) {
 		goto L25
 	} else {
 		goto L26
@@ -1268,7 +1268,7 @@ L28:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 0, 4))) = v71
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 0, 4)))
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4)))
-	if v81 != int32(18539800) {
+	if v81 != int32(18541976) {
 		v71 = v80
 		v73 = v78
 		goto L28
@@ -1674,7 +1674,7 @@ func F_tree_record_pos(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4)))
 	v14 = base.F64_convert_i32_u(v13)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	if v15 == int32(18539800) {
+	if v15 == int32(18541976) {
 		goto L3
 	} else {
 		goto L4
@@ -1805,7 +1805,7 @@ L21:
 L22:
 	;
 	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26+int32(base.Ui32(v43)>>(uint(int32(29))%32))&int32(4))), 0, 4)))
-	if v56 != int32(18539800) {
+	if v56 != int32(18541976) {
 		v25 = v49
 		v26 = v56
 		v27 = v50

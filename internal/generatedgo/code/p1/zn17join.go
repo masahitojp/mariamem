@@ -38,7 +38,7 @@ func F__ZN17JOIN_CACHE_HASHED14realloc_bufferEv(m *base.Module, l0 int32) int32 
 		return int32(0)
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(0)
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412516, 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414692, 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 		v15 = F_my_malloc(m, v13, int32(65536))
 		mBase = m.M

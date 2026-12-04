@@ -73,7 +73,7 @@ func F__ZNK32Type_handler_general_purpose_int12is_supertypeERK19Type_std_attribu
 		v65 = v7
 		return v65
 	} else {
-		v13 = F___dynamic_cast(m, l3, int32(16950100), int32(16950316), int32(0))
+		v13 = F___dynamic_cast(m, l3, int32(16952276), int32(16952492), int32(0))
 		mBase = m.M
 		v16 = m.ExcPending
 		if v16 != 0 {

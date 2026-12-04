@@ -895,7 +895,7 @@ func F_my_hasher_xxh3_hash_byte(m *base.Module, l0 int32, l1 int32) {
 				v52, v52__h = 0x0, 0x0
 				base.Simd_p_v128_store(m, v35, int32(512), v52, v52__h)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 544, 8))) = v50
-				v156 = int32(16843392)
+				v156 = int32(16845568)
 			} else {
 				v58 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 544, 8)))
 				if v58 == v34 {

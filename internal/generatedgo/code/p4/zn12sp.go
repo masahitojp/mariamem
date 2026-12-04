@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZN12sp_instr_set12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769132)
+	return int32(18771308)
 }
 func F__ZN12sp_instr_set5printEP6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -299,7 +299,7 @@ L25:
 	;
 	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 4)))
 	v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 4, 4)))
-	base.MemoryCopy(m, v87+v88, int32(8916581), int32(5))
+	base.MemoryCopy(m, v87+v88, int32(8918217), int32(5))
 	goto L27
 L27:
 	;

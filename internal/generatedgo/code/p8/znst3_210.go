@@ -397,7 +397,7 @@ L35:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v12
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v11
-	F__Z21sql_print_informationPKcz(m, int32(8505163), v9)
+	F__Z21sql_print_informationPKcz(m, int32(8505182), v9)
 	mBase = m.M
 	v173 = m.ExcPending
 	if v173 != 0 {
@@ -741,7 +741,7 @@ func F__ZNSt3__210__time_putC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allo
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v14
 		if v14 == int32(0) {
-			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8918113), l1)
+			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8919749), l1)
 			mBase = m.M
 			v25 = m.ExcPending
 			if v25 != 0 {
@@ -768,12 +768,12 @@ func F__ZNSt3__210__time_putC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allo
 						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
 						if v43 == int32(0) {
 						} else {
-							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 							if v47 == int32(0) {
 							} else {
 								v51 = F_malloc_usable_size(m, v43)
 								mBase = m.M
-								v54 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v51))
+								v54 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v51))
 							}
 						}
 						F_dlfree(m, v43)

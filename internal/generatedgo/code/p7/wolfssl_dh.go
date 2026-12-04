@@ -41,7 +41,7 @@ func F_wolfSSL_DH_8192_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15925264), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15927392), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -98,7 +98,7 @@ func F_wolfSSL_DH_8192_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15925264), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15927392), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {
@@ -545,16 +545,16 @@ L28:
 	}
 L29:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v75 != 0 {
-		v101 = int32(18995684)
+		v101 = int32(18997860)
 		goto L26
 	} else {
 		goto L30
 	}
 L30:
 	;
-	v79 = F___pthread_mutex_lock(m, int32(18995844))
+	v79 = F___pthread_mutex_lock(m, int32(18998020))
 	mBase = m.M
 	if v79 != 0 {
 		goto L32
@@ -581,7 +581,7 @@ L34:
 	goto L31
 L35:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v84 != 0 {
 		goto L38
 	} else {
@@ -592,7 +592,7 @@ L36:
 	goto L37
 L37:
 	;
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 	if v97 == int32(0) {
 		v293 = v2
 		goto L1
@@ -601,12 +601,12 @@ L37:
 	}
 L38:
 	;
-	v94 = F___pthread_mutex_unlock(m, int32(18995844))
+	v94 = F___pthread_mutex_unlock(m, int32(18998020))
 	mBase = m.M
 	goto L43
 L39:
 	;
-	v86 = F_wc_InitRng(m, int32(18995684))
+	v86 = F_wc_InitRng(m, int32(18997860))
 	mBase = m.M
 	v87 = m.ExcPending
 	if v87 != 0 {
@@ -623,7 +623,7 @@ L40:
 	}
 L41:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
 	goto L38
 L42:
 	;
@@ -636,7 +636,7 @@ L45:
 	goto L42
 L46:
 	;
-	v101 = int32(18995684)
+	v101 = int32(18997860)
 	goto L26
 L47:
 	;

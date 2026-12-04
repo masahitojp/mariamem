@@ -120,7 +120,7 @@ func F_wolfSSL_CTX_UseSupportedCurve(m *base.Module, l0 int32, l1 int32) int32 {
 	} else {
 		v11 = (l1 - int32(15)) & int32(65535)
 		if base.Ui32(v11) <= base.Ui32(int32(245)) {
-			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(15928288))), 0, 1))))
+			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(15930416))), 0, 1))))
 			v17 = v16
 		} else {
 			v17 = int32(0)

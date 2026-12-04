@@ -31,8 +31,8 @@ func F__ZTv0_n12_NSt3__214basic_ifstreamIcNS_11char_traitsIcEEED0Ev(m *base.Modu
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2-int32(12))), 0, 4)))
 	v6 = l0 + v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 108, 4))) = int32(16855592)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16855572)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 108, 4))) = int32(16857768)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16857748)
 	v13 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, v6+int32(8))
 	mBase = m.M
 	v14 = m.ExcPending
@@ -47,12 +47,12 @@ func F__ZTv0_n12_NSt3__214basic_ifstreamIcNS_11char_traitsIcEEED0Ev(m *base.Modu
 		} else {
 			if v6 == int32(0) {
 			} else {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v22 == int32(0) {
 				} else {
 					v26 = F_malloc_usable_size(m, v6)
 					mBase = m.M
-					v29 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v26))
+					v29 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v26))
 				}
 			}
 			F_dlfree(m, v6)
@@ -81,8 +81,8 @@ func F__ZTv0_n12_NSt3__214basic_ofstreamIcNS_11char_traitsIcEEED1Ev(m *base.Modu
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2-int32(12))), 0, 4)))
 	v6 = l0 + v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 4))) = int32(16855748)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16855728)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 4))) = int32(16857924)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16857904)
 	v13 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, v6+int32(4))
 	mBase = m.M
 	v16 = m.ExcPending

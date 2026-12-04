@@ -75,7 +75,7 @@ func F__ZNSt3__210__function16__policy_invokerIF7dberr_tyN3st_4spanIKcEEEE11__ca
 	m.G0 = v6
 	v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = base.I64_rotl(v8, int64(32))
-	F__Z21sql_print_informationPKcz(m, int32(8505295), v6)
+	F__Z21sql_print_informationPKcz(m, int32(8505314), v6)
 	mBase = m.M
 	v16 = m.ExcPending
 	if v16 != 0 {
@@ -218,7 +218,7 @@ func F__ZNSt3__210__time_getD2Ev(m *base.Module, l0 int32) int32 {
 	var v4 int32
 	_ = v4
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	if base.B2i32(v4 != int32(0))&base.B2i32(v4 != int32(8960504))&base.B2i32(v4 != int32(8960528))&base.B2i32(v4 != int32(27462128))&base.B2i32(v4 != int32(27462152)) != 0 {
+	if base.B2i32(v4 != int32(0))&base.B2i32(v4 != int32(8962632))&base.B2i32(v4 != int32(8962656))&base.B2i32(v4 != int32(27464304))&base.B2i32(v4 != int32(27464328)) != 0 {
 		F_dlfree(m, v4)
 		mBase = m.M
 	} else {

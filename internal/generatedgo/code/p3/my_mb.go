@@ -70,7 +70,7 @@ func F_my_mb_wc_gbk(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int3
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(0)
 									return int32(-2)
 								} else {
-									v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40<<(uint(int32(1))%32)+int32(15343104))), 0, 2))))
+									v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40<<(uint(int32(1))%32)+int32(15345232))), 0, 2))))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v51
 									if v51 == int32(0) {
 										return int32(-2)
@@ -86,7 +86,7 @@ func F_my_mb_wc_gbk(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int3
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(0)
 								return int32(-2)
 							} else {
-								v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40<<(uint(int32(1))%32)+int32(15343104))), 0, 2))))
+								v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40<<(uint(int32(1))%32)+int32(15345232))), 0, 2))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v51
 								if v51 == int32(0) {
 									return int32(-2)

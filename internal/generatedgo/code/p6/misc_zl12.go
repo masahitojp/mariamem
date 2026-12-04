@@ -124,7 +124,7 @@ func F__ZL12item_val_strP14st_mysql_valuePcPi(m *base.Module, l0 int32, l1 int32
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v11
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = l1
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 4))) = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = v11
@@ -813,7 +813,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 104, 8))) = v35
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 120, 8))) = v35
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 84, 4))) = v28 + int32(88)
 				v45 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 68, 2))))
 				v47 = v45 & int32(65531)
@@ -839,7 +839,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 580, 4))) = v31
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 796, 1))) = uint8(v31)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = int32(16697088)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = int32(16699264)
 				return v28
 			}
 		}
@@ -876,7 +876,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 104, 8))) = v109
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 120, 8))) = v109
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 84, 4))) = v102 + int32(88)
 				v119 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 68, 2))))
 				v121 = v119 & int32(65531)
@@ -902,7 +902,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 580, 4))) = v105
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 796, 1))) = uint8(v103)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 4))) = int32(16697088)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 4))) = int32(16699264)
 				return v102
 			}
 		}
@@ -939,7 +939,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 104, 8))) = v403
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 120, 8))) = v403
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 84, 4))) = v396 + int32(88)
 				v413 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 68, 2))))
 				v415 = v413 & int32(65531)
@@ -964,7 +964,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 792, 4))) = l4
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 580, 4))) = v399
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 0, 4))) = int32(16698968)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v396)), 0, 4))) = int32(16701144)
 				return v396
 			}
 		}
@@ -1001,7 +1001,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 104, 8))) = v547
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 120, 8))) = v547
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 84, 4))) = v540 + int32(88)
 				v557 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 68, 2))))
 				v559 = v557 & int32(65531)
@@ -1026,7 +1026,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 792, 4))) = l4
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 580, 4))) = v543
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 0, 4))) = int32(16695208)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v540)), 0, 4))) = int32(16697384)
 				return v540
 			}
 		}
@@ -1063,7 +1063,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 104, 8))) = v255
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 120, 8))) = v255
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 84, 4))) = v248 + int32(88)
 				v265 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 68, 2))))
 				v267 = v265 & int32(65531)
@@ -1089,7 +1089,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 580, 4))) = v251
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 796, 1))) = uint8(v251)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = int32(16696144)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = int32(16698320)
 				return v248
 			}
 		}
@@ -1126,7 +1126,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 104, 8))) = v329
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 120, 8))) = v329
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 84, 4))) = v322 + int32(88)
 				v339 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 68, 2))))
 				v341 = v339 & int32(65531)
@@ -1152,7 +1152,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 580, 4))) = v325
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 796, 1))) = uint8(v323)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = int32(16696144)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = int32(16698320)
 				return v322
 			}
 		}
@@ -1189,7 +1189,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 104, 8))) = v183
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 120, 8))) = v183
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 84, 4))) = v176 + int32(88)
 				v193 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 68, 2))))
 				v195 = v193 & int32(65531)
@@ -1214,7 +1214,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 792, 4))) = l4
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 580, 4))) = v179
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(16698028)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176)), 0, 4))) = int32(16700204)
 				return v176
 			}
 		}
@@ -1251,7 +1251,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 104, 8))) = v475
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 88, 4))) = l2
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 120, 8))) = v475
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 0, 4))) = int32(16360184)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 0, 4))) = int32(16362360)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 84, 4))) = v468 + int32(88)
 				v485 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 68, 2))))
 				v487 = v485 & int32(65531)
@@ -1276,7 +1276,7 @@ func F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 792, 4))) = l4
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 788, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 580, 4))) = v471
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 0, 4))) = int32(16694228)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v468)), 0, 4))) = int32(16696404)
 				return v468
 			}
 		}

@@ -102,7 +102,7 @@ func F_lf_hash_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 	if l4 != 0 {
 		v47 = l4
 	} else {
-		v47 = int32(18519724)
+		v47 = int32(18521900)
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v47
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(1176)

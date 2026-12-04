@@ -31,7 +31,7 @@ func F__ZN27Item_func_expr_str_metadata18fix_length_and_decEP3THD(m *base.Module
 	var v18 int32
 	_ = v18
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(3)
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403932, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406108, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v6
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4)))
 	if v10&int32(4096) != 0 {
@@ -220,25 +220,25 @@ func F__ZN27Item_func_hybrid_field_type8get_dateEP3THDP13st_mysql_time11date_mod
 						v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 32, 4)))
 						if int32(0) <= v70 {
 							if v70 == int32(2) {
-								v77 = int32(8635950)
+								v77 = int32(8635969)
 							} else {
-								v77 = int32(8634776)
+								v77 = int32(8634795)
 							}
 							if v70 != 0 {
 								v79 = v77
 							} else {
-								v79 = int32(8623518)
+								v79 = int32(8623537)
 							}
 							v90 = v79
 						} else {
 							v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 556, 4)))
 							if v81&int32(24) != 0 {
-								v90 = int32(8577805)
+								v90 = int32(8577824)
 							} else {
 								if v81&int32(4) != 0 {
-									v88 = int32(8635950)
+									v88 = int32(8635969)
 								} else {
-									v88 = int32(8634776)
+									v88 = int32(8634795)
 								}
 								v90 = v88
 							}

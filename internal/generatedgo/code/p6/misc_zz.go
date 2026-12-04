@@ -72,7 +72,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 	v19 = F_internal_str2dec(m, l1, l0, v8+int32(12))
 	mBase = m.M
 	if v19&int32(31) != 0 {
-		v24 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8951523), int32(8762854))
+		v24 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8953159), int32(8763149))
 		mBase = m.M
 		v25 = m.ExcPending
 		if v25 != 0 {
@@ -90,7 +90,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 				v47 = base.I32_div_u_s(v30, v46)
 				v50 = v30 - v47*v46
 				if v50&int32(65535) != 0 {
-					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16035024, 4)))
+					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 4))) = v57 - int32(1)
 					v63 = v41 + int32(4)
 				} else {
@@ -172,7 +172,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 			v47 = base.I32_div_u_s(v30, v46)
 			v50 = v30 - v47*v46
 			if v50&int32(65535) != 0 {
-				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16035024, 4)))
+				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 4))) = v57 - int32(1)
 				v63 = v41 + int32(4)
 			} else {
@@ -378,7 +378,7 @@ func F__ZZN18Rows_event_factory3getI32Update_rows_compressed_log_eventEES_vENUlP
 	var v207 int32
 	_ = v207
 	v9 = m.G0
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470960, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473136, 0, 4)))
 	v14 = F_my_malloc(m, int32(200), int32(24))
 	mBase = m.M
 	v15 = m.ExcPending
@@ -449,7 +449,7 @@ func F__ZZN18Rows_event_factory3getI32Update_rows_compressed_log_eventEES_vENUlP
 				return int32(0)
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = int32(16750884)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = int32(16753060)
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 344, 4)))
 			v25 = v19 + int32(104)
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 96, 4)))
@@ -651,7 +651,7 @@ func F__ZZN18Rows_event_factory3getI32Update_rows_compressed_log_eventEES_vENUlP
 					}
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 184, 4))) = int32(167)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = int32(16752792)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = int32(16754968)
 				return v19
 			}
 		}

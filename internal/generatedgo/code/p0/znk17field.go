@@ -30,7 +30,7 @@ func F__ZNK17Field_new_decimal8is_equalERK17Column_definition(m *base.Module, l0
 	_ = v25
 	v3 = int32(0)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	if v6 != int32(18767708) {
+	if v6 != int32(18769884) {
 		v25 = v3
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))

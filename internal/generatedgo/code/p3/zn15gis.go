@@ -20,7 +20,7 @@ func F__ZN15Gis_read_stream13set_error_msgEPKc(m *base.Module, l0 int32, l1 int3
 	_ = v14
 	var v15 int32
 	_ = v15
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412512, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414688, 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v10 = F_strlen(m, l1)
 	mBase = m.M

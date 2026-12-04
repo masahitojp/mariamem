@@ -19,7 +19,7 @@ func F__ZN9Log_eventD2Ev(m *base.Module, l0 int32) int32 {
 	var v24 int32
 	_ = v24
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16749940)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16752116)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 	if v7 == int32(0) {
 		return l0

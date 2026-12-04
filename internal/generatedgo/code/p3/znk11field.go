@@ -188,7 +188,7 @@ func F__ZNK11Field_timef18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_infoRK
 				v50 = int32(4)
 			} else {
 				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-				if v45 != int32(18767744) {
+				if v45 != int32(18769920) {
 					v50 = int32(4)
 				} else {
 					v50 = int32(1)

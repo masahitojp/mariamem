@@ -303,7 +303,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 	if base.Ui64(v10) <= base.Ui64(int64(255)) {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v13
-		v19 = F_snprintf(m, v8+int32(80), int32(766), int32(8792827), v8)
+		v19 = F_snprintf(m, v8+int32(80), int32(766), int32(8793295), v8)
 		mBase = m.M
 		v20 = m.ExcPending
 		if v20 != 0 {
@@ -343,7 +343,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 								m.G0 = v8 + int32(848)
 								return
 							} else {
-								v89 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+								v89 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 								mBase = m.M
 								v90 = m.ExcPending
 								if v90 != 0 {
@@ -362,7 +362,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 		if base.Ui64(v10) <= base.Ui64(int64(65535)) {
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4))) = v23
-			v31 = F_snprintf(m, v8+int32(80), int32(766), int32(8792871), v8+int32(16))
+			v31 = F_snprintf(m, v8+int32(80), int32(766), int32(8793339), v8+int32(16))
 			mBase = m.M
 			v32 = m.ExcPending
 			if v32 != 0 {
@@ -402,7 +402,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 									m.G0 = v8 + int32(848)
 									return
 								} else {
-									v89 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+									v89 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 									mBase = m.M
 									v90 = m.ExcPending
 									if v90 != 0 {
@@ -421,7 +421,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 			if base.Ui64(v10) <= base.Ui64(int64(16777215)) {
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v35
-				v43 = F_snprintf(m, v8+int32(80), int32(766), int32(8792848), v8+int32(32))
+				v43 = F_snprintf(m, v8+int32(80), int32(766), int32(8793316), v8+int32(32))
 				mBase = m.M
 				v44 = m.ExcPending
 				if v44 != 0 {
@@ -461,7 +461,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 										m.G0 = v8 + int32(848)
 										return
 									} else {
-										v89 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+										v89 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 										mBase = m.M
 										v90 = m.ExcPending
 										if v90 != 0 {
@@ -480,7 +480,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 				if base.Ui64(v10) <= base.Ui64(int64(4294967295)) {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 48, 4))) = v45
-					v55 = F_snprintf(m, v8+int32(80), int32(766), int32(8792896), v8+int32(48))
+					v55 = F_snprintf(m, v8+int32(80), int32(766), int32(8793364), v8+int32(48))
 					mBase = m.M
 					v56 = m.ExcPending
 					if v56 != 0 {
@@ -520,7 +520,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 											m.G0 = v8 + int32(848)
 											return
 										} else {
-											v89 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+											v89 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 											mBase = m.M
 											v90 = m.ExcPending
 											if v90 != 0 {
@@ -537,7 +537,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 					}
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 64, 4))) = v45
-					v64 = F_snprintf(m, v8+int32(80), int32(766), int32(8792893), v8-int32(-64))
+					v64 = F_snprintf(m, v8+int32(80), int32(766), int32(8793361), v8-int32(-64))
 					mBase = m.M
 					v65 = m.ExcPending
 					if v65 != 0 {
@@ -577,7 +577,7 @@ func F__ZN15field_ulonglong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1
 											m.G0 = v8 + int32(848)
 											return
 										} else {
-											v89 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+											v89 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 											mBase = m.M
 											v90 = m.ExcPending
 											if v90 != 0 {

@@ -204,7 +204,7 @@ func F__ZNK15Field_timestamp18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_in
 						v60 = int32(4)
 					} else {
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-						if v54 != int32(18767780) {
+						if v54 != int32(18769956) {
 							v60 = int32(4)
 						} else {
 							v60 = int32(1)
@@ -643,7 +643,7 @@ func F__ZNK15Field_varstring13get_copy_funcEPK5Field(m *base.Module, l0 int32, l
 							if v28 != 0 {
 								return int32(0)
 							} else {
-								if v27 != int32(18519724) {
+								if v27 != int32(18521900) {
 									v33 = int32(1967)
 									v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 									v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 236, 4)))
@@ -902,12 +902,12 @@ func F__ZNK15Field_varstring8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v27
 			if v23 != 0 {
-				v32 = int32(8536213)
+				v32 = int32(8536232)
 			} else {
 				v32 = int32(8412709)
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v32
-			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8866977), v12)
+			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868707), v12)
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {

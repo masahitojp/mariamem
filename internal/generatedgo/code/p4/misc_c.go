@@ -437,7 +437,7 @@ func F_calc_days_in_month(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v16
 	var v22 int32
 	_ = v22
-	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+int32(18548351))), 0, 1))))
+	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+int32(18550527))), 0, 1))))
 	if l1 != int32(2) {
 		v22 = v6
 	} else {
@@ -898,7 +898,7 @@ L22:
 L23:
 	;
 	v83 = l1 + v74
-	v84 = int32(27393856)
+	v84 = int32(27396032)
 	v85 = v77
 	goto L24
 L24:
@@ -1285,7 +1285,7 @@ func F_check_date(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32 
 									v70 = v5
 								} else {
 									v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-									v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(18548351))), 0, 1))))
+									v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(18550527))), 0, 1))))
 									if base.Ui32(v32) <= base.Ui32(v35) {
 										v70 = v5
 									} else {
@@ -1355,7 +1355,7 @@ func F_check_date(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32) int32 
 							v70 = v5
 						} else {
 							v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-							v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(18548351))), 0, 1))))
+							v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(18550527))), 0, 1))))
 							if base.Ui32(v32) <= base.Ui32(v35) {
 								v70 = v5
 							} else {

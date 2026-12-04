@@ -60,7 +60,7 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 			v17 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v17
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 1))) = uint8(v17)
-			v23 = int32(8951523)
+			v23 = int32(8953159)
 			v26 = F_fn_format(m, v7+int32(16), l1, v23, v23, int32(4))
 			mBase = m.M
 			v27 = m.ExcPending
@@ -85,7 +85,7 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v41
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v41
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v7 + int32(16)
-						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18491840, 0, 4)))
+						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18494016, 0, 4)))
 						v52 = F_my_snprintf(m, v11+int32(12), int32(511), v51, v7)
 						mBase = m.M
 						v53 = m.ExcPending
@@ -145,7 +145,7 @@ func F_default_local_infile_read(m *base.Module, l0 int32, l1 int32, l2 int32) i
 	} else {
 		if v12 < int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(2)
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18491732, 0, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18493908, 0, 4)))
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 			v23 = m.G1
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23+int32(368))), 0, 4)))

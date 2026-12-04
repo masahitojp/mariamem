@@ -17051,7 +17051,7 @@ func F__ZNSt3__211__stdoutbufIcE5imbueERKNS_6localeE(m *base.Module, l0 int32, l
 	if v6 != 0 {
 		return
 	} else {
-		v8 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, l1, int32(27462544))
+		v8 = F__ZNKSt3__26locale9use_facetERNS0_2idE(m, l1, int32(27464720))
 		mBase = m.M
 		v9 = m.ExcPending
 		if v9 != 0 {

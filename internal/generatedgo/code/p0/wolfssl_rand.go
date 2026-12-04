@@ -29,7 +29,7 @@ func F_wolfSSL_RAND_Init(m *base.Module) int32 {
 	var v27 int32
 	_ = v27
 	v1 = int32(0)
-	v5 = F___pthread_mutex_lock(m, int32(18995844))
+	v5 = F___pthread_mutex_lock(m, int32(18998020))
 	mBase = m.M
 	if v5 != 0 {
 		v6 = int32(-106)
@@ -37,15 +37,15 @@ func F_wolfSSL_RAND_Init(m *base.Module) int32 {
 		v6 = v1
 	}
 	if v6 == int32(0) {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
 		if v11 != 0 {
 			v21 = int32(1)
-			v25 = F___pthread_mutex_unlock(m, int32(18995844))
+			v25 = F___pthread_mutex_unlock(m, int32(18998020))
 			mBase = m.M
 			v27 = v21
 			return v27
 		} else {
-			v13 = F_wc_InitRng(m, int32(18995684))
+			v13 = F_wc_InitRng(m, int32(18997860))
 			mBase = m.M
 			v16 = m.ExcPending
 			if v16 != 0 {
@@ -55,10 +55,10 @@ func F_wolfSSL_RAND_Init(m *base.Module) int32 {
 					v21 = v13
 				} else {
 					v17 = int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995680, 0, 4))) = v17
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = v17
 					v21 = v17
 				}
-				v25 = F___pthread_mutex_unlock(m, int32(18995844))
+				v25 = F___pthread_mutex_unlock(m, int32(18998020))
 				mBase = m.M
 				v27 = v21
 				return v27
@@ -86,7 +86,7 @@ func F_wolfSSL_RAND_add(m *base.Module, l0 int32, l1 int32, l2 float64) {
 	_ = v20
 	var v25 int32
 	_ = v25
-	v8 = F___pthread_mutex_lock(m, int32(18995868))
+	v8 = F___pthread_mutex_lock(m, int32(18998044))
 	mBase = m.M
 	if v8 != 0 {
 		v9 = int32(-106)
@@ -94,15 +94,15 @@ func F_wolfSSL_RAND_add(m *base.Module, l0 int32, l1 int32, l2 float64) {
 		v9 = int32(0)
 	}
 	if v9 == int32(0) {
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18995892, 0, 4)))
+		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998068, 0, 4)))
 		if v13 == int32(0) {
-			v25 = F___pthread_mutex_unlock(m, int32(18995868))
+			v25 = F___pthread_mutex_unlock(m, int32(18998044))
 			mBase = m.M
 			return
 		} else {
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4)))
 			if v16 == int32(0) {
-				v25 = F___pthread_mutex_unlock(m, int32(18995868))
+				v25 = F___pthread_mutex_unlock(m, int32(18998044))
 				mBase = m.M
 				return
 			} else {
@@ -112,7 +112,7 @@ func F_wolfSSL_RAND_add(m *base.Module, l0 int32, l1 int32, l2 float64) {
 				if v20 != 0 {
 					return
 				} else {
-					v25 = F___pthread_mutex_unlock(m, int32(18995868))
+					v25 = F___pthread_mutex_unlock(m, int32(18998044))
 					mBase = m.M
 					return
 				}

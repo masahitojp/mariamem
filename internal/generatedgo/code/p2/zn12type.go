@@ -9,15 +9,15 @@ func F__ZN12Type_handler19string_type_handlerEj(m *base.Module, l0 int32) int32 
 	var v14 int32
 	_ = v14
 	if base.Ui32(int32(16777215)) < base.Ui32(l0) {
-		return int32(18767948)
+		return int32(18770124)
 	} else {
 		if base.Ui32(int32(65535)) < base.Ui32(l0) {
-			return int32(18767936)
+			return int32(18770112)
 		} else {
 			if base.Ui32(int32(65531)) < base.Ui32(l0) {
-				v14 = int32(18767960)
+				v14 = int32(18770136)
 			} else {
-				v14 = int32(18767888)
+				v14 = int32(18770064)
 			}
 			return v14
 		}
@@ -75,28 +75,28 @@ func F__ZN12Type_handler32aggregate_for_result_traditionalEPKS_S1_(m *base.Modul
 		} else {
 			switch v8 {
 			case 0:
-				v65 = int32(18767708)
+				v65 = int32(18769884)
 				return v65
 			case 1, 2, 3, 4, 5, 6, 7, 8, 9:
 				return l0
 			case 10:
-				return int32(18767816)
+				return int32(18769992)
 			default:
 				if v8 != int32(253) {
 					v65 = l0
 					return v65
 				} else {
-					return int32(18767888)
+					return int32(18770064)
 				}
 			}
 		}
 	} else {
-		v19 = int32(18767900)
-		if base.B2i32(l0 == v19)&base.B2i32(l1 == int32(18767492)) != 0 {
+		v19 = int32(18770076)
+		if base.B2i32(l0 == v19)&base.B2i32(l1 == int32(18769668)) != 0 {
 			v65 = v19
 			return v65
 		} else {
-			if base.B2i32(l0 == int32(18767492))&base.B2i32(l1 == int32(18767900)) != 0 {
+			if base.B2i32(l0 == int32(18769668))&base.B2i32(l1 == int32(18770076)) != 0 {
 				v65 = v19
 				return v65
 			} else {
@@ -126,9 +126,9 @@ func F__ZN12Type_handler32aggregate_for_result_traditionalEPKS_S1_(m *base.Modul
 						} else {
 							v49 = v43 - int32(229)
 						}
-						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38*int32(104)+v49<<(uint(int32(2))%32)+int32(16035152))), 0, 4)))
+						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38*int32(104)+v49<<(uint(int32(2))%32)+int32(16037280))), 0, 4)))
 						if base.Ui32(v55) <= base.Ui32(int32(255)) {
-							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55<<(uint(int32(2))%32))), 16991688, 4)))
+							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55<<(uint(int32(2))%32))), 16993864, 4)))
 							v62 = v61
 						} else {
 							v62 = int32(0)

@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK12Field_double12type_handlerEv(m *base.Module, l0 int32) int32 {
-	return int32(18767672)
+	return int32(18769848)
 }
 func F__ZNK12Field_double3cmpEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
@@ -35,7 +35,7 @@ func F__ZNK12Field_string11has_charsetEv(m *base.Module, l0 int32) int32 {
 	var v2 int32
 	_ = v2
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	return base.B2i32(v2 != int32(18519724))
+	return base.B2i32(v2 != int32(18521900))
 }
 func F__ZNK12Field_string13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	mBase := m.M
@@ -161,7 +161,7 @@ func F__ZNK12Field_vector13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 	if v8 != 0 {
 		return int32(0)
 	} else {
-		if v5 != int32(18768420) {
+		if v5 != int32(18770596) {
 			return int32(1967)
 		} else {
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))

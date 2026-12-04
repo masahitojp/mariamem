@@ -105,7 +105,7 @@ L1:
 	;
 	v24 = v15 - int32(1)
 	v28 = v18 - int32(4)
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+int32(16001068))), 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+int32(16003196))), 0, 4)))
 	if base.Ui32(l1) < base.Ui32(v29) {
 		v15 = v24
 		v18 = v28
@@ -131,7 +131,7 @@ L4:
 L5:
 	;
 	v41 = v24
-	v43 = v28 + int32(16001088)
+	v43 = v28 + int32(16003216)
 	v44 = v31
 	v45 = v32
 	goto L8
@@ -182,7 +182,7 @@ L10:
 	}
 L11:
 	;
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893412, 0, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895588, 0, 4)))
 	v55 = F_my_malloc(m, int32(1024), int32(48))
 	mBase = m.M
 	v58 = m.ExcPending
@@ -242,7 +242,7 @@ L20:
 	goto L4
 L21:
 	;
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893412, 0, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895588, 0, 4)))
 	v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 	v101 = int32(4)
 	if base.Ui32(v98) <= base.Ui32(v101) {

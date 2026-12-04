@@ -91,7 +91,7 @@ L7:
 	goto L6
 L8:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535264, 0, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537440, 0, 4)))
 	if v41 == int32(0) {
 		goto L7
 	} else {
@@ -100,7 +100,7 @@ L8:
 L9:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(-1)
-	v31 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(1))%32)+int32(15928232))), 0, 2))))
+	v31 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v31
 	v39 = v6
 	goto L8
@@ -130,7 +130,7 @@ L13:
 	goto L14
 L14:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18535224))), 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18537400))), 0, 4)))
 	if v39 == v53 {
 		goto L16
 	} else {
@@ -142,7 +142,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v48
-	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18535264))), 0, 4)))
+	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18537440))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v58
 	goto L6
 L17:
@@ -150,7 +150,7 @@ L17:
 	goto L18
 L18:
 	;
-	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18535272))), 0, 4)))
+	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+int32(18537448))), 0, 4)))
 	if v68 != 0 {
 		v47 = v47 + int32(52)
 		v48 = v48 + int32(1)
@@ -2184,43 +2184,43 @@ func F_wolfSSL_EC_curve_nid2nist(m *base.Module, l0 int32) int32 {
 	_ = v37
 	switch l0 - int32(708) {
 	case 0:
-		return int32(8820080)
+		return int32(8821810)
 	case 1:
-		v37 = int32(8820074)
+		v37 = int32(8821804)
 		return v37
 	case 2:
-		return int32(8816493)
+		return int32(8818223)
 	case 3:
-		return int32(8815791)
+		return int32(8817521)
 	case 4:
-		return int32(8813234)
+		return int32(8814964)
 	case 5:
-		return int32(8813228)
+		return int32(8814958)
 	case 6:
-		return int32(8810629)
+		return int32(8812359)
 	case 7:
-		return int32(8812817)
+		return int32(8814547)
 	case 8:
-		return int32(8818042)
+		return int32(8819772)
 	default:
 		switch l0 - int32(927) {
 		case 0:
-			return int32(8810635)
+			return int32(8812365)
 		case 1, 2, 3, 5:
 			return int32(0)
 		case 4:
-			return int32(8812823)
+			return int32(8814553)
 		case 6:
-			v37 = int32(8816139)
+			v37 = int32(8817869)
 			return v37
 		default:
 			switch l0 - int32(409) {
 			case 0:
-				return int32(8815785)
+				return int32(8817515)
 			default:
 				return int32(0)
 			case 6:
-				return int32(8810623)
+				return int32(8812353)
 			}
 		}
 	}

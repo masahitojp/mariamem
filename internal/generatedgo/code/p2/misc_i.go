@@ -2497,10 +2497,10 @@ func F_init_available_charsets(m *base.Module) {
 	v29 = m.G0
 	v31 = v29 - int32(704)
 	m.G0 = v31
-	base.MemoryFill(m, int32(18917120), v1, int32(16384))
-	base.MemoryFill(m, int32(18933632), v1, int32(32768))
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893436, 0, 4)))
-	v52 = F_my_hash_init2(m, v42, int32(18933504), int32(16), int32(18519836), int32(64), v1, v1, int32(669), v1, int32(1))
+	base.MemoryFill(m, int32(18919296), v1, int32(16384))
+	base.MemoryFill(m, int32(18935808), v1, int32(32768))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895612, 0, 4)))
+	v52 = F_my_hash_init2(m, v42, int32(18935680), int32(16), int32(18522012), int32(64), v1, v1, int32(669), v1, int32(1))
 	mBase = m.M
 	v53 = m.ExcPending
 	if v53 != 0 {
@@ -2513,9 +2513,9 @@ L1:
 	return
 L2:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893436, 0, 4)))
+	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895612, 0, 4)))
 	v60 = int32(0)
-	v65 = F_my_hash_init2(m, v55, int32(18933568), int32(16), int32(18519836), int32(64), v60, v60, int32(670), v60, int32(1))
+	v65 = F_my_hash_init2(m, v55, int32(18935744), int32(16), int32(18522012), int32(64), v60, v60, int32(670), v60, int32(1))
 	mBase = m.M
 	v66 = m.ExcPending
 	if v66 != 0 {
@@ -2528,7 +2528,7 @@ L3:
 	v67 = m.G0
 	v69 = v67 - int32(160)
 	m.G0 = v69
-	v72 = F_add_compiled_collation(m, int32(18519724))
+	v72 = F_add_compiled_collation(m, int32(18521900))
 	mBase = m.M
 	v73 = m.ExcPending
 	if v73 != 0 {
@@ -2538,7 +2538,7 @@ L3:
 	}
 L4:
 	;
-	v75 = F_add_compiled_collation(m, int32(18483584))
+	v75 = F_add_compiled_collation(m, int32(18485760))
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {
@@ -2548,7 +2548,7 @@ L4:
 	}
 L5:
 	;
-	v78 = F_add_compiled_collation(m, int32(18519836))
+	v78 = F_add_compiled_collation(m, int32(18522012))
 	mBase = m.M
 	v79 = m.ExcPending
 	if v79 != 0 {
@@ -2558,7 +2558,7 @@ L5:
 	}
 L6:
 	;
-	v81 = F_add_compiled_collation(m, int32(18519948))
+	v81 = F_add_compiled_collation(m, int32(18522124))
 	mBase = m.M
 	v82 = m.ExcPending
 	if v82 != 0 {
@@ -2568,7 +2568,7 @@ L6:
 	}
 L7:
 	;
-	v84 = F_add_compiled_collation(m, int32(18520172))
+	v84 = F_add_compiled_collation(m, int32(18522348))
 	mBase = m.M
 	v85 = m.ExcPending
 	if v85 != 0 {
@@ -2578,7 +2578,7 @@ L7:
 	}
 L8:
 	;
-	v87 = F_add_compiled_collation(m, int32(18520284))
+	v87 = F_add_compiled_collation(m, int32(18522460))
 	mBase = m.M
 	v88 = m.ExcPending
 	if v88 != 0 {
@@ -2588,7 +2588,7 @@ L8:
 	}
 L9:
 	;
-	v90 = F_add_compiled_collation(m, int32(18520060))
+	v90 = F_add_compiled_collation(m, int32(18522236))
 	mBase = m.M
 	v91 = m.ExcPending
 	if v91 != 0 {
@@ -2598,7 +2598,7 @@ L9:
 	}
 L10:
 	;
-	v93 = F_add_compiled_collation(m, int32(18492048))
+	v93 = F_add_compiled_collation(m, int32(18494224))
 	mBase = m.M
 	v94 = m.ExcPending
 	if v94 != 0 {
@@ -2608,7 +2608,7 @@ L10:
 	}
 L11:
 	;
-	v96 = F_add_compiled_collation(m, int32(18492160))
+	v96 = F_add_compiled_collation(m, int32(18494336))
 	mBase = m.M
 	v97 = m.ExcPending
 	if v97 != 0 {
@@ -2618,7 +2618,7 @@ L11:
 	}
 L12:
 	;
-	v99 = F_add_compiled_collation(m, int32(18492272))
+	v99 = F_add_compiled_collation(m, int32(18494448))
 	mBase = m.M
 	v100 = m.ExcPending
 	if v100 != 0 {
@@ -2628,7 +2628,7 @@ L12:
 	}
 L13:
 	;
-	v102 = F_add_compiled_collation(m, int32(18492384))
+	v102 = F_add_compiled_collation(m, int32(18494560))
 	mBase = m.M
 	v103 = m.ExcPending
 	if v103 != 0 {
@@ -2638,7 +2638,7 @@ L13:
 	}
 L14:
 	;
-	v105 = F_add_compiled_collation(m, int32(18493520))
+	v105 = F_add_compiled_collation(m, int32(18495696))
 	mBase = m.M
 	v106 = m.ExcPending
 	if v106 != 0 {
@@ -2648,7 +2648,7 @@ L14:
 	}
 L15:
 	;
-	v108 = F_add_compiled_collation(m, int32(18494656))
+	v108 = F_add_compiled_collation(m, int32(18496832))
 	mBase = m.M
 	v109 = m.ExcPending
 	if v109 != 0 {
@@ -2658,7 +2658,7 @@ L15:
 	}
 L16:
 	;
-	v111 = F_add_compiled_collation(m, int32(18494768))
+	v111 = F_add_compiled_collation(m, int32(18496944))
 	mBase = m.M
 	v112 = m.ExcPending
 	if v112 != 0 {
@@ -2668,7 +2668,7 @@ L16:
 	}
 L17:
 	;
-	v114 = F_add_compiled_collation(m, int32(18494880))
+	v114 = F_add_compiled_collation(m, int32(18497056))
 	mBase = m.M
 	v115 = m.ExcPending
 	if v115 != 0 {
@@ -2678,7 +2678,7 @@ L17:
 	}
 L18:
 	;
-	v117 = F_add_compiled_collation(m, int32(18494992))
+	v117 = F_add_compiled_collation(m, int32(18497168))
 	mBase = m.M
 	v118 = m.ExcPending
 	if v118 != 0 {
@@ -2688,7 +2688,7 @@ L18:
 	}
 L19:
 	;
-	v120 = F_add_compiled_collation(m, int32(18495104))
+	v120 = F_add_compiled_collation(m, int32(18497280))
 	mBase = m.M
 	v121 = m.ExcPending
 	if v121 != 0 {
@@ -2698,7 +2698,7 @@ L19:
 	}
 L20:
 	;
-	v123 = F_add_compiled_collation(m, int32(18497712))
+	v123 = F_add_compiled_collation(m, int32(18499888))
 	mBase = m.M
 	v124 = m.ExcPending
 	if v124 != 0 {
@@ -2708,7 +2708,7 @@ L20:
 	}
 L21:
 	;
-	v126 = F_add_compiled_collation(m, int32(18497824))
+	v126 = F_add_compiled_collation(m, int32(18500000))
 	mBase = m.M
 	v127 = m.ExcPending
 	if v127 != 0 {
@@ -2718,7 +2718,7 @@ L21:
 	}
 L22:
 	;
-	v129 = F_add_compiled_collation(m, int32(18497936))
+	v129 = F_add_compiled_collation(m, int32(18500112))
 	mBase = m.M
 	v130 = m.ExcPending
 	if v130 != 0 {
@@ -2728,7 +2728,7 @@ L22:
 	}
 L23:
 	;
-	v132 = F_add_compiled_collation(m, int32(18498048))
+	v132 = F_add_compiled_collation(m, int32(18500224))
 	mBase = m.M
 	v133 = m.ExcPending
 	if v133 != 0 {
@@ -2738,7 +2738,7 @@ L23:
 	}
 L24:
 	;
-	v135 = F_add_compiled_collation(m, int32(18500208))
+	v135 = F_add_compiled_collation(m, int32(18502384))
 	mBase = m.M
 	v136 = m.ExcPending
 	if v136 != 0 {
@@ -2748,7 +2748,7 @@ L24:
 	}
 L25:
 	;
-	v138 = F_add_compiled_collation(m, int32(18500320))
+	v138 = F_add_compiled_collation(m, int32(18502496))
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -2758,7 +2758,7 @@ L25:
 	}
 L26:
 	;
-	v141 = F_add_compiled_collation(m, int32(18500432))
+	v141 = F_add_compiled_collation(m, int32(18502608))
 	mBase = m.M
 	v142 = m.ExcPending
 	if v142 != 0 {
@@ -2768,7 +2768,7 @@ L26:
 	}
 L27:
 	;
-	v144 = F_add_compiled_collation(m, int32(18500544))
+	v144 = F_add_compiled_collation(m, int32(18502720))
 	mBase = m.M
 	v145 = m.ExcPending
 	if v145 != 0 {
@@ -2778,7 +2778,7 @@ L27:
 	}
 L28:
 	;
-	v147 = F_add_compiled_collation(m, int32(18501680))
+	v147 = F_add_compiled_collation(m, int32(18503856))
 	mBase = m.M
 	v148 = m.ExcPending
 	if v148 != 0 {
@@ -2788,7 +2788,7 @@ L28:
 	}
 L29:
 	;
-	v150 = F_add_compiled_collation(m, int32(18501792))
+	v150 = F_add_compiled_collation(m, int32(18503968))
 	mBase = m.M
 	v151 = m.ExcPending
 	if v151 != 0 {
@@ -2798,7 +2798,7 @@ L29:
 	}
 L30:
 	;
-	v153 = F_add_compiled_collation(m, int32(18501904))
+	v153 = F_add_compiled_collation(m, int32(18504080))
 	mBase = m.M
 	v154 = m.ExcPending
 	if v154 != 0 {
@@ -2808,7 +2808,7 @@ L30:
 	}
 L31:
 	;
-	v156 = F_add_compiled_collation(m, int32(18502016))
+	v156 = F_add_compiled_collation(m, int32(18504192))
 	mBase = m.M
 	v157 = m.ExcPending
 	if v157 != 0 {
@@ -2818,7 +2818,7 @@ L31:
 	}
 L32:
 	;
-	v159 = F_add_compiled_collation(m, int32(18503408))
+	v159 = F_add_compiled_collation(m, int32(18505584))
 	mBase = m.M
 	v160 = m.ExcPending
 	if v160 != 0 {
@@ -2828,7 +2828,7 @@ L32:
 	}
 L33:
 	;
-	v162 = F_add_compiled_collation(m, int32(18503520))
+	v162 = F_add_compiled_collation(m, int32(18505696))
 	mBase = m.M
 	v163 = m.ExcPending
 	if v163 != 0 {
@@ -2838,7 +2838,7 @@ L33:
 	}
 L34:
 	;
-	v165 = F_add_compiled_collation(m, int32(18503632))
+	v165 = F_add_compiled_collation(m, int32(18505808))
 	mBase = m.M
 	v166 = m.ExcPending
 	if v166 != 0 {
@@ -2848,7 +2848,7 @@ L34:
 	}
 L35:
 	;
-	v168 = F_add_compiled_collation(m, int32(18503744))
+	v168 = F_add_compiled_collation(m, int32(18505920))
 	mBase = m.M
 	v169 = m.ExcPending
 	if v169 != 0 {
@@ -2858,7 +2858,7 @@ L35:
 	}
 L36:
 	;
-	v171 = F_add_compiled_collation(m, int32(18504880))
+	v171 = F_add_compiled_collation(m, int32(18507056))
 	mBase = m.M
 	v172 = m.ExcPending
 	if v172 != 0 {
@@ -2868,7 +2868,7 @@ L36:
 	}
 L37:
 	;
-	v174 = F_add_compiled_collation(m, int32(18504992))
+	v174 = F_add_compiled_collation(m, int32(18507168))
 	mBase = m.M
 	v175 = m.ExcPending
 	if v175 != 0 {
@@ -2878,7 +2878,7 @@ L37:
 	}
 L38:
 	;
-	v177 = F_add_compiled_collation(m, int32(18505104))
+	v177 = F_add_compiled_collation(m, int32(18507280))
 	mBase = m.M
 	v178 = m.ExcPending
 	if v178 != 0 {
@@ -2888,7 +2888,7 @@ L38:
 	}
 L39:
 	;
-	v180 = F_add_compiled_collation(m, int32(18505216))
+	v180 = F_add_compiled_collation(m, int32(18507392))
 	mBase = m.M
 	v181 = m.ExcPending
 	if v181 != 0 {
@@ -2898,7 +2898,7 @@ L39:
 	}
 L40:
 	;
-	v183 = F_add_compiled_collation(m, int32(18506864))
+	v183 = F_add_compiled_collation(m, int32(18509040))
 	mBase = m.M
 	v184 = m.ExcPending
 	if v184 != 0 {
@@ -2908,7 +2908,7 @@ L40:
 	}
 L41:
 	;
-	v186 = F_add_compiled_collation(m, int32(18506976))
+	v186 = F_add_compiled_collation(m, int32(18509152))
 	mBase = m.M
 	v187 = m.ExcPending
 	if v187 != 0 {
@@ -2918,7 +2918,7 @@ L41:
 	}
 L42:
 	;
-	v189 = F_add_compiled_collation(m, int32(18507088))
+	v189 = F_add_compiled_collation(m, int32(18509264))
 	mBase = m.M
 	v190 = m.ExcPending
 	if v190 != 0 {
@@ -2928,7 +2928,7 @@ L42:
 	}
 L43:
 	;
-	v192 = F_add_compiled_collation(m, int32(18507200))
+	v192 = F_add_compiled_collation(m, int32(18509376))
 	mBase = m.M
 	v193 = m.ExcPending
 	if v193 != 0 {
@@ -2938,7 +2938,7 @@ L43:
 	}
 L44:
 	;
-	v195 = F_add_compiled_collation(m, int32(18407264))
+	v195 = F_add_compiled_collation(m, int32(18409440))
 	mBase = m.M
 	v196 = m.ExcPending
 	if v196 != 0 {
@@ -2948,7 +2948,7 @@ L44:
 	}
 L45:
 	;
-	v198 = F_add_compiled_collation(m, int32(18407488))
+	v198 = F_add_compiled_collation(m, int32(18409664))
 	mBase = m.M
 	v199 = m.ExcPending
 	if v199 != 0 {
@@ -2958,7 +2958,7 @@ L45:
 	}
 L46:
 	;
-	v201 = F_add_compiled_collation(m, int32(18407600))
+	v201 = F_add_compiled_collation(m, int32(18409776))
 	mBase = m.M
 	v202 = m.ExcPending
 	if v202 != 0 {
@@ -2968,7 +2968,7 @@ L46:
 	}
 L47:
 	;
-	v204 = F_add_compiled_collation(m, int32(18407712))
+	v204 = F_add_compiled_collation(m, int32(18409888))
 	mBase = m.M
 	v205 = m.ExcPending
 	if v205 != 0 {
@@ -2978,7 +2978,7 @@ L47:
 	}
 L48:
 	;
-	v207 = F_add_compiled_collation(m, int32(18407376))
+	v207 = F_add_compiled_collation(m, int32(18409552))
 	mBase = m.M
 	v208 = m.ExcPending
 	if v208 != 0 {
@@ -2988,7 +2988,7 @@ L48:
 	}
 L49:
 	;
-	v210 = F_add_compiled_collation(m, int32(18422808))
+	v210 = F_add_compiled_collation(m, int32(18424984))
 	mBase = m.M
 	v211 = m.ExcPending
 	if v211 != 0 {
@@ -2998,7 +2998,7 @@ L49:
 	}
 L50:
 	;
-	v213 = F_add_compiled_collation(m, int32(18425048))
+	v213 = F_add_compiled_collation(m, int32(18427224))
 	mBase = m.M
 	v214 = m.ExcPending
 	if v214 != 0 {
@@ -3008,7 +3008,7 @@ L50:
 	}
 L51:
 	;
-	v216 = F_add_compiled_collation(m, int32(18422920))
+	v216 = F_add_compiled_collation(m, int32(18425096))
 	mBase = m.M
 	v217 = m.ExcPending
 	if v217 != 0 {
@@ -3018,7 +3018,7 @@ L51:
 	}
 L52:
 	;
-	v219 = F_add_compiled_collation(m, int32(18423032))
+	v219 = F_add_compiled_collation(m, int32(18425208))
 	mBase = m.M
 	v220 = m.ExcPending
 	if v220 != 0 {
@@ -3028,7 +3028,7 @@ L52:
 	}
 L53:
 	;
-	v222 = F_add_compiled_collation(m, int32(18423144))
+	v222 = F_add_compiled_collation(m, int32(18425320))
 	mBase = m.M
 	v223 = m.ExcPending
 	if v223 != 0 {
@@ -3038,7 +3038,7 @@ L53:
 	}
 L54:
 	;
-	v225 = F_add_compiled_collation(m, int32(18423256))
+	v225 = F_add_compiled_collation(m, int32(18425432))
 	mBase = m.M
 	v226 = m.ExcPending
 	if v226 != 0 {
@@ -3048,7 +3048,7 @@ L54:
 	}
 L55:
 	;
-	v228 = F_add_compiled_collation(m, int32(18423368))
+	v228 = F_add_compiled_collation(m, int32(18425544))
 	mBase = m.M
 	v229 = m.ExcPending
 	if v229 != 0 {
@@ -3058,7 +3058,7 @@ L55:
 	}
 L56:
 	;
-	v231 = F_add_compiled_collation(m, int32(18423480))
+	v231 = F_add_compiled_collation(m, int32(18425656))
 	mBase = m.M
 	v232 = m.ExcPending
 	if v232 != 0 {
@@ -3068,7 +3068,7 @@ L56:
 	}
 L57:
 	;
-	v234 = F_add_compiled_collation(m, int32(18423592))
+	v234 = F_add_compiled_collation(m, int32(18425768))
 	mBase = m.M
 	v235 = m.ExcPending
 	if v235 != 0 {
@@ -3078,7 +3078,7 @@ L57:
 	}
 L58:
 	;
-	v237 = F_add_compiled_collation(m, int32(18423704))
+	v237 = F_add_compiled_collation(m, int32(18425880))
 	mBase = m.M
 	v238 = m.ExcPending
 	if v238 != 0 {
@@ -3088,7 +3088,7 @@ L58:
 	}
 L59:
 	;
-	v240 = F_add_compiled_collation(m, int32(18423816))
+	v240 = F_add_compiled_collation(m, int32(18425992))
 	mBase = m.M
 	v241 = m.ExcPending
 	if v241 != 0 {
@@ -3098,7 +3098,7 @@ L59:
 	}
 L60:
 	;
-	v243 = F_add_compiled_collation(m, int32(18423928))
+	v243 = F_add_compiled_collation(m, int32(18426104))
 	mBase = m.M
 	v244 = m.ExcPending
 	if v244 != 0 {
@@ -3108,7 +3108,7 @@ L60:
 	}
 L61:
 	;
-	v246 = F_add_compiled_collation(m, int32(18424040))
+	v246 = F_add_compiled_collation(m, int32(18426216))
 	mBase = m.M
 	v247 = m.ExcPending
 	if v247 != 0 {
@@ -3118,7 +3118,7 @@ L61:
 	}
 L62:
 	;
-	v249 = F_add_compiled_collation(m, int32(18424152))
+	v249 = F_add_compiled_collation(m, int32(18426328))
 	mBase = m.M
 	v250 = m.ExcPending
 	if v250 != 0 {
@@ -3128,7 +3128,7 @@ L62:
 	}
 L63:
 	;
-	v252 = F_add_compiled_collation(m, int32(18424264))
+	v252 = F_add_compiled_collation(m, int32(18426440))
 	mBase = m.M
 	v253 = m.ExcPending
 	if v253 != 0 {
@@ -3138,7 +3138,7 @@ L63:
 	}
 L64:
 	;
-	v255 = F_add_compiled_collation(m, int32(18424376))
+	v255 = F_add_compiled_collation(m, int32(18426552))
 	mBase = m.M
 	v256 = m.ExcPending
 	if v256 != 0 {
@@ -3148,7 +3148,7 @@ L64:
 	}
 L65:
 	;
-	v258 = F_add_compiled_collation(m, int32(18424488))
+	v258 = F_add_compiled_collation(m, int32(18426664))
 	mBase = m.M
 	v259 = m.ExcPending
 	if v259 != 0 {
@@ -3158,7 +3158,7 @@ L65:
 	}
 L66:
 	;
-	v261 = F_add_compiled_collation(m, int32(18424600))
+	v261 = F_add_compiled_collation(m, int32(18426776))
 	mBase = m.M
 	v262 = m.ExcPending
 	if v262 != 0 {
@@ -3168,7 +3168,7 @@ L66:
 	}
 L67:
 	;
-	v264 = F_add_compiled_collation(m, int32(18424712))
+	v264 = F_add_compiled_collation(m, int32(18426888))
 	mBase = m.M
 	v265 = m.ExcPending
 	if v265 != 0 {
@@ -3178,7 +3178,7 @@ L67:
 	}
 L68:
 	;
-	v267 = F_add_compiled_collation(m, int32(18424824))
+	v267 = F_add_compiled_collation(m, int32(18427000))
 	mBase = m.M
 	v268 = m.ExcPending
 	if v268 != 0 {
@@ -3188,7 +3188,7 @@ L68:
 	}
 L69:
 	;
-	v270 = F_add_compiled_collation(m, int32(18425160))
+	v270 = F_add_compiled_collation(m, int32(18427336))
 	mBase = m.M
 	v271 = m.ExcPending
 	if v271 != 0 {
@@ -3198,7 +3198,7 @@ L69:
 	}
 L70:
 	;
-	v273 = F_add_compiled_collation(m, int32(18424936))
+	v273 = F_add_compiled_collation(m, int32(18427112))
 	mBase = m.M
 	v274 = m.ExcPending
 	if v274 != 0 {
@@ -3208,7 +3208,7 @@ L70:
 	}
 L71:
 	;
-	v276 = F_add_compiled_collation(m, int32(18425608))
+	v276 = F_add_compiled_collation(m, int32(18427784))
 	mBase = m.M
 	v277 = m.ExcPending
 	if v277 != 0 {
@@ -3218,7 +3218,7 @@ L71:
 	}
 L72:
 	;
-	v279 = F_add_compiled_collation(m, int32(18425720))
+	v279 = F_add_compiled_collation(m, int32(18427896))
 	mBase = m.M
 	v280 = m.ExcPending
 	if v280 != 0 {
@@ -3228,7 +3228,7 @@ L72:
 	}
 L73:
 	;
-	v282 = F_add_compiled_collation(m, int32(18425272))
+	v282 = F_add_compiled_collation(m, int32(18427448))
 	mBase = m.M
 	v283 = m.ExcPending
 	if v283 != 0 {
@@ -3238,7 +3238,7 @@ L73:
 	}
 L74:
 	;
-	v285 = F_add_compiled_collation(m, int32(18425384))
+	v285 = F_add_compiled_collation(m, int32(18427560))
 	mBase = m.M
 	v286 = m.ExcPending
 	if v286 != 0 {
@@ -3248,7 +3248,7 @@ L74:
 	}
 L75:
 	;
-	v288 = F_add_compiled_collation(m, int32(18425496))
+	v288 = F_add_compiled_collation(m, int32(18427672))
 	mBase = m.M
 	v289 = m.ExcPending
 	if v289 != 0 {
@@ -3258,7 +3258,7 @@ L75:
 	}
 L76:
 	;
-	v291 = F_add_compiled_collation(m, int32(18425832))
+	v291 = F_add_compiled_collation(m, int32(18428008))
 	mBase = m.M
 	v292 = m.ExcPending
 	if v292 != 0 {
@@ -3268,7 +3268,7 @@ L76:
 	}
 L77:
 	;
-	v294 = F_add_compiled_collation(m, int32(18425944))
+	v294 = F_add_compiled_collation(m, int32(18428120))
 	mBase = m.M
 	v295 = m.ExcPending
 	if v295 != 0 {
@@ -3278,7 +3278,7 @@ L77:
 	}
 L78:
 	;
-	v297 = F_add_compiled_collation(m, int32(18495216))
+	v297 = F_add_compiled_collation(m, int32(18497392))
 	mBase = m.M
 	v298 = m.ExcPending
 	if v298 != 0 {
@@ -3288,7 +3288,7 @@ L78:
 	}
 L79:
 	;
-	v300 = F_add_compiled_collation(m, int32(18495328))
+	v300 = F_add_compiled_collation(m, int32(18497504))
 	mBase = m.M
 	v301 = m.ExcPending
 	if v301 != 0 {
@@ -3298,7 +3298,7 @@ L79:
 	}
 L80:
 	;
-	v303 = F_add_compiled_collation(m, int32(18495440))
+	v303 = F_add_compiled_collation(m, int32(18497616))
 	mBase = m.M
 	v304 = m.ExcPending
 	if v304 != 0 {
@@ -3308,7 +3308,7 @@ L80:
 	}
 L81:
 	;
-	v306 = F_add_compiled_collation(m, int32(18495552))
+	v306 = F_add_compiled_collation(m, int32(18497728))
 	mBase = m.M
 	v307 = m.ExcPending
 	if v307 != 0 {
@@ -3318,7 +3318,7 @@ L81:
 	}
 L82:
 	;
-	v309 = F_add_compiled_collation(m, int32(18482912))
+	v309 = F_add_compiled_collation(m, int32(18485088))
 	mBase = m.M
 	v310 = m.ExcPending
 	if v310 != 0 {
@@ -3328,7 +3328,7 @@ L82:
 	}
 L83:
 	;
-	v312 = F_add_compiled_collation(m, int32(18483360))
+	v312 = F_add_compiled_collation(m, int32(18485536))
 	mBase = m.M
 	v313 = m.ExcPending
 	if v313 != 0 {
@@ -3338,7 +3338,7 @@ L83:
 	}
 L84:
 	;
-	v315 = F_add_compiled_collation(m, int32(18483136))
+	v315 = F_add_compiled_collation(m, int32(18485312))
 	mBase = m.M
 	v316 = m.ExcPending
 	if v316 != 0 {
@@ -3348,7 +3348,7 @@ L84:
 	}
 L85:
 	;
-	v318 = F_add_compiled_collation(m, int32(18483248))
+	v318 = F_add_compiled_collation(m, int32(18485424))
 	mBase = m.M
 	v319 = m.ExcPending
 	if v319 != 0 {
@@ -3358,7 +3358,7 @@ L85:
 	}
 L86:
 	;
-	v321 = F_add_compiled_collation(m, int32(18483472))
+	v321 = F_add_compiled_collation(m, int32(18485648))
 	mBase = m.M
 	v322 = m.ExcPending
 	if v322 != 0 {
@@ -3368,7 +3368,7 @@ L86:
 	}
 L87:
 	;
-	v324 = F_add_compiled_collation(m, int32(18483024))
+	v324 = F_add_compiled_collation(m, int32(18485200))
 	mBase = m.M
 	v325 = m.ExcPending
 	if v325 != 0 {
@@ -3378,7 +3378,7 @@ L87:
 	}
 L88:
 	;
-	v327 = F_add_compiled_collation(m, int32(18426356))
+	v327 = F_add_compiled_collation(m, int32(18428532))
 	mBase = m.M
 	v328 = m.ExcPending
 	if v328 != 0 {
@@ -3388,7 +3388,7 @@ L88:
 	}
 L89:
 	;
-	v330 = F_add_compiled_collation(m, int32(18428596))
+	v330 = F_add_compiled_collation(m, int32(18430772))
 	mBase = m.M
 	v331 = m.ExcPending
 	if v331 != 0 {
@@ -3398,7 +3398,7 @@ L89:
 	}
 L90:
 	;
-	v333 = F_add_compiled_collation(m, int32(18426468))
+	v333 = F_add_compiled_collation(m, int32(18428644))
 	mBase = m.M
 	v334 = m.ExcPending
 	if v334 != 0 {
@@ -3408,7 +3408,7 @@ L90:
 	}
 L91:
 	;
-	v336 = F_add_compiled_collation(m, int32(18426580))
+	v336 = F_add_compiled_collation(m, int32(18428756))
 	mBase = m.M
 	v337 = m.ExcPending
 	if v337 != 0 {
@@ -3418,7 +3418,7 @@ L91:
 	}
 L92:
 	;
-	v339 = F_add_compiled_collation(m, int32(18426692))
+	v339 = F_add_compiled_collation(m, int32(18428868))
 	mBase = m.M
 	v340 = m.ExcPending
 	if v340 != 0 {
@@ -3428,7 +3428,7 @@ L92:
 	}
 L93:
 	;
-	v342 = F_add_compiled_collation(m, int32(18426804))
+	v342 = F_add_compiled_collation(m, int32(18428980))
 	mBase = m.M
 	v343 = m.ExcPending
 	if v343 != 0 {
@@ -3438,7 +3438,7 @@ L93:
 	}
 L94:
 	;
-	v345 = F_add_compiled_collation(m, int32(18426916))
+	v345 = F_add_compiled_collation(m, int32(18429092))
 	mBase = m.M
 	v346 = m.ExcPending
 	if v346 != 0 {
@@ -3448,7 +3448,7 @@ L94:
 	}
 L95:
 	;
-	v348 = F_add_compiled_collation(m, int32(18427028))
+	v348 = F_add_compiled_collation(m, int32(18429204))
 	mBase = m.M
 	v349 = m.ExcPending
 	if v349 != 0 {
@@ -3458,7 +3458,7 @@ L95:
 	}
 L96:
 	;
-	v351 = F_add_compiled_collation(m, int32(18427140))
+	v351 = F_add_compiled_collation(m, int32(18429316))
 	mBase = m.M
 	v352 = m.ExcPending
 	if v352 != 0 {
@@ -3468,7 +3468,7 @@ L96:
 	}
 L97:
 	;
-	v354 = F_add_compiled_collation(m, int32(18427252))
+	v354 = F_add_compiled_collation(m, int32(18429428))
 	mBase = m.M
 	v355 = m.ExcPending
 	if v355 != 0 {
@@ -3478,7 +3478,7 @@ L97:
 	}
 L98:
 	;
-	v357 = F_add_compiled_collation(m, int32(18427364))
+	v357 = F_add_compiled_collation(m, int32(18429540))
 	mBase = m.M
 	v358 = m.ExcPending
 	if v358 != 0 {
@@ -3488,7 +3488,7 @@ L98:
 	}
 L99:
 	;
-	v360 = F_add_compiled_collation(m, int32(18427476))
+	v360 = F_add_compiled_collation(m, int32(18429652))
 	mBase = m.M
 	v361 = m.ExcPending
 	if v361 != 0 {
@@ -3498,7 +3498,7 @@ L99:
 	}
 L100:
 	;
-	v363 = F_add_compiled_collation(m, int32(18427588))
+	v363 = F_add_compiled_collation(m, int32(18429764))
 	mBase = m.M
 	v364 = m.ExcPending
 	if v364 != 0 {
@@ -3508,7 +3508,7 @@ L100:
 	}
 L101:
 	;
-	v366 = F_add_compiled_collation(m, int32(18427700))
+	v366 = F_add_compiled_collation(m, int32(18429876))
 	mBase = m.M
 	v367 = m.ExcPending
 	if v367 != 0 {
@@ -3518,7 +3518,7 @@ L101:
 	}
 L102:
 	;
-	v369 = F_add_compiled_collation(m, int32(18427812))
+	v369 = F_add_compiled_collation(m, int32(18429988))
 	mBase = m.M
 	v370 = m.ExcPending
 	if v370 != 0 {
@@ -3528,7 +3528,7 @@ L102:
 	}
 L103:
 	;
-	v372 = F_add_compiled_collation(m, int32(18427924))
+	v372 = F_add_compiled_collation(m, int32(18430100))
 	mBase = m.M
 	v373 = m.ExcPending
 	if v373 != 0 {
@@ -3538,7 +3538,7 @@ L103:
 	}
 L104:
 	;
-	v375 = F_add_compiled_collation(m, int32(18428036))
+	v375 = F_add_compiled_collation(m, int32(18430212))
 	mBase = m.M
 	v376 = m.ExcPending
 	if v376 != 0 {
@@ -3548,7 +3548,7 @@ L104:
 	}
 L105:
 	;
-	v378 = F_add_compiled_collation(m, int32(18428148))
+	v378 = F_add_compiled_collation(m, int32(18430324))
 	mBase = m.M
 	v379 = m.ExcPending
 	if v379 != 0 {
@@ -3558,7 +3558,7 @@ L105:
 	}
 L106:
 	;
-	v381 = F_add_compiled_collation(m, int32(18428260))
+	v381 = F_add_compiled_collation(m, int32(18430436))
 	mBase = m.M
 	v382 = m.ExcPending
 	if v382 != 0 {
@@ -3568,7 +3568,7 @@ L106:
 	}
 L107:
 	;
-	v384 = F_add_compiled_collation(m, int32(18428372))
+	v384 = F_add_compiled_collation(m, int32(18430548))
 	mBase = m.M
 	v385 = m.ExcPending
 	if v385 != 0 {
@@ -3578,7 +3578,7 @@ L107:
 	}
 L108:
 	;
-	v387 = F_add_compiled_collation(m, int32(18428708))
+	v387 = F_add_compiled_collation(m, int32(18430884))
 	mBase = m.M
 	v388 = m.ExcPending
 	if v388 != 0 {
@@ -3588,7 +3588,7 @@ L108:
 	}
 L109:
 	;
-	v390 = F_add_compiled_collation(m, int32(18428484))
+	v390 = F_add_compiled_collation(m, int32(18430660))
 	mBase = m.M
 	v391 = m.ExcPending
 	if v391 != 0 {
@@ -3598,7 +3598,7 @@ L109:
 	}
 L110:
 	;
-	v393 = F_add_compiled_collation(m, int32(18429044))
+	v393 = F_add_compiled_collation(m, int32(18431220))
 	mBase = m.M
 	v394 = m.ExcPending
 	if v394 != 0 {
@@ -3608,7 +3608,7 @@ L110:
 	}
 L111:
 	;
-	v396 = F_add_compiled_collation(m, int32(18429268))
+	v396 = F_add_compiled_collation(m, int32(18431444))
 	mBase = m.M
 	v397 = m.ExcPending
 	if v397 != 0 {
@@ -3618,7 +3618,7 @@ L111:
 	}
 L112:
 	;
-	v399 = F_add_compiled_collation(m, int32(18428820))
+	v399 = F_add_compiled_collation(m, int32(18430996))
 	mBase = m.M
 	v400 = m.ExcPending
 	if v400 != 0 {
@@ -3628,7 +3628,7 @@ L112:
 	}
 L113:
 	;
-	v402 = F_add_compiled_collation(m, int32(18428932))
+	v402 = F_add_compiled_collation(m, int32(18431108))
 	mBase = m.M
 	v403 = m.ExcPending
 	if v403 != 0 {
@@ -3638,7 +3638,7 @@ L113:
 	}
 L114:
 	;
-	v405 = F_add_compiled_collation(m, int32(18429156))
+	v405 = F_add_compiled_collation(m, int32(18431332))
 	mBase = m.M
 	v406 = m.ExcPending
 	if v406 != 0 {
@@ -3648,7 +3648,7 @@ L114:
 	}
 L115:
 	;
-	v408 = F_add_compiled_collation(m, int32(18429380))
+	v408 = F_add_compiled_collation(m, int32(18431556))
 	mBase = m.M
 	v409 = m.ExcPending
 	if v409 != 0 {
@@ -3658,7 +3658,7 @@ L115:
 	}
 L116:
 	;
-	v411 = F_add_compiled_collation(m, int32(18429492))
+	v411 = F_add_compiled_collation(m, int32(18431668))
 	mBase = m.M
 	v412 = m.ExcPending
 	if v412 != 0 {
@@ -3668,7 +3668,7 @@ L116:
 	}
 L117:
 	;
-	v414 = F_add_compiled_collation(m, int32(18484480))
+	v414 = F_add_compiled_collation(m, int32(18486656))
 	mBase = m.M
 	v415 = m.ExcPending
 	if v415 != 0 {
@@ -3678,7 +3678,7 @@ L117:
 	}
 L118:
 	;
-	v417 = F_add_compiled_collation(m, int32(18484592))
+	v417 = F_add_compiled_collation(m, int32(18486768))
 	mBase = m.M
 	v418 = m.ExcPending
 	if v418 != 0 {
@@ -3688,7 +3688,7 @@ L118:
 	}
 L119:
 	;
-	v420 = F_add_compiled_collation(m, int32(18484704))
+	v420 = F_add_compiled_collation(m, int32(18486880))
 	mBase = m.M
 	v421 = m.ExcPending
 	if v421 != 0 {
@@ -3698,7 +3698,7 @@ L119:
 	}
 L120:
 	;
-	v423 = F_add_compiled_collation(m, int32(18484816))
+	v423 = F_add_compiled_collation(m, int32(18486992))
 	mBase = m.M
 	v424 = m.ExcPending
 	if v424 != 0 {
@@ -3708,7 +3708,7 @@ L120:
 	}
 L121:
 	;
-	v426 = F_add_compiled_collation(m, int32(18484928))
+	v426 = F_add_compiled_collation(m, int32(18487104))
 	mBase = m.M
 	v427 = m.ExcPending
 	if v427 != 0 {
@@ -3718,7 +3718,7 @@ L121:
 	}
 L122:
 	;
-	v429 = F_add_compiled_collation(m, int32(18429636))
+	v429 = F_add_compiled_collation(m, int32(18431812))
 	mBase = m.M
 	v430 = m.ExcPending
 	if v430 != 0 {
@@ -3728,7 +3728,7 @@ L122:
 	}
 L123:
 	;
-	v432 = F_add_compiled_collation(m, int32(18431876))
+	v432 = F_add_compiled_collation(m, int32(18434052))
 	mBase = m.M
 	v433 = m.ExcPending
 	if v433 != 0 {
@@ -3738,7 +3738,7 @@ L123:
 	}
 L124:
 	;
-	v435 = F_add_compiled_collation(m, int32(18429748))
+	v435 = F_add_compiled_collation(m, int32(18431924))
 	mBase = m.M
 	v436 = m.ExcPending
 	if v436 != 0 {
@@ -3748,7 +3748,7 @@ L124:
 	}
 L125:
 	;
-	v438 = F_add_compiled_collation(m, int32(18429860))
+	v438 = F_add_compiled_collation(m, int32(18432036))
 	mBase = m.M
 	v439 = m.ExcPending
 	if v439 != 0 {
@@ -3758,7 +3758,7 @@ L125:
 	}
 L126:
 	;
-	v441 = F_add_compiled_collation(m, int32(18429972))
+	v441 = F_add_compiled_collation(m, int32(18432148))
 	mBase = m.M
 	v442 = m.ExcPending
 	if v442 != 0 {
@@ -3768,7 +3768,7 @@ L126:
 	}
 L127:
 	;
-	v444 = F_add_compiled_collation(m, int32(18430084))
+	v444 = F_add_compiled_collation(m, int32(18432260))
 	mBase = m.M
 	v445 = m.ExcPending
 	if v445 != 0 {
@@ -3778,7 +3778,7 @@ L127:
 	}
 L128:
 	;
-	v447 = F_add_compiled_collation(m, int32(18430196))
+	v447 = F_add_compiled_collation(m, int32(18432372))
 	mBase = m.M
 	v448 = m.ExcPending
 	if v448 != 0 {
@@ -3788,7 +3788,7 @@ L128:
 	}
 L129:
 	;
-	v450 = F_add_compiled_collation(m, int32(18430308))
+	v450 = F_add_compiled_collation(m, int32(18432484))
 	mBase = m.M
 	v451 = m.ExcPending
 	if v451 != 0 {
@@ -3798,7 +3798,7 @@ L129:
 	}
 L130:
 	;
-	v453 = F_add_compiled_collation(m, int32(18430420))
+	v453 = F_add_compiled_collation(m, int32(18432596))
 	mBase = m.M
 	v454 = m.ExcPending
 	if v454 != 0 {
@@ -3808,7 +3808,7 @@ L130:
 	}
 L131:
 	;
-	v456 = F_add_compiled_collation(m, int32(18430532))
+	v456 = F_add_compiled_collation(m, int32(18432708))
 	mBase = m.M
 	v457 = m.ExcPending
 	if v457 != 0 {
@@ -3818,7 +3818,7 @@ L131:
 	}
 L132:
 	;
-	v459 = F_add_compiled_collation(m, int32(18430644))
+	v459 = F_add_compiled_collation(m, int32(18432820))
 	mBase = m.M
 	v460 = m.ExcPending
 	if v460 != 0 {
@@ -3828,7 +3828,7 @@ L132:
 	}
 L133:
 	;
-	v462 = F_add_compiled_collation(m, int32(18430756))
+	v462 = F_add_compiled_collation(m, int32(18432932))
 	mBase = m.M
 	v463 = m.ExcPending
 	if v463 != 0 {
@@ -3838,7 +3838,7 @@ L133:
 	}
 L134:
 	;
-	v465 = F_add_compiled_collation(m, int32(18430868))
+	v465 = F_add_compiled_collation(m, int32(18433044))
 	mBase = m.M
 	v466 = m.ExcPending
 	if v466 != 0 {
@@ -3848,7 +3848,7 @@ L134:
 	}
 L135:
 	;
-	v468 = F_add_compiled_collation(m, int32(18430980))
+	v468 = F_add_compiled_collation(m, int32(18433156))
 	mBase = m.M
 	v469 = m.ExcPending
 	if v469 != 0 {
@@ -3858,7 +3858,7 @@ L135:
 	}
 L136:
 	;
-	v471 = F_add_compiled_collation(m, int32(18431092))
+	v471 = F_add_compiled_collation(m, int32(18433268))
 	mBase = m.M
 	v472 = m.ExcPending
 	if v472 != 0 {
@@ -3868,7 +3868,7 @@ L136:
 	}
 L137:
 	;
-	v474 = F_add_compiled_collation(m, int32(18431204))
+	v474 = F_add_compiled_collation(m, int32(18433380))
 	mBase = m.M
 	v475 = m.ExcPending
 	if v475 != 0 {
@@ -3878,7 +3878,7 @@ L137:
 	}
 L138:
 	;
-	v477 = F_add_compiled_collation(m, int32(18431316))
+	v477 = F_add_compiled_collation(m, int32(18433492))
 	mBase = m.M
 	v478 = m.ExcPending
 	if v478 != 0 {
@@ -3888,7 +3888,7 @@ L138:
 	}
 L139:
 	;
-	v480 = F_add_compiled_collation(m, int32(18431428))
+	v480 = F_add_compiled_collation(m, int32(18433604))
 	mBase = m.M
 	v481 = m.ExcPending
 	if v481 != 0 {
@@ -3898,7 +3898,7 @@ L139:
 	}
 L140:
 	;
-	v483 = F_add_compiled_collation(m, int32(18431540))
+	v483 = F_add_compiled_collation(m, int32(18433716))
 	mBase = m.M
 	v484 = m.ExcPending
 	if v484 != 0 {
@@ -3908,7 +3908,7 @@ L140:
 	}
 L141:
 	;
-	v486 = F_add_compiled_collation(m, int32(18431652))
+	v486 = F_add_compiled_collation(m, int32(18433828))
 	mBase = m.M
 	v487 = m.ExcPending
 	if v487 != 0 {
@@ -3918,7 +3918,7 @@ L141:
 	}
 L142:
 	;
-	v489 = F_add_compiled_collation(m, int32(18431988))
+	v489 = F_add_compiled_collation(m, int32(18434164))
 	mBase = m.M
 	v490 = m.ExcPending
 	if v490 != 0 {
@@ -3928,7 +3928,7 @@ L142:
 	}
 L143:
 	;
-	v492 = F_add_compiled_collation(m, int32(18431764))
+	v492 = F_add_compiled_collation(m, int32(18433940))
 	mBase = m.M
 	v493 = m.ExcPending
 	if v493 != 0 {
@@ -3938,7 +3938,7 @@ L143:
 	}
 L144:
 	;
-	v495 = F_add_compiled_collation(m, int32(18432436))
+	v495 = F_add_compiled_collation(m, int32(18434612))
 	mBase = m.M
 	v496 = m.ExcPending
 	if v496 != 0 {
@@ -3948,7 +3948,7 @@ L144:
 	}
 L145:
 	;
-	v498 = F_add_compiled_collation(m, int32(18432548))
+	v498 = F_add_compiled_collation(m, int32(18434724))
 	mBase = m.M
 	v499 = m.ExcPending
 	if v499 != 0 {
@@ -3958,7 +3958,7 @@ L145:
 	}
 L146:
 	;
-	v501 = F_add_compiled_collation(m, int32(18432100))
+	v501 = F_add_compiled_collation(m, int32(18434276))
 	mBase = m.M
 	v502 = m.ExcPending
 	if v502 != 0 {
@@ -3968,7 +3968,7 @@ L146:
 	}
 L147:
 	;
-	v504 = F_add_compiled_collation(m, int32(18432212))
+	v504 = F_add_compiled_collation(m, int32(18434388))
 	mBase = m.M
 	v505 = m.ExcPending
 	if v505 != 0 {
@@ -3978,7 +3978,7 @@ L147:
 	}
 L148:
 	;
-	v507 = F_add_compiled_collation(m, int32(18432324))
+	v507 = F_add_compiled_collation(m, int32(18434500))
 	mBase = m.M
 	v508 = m.ExcPending
 	if v508 != 0 {
@@ -3988,7 +3988,7 @@ L148:
 	}
 L149:
 	;
-	v510 = F_add_compiled_collation(m, int32(18432660))
+	v510 = F_add_compiled_collation(m, int32(18434836))
 	mBase = m.M
 	v511 = m.ExcPending
 	if v511 != 0 {
@@ -3998,7 +3998,7 @@ L149:
 	}
 L150:
 	;
-	v513 = F_add_compiled_collation(m, int32(18432772))
+	v513 = F_add_compiled_collation(m, int32(18434948))
 	mBase = m.M
 	v514 = m.ExcPending
 	if v514 != 0 {
@@ -4008,7 +4008,7 @@ L150:
 	}
 L151:
 	;
-	v516 = F_add_compiled_collation(m, int32(18405920))
+	v516 = F_add_compiled_collation(m, int32(18408096))
 	mBase = m.M
 	v517 = m.ExcPending
 	if v517 != 0 {
@@ -4018,7 +4018,7 @@ L151:
 	}
 L152:
 	;
-	v519 = F_add_compiled_collation(m, int32(18406032))
+	v519 = F_add_compiled_collation(m, int32(18408208))
 	mBase = m.M
 	v520 = m.ExcPending
 	if v520 != 0 {
@@ -4028,7 +4028,7 @@ L152:
 	}
 L153:
 	;
-	v522 = F_add_compiled_collation(m, int32(18406368))
+	v522 = F_add_compiled_collation(m, int32(18408544))
 	mBase = m.M
 	v523 = m.ExcPending
 	if v523 != 0 {
@@ -4038,7 +4038,7 @@ L153:
 	}
 L154:
 	;
-	v525 = F_add_compiled_collation(m, int32(18406480))
+	v525 = F_add_compiled_collation(m, int32(18408656))
 	mBase = m.M
 	v526 = m.ExcPending
 	if v526 != 0 {
@@ -4048,7 +4048,7 @@ L154:
 	}
 L155:
 	;
-	v528 = F_add_compiled_collation(m, int32(18406144))
+	v528 = F_add_compiled_collation(m, int32(18408320))
 	mBase = m.M
 	v529 = m.ExcPending
 	if v529 != 0 {
@@ -4058,7 +4058,7 @@ L155:
 	}
 L156:
 	;
-	v531 = F_add_compiled_collation(m, int32(18406256))
+	v531 = F_add_compiled_collation(m, int32(18408432))
 	mBase = m.M
 	v532 = m.ExcPending
 	if v532 != 0 {
@@ -4068,7 +4068,7 @@ L156:
 	}
 L157:
 	;
-	v534 = F_add_compiled_collation(m, int32(18406592))
+	v534 = F_add_compiled_collation(m, int32(18408768))
 	mBase = m.M
 	v535 = m.ExcPending
 	if v535 != 0 {
@@ -4078,7 +4078,7 @@ L157:
 	}
 L158:
 	;
-	v537 = F_add_compiled_collation(m, int32(18406704))
+	v537 = F_add_compiled_collation(m, int32(18408880))
 	mBase = m.M
 	v538 = m.ExcPending
 	if v538 != 0 {
@@ -4088,7 +4088,7 @@ L158:
 	}
 L159:
 	;
-	v540 = F_add_compiled_collation(m, int32(18436132))
+	v540 = F_add_compiled_collation(m, int32(18438308))
 	mBase = m.M
 	v541 = m.ExcPending
 	if v541 != 0 {
@@ -4098,7 +4098,7 @@ L159:
 	}
 L160:
 	;
-	v543 = F_add_compiled_collation(m, int32(18438372))
+	v543 = F_add_compiled_collation(m, int32(18440548))
 	mBase = m.M
 	v544 = m.ExcPending
 	if v544 != 0 {
@@ -4108,7 +4108,7 @@ L160:
 	}
 L161:
 	;
-	v546 = F_add_compiled_collation(m, int32(18436244))
+	v546 = F_add_compiled_collation(m, int32(18438420))
 	mBase = m.M
 	v547 = m.ExcPending
 	if v547 != 0 {
@@ -4118,7 +4118,7 @@ L161:
 	}
 L162:
 	;
-	v549 = F_add_compiled_collation(m, int32(18436356))
+	v549 = F_add_compiled_collation(m, int32(18438532))
 	mBase = m.M
 	v550 = m.ExcPending
 	if v550 != 0 {
@@ -4128,7 +4128,7 @@ L162:
 	}
 L163:
 	;
-	v552 = F_add_compiled_collation(m, int32(18436468))
+	v552 = F_add_compiled_collation(m, int32(18438644))
 	mBase = m.M
 	v553 = m.ExcPending
 	if v553 != 0 {
@@ -4138,7 +4138,7 @@ L163:
 	}
 L164:
 	;
-	v555 = F_add_compiled_collation(m, int32(18436580))
+	v555 = F_add_compiled_collation(m, int32(18438756))
 	mBase = m.M
 	v556 = m.ExcPending
 	if v556 != 0 {
@@ -4148,7 +4148,7 @@ L164:
 	}
 L165:
 	;
-	v558 = F_add_compiled_collation(m, int32(18436692))
+	v558 = F_add_compiled_collation(m, int32(18438868))
 	mBase = m.M
 	v559 = m.ExcPending
 	if v559 != 0 {
@@ -4158,7 +4158,7 @@ L165:
 	}
 L166:
 	;
-	v561 = F_add_compiled_collation(m, int32(18436804))
+	v561 = F_add_compiled_collation(m, int32(18438980))
 	mBase = m.M
 	v562 = m.ExcPending
 	if v562 != 0 {
@@ -4168,7 +4168,7 @@ L166:
 	}
 L167:
 	;
-	v564 = F_add_compiled_collation(m, int32(18436916))
+	v564 = F_add_compiled_collation(m, int32(18439092))
 	mBase = m.M
 	v565 = m.ExcPending
 	if v565 != 0 {
@@ -4178,7 +4178,7 @@ L167:
 	}
 L168:
 	;
-	v567 = F_add_compiled_collation(m, int32(18437028))
+	v567 = F_add_compiled_collation(m, int32(18439204))
 	mBase = m.M
 	v568 = m.ExcPending
 	if v568 != 0 {
@@ -4188,7 +4188,7 @@ L168:
 	}
 L169:
 	;
-	v570 = F_add_compiled_collation(m, int32(18437140))
+	v570 = F_add_compiled_collation(m, int32(18439316))
 	mBase = m.M
 	v571 = m.ExcPending
 	if v571 != 0 {
@@ -4198,7 +4198,7 @@ L169:
 	}
 L170:
 	;
-	v573 = F_add_compiled_collation(m, int32(18437252))
+	v573 = F_add_compiled_collation(m, int32(18439428))
 	mBase = m.M
 	v574 = m.ExcPending
 	if v574 != 0 {
@@ -4208,7 +4208,7 @@ L170:
 	}
 L171:
 	;
-	v576 = F_add_compiled_collation(m, int32(18437364))
+	v576 = F_add_compiled_collation(m, int32(18439540))
 	mBase = m.M
 	v577 = m.ExcPending
 	if v577 != 0 {
@@ -4218,7 +4218,7 @@ L171:
 	}
 L172:
 	;
-	v579 = F_add_compiled_collation(m, int32(18437476))
+	v579 = F_add_compiled_collation(m, int32(18439652))
 	mBase = m.M
 	v580 = m.ExcPending
 	if v580 != 0 {
@@ -4228,7 +4228,7 @@ L172:
 	}
 L173:
 	;
-	v582 = F_add_compiled_collation(m, int32(18437588))
+	v582 = F_add_compiled_collation(m, int32(18439764))
 	mBase = m.M
 	v583 = m.ExcPending
 	if v583 != 0 {
@@ -4238,7 +4238,7 @@ L173:
 	}
 L174:
 	;
-	v585 = F_add_compiled_collation(m, int32(18437700))
+	v585 = F_add_compiled_collation(m, int32(18439876))
 	mBase = m.M
 	v586 = m.ExcPending
 	if v586 != 0 {
@@ -4248,7 +4248,7 @@ L174:
 	}
 L175:
 	;
-	v588 = F_add_compiled_collation(m, int32(18437812))
+	v588 = F_add_compiled_collation(m, int32(18439988))
 	mBase = m.M
 	v589 = m.ExcPending
 	if v589 != 0 {
@@ -4258,7 +4258,7 @@ L175:
 	}
 L176:
 	;
-	v591 = F_add_compiled_collation(m, int32(18437924))
+	v591 = F_add_compiled_collation(m, int32(18440100))
 	mBase = m.M
 	v592 = m.ExcPending
 	if v592 != 0 {
@@ -4268,7 +4268,7 @@ L176:
 	}
 L177:
 	;
-	v594 = F_add_compiled_collation(m, int32(18438036))
+	v594 = F_add_compiled_collation(m, int32(18440212))
 	mBase = m.M
 	v595 = m.ExcPending
 	if v595 != 0 {
@@ -4278,7 +4278,7 @@ L177:
 	}
 L178:
 	;
-	v597 = F_add_compiled_collation(m, int32(18438148))
+	v597 = F_add_compiled_collation(m, int32(18440324))
 	mBase = m.M
 	v598 = m.ExcPending
 	if v598 != 0 {
@@ -4288,7 +4288,7 @@ L178:
 	}
 L179:
 	;
-	v600 = F_add_compiled_collation(m, int32(18438484))
+	v600 = F_add_compiled_collation(m, int32(18440660))
 	mBase = m.M
 	v601 = m.ExcPending
 	if v601 != 0 {
@@ -4298,7 +4298,7 @@ L179:
 	}
 L180:
 	;
-	v603 = F_add_compiled_collation(m, int32(18438260))
+	v603 = F_add_compiled_collation(m, int32(18440436))
 	mBase = m.M
 	v604 = m.ExcPending
 	if v604 != 0 {
@@ -4308,7 +4308,7 @@ L180:
 	}
 L181:
 	;
-	v606 = F_add_compiled_collation(m, int32(18438932))
+	v606 = F_add_compiled_collation(m, int32(18441108))
 	mBase = m.M
 	v607 = m.ExcPending
 	if v607 != 0 {
@@ -4318,7 +4318,7 @@ L181:
 	}
 L182:
 	;
-	v609 = F_add_compiled_collation(m, int32(18439044))
+	v609 = F_add_compiled_collation(m, int32(18441220))
 	mBase = m.M
 	v610 = m.ExcPending
 	if v610 != 0 {
@@ -4328,7 +4328,7 @@ L182:
 	}
 L183:
 	;
-	v612 = F_add_compiled_collation(m, int32(18438596))
+	v612 = F_add_compiled_collation(m, int32(18440772))
 	mBase = m.M
 	v613 = m.ExcPending
 	if v613 != 0 {
@@ -4338,7 +4338,7 @@ L183:
 	}
 L184:
 	;
-	v615 = F_add_compiled_collation(m, int32(18438708))
+	v615 = F_add_compiled_collation(m, int32(18440884))
 	mBase = m.M
 	v616 = m.ExcPending
 	if v616 != 0 {
@@ -4348,7 +4348,7 @@ L184:
 	}
 L185:
 	;
-	v618 = F_add_compiled_collation(m, int32(18438820))
+	v618 = F_add_compiled_collation(m, int32(18440996))
 	mBase = m.M
 	v619 = m.ExcPending
 	if v619 != 0 {
@@ -4358,7 +4358,7 @@ L185:
 	}
 L186:
 	;
-	v621 = F_add_compiled_collation(m, int32(18439156))
+	v621 = F_add_compiled_collation(m, int32(18441332))
 	mBase = m.M
 	v622 = m.ExcPending
 	if v622 != 0 {
@@ -4368,7 +4368,7 @@ L186:
 	}
 L187:
 	;
-	v624 = F_add_compiled_collation(m, int32(18439268))
+	v624 = F_add_compiled_collation(m, int32(18441444))
 	mBase = m.M
 	v625 = m.ExcPending
 	if v625 != 0 {
@@ -4378,7 +4378,7 @@ L187:
 	}
 L188:
 	;
-	v627 = F_add_compiled_collation(m, int32(18406816))
+	v627 = F_add_compiled_collation(m, int32(18408992))
 	mBase = m.M
 	v628 = m.ExcPending
 	if v628 != 0 {
@@ -4388,7 +4388,7 @@ L188:
 	}
 L189:
 	;
-	v630 = F_add_compiled_collation(m, int32(18406928))
+	v630 = F_add_compiled_collation(m, int32(18409104))
 	mBase = m.M
 	v631 = m.ExcPending
 	if v631 != 0 {
@@ -4398,7 +4398,7 @@ L189:
 	}
 L190:
 	;
-	v633 = F_add_compiled_collation(m, int32(18407040))
+	v633 = F_add_compiled_collation(m, int32(18409216))
 	mBase = m.M
 	v634 = m.ExcPending
 	if v634 != 0 {
@@ -4408,7 +4408,7 @@ L190:
 	}
 L191:
 	;
-	v636 = F_add_compiled_collation(m, int32(18407152))
+	v636 = F_add_compiled_collation(m, int32(18409328))
 	mBase = m.M
 	v637 = m.ExcPending
 	if v637 != 0 {
@@ -4418,7 +4418,7 @@ L191:
 	}
 L192:
 	;
-	v639 = F_add_compiled_collation(m, int32(18432884))
+	v639 = F_add_compiled_collation(m, int32(18435060))
 	mBase = m.M
 	v640 = m.ExcPending
 	if v640 != 0 {
@@ -4428,7 +4428,7 @@ L192:
 	}
 L193:
 	;
-	v642 = F_add_compiled_collation(m, int32(18435124))
+	v642 = F_add_compiled_collation(m, int32(18437300))
 	mBase = m.M
 	v643 = m.ExcPending
 	if v643 != 0 {
@@ -4438,7 +4438,7 @@ L193:
 	}
 L194:
 	;
-	v645 = F_add_compiled_collation(m, int32(18432996))
+	v645 = F_add_compiled_collation(m, int32(18435172))
 	mBase = m.M
 	v646 = m.ExcPending
 	if v646 != 0 {
@@ -4448,7 +4448,7 @@ L194:
 	}
 L195:
 	;
-	v648 = F_add_compiled_collation(m, int32(18433108))
+	v648 = F_add_compiled_collation(m, int32(18435284))
 	mBase = m.M
 	v649 = m.ExcPending
 	if v649 != 0 {
@@ -4458,7 +4458,7 @@ L195:
 	}
 L196:
 	;
-	v651 = F_add_compiled_collation(m, int32(18433220))
+	v651 = F_add_compiled_collation(m, int32(18435396))
 	mBase = m.M
 	v652 = m.ExcPending
 	if v652 != 0 {
@@ -4468,7 +4468,7 @@ L196:
 	}
 L197:
 	;
-	v654 = F_add_compiled_collation(m, int32(18433332))
+	v654 = F_add_compiled_collation(m, int32(18435508))
 	mBase = m.M
 	v655 = m.ExcPending
 	if v655 != 0 {
@@ -4478,7 +4478,7 @@ L197:
 	}
 L198:
 	;
-	v657 = F_add_compiled_collation(m, int32(18433444))
+	v657 = F_add_compiled_collation(m, int32(18435620))
 	mBase = m.M
 	v658 = m.ExcPending
 	if v658 != 0 {
@@ -4488,7 +4488,7 @@ L198:
 	}
 L199:
 	;
-	v660 = F_add_compiled_collation(m, int32(18433556))
+	v660 = F_add_compiled_collation(m, int32(18435732))
 	mBase = m.M
 	v661 = m.ExcPending
 	if v661 != 0 {
@@ -4498,7 +4498,7 @@ L199:
 	}
 L200:
 	;
-	v663 = F_add_compiled_collation(m, int32(18433668))
+	v663 = F_add_compiled_collation(m, int32(18435844))
 	mBase = m.M
 	v664 = m.ExcPending
 	if v664 != 0 {
@@ -4508,7 +4508,7 @@ L200:
 	}
 L201:
 	;
-	v666 = F_add_compiled_collation(m, int32(18433780))
+	v666 = F_add_compiled_collation(m, int32(18435956))
 	mBase = m.M
 	v667 = m.ExcPending
 	if v667 != 0 {
@@ -4518,7 +4518,7 @@ L201:
 	}
 L202:
 	;
-	v669 = F_add_compiled_collation(m, int32(18433892))
+	v669 = F_add_compiled_collation(m, int32(18436068))
 	mBase = m.M
 	v670 = m.ExcPending
 	if v670 != 0 {
@@ -4528,7 +4528,7 @@ L202:
 	}
 L203:
 	;
-	v672 = F_add_compiled_collation(m, int32(18434004))
+	v672 = F_add_compiled_collation(m, int32(18436180))
 	mBase = m.M
 	v673 = m.ExcPending
 	if v673 != 0 {
@@ -4538,7 +4538,7 @@ L203:
 	}
 L204:
 	;
-	v675 = F_add_compiled_collation(m, int32(18434116))
+	v675 = F_add_compiled_collation(m, int32(18436292))
 	mBase = m.M
 	v676 = m.ExcPending
 	if v676 != 0 {
@@ -4548,7 +4548,7 @@ L204:
 	}
 L205:
 	;
-	v678 = F_add_compiled_collation(m, int32(18434228))
+	v678 = F_add_compiled_collation(m, int32(18436404))
 	mBase = m.M
 	v679 = m.ExcPending
 	if v679 != 0 {
@@ -4558,7 +4558,7 @@ L205:
 	}
 L206:
 	;
-	v681 = F_add_compiled_collation(m, int32(18434340))
+	v681 = F_add_compiled_collation(m, int32(18436516))
 	mBase = m.M
 	v682 = m.ExcPending
 	if v682 != 0 {
@@ -4568,7 +4568,7 @@ L206:
 	}
 L207:
 	;
-	v684 = F_add_compiled_collation(m, int32(18434452))
+	v684 = F_add_compiled_collation(m, int32(18436628))
 	mBase = m.M
 	v685 = m.ExcPending
 	if v685 != 0 {
@@ -4578,7 +4578,7 @@ L207:
 	}
 L208:
 	;
-	v687 = F_add_compiled_collation(m, int32(18434564))
+	v687 = F_add_compiled_collation(m, int32(18436740))
 	mBase = m.M
 	v688 = m.ExcPending
 	if v688 != 0 {
@@ -4588,7 +4588,7 @@ L208:
 	}
 L209:
 	;
-	v690 = F_add_compiled_collation(m, int32(18434676))
+	v690 = F_add_compiled_collation(m, int32(18436852))
 	mBase = m.M
 	v691 = m.ExcPending
 	if v691 != 0 {
@@ -4598,7 +4598,7 @@ L209:
 	}
 L210:
 	;
-	v693 = F_add_compiled_collation(m, int32(18434788))
+	v693 = F_add_compiled_collation(m, int32(18436964))
 	mBase = m.M
 	v694 = m.ExcPending
 	if v694 != 0 {
@@ -4608,7 +4608,7 @@ L210:
 	}
 L211:
 	;
-	v696 = F_add_compiled_collation(m, int32(18434900))
+	v696 = F_add_compiled_collation(m, int32(18437076))
 	mBase = m.M
 	v697 = m.ExcPending
 	if v697 != 0 {
@@ -4618,7 +4618,7 @@ L211:
 	}
 L212:
 	;
-	v699 = F_add_compiled_collation(m, int32(18435236))
+	v699 = F_add_compiled_collation(m, int32(18437412))
 	mBase = m.M
 	v700 = m.ExcPending
 	if v700 != 0 {
@@ -4628,7 +4628,7 @@ L212:
 	}
 L213:
 	;
-	v702 = F_add_compiled_collation(m, int32(18435012))
+	v702 = F_add_compiled_collation(m, int32(18437188))
 	mBase = m.M
 	v703 = m.ExcPending
 	if v703 != 0 {
@@ -4638,7 +4638,7 @@ L213:
 	}
 L214:
 	;
-	v705 = F_add_compiled_collation(m, int32(18435684))
+	v705 = F_add_compiled_collation(m, int32(18437860))
 	mBase = m.M
 	v706 = m.ExcPending
 	if v706 != 0 {
@@ -4648,7 +4648,7 @@ L214:
 	}
 L215:
 	;
-	v708 = F_add_compiled_collation(m, int32(18435796))
+	v708 = F_add_compiled_collation(m, int32(18437972))
 	mBase = m.M
 	v709 = m.ExcPending
 	if v709 != 0 {
@@ -4658,7 +4658,7 @@ L215:
 	}
 L216:
 	;
-	v711 = F_add_compiled_collation(m, int32(18435348))
+	v711 = F_add_compiled_collation(m, int32(18437524))
 	mBase = m.M
 	v712 = m.ExcPending
 	if v712 != 0 {
@@ -4668,7 +4668,7 @@ L216:
 	}
 L217:
 	;
-	v714 = F_add_compiled_collation(m, int32(18435460))
+	v714 = F_add_compiled_collation(m, int32(18437636))
 	mBase = m.M
 	v715 = m.ExcPending
 	if v715 != 0 {
@@ -4678,7 +4678,7 @@ L217:
 	}
 L218:
 	;
-	v717 = F_add_compiled_collation(m, int32(18435572))
+	v717 = F_add_compiled_collation(m, int32(18437748))
 	mBase = m.M
 	v718 = m.ExcPending
 	if v718 != 0 {
@@ -4688,7 +4688,7 @@ L218:
 	}
 L219:
 	;
-	v720 = F_add_compiled_collation(m, int32(18435908))
+	v720 = F_add_compiled_collation(m, int32(18438084))
 	mBase = m.M
 	v721 = m.ExcPending
 	if v721 != 0 {
@@ -4698,7 +4698,7 @@ L219:
 	}
 L220:
 	;
-	v723 = F_add_compiled_collation(m, int32(18436020))
+	v723 = F_add_compiled_collation(m, int32(18438196))
 	mBase = m.M
 	v724 = m.ExcPending
 	if v724 != 0 {
@@ -4708,7 +4708,7 @@ L220:
 	}
 L221:
 	;
-	v726 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18507608, 0, 4)))
+	v726 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18509784, 0, 4)))
 	if v726 != 0 {
 		goto L222
 	} else {
@@ -4716,7 +4716,7 @@ L221:
 	}
 L222:
 	;
-	v728 = int32(18507584)
+	v728 = int32(18509760)
 	goto L225
 L223:
 	;
@@ -4731,16 +4731,16 @@ L224:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v812)), 132, 4))) = int32(665)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v812)), 128, 4))) = int32(666)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v812)), 148, 4))) = int32(667)
-	v826 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519680, 0, 4)))
+	v826 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521856, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v812)), 144, 4))) = v826
 	goto L237
 L225:
 	;
 	v756 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v728)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v756<<(uint(int32(2))%32))), 18917120, 4))) = v728
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v756<<(uint(int32(2))%32))), 18919296, 4))) = v728
 	v760 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v728)), 12, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v728)), 12, 4))) = v760 | int32(512)
-	v765 = F_my_hash_insert(m, int32(18933504), v728)
+	v765 = F_my_hash_insert(m, int32(18935680), v728)
 	mBase = m.M
 	v766 = m.ExcPending
 	if v766 != 0 {
@@ -4762,7 +4762,7 @@ L228:
 	;
 	v768 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v728)), 16, 4)))
 	v769 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v728)), 20, 4)))
-	v770 = F_my_hash_search(m, int32(18933504), v768, v769)
+	v770 = F_my_hash_search(m, int32(18935680), v768, v769)
 	mBase = m.M
 	v771 = m.ExcPending
 	if v771 != 0 {
@@ -4788,7 +4788,7 @@ L231:
 	goto L230
 L232:
 	;
-	v776 = F_my_hash_insert(m, int32(18933568), v728)
+	v776 = F_my_hash_insert(m, int32(18935744), v728)
 	mBase = m.M
 	v777 = m.ExcPending
 	if v777 != 0 {
@@ -4821,7 +4821,7 @@ L237:
 	v832 = m.G0
 	v834 = v832 - int32(288)
 	m.G0 = v834
-	v837 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9690288, 0, 8)))
+	v837 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9692416, 0, 8)))
 	v864 = v1
 	goto L240
 L238:
@@ -4847,7 +4847,7 @@ L241:
 L242:
 	;
 	v904 = v894 * int32(20)
-	v905 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v904)), 18422288, 4)))
+	v905 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v904)), 18424464, 4)))
 	if v905 == int32(0) {
 		goto L244
 	} else {
@@ -4873,7 +4873,7 @@ L244:
 	}
 L245:
 	;
-	v908 = int32(18422288)
+	v908 = int32(18424464)
 	v909 = v904 + v908
 	v912 = v864<<(uint(int32(8))%32) + int32(2048) + v894<<(uint(int32(3))%32)
 	v916 = int32(base.Ui32(v912)>>(uint(int32(8))%32)) & int32(7)
@@ -4906,11 +4906,11 @@ L249:
 	}
 L250:
 	;
-	v959 = int32(8951523)
+	v959 = int32(8953159)
 	goto L252
 L251:
 	;
-	v959 = int32(8693183)
+	v959 = int32(8693338)
 	goto L252
 L252:
 	;
@@ -4921,11 +4921,11 @@ L252:
 	}
 L253:
 	;
-	v962 = int32(18429044)
+	v962 = int32(18431220)
 	goto L255
 L254:
 	;
-	v962 = int32(18429492)
+	v962 = int32(18431668)
 	goto L255
 L255:
 	;
@@ -4936,11 +4936,11 @@ L255:
 	}
 L256:
 	;
-	v965 = int32(18432436)
+	v965 = int32(18434612)
 	goto L258
 L257:
 	;
-	v965 = int32(18432772)
+	v965 = int32(18434948)
 	goto L258
 L258:
 	;
@@ -4951,11 +4951,11 @@ L258:
 	}
 L259:
 	;
-	v968 = int32(18425608)
+	v968 = int32(18427784)
 	goto L261
 L260:
 	;
-	v968 = int32(18425944)
+	v968 = int32(18428120)
 	goto L261
 L261:
 	;
@@ -4966,11 +4966,11 @@ L261:
 	}
 L262:
 	;
-	v971 = int32(18438932)
+	v971 = int32(18441108)
 	goto L264
 L263:
 	;
-	v971 = int32(18439268)
+	v971 = int32(18441444)
 	goto L264
 L264:
 	;
@@ -4981,11 +4981,11 @@ L264:
 	}
 L265:
 	;
-	v974 = int32(18435684)
+	v974 = int32(18437860)
 	goto L267
 L266:
 	;
-	v974 = int32(18436020)
+	v974 = int32(18438196)
 	goto L267
 L267:
 	;
@@ -5043,8 +5043,8 @@ L271:
 	v982 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 4, 4)))
 	v983 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v982)), 0, 1))))
 	v984 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v981)), 16, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(184))), 0, 4))) = int32(8589004)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(180))), 0, 4))) = int32(8589104)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(184))), 0, 4))) = int32(8589023)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(180))), 0, 4))) = int32(8589123)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(176))), 0, 4))) = v959
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 172, 4))) = v982
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 160, 8))) = base.I64_rotl(v984, int64(32))
@@ -5071,16 +5071,16 @@ L275:
 	goto L271
 L276:
 	;
-	v1002 = int32(8714276)
+	v1002 = int32(8714431)
 	goto L278
 L277:
 	;
-	v1002 = int32(8951523)
+	v1002 = int32(8953159)
 	goto L278
 L278:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 168, 4))) = v1002
-	v1010 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505628), v834+int32(160))
+	v1010 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505647), v834+int32(160))
 	mBase = m.M
 	v1011 = m.ExcPending
 	if v1011 != 0 {
@@ -5129,10 +5129,10 @@ L281:
 L282:
 	;
 	base.MemoryCopy(m, v1028, v1034, int32(112))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1028)), 56, 4))) = int32(18183584)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1028)), 56, 4))) = int32(18185760)
 	v1039 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1028)), 36, 4))) = v1039
-	v1042 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18430680, 0, 4)))
+	v1042 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18432856, 0, 4)))
 	v1043 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1028)), 12, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1028)), 12, 4))) = v1043 | v935
 	if v1039 == v1042 {
@@ -5158,11 +5158,11 @@ L286:
 	goto L282
 L287:
 	;
-	v1049 = int32(9100704)
+	v1049 = int32(9102832)
 	goto L289
 L288:
 	;
-	v1049 = int32(9100688)
+	v1049 = int32(9102816)
 	goto L289
 L289:
 	;
@@ -5207,7 +5207,7 @@ L293:
 	v1070 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 4, 4)))
 	v1071 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1070)), 0, 1))))
 	v1072 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1069)), 16, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(136))), 0, 4))) = int32(8502166)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(136))), 0, 4))) = int32(8502185)
 	v1081 = int32(5)
 	v1082 = v977 | v1081
 	v1083 = int32(8)
@@ -5241,11 +5241,11 @@ L297:
 	goto L293
 L298:
 	;
-	v1122 = int32(8502469)
+	v1122 = int32(8502488)
 	goto L300
 L299:
 	;
-	v1122 = int32(8589104)
+	v1122 = int32(8589123)
 	goto L300
 L300:
 	;
@@ -5260,16 +5260,16 @@ L300:
 	}
 L301:
 	;
-	v1133 = int32(8714276)
+	v1133 = int32(8714431)
 	goto L303
 L302:
 	;
-	v1133 = int32(8951523)
+	v1133 = int32(8953159)
 	goto L303
 L303:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 120, 4))) = v1133
-	v1141 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505628), v834+int32(112))
+	v1141 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505647), v834+int32(112))
 	mBase = m.M
 	v1142 = m.ExcPending
 	if v1142 != 0 {
@@ -5319,10 +5319,10 @@ L306:
 L307:
 	;
 	base.MemoryCopy(m, v1159, v1167, int32(112))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1159)), 56, 4))) = int32(18183584)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1159)), 56, 4))) = int32(18185760)
 	v1172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1159)), 36, 4))) = v1172
-	v1175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18430680, 0, 4)))
+	v1175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18432856, 0, 4)))
 	v1176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1159)), 12, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1159)), 12, 4))) = v1176 | v935
 	if v1172 == v1175 {
@@ -5348,11 +5348,11 @@ L311:
 	goto L307
 L312:
 	;
-	v1182 = int32(9100704)
+	v1182 = int32(9102832)
 	goto L314
 L313:
 	;
-	v1182 = int32(9100688)
+	v1182 = int32(9102816)
 	goto L314
 L314:
 	;
@@ -5422,8 +5422,8 @@ L319:
 	v1206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 4, 4)))
 	v1207 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1206)), 0, 1))))
 	v1208 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1205)), 16, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(88))), 0, 4))) = int32(8589004)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(84))), 0, 4))) = int32(8502469)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(88))), 0, 4))) = int32(8589023)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(84))), 0, 4))) = int32(8502488)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(80))), 0, 4))) = v959
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 76, 4))) = v1206
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 64, 8))) = base.I64_rotl(v1208, int64(32))
@@ -5450,16 +5450,16 @@ L323:
 	goto L319
 L324:
 	;
-	v1226 = int32(8714276)
+	v1226 = int32(8714431)
 	goto L326
 L325:
 	;
-	v1226 = int32(8951523)
+	v1226 = int32(8953159)
 	goto L326
 L326:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 72, 4))) = v1226
-	v1234 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505628), v834-int32(-64))
+	v1234 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505647), v834-int32(-64))
 	mBase = m.M
 	v1235 = m.ExcPending
 	if v1235 != 0 {
@@ -5508,10 +5508,10 @@ L329:
 L330:
 	;
 	base.MemoryCopy(m, v1252, v1260, int32(112))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1252)), 56, 4))) = int32(18183584)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1252)), 56, 4))) = int32(18185760)
 	v1265 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1252)), 36, 4))) = v1265
-	v1268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18430680, 0, 4)))
+	v1268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18432856, 0, 4)))
 	v1269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1252)), 12, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1252)), 12, 4))) = v1269 | v935
 	if v1265 == v1268 {
@@ -5537,11 +5537,11 @@ L334:
 	goto L330
 L335:
 	;
-	v1275 = int32(9100704)
+	v1275 = int32(9102832)
 	goto L337
 L336:
 	;
-	v1275 = int32(9100688)
+	v1275 = int32(9102816)
 	goto L337
 L337:
 	;
@@ -5592,8 +5592,8 @@ L343:
 	v1297 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 4, 4)))
 	v1298 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1297)), 0, 1))))
 	v1299 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1296)), 16, 8)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(40))), 0, 4))) = int32(8502166)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(36))), 0, 4))) = int32(8502469)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(40))), 0, 4))) = int32(8502185)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(36))), 0, 4))) = int32(8502488)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834+int32(32))), 0, 4))) = v959
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 28, 4))) = v1297
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 16, 8))) = base.I64_rotl(v1299, int64(32))
@@ -5620,16 +5620,16 @@ L347:
 	goto L343
 L348:
 	;
-	v1313 = int32(8714276)
+	v1313 = int32(8714431)
 	goto L350
 L349:
 	;
-	v1313 = int32(8951523)
+	v1313 = int32(8953159)
 	goto L350
 L350:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v834)), 24, 4))) = v1313
-	v1321 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505628), v834+int32(16))
+	v1321 = F_my_snprintf(m, v834+int32(192), int32(65), int32(8505647), v834+int32(16))
 	mBase = m.M
 	v1322 = m.ExcPending
 	if v1322 != 0 {
@@ -5678,10 +5678,10 @@ L353:
 L354:
 	;
 	base.MemoryCopy(m, v1337, v1345, int32(112))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1337)), 56, 4))) = int32(18183584)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1337)), 56, 4))) = int32(18185760)
 	v1350 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v922)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1337)), 36, 4))) = v1350
-	v1353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18430680, 0, 4)))
+	v1353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18432856, 0, 4)))
 	v1354 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1337)), 12, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1337)), 12, 4))) = v1354 | v935
 	if v1350 == v1353 {
@@ -5707,11 +5707,11 @@ L358:
 	goto L354
 L359:
 	;
-	v1360 = int32(9100704)
+	v1360 = int32(9102832)
 	goto L361
 L360:
 	;
-	v1360 = int32(9100688)
+	v1360 = int32(9102816)
 	goto L361
 L361:
 	;
@@ -5759,7 +5759,7 @@ L366:
 L367:
 	;
 	m.G0 = v69 + int32(160)
-	v2015 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8952688, 0, 4)))
+	v2015 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 	v2020 = int32(-4)
 	goto L471
 L368:
@@ -5769,7 +5769,7 @@ L368:
 	v1471 = m.G0
 	v1473 = v1471 - int32(336)
 	m.G0 = v1473
-	v1476 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18405040, 0, 4)))
+	v1476 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18407216, 0, 4)))
 	if v1476 == v1470 {
 		v1869 = v1470
 		goto L369
@@ -5786,10 +5786,10 @@ L369:
 	}
 L370:
 	;
-	v1480 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9690304, 0, 8)))
+	v1480 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9692432, 0, 8)))
 	v1487 = v1476
 	v1491 = int32(255)
-	v1492 = int32(18405048)
+	v1492 = int32(18407224)
 	goto L371
 L371:
 	;
@@ -5825,9 +5825,9 @@ L373:
 	v1575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1492)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473+int32(52))), 0, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473+int32(48))), 0, 4))) = v1575
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 44, 4))) = int32(8714263)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 44, 4))) = int32(8714418)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 36, 4))) = v1487
-	v1586 = int32(8714276)
+	v1586 = int32(8714431)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 32, 4))) = v1586
 	if v1574 != 0 {
 		goto L376
@@ -5854,7 +5854,7 @@ L376:
 	goto L378
 L377:
 	;
-	v1590 = int32(8951523)
+	v1590 = int32(8953159)
 	goto L378
 L378:
 	;
@@ -5868,7 +5868,7 @@ L379:
 	v1639 = v1473 + int32(176)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 84, 4))) = v1631 - v1639
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1473)), 80, 4))) = v1639
-	v1649 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1572*int32(20)+int32(18422288))), 4, 4)))
+	v1649 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1572*int32(20)+int32(18424464))), 4, 4)))
 	v1650 = m.G0
 	v1652 = v1650 - int32(32)
 	m.G0 = v1652
@@ -5894,7 +5894,7 @@ L381:
 	;
 	v1605 = v1473 + int32(240)
 	v1606 = v1473 + int32(176)
-	v1608 = int32(8812189)
+	v1608 = int32(8813919)
 	goto L382
 L382:
 	;
@@ -5963,11 +5963,11 @@ L392:
 	goto L383
 L393:
 	;
-	v1671 = int32(8693183)
+	v1671 = int32(8693338)
 	goto L395
 L394:
 	;
-	v1671 = int32(8951523)
+	v1671 = int32(8953159)
 	goto L395
 L395:
 	;
@@ -5979,11 +5979,11 @@ L395:
 	}
 L396:
 	;
-	v1679 = int32(8502166)
+	v1679 = int32(8502185)
 	goto L398
 L397:
 	;
-	v1679 = int32(8589004)
+	v1679 = int32(8589023)
 	goto L398
 L398:
 	;
@@ -5995,11 +5995,11 @@ L398:
 	}
 L399:
 	;
-	v1687 = int32(8502469)
+	v1687 = int32(8502488)
 	goto L401
 L400:
 	;
-	v1687 = int32(8589104)
+	v1687 = int32(8589123)
 	goto L401
 L401:
 	;
@@ -6013,16 +6013,16 @@ L401:
 	}
 L402:
 	;
-	v1695 = int32(8714276)
+	v1695 = int32(8714431)
 	goto L404
 L403:
 	;
-	v1695 = int32(8951523)
+	v1695 = int32(8953159)
 	goto L404
 L404:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1652)), 8, 4))) = v1695
-	v1699 = F_my_snprintf(m, v1657, int32(65), int32(8505628), v1652)
+	v1699 = F_my_snprintf(m, v1657, int32(65), int32(8505647), v1652)
 	mBase = m.M
 	v1700 = m.ExcPending
 	if v1700 != 0 {
@@ -6078,7 +6078,7 @@ L408:
 	;
 	v1722 = v1473 + int32(334)
 	v1723 = v1473 + int32(256)
-	v1725 = int32(8918681)
+	v1725 = int32(8920317)
 	goto L409
 L409:
 	;
@@ -6185,10 +6185,10 @@ L423:
 L424:
 	;
 	base.MemoryCopy(m, v1780, v1802, int32(112))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1780)), 56, 4))) = int32(18183584)
-	v1809 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1783*int32(20))), 18422288, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1780)), 56, 4))) = int32(18185760)
+	v1809 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1783*int32(20))), 18424464, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1780)), 36, 4))) = v1809
-	v1814 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18430680, 0, 4)))
+	v1814 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18432856, 0, 4)))
 	if v1809 == v1814 {
 		goto L445
 	} else {
@@ -6231,11 +6231,11 @@ L429:
 	}
 L430:
 	;
-	v1789 = int32(18429492)
+	v1789 = int32(18431668)
 	goto L432
 L431:
 	;
-	v1789 = int32(18429044)
+	v1789 = int32(18431220)
 	goto L432
 L432:
 	;
@@ -6243,11 +6243,11 @@ L432:
 	goto L424
 L433:
 	;
-	v1792 = int32(18432772)
+	v1792 = int32(18434948)
 	goto L435
 L434:
 	;
-	v1792 = int32(18432436)
+	v1792 = int32(18434612)
 	goto L435
 L435:
 	;
@@ -6255,11 +6255,11 @@ L435:
 	goto L424
 L436:
 	;
-	v1795 = int32(18425944)
+	v1795 = int32(18428120)
 	goto L438
 L437:
 	;
-	v1795 = int32(18425608)
+	v1795 = int32(18427784)
 	goto L438
 L438:
 	;
@@ -6267,11 +6267,11 @@ L438:
 	goto L424
 L439:
 	;
-	v1798 = int32(18439268)
+	v1798 = int32(18441444)
 	goto L441
 L440:
 	;
-	v1798 = int32(18438932)
+	v1798 = int32(18441108)
 	goto L441
 L441:
 	;
@@ -6279,11 +6279,11 @@ L441:
 	goto L424
 L442:
 	;
-	v1801 = int32(18436020)
+	v1801 = int32(18438196)
 	goto L444
 L443:
 	;
-	v1801 = int32(18435684)
+	v1801 = int32(18437860)
 	goto L444
 L444:
 	;
@@ -6291,11 +6291,11 @@ L444:
 	goto L424
 L445:
 	;
-	v1816 = int32(9100704)
+	v1816 = int32(9102832)
 	goto L447
 L446:
 	;
-	v1816 = int32(9100688)
+	v1816 = int32(9102816)
 	goto L447
 L447:
 	;
@@ -6336,9 +6336,9 @@ L451:
 	v1893 = v1891 - int32(128)
 	m.G0 = v1893
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1893)), 20, 4))) = int32(0)
-	v1898 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9690296, 0, 8)))
+	v1898 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 9692424, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1893)), 120, 8))) = v1898
-	v1901 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484840, 0, 4)))
+	v1901 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18487016, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1893)), 16, 4))) = v1901
 	v1904 = v1893 + int32(32)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1893)), 24, 4))) = v1904
@@ -6371,7 +6371,7 @@ L454:
 	;
 	v1919 = v1893 + int32(110)
 	v1920 = v1904
-	v1922 = int32(8918681)
+	v1922 = int32(8920317)
 	goto L455
 L455:
 	;
@@ -6447,7 +6447,7 @@ L466:
 	}
 L467:
 	;
-	base.MemoryCopy(m, v1966, int32(18484816), int32(112))
+	base.MemoryCopy(m, v1966, int32(18486992), int32(112))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1966)), 0, 4))) = int32(309)
 	v1973 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1893)), 120, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1966)), 24, 8))) = v1973
@@ -6474,7 +6474,7 @@ L470:
 	goto L469
 L471:
 	;
-	v2046 = v2020 + int32(18917124)
+	v2046 = v2020 + int32(18919300)
 	v2047 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2046)), 0, 4)))
 	if v2047 == int32(0) {
 		goto L473
@@ -6490,13 +6490,13 @@ L472:
 	v2209 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 24, 1))) = uint8(v2209)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 172, 4))) = int32(667)
-	v2214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519680, 0, 4)))
+	v2214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521856, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 168, 4))) = v2214
 	v2217 = v31 + int32(176)
 	v2220 = m.G0
 	v2222 = v2220 - int32(48)
 	m.G0 = v2222
-	v2225 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18917104, 0, 4)))
+	v2225 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919280, 0, 4)))
 	if v2225 != 0 {
 		goto L545
 	} else {
@@ -6550,7 +6550,7 @@ L478:
 	v2060 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2047)), 0, 4)))
 	switch v2060 - int32(1) {
 	case 0, 11, 18, 23, 27, 83, 84, 85, 86, 90, 96, 97, 1024, 1035, 1042, 1047, 1051, 1107, 1108, 1109, 1110, 1114, 1120, 1121:
-		v2090 = int32(15903776)
+		v2090 = int32(15905904)
 		goto L479
 	case 1:
 		goto L506
@@ -6611,7 +6611,7 @@ L478:
 	}
 L479:
 	;
-	v2092 = F_getenv(m, int32(8762717))
+	v2092 = F_getenv(m, int32(8763012))
 	mBase = m.M
 	v2093 = m.ExcPending
 	if v2093 != 0 {
@@ -6621,111 +6621,111 @@ L479:
 	}
 L480:
 	;
-	v2090 = int32(15899680)
+	v2090 = int32(15901808)
 	goto L479
 L481:
 	;
-	v2090 = int32(15902752)
+	v2090 = int32(15904880)
 	goto L479
 L482:
 	;
-	v2090 = int32(15908896)
+	v2090 = int32(15911024)
 	goto L479
 L483:
 	;
-	v2090 = int32(15896096)
+	v2090 = int32(15898224)
 	goto L479
 L484:
 	;
-	v2090 = int32(15906848)
+	v2090 = int32(15908976)
 	goto L479
 L485:
 	;
-	v2090 = int32(15901728)
+	v2090 = int32(15903856)
 	goto L479
 L486:
 	;
-	v2090 = int32(15900192)
+	v2090 = int32(15902320)
 	goto L479
 L487:
 	;
-	v2090 = int32(15907872)
+	v2090 = int32(15910000)
 	goto L479
 L488:
 	;
-	v2090 = int32(15905824)
+	v2090 = int32(15907952)
 	goto L479
 L489:
 	;
-	v2090 = int32(15899168)
+	v2090 = int32(15901296)
 	goto L479
 L490:
 	;
-	v2090 = int32(15903264)
+	v2090 = int32(15905392)
 	goto L479
 L491:
 	;
-	v2090 = int32(15900704)
+	v2090 = int32(15902832)
 	goto L479
 L492:
 	;
-	v2090 = int32(15901216)
+	v2090 = int32(15903344)
 	goto L479
 L493:
 	;
-	v2090 = int32(15897632)
+	v2090 = int32(15899760)
 	goto L479
 L494:
 	;
-	v2090 = int32(15906336)
+	v2090 = int32(15908464)
 	goto L479
 L495:
 	;
-	v2090 = int32(15909408)
+	v2090 = int32(15911536)
 	goto L479
 L496:
 	;
-	v2090 = int32(15907360)
+	v2090 = int32(15909488)
 	goto L479
 L497:
 	;
-	v2090 = int32(15897120)
+	v2090 = int32(15899248)
 	goto L479
 L498:
 	;
-	v2090 = int32(15908384)
+	v2090 = int32(15910512)
 	goto L479
 L499:
 	;
-	v2090 = int32(15902240)
+	v2090 = int32(15904368)
 	goto L479
 L500:
 	;
-	v2090 = int32(15898656)
+	v2090 = int32(15900784)
 	goto L479
 L501:
 	;
-	v2090 = int32(15904288)
+	v2090 = int32(15906416)
 	goto L479
 L502:
 	;
-	v2090 = int32(15896608)
+	v2090 = int32(15898736)
 	goto L479
 L503:
 	;
-	v2090 = int32(15904800)
+	v2090 = int32(15906928)
 	goto L479
 L504:
 	;
-	v2090 = int32(15905312)
+	v2090 = int32(15907440)
 	goto L479
 L505:
 	;
-	v2090 = int32(15909920)
+	v2090 = int32(15912048)
 	goto L479
 L506:
 	;
-	v2090 = int32(15898144)
+	v2090 = int32(15900272)
 	goto L479
 L507:
 	;
@@ -6736,7 +6736,7 @@ L507:
 	}
 L508:
 	;
-	v2095 = F_getenv(m, int32(8762657))
+	v2095 = F_getenv(m, int32(8762952))
 	mBase = m.M
 	v2096 = m.ExcPending
 	if v2096 != 0 {
@@ -6759,7 +6759,7 @@ L510:
 	v2173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2047)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 20, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16, 4))) = v2173
-	v2180 = F_fprintf(m, v2015, int32(8937545), v31+int32(16))
+	v2180 = F_fprintf(m, v2015, int32(8939181), v31+int32(16))
 	mBase = m.M
 	v2181 = m.ExcPending
 	if v2181 != 0 {
@@ -6864,7 +6864,7 @@ L527:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = base.B2i32(v2157 == int32(0))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v2128
-	v2165 = F_fprintf(m, v2015, int32(8937545), v31)
+	v2165 = F_fprintf(m, v2015, int32(8939181), v31)
 	mBase = m.M
 	v2166 = m.ExcPending
 	if v2166 != 0 {
@@ -6950,9 +6950,9 @@ L542:
 	goto L472
 L543:
 	;
-	v2266 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8574960, 0, 2))))
+	v2266 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8574979, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2261)), 8, 2))) = uint16(v2266)
-	v2269 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8574952, 0, 8)))
+	v2269 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8574971, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2261)), 0, 8))) = v2269
 	F_my_read_charset_file(m, v31+int32(24), v31+int32(176), int32(0))
 	mBase = m.M
@@ -6978,7 +6978,7 @@ L546:
 	goto L547
 L547:
 	;
-	v2229 = F_test_if_hard_path(m, int32(8630479))
+	v2229 = F_test_if_hard_path(m, int32(8630498))
 	mBase = m.M
 	if v2229 == int32(0) {
 		goto L549
@@ -6988,17 +6988,17 @@ L547:
 L548:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222+int32(16))), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 12, 4))) = int32(8824534)
-	v2253 = int32(8825485)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 12, 4))) = int32(8826264)
+	v2253 = int32(8827215)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 8, 4))) = v2253
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 4, 4))) = int32(8630479)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 4, 4))) = int32(8630498)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 0, 4))) = v2253
-	v2260 = F_strxmov(m, v2217, int32(8573857), v2222)
+	v2260 = F_strxmov(m, v2217, int32(8573876), v2222)
 	mBase = m.M
 	goto L544
 L549:
 	;
-	v2234 = F_is_prefix(m, int32(8630479), int32(8573857))
+	v2234 = F_is_prefix(m, int32(8630498), int32(8573876))
 	mBase = m.M
 	if v2234 == int32(0) {
 		goto L548
@@ -7011,9 +7011,9 @@ L550:
 L551:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 40, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 36, 4))) = int32(8824534)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 32, 4))) = int32(8825485)
-	v2246 = F_strxmov(m, v2217, int32(8630479), v2222+int32(32))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 36, 4))) = int32(8826264)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2222)), 32, 4))) = int32(8827215)
+	v2246 = F_strxmov(m, v2217, int32(8630498), v2222+int32(32))
 	mBase = m.M
 	goto L544
 L552:
@@ -7296,7 +7296,7 @@ func F_is_stopword(m *base.Module, l0 int32, l1 int32) int32 {
 	m.G0 = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = l1
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997452, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999628, 0, 4)))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 284, 4)))
 	v15 = F_tree_search(m, v11, v6+int32(8), v14)
 	mBase = m.M
@@ -7331,7 +7331,7 @@ func F_iswspace(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		if l0 != 0 {
-			v10 = int32(8960332)
+			v10 = int32(8962460)
 			for {
 				v13 = v10 + int32(4)
 				v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
@@ -7355,7 +7355,7 @@ func F_iswspace(m *base.Module, l0 int32) int32 {
 			}
 			v29 = v19
 		} else {
-			v20 = int32(8960336)
+			v20 = int32(8962464)
 			v21 = F_wcslen(m, v20)
 			mBase = m.M
 			v29 = v21<<(uint(int32(2))%32) + v20

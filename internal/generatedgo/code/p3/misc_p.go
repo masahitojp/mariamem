@@ -557,7 +557,7 @@ L53:
 	;
 	v425 = v121 + v418
 	v426 = int32(1)
-	v428 = int32(15941136)
+	v428 = int32(15943264)
 	v429 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v415)), 0, 1))))
 	v433 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v428+v429&int32(15))), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v425+v426)), 0, 1))) = uint8(v433)
@@ -698,7 +698,7 @@ L76:
 	}
 L77:
 	;
-	v554 = F_wolfSSL_BIO_write(m, l0, int32(8951472), int32(1))
+	v554 = F_wolfSSL_BIO_write(m, l0, int32(8953108), int32(1))
 	mBase = m.M
 	v555 = m.ExcPending
 	if v555 != 0 {
@@ -1091,8 +1091,8 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	_ = v848
 	v22 = m.G0
 	v24 = v22 - int32(16)
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16081240, 0, 4)))
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16081584, 0, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16083368, 0, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16083712, 0, 4)))
 	v37 = l0
 	v39 = l2
 	v45 = int32(0)
@@ -1133,7 +1133,7 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v565 = int32(base.Ui32(v563) >> (uint(v564) % 32))
 						v567 = v565 | v564
 						v569 = v567 << (uint(int32(2)) % 32)
-						v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 16081248, 4)))
+						v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 16083376, 4)))
 						if base.Ui32(v570) <= base.Ui32(v523) {
 							v548 = v567 + int32(1)
 							continue
@@ -1142,7 +1142,7 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if base.Ui32(v563) < base.Ui32(int32(4)) {
 							break
 						} else {
-							v578 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569+int32(16081240))), 0, 4)))
+							v578 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569+int32(16083368))), 0, 4)))
 							if base.Ui32(v578) <= base.Ui32(v523) {
 								break
 							} else {
@@ -1165,13 +1165,13 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v820 = v605
 				} else {
 					v608 = v585 << (uint(int32(2)) % 32)
-					v611 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v608)), 16081248, 4)))
+					v611 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v608)), 16083376, 4)))
 					v615 = v523
 					v616 = v39
 					v617 = v523
 					v618 = v538
 					v621 = v605
-					v624 = v608 + int32(16081248)
+					v624 = v608 + int32(16083376)
 					v625 = v611
 					for {
 						if base.Ui32(v625) < base.Ui32(v617) {
@@ -1201,17 +1201,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if v689 != 0 {
 										v722 = v689
 										v726 = v722 << (uint(int32(2)) % 32)
-										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-										v731 = v726 + int32(16080768)
+										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+										v731 = v726 + int32(16082896)
 										v734 = v729
 									} else {
-										v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+										v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 										v700 = v696 << (uint(int32(8)) % 32)
 										v701 = v617 & int32(127)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-										v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-										v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+										v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+										v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 										if v717 != 0 {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1236,17 +1236,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										if v689 != 0 {
 											v722 = v689
 											v726 = v722 << (uint(int32(2)) % 32)
-											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-											v731 = v726 + int32(16080768)
+											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+											v731 = v726 + int32(16082896)
 											v734 = v729
 										} else {
-											v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+											v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 											v700 = v696 << (uint(int32(8)) % 32)
 											v701 = v617 & int32(127)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 											if v717 != 0 {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1271,17 +1271,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											if v689 != 0 {
 												v722 = v689
 												v726 = v722 << (uint(int32(2)) % 32)
-												v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-												v731 = v726 + int32(16080768)
+												v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+												v731 = v726 + int32(16082896)
 												v734 = v729
 											} else {
-												v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+												v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 												v700 = v696 << (uint(int32(8)) % 32)
 												v701 = v617 & int32(127)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 												if v717 != 0 {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1293,18 +1293,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										} else {
 											v649 = base.I32_div_s(v617, int32(128))
 											v650 = int32(1)
-											v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16104128))), 0, 2))))
+											v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16106256))), 0, 2))))
 											v656 = v654 << (uint(int32(8)) % 32)
 											v661 = v617 - v649<<(uint(int32(7))%32)
-											v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16121536)+v661<<(uint(v650)%32))), 0, 2))))
-											v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16085360))), 3, 1))))
+											v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16123664)+v661<<(uint(v650)%32))), 0, 2))))
+											v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16087488))), 3, 1))))
 											if v670 == int32(0) {
 												v700 = v656
 												v701 = v661
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 												if v717 != 0 {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1316,18 +1316,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												if l1&int32(4) == int32(0) {
 													v722 = v670
 													v726 = v722 << (uint(int32(2)) % 32)
-													v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-													v731 = v726 + int32(16080768)
+													v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+													v731 = v726 + int32(16082896)
 													v734 = v729
 												} else {
-													v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16080768, 4)))
+													v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16082896, 4)))
 													if base.Ui32(v677) < base.Ui32(int32(128)) {
 														v700 = v656
 														v701 = v661
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-														v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-														v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+														v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+														v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 														if v717 != 0 {
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1338,8 +1338,8 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													} else {
 														v722 = v670
 														v726 = v722 << (uint(int32(2)) % 32)
-														v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-														v731 = v726 + int32(16080768)
+														v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+														v731 = v726 + int32(16082896)
 														v734 = v729
 													}
 												}
@@ -1350,18 +1350,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v649 = base.I32_div_s(v617, int32(128))
 								v650 = int32(1)
-								v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16104128))), 0, 2))))
+								v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16106256))), 0, 2))))
 								v656 = v654 << (uint(int32(8)) % 32)
 								v661 = v617 - v649<<(uint(int32(7))%32)
-								v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16121536)+v661<<(uint(v650)%32))), 0, 2))))
-								v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16085360))), 3, 1))))
+								v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16123664)+v661<<(uint(v650)%32))), 0, 2))))
+								v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16087488))), 3, 1))))
 								if v670 == int32(0) {
 									v700 = v656
 									v701 = v661
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-									v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-									v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+									v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+									v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 									if v717 != 0 {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1373,18 +1373,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if l1&int32(4) == int32(0) {
 										v722 = v670
 										v726 = v722 << (uint(int32(2)) % 32)
-										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-										v731 = v726 + int32(16080768)
+										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+										v731 = v726 + int32(16082896)
 										v734 = v729
 									} else {
-										v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16080768, 4)))
+										v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16082896, 4)))
 										if base.Ui32(v677) < base.Ui32(int32(128)) {
 											v700 = v656
 											v701 = v661
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 											if v717 != 0 {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1395,8 +1395,8 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										} else {
 											v722 = v670
 											v726 = v722 << (uint(int32(2)) % 32)
-											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-											v731 = v726 + int32(16080768)
+											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+											v731 = v726 + int32(16082896)
 											v734 = v729
 										}
 									}
@@ -1598,13 +1598,13 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				continue
 			case 12:
 				v170 = int32(0)
-				v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16073280, 0, 4)))
+				v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075408, 0, 4)))
 				if v172 == int32(-1) {
 					v247 = v39
 					v248 = int32(2)
 					v250 = v170
 				} else {
-					v179 = int32(16073280)
+					v179 = int32(16075408)
 					v181 = v39
 					v182 = int32(2)
 					v184 = v170
@@ -1667,12 +1667,12 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				continue
 			case 13:
 				v74 = int32(0)
-				v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16073280, 0, 4)))
+				v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075408, 0, 4)))
 				if v76 != int32(-1) {
 					v81 = v76
 					v83 = v39
 					v84 = v74
-					v87 = int32(16073280)
+					v87 = int32(16075408)
 					for {
 						v102 = v81
 						v108 = v87
@@ -1723,13 +1723,13 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				continue
 			case 14:
 				v372 = int32(0)
-				v374 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16073360, 0, 4)))
+				v374 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075488, 0, 4)))
 				if v374 == int32(-1) {
 					v449 = v39
 					v450 = int32(2)
 					v452 = v372
 				} else {
-					v381 = int32(16073360)
+					v381 = int32(16075488)
 					v383 = v39
 					v384 = int32(2)
 					v386 = v372
@@ -1792,12 +1792,12 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				continue
 			case 15:
 				v276 = int32(0)
-				v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16073360, 0, 4)))
+				v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075488, 0, 4)))
 				if v278 != int32(-1) {
 					v283 = v278
 					v285 = v39
 					v286 = v276
-					v289 = int32(16073360)
+					v289 = int32(16075488)
 					for {
 						v304 = v283
 						v310 = v289
@@ -1886,7 +1886,7 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v565 = int32(base.Ui32(v563) >> (uint(v564) % 32))
 						v567 = v565 | v564
 						v569 = v567 << (uint(int32(2)) % 32)
-						v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 16081248, 4)))
+						v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 16083376, 4)))
 						if base.Ui32(v570) <= base.Ui32(v523) {
 							v548 = v567 + int32(1)
 							continue
@@ -1895,7 +1895,7 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						if base.Ui32(v563) < base.Ui32(int32(4)) {
 							break
 						} else {
-							v578 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569+int32(16081240))), 0, 4)))
+							v578 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569+int32(16083368))), 0, 4)))
 							if base.Ui32(v578) <= base.Ui32(v523) {
 								break
 							} else {
@@ -1918,13 +1918,13 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v820 = v605
 				} else {
 					v608 = v585 << (uint(int32(2)) % 32)
-					v611 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v608)), 16081248, 4)))
+					v611 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v608)), 16083376, 4)))
 					v615 = v523
 					v616 = v39
 					v617 = v523
 					v618 = v538
 					v621 = v605
-					v624 = v608 + int32(16081248)
+					v624 = v608 + int32(16083376)
 					v625 = v611
 					for {
 						if base.Ui32(v625) < base.Ui32(v617) {
@@ -1954,17 +1954,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if v689 != 0 {
 										v722 = v689
 										v726 = v722 << (uint(int32(2)) % 32)
-										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-										v731 = v726 + int32(16080768)
+										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+										v731 = v726 + int32(16082896)
 										v734 = v729
 									} else {
-										v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+										v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 										v700 = v696 << (uint(int32(8)) % 32)
 										v701 = v617 & int32(127)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-										v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-										v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+										v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+										v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 										if v717 != 0 {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -1989,17 +1989,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										if v689 != 0 {
 											v722 = v689
 											v726 = v722 << (uint(int32(2)) % 32)
-											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-											v731 = v726 + int32(16080768)
+											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+											v731 = v726 + int32(16082896)
 											v734 = v729
 										} else {
-											v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+											v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 											v700 = v696 << (uint(int32(8)) % 32)
 											v701 = v617 & int32(127)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 											if v717 != 0 {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2024,17 +2024,17 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											if v689 != 0 {
 												v722 = v689
 												v726 = v722 << (uint(int32(2)) % 32)
-												v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-												v731 = v726 + int32(16080768)
+												v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+												v731 = v726 + int32(16082896)
 												v734 = v729
 											} else {
-												v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16104128, 2))))
+												v696 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v617)>>(uint(int32(6))%32))&int32(67108862))), 16106256, 2))))
 												v700 = v696 << (uint(int32(8)) % 32)
 												v701 = v617 & int32(127)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 												if v717 != 0 {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2046,18 +2046,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										} else {
 											v649 = base.I32_div_s(v617, int32(128))
 											v650 = int32(1)
-											v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16104128))), 0, 2))))
+											v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16106256))), 0, 2))))
 											v656 = v654 << (uint(int32(8)) % 32)
 											v661 = v617 - v649<<(uint(int32(7))%32)
-											v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16121536)+v661<<(uint(v650)%32))), 0, 2))))
-											v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16085360))), 3, 1))))
+											v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16123664)+v661<<(uint(v650)%32))), 0, 2))))
+											v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16087488))), 3, 1))))
 											if v670 == int32(0) {
 												v700 = v656
 												v701 = v661
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+												v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+												v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 												if v717 != 0 {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2069,18 +2069,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												if l1&int32(4) == int32(0) {
 													v722 = v670
 													v726 = v722 << (uint(int32(2)) % 32)
-													v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-													v731 = v726 + int32(16080768)
+													v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+													v731 = v726 + int32(16082896)
 													v734 = v729
 												} else {
-													v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16080768, 4)))
+													v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16082896, 4)))
 													if base.Ui32(v677) < base.Ui32(int32(128)) {
 														v700 = v656
 														v701 = v661
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-														v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-														v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+														v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+														v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 														if v717 != 0 {
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2091,8 +2091,8 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													} else {
 														v722 = v670
 														v726 = v722 << (uint(int32(2)) % 32)
-														v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-														v731 = v726 + int32(16080768)
+														v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+														v731 = v726 + int32(16082896)
 														v734 = v729
 													}
 												}
@@ -2103,18 +2103,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v649 = base.I32_div_s(v617, int32(128))
 								v650 = int32(1)
-								v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16104128))), 0, 2))))
+								v654 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v649<<(uint(v650)%32)+int32(16106256))), 0, 2))))
 								v656 = v654 << (uint(int32(8)) % 32)
 								v661 = v617 - v649<<(uint(int32(7))%32)
-								v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16121536)+v661<<(uint(v650)%32))), 0, 2))))
-								v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16085360))), 3, 1))))
+								v665 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v656+int32(16123664)+v661<<(uint(v650)%32))), 0, 2))))
+								v670 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v665*int32(12)+int32(16087488))), 3, 1))))
 								if v670 == int32(0) {
 									v700 = v656
 									v701 = v661
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-									v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-									v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+									v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+									v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 									if v717 != 0 {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2126,18 +2126,18 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if l1&int32(4) == int32(0) {
 										v722 = v670
 										v726 = v722 << (uint(int32(2)) % 32)
-										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-										v731 = v726 + int32(16080768)
+										v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+										v731 = v726 + int32(16082896)
 										v734 = v729
 									} else {
-										v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16080768, 4)))
+										v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v670<<(uint(int32(2))%32))), 16082896, 4)))
 										if base.Ui32(v677) < base.Ui32(int32(128)) {
 											v700 = v656
 											v701 = v661
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = int32(-1)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v617
-											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16121536)+v701<<(uint(int32(1))%32))), 0, 2))))
-											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16085360))), 4, 4)))
+											v712 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v700+int32(16123664)+v701<<(uint(int32(1))%32))), 0, 2))))
+											v717 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v712*int32(12)+int32(16087488))), 4, 4)))
 											if v717 != 0 {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4))) = int32(-1)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4))) = v717 + v617
@@ -2148,8 +2148,8 @@ func F_parse_class(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										} else {
 											v722 = v670
 											v726 = v722 << (uint(int32(2)) % 32)
-											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16080768, 4)))
-											v731 = v726 + int32(16080768)
+											v729 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v726)), 16082896, 4)))
+											v731 = v726 + int32(16082896)
 											v734 = v729
 										}
 									}
@@ -2441,7 +2441,7 @@ func F_pow5mult(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	}
 L1:
 	;
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12<<(uint(int32(2))%32)+int32(8963908))), 0, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12<<(uint(int32(2))%32)+int32(8966036))), 0, 4)))
 	v19 = F_multadd(m, l0, v17, int32(0), l2)
 	mBase = m.M
 	v22 = m.ExcPending
@@ -2482,7 +2482,7 @@ L8:
 	v37 = v25
 	v38 = int32(0)
 	v39 = int32(1)
-	v40 = int32(18126944)
+	v40 = int32(18129120)
 	goto L9
 L9:
 	;
@@ -2595,7 +2595,7 @@ L24:
 	goto L23
 L25:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v75 == int32(0) {
 		goto L24
 	} else {
@@ -2605,7 +2605,7 @@ L26:
 	;
 	v79 = F_malloc_usable_size(m, v43)
 	mBase = m.M
-	v82 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v79))
+	v82 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v79))
 	goto L24
 L27:
 	;
@@ -2616,7 +2616,7 @@ L27:
 	}
 L28:
 	;
-	if base.Ui32(v46) < base.Ui32(int32(18127064)) {
+	if base.Ui32(v46) < base.Ui32(int32(18129240)) {
 		goto L33
 	} else {
 		goto L34
@@ -2629,7 +2629,7 @@ L30:
 	goto L13
 L31:
 	;
-	v159 = int32(18127064)
+	v159 = int32(18129240)
 	v161 = F_mult(m, v159, v159, l2)
 	mBase = m.M
 	v162 = m.ExcPending
@@ -2655,7 +2655,7 @@ L34:
 	goto L35
 L35:
 	;
-	if v46 == int32(18127064) {
+	if v46 == int32(18129240) {
 		goto L31
 	} else {
 		goto L36
@@ -2751,7 +2751,7 @@ L50:
 	goto L49
 L51:
 	;
-	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v119 == int32(0) {
 		goto L50
 	} else {
@@ -2761,7 +2761,7 @@ L52:
 	;
 	v123 = F_malloc_usable_size(m, v97)
 	mBase = m.M
-	v126 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v123))
+	v126 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v123))
 	goto L50
 L53:
 	;
@@ -2780,7 +2780,7 @@ L55:
 	goto L56
 L56:
 	;
-	if base.Ui32(int32(18127064)) <= base.Ui32(v46) {
+	if base.Ui32(int32(18129240)) <= base.Ui32(v46) {
 		v97 = v137
 		v100 = v140
 		goto L37
@@ -2859,7 +2859,7 @@ L67:
 	goto L66
 L68:
 	;
-	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v172 == int32(0) {
 		goto L67
 	} else {
@@ -2869,7 +2869,7 @@ L69:
 	;
 	v176 = F_malloc_usable_size(m, v46)
 	mBase = m.M
-	v179 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v176))
+	v179 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v176))
 	goto L67
 L70:
 	;
@@ -2929,7 +2929,7 @@ L79:
 	goto L78
 L80:
 	;
-	v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v215 == int32(0) {
 		goto L79
 	} else {
@@ -2939,7 +2939,7 @@ L81:
 	;
 	v219 = F_malloc_usable_size(m, v38)
 	mBase = m.M
-	v222 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v219))
+	v222 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v219))
 	goto L79
 L82:
 	;

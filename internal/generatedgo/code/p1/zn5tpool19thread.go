@@ -27,7 +27,7 @@ func F__ZN5tpool19thread_pool_generic13timer_genericD2Ev(m *base.Module, l0 int3
 	var v29 int32
 	_ = v29
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856284)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16858460)
 	F__ZN5tpool19thread_pool_generic13timer_generic6disarmEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending
@@ -51,7 +51,7 @@ func F__ZN5tpool19thread_pool_generic13timer_genericD2Ev(m *base.Module, l0 int3
 		if v19 != 0 {
 			return int32(0)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = int32(16856024)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = int32(16858200)
 			v24 = F__ZNSt3__218condition_variableD2Ev(m, l0+int32(100))
 			mBase = m.M
 			v25 = m.ExcPending

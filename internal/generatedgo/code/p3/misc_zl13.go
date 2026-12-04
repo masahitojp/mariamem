@@ -436,12 +436,12 @@ func F__ZL13fts_add_tokenP9fts_doc_t12fts_string_tm(m *base.Module, l0 int32, l1
 	m.G0 = v13
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 44, 4))) = l2
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27568156, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27570332, 0, 4)))
 	if base.Ui32(v16) < base.Ui32(v18) {
 		m.G0 = v13 + int32(48)
 		return
 	} else {
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27568152, 0, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27570328, 0, 4)))
 		if base.Ui32(v21) < base.Ui32(v16) {
 			m.G0 = v13 + int32(48)
 			return

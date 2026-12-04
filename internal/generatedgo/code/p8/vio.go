@@ -51,7 +51,7 @@ func F_vio_io_wait(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			m.G0 = v7 + int32(16)
 			return v34
 		} else {
-			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 			if v43 == int32(0) {
 				m.G0 = v7 + int32(16)
 				return v34
@@ -68,7 +68,7 @@ func F_vio_io_wait(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			}
 		}
 	} else {
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456904, 0, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4)))
 		if v24 == int32(0) {
 			v34 = F_poll(m, v7+int32(8), l2)
 			mBase = m.M
@@ -81,7 +81,7 @@ func F_vio_io_wait(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				m.G0 = v7 + int32(16)
 				return v34
 			} else {
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 				if v43 == int32(0) {
 					m.G0 = v7 + int32(16)
 					return v34
@@ -115,7 +115,7 @@ func F_vio_io_wait(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					m.G0 = v7 + int32(16)
 					return v34
 				} else {
-					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 					if v43 == int32(0) {
 						m.G0 = v7 + int32(16)
 						return v34
@@ -267,7 +267,7 @@ L10:
 	}
 L11:
 	;
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456904, 0, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4)))
 	if v61 == int32(0) {
 		goto L10
 	} else {
@@ -315,7 +315,7 @@ L18:
 	}
 L19:
 	;
-	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456908, 0, 4)))
+	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4)))
 	if v79 == int32(0) {
 		goto L18
 	} else {

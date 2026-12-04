@@ -102,7 +102,7 @@ L7:
 	goto L6
 L8:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535264, 0, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537440, 0, 4)))
 	if v33 == int32(0) {
 		goto L7
 	} else {
@@ -111,7 +111,7 @@ L8:
 L9:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(-1)
-	v23 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14<<(uint(int32(1))%32)+int32(15928232))), 0, 2))))
+	v23 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v23
 	v31 = l0
 	goto L8
@@ -141,7 +141,7 @@ L13:
 	goto L14
 L14:
 	;
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18535224))), 0, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18537400))), 0, 4)))
 	if v31 == v45 {
 		goto L16
 	} else {
@@ -153,7 +153,7 @@ L15:
 L16:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v40
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18535264))), 0, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18537440))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v50
 	goto L6
 L17:
@@ -161,7 +161,7 @@ L17:
 	goto L18
 L18:
 	;
-	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18535272))), 0, 4)))
+	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(18537448))), 0, 4)))
 	if v60 != 0 {
 		v39 = v39 + int32(52)
 		v40 = v40 + int32(1)
@@ -895,7 +895,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 														v245 = int32(-170)
 													} else {
 														if base.Ui32(v166) < base.Ui32(int32(6)) {
-															v204 = v166*int32(52) + int32(18535264)
+															v204 = v166*int32(52) + int32(18537440)
 														} else {
 															v204 = int32(0)
 														}
@@ -1043,7 +1043,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 																v245 = int32(-170)
 															} else {
 																if base.Ui32(v166) < base.Ui32(int32(6)) {
-																	v204 = v166*int32(52) + int32(18535264)
+																	v204 = v166*int32(52) + int32(18537440)
 																} else {
 																	v204 = int32(0)
 																}
@@ -1153,7 +1153,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 												v245 = int32(-170)
 											} else {
 												if base.Ui32(v166) < base.Ui32(int32(6)) {
-													v204 = v166*int32(52) + int32(18535264)
+													v204 = v166*int32(52) + int32(18537440)
 												} else {
 													v204 = int32(0)
 												}
@@ -1301,7 +1301,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 														v245 = int32(-170)
 													} else {
 														if base.Ui32(v166) < base.Ui32(int32(6)) {
-															v204 = v166*int32(52) + int32(18535264)
+															v204 = v166*int32(52) + int32(18537440)
 														} else {
 															v204 = int32(0)
 														}
@@ -1467,7 +1467,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 												v245 = int32(-170)
 											} else {
 												if base.Ui32(v166) < base.Ui32(int32(6)) {
-													v204 = v166*int32(52) + int32(18535264)
+													v204 = v166*int32(52) + int32(18537440)
 												} else {
 													v204 = int32(0)
 												}
@@ -1615,7 +1615,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 														v245 = int32(-170)
 													} else {
 														if base.Ui32(v166) < base.Ui32(int32(6)) {
-															v204 = v166*int32(52) + int32(18535264)
+															v204 = v166*int32(52) + int32(18537440)
 														} else {
 															v204 = int32(0)
 														}
@@ -1725,7 +1725,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 										v245 = int32(-170)
 									} else {
 										if base.Ui32(v166) < base.Ui32(int32(6)) {
-											v204 = v166*int32(52) + int32(18535264)
+											v204 = v166*int32(52) + int32(18537440)
 										} else {
 											v204 = int32(0)
 										}
@@ -1873,7 +1873,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 												v245 = int32(-170)
 											} else {
 												if base.Ui32(v166) < base.Ui32(int32(6)) {
-													v204 = v166*int32(52) + int32(18535264)
+													v204 = v166*int32(52) + int32(18537440)
 												} else {
 													v204 = int32(0)
 												}
@@ -1980,7 +1980,7 @@ func F_wolfSSL_EC_POINT_is_on_curve(m *base.Module, l0 int32, l1 int32, l2 int32
 						v245 = int32(-170)
 					} else {
 						if base.Ui32(v166) < base.Ui32(int32(6)) {
-							v204 = v166*int32(52) + int32(18535264)
+							v204 = v166*int32(52) + int32(18537440)
 						} else {
 							v204 = int32(0)
 						}
@@ -2212,7 +2212,7 @@ L8:
 	v40, v40__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v34, v31, v40, v40__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 4))) = int32(3)
-	v47 = F_GetASN_Items(m, int32(15938354), v34, int32(1), v31, v17, v9+int32(12), l2)
+	v47 = F_GetASN_Items(m, int32(15940482), v34, int32(1), v31, v17, v9+int32(12), l2)
 	mBase = m.M
 	if v47 == v31 {
 		goto L10
@@ -2258,11 +2258,11 @@ L15:
 	goto L30
 L16:
 	;
-	v78 = int32(18535420)
+	v78 = int32(18537596)
 	goto L15
 L17:
 	;
-	v78 = int32(18535472)
+	v78 = int32(18537648)
 	goto L15
 L18:
 	;
@@ -2286,7 +2286,7 @@ L21:
 	case 1:
 		goto L16
 	case 2:
-		v78 = int32(18535264)
+		v78 = int32(18537440)
 		goto L15
 	default:
 		goto L18
@@ -2317,11 +2317,11 @@ L26:
 	goto L27
 L27:
 	;
-	v78 = int32(18535368)
+	v78 = int32(18537544)
 	goto L15
 L28:
 	;
-	v78 = int32(18535316)
+	v78 = int32(18537492)
 	goto L15
 L30:
 	;
@@ -2347,7 +2347,7 @@ L35:
 	}
 L36:
 	;
-	v97 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90<<(uint(int32(1))%32)+int32(15928232))), 0, 2))))
+	v97 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
 	v98 = v97
 	goto L38
 L37:
@@ -2445,7 +2445,7 @@ L52:
 	goto L51
 L53:
 	;
-	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18535264, 0, 4)))
+	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18537440, 0, 4)))
 	if v131 == int32(0) {
 		goto L52
 	} else {
@@ -2454,7 +2454,7 @@ L53:
 L54:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4))) = int32(-1)
-	v121 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(1))%32)+int32(15928232))), 0, 2))))
+	v121 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4))) = v121
 	v129 = v98
 	goto L53
@@ -2484,7 +2484,7 @@ L58:
 	goto L59
 L59:
 	;
-	v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18535224))), 0, 4)))
+	v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18537400))), 0, 4)))
 	if v129 == v143 {
 		goto L61
 	} else {
@@ -2496,7 +2496,7 @@ L60:
 L61:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4))) = v138
-	v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18535264))), 0, 4)))
+	v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18537440))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4))) = v148
 	goto L51
 L62:
@@ -2504,7 +2504,7 @@ L62:
 	goto L63
 L63:
 	;
-	v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18535272))), 0, 4)))
+	v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137+int32(18537448))), 0, 4)))
 	if v158 != 0 {
 		v137 = v137 + int32(52)
 		v138 = v138 + int32(1)

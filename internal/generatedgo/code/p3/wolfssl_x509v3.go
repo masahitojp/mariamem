@@ -212,7 +212,7 @@ L3:
 	return int32(0)
 L4:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(18529408))), 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(18531584))), 0, 4)))
 	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
 	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))))
 	if v16 == int32(0) {
@@ -281,7 +281,7 @@ L13:
 	goto L11
 L14:
 	;
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(18529396))), 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(18531572))), 0, 4)))
 	v47 = F_createExtFromStr(m, v46, l3)
 	mBase = m.M
 	v50 = m.ExcPending

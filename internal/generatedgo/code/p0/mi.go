@@ -1955,7 +1955,7 @@ func F_mi_check_status(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		v9 = int32(1)
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18542136, 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544312, 0, 4)))
 		if v11 != int32(2) {
 			v20 = v9
 		} else {
@@ -3397,7 +3397,7 @@ L47:
 L48:
 	;
 	v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 324, 4)))
-	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121<<(uint(int32(2))%32))), 18542176, 4)))
+	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121<<(uint(int32(2))%32))), 18544352, 4)))
 	v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 420, 4)))
 	v129 = v126 + v14*int32(68)

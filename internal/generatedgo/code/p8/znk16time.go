@@ -172,7 +172,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 				v79 = base.I64_extend_i32_u(v68 * int32(86400))
 			}
 			v81 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))))
-			v92 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70*int32(48)+v32<<(uint(int32(2))%32)+int32(16843036))), 0, 4))))
+			v92 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70*int32(48)+v32<<(uint(int32(2))%32)+int32(16845212))), 0, 4))))
 			v100 = v33 - int32(1)
 			v102 = base.I32_div_s(v100, int32(4))
 			v105 = base.I32_div_s(v100, int32(-100))
@@ -270,7 +270,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 						v79 = base.I64_extend_i32_u(v68 * int32(86400))
 					}
 					v81 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))))
-					v92 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70*int32(48)+v32<<(uint(int32(2))%32)+int32(16843036))), 0, 4))))
+					v92 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70*int32(48)+v32<<(uint(int32(2))%32)+int32(16845212))), 0, 4))))
 					v100 = v33 - int32(1)
 					v102 = base.I32_div_s(v100, int32(4))
 					v105 = base.I32_div_s(v100, int32(-100))
@@ -488,7 +488,7 @@ func F__ZNK16Time_zone_offset15gmt_sec_to_TIMEEP13st_mysql_timel(m *base.Module,
 				v96 = base.B2i32(v93 == int32(0))
 			}
 		}
-		v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96<<(uint(int32(2))%32))), 16843136, 4)))
+		v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96<<(uint(int32(2))%32))), 16845312, 4)))
 		if v80 < v99 {
 			break
 		} else {
@@ -512,13 +512,13 @@ func F__ZNK16Time_zone_offset15gmt_sec_to_TIMEEP13st_mysql_timel(m *base.Module,
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v78
 	v136 = v96 * int32(48)
-	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 16843152, 4)))
+	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 16845328, 4)))
 	if v80 < v137 {
 		v158 = v80
 		v159 = int32(1)
 	} else {
 		v144 = v137
-		v145 = v136 + int32(16843156)
+		v145 = v136 + int32(16845332)
 		v146 = v80
 		v147 = int32(1)
 		for {

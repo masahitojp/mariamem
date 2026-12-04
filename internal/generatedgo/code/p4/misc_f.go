@@ -3153,7 +3153,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 			v7 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 1))))
 			switch v7 - int32(119) {
 			case 0, 28, 29, 30, 31, 32, 33:
-				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16073104, 1))))
+				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075232, 1))))
 				v5 = v5 + v42
 				continue
 			case 1:
@@ -3185,7 +3185,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 				break wl1
 			case 37, 39, 41, 43, 45:
-				v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16073104, 1))))
+				v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075232, 1))))
 				v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 1, 1))))
 				v5 = v10 + (v5 + v11)
 				continue
@@ -3204,7 +3204,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 			v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 1))))
 			switch v46 - int32(4) {
 			case 0, 1, 115, 143, 144, 145, 146, 147, 148, 167, 168:
-				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16073104, 1))))
+				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075232, 1))))
 				v44 = v44 + v62
 				continue
 			default:
@@ -3230,7 +3230,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 					break
 				}
-				v60 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 16073104, 1))))
+				v60 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 16075232, 1))))
 				v44 = v56 + v60
 				continue
 			case 137, 142:
@@ -3254,7 +3254,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 				break wl2
 			case 152, 154, 156, 158, 160:
-				v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16073104, 1))))
+				v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075232, 1))))
 				v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 1, 1))))
 				v44 = v92 + (v44 + v93)
 				continue
@@ -3567,7 +3567,7 @@ L26:
 L27:
 	;
 	v64 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 8, 4))))
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519720, 0, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521896, 0, 4)))
 	m.T0[v69].(func(*base.Module, int64, int32))(m, int64(0)-v64, v60&int32(1))
 	mBase = m.M
 	v71 = m.ExcPending
@@ -3609,7 +3609,7 @@ L33:
 	goto L32
 L34:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v75 == int32(0) {
 		goto L33
 	} else {
@@ -3619,7 +3619,7 @@ L35:
 	;
 	v79 = F_malloc_usable_size(m, v53)
 	mBase = m.M
-	v82 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v79))
+	v82 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v79))
 	goto L33
 L36:
 	;
@@ -3674,7 +3674,7 @@ L44:
 L45:
 	;
 	v107 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 8, 4))))
-	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519720, 0, 4)))
+	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521896, 0, 4)))
 	m.T0[v112].(func(*base.Module, int64, int32))(m, int64(0)-v107, v103&int32(1))
 	mBase = m.M
 	v114 = m.ExcPending
@@ -3713,7 +3713,7 @@ L50:
 	goto L49
 L51:
 	;
-	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v118 == int32(0) {
 		goto L50
 	} else {
@@ -3723,7 +3723,7 @@ L52:
 	;
 	v122 = F_malloc_usable_size(m, v96)
 	mBase = m.M
-	v125 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v122))
+	v125 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v122))
 	goto L50
 L53:
 	;

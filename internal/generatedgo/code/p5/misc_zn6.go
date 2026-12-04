@@ -293,7 +293,7 @@ func F__ZN6String7set_intExbPK15charset_info_st(m *base.Module, l0 int32, l1 int
 					if v39 != 0 {
 						return int32(0)
 					} else {
-						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 						v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 						v43 = int32(16)
 						v47 = F_my_malloc(m, v24, v42<<(uint(v43)%32)|v43)
@@ -336,7 +336,7 @@ func F__ZN6String7set_intExbPK15charset_info_st(m *base.Module, l0 int32, l1 int
 						}
 					}
 				} else {
-					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 					v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 21, 1))))
 					v43 = int32(16)
 					v47 = F_my_malloc(m, v24, v42<<(uint(v43)%32)|v43)

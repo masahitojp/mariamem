@@ -63,7 +63,7 @@ func F__ZN17Column_definition43create_length_to_internal_length_newdecimalEv(m *
 	v29 = base.I32_div_s(v27, v28)
 	v30 = int32(-36)
 	v32 = int32(2)
-	v35 = int32(16035104)
+	v35 = int32(16037232)
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29*v30+v27<<(uint(v32)%32)+v35)), 0, 4)))
 	v39 = base.I32_div_u_s(v6, v28)
 	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39*v30+v6<<(uint(v32)%32)+v35)), 0, 4)))

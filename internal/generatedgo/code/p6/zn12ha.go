@@ -4499,7 +4499,7 @@ func F__ZN12ha_partitionD2Ev(m *base.Module, l0 int32) int32 {
 L1:
 	;
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1580, 4)))
-	if v11 != int32(18584248) {
+	if v11 != int32(18586424) {
 		goto L4
 	} else {
 		goto L5
@@ -4525,7 +4525,7 @@ L5:
 L6:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1584, 4))) = l0 + int32(1580)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1580, 4))) = int32(18584248)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1580, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1588, 4))) = int32(0)
 	goto L3
 L7:
@@ -4553,7 +4553,7 @@ L10:
 	goto L11
 L11:
 	;
-	if v23 != int32(18584248) {
+	if v23 != int32(18586424) {
 		v19 = v23
 		goto L7
 	} else {
@@ -4654,7 +4654,7 @@ L27:
 	goto L26
 L28:
 	;
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v63 == int32(0) {
 		goto L27
 	} else {
@@ -4664,7 +4664,7 @@ L29:
 	;
 	v67 = F_malloc_usable_size(m, v59)
 	mBase = m.M
-	v70 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v67))
+	v70 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v67))
 	goto L27
 L30:
 	;
@@ -4676,7 +4676,7 @@ L31:
 	goto L30
 L32:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v75 == int32(0) {
 		goto L31
 	} else {
@@ -4686,7 +4686,7 @@ L33:
 	;
 	v79 = F_malloc_usable_size(m, v22)
 	mBase = m.M
-	v82 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v79))
+	v82 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v79))
 	goto L31
 L34:
 	;

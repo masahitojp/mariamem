@@ -153,7 +153,7 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 										} else {
 											if base.Ui32(v44) < base.Ui32(v41) {
 												v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-												if v49 == int32(18519724) {
+												if v49 == int32(18521900) {
 													v52 = int32(3003)
 												} else {
 													v52 = int32(3004)
@@ -355,16 +355,16 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 				} else {
 					v44 = base.I32_div_u_s(v33, v35)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4))) = v44
-					v49 = base.B2i32(v34 == int32(18519724))
-					if v34 == int32(18519724) {
+					v49 = base.B2i32(v34 == int32(18521900))
+					if v34 == int32(18521900) {
 						v50 = int32(8412709)
 					} else {
-						v50 = int32(8536213)
+						v50 = int32(8536232)
 					}
-					if v34 == int32(18519724) {
+					if v34 == int32(18521900) {
 						v53 = int32(8412760)
 					} else {
-						v53 = int32(8536289)
+						v53 = int32(8536308)
 					}
 					if v31 == int32(253) {
 						v56 = v50
@@ -373,12 +373,12 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v56
 					if v42 == int32(253) {
-						v62 = int32(8825309)
+						v62 = int32(8827039)
 					} else {
-						v62 = int32(8951523)
+						v62 = int32(8953159)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = v62
-					v65 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v22, v21, v20, int32(8506332), v16)
+					v65 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v22, v21, v20, int32(8506351), v16)
 					mBase = m.M
 					v66 = m.ExcPending
 					if v66 != 0 {
@@ -391,7 +391,7 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 							return
 						} else {
 							v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-							if v73 == int32(18519724) {
+							if v73 == int32(18521900) {
 								m.G0 = v16 + int32(16)
 								return
 							} else {

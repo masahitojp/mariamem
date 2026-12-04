@@ -68,15 +68,15 @@ func F_cli_use_result(m *base.Module, l0 int32) int32 {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 896, 4)))
 		if v13 != int32(1) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(2014)
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548440, 0, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550616, 0, 4)))
 			v24 = F___stpcpy(m, l0+int32(95), v23)
 			mBase = m.M
 			v27 = F___stpcpy(m, l0+int32(607), v19)
 			mBase = m.M
 			return int32(0)
 		} else {
-			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457484, 0, 4)))
+			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459660, 0, 4)))
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 744, 4)))
 			v38 = F_my_malloc(m, v32<<(uint(int32(2))%32)+int32(96), int32(48))
 			mBase = m.M
@@ -88,7 +88,7 @@ func F_cli_use_result(m *base.Module, l0 int32) int32 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 20, 4))) = v38 + int32(96)
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 944, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 28, 4))) = v45
-					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457488, 0, 4)))
+					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459664, 0, 4)))
 					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 744, 4)))
 					v55 = F_my_malloc(m, v49<<(uint(int32(2))%32)+int32(4), int32(16))
 					mBase = m.M

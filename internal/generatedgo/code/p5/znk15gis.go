@@ -6,7 +6,7 @@ import (
 )
 
 func F__ZNK15Gis_line_string14get_class_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18559080)
+	return int32(18561256)
 }
 func F__ZNK15Gis_line_string4areaEPdPPKc(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
@@ -45,5 +45,5 @@ func F__ZNK15Gis_line_string9dimensionEPjPPKc(m *base.Module, l0 int32, l1 int32
 	return v6
 }
 func F__ZNK15Gis_multi_point14get_class_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18559128)
+	return int32(18561304)
 }

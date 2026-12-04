@@ -19,7 +19,7 @@ func F__ZNK10Field_blob11char_lengthEv(m *base.Module, l0 int32) int32 {
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
 	v5 = v3 - int32(1)
 	if base.Ui32(v5) <= base.Ui32(int32(3)) {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(2))%32))), 16060984, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(2))%32))), 16063112, 4)))
 		v11 = v10
 	} else {
 		v11 = int32(0)
@@ -703,7 +703,7 @@ func F__ZNK10Field_geom21memcpy_field_possibleEPK5Field(m *base.Module, l0 int32
 			return v40 & int32(1)
 		} else {
 			v14 = int32(0)
-			v18 = F___dynamic_cast(m, v7, int32(16950100), int32(17000192), v14)
+			v18 = F___dynamic_cast(m, v7, int32(16952276), int32(17002368), v14)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -778,9 +778,9 @@ func F__ZNK10Field_long15type_limits_intEv(m *base.Module, l0 int32) int32 {
 	_ = v13
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	if v4&int32(32) != 0 {
-		v7 = int32(18767612)
+		v7 = int32(18769788)
 	} else {
-		v7 = int32(18767540)
+		v7 = int32(18769716)
 	}
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 764, 4)))

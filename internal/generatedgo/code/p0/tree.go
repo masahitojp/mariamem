@@ -52,7 +52,7 @@ func F_delete_tree_element(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	_ = v41
 	var v43 int32
 	_ = v43
-	if l1 == int32(18539800) {
+	if l1 == int32(18541976) {
 		return int32(0)
 	} else {
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))

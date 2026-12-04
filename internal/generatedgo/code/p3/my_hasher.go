@@ -83,7 +83,7 @@ func F_my_hasher_hash_num(m *base.Module, l0 int32, l1 int32, l2 int32) {
 func F_my_hasher_mysql5x_hash_num(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	var v6 int32
 	_ = v6
-	F_my_hash_sort_simple(m, l0, int32(18519836), l1, l2)
+	F_my_hash_sort_simple(m, l0, int32(18522012), l1, l2)
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return

@@ -56,10 +56,10 @@ func F__ZL15buf_flush_spacej(m *base.Module, l0 int32, l1 int32) {
 	goto L1
 L1:
 	;
-	v8 = F___pthread_mutex_lock(m, int32(18739396))
+	v8 = F___pthread_mutex_lock(m, int32(18741572))
 	mBase = m.M
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739436, 0, 4)))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739432, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741612, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741608, 0, 4)))
 	v14 = base.I32_rem_u_s(l1, v13)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+v14<<(uint(int32(2))%32))), 0, 4)))
 	if v18 != 0 {
@@ -88,7 +88,7 @@ L3:
 	}
 L4:
 	;
-	v68 = F___pthread_mutex_unlock(m, int32(18739396))
+	v68 = F___pthread_mutex_unlock(m, int32(18741572))
 	mBase = m.M
 	goto L2
 L5:
@@ -442,7 +442,7 @@ L11:
 	;
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
 	v33 = int32(0)
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18630892, 8, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18633068, 8, 4)))
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 4)))
 	if v42 == v33 {
 		v132 = v33
@@ -493,7 +493,7 @@ L18:
 	goto L19
 L19:
 	;
-	v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 48, 4)))
 	v73 = v42
 	v77 = int32(1)
@@ -2523,7 +2523,7 @@ func F__ZL15send_user_statsP3THDP7st_hashP5TABLE(m *base.Module, l0 int32, l1 in
 	var v263 int32
 	_ = v263
 	v4 = int32(0)
-	v8 = F___pthread_mutex_lock(m, int32(27404380))
+	v8 = F___pthread_mutex_lock(m, int32(27406556))
 	mBase = m.M
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 	if v9 == v4 {
@@ -2533,7 +2533,7 @@ func F__ZL15send_user_statsP3THDP7st_hashP5TABLE(m *base.Module, l0 int32, l1 in
 	}
 L1:
 	;
-	v13 = F___pthread_mutex_unlock(m, int32(27404380))
+	v13 = F___pthread_mutex_unlock(m, int32(27406556))
 	mBase = m.M
 	return int32(0)
 L2:
@@ -2545,7 +2545,7 @@ L3:
 	goto L5
 L4:
 	;
-	v263 = F___pthread_mutex_unlock(m, int32(27404380))
+	v263 = F___pthread_mutex_unlock(m, int32(27406556))
 	mBase = m.M
 	return int32(1)
 L5:
@@ -2558,7 +2558,7 @@ L5:
 	}
 L6:
 	;
-	v259 = F___pthread_mutex_unlock(m, int32(27404380))
+	v259 = F___pthread_mutex_unlock(m, int32(27406556))
 	mBase = m.M
 	return int32(0)
 L7:
@@ -2566,7 +2566,7 @@ L7:
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 116, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4)))
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 772, 4)))
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 48, 4)))
 	v38 = m.T0[v37].(func(*base.Module, int32, int32, int32, int32) int32)(m, v32, v30, v33, v35)
@@ -3031,13 +3031,13 @@ func F__ZL15xdes_get_offsetPKh(m *base.Module, l0 int32) int32 {
 	_ = v29
 	var v35 int32
 	_ = v35
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619108, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621284, 0, 4)))
 	if base.Ui32(int32(14)) <= base.Ui32(v6) {
 		v10 = int32(64)
 	} else {
 		v10 = int32(base.Ui32(int32(1048576)) >> (uint(v6) % 32))
 	}
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v15 = (int32(0) - v13) & l0
 	v27 = base.I32_div_u_s(l0-v15-int32(150), int32(base.Ui32(v10<<(uint(int32(1))%32)+int32(6))>>(uint(int32(3))%32))+int32(24))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4)))

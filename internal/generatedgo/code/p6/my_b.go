@@ -988,7 +988,7 @@ L35:
 	;
 	v155 = int32(1)
 	v156 = v129 - v155
-	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v161 = v159 + v155
 	v163 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161+v150)), 0, 1))))
 	if v163&int32(4) != 0 {
@@ -1071,7 +1071,7 @@ L46:
 	;
 	v253 = int32(1)
 	v254 = v226 + v253
-	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v256 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v258 = v256 + v253
 	v260 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v258+v250)), 0, 1))))
 	if v260&int32(4) != 0 {
@@ -1263,7 +1263,7 @@ L69:
 	goto L70
 L70:
 	;
-	v365 = F__my_b_write(m, l0, int32(8714154), int32(1))
+	v365 = F__my_b_write(m, l0, int32(8714309), int32(1))
 	mBase = m.M
 	v366 = m.ExcPending
 	if v366 != 0 {
@@ -1437,7 +1437,7 @@ L97:
 	goto L98
 L98:
 	;
-	v453 = F__my_b_write(m, l0, int32(8714125), int32(2))
+	v453 = F__my_b_write(m, l0, int32(8714280), int32(2))
 	mBase = m.M
 	v454 = m.ExcPending
 	if v454 != 0 {
@@ -1472,7 +1472,7 @@ L103:
 	goto L104
 L104:
 	;
-	v494 = F__my_b_write(m, l0, int32(8714154), int32(1))
+	v494 = F__my_b_write(m, l0, int32(8714309), int32(1))
 	mBase = m.M
 	v495 = m.ExcPending
 	if v495 != 0 {

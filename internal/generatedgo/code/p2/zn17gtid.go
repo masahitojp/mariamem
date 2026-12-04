@@ -208,7 +208,7 @@ func F__ZN17Gtid_index_writer5closeEv(m *base.Module, l0 int32) {
 	_ = v326
 	var v327 int32
 	_ = v327
-	v11 = F___pthread_mutex_lock(m, int32(27749188))
+	v11 = F___pthread_mutex_lock(m, int32(27751364))
 	mBase = m.M
 	v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 640, 1))))
 	if v12 != 0 {
@@ -218,7 +218,7 @@ func F__ZN17Gtid_index_writer5closeEv(m *base.Module, l0 int32) {
 	}
 L1:
 	;
-	v265 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749184, 0, 4)))
+	v265 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751360, 0, 4)))
 	if v265 == int32(0) {
 		goto L56
 	} else {
@@ -272,7 +272,7 @@ L9:
 	;
 	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 0, 4)))
-	v126 = m.T0[v125].(func(*base.Module, int32, int32) int32)(m, l0, int32(8654136))
+	v126 = m.T0[v125].(func(*base.Module, int32, int32) int32)(m, l0, int32(8654155))
 	mBase = m.M
 	v127 = m.ExcPending
 	if v127 != 0 {
@@ -600,7 +600,7 @@ L56:
 	v306 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 642, 1))) = uint8(v306)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 612, 4))) = v306
-	v311 = F___pthread_mutex_unlock(m, int32(27749188))
+	v311 = F___pthread_mutex_unlock(m, int32(27751364))
 	mBase = m.M
 	v312 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 640, 1))))
 	if v312 != 0 {
@@ -618,7 +618,7 @@ L57:
 L58:
 	;
 	v287 = v265
-	v294 = int32(27749184)
+	v294 = int32(27751360)
 	goto L60
 L59:
 	;
@@ -686,7 +686,7 @@ L68:
 	;
 	v320 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v321 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v320)), 0, 4)))
-	v322 = m.T0[v321].(func(*base.Module, int32, int32) int32)(m, l0, int32(8579109))
+	v322 = m.T0[v321].(func(*base.Module, int32, int32) int32)(m, l0, int32(8579128))
 	mBase = m.M
 	v323 = m.ExcPending
 	if v323 != 0 {

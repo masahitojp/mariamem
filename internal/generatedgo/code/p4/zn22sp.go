@@ -6,10 +6,10 @@ import (
 )
 
 func F__ZN22sp_instr_cclose_by_ref12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769348)
+	return int32(18771524)
 }
 func F__ZN22sp_instr_cfetch_by_ref12get_psi_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18769360)
+	return int32(18771536)
 }
 func F__ZN22sp_instr_cfetch_by_ref5printEP6String(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -55,7 +55,7 @@ func F__ZN22sp_instr_cfetch_by_ref5printEP6String(m *base.Module, l0 int32, l1 i
 		return
 	} else {
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
-		F__ZNK8sp_instr27print_cmd_and_array_elementEP6StringRK25st_mysql_const_lex_stringS4_S4_jm(m, l0, l1, int32(17029224), v13, v15, int32(0))
+		F__ZNK8sp_instr27print_cmd_and_array_elementEP6StringRK25st_mysql_const_lex_stringS4_S4_jm(m, l0, l1, int32(17031400), v13, v15, int32(0))
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {

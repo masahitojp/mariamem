@@ -84,7 +84,7 @@ func F__Z27initialize_data_type_pluginPv(m *base.Module, l0 int32) int32 {
 			} else {
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v25
-				F__Z15sql_print_errorPKcz(m, int32(8837669), v7)
+				F__Z15sql_print_errorPKcz(m, int32(8839399), v7)
 				mBase = m.M
 				v29 = m.ExcPending
 				if v29 != 0 {
@@ -263,7 +263,7 @@ L9:
 L10:
 	;
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559856, 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562032, 0, 4)))
 	v30 = m.T0[v29].(func(*base.Module, int32, int32, int32) int32)(m, v27, l0, l1)
 	mBase = m.M
 	v33 = m.ExcPending
@@ -304,7 +304,7 @@ L15:
 L16:
 	;
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559860, 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562036, 0, 4)))
 	v47 = m.T0[v46].(func(*base.Module, int32, int32, int32) int32)(m, v44, l0, l1)
 	mBase = m.M
 	v48 = m.ExcPending
@@ -342,7 +342,7 @@ L20:
 L21:
 	;
 	v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559864, 0, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562040, 0, 4)))
 	v62 = m.T0[v61].(func(*base.Module, int32, int32, int32) int32)(m, v59, l0, l1)
 	mBase = m.M
 	v63 = m.ExcPending
@@ -402,7 +402,7 @@ L29:
 L30:
 	;
 	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559868, 0, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562044, 0, 4)))
 	v86 = m.T0[v85].(func(*base.Module, int32, int32, int32) int32)(m, v83, l0, l1)
 	mBase = m.M
 	v87 = m.ExcPending
@@ -447,7 +447,7 @@ L35:
 L36:
 	;
 	v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559872, 0, 4)))
+	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562048, 0, 4)))
 	v105 = m.T0[v104].(func(*base.Module, int32, int32, int32) int32)(m, v102, l0, l1)
 	mBase = m.M
 	v106 = m.ExcPending
@@ -492,7 +492,7 @@ L41:
 L42:
 	;
 	v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559876, 0, 4)))
+	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562052, 0, 4)))
 	v124 = m.T0[v123].(func(*base.Module, int32, int32, int32) int32)(m, v121, l0, l1)
 	mBase = m.M
 	v125 = m.ExcPending
@@ -537,7 +537,7 @@ L47:
 L48:
 	;
 	v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559880, 0, 4)))
+	v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562056, 0, 4)))
 	v143 = m.T0[v142].(func(*base.Module, int32, int32, int32) int32)(m, v140, l0, l1)
 	mBase = m.M
 	v144 = m.ExcPending
@@ -575,7 +575,7 @@ L52:
 L53:
 	;
 	v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559884, 0, 4)))
+	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562060, 0, 4)))
 	v158 = m.T0[v157].(func(*base.Module, int32, int32, int32) int32)(m, v155, l0, l1)
 	mBase = m.M
 	v159 = m.ExcPending
@@ -609,7 +609,7 @@ L57:
 L58:
 	;
 	v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2420, 4)))
-	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559888, 0, 4)))
+	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18562064, 0, 4)))
 	v173 = m.T0[v172].(func(*base.Module, int32, int32, int32) int32)(m, v170, l0, l1)
 	mBase = m.M
 	v174 = m.ExcPending
@@ -744,7 +744,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8705966), int32(1336))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706121), int32(1336))
 	mBase = m.M
 	v159 = m.ExcPending
 	if v159 != 0 {

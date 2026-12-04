@@ -93,7 +93,7 @@ func F__ZN14sp_instr_cpush9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int32,
 						v49 = v32
 						return v49
 					} else {
-						v42 = F__ZL22mysql_sql_stmt_executeP3THDRK13Lex_ident_sysPKcbP13select_resultPP18Server_side_cursor(m, l1, v19+int32(4836), int32(8756301), int32(1), v11+int32(32), v11+int32(72))
+						v42 = F__ZL22mysql_sql_stmt_executeP3THDRK13Lex_ident_sysPKcbP13select_resultPP18Server_side_cursor(m, l1, v19+int32(4836), int32(8756596), int32(1), v11+int32(32), v11+int32(72))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {
@@ -128,7 +128,7 @@ func F__ZN14sp_instr_cpushD0Ev(m *base.Module, l0 int32) {
 	var v17 int32
 	_ = v17
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(17032996)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(17035172)
 	F__ZN9sp_cursor7destroyEv(m, l0+int32(104))
 	mBase = m.M
 	v9 = m.ExcPending

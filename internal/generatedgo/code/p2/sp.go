@@ -12710,7 +12710,7 @@ func F_sp_4096_mod_exp_81(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 			mBase = m.M
 			F_sp_4096_mont_reduce_81(m, v493, l3, v449)
 			mBase = m.M
-			v500 = int32(15988976)
+			v500 = int32(15991104)
 			v502 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v485<<(uint(v488)%32)+v500)), 0, 4)))
 			v506 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v489+v500)), 0, 4)))
 			v510 = v502&v84 + v506&v495
@@ -12743,7 +12743,7 @@ func F_sp_4096_mod_exp_81(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 			mBase = m.M
 			F_sp_4096_mont_reduce_81(m, v493, l3, v449)
 			mBase = m.M
-			v500 = int32(15988976)
+			v500 = int32(15991104)
 			v502 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v485<<(uint(v488)%32)+v500)), 0, 4)))
 			v506 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v489+v500)), 0, 4)))
 			v510 = v502&v84 + v506&v495

@@ -159,7 +159,7 @@ L17:
 	goto L16
 L18:
 	;
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v48 == int32(0) {
 		goto L17
 	} else {
@@ -169,7 +169,7 @@ L19:
 	;
 	v52 = F_malloc_usable_size(m, v44)
 	mBase = m.M
-	v55 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v52))
+	v55 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v52))
 	goto L17
 }
 func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {

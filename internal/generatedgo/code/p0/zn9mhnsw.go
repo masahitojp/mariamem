@@ -22,7 +22,7 @@ func F__ZN9MHNSW_Trx21do_savepoint_rollbackEP3THDPv(m *base.Module, l0 int32, l1
 	_ = v17
 	var v18 int32
 	_ = v18
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18631920, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18634096, 0, 4)))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v4<<(uint(int32(5))%32))), 7552, 4)))
 	goto L1
 L1:

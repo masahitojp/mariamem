@@ -98,15 +98,15 @@ func F__ZNK15Field_datetimef18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_in
 		} else {
 			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 			if v19 != 0 {
-				if v45 == int32(18767816) {
+				if v45 == int32(18769992) {
 					v53 = int32(2)
 				} else {
 					v53 = int32(4)
 				}
 				v54 = v53
 			} else {
-				if v45 != int32(18767792) {
-					if v45 == int32(18767816) {
+				if v45 != int32(18769968) {
+					if v45 == int32(18769992) {
 						v53 = int32(2)
 					} else {
 						v53 = int32(4)
@@ -204,7 +204,7 @@ func F__ZNK15Field_varstring13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Mod
 	v7 = m.G0
 	v9 = v7 - int32(32)
 	m.G0 = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(18521900)
 	v13, v13__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v9, int32(12), v13, v13__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 2))) = uint16(v6)

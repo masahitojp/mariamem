@@ -377,7 +377,7 @@ L10:
 	;
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 0, 4)))
-	v56 = m.T0[v55].(func(*base.Module, int32, int32) int32)(m, l0, int32(8621516))
+	v56 = m.T0[v55].(func(*base.Module, int32, int32) int32)(m, l0, int32(8621535))
 	mBase = m.M
 	v57 = m.ExcPending
 	if v57 != 0 {
@@ -540,7 +540,7 @@ L35:
 	;
 	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 0, 4)))
-	v155 = m.T0[v154].(func(*base.Module, int32, int32) int32)(m, l0, int32(8654136))
+	v155 = m.T0[v154].(func(*base.Module, int32, int32) int32)(m, l0, int32(8654155))
 	mBase = m.M
 	v156 = m.ExcPending
 	if v156 != 0 {
@@ -820,7 +820,7 @@ L73:
 	goto L74
 L74:
 	;
-	v250 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412608, 0, 4)))
+	v250 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414784, 0, 4)))
 	v254 = F_my_malloc(m, v245<<(uint(int32(4))%32), int32(0))
 	mBase = m.M
 	v255 = m.ExcPending
@@ -994,7 +994,7 @@ L103:
 	;
 	v377 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v378 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v377)), 0, 4)))
-	v379 = m.T0[v378].(func(*base.Module, int32, int32) int32)(m, l0, int32(8621560))
+	v379 = m.T0[v378].(func(*base.Module, int32, int32) int32)(m, l0, int32(8621579))
 	mBase = m.M
 	v380 = m.ExcPending
 	if v380 != 0 {

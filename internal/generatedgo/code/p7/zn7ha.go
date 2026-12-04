@@ -328,7 +328,7 @@ func F__ZN7ha_tina12encode_quoteEPKh(m *base.Module, l0 int32) int32 {
 	v11 = m.G0
 	v13 = v11 - int32(1072)
 	m.G0 = v13
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = int32(18521900)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4))) = v2
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 8))) = int64(4398046512128)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 2))) = uint16(v2)
@@ -1491,7 +1491,7 @@ L42:
 L43:
 	;
 	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v131)), 0, 4)))
-	v139 = F_fn_format(m, v10, v135, int32(8951523), int32(8749624), int32(6))
+	v139 = F_fn_format(m, v10, v135, int32(8953159), int32(8749849), int32(6))
 	mBase = m.M
 	v140 = m.ExcPending
 	if v140 != 0 {

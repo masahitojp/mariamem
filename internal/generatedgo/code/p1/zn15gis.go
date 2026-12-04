@@ -222,7 +222,7 @@ L14:
 	goto L15
 L15:
 	;
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519876, 0, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522052, 0, 4)))
 	v78 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 1))))
 	v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77+v78)), 1, 1))))
 	if v80&int32(8) == int32(0) {
@@ -284,7 +284,7 @@ L23:
 	goto L1
 L24:
 	;
-	F__ZN15Gis_read_stream13set_error_msgEPKc(m, l1, int32(8767458))
+	F__ZN15Gis_read_stream13set_error_msgEPKc(m, l1, int32(8767753))
 	mBase = m.M
 	v117 = m.ExcPending
 	if v117 != 0 {

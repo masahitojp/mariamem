@@ -1578,10 +1578,10 @@ func F__ZN5mtr_t18commit_log_releaseEv(m *base.Module, l0 int32) {
 	_ = v81
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 6, 1))))
 	if v4&int32(16) != 0 {
-		v7 = int32(27744040)
+		v7 = int32(27746216)
 		for {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 			v19 = int32(1)
 			v23 = v18 & int32(2147483647)
 			if v23 != v19 {
@@ -1616,10 +1616,10 @@ func F__ZN5mtr_t18commit_log_releaseEv(m *base.Module, l0 int32) {
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 6, 1))) = uint8(v81)
 		return
 	} else {
-		v43 = int32(27744040)
+		v43 = int32(27746216)
 		for {
-			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
-			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
+			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 			v55 = int32(1)
 			v59 = v54 & int32(2147483647)
 			if v59 != v55 {

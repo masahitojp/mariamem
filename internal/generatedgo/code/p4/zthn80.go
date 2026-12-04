@@ -18,7 +18,7 @@ func F__ZThn80_N26Item_user_var_as_out_param19load_data_set_valueEP3THDPKcjPK15L
 	_ = v13
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
-	v10 = F__Z11update_hashP14user_var_entrybPvmPK12Type_handlerPK15charset_info_st(m, v6, int32(0), l2, l3, int32(18767948), v9)
+	v10 = F__Z11update_hashP14user_var_entrybPvmPK12Type_handlerPK15charset_info_st(m, v6, int32(0), l2, l3, int32(18770124), v9)
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {

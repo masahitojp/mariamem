@@ -146,5 +146,5 @@ func F_VerifyClientSuite(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	return v217&int32(1) ^ int32(1)
 }
 func F_get_client_errmsgs(m *base.Module, l0 int32) int32 {
-	return int32(18548384)
+	return int32(18550560)
 }

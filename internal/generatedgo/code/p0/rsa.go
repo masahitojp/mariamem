@@ -111,7 +111,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 116, 4))) = v47
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v47
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 360, 4))) = v11 + int32(14)
-				v70 = F_GetASN_Items(m, int32(15940272), v46, int32(15), int32(1), l0, v11+int32(8), l1)
+				v70 = F_GetASN_Items(m, int32(15942400), v46, int32(15), int32(1), l0, v11+int32(8), l1)
 				mBase = m.M
 				if v70 != 0 {
 					v91 = v70
@@ -129,7 +129,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 							if int32(base.Ui32(int32(75))>>(uint(v77)%32))&int32(1) == int32(0) {
 								v91 = v74
 							} else {
-								v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77+int32(15940988))), 0, 1))))
+								v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77+int32(15943116))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v88
 								v91 = int32(0)
 							}
@@ -181,7 +181,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 							if int32(base.Ui32(int32(75))>>(uint(v107)%32))&int32(1) == int32(0) {
 								v129 = v104
 							} else {
-								v118 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15940996))), 0, 1))))
+								v118 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15943124))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v118
 								v122 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 14, 2))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v122
@@ -304,7 +304,7 @@ L2:
 	}
 L3:
 	;
-	v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(15987160))), 0, 1))))
+	v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(15989288))), 0, 1))))
 	v21 = int32(0)
 	v29 = m.G0
 	v31 = v29 - int32(1024)

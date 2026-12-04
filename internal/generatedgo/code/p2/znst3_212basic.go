@@ -181,12 +181,12 @@ func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmm
 						if v26 != int32(10) {
 							if v47 == int32(0) {
 							} else {
-								v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+								v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 								if v86 == int32(0) {
 								} else {
 									v90 = F_malloc_usable_size(m, v47)
 									mBase = m.M
-									v93 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v90))
+									v93 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v90))
 								}
 							}
 							F_dlfree(m, v47)

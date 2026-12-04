@@ -185,7 +185,7 @@ func F__ZN5trx_t4freeEv(m *base.Module, l0 int32) {
 L1:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1472, 4))) = int32(0)
-	v19 = base.AtomicRmwAdd32(m, int32(36), int32(18739840), v14)
+	v19 = base.AtomicRmwAdd32(m, int32(36), int32(18742016), v14)
 	goto L3
 L2:
 	;
@@ -199,7 +199,7 @@ L3:
 L4:
 	;
 	v27 = int32(0)
-	v31 = base.AtomicRmwCmpxchg32(m, int32(18637760), v27, v27, int32(2147483647))
+	v31 = base.AtomicRmwCmpxchg32(m, int32(18639936), v27, v27, int32(2147483647))
 	goto L8
 L5:
 	;
@@ -219,7 +219,7 @@ L10:
 	goto L7
 L11:
 	;
-	F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(18637760))
+	F__ZN9srw_lock_ILb1EE7wr_waitEv(m, int32(18639936))
 	mBase = m.M
 	v38 = m.ExcPending
 	if v38 != 0 {
@@ -232,10 +232,10 @@ L12:
 	goto L13
 L13:
 	;
-	v39 = int32(18637700)
+	v39 = int32(18639876)
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637700, 0, 4)))
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637696, 0, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639876, 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639872, 0, 4)))
 	if base.Ui32(v40+int32(1)) < base.Ui32((v44-v46)>>(uint(int32(4))%32)) {
 		goto L16
 	} else {
@@ -249,8 +249,8 @@ L15:
 	goto L13
 L16:
 	;
-	v51 = int32(18637712)
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637712, 0, 4)))
+	v51 = int32(18639888)
+	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639888, 0, 4)))
 	v53 = int32(4)
 	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52-v53)), 0, 4)))
 	v58 = v46 + v40<<(uint(v53)%32)
@@ -260,14 +260,14 @@ L16:
 	v65 = int32(8)
 	v68 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, v44-v65, int32(0), 8)))))
 	atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, v58, int32(8), 8))), uint64(v68))
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637708, 0, 4)))
+	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639884, 0, 4)))
 	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
-	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637712, 0, 4)))
+	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639888, 0, 4)))
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78-v53)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72+v73<<(uint(int32(2))%32))), 0, 4))) = v81
 	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 68, 4))) = v83
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637700, 0, 4)))
+	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639876, 0, 4)))
 	v89 = v86
 	goto L18
 L17:
@@ -276,14 +276,14 @@ L17:
 	goto L18
 L18:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637700, 0, 4))) = v89 - int32(16)
-	v93 = int32(18637712)
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637712, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637712, 0, 4))) = v95 - int32(4)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639876, 0, 4))) = v89 - int32(16)
+	v93 = int32(18639888)
+	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639888, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639888, 0, 4))) = v95 - int32(4)
 	goto L19
 L19:
 	;
-	v99 = int32(18637760)
+	v99 = int32(18639936)
 	goto L23
 L20:
 	;
@@ -293,8 +293,8 @@ L22:
 	goto L20
 L23:
 	;
-	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637760, 4, 4)))
-	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18637760, 0, 4)))
+	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
+	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 0, 4)))
 	v111 = int32(1)
 	v115 = v110 & int32(2147483647)
 	if v115 != v111 {
@@ -361,7 +361,7 @@ L34:
 	goto L32
 L35:
 	;
-	v135 = int32(18637888)
+	v135 = int32(18640064)
 	v136 = F___pthread_mutex_lock(m, v135)
 	mBase = m.M
 	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))

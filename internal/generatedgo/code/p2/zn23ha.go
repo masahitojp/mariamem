@@ -165,7 +165,7 @@ func F__ZN23ha_innobase_inplace_ctxD2Ev(m *base.Module, l0 int32) int32 {
 	var v307 int32
 	_ = v307
 	v9 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16872152)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16874328)
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 	if v12 != 0 {
 		goto L1
@@ -195,7 +195,7 @@ L5:
 	goto L4
 L6:
 	;
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v16 == int32(0) {
 		goto L5
 	} else {
@@ -205,7 +205,7 @@ L7:
 	;
 	v20 = F_malloc_usable_size(m, v12)
 	mBase = m.M
-	v23 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v20))
+	v23 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v20))
 	goto L5
 L8:
 	;
@@ -273,7 +273,7 @@ L18:
 	}
 L19:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822287), int32(8594848), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -508,7 +508,7 @@ L62:
 	goto L61
 L63:
 	;
-	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v162 == int32(0) {
 		goto L62
 	} else {
@@ -518,7 +518,7 @@ L64:
 	;
 	v166 = F_malloc_usable_size(m, v151)
 	mBase = m.M
-	v169 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v166))
+	v169 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v166))
 	goto L62
 L65:
 	;

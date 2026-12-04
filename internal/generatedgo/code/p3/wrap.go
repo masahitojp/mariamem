@@ -54,24 +54,24 @@ func F___wrap_ftruncate(m *base.Module, l0 int32, l1 int64) int32 {
 		}
 	}
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v22 == int32(0) {
 	} else {
 		if v19 != 0 {
 		} else {
-			v26 = F___pthread_mutex_lock(m, int32(18771932))
+			v26 = F___pthread_mutex_lock(m, int32(18774108))
 			mBase = m.M
 			if base.Ui32(int32(4095)) < base.Ui32(l0) {
 			} else {
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0<<(uint(int32(2))%32))), 18871616, 4)))
+				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0<<(uint(int32(2))%32))), 18873792, 4)))
 				if v31 < int32(0) {
 				} else {
 					v35 = v31 * int32(440)
-					v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18829808, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18829808, 8))) = v36 + int64(1)
+					v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18831984, 8)))
+					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18831984, 8))) = v36 + int64(1)
 				}
 			}
-			v42 = F___pthread_mutex_unlock(m, int32(18771932))
+			v42 = F___pthread_mutex_unlock(m, int32(18774108))
 			mBase = m.M
 		}
 	}

@@ -891,7 +891,7 @@ L22:
 	}
 L23:
 	;
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v35, int32(0), int32(1478), int32(8547804))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v35, int32(0), int32(1478), int32(8547823))
 	mBase = m.M
 	v130 = m.ExcPending
 	if v130 != 0 {
@@ -1587,7 +1587,7 @@ L108:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 2))) = uint16(v812)
 	v816 = base.I32_div_s(v776-v187, int32(40))
 	v817 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4)))
-	v819 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394480, 0, 4)))
+	v819 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396656, 0, 4)))
 	if v817 != v819 {
 		goto L159
 	} else {
@@ -2011,7 +2011,7 @@ L167:
 	v851 = int32(2)
 	v864 = v835&int32(16) | (int32(base.Ui32(v31)>>(uint(v851)%32))&int32(8) | (v31<<(uint(int32(1))%32)&v851 | v31&int32(64))) | v846
 	v866 = v864 | int32(32)
-	v868 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18543076, 0, 1))))
+	v868 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18545252, 0, 1))))
 	if v868 != 0 {
 		goto L171
 	} else {
@@ -2070,7 +2070,7 @@ L178:
 	goto L179
 L179:
 	;
-	v876 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27393536, 0, 1))))
+	v876 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395712, 0, 1))))
 	if v876 != 0 {
 		goto L180
 	} else {
@@ -2079,7 +2079,7 @@ L179:
 L180:
 	;
 	v877 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4)))
-	v879 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27394480, 0, 4)))
+	v879 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396656, 0, 4)))
 	v882 = base.B2i32(v877 == v879)
 	goto L182
 L181:
@@ -2089,7 +2089,7 @@ L181:
 L182:
 	;
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 132, 1))) = uint8(v882)
-	v886 = int32(8951523)
+	v886 = int32(8953159)
 	v889 = F_fn_format(m, v28+int32(144), l1, v886, v886, int32(260))
 	mBase = m.M
 	v890 = m.ExcPending
@@ -2182,7 +2182,7 @@ func F__ZN8ha_maria7ft_readEPh(m *base.Module, l0 int32, l1 int32) int32 {
 		if v15 != 0 {
 			return int32(0)
 		} else {
-			v16 = int32(27404044)
+			v16 = int32(27406220)
 			v17 = F___pthread_mutex_lock(m, v16)
 			mBase = m.M
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -2328,12 +2328,12 @@ func F__ZN8ha_maria8optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32, l
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 101628, 4))) = int32(65536)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 584, 8))) = v31
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 101544, 4))) = v51 + int32(108)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4))) = int32(8613245)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4))) = int32(8613264)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4))) = l1
 				v62 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 2808, 8))) = v62 | int64(46401536)
-				v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18543572, 0, 4)))
-				v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18543608, 0, 4)))
+				v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18545748, 0, 4)))
+				v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18545784, 0, 4)))
 				v71 = m.T0[v70].(func(*base.Module, int32, int32) int32)(m, l1, v68)
 				mBase = m.M
 				v72 = m.ExcPending
@@ -2406,7 +2406,7 @@ func F__ZN8ha_maria8optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32, l
 								v119 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 8)))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 8))) = v119
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v118
-								F__Z17sql_print_warningPKcz(m, int32(8599705), v9)
+								F__Z17sql_print_warningPKcz(m, int32(8599724), v9)
 								mBase = m.M
 								v124 = m.ExcPending
 								if v124 != 0 {

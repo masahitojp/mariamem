@@ -156,7 +156,7 @@ func F__ZN13Binary_string7reserveEmm(m *base.Module, l0 int32, l1 int32, l2 int3
 				return int32(1)
 			} else {
 				v28 = int32(1)
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412728, 0, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414904, 0, 4)))
 				v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 1))))
 				if v31 == v28 {
 					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))

@@ -40,7 +40,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 96, 4)))
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 104, 4)))
 		if l2 != v21+v22 {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8493797), int32(8704347), int32(237))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8493816), int32(8704502), int32(237))
 			mBase = m.M
 			v51 = m.ExcPending
 			if v51 != 0 {
@@ -58,7 +58,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 				return int32(0)
 			} else {
 				if v28 == int32(0) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660065), int32(8704347), int32(239))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660084), int32(8704502), int32(239))
 					mBase = m.M
 					v56 = m.ExcPending
 					if v56 != 0 {
@@ -71,7 +71,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 				} else {
 					v34 = F___pthread_mutex_unlock(m, l0)
 					mBase = m.M
-					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18737092, 0, 4)))
+					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739268, 0, 4)))
 					if v36 != 0 {
 						base.MemoryFill(m, v28+int32(8), int32(0), v36)
 					} else {
@@ -81,7 +81,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8819449), int32(8704347), int32(234))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821179), int32(8704502), int32(234))
 		mBase = m.M
 		v46 = m.ExcPending
 		if v46 != 0 {
@@ -337,7 +337,7 @@ L29:
 	goto L28
 L30:
 	;
-	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v89 == int32(0) {
 		goto L29
 	} else {
@@ -347,7 +347,7 @@ L31:
 	;
 	v93 = F_malloc_usable_size(m, v79)
 	mBase = m.M
-	v96 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v93))
+	v96 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v93))
 	goto L29
 L32:
 	;

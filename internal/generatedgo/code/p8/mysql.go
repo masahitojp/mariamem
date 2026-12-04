@@ -120,25 +120,25 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 640, 4)))
 	if v12 != 0 {
 		v13 = int32(2058)
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 		if l0 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v13
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548616, 0, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550792, 0, 4)))
 			v30 = F_strcpy(m, l0+int32(95), v29)
 			mBase = m.M
 			v33 = F_strcpy(m, l0+int32(607), v15)
 			mBase = m.M
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27456944, 0, 4))) = v13
-			v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548616, 0, 4)))
-			v48 = F_strcpy(m, int32(27456960), v47)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459120, 0, 4))) = v13
+			v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550792, 0, 4)))
+			v48 = F_strcpy(m, int32(27459136), v47)
 			mBase = m.M
 		}
 		return int32(0)
 	} else {
 		v51 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 628, 4))) = v51
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 944, 4))) = int32(18621416)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 944, 4))) = int32(18623592)
 		v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 780, 4)))
 		v58 = F_my_malloc(m, int32(512), v51)
 		mBase = m.M
@@ -159,19 +159,19 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 					if v172 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16007700)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16009828)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 32, 4))) = v169
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 8, 4))) = v169 + int32(1752)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4))) = v169 + int32(1728)
 						v185 = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 52, 4))) = v185
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18519724)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18521900)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 56, 2))) = uint16(v185)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 44, 8))) = int64(1503238553600)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 432, 4))) = v168
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 428, 4))) = v185
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 408, 8))) = int64(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16826728)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16828904)
 						v200, v200__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v171, int32(2136), v200, v200__h)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 2168, 1))) = uint8(v185)
@@ -194,7 +194,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = v220
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 12, 1))) = uint8(v214)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = int64(1099511627775)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8951523)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8953159)
 							v238 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1041, 1))) = uint8(v238)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1712, 1))) = uint8(v238)
@@ -257,7 +257,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 									return int32(0)
 								}
 							} else {
-								v101 = base.AtomicRmwAdd32(m, int32(0), int32(27477056), int32(1))
+								v101 = base.AtomicRmwAdd32(m, int32(0), int32(27479232), int32(1))
 								F__Z15set_current_thdP3THD(m, v73)
 								mBase = m.M
 								v105 = F__my_thread_var(m)
@@ -280,7 +280,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								v120 = F___pthread_self_internal(m)
 								mBase = m.M
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 10308, 4))) = v120
-								v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519696, 0, 4)))
+								v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 								F_my_get_stack_bounds(m, v73+int32(5428), v117+int32(108), v127)
 								mBase = m.M
 								v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 576, 4)))
@@ -293,7 +293,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								mBase = m.M
 								v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 7160, 4)))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1696, 8))) = int64(1099511627775)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8951523)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8953159)
 								v140 = int32(0)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1041, 1))) = uint8(v140)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1712, 1))) = uint8(v140)
@@ -317,19 +317,19 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								if v172 != 0 {
 									return int32(0)
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16007700)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16009828)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 32, 4))) = v169
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 8, 4))) = v169 + int32(1752)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4))) = v169 + int32(1728)
 									v185 = int32(0)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 52, 4))) = v185
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18519724)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18521900)
 									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 56, 2))) = uint16(v185)
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 44, 8))) = int64(1503238553600)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 432, 4))) = v168
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 428, 4))) = v185
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 408, 8))) = int64(0)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16826728)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16828904)
 									v200, v200__h = 0x0, 0x0
 									base.Simd_p_v128_store(m, v171, int32(2136), v200, v200__h)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 2168, 1))) = uint8(v185)
@@ -352,7 +352,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = v220
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 12, 1))) = uint8(v214)
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = int64(1099511627775)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8951523)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8953159)
 										v238 = int32(0)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1041, 1))) = uint8(v238)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1712, 1))) = uint8(v238)
@@ -365,7 +365,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							v101 = base.AtomicRmwAdd32(m, int32(0), int32(27477056), int32(1))
+							v101 = base.AtomicRmwAdd32(m, int32(0), int32(27479232), int32(1))
 							F__Z15set_current_thdP3THD(m, v73)
 							mBase = m.M
 							v105 = F__my_thread_var(m)
@@ -388,7 +388,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							v120 = F___pthread_self_internal(m)
 							mBase = m.M
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 10308, 4))) = v120
-							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519696, 0, 4)))
+							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 							F_my_get_stack_bounds(m, v73+int32(5428), v117+int32(108), v127)
 							mBase = m.M
 							v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 576, 4)))
@@ -401,7 +401,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							mBase = m.M
 							v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 7160, 4)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1696, 8))) = int64(1099511627775)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8951523)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8953159)
 							v140 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1041, 1))) = uint8(v140)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1712, 1))) = uint8(v140)
@@ -425,19 +425,19 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							if v172 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16007700)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16009828)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 32, 4))) = v169
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 8, 4))) = v169 + int32(1752)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4))) = v169 + int32(1728)
 								v185 = int32(0)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 52, 4))) = v185
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18521900)
 								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 56, 2))) = uint16(v185)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 44, 8))) = int64(1503238553600)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 432, 4))) = v168
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 428, 4))) = v185
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 408, 8))) = int64(0)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16826728)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16828904)
 								v200, v200__h = 0x0, 0x0
 								base.Simd_p_v128_store(m, v171, int32(2136), v200, v200__h)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 2168, 1))) = uint8(v185)
@@ -460,7 +460,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = v220
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 12, 1))) = uint8(v214)
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = int64(1099511627775)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8951523)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8953159)
 									v238 = int32(0)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1041, 1))) = uint8(v238)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1712, 1))) = uint8(v238)
@@ -526,7 +526,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								return int32(0)
 							}
 						} else {
-							v101 = base.AtomicRmwAdd32(m, int32(0), int32(27477056), int32(1))
+							v101 = base.AtomicRmwAdd32(m, int32(0), int32(27479232), int32(1))
 							F__Z15set_current_thdP3THD(m, v73)
 							mBase = m.M
 							v105 = F__my_thread_var(m)
@@ -549,7 +549,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							v120 = F___pthread_self_internal(m)
 							mBase = m.M
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 10308, 4))) = v120
-							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519696, 0, 4)))
+							v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 							F_my_get_stack_bounds(m, v73+int32(5428), v117+int32(108), v127)
 							mBase = m.M
 							v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 576, 4)))
@@ -562,7 +562,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							mBase = m.M
 							v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 7160, 4)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1696, 8))) = int64(1099511627775)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8951523)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8953159)
 							v140 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1041, 1))) = uint8(v140)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1712, 1))) = uint8(v140)
@@ -586,19 +586,19 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							if v172 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16007700)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16009828)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 32, 4))) = v169
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 8, 4))) = v169 + int32(1752)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4))) = v169 + int32(1728)
 								v185 = int32(0)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 52, 4))) = v185
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18519724)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18521900)
 								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 56, 2))) = uint16(v185)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 44, 8))) = int64(1503238553600)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 432, 4))) = v168
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 428, 4))) = v185
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 408, 8))) = int64(0)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16826728)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16828904)
 								v200, v200__h = 0x0, 0x0
 								base.Simd_p_v128_store(m, v171, int32(2136), v200, v200__h)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 2168, 1))) = uint8(v185)
@@ -621,7 +621,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = v220
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 12, 1))) = uint8(v214)
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = int64(1099511627775)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8951523)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8953159)
 									v238 = int32(0)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1041, 1))) = uint8(v238)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1712, 1))) = uint8(v238)
@@ -634,7 +634,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						v101 = base.AtomicRmwAdd32(m, int32(0), int32(27477056), int32(1))
+						v101 = base.AtomicRmwAdd32(m, int32(0), int32(27479232), int32(1))
 						F__Z15set_current_thdP3THD(m, v73)
 						mBase = m.M
 						v105 = F__my_thread_var(m)
@@ -657,7 +657,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 						v120 = F___pthread_self_internal(m)
 						mBase = m.M
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 10308, 4))) = v120
-						v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519696, 0, 4)))
+						v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 						F_my_get_stack_bounds(m, v73+int32(5428), v117+int32(108), v127)
 						mBase = m.M
 						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 576, 4)))
@@ -670,7 +670,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 						mBase = m.M
 						v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 7160, 4)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1696, 8))) = int64(1099511627775)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8951523)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1688, 4))) = int32(8953159)
 						v140 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1041, 1))) = uint8(v140)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 1712, 1))) = uint8(v140)
@@ -694,19 +694,19 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 						if v172 != 0 {
 							return int32(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16007700)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16009828)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 32, 4))) = v169
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 8, 4))) = v169 + int32(1752)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4))) = v169 + int32(1728)
 							v185 = int32(0)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 52, 4))) = v185
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18519724)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 36, 4))) = int32(18521900)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 56, 2))) = uint16(v185)
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 44, 8))) = int64(1503238553600)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 432, 4))) = v168
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 428, 4))) = v185
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 408, 8))) = int64(0)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16826728)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 0, 4))) = int32(16828904)
 							v200, v200__h = 0x0, 0x0
 							base.Simd_p_v128_store(m, v171, int32(2136), v200, v200__h)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 2168, 1))) = uint8(v185)
@@ -729,7 +729,7 @@ func F_mysql_real_connect_local(m *base.Module, l0 int32) int32 {
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = v220
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 12, 1))) = uint8(v214)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1696, 8))) = int64(1099511627775)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8951523)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1688, 4))) = int32(8953159)
 								v238 = int32(0)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1041, 1))) = uint8(v238)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 1712, 1))) = uint8(v238)

@@ -309,7 +309,7 @@ func F__ZNSt3__217__assoc_sub_stateD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v16
 	var v17 int32
 	_ = v17
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963372)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965500)
 	v6 = F__ZNSt3__218condition_variableD2Ev(m, l0+int32(36))
 	mBase = m.M
 	v9 = m.ExcPending
@@ -350,7 +350,7 @@ func F__ZNSt3__217__call_once_proxyB8ne200100INS_5tupleIJOZNS_6locale2id5__getEv
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 0, 4)))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4)))
 	v6 = int32(1)
-	v8 = base.AtomicRmwAdd32(m, int32(0), int32(27462524), v6)
+	v8 = base.AtomicRmwAdd32(m, int32(0), int32(27464700), v6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v8 + v6
 	return
 }

@@ -104,12 +104,12 @@ func F__ZNK10Sp_handler24sp_find_and_drop_routineEP3THDP5TABLEPK23Database_quali
 					if v25 != 0 {
 						return int32(0)
 					} else {
-						v26 = int32(27471064)
+						v26 = int32(27473240)
 						v27 = F___pthread_mutex_lock(m, v26)
 						mBase = m.M
-						v28 = int32(18559224)
-						v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559224, 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559224, 0, 4))) = v30 + int32(1)
+						v28 = int32(18561400)
+						v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4)))
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4))) = v30 + int32(1)
 						v35 = F___pthread_mutex_unlock(m, v26)
 						mBase = m.M
 						v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))

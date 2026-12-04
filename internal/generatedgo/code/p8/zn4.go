@@ -94,12 +94,12 @@ func F__ZN4DateC2EP3THDP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 			if v24 == int32(11) {
 				v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1888, 1))))
 				if v29&int32(4) == int32(0) {
-					v35 = int32(16949736)
+					v35 = int32(16951912)
 				} else {
-					v35 = int32(16949732)
+					v35 = int32(16951908)
 				}
 			} else {
-				v35 = int32(16949732)
+				v35 = int32(16951908)
 			}
 			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4)))
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))

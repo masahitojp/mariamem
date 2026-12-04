@@ -11,7 +11,7 @@ func F_mysql_error(m *base.Module, l0 int32) int32 {
 	if l0 != 0 {
 		v5 = l0 + int32(95)
 	} else {
-		v5 = int32(27456960)
+		v5 = int32(27459136)
 	}
 	return v5
 }
@@ -584,7 +584,7 @@ L2:
 	goto L1
 L3:
 	;
-	v216 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18917104, 0, 4)))
+	v216 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919280, 0, 4)))
 	v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 816, 4)))
 	if v217 != 0 {
 		goto L81
@@ -593,7 +593,7 @@ L3:
 	}
 L4:
 	;
-	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8541680, 0, 1))))
+	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8541699, 0, 1))))
 	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 1))))
 	if v16 == int32(0) {
 		v39 = v15
@@ -607,7 +607,7 @@ L5:
 	goto L6
 L6:
 	;
-	v48 = F_setlocale(m, int32(0), int32(8951523))
+	v48 = F_setlocale(m, int32(0), int32(8953159))
 	mBase = m.M
 	v49 = m.ExcPending
 	if v49 != 0 {
@@ -638,7 +638,7 @@ L9:
 L10:
 	;
 	v24 = v11 + int32(1)
-	v25 = int32(8541681)
+	v25 = int32(8541700)
 	goto L11
 L11:
 	;
@@ -702,7 +702,7 @@ L19:
 	}
 L20:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if v54 != 0 {
 		goto L21
 	} else {
@@ -714,8 +714,8 @@ L21:
 	goto L23
 L22:
 	;
-	v56 = int32(18769992)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v56
+	v56 = int32(18772168)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v56
 	v59 = v56
 	goto L23
 L23:
@@ -739,19 +739,19 @@ L25:
 	}
 L28:
 	;
-	v67 = int32(8808683)
+	v67 = int32(8810413)
 	goto L30
 L29:
 	;
-	v67 = int32(8764423)
+	v67 = int32(8764718)
 	goto L30
 L30:
 	;
 	goto L24
 L56:
 	;
-	v141 = int32(15910440)
-	v143 = int32(8810838)
+	v141 = int32(15912568)
+	v143 = int32(8812568)
 	goto L57
 L57:
 	;
@@ -885,11 +885,11 @@ L76:
 	goto L78
 L77:
 	;
-	v200 = int32(8812189)
+	v200 = int32(8813919)
 	goto L78
 L78:
 	;
-	v202 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27457472, 0, 4)))
+	v202 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459648, 0, 4)))
 	v204 = F_my_strdup(m, v200, int32(16))
 	mBase = m.M
 	v205 = m.ExcPending
@@ -912,7 +912,7 @@ L80:
 	goto L3
 L81:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18917104, 0, 4))) = v217
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919280, 0, 4))) = v217
 	goto L83
 L82:
 	;
@@ -945,7 +945,7 @@ L85:
 	}
 L86:
 	;
-	v229 = F_get_charset_by_name(m, int32(8586040), int32(1040))
+	v229 = F_get_charset_by_name(m, int32(8586059), int32(1040))
 	mBase = m.M
 	v230 = m.ExcPending
 	if v230 != 0 {
@@ -981,7 +981,7 @@ L90:
 	v270 = m.G0
 	v272 = v270 - int32(48)
 	m.G0 = v272
-	v275 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18917104, 0, 4)))
+	v275 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919280, 0, 4)))
 	if v275 != 0 {
 		goto L99
 	} else {
@@ -1000,7 +1000,7 @@ L92:
 	goto L93
 L93:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18917104, 0, 4))) = v216
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919280, 0, 4))) = v216
 	v253 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 656, 4)))
 	if v253 != 0 {
 		v340 = int32(0)
@@ -1017,8 +1017,8 @@ L95:
 	v254 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 820, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = v254
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v243
-	v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v261 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548460, 0, 4)))
+	v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v261 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550636, 0, 4)))
 	F_set_mysql_extended_error(m, l0, int32(2019), v259, v261, v9+int32(16))
 	mBase = m.M
 	v265 = m.ExcPending
@@ -1035,8 +1035,8 @@ L97:
 	v315 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 820, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v315
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v9 + int32(32)
-	v322 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548644, 0, 4)))
-	v324 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18548460, 0, 4)))
+	v322 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
+	v324 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550636, 0, 4)))
 	F_set_mysql_extended_error(m, l0, int32(2019), v322, v324, v9)
 	mBase = m.M
 	v326 = m.ExcPending
@@ -1061,7 +1061,7 @@ L100:
 	goto L101
 L101:
 	;
-	v279 = F_test_if_hard_path(m, int32(8630479))
+	v279 = F_test_if_hard_path(m, int32(8630498))
 	mBase = m.M
 	if v279 == int32(0) {
 		goto L103
@@ -1071,17 +1071,17 @@ L101:
 L102:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272+int32(16))), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 12, 4))) = int32(8824534)
-	v303 = int32(8825485)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 12, 4))) = int32(8826264)
+	v303 = int32(8827215)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 8, 4))) = v303
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 4, 4))) = int32(8630479)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 4, 4))) = int32(8630498)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 0, 4))) = v303
-	v310 = F_strxmov(m, v267, int32(8573857), v272)
+	v310 = F_strxmov(m, v267, int32(8573876), v272)
 	mBase = m.M
 	goto L98
 L103:
 	;
-	v284 = F_is_prefix(m, int32(8630479), int32(8573857))
+	v284 = F_is_prefix(m, int32(8630498), int32(8573876))
 	mBase = m.M
 	if v284 == int32(0) {
 		goto L102
@@ -1094,9 +1094,9 @@ L104:
 L105:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 40, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 36, 4))) = int32(8824534)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 32, 4))) = int32(8825485)
-	v296 = F_strxmov(m, v267, int32(8630479), v272+int32(32))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 36, 4))) = int32(8826264)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v272)), 32, 4))) = int32(8827215)
+	v296 = F_strxmov(m, v267, int32(8630498), v272+int32(32))
 	mBase = m.M
 	goto L98
 L106:

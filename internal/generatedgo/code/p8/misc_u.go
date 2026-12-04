@@ -444,14 +444,14 @@ func F___uselocale(m *base.Module, l0 int32) int32 {
 	_ = v13
 	var v16 int32
 	_ = v16
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
 	if l0 != 0 {
 		if l0 == int32(-1) {
-			v9 = int32(18769992)
+			v9 = int32(18772168)
 		} else {
 			v9 = l0
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770016, 0, 4))) = v9
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v9
 	} else {
 	}
 	v11 = int32(-1)
@@ -460,7 +460,7 @@ func F___uselocale(m *base.Module, l0 int32) int32 {
 	} else {
 		v13 = v11
 	}
-	if v13 == int32(18769992) {
+	if v13 == int32(18772168) {
 		v16 = v11
 	} else {
 		v16 = v13

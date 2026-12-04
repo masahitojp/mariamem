@@ -41,7 +41,7 @@ func F_wolfSSL_DH_2048_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15921360), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15923488), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -98,7 +98,7 @@ func F_wolfSSL_DH_2048_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15921360), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15923488), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {
@@ -211,7 +211,7 @@ func F_wolfSSL_DH_LoadDer(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 52, 1))) = uint8(v39)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 36, 4))) = v18
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 64, 4))) = v18 + int32(2060)
-								v50 = F_GetASN_Items(m, int32(15938576), v27, int32(4), int32(1), l1, v22, l2)
+								v50 = F_GetASN_Items(m, int32(15940704), v27, int32(4), int32(1), l1, v22, l2)
 								mBase = m.M
 								v51 = v50
 							}

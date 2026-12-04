@@ -235,7 +235,7 @@ func F_wolfSSL_PEM_write_X509(m *base.Module, l0 int32, l1 int32) int32 {
 			v35 = v3
 			return v35
 		} else {
-			v10 = F_wolfSSL_BIO_new(m, int32(18530588))
+			v10 = F_wolfSSL_BIO_new(m, int32(18532764))
 			mBase = m.M
 			v13 = m.ExcPending
 			if v13 != 0 {

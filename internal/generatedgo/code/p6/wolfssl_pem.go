@@ -632,7 +632,7 @@ func F_wolfSSL_PEM_read_bio_ECPrivateKey(m *base.Module, l0 int32, l1 int32, l2 
 												v109 = int32(1)
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 68, 1))) = uint8(v109)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 52, 4))) = v70 + int32(15)
-												v119 = F_GetASN_Items(m, int32(15940048), v103, int32(8), v109, v37, v63, v38)
+												v119 = F_GetASN_Items(m, int32(15942176), v103, int32(8), v109, v37, v63, v38)
 												mBase = m.M
 												v121 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 15, 1))))
 												if v121 != v109 {
@@ -822,7 +822,7 @@ func F_wolfSSL_PEM_read_bio_ECPrivateKey(m *base.Module, l0 int32, l1 int32, l2 
 													v109 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 68, 1))) = uint8(v109)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 52, 4))) = v70 + int32(15)
-													v119 = F_GetASN_Items(m, int32(15940048), v103, int32(8), v109, v37, v63, v38)
+													v119 = F_GetASN_Items(m, int32(15942176), v103, int32(8), v109, v37, v63, v38)
 													mBase = m.M
 													v121 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 15, 1))))
 													if v121 != v109 {

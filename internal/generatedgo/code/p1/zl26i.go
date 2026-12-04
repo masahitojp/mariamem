@@ -408,7 +408,7 @@ func F__ZL26i_s_sys_indexes_fill_tableP3THDP10TABLE_LISTP4Item(m *base.Module, l
 	v16 = m.G0
 	v18 = v16 - int32(1168)
 	m.G0 = v18
-	v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744382, 0, 1))))
+	v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27746558, 0, 1))))
 	if v21 == v4 {
 		goto L2
 	} else {
@@ -422,7 +422,7 @@ L2:
 	;
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 16, 4))) = v24
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682754), v18+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v18+int32(16))
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -535,7 +535,7 @@ L16:
 L17:
 	;
 	v97 = int32(0)
-	v101 = base.AtomicRmwCmpxchg32(m, int32(18739648), v97, v97, int32(2147483647))
+	v101 = base.AtomicRmwCmpxchg32(m, int32(18741824), v97, v97, int32(2147483647))
 	goto L21
 L18:
 	;
@@ -591,7 +591,7 @@ L27:
 	goto L26
 L28:
 	;
-	v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739704, 0, 4)))
+	v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741880, 0, 4)))
 	v140 = F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t(m, v18+int32(1064), v58, v139)
 	mBase = m.M
 	v141 = m.ExcPending
@@ -750,15 +750,15 @@ L47:
 	goto L48
 L48:
 	;
-	v258 = int32(18739648)
+	v258 = int32(18741824)
 	goto L52
 L51:
 	;
 	goto L38
 L52:
 	;
-	v268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739648, 4, 4)))
-	v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739648, 0, 4)))
+	v268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
 	v270 = int32(1)
 	v274 = v269 & int32(2147483647)
 	if v274 != v270 {
@@ -844,7 +844,7 @@ L67:
 	goto L65
 L68:
 	;
-	v297 = int32(18739648)
+	v297 = int32(18741824)
 	goto L72
 L71:
 	;
@@ -852,8 +852,8 @@ L71:
 	goto L37
 L72:
 	;
-	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739648, 4, 4)))
-	v308 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739648, 0, 4)))
+	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v308 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
 	v309 = int32(1)
 	v313 = v308 & int32(2147483647)
 	if v313 != v309 {
@@ -947,7 +947,7 @@ L86:
 L87:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = v190
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8519065), v18)
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8519084), v18)
 	mBase = m.M
 	v470 = m.ExcPending
 	if v470 != 0 {
@@ -971,7 +971,7 @@ L90:
 	v347 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v336)), 4, 4)))
 	v348 = F_strlen(m, v346)
 	mBase = m.M
-	v350 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v350 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v351 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347)), 0, 4)))
 	v352 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v351)), 48, 4)))
 	v353 = m.T0[v352].(func(*base.Module, int32, int32, int32, int32) int32)(m, v347, v346, v348, v350)
@@ -1398,7 +1398,7 @@ L148:
 	goto L147
 L149:
 	;
-	v555 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v555 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v555 == int32(0) {
 		goto L148
 	} else {
@@ -1408,7 +1408,7 @@ L150:
 	;
 	v559 = F_malloc_usable_size(m, v551)
 	mBase = m.M
-	v562 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v559))
+	v562 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v559))
 	goto L148
 L151:
 	;
@@ -1460,7 +1460,7 @@ L156:
 L157:
 	;
 	v636 = int32(0)
-	v640 = base.AtomicRmwCmpxchg32(m, int32(18739648), v636, v636, int32(2147483647))
+	v640 = base.AtomicRmwCmpxchg32(m, int32(18741824), v636, v636, int32(2147483647))
 	goto L161
 L158:
 	;

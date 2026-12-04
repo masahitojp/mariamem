@@ -60,8 +60,8 @@ func F__ZN6Schema12find_by_nameERK25st_mysql_const_lex_string(m *base.Module, l0
 	_ = v69
 	var v70 int32
 	_ = v70
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403940, 0, 4)))
-	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18767460, 0, 8)))
+	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
+	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18769636, 0, 8)))
 	v9 = int64(32)
 	v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 108, 4)))
@@ -73,10 +73,10 @@ func F__ZN6Schema12find_by_nameERK25st_mysql_const_lex_string(m *base.Module, l0
 		return int32(0)
 	} else {
 		if v20 == int32(0) {
-			return int32(18767456)
+			return int32(18769632)
 		} else {
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403940, 0, 4)))
-			v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18767472, 0, 8)))
+			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
+			v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18769648, 0, 8)))
 			v33 = int64(32)
 			v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 108, 4)))
@@ -88,11 +88,11 @@ func F__ZN6Schema12find_by_nameERK25st_mysql_const_lex_string(m *base.Module, l0
 				return int32(0)
 			} else {
 				if v44 == int32(0) {
-					return int32(18767468)
+					return int32(18769644)
 				} else {
 					v50 = int32(0)
-					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403940, 0, 4)))
-					v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18767484, 0, 8)))
+					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
+					v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18769660, 0, 8)))
 					v57 = int64(32)
 					v60 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
 					v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 108, 4)))
@@ -106,7 +106,7 @@ func F__ZN6Schema12find_by_nameERK25st_mysql_const_lex_string(m *base.Module, l0
 						if v68 != 0 {
 							v70 = v50
 						} else {
-							v70 = int32(18767480)
+							v70 = int32(18769656)
 						}
 						return v70
 					}
@@ -126,14 +126,14 @@ func F__ZN6Schema12find_impliedEP3THD(m *base.Module, l0 int32) int32 {
 	_ = v16
 	v5 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1880, 8)))
 	if v5&int64(4096) == int64(0) {
-		v10 = int32(18767456)
+		v10 = int32(18769632)
 	} else {
-		v10 = int32(18767480)
+		v10 = int32(18769656)
 	}
 	if v5&int64(512) == int64(0) {
 		v16 = v10
 	} else {
-		v16 = int32(18767468)
+		v16 = int32(18769644)
 	}
 	return v16
 }

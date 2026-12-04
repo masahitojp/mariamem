@@ -322,7 +322,7 @@ L8:
 L9:
 	;
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32*int32(52)+int32(18535264))), 24, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32*int32(52)+int32(18537440))), 24, 4)))
 	v39 = F_sp_read_radix(m, v7, v37, int32(16))
 	mBase = m.M
 	if v39 == int32(0) {

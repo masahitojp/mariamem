@@ -20,7 +20,7 @@ func F__ZN11Json_stringC2EPKc(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v3 + l1
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l1
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v8
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 104, 4)))
@@ -75,7 +75,7 @@ func F__ZN11Json_writer14add_table_nameEPK13st_join_table(m *base.Module, l0 int
 	v4 = m.G0
 	v6 = v4 - int32(32)
 	m.G0 = v6
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = int32(18521900)
 	v10, v10__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v6, int32(12), v10, v10__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 2))) = uint16(v3)
@@ -865,9 +865,9 @@ func F__ZN11Json_writer8add_boolEb(m *base.Module, l0 int32, l1 int32) {
 	var v10 int32
 	_ = v10
 	if l1 != 0 {
-		v5 = int32(8616440)
+		v5 = int32(8616459)
 	} else {
-		v5 = int32(8625626)
+		v5 = int32(8625645)
 	}
 	if l1 != 0 {
 		v8 = int32(4)
@@ -910,7 +910,7 @@ func F__ZN11Json_writer8add_sizeEx(m *base.Module, l0 int32, l1 int64) {
 	m.G0 = v6
 	if l1 <= int64(1023) {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = l1
-		v17 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8664894), v6)
+		v17 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8664913), v6)
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
@@ -930,7 +930,7 @@ func F__ZN11Json_writer8add_sizeEx(m *base.Module, l0 int32, l1 int64) {
 	} else {
 		if base.Ui64(l1) <= base.Ui64(int64(16777215)) {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 8))) = int64(base.Ui64(l1) >> (uint(int64(10)) % 64))
-			v30 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8796396), v6+int32(16))
+			v30 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8796864), v6+int32(16))
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {
@@ -949,7 +949,7 @@ func F__ZN11Json_writer8add_sizeEx(m *base.Module, l0 int32, l1 int64) {
 			}
 		} else {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 8))) = int64(base.Ui64(l1) >> (uint(int64(20)) % 64))
-			v41 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8796191), v6+int32(32))
+			v41 = F_my_snprintf(m, v6+int32(48), int32(64), int32(8796659), v6+int32(32))
 			mBase = m.M
 			v42 = m.ExcPending
 			if v42 != 0 {

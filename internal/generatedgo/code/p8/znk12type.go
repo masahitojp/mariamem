@@ -240,7 +240,7 @@ L5:
 	;
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = v25
-	v35 = F_my_snprintf(m, v10+int32(48)+v22, int32(512)-v22, int32(8856811), v10+int32(32))
+	v35 = F_my_snprintf(m, v10+int32(48)+v22, int32(512)-v22, int32(8858541), v10+int32(32))
 	mBase = m.M
 	v36 = m.ExcPending
 	if v36 != 0 {
@@ -293,7 +293,7 @@ L11:
 	}
 L12:
 	;
-	v63 = F_my_snprintf(m, v57, v54, int32(8890774), int32(0))
+	v63 = F_my_snprintf(m, v57, v54, int32(8892504), int32(0))
 	mBase = m.M
 	v64 = m.ExcPending
 	if v64 != 0 {
@@ -307,7 +307,7 @@ L13:
 L14:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v58
-	v69 = F_my_snprintf(m, v57, v54, int32(8746074), v10+int32(16))
+	v69 = F_my_snprintf(m, v57, v54, int32(8746299), v10+int32(16))
 	mBase = m.M
 	v70 = m.ExcPending
 	if v70 != 0 {

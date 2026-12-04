@@ -45,7 +45,7 @@ func F__ZN10TABLE_LIST14init_one_tableEPK25st_mysql_const_lex_stringS2_S2_13thr_
 	} else {
 		v32 = v31
 	}
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, l0+int32(756), int32(2), base.I32_wrap_i64(v11), base.I32_wrap_i64(v13), v32, int32(1), int32(8595233), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, l0+int32(756), int32(2), base.I32_wrap_i64(v11), base.I32_wrap_i64(v13), v32, int32(1), int32(8595252), int32(2687))
 	mBase = m.M
 	v37 = m.ExcPending
 	if v37 != 0 {

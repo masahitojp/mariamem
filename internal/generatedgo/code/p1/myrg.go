@@ -168,10 +168,10 @@ L15:
 	goto L2
 L16:
 	;
-	v40 = F___pthread_mutex_lock(m, int32(18966428))
+	v40 = F___pthread_mutex_lock(m, int32(18968604))
 	mBase = m.M
-	v41 = int32(27748316)
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748316, 0, 4)))
+	v41 = int32(27750492)
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750492, 0, 4)))
 	v45 = l0 + int32(72)
 	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 4, 4)))
 	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
@@ -182,8 +182,8 @@ L16:
 	}
 L17:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748316, 0, 4))) = v52
-	v57 = F___pthread_mutex_unlock(m, int32(18966428))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750492, 0, 4))) = v52
+	v57 = F___pthread_mutex_unlock(m, int32(18968604))
 	mBase = m.M
 	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(124))), 0, 4)))
 	goto L25
@@ -355,7 +355,7 @@ L7:
 	goto L9
 L8:
 	;
-	v15 = int32(18126872)
+	v15 = int32(18129048)
 	goto L9
 L9:
 	;

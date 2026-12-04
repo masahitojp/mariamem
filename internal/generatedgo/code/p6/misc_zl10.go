@@ -119,8 +119,8 @@ func F__ZL10mhnsw_initPv(m *base.Module, l0 int32) int32 {
 	_ = v14
 	var v15 int32
 	_ = v15
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = int32(18631920)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27547688, 0, 4))) = l0
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = int32(18634096)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27549864, 0, 4))) = l0
 	v8 = F__Z29setup_transaction_participantPv(m, l0)
 	mBase = m.M
 	v11 = m.ExcPending
@@ -131,7 +131,7 @@ func F__ZL10mhnsw_initPv(m *base.Module, l0 int32) int32 {
 			v15 = int32(1)
 			return v15
 		} else {
-			v13 = F__Z28resolve_sysvar_table_optionsP25st_ha_create_table_option(m, int32(18632096))
+			v13 = F__Z28resolve_sysvar_table_optionsP25st_ha_create_table_option(m, int32(18634272))
 			mBase = m.M
 			v14 = m.ExcPending
 			if v14 != 0 {

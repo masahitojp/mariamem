@@ -40,15 +40,15 @@ func F__Z29ddl_log_disable_execute_entryPP23st_ddl_log_memory_entry(m *base.Modu
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 	v9 = int32(3)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 15, 1))) = uint8(v9)
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27498784, 0, 4)))
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27498796, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500960, 0, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500972, 0, 4)))
 	v21 = F_my_pwrite(m, v12, v5+int32(15), int32(1), base.I64_extend_i32_u(v8*v17), int32(20))
 	mBase = m.M
 	v22 = m.ExcPending
 	if v22 != 0 {
 		return
 	} else {
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27498784, 0, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500960, 0, 4)))
 		v26 = F_my_sync(m, v24, int32(16))
 		mBase = m.M
 		v27 = m.ExcPending
@@ -440,7 +440,7 @@ L2:
 L3:
 	;
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	if base.Ui32(int32(base.Ui32(v15)>>(uint(int32(4))%32))) <= base.Ui32(v13) {
 		goto L6
 	} else {
@@ -467,7 +467,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8732182), int32(8703539), int32(1460))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8732407), int32(8703694), int32(1460))
 	mBase = m.M
 	v23 = m.ExcPending
 	if v23 != 0 {
@@ -522,7 +522,7 @@ L13:
 	}
 L14:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8582679), int32(8703539), int32(1469))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8582698), int32(8703694), int32(1469))
 	mBase = m.M
 	v43 = m.ExcPending
 	if v43 != 0 {

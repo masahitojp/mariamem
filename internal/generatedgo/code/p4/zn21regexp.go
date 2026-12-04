@@ -82,12 +82,12 @@ func F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti(m *base.Module, l0 i
 		return
 	} else {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-		v13 = int32(18519724)
+		v13 = int32(18521900)
 		v16 = base.B2i32(l1 == v13)
 		if l1 == v13 {
 			v17 = v13
 		} else {
-			v17 = int32(18484480)
+			v17 = int32(18486656)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v17
 		if l1 == v13 {
@@ -105,7 +105,7 @@ func F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti(m *base.Module, l0 i
 			v37 = int32(0)
 		} else {
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+int32(16))), 0, 4)))
-			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18484496, 0, 4)))
+			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486672, 0, 4)))
 			v37 = base.B2i32(v33 != v35)
 		}
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v37)

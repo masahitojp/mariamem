@@ -24,7 +24,7 @@ func F__ZL29innodb_old_blocks_time_updateP3THDP16st_mysql_sys_varPvPKv(m *base.M
 	} else {
 		v16 = v13
 	}
-	base.AtomicStore64_16(m, int32(18740034), int32(0), v16)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740572, 0, 4))) = v8
+	base.AtomicStore64_16(m, int32(18742210), int32(0), v16)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742748, 0, 4))) = v8
 	return
 }

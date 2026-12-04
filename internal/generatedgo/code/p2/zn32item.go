@@ -506,7 +506,7 @@ func F__ZN32Item_nodeset_func_ancestorbyname10val_nativeEP3THDP6Native(m *base.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 564, 4))) = v23 + v25
 	v29 = base.I32_div_s(v25, int32(24))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 568, 4))) = v29
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4))) = int32(18521900)
 	goto L2
 L1:
 	;
@@ -1597,7 +1597,7 @@ func F__ZN32Item_splocal_assoc_array_element10fix_fieldsEP3THDPP4Item(m *base.Mo
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 152, 4)))
 		if v20 != 0 {
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
-			if v21 == int32(16883924) {
+			if v21 == int32(16886100) {
 				v25 = v20
 			} else {
 				v25 = int32(0)
@@ -1647,7 +1647,7 @@ func F__ZN32Item_splocal_assoc_array_element10fix_fieldsEP3THDPP4Item(m *base.Mo
 							if v53 != 0 {
 								return int32(0)
 							} else {
-								v57 = F___dynamic_cast(m, v52, int32(16277932), int32(16771908), int32(-2))
+								v57 = F___dynamic_cast(m, v52, int32(16280060), int32(16774084), int32(-2))
 								mBase = m.M
 								v58 = m.ExcPending
 								if v58 != 0 {
@@ -1735,7 +1735,7 @@ func F__ZN32Item_splocal_assoc_array_element10fix_fieldsEP3THDPP4Item(m *base.Mo
 					if v53 != 0 {
 						return int32(0)
 					} else {
-						v57 = F___dynamic_cast(m, v52, int32(16277932), int32(16771908), int32(-2))
+						v57 = F___dynamic_cast(m, v52, int32(16280060), int32(16774084), int32(-2))
 						mBase = m.M
 						v58 = m.ExcPending
 						if v58 != 0 {

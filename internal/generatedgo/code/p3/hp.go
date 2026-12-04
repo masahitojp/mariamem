@@ -48,8 +48,8 @@ func F_hp_free(m *base.Module, l0 int32) {
 	_ = v40
 	v2 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 317, 1))))
 	if v2 == int32(0) {
-		v5 = int32(27748296)
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748296, 0, 4)))
+		v5 = int32(27750472)
+		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750472, 0, 4)))
 		v9 = l0 + int32(320)
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4)))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
@@ -64,15 +64,15 @@ func F_hp_free(m *base.Module, l0 int32) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v17
 		} else {
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748296, 0, 4))) = v16
-		v22 = int32(18966456)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750472, 0, 4))) = v16
+		v22 = int32(18968632)
 		v23 = F___pthread_mutex_lock(m, v22)
 		mBase = m.M
-		v24 = int32(18997688)
-		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4)))
+		v24 = int32(18999864)
+		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 		v27 = F_list_delete(m, v26, l0+int32(200))
 		mBase = m.M
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997688, 0, 4))) = v27
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4))) = v27
 		v30 = F___pthread_mutex_unlock(m, v22)
 		mBase = m.M
 		v33 = F_pthread_mutex_destroy(m, l0+int32(212))
@@ -277,7 +277,7 @@ L11:
 L12:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v55
-	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27748308, 0, 4)))
+	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750484, 0, 4)))
 	v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 317, 1))))
 	if v61 != 0 {
 		goto L13

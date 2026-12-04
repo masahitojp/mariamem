@@ -27,7 +27,7 @@ func F__ZL22fast_shutdown_validateP3THDP16st_mysql_sys_varPvP14st_mysql_value(m 
 	var v23 int32
 	_ = v23
 	v6 = int32(1)
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744500, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746676, 0, 4)))
 	v9 = m.T0[v8].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, l1, l2, l3)
 	mBase = m.M
 	v12 = m.ExcPending
@@ -37,7 +37,7 @@ func F__ZL22fast_shutdown_validateP3THDP16st_mysql_sys_varPvP14st_mysql_value(m 
 		if v9 != 0 {
 			v23 = v6
 		} else {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27742736, 0, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744912, 0, 4)))
 			if v14 == int32(0) {
 				v23 = int32(0)
 			} else {
@@ -45,11 +45,11 @@ func F__ZL22fast_shutdown_validateP3THDP16st_mysql_sys_varPvP14st_mysql_value(m 
 				if v17 != 0 {
 					v23 = int32(0)
 				} else {
-					v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619056, 0, 1))))
+					v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621232, 0, 1))))
 					if v19 != 0 {
 						v23 = int32(0)
 					} else {
-						v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27395665, 0, 1))))
+						v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27397841, 0, 1))))
 						if v21 != 0 {
 							v23 = v6
 						} else {

@@ -33,7 +33,7 @@ func F__ZN13Field_decimal7val_intEv(m *base.Module, l0 int32) int64 {
 	m.G0 = v6
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519828, 0, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522004, 0, 4)))
 	v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 139, 1))))
 	if v19 != 0 {
 		v20 = int32(68)
@@ -41,7 +41,7 @@ func F__ZN13Field_decimal7val_intEv(m *base.Module, l0 int32) int64 {
 		v20 = int32(64)
 	}
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16+v20)), 0, 4)))
-	v23 = m.T0[v22].(func(*base.Module, int32, int32, int32, int32, int32, int32) int64)(m, int32(18519724), v9, v10, int32(10), int32(0), v6+int32(12))
+	v23 = m.T0[v22].(func(*base.Module, int32, int32, int32, int32, int32, int32) int64)(m, int32(18521900), v9, v10, int32(10), int32(0), v6+int32(12))
 	mBase = m.M
 	v26 = m.ExcPending
 	if v26 != 0 {

@@ -86,7 +86,7 @@ func F_net_realloc(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v10
 		v12 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 1))) = uint8(v12)
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27401184, 0, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403360, 0, 4)))
 		if base.Ui32(int32(3)) < base.Ui32(v18) {
 			v21 = int32(64)
 		} else {
@@ -101,7 +101,7 @@ func F_net_realloc(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(1)
 		}
 	} else {
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27470968, 0, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473144, 0, 4)))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 		v35 = (l1 + int32(4095)) & int32(-4096)
 		v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 79, 1))))

@@ -102,10 +102,10 @@ func F__ZN20Field_datetime_hires10store_TIMEEPK13st_mysql_time(m *base.Module, l
 		v32 = v29
 	}
 	v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
-	v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v34)<<(uint(int32(3))%32))), 18548192, 8)))
+	v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v34)<<(uint(int32(3))%32))), 18550368, 8)))
 	v39 = base.I64_div_s(v32, v38)
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34<<(uint(int32(2))%32))), 18768048, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34<<(uint(int32(2))%32))), 18770224, 4)))
 	switch v43 - int32(1) {
 	case 0:
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 1))) = uint8(v39)

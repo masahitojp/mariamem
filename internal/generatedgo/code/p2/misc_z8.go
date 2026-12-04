@@ -64,7 +64,7 @@ func F__Z8err_convPcjPKcjPK15charset_info_st(m *base.Module, l0 int32, l1 int32,
 	v11 = v9 - int32(16)
 	m.G0 = v11
 	v14 = l1 - int32(1)
-	if l4 == int32(18519724) {
+	if l4 == int32(18521900) {
 		goto L2
 	} else {
 		goto L3
@@ -85,7 +85,7 @@ L3:
 	goto L4
 L4:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 104, 4)))
 	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 20, 4)))
 	v81 = F_my_convert_using_func(m, l0, v14, v75, int32(10838), l2, l3, l4, v78, v11+int32(12))
@@ -177,7 +177,7 @@ L17:
 L18:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v38
-	v56 = F_my_snprintf(m, v29, int32(5), int32(8721434), v11)
+	v56 = F_my_snprintf(m, v29, int32(5), int32(8721659), v11)
 	mBase = m.M
 	v59 = m.ExcPending
 	if v59 != 0 {

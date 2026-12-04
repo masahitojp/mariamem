@@ -46,7 +46,7 @@ func F_my_ci_get_id_uca(m *base.Module, l0 int32, l1 int32) int32 {
 		if v3&int32(-2048) != int32(2048) {
 			v33 = v3
 		} else {
-			v17 = int32(base.Ui32(v3)>>(uint(int32(3))%32))&int32(31)*int32(20) + int32(18422288)
+			v17 = int32(base.Ui32(v3)>>(uint(int32(3))%32))&int32(31)*int32(20) + int32(18424464)
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4, 4)))
 			if v18 == int32(0) {
 				v30 = v3

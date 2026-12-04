@@ -13809,7 +13809,7 @@ L36:
 	goto L37
 L37:
 	;
-	v192 = int32(15988896)
+	v192 = int32(15991024)
 	v193 = int32(0)
 	v194 = base.Simd_p_i32x4_extract_lane(v170, v170__h, v193)
 	v199 = int32(1)
@@ -13888,7 +13888,7 @@ L40:
 	goto L30
 L41:
 	;
-	v436 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v131)>>(uint(v412)%32))&int32(15)+int32(15988896))), 0, 1))))
+	v436 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v131)>>(uint(v412)%32))&int32(15)+int32(15991024))), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v413)), 0, 1))) = uint8(v436)
 	v439 = v413 + int32(1)
 	if base.Ui32(int32(3)) < base.Ui32(v412) {
@@ -13913,7 +13913,7 @@ L44:
 	goto L45
 L45:
 	;
-	v518 = int32(15988896)
+	v518 = int32(15991024)
 	v519 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v498)), 0, 4)))
 	v520 = int32(15)
 	v523 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v518+v519&v520)), 0, 1))))

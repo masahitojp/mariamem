@@ -140,11 +140,11 @@ func F__ZN11fil_space_t10reopen_allEv(m *base.Module) {
 	v6 = m.G0
 	v8 = v6 - int32(16)
 	m.G0 = v8
-	v10 = int32(18739476)
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739476, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739476, 0, 4))) = v12 + int32(1)
-	v17 = int32(18739480)
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739480, 0, 4)))
+	v10 = int32(18741652)
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741652, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741652, 0, 4))) = v12 + int32(1)
+	v17 = int32(18741656)
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741656, 0, 4)))
 	if v18 != v17 {
 		goto L1
 	} else {
@@ -160,12 +160,12 @@ L2:
 	goto L3
 L3:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739476, 0, 4))) = v230
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741652, 0, 4))) = v230
 	m.G0 = v8 + int32(16)
 	return
 L4:
 	;
-	v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739476, 0, 4)))
+	v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741652, 0, 4)))
 	v230 = v222 - int32(1)
 	goto L3
 L5:
@@ -178,7 +178,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8877445), int32(8704066), int32(1391))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8879175), int32(8704221), int32(1391))
 	mBase = m.M
 	v220 = m.ExcPending
 	if v220 != 0 {
@@ -192,7 +192,7 @@ L7:
 L8:
 	;
 	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
-	if v213 != int32(18739480) {
+	if v213 != int32(18741656) {
 		v23 = v213
 		goto L5
 	} else {
@@ -313,7 +313,7 @@ L26:
 L27:
 	;
 	v98 = base.AtomicRmwAdd32(m, v23, int32(76), int32(1))
-	v100 = F___pthread_mutex_unlock(m, int32(18739396))
+	v100 = F___pthread_mutex_unlock(m, int32(18741572))
 	mBase = m.M
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = int64(100000)
 	v109 = m.G0
@@ -337,7 +337,7 @@ L28:
 L29:
 	;
 	v72 = base.AtomicRmwAdd32(m, v23, int32(76), int32(1))
-	v74 = F___pthread_mutex_unlock(m, int32(18739396))
+	v74 = F___pthread_mutex_unlock(m, int32(18741572))
 	mBase = m.M
 	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 8, 4)))
 	v76 = F__Z18os_file_flush_funci(m, v75)
@@ -353,7 +353,7 @@ L30:
 	return
 L31:
 	;
-	v79 = F___pthread_mutex_lock(m, int32(18739396))
+	v79 = F___pthread_mutex_lock(m, int32(18741572))
 	mBase = m.M
 	v80 = int32(1)
 	v82 = base.AtomicRmwSub32(m, v23, int32(76), v80)
@@ -386,7 +386,7 @@ L34:
 	goto L27
 L35:
 	;
-	v149 = F___pthread_mutex_lock(m, int32(18739396))
+	v149 = F___pthread_mutex_lock(m, int32(18741572))
 	mBase = m.M
 	v152 = base.AtomicRmwSub32(m, v23, int32(76), int32(1))
 	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 8, 4)))
@@ -486,7 +486,7 @@ L50:
 	goto L51
 L51:
 	;
-	v174 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27619056, 0, 1))))
+	v174 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27621232, 0, 1))))
 	v179 = F__Z19os_file_create_funcPKc16os_file_create_tmbPb(m, v165, v171, int32(100), base.B2i32(v174 != int32(0)), v8+int32(8))
 	mBase = m.M
 	v180 = m.ExcPending
@@ -506,7 +506,7 @@ L52:
 	}
 L53:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8704066), int32(1398))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8704221), int32(1398))
 	mBase = m.M
 	v187 = m.ExcPending
 	if v187 != 0 {

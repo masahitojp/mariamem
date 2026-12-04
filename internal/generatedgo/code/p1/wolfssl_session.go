@@ -61,13 +61,13 @@ func F_wolfSSL_SESSION_set_time(m *base.Module, l0 int32, l1 int32) int32 {
 	if l0 == v3 {
 		v74 = v3
 	} else {
-		if base.Ui32(l0) < base.Ui32(int32(18978080)) {
+		if base.Ui32(l0) < base.Ui32(int32(18980256)) {
 			v74 = l0
 		} else {
-			if base.Ui32(int32(18995680)) <= base.Ui32(l0) {
+			if base.Ui32(int32(18997856)) <= base.Ui32(l0) {
 				v74 = l0
 			} else {
-				v19 = F_wc_LockMutex(m, int32(18978048))
+				v19 = F_wc_LockMutex(m, int32(18980224))
 				mBase = m.M
 				if v19 != 0 {
 					v74 = v3
@@ -81,14 +81,14 @@ func F_wolfSSL_SESSION_set_time(m *base.Module, l0 int32, l1 int32) int32 {
 							v68 = v3
 						} else {
 							v26 = base.AtomicFence(m)
-							v28 = F_wc_LockMutex(m, int32(18970800))
+							v28 = F_wc_LockMutex(m, int32(18972976))
 							mBase = m.M
 							if v28 != 0 {
 								v68 = v3
 							} else {
 								v29 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
 								v30 = base.AtomicFence(m)
-								v37 = v20*int32(656) + int32(18970832) + v29*int32(216)
+								v37 = v20*int32(656) + int32(18973008) + v29*int32(216)
 								v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 108, 1))))
 								if v38 == int32(0) {
 									v63 = v3
@@ -109,13 +109,13 @@ func F_wolfSSL_SESSION_set_time(m *base.Module, l0 int32, l1 int32) int32 {
 										v63 = v61
 									}
 								}
-								v66 = F_wc_UnLockMutex(m, int32(18970800))
+								v66 = F_wc_UnLockMutex(m, int32(18972976))
 								mBase = m.M
 								v68 = v63
 							}
 						}
 					}
-					v72 = F_wc_UnLockMutex(m, int32(18978048))
+					v72 = F_wc_UnLockMutex(m, int32(18980224))
 					mBase = m.M
 					v74 = v68
 				}

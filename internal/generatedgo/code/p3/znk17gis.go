@@ -184,7 +184,7 @@ L23:
 	goto L1
 }
 func F__ZNK17Gis_multi_polygon14get_class_infoEv(m *base.Module, l0 int32) int32 {
-	return int32(18559176)
+	return int32(18561352)
 }
 func F__ZNK17Gis_multi_polygon14make_clockwiseEP6String(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M
@@ -501,7 +501,7 @@ L11:
 	v89 = int32(0)
 	base.Simd_p_v128_store(m, v69, v89, v88, v88__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 16, 2))) = uint16(v89)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 24, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 24, 4))) = int32(18521900)
 	v96 = F__ZN13Binary_string10real_allocEm(m, v69, v89)
 	mBase = m.M
 	v97 = m.ExcPending
@@ -515,7 +515,7 @@ L12:
 	v98 = int32(0)
 	base.Simd_p_v128_store(m, v67, v98, v13, v13__h)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 16, 2))) = uint16(v98)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(18519724)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(18521900)
 	goto L14
 L13:
 	;
@@ -650,7 +650,7 @@ L27:
 	}
 L28:
 	;
-	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140<<(uint(int32(2))%32))), 18559024, 4)))
+	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140<<(uint(int32(2))%32))), 18561200, 4)))
 	if v147 == int32(0) {
 		v251 = v135
 		v254 = v112

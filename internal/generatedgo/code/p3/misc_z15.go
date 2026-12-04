@@ -11,9 +11,9 @@ func F__Z15comp_lt_creatorb(m *base.Module, l0 int32) int32 {
 	var v4 int32
 	_ = v4
 	if l0 != 0 {
-		v4 = int32(18544972)
+		v4 = int32(18547148)
 	} else {
-		v4 = int32(18544968)
+		v4 = int32(18547144)
 	}
 	return v4
 }
@@ -90,7 +90,7 @@ func F__Z15fil_crypt_checkP17fil_space_crypt_tPKc(m *base.Module, l0 int32, l1 i
 	v11 = base.B2i32(v9 != int32(-1))
 	if v11 == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = l1
-		F__Z15sql_print_errorPKcz(m, int32(8508234), v7)
+		F__Z15sql_print_errorPKcz(m, int32(8508253), v7)
 		mBase = m.M
 		v17 = m.ExcPending
 		if v17 != 0 {
@@ -110,12 +110,12 @@ func F__Z15fil_crypt_checkP17fil_space_crypt_tPKc(m *base.Module, l0 int32, l1 i
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(100))), 0, 4)))
 			if l0 == int32(0) {
 			} else {
-				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 				if v40 == int32(0) {
 				} else {
 					v44 = F_malloc_usable_size(m, l0)
 					mBase = m.M
-					v47 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v44))
+					v47 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v44))
 				}
 			}
 			F_dlfree(m, l0)
@@ -945,7 +945,7 @@ L13:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 8))) = int64(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4))) = l1
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27619104, 0, 4)))
+	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	if v39 != 0 {
 		goto L15
 	} else {
@@ -2910,7 +2910,7 @@ L300:
 L301:
 	;
 	v1395 = int32(0)
-	v1398 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27586848, 0, 4)))
+	v1398 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589024, 0, 4)))
 	if base.B2i32(v1390 == v1395)&base.B2i32(v1398 != v1395) == v1395 {
 		goto L295
 	} else {
@@ -3939,7 +3939,7 @@ L9:
 	goto L10
 L10:
 	;
-	v10 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743872), l0, l2)
+	v10 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746048), l0, l2)
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {
@@ -3963,7 +3963,7 @@ L13:
 L14:
 	;
 	v12 = int32(0)
-	v15 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27744016), int32(0), 8)))))
+	v15 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27746192), int32(0), 8)))))
 	if base.Ui64(l0) <= base.Ui64(v15) {
 		v20 = v12
 		goto L8
@@ -3975,7 +3975,7 @@ L15:
 	goto L16
 L16:
 	;
-	F__ZN17group_commit_lock11set_pendingEy(m, int32(27743872), l0)
+	F__ZN17group_commit_lock11set_pendingEy(m, int32(27746048), l0)
 	mBase = m.M
 	v19 = m.ExcPending
 	if v19 != 0 {
@@ -3995,7 +3995,7 @@ L19:
 	goto L17
 L20:
 	;
-	v22 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743936), l0, v20)
+	v22 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746112), l0, v20)
 	mBase = m.M
 	v23 = m.ExcPending
 	if v23 != 0 {
@@ -4018,7 +4018,7 @@ L23:
 	goto L21
 L24:
 	;
-	v27 = int32(27744040)
+	v27 = int32(27746216)
 	v30 = F___pthread_rwlock_trywrlock(m, v27)
 	mBase = m.M
 	if v30 != int32(10) {
@@ -4049,7 +4049,7 @@ L29:
 	goto L30
 L30:
 	;
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v37 == int32(0) {
 		goto L32
 	} else {
@@ -4069,7 +4069,7 @@ L32:
 	goto L31
 L33:
 	;
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	if v40 != 0 {
 		goto L32
 	} else {
@@ -4078,7 +4078,7 @@ L33:
 L34:
 	;
 	v41 = base.AtomicFence(m)
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v42 == int32(0) {
 		goto L32
 	} else {
@@ -4086,7 +4086,7 @@ L34:
 	}
 L35:
 	;
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	if v45 != 0 {
 		goto L32
 	} else {
@@ -4110,7 +4110,7 @@ L38:
 	goto L39
 L39:
 	;
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v56 == int32(0) {
 		goto L41
 	} else {
@@ -4133,7 +4133,7 @@ L42:
 	goto L43
 L43:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	v66 = base.AtomicRmwCmpxchg32(m, v27, int32(4), v62, v62+int32(1))
 	if v62 != v66 {
 		goto L43
@@ -4144,7 +4144,7 @@ L44:
 	;
 	v69 = v56 | int32(-2147483648)
 	v71 = base.AtomicRmwCmpxchg32(m, v27, int32(0), v56, v69)
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 8, 4)))
+	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 8, 4)))
 	v73 = F___timedwait(m, v27, v69)
 	mBase = m.M
 	goto L46
@@ -4153,7 +4153,7 @@ L45:
 	goto L44
 L46:
 	;
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	v81 = base.AtomicRmwCmpxchg32(m, v27, int32(4), v77, v77-int32(1))
 	if v77 != v81 {
 		goto L46
@@ -4195,7 +4195,7 @@ L54:
 	goto L3
 L55:
 	;
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744176, 0, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746352, 0, 4)))
 	v98 = m.T0[v97].(func(*base.Module) int64)(m)
 	mBase = m.M
 	v99 = m.ExcPending
@@ -4206,7 +4206,7 @@ L55:
 	}
 L56:
 	;
-	v101 = F__ZN17group_commit_lock7releaseEy(m, int32(27743936), v98)
+	v101 = F__ZN17group_commit_lock7releaseEy(m, int32(27746112), v98)
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {
@@ -4225,7 +4225,7 @@ L59:
 	goto L53
 L60:
 	;
-	v107 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27743960), int32(0), 8)))))
+	v107 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27746136), int32(0), 8)))))
 	v108 = F__ZL9log_flushy(m, v107)
 	mBase = m.M
 	v109 = m.ExcPending
@@ -4271,7 +4271,7 @@ L67:
 L68:
 	;
 	if l1 == int32(0) {
-		v136 = int32(16875064)
+		v136 = int32(16877240)
 		goto L70
 	} else {
 		goto L71
@@ -4284,7 +4284,7 @@ L71:
 	goto L72
 L72:
 	;
-	v126 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743872), v116, int32(16875064))
+	v126 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746048), v116, int32(16877240))
 	mBase = m.M
 	v127 = m.ExcPending
 	if v127 != 0 {
@@ -4308,7 +4308,7 @@ L75:
 L76:
 	;
 	v128 = int32(0)
-	v131 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27744016), int32(0), 8)))))
+	v131 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27746192), int32(0), 8)))))
 	if base.Ui64(v116) <= base.Ui64(v131) {
 		v136 = v128
 		goto L70
@@ -4320,7 +4320,7 @@ L77:
 	goto L78
 L78:
 	;
-	F__ZN17group_commit_lock11set_pendingEy(m, int32(27743872), v116)
+	F__ZN17group_commit_lock11set_pendingEy(m, int32(27746048), v116)
 	mBase = m.M
 	v135 = m.ExcPending
 	if v135 != 0 {
@@ -4340,7 +4340,7 @@ L81:
 	goto L79
 L82:
 	;
-	v138 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27743936), v116, v136)
+	v138 = F__ZN17group_commit_lock7acquireEyPK19completion_callback(m, int32(27746112), v116, v136)
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -4364,7 +4364,7 @@ L85:
 	goto L83
 L86:
 	;
-	v144 = int32(27744040)
+	v144 = int32(27746216)
 	v147 = F___pthread_rwlock_trywrlock(m, v144)
 	mBase = m.M
 	if v147 != int32(10) {
@@ -4395,7 +4395,7 @@ L91:
 	goto L92
 L92:
 	;
-	v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v154 == int32(0) {
 		goto L94
 	} else {
@@ -4415,7 +4415,7 @@ L94:
 	goto L93
 L95:
 	;
-	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v157 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	if v157 != 0 {
 		goto L94
 	} else {
@@ -4424,7 +4424,7 @@ L95:
 L96:
 	;
 	v158 = base.AtomicFence(m)
-	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v159 == int32(0) {
 		goto L94
 	} else {
@@ -4432,7 +4432,7 @@ L96:
 	}
 L97:
 	;
-	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	if v162 != 0 {
 		goto L94
 	} else {
@@ -4456,7 +4456,7 @@ L100:
 	goto L101
 L101:
 	;
-	v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 0, 4)))
+	v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 0, 4)))
 	if v173 == int32(0) {
 		goto L103
 	} else {
@@ -4479,7 +4479,7 @@ L104:
 	goto L105
 L105:
 	;
-	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	v183 = base.AtomicRmwCmpxchg32(m, v144, int32(4), v179, v179+int32(1))
 	if v179 != v183 {
 		goto L105
@@ -4490,7 +4490,7 @@ L106:
 	;
 	v186 = v173 | int32(-2147483648)
 	v188 = base.AtomicRmwCmpxchg32(m, v144, int32(0), v173, v186)
-	v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 8, 4)))
+	v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 8, 4)))
 	v190 = F___timedwait(m, v144, v186)
 	mBase = m.M
 	goto L108
@@ -4499,7 +4499,7 @@ L107:
 	goto L106
 L108:
 	;
-	v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744040, 4, 4)))
+	v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
 	v198 = base.AtomicRmwCmpxchg32(m, v144, int32(4), v194, v194-int32(1))
 	if v194 != v198 {
 		goto L108
@@ -4541,7 +4541,7 @@ L116:
 	goto L3
 L117:
 	;
-	v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744176, 0, 4)))
+	v214 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746352, 0, 4)))
 	v215 = m.T0[v214].(func(*base.Module) int64)(m)
 	mBase = m.M
 	v216 = m.ExcPending
@@ -4552,7 +4552,7 @@ L117:
 	}
 L118:
 	;
-	v218 = F__ZN17group_commit_lock7releaseEy(m, int32(27743936), v215)
+	v218 = F__ZN17group_commit_lock7releaseEy(m, int32(27746112), v215)
 	mBase = m.M
 	v219 = m.ExcPending
 	if v219 != 0 {
@@ -4571,7 +4571,7 @@ L121:
 	goto L115
 L122:
 	;
-	v224 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27743960), int32(0), 8)))))
+	v224 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27746136), int32(0), 8)))))
 	v225 = F__ZL9log_flushy(m, v224)
 	mBase = m.M
 	v226 = m.ExcPending
@@ -5702,7 +5702,7 @@ func F__Z15my_double_rounddxbb(m *base.Module, l0 float64, l1 int64) float64 {
 	v11 = l1 >> (uint(int64(63)) % 64)
 	v13 = l1 ^ v11 - v11
 	if base.Ui64(v13) <= base.Ui64(int64(308)) {
-		v19 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v13)<<(uint(int32(3))%32))), 16005168, 8)))
+		v19 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v13)<<(uint(int32(3))%32))), 16007296, 8)))
 		v23 = v19
 	} else {
 		v22 = F_pow(m, float64(10), base.F64_convert_i64_u(v13))
@@ -5915,9 +5915,9 @@ func F__Z15sp_cache_insertPP8sp_cacheP7sp_head(m *base.Module, l0 int32, l1 int3
 		if v11 != 0 {
 			return
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412688, 0, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414864, 0, 4)))
 			v14 = int32(0)
-			v22 = F_my_hash_init2(m, v13, v10, v14, int32(18519724), v14, v14, v14, int32(10132), int32(10133), v14)
+			v22 = F_my_hash_init2(m, v13, v10, v14, int32(18521900), v14, v14, v14, int32(10132), int32(10133), v14)
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {
@@ -5927,12 +5927,12 @@ func F__Z15sp_cache_insertPP8sp_cacheP7sp_head(m *base.Module, l0 int32, l1 int3
 				m.G0 = v8
 				if v10 == int32(0) {
 				} else {
-					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 					if v31 == int32(0) {
 					} else {
 						v35 = F_malloc_usable_size(m, v10)
 						mBase = m.M
-						v38 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v35))
+						v38 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v35))
 					}
 				}
 				F_dlfree(m, v10)
@@ -5945,7 +5945,7 @@ func F__Z15sp_cache_insertPP8sp_cacheP7sp_head(m *base.Module, l0 int32, l1 int3
 				return
 			} else {
 				v41 = v10
-				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559224, 0, 4)))
+				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 452, 4))) = v44
 				v46 = F_my_hash_insert(m, v41, l1)
 				mBase = m.M
@@ -5960,7 +5960,7 @@ func F__Z15sp_cache_insertPP8sp_cacheP7sp_head(m *base.Module, l0 int32, l1 int3
 		}
 	} else {
 		v41 = v5
-		v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559224, 0, 4)))
+		v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 452, 4))) = v44
 		v46 = F_my_hash_insert(m, v41, l1)
 		mBase = m.M
@@ -6026,7 +6026,7 @@ L3:
 	goto L4
 L4:
 	;
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464452, 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27466628, 0, 4)))
 	if v18 != 0 {
 		goto L5
 	} else {
@@ -6035,7 +6035,7 @@ L4:
 L5:
 	;
 	v22 = v18
-	v23 = int32(27464456)
+	v23 = int32(27466632)
 	goto L8
 L6:
 	;

@@ -68,12 +68,12 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 		if v9 == int32(0) {
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v13 == int32(0) {
 			} else {
 				v17 = F_malloc_usable_size(m, v9)
 				mBase = m.M
-				v20 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v17))
+				v20 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v17))
 			}
 		}
 		F_dlfree(m, v9)
@@ -92,12 +92,12 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
 					if v39 == int32(0) {
 					} else {
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 						if v43 == int32(0) {
 						} else {
 							v47 = F_malloc_usable_size(m, v39)
 							mBase = m.M
-							v50 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v47))
+							v50 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v47))
 						}
 					}
 					F_dlfree(m, v39)
@@ -121,12 +121,12 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 		v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
 		if v57 == int32(0) {
 		} else {
-			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v65 == int32(0) {
 			} else {
 				v69 = F_malloc_usable_size(m, v57)
 				mBase = m.M
-				v72 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v69))
+				v72 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v69))
 			}
 		}
 		F_dlfree(m, v57)
@@ -139,12 +139,12 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 		v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 		if v82 == int32(0) {
 		} else {
-			v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+			v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 			if v86 == int32(0) {
 			} else {
 				v90 = F_malloc_usable_size(m, v82)
 				mBase = m.M
-				v93 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v90))
+				v93 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v90))
 			}
 		}
 		F_dlfree(m, v82)

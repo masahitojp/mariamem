@@ -199,7 +199,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 					} else {
 						v30 = base.I32_wrap_i64(v28)
 						if base.Ui32(v30) <= base.Ui32(int32(137)) {
-							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(int32(2))%32))), 18600624, 4)))
+							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(int32(2))%32))), 18602800, 4)))
 							v37 = v35
 						} else {
 							v37 = int32(0)
@@ -233,7 +233,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 									m.G0 = v10 + int32(672)
 									return v212
 								} else {
-									v173 = F___pthread_mutex_lock(m, int32(27404296))
+									v173 = F___pthread_mutex_lock(m, int32(27406472))
 									mBase = m.M
 									v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 60, 4)))
 									v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 4, 4)))
@@ -245,7 +245,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 										if v182 != 0 {
 											return int32(0)
 										} else {
-											v184 = F___pthread_mutex_unlock(m, int32(27404296))
+											v184 = F___pthread_mutex_unlock(m, int32(27406472))
 											mBase = m.M
 											if v181 == int32(0) {
 												v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
@@ -257,7 +257,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 												v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 4, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 												v189 = int32(1)
-												F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8907449), v10+int32(16))
+												F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
 												mBase = m.M
 												v196 = m.ExcPending
 												if v196 != 0 {
@@ -270,7 +270,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 											}
 										}
 									} else {
-										v198 = F___pthread_mutex_unlock(m, int32(27404296))
+										v198 = F___pthread_mutex_unlock(m, int32(27406472))
 										mBase = m.M
 										v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4))) = v200 + int32(1)
@@ -304,7 +304,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 											m.G0 = v10 + int32(672)
 											return v212
 										} else {
-											v173 = F___pthread_mutex_lock(m, int32(27404296))
+											v173 = F___pthread_mutex_lock(m, int32(27406472))
 											mBase = m.M
 											v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 60, 4)))
 											v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 4, 4)))
@@ -316,7 +316,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 												if v182 != 0 {
 													return int32(0)
 												} else {
-													v184 = F___pthread_mutex_unlock(m, int32(27404296))
+													v184 = F___pthread_mutex_unlock(m, int32(27406472))
 													mBase = m.M
 													if v181 == int32(0) {
 														v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
@@ -328,7 +328,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 														v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 4, 4)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 														v189 = int32(1)
-														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8907449), v10+int32(16))
+														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
 														mBase = m.M
 														v196 = m.ExcPending
 														if v196 != 0 {
@@ -341,7 +341,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 													}
 												}
 											} else {
-												v198 = F___pthread_mutex_unlock(m, int32(27404296))
+												v198 = F___pthread_mutex_unlock(m, int32(27406472))
 												mBase = m.M
 												v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4))) = v200 + int32(1)
@@ -360,7 +360,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 584, 4))) = v59
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 576, 8))) = int64(343597383760)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 588, 2))) = uint16(v59)
-					v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+					v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 568, 4))) = v66
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 572, 4))) = v10 + int32(592)
 					v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
@@ -508,7 +508,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 											m.G0 = v10 + int32(672)
 											return v212
 										} else {
-											v173 = F___pthread_mutex_lock(m, int32(27404296))
+											v173 = F___pthread_mutex_lock(m, int32(27406472))
 											mBase = m.M
 											v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 60, 4)))
 											v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 4, 4)))
@@ -520,7 +520,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 												if v182 != 0 {
 													return int32(0)
 												} else {
-													v184 = F___pthread_mutex_unlock(m, int32(27404296))
+													v184 = F___pthread_mutex_unlock(m, int32(27406472))
 													mBase = m.M
 													if v181 == int32(0) {
 														v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
@@ -532,7 +532,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 														v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 4, 4)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 														v189 = int32(1)
-														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8907449), v10+int32(16))
+														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
 														mBase = m.M
 														v196 = m.ExcPending
 														if v196 != 0 {
@@ -545,7 +545,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 													}
 												}
 											} else {
-												v198 = F___pthread_mutex_unlock(m, int32(27404296))
+												v198 = F___pthread_mutex_unlock(m, int32(27406472))
 												mBase = m.M
 												v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4))) = v200 + int32(1)
@@ -586,7 +586,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 												m.G0 = v10 + int32(672)
 												return v212
 											} else {
-												v173 = F___pthread_mutex_lock(m, int32(27404296))
+												v173 = F___pthread_mutex_lock(m, int32(27406472))
 												mBase = m.M
 												v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 60, 4)))
 												v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 4, 4)))
@@ -598,7 +598,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 													if v182 != 0 {
 														return int32(0)
 													} else {
-														v184 = F___pthread_mutex_unlock(m, int32(27404296))
+														v184 = F___pthread_mutex_unlock(m, int32(27406472))
 														mBase = m.M
 														if v181 == int32(0) {
 															v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
@@ -610,7 +610,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 															v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166)), 4, 4)))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 															v189 = int32(1)
-															F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8907449), v10+int32(16))
+															F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
 															mBase = m.M
 															v196 = m.ExcPending
 															if v196 != 0 {
@@ -623,7 +623,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 														}
 													}
 												} else {
-													v198 = F___pthread_mutex_unlock(m, int32(27404296))
+													v198 = F___pthread_mutex_unlock(m, int32(27406472))
 													mBase = m.M
 													v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3700, 4))) = v200 + int32(1)
@@ -640,7 +640,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 									base.MemoryFill(m, v87, int32(0), v89)
 									v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 556, 4))) = v91
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = int32(16058220)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = int32(16060348)
 									v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 8, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 560, 4))) = v95
 									v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
@@ -788,7 +788,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 func F__ZL12create_pointPc(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16764292)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16766468)
 	return l0
 }
 func F__ZL12do_auth_onceP3THDPK25st_mysql_const_lex_stringP9MPVIO_EXT(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
@@ -983,8 +983,8 @@ L5:
 L6:
 	;
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18559776, 0, 4)))
-	if base.B2i32(v16 != v18)&base.B2i32(v16 != int32(8660380)) != 0 {
+	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561952, 0, 4)))
+	if base.B2i32(v16 != v18)&base.B2i32(v16 != int32(8660399)) != 0 {
 		goto L3
 	} else {
 		goto L8
@@ -1423,7 +1423,7 @@ func F__ZL12reap_pluginsv(m *base.Module) {
 	_ = v126
 	v1 = int32(0)
 	v7 = m.G0
-	v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27477040, 0, 1))))
+	v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27479216, 0, 1))))
 	if v9 == v1 {
 		goto L1
 	} else {
@@ -1436,8 +1436,8 @@ L1:
 L2:
 	;
 	v13 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27477040, 0, 1))) = uint8(v13)
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27476240, 0, 4)))
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27479216, 0, 1))) = uint8(v13)
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27478416, 0, 4)))
 	v23 = v7 - (v16<<(uint(int32(2))%32)+int32(19))&int32(-16)
 	m.G0 = v23
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v13
@@ -1446,9 +1446,9 @@ L2:
 	goto L3
 L3:
 	;
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33<<(uint(int32(2))%32))), 16826192, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33<<(uint(int32(2))%32))), 16828368, 4)))
 	v39 = v37 << (uint(int32(6)) % 32)
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(27476284))), 0, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+int32(27478460))), 0, 4)))
 	if v42 != 0 {
 		goto L5
 	} else {
@@ -1456,7 +1456,7 @@ L3:
 	}
 L4:
 	;
-	v86 = F___pthread_mutex_unlock(m, int32(27476036))
+	v86 = F___pthread_mutex_unlock(m, int32(27478212))
 	mBase = m.M
 	v88 = v77 - int32(4)
 	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 0, 4)))
@@ -1467,7 +1467,7 @@ L4:
 	}
 L5:
 	;
-	v44 = v39 + int32(27476272)
+	v44 = v39 + int32(27478448)
 	v46 = int32(0)
 	v48 = v31
 	goto L8
@@ -1561,7 +1561,7 @@ L20:
 	goto L21
 L21:
 	;
-	v111 = F___pthread_mutex_lock(m, int32(27476036))
+	v111 = F___pthread_mutex_lock(m, int32(27478212))
 	mBase = m.M
 	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 0, 4)))
 	if v112 == int32(0) {

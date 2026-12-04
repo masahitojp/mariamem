@@ -3218,7 +3218,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 4)))
 			v27 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 4))) = v27
-			v31 = base.AtomicLoad32_8u(m, int32(27462348), v27)
+			v31 = base.AtomicLoad32_8u(m, int32(27464524), v27)
 			if v31&int32(1) != 0 {
 				v62 = F_strtoull(m, v24, v13+int32(12), l3)
 				mBase = m.M
@@ -3264,7 +3264,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 					return v95
 				}
 			} else {
-				v35 = F___cxa_guard_acquire(m, int32(27462348))
+				v35 = F___cxa_guard_acquire(m, int32(27464524))
 				mBase = m.M
 				v38 = m.ExcPending
 				if v38 != 0 {
@@ -3315,7 +3315,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 							return v95
 						}
 					} else {
-						v42 = F___newlocale(m, int32(8796173))
+						v42 = F___newlocale(m, int32(8796641))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {
@@ -3323,7 +3323,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 							v45 = int64(m.ExcVals[0])
 							m.ExcPending = 0
 							m.G0 = v13
-							F___cxa_guard_abort(m, int32(27462348))
+							F___cxa_guard_abort(m, int32(27464524))
 							mBase = m.M
 							v50 = m.ExcPending
 							if v50 != 0 {
@@ -3336,8 +3336,8 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 							}
 							return int64(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4))) = v42
-							F___cxa_guard_release(m, int32(27462348))
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4))) = v42
+							F___cxa_guard_release(m, int32(27464524))
 							mBase = m.M
 							v58 = m.ExcPending
 							if v58 != 0 {
@@ -3399,7 +3399,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 4)))
 				v27 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 4))) = v27
-				v31 = base.AtomicLoad32_8u(m, int32(27462348), v27)
+				v31 = base.AtomicLoad32_8u(m, int32(27464524), v27)
 				if v31&int32(1) != 0 {
 					v62 = F_strtoull(m, v24, v13+int32(12), l3)
 					mBase = m.M
@@ -3445,7 +3445,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 						return v95
 					}
 				} else {
-					v35 = F___cxa_guard_acquire(m, int32(27462348))
+					v35 = F___cxa_guard_acquire(m, int32(27464524))
 					mBase = m.M
 					v38 = m.ExcPending
 					if v38 != 0 {
@@ -3496,7 +3496,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 								return v95
 							}
 						} else {
-							v42 = F___newlocale(m, int32(8796173))
+							v42 = F___newlocale(m, int32(8796641))
 							mBase = m.M
 							v43 = m.ExcPending
 							if v43 != 0 {
@@ -3504,7 +3504,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 								v45 = int64(m.ExcVals[0])
 								m.ExcPending = 0
 								m.G0 = v13
-								F___cxa_guard_abort(m, int32(27462348))
+								F___cxa_guard_abort(m, int32(27464524))
 								mBase = m.M
 								v50 = m.ExcPending
 								if v50 != 0 {
@@ -3517,8 +3517,8 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IyEET_PKcS3_Rji(m *base.M
 								}
 								return int64(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27462344, 0, 4))) = v42
-								F___cxa_guard_release(m, int32(27462348))
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4))) = v42
+								F___cxa_guard_release(m, int32(27464524))
 								mBase = m.M
 								v58 = m.ExcPending
 								if v58 != 0 {

@@ -100,13 +100,13 @@ func F__Z29get_or_create_optimizer_costsPKcm(m *base.Module, l0 int32, l1 int32)
 	}
 L1:
 	;
-	return int32(18584144)
+	return int32(18586320)
 L2:
 	;
 	goto L3
 L3:
 	;
-	v14 = int32(27473056)
+	v14 = int32(27475232)
 	goto L6
 L4:
 	;
@@ -114,7 +114,7 @@ L4:
 L5:
 	;
 	v38 = m.G0
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893372, 0, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18895548, 0, 4)))
 	v43 = F_my_malloc(m, int32(104), int32(48))
 	mBase = m.M
 	v44 = m.ExcPending
@@ -126,7 +126,7 @@ L5:
 L6:
 	;
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
-	if v16 == int32(27473060) {
+	if v16 == int32(27475236) {
 		goto L5
 	} else {
 		goto L8
@@ -149,7 +149,7 @@ L8:
 	}
 L9:
 	;
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403928, 0, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 108, 4)))
@@ -186,11 +186,11 @@ L14:
 L15:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 12, 4))) = v64
-	v91 = int32(27473064)
-	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473064, 0, 4)))
+	v91 = int32(27475240)
+	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27475240, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 0, 4))) = v47
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 8, 4))) = int32(27473060)
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473064, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 8, 4))) = int32(27475236)
+	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27475240, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = v97
 	v99, v99__h = 0xbff0000000000000, 0xbff0000000000000
 	base.Simd_p_v128_store(m, v43, int32(80), v99, v99__h)
@@ -200,7 +200,7 @@ L15:
 	base.Simd_p_v128_store(m, v43, int32(16), v99, v99__h)
 	base.Simd_p_v128_store(m, v43, int32(0), v99, v99__h)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 96, 8))) = int64(-4616189618054758400)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473064, 0, 4))) = v47 + int32(8)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27475240, 0, 4))) = v47 + int32(8)
 	v125 = v43
 	goto L14
 L16:
@@ -260,7 +260,7 @@ L24:
 	}
 L25:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(16821836)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(16824012)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 8))) = int64(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 20, 4))) = v43
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 16, 4))) = l1
@@ -280,7 +280,7 @@ L27:
 	}
 L28:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27412540, 0, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414716, 0, 4)))
 	v64 = F_my_strndup(m, l0, l1, int32(16))
 	mBase = m.M
 	v65 = m.ExcPending

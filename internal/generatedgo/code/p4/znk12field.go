@@ -37,9 +37,9 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 			return int32(0)
 		} else {
 			if v25 != 0 {
-				v29 = int32(18768196)
+				v29 = int32(18770372)
 			} else {
-				v29 = int32(18767864)
+				v29 = int32(18770040)
 			}
 			v31 = v29
 			return v31
@@ -54,9 +54,9 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 				return int32(0)
 			} else {
 				if v25 != 0 {
-					v29 = int32(18768196)
+					v29 = int32(18770372)
 				} else {
-					v29 = int32(18767864)
+					v29 = int32(18770040)
 				}
 				v31 = v29
 				return v31
@@ -72,9 +72,9 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 					return int32(0)
 				} else {
 					if v25 != 0 {
-						v29 = int32(18768196)
+						v29 = int32(18770372)
 					} else {
-						v29 = int32(18767864)
+						v29 = int32(18770040)
 					}
 					v31 = v29
 					return v31
@@ -89,9 +89,9 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 						return int32(0)
 					} else {
 						if v25 != 0 {
-							v29 = int32(18768196)
+							v29 = int32(18770372)
 						} else {
-							v29 = int32(18767864)
+							v29 = int32(18770040)
 						}
 						v31 = v29
 						return v31
@@ -99,7 +99,7 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 				} else {
 					v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 712, 1))))
 					if base.Ui32(v19) < base.Ui32(int32(10)) {
-						v31 = int32(18767876)
+						v31 = int32(18770052)
 						return v31
 					} else {
 						v25 = F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m, l0)
@@ -109,9 +109,9 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 							return int32(0)
 						} else {
 							if v25 != 0 {
-								v29 = int32(18768196)
+								v29 = int32(18770372)
 							} else {
-								v29 = int32(18767864)
+								v29 = int32(18770040)
 							}
 							v31 = v29
 							return v31
@@ -146,7 +146,7 @@ func F__ZNK12Field_vector8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 	_ = v7
 	var v11 int32
 	_ = v11
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8519668), int32(6))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8519687), int32(6))
 	mBase = m.M
 	v6 = m.ExcPending
 	if v6 != 0 {

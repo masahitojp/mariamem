@@ -6,7 +6,7 @@ import (
 )
 
 func F_wolfSSL_BIO_f_md(m *base.Module) int32 {
-	return int32(18529712)
+	return int32(18531888)
 }
 func F_wolfSSL_BIO_get_fp(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M
@@ -104,7 +104,7 @@ func F_wolfSSL_BIO_new_mem_buf(m *base.Module, l0 int32, l1 int32) int32 {
 		v85 = v3
 		return v85
 	} else {
-		v11 = F_wolfSSL_BIO_new(m, int32(18531756))
+		v11 = F_wolfSSL_BIO_new(m, int32(18533932))
 		mBase = m.M
 		v14 = m.ExcPending
 		if v14 != 0 {
@@ -314,10 +314,10 @@ func F_wolfSSL_BIO_new_mem_buf(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 }
 func F_wolfSSL_BIO_s_bio(m *base.Module) int32 {
-	return int32(18530296)
+	return int32(18532472)
 }
 func F_wolfSSL_BIO_s_null(m *base.Module) int32 {
-	return int32(18531172)
+	return int32(18533348)
 }
 func F_wolfSSL_BIO_set_callback(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M

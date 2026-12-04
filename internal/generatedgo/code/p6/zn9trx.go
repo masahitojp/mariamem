@@ -16,7 +16,7 @@ func F__ZN9trx_sys_t14history_existsEv(m *base.Module) int32 {
 	goto L1
 L1:
 	;
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(18654440))), 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(18656616))), 0, 4)))
 	if v9 == int32(0) {
 		goto L3
 	} else {
@@ -98,7 +98,7 @@ func F__ZN9trx_sys_t15history_exceedsEm(m *base.Module, l0 int32) int32 {
 	_ = v98
 	var v108 int32
 	_ = v108
-	v12 = int32(18654440)
+	v12 = int32(18656616)
 	v14 = int32(1)
 	v17 = int32(0)
 	goto L1
@@ -221,7 +221,7 @@ L24:
 	return v50
 L25:
 	;
-	v71 = v64 + int32(18654276)
+	v71 = v64 + int32(18656452)
 	goto L29
 L26:
 	;

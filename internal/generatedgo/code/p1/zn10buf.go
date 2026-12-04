@@ -218,12 +218,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 	var v121 int32
 	_ = v121
 	v9 = m.G0
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740136, 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742312, 0, 4)))
 	v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-	v22 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18740132), int32(0), 4)))))
+	v22 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18742308), int32(0), 4)))))
 	v23 = base.I32_rem_u_s(base.I32_wrap_i64(int64(base.Ui64(v12)>>(uint(int64(32))%64)))*int32(1048577)+base.I32_wrap_i64(v12), v22)
 	v25 = base.I32_div_u_s(v23, int32(15))
-	v27 = F___pthread_mutex_lock(m, int32(18740096))
+	v27 = F___pthread_mutex_lock(m, int32(18742272))
 	mBase = m.M
 	v28 = int32(2)
 	v35 = v11 + v23<<(uint(v28)%32) + v25<<(uint(v28)%32) + int32(4)
@@ -355,12 +355,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 								}
 							}
 						} else {
-							v107 = F___pthread_mutex_unlock(m, int32(18740096))
+							v107 = F___pthread_mutex_unlock(m, int32(18742272))
 							mBase = m.M
 							return
 						}
 					} else {
-						v107 = F___pthread_mutex_unlock(m, int32(18740096))
+						v107 = F___pthread_mutex_unlock(m, int32(18742272))
 						mBase = m.M
 						return
 					}
@@ -471,12 +471,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 									}
 								}
 							} else {
-								v107 = F___pthread_mutex_unlock(m, int32(18740096))
+								v107 = F___pthread_mutex_unlock(m, int32(18742272))
 								mBase = m.M
 								return
 							}
 						} else {
-							v107 = F___pthread_mutex_unlock(m, int32(18740096))
+							v107 = F___pthread_mutex_unlock(m, int32(18742272))
 							mBase = m.M
 							return
 						}
@@ -598,12 +598,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 										}
 									}
 								} else {
-									v107 = F___pthread_mutex_unlock(m, int32(18740096))
+									v107 = F___pthread_mutex_unlock(m, int32(18742272))
 									mBase = m.M
 									return
 								}
 							} else {
-								v107 = F___pthread_mutex_unlock(m, int32(18740096))
+								v107 = F___pthread_mutex_unlock(m, int32(18742272))
 								mBase = m.M
 								return
 							}
@@ -720,12 +720,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 							}
 						}
 					} else {
-						v107 = F___pthread_mutex_unlock(m, int32(18740096))
+						v107 = F___pthread_mutex_unlock(m, int32(18742272))
 						mBase = m.M
 						return
 					}
 				} else {
-					v107 = F___pthread_mutex_unlock(m, int32(18740096))
+					v107 = F___pthread_mutex_unlock(m, int32(18742272))
 					mBase = m.M
 					return
 				}
@@ -836,12 +836,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 								}
 							}
 						} else {
-							v107 = F___pthread_mutex_unlock(m, int32(18740096))
+							v107 = F___pthread_mutex_unlock(m, int32(18742272))
 							mBase = m.M
 							return
 						}
 					} else {
-						v107 = F___pthread_mutex_unlock(m, int32(18740096))
+						v107 = F___pthread_mutex_unlock(m, int32(18742272))
 						mBase = m.M
 						return
 					}
@@ -963,12 +963,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 									}
 								}
 							} else {
-								v107 = F___pthread_mutex_unlock(m, int32(18740096))
+								v107 = F___pthread_mutex_unlock(m, int32(18742272))
 								mBase = m.M
 								return
 							}
 						} else {
-							v107 = F___pthread_mutex_unlock(m, int32(18740096))
+							v107 = F___pthread_mutex_unlock(m, int32(18742272))
 							mBase = m.M
 							return
 						}
@@ -994,13 +994,13 @@ func F__ZN10buf_pool_t8LRU_warnEv(m *base.Module) {
 	var v27 int32
 	_ = v27
 	v1 = int32(0)
-	base.AtomicStore32_8(m, int32(18740568), v1, v1)
-	v8 = base.AtomicLoad32_8u(m, int32(18740576), v1)
+	base.AtomicStore32_8(m, int32(18742744), v1, v1)
+	v8 = base.AtomicLoad32_8u(m, int32(18742752), v1)
 	if v8 == v1 {
 		v11 = m.G0
 		v13 = int32(1)
-		base.AtomicStore32_8(m, int32(18740576), int32(0), v13)
-		F__Z17sql_print_warningPKcz(m, int32(8844433), int32(0))
+		base.AtomicStore32_8(m, int32(18742752), int32(0), v13)
+		F__Z17sql_print_warningPKcz(m, int32(8846163), int32(0))
 		v19 = m.ExcPending
 		if v19 != 0 {
 			m.ExcPending = 0
@@ -1127,7 +1127,7 @@ L4:
 	goto L20
 L5:
 	;
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740812, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742988, 0, 4)))
 	if v8 != 0 {
 		goto L7
 	} else {
@@ -1135,7 +1135,7 @@ L5:
 	}
 L7:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740816, 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742992, 0, 4)))
 	v13 = v12
 	v14 = v8 << (uint(int32(4)) % 32)
 	goto L10
@@ -1213,7 +1213,7 @@ L19:
 	goto L5
 L20:
 	;
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740812, 0, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742988, 0, 4)))
 	if v42 != 0 {
 		goto L22
 	} else {
@@ -1221,7 +1221,7 @@ L20:
 	}
 L22:
 	;
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740816, 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742992, 0, 4)))
 	v47 = v46
 	v48 = v42 << (uint(int32(4)) % 32)
 	goto L25
@@ -1293,7 +1293,7 @@ L32:
 	}
 L33:
 	;
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740812, 0, 4)))
+	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742988, 0, 4)))
 	if v72 != 0 {
 		goto L34
 	} else {
@@ -1301,7 +1301,7 @@ L33:
 	}
 L34:
 	;
-	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18740816, 0, 4)))
+	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742992, 0, 4)))
 	v77 = v76
 	v78 = v72 << (uint(int32(4)) % 32)
 	goto L37

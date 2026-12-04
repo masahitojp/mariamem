@@ -100,12 +100,12 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 			return int32(0)
 		} else {
 			if v8|v14 == int32(0) {
-				return int32(18767948)
+				return int32(18770124)
 			} else {
 				if v8 != int32(2) {
 					v27 = int32(3)
 					if base.B2i32(v8 != v27)&base.B2i32(v14 != v27) == int32(0) {
-						v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16992796, 0, 4)))
+						v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16994972, 0, 4)))
 						return v35
 					} else {
 						v37 = int32(5)
@@ -126,8 +126,8 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 								if v56 != 0 {
 									return int32(0)
 								} else {
-									if v55 == int32(18767780) {
-										v59 = int32(18767792)
+									if v55 == int32(18769956) {
+										v59 = int32(18769968)
 									} else {
 										v59 = v52
 									}
@@ -151,7 +151,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 										return int32(0)
 									} else {
 										if v64 != v68 {
-											v71 = int32(18767792)
+											v71 = int32(18769968)
 										} else {
 											v71 = l1
 										}
@@ -160,7 +160,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 								}
 							}
 						} else {
-							v73 = int32(18767708)
+							v73 = int32(18769884)
 							if base.B2i32(v14 == int32(0))&base.B2i32(v8 == int32(2)) != 0 {
 								v94 = v73
 							} else {
@@ -170,13 +170,13 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 									switch v8 - int32(2) {
 									case 0, 2:
 										if (v14-int32(2))&int32(-3) != 0 {
-											v93 = int32(18767672)
+											v93 = int32(18769848)
 										} else {
-											v93 = int32(18767708)
+											v93 = int32(18769884)
 										}
 										v94 = v93
 									default:
-										v94 = int32(18767672)
+										v94 = int32(18769848)
 									}
 								}
 							}
@@ -187,7 +187,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 					if v14 != int32(2) {
 						v27 = int32(3)
 						if base.B2i32(v8 != v27)&base.B2i32(v14 != v27) == int32(0) {
-							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16992796, 0, 4)))
+							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16994972, 0, 4)))
 							return v35
 						} else {
 							v37 = int32(5)
@@ -208,8 +208,8 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 									if v56 != 0 {
 										return int32(0)
 									} else {
-										if v55 == int32(18767780) {
-											v59 = int32(18767792)
+										if v55 == int32(18769956) {
+											v59 = int32(18769968)
 										} else {
 											v59 = v52
 										}
@@ -233,7 +233,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 											return int32(0)
 										} else {
 											if v64 != v68 {
-												v71 = int32(18767792)
+												v71 = int32(18769968)
 											} else {
 												v71 = l1
 											}
@@ -242,7 +242,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 									}
 								}
 							} else {
-								v73 = int32(18767708)
+								v73 = int32(18769884)
 								if base.B2i32(v14 == int32(0))&base.B2i32(v8 == int32(2)) != 0 {
 									v94 = v73
 								} else {
@@ -252,13 +252,13 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 										switch v8 - int32(2) {
 										case 0, 2:
 											if (v14-int32(2))&int32(-3) != 0 {
-												v93 = int32(18767672)
+												v93 = int32(18769848)
 											} else {
-												v93 = int32(18767708)
+												v93 = int32(18769884)
 											}
 											v94 = v93
 										default:
-											v94 = int32(18767672)
+											v94 = int32(18769848)
 										}
 									}
 								}
@@ -266,7 +266,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 							}
 						}
 					} else {
-						return int32(18767576)
+						return int32(18769752)
 					}
 				}
 			}

@@ -156,8 +156,8 @@ func F__ZNK21Type_handler_geometry31Item_hybrid_func_fix_attributesEP3THDRK25st_
 	v9 = m.G0
 	v11 = v9 - int32(192)
 	m.G0 = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4))) = int32(18519724)
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18519736, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4))) = int32(18521900)
+	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 10, 1))) = uint8(v8)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 2))) = uint16(v8)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(-1)
@@ -618,7 +618,7 @@ func F__ZNK21Type_handler_geometry32Column_definition_prepare_stage2EP17Column_d
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	if l3&int64(16) == int64(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8717702)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8717857)
 		F_my_error(m, int32(1178), int32(0), v7)
 		mBase = m.M
 		v20 = m.ExcPending

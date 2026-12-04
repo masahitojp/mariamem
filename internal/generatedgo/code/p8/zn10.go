@@ -39,7 +39,7 @@ func F__ZN10TablespaceD2Ev(m *base.Module, l0 int32) int32 {
 	var v50 int64
 	_ = v50
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16856648)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16858824)
 	goto L1
 L1:
 	;
@@ -150,7 +150,7 @@ L18:
 	goto L17
 L19:
 	;
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18771928, 0, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
 	if v43 == int32(0) {
 		goto L18
 	} else {
@@ -160,7 +160,7 @@ L20:
 	;
 	v47 = F_malloc_usable_size(m, v36)
 	mBase = m.M
-	v50 = base.AtomicRmwSub64(m, int32(0), int32(18829328), base.I64_extend_i32_u(v47))
+	v50 = base.AtomicRmwSub64(m, int32(0), int32(18831504), base.I64_extend_i32_u(v47))
 	goto L18
 }
 func F__ZN10__cxxabiv121__isOurExceptionClassEPK17_Unwind_Exception(m *base.Module, l0 int32) int32 {

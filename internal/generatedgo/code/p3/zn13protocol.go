@@ -267,7 +267,7 @@ func F__ZN13Protocol_text10store_tinyEx(m *base.Module, l0 int32, l1 int64) int3
 		} else {
 			v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4)))
-			v90 = m.T0[v89].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v77, int32(18519836), v79)
+			v90 = m.T0[v89].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v77, int32(18522012), v79)
 			mBase = m.M
 			v93 = m.ExcPending
 			if v93 != 0 {
@@ -295,7 +295,7 @@ func F__ZN13Protocol_textD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v13
 	var v21 int32
 	_ = v21
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16007856)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16009984)
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 1))))
 	if v5 == int32(1) {
 		v8 = m.G0

@@ -241,24 +241,24 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 						v52 = int64(2147483647)
 					}
 					if base.Ui64(v52) < base.Ui64(v47) {
-						v58 = int32(8881403)
+						v58 = int32(8883133)
 					} else {
-						v58 = int32(8881406)
+						v58 = int32(8883136)
 					}
 				} else {
-					v58 = int32(8881376)
+					v58 = int32(8883106)
 				}
 			} else {
-				v58 = int32(8881390)
+				v58 = int32(8883120)
 			}
 		} else {
-			v58 = int32(8881364)
+			v58 = int32(8883094)
 		}
 	} else {
 		if base.Ui64(v11) < base.Ui64(int64(-32768)) {
 			if base.Ui64(v11) < base.Ui64(int64(-8388608)) {
 				if base.Ui64(v11) < base.Ui64(int64(-2147483648)) {
-					v58 = int32(8881403)
+					v58 = int32(8883133)
 				} else {
 					v46 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 392, 8)))
 					v47 = v46
@@ -268,9 +268,9 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 						v52 = int64(2147483647)
 					}
 					if base.Ui64(v52) < base.Ui64(v47) {
-						v58 = int32(8881403)
+						v58 = int32(8883133)
 					} else {
-						v58 = int32(8881406)
+						v58 = int32(8883136)
 					}
 				}
 			} else {
@@ -289,12 +289,12 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 						v52 = int64(2147483647)
 					}
 					if base.Ui64(v52) < base.Ui64(v47) {
-						v58 = int32(8881403)
+						v58 = int32(8883133)
 					} else {
-						v58 = int32(8881406)
+						v58 = int32(8883136)
 					}
 				} else {
-					v58 = int32(8881376)
+					v58 = int32(8883106)
 				}
 			}
 		} else {
@@ -320,15 +320,15 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 						v52 = int64(2147483647)
 					}
 					if base.Ui64(v52) < base.Ui64(v47) {
-						v58 = int32(8881403)
+						v58 = int32(8883133)
 					} else {
-						v58 = int32(8881406)
+						v58 = int32(8883136)
 					}
 				} else {
-					v58 = int32(8881376)
+					v58 = int32(8883106)
 				}
 			} else {
-				v58 = int32(8881390)
+				v58 = int32(8883120)
 			}
 		}
 	}
@@ -351,7 +351,7 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 		} else {
 			v73 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 384, 8)))
 			if int64(0) <= v73 {
-				v78 = F__ZN6String6appendEPKcm(m, l1, int32(8792923), int32(9))
+				v78 = F__ZN6String6appendEPKcm(m, l1, int32(8793391), int32(9))
 				mBase = m.M
 				v79 = m.ExcPending
 				if v79 != 0 {
@@ -382,7 +382,7 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 									m.G0 = v9 + int32(784)
 									return
 								} else {
-									v95 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+									v95 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 									mBase = m.M
 									v96 = m.ExcPending
 									if v96 != 0 {
@@ -422,7 +422,7 @@ func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 
 								m.G0 = v9 + int32(784)
 								return
 							} else {
-								v95 = F__ZN6String6appendEPKcm(m, l1, int32(8760993), int32(9))
+								v95 = F__ZN6String6appendEPKcm(m, l1, int32(8761288), int32(9))
 								mBase = m.M
 								v96 = m.ExcPending
 								if v96 != 0 {

@@ -1047,7 +1047,7 @@ func F_wc_d2i_PKCS12(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				v241 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v230)), 40, 1))) = uint8(v241)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v230)), 24, 4))) = v230 + int32(15)
-				v251 = F_GetASN_Items(m, int32(15937800), v230+int32(16), v241, v227, l0, v14+int32(12), l1)
+				v251 = F_GetASN_Items(m, int32(15939928), v230+int32(16), v241, v227, l0, v14+int32(12), l1)
 				mBase = m.M
 				if v251 == v227 {
 					v254 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v230)), 15, 1))))
@@ -2177,7 +2177,7 @@ func F_wc_d2i_PKCS12(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														m.G0 = v896
 														base.MemoryFill(m, v896, v886, int32(84))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v896)), 44, 4))) = int32(21)
-														v905 = F_GetASN_Items(m, int32(15940256), v896, int32(3), v886, l0, v673+int32(28), l1)
+														v905 = F_GetASN_Items(m, int32(15942384), v896, int32(3), v886, l0, v673+int32(28), l1)
 														mBase = m.M
 														if v905 == v886 {
 															v908 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v896)), 48, 4)))
@@ -3818,7 +3818,7 @@ func F_wc_d2i_PKCS12(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 																												v1437 = int32(4)
 																												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1426)), 40, 1))) = uint8(v1437)
 																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1426)), 24, 4))) = v1426 + v1421
-																												v1447 = F_GetASN_Items(m, int32(15937800), v1426+int32(16), int32(1), v1417, l0, v673+int32(28), l1)
+																												v1447 = F_GetASN_Items(m, int32(15939928), v1426+int32(16), int32(1), v1417, l0, v673+int32(28), l1)
 																												mBase = m.M
 																												if v1447 == v1417 {
 																													v1450 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1426)), 12, 4)))

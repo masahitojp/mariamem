@@ -24,7 +24,7 @@ func F__ZN17Gtid_index_writer10give_errorEPKc(m *base.Module, l0 int32, l1 int32
 	v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 640, 1))))
 	if v8 == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = l1
-		F__Z21sql_print_informationPKcz(m, int32(8513269), v6)
+		F__Z21sql_print_informationPKcz(m, int32(8513288), v6)
 		mBase = m.M
 		v16 = m.ExcPending
 		if v16 != 0 {

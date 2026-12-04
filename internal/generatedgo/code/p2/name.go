@@ -59,10 +59,10 @@ func F_EncodeName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int
 	v10 = m.G0
 	v12 = v10 - int32(112)
 	m.G0 = v12
-	v14 = int32(8951513)
-	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8951513, 2, 1))))
+	v14 = int32(8953149)
+	v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8953149, 2, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 14, 1))) = uint8(v15)
-	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8951513, 0, 2))))
+	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8953149, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 2))) = uint16(v17)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = v6
 	v21 = int32(-173)
@@ -83,15 +83,15 @@ func F_EncodeName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int
 			case 0:
 				v58 = l2
 				v59 = int32(10)
-				v60 = int32(15940441)
+				v60 = int32(15942569)
 			case 1:
 				v58 = l2
 				v59 = int32(10)
-				v60 = int32(15940471)
+				v60 = int32(15942599)
 			case 2:
 				v58 = l2
 				v59 = int32(10)
-				v60 = int32(15940461)
+				v60 = int32(15942589)
 			case 3, 4, 5, 6:
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 14, 1))) = uint8(v4)
 				v58 = l2
@@ -100,7 +100,7 @@ func F_EncodeName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int
 			case 7:
 				v58 = l2
 				v59 = int32(10)
-				v60 = int32(15940451)
+				v60 = int32(15942579)
 			default:
 				if v4 != int32(152) {
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 14, 1))) = uint8(v4)
@@ -110,7 +110,7 @@ func F_EncodeName(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int
 				} else {
 					v58 = l4
 					v59 = int32(9)
-					v60 = int32(15940432)
+					v60 = int32(15942560)
 				}
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 104, 4))) = v32
@@ -195,7 +195,7 @@ func F_GetName(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 848, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v21
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 844, 4)))
-	v31 = F_GetASN_Items(m, int32(15938608), v8+int32(16), int32(2), v4, v28, v8+int32(12), l2)
+	v31 = F_GetASN_Items(m, int32(15940736), v8+int32(16), int32(2), v4, v28, v8+int32(12), l2)
 	mBase = m.M
 	if v31 == v4 {
 		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 44, 4)))

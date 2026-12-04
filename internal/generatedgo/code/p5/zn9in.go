@@ -99,7 +99,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 				if v69 != 0 {
 					v71 = v69
 				} else {
-					v71 = int32(18519724)
+					v71 = int32(18521900)
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 			} else {
@@ -113,7 +113,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 					if v69 != 0 {
 						v71 = v69
 					} else {
-						v71 = int32(18519724)
+						v71 = int32(18521900)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 				} else {
@@ -148,7 +148,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 									if v69 != 0 {
 										v71 = v69
 									} else {
-										v71 = int32(18519724)
+										v71 = int32(18521900)
 									}
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 								} else {
@@ -179,7 +179,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 										if v69 != 0 {
 											v71 = v69
 										} else {
-											v71 = int32(18519724)
+											v71 = int32(18521900)
 										}
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 									} else {
@@ -196,7 +196,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 									if v69 != 0 {
 										v71 = v69
 									} else {
-										v71 = int32(18519724)
+										v71 = int32(18521900)
 									}
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 								} else {
@@ -232,7 +232,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 										if v69 != 0 {
 											v71 = v69
 										} else {
-											v71 = int32(18519724)
+											v71 = int32(18521900)
 										}
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 									} else {
@@ -263,7 +263,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 											if v69 != 0 {
 												v71 = v69
 											} else {
-												v71 = int32(18519724)
+												v71 = int32(18521900)
 											}
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 										} else {
@@ -280,7 +280,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 										if v69 != 0 {
 											v71 = v69
 										} else {
-											v71 = int32(18519724)
+											v71 = int32(18521900)
 										}
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 									} else {
@@ -315,7 +315,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 											if v69 != 0 {
 												v71 = v69
 											} else {
-												v71 = int32(18519724)
+												v71 = int32(18521900)
 											}
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 										} else {
@@ -346,7 +346,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 												if v69 != 0 {
 													v71 = v69
 												} else {
-													v71 = int32(18519724)
+													v71 = int32(18521900)
 												}
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 											} else {
@@ -363,7 +363,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 											if v69 != 0 {
 												v71 = v69
 											} else {
-												v71 = int32(18519724)
+												v71 = int32(18521900)
 											}
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 										} else {
@@ -402,7 +402,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 												if v69 != 0 {
 													v71 = v69
 												} else {
-													v71 = int32(18519724)
+													v71 = int32(18521900)
 												}
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 											} else {
@@ -433,7 +433,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 													if v69 != 0 {
 														v71 = v69
 													} else {
-														v71 = int32(18519724)
+														v71 = int32(18521900)
 													}
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 												} else {
@@ -450,7 +450,7 @@ func F__ZN9in_string3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32) i
 												if v69 != 0 {
 													v71 = v69
 												} else {
-													v71 = int32(18519724)
+													v71 = int32(18521900)
 												}
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v71
 											} else {

@@ -985,7 +985,7 @@ func F_SSL_hmac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32
 			}
 			m.G0 = v119 + int32(16)
 			v234 = v14 + int32(12)
-			v235 = int32(15919312)
+			v235 = int32(15921440)
 			v241 = m.G0
 			v243 = v241 - int32(16)
 			m.G0 = v243
@@ -1599,7 +1599,7 @@ func F_SSL_hmac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32
 					}
 					m.G0 = v827 + int32(16)
 					v942 = v14 + int32(12)
-					v943 = int32(15919360)
+					v943 = int32(15921488)
 					v949 = m.G0
 					v951 = v949 - int32(16)
 					m.G0 = v951
@@ -1916,7 +1916,7 @@ func F_SSL_hmac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32
 			v1291 = v14 + int32(12)
 			v1292 = F_wc_ShaUpdate(m, v1291, v33, v17)
 			mBase = m.M
-			v1296 = F_wc_ShaUpdate(m, v1291, int32(15919312), v16)
+			v1296 = F_wc_ShaUpdate(m, v1291, int32(15921440), v16)
 			mBase = m.M
 			v1303 = F_wc_ShaUpdate(m, v1291, v14+int32(4), int32(8))
 			mBase = m.M
@@ -1935,7 +1935,7 @@ func F_SSL_hmac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32
 					v1324 = v14 + int32(12)
 					v1325 = F_wc_ShaUpdate(m, v1324, v33, v17)
 					mBase = m.M
-					v1329 = F_wc_ShaUpdate(m, v1324, int32(15919360), v16)
+					v1329 = F_wc_ShaUpdate(m, v1324, int32(15921488), v16)
 					mBase = m.M
 					v1335 = F_wc_ShaUpdate(m, v1324, v14+int32(112), v17)
 					mBase = m.M
