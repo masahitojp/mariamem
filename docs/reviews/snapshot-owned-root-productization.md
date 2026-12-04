@@ -224,7 +224,7 @@ release/runtime-validation.jsonがない今回の状態でも、先行receiptを
 今回はQualification・release workflowをdispatchしない。
 
 版番号はHuman未決定。_version.pyやcurrent usage/releasing docsの版文字列は変更しない。
-[当時の未リリース差分](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/changes-since-v051.md)へ検出保証の変更を記録した。
+検出保証の変更は[v0.5.2ノート](../../release/NOTES-v0.5.2.md)に記録した。
 将来の`release/NOTES-<version>.md`には、Snapshotの再読み取り廃止だけでなく、通常heapの取得時hash検出を
 外すこと、エラー顕在化が後のSQLへ遅れる場合や検出されない場合があること、親子隔離・転送検証は維持することを明記する。
 版決定後のNOTESには要求されたtagを明示する。
