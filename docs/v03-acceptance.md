@@ -166,6 +166,6 @@ merge to main is performed by this acceptance task.
 
 The complete accepted history plus its evidence documentation was fast-forwarded
 into main at `96a5c3b32e76715eee664a171e0b6f435f3b458f`. Only documentation
-differs from the CI source above. The subsequent [main audit](release-readiness-v0.3.md)
+differs from the CI source above. The subsequent [main audit](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/release-readiness-v0.3.md)
 records missing release-candidate/public consumer gates; this compatibility PASS
 is not aggregate release READY for a later main or release-preparation SHA.

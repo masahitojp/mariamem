@@ -61,7 +61,9 @@ instruction. A Docker image ID is a replay input, not a portable cold bootstrap.
 
 ## Documentation inventory
 
-Current means accurate for the scope shown; historical evidence is preserved.
+Current means accurate for the scope shown. This inventory describes the
+[historical tree](https://github.com/masahitojp/mariamem/tree/dc737171231875bf70d24cd3e0461c0233b4b2a6),
+not the files maintained today.
 
 | Document(s) | Class | Action |
 | --- | --- | --- |
