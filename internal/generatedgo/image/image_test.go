@@ -26,7 +26,7 @@ import (
 
 // Init completion flag written to 2 by the pinned generated F___wasm_init_memory.
 // Keep this test-only address bound to the constructor when guest data relocates.
-const initialMemoryFlagOffset = 27750576
+const initialMemoryFlagOffset = 27752752
 
 func assertInitialMemoryFlag(t *testing.T, m *base.Module) {
 	t.Helper()
