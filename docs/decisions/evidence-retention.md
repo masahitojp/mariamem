@@ -9,6 +9,11 @@ material objections, limitations and reopening conditions to the relevant ADR.
 An investigation that failed or was rejected must not become an accepted claim.
 Then delete obsolete reviews and raw evidence from the current tree.
 
+For retired or rejected work, state what stopped, why, what replaces it, and
+what would justify reopening it. For example, [Wasmer retirement](wasmer-retirement.md)
+replaces the old Track A reports and trial payload in the current tree; it does
+not remove v0.4.3 release acceptance or ongoing legal inputs.
+
 No permanent evidence branch, separate repository or release-asset archive is
 required. Existing Git history remains available for historical context; do not
 rewrite it or copy its payload into a new archive. A fixed-commit link identifies
@@ -70,7 +75,8 @@ Other retained groups have specific continuing purposes:
 | ucapreparedinput, lexerpreparedinput | Current generation inputs and hash-bound source contracts |
 | ownedprepared, goisolation, competitive, sharedhost, memorylifetime, snapshotallocation | Maintained benchmark/fixture tooling; preserve executable inputs |
 | main-product-evidence, ubuntu-product-evidence, ubuntu-product | Historical finite matrices and all observations; historical Ubuntu oracle reads two main-product cells directly |
-| v043-release/retirement, v045-measurements, v046-usability, v047-upstream, v050-product | Version-bound measurements, failures and acceptance receipts; preserve source, environment and full samples rather than relabel as current acceptance |
+| v043-release, v045-measurements, v046-usability, v047-upstream, v050-product | Version-bound measurements, failures and acceptance receipts; preserve source, environment and full samples rather than relabel as current acceptance |
+| v043-retirement | Retained at Issue213 C; replaced in the current tree by the [retirement decision](wasmer-retirement.md). Exact historical reports and trial payload remain at their pinned Git source. |
 | v060-latency-evidence, modelcase | Historical comparison samples and pinned raw-record identities used by retained reports |
 | timer-product, memoryea-product, prepared-output-20261114 | Continuing adopted-change rationale, measurements, tradeoffs and failure controls |
 | dictionary-installed, platform-cache, ubuntu-startup, spikes | Reproduction tooling and archived experiment source; source/fixtures are not disposable logs merely because they live under benchmarks |

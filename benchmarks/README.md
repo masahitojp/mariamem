@@ -64,7 +64,7 @@ optimization. Reproduction uses the pinned measurement source, not current HEAD.
 Current generated-Go measurements use `go-isolation` with no `--native-dir`.
 Historical Wasmer sections below retain accounting/harness design as reference;
 use their pinned old source tags for reproduction. They are not current product
-runtime selectors. See [Track A retirement](v043-wasmer-retirement.md).
+runtime selectors. See [the Wasmer retirement decision](../docs/decisions/wasmer-retirement.md).
 
 These scripts measure developer-facing database lifecycle latency and memory
 scaling. They are not SQL-engine throughput benchmarks, CI requirements, or
