@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
 import zipfile
 
 import pytest
@@ -65,7 +66,8 @@ class Artifacts:
         preview.require(name in self.entries, 'missing artifact: ' + name)
         with zipfile.ZipFile(destination, 'w') as archive:
             for path, value in self.entries[name].items():
-                archive.writestr(path, value if isinstance(value, bytes) else json.dumps(value))
+                entry = zipfile.ZipInfo(path, date_time=(1980, 1, 1, 0, 0, 0))
+                archive.writestr(entry, value if isinstance(value, bytes) else json.dumps(value))
         return {'run_id': run, 'artifact_id': self.ids.setdefault(name, len(self.ids) + 1),
                 'name': name, 'zip_sha256': hashlib.sha256(destination.read_bytes()).hexdigest()}
 
@@ -114,6 +116,19 @@ class Artifacts:
             self.entries['windows-wheel-' + suffix] = {name: wheel}
             self.entries['windows-boundary-' + suffix] = {
                 'tests/evidence/alpha-wheel.json': build, 'build/windows-boundary/acceptance.json': report}
+
+
+def test_artifact_zip_digest_is_independent_of_wall_clock(monkeypatch, tmp_path):
+    monkeypatch.delenv('SOURCE_DATE_EPOCH', raising=False)
+    api = Artifacts()
+    name = next(iter(api.entries))
+    with monkeypatch.context() as clock:
+        clock.setattr(time, 'time', lambda: 1_700_000_001)
+        before = api.artifact(RUN, name, COMMIT, tmp_path / 'before.zip')
+        clock.setattr(time, 'time', lambda: 1_700_000_002)
+        after = api.artifact(RUN, name, COMMIT, tmp_path / 'after.zip')
+
+    assert before['zip_sha256'] == after['zip_sha256']
 
 
 def test_aggregate_binds_all_six_wheels_to_their_artifact_sources():
