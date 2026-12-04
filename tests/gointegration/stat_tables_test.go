@@ -81,7 +81,7 @@ func TestEngineIndependentStatTablesAndForkInheritance(t *testing.T) {
 	if err := db.WaitDisconnected(ctx); err != nil {
 		t.Fatal(err)
 	}
-	snap, err := db.Snapshot(ctx)
+	snap, err := db.Snapshot(ctx, mariamem.SnapshotOptions{})
 	if err != nil {
 		t.Fatal(err)
 	}

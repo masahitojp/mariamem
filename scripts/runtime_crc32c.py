@@ -12,7 +12,7 @@ from named_go_functions import function_body, resolve, restore_numeric_names
 GUEST_SHA256 = '97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf'
 PATH = 'code/p4/p4_pure.go'
 FUNCTION = 'Fn18166'
-BODY_SHA256 = '5ca47d542e15fce4daab7870de806210d328fa43da812bc49720defa511679c6'
+BODY_SHA256 = '384966db1644728c1dfbf60cc08360a9a45c9eb519a6aa5f5ef04008287479f0'
 BODY_NORMALIZED_SHA256 = 'e5af94e257e896c358029b1e44818a9b3313fc88608fb4fc17c1362bf1e0ff30'
 SYMBOL = '_Z21buf_page_is_corruptedbPKhj'
 TABLE_SHA256 = 'aa14839f04e2220eb7b6543158c9e0bee0f787fdd2ee2f2ee83125aa5a373dad'
