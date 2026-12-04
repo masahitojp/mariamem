@@ -122,7 +122,8 @@ and pools before the database. For a manual prepared lifecycle, commit and close
 preparation connections, call `WaitDisconnected`, capture with `Snapshot`, and
 close each Fork before releasing the baseline. Successful capture consumes the
 source. These APIs remain available; ordinary tests above delegate ownership
-to `mariamemtest`.
+to `mariamemtest`. Snapshots are process-local and cannot be loaded from saved
+files. Rerun migrations and seed data to recreate the baseline.
 
 To keep the source and its idle connections, commit preparation work and opt in
 from a function that returns an error:
@@ -214,8 +215,7 @@ gh release download v0.7.1 --repo masahitojp/mariamem \
 
 Runtime details belong in [architecture](v04-generated-go-architecture.md).
 See [local verification](development.md#local-verification) for scoped
-development checks, [release notes](../release/NOTES-v0.7.1.md)
-and [API migration](changes-since-v050.md).
+development checks and [release notes](../release/NOTES-v0.7.1.md).
 The full generated guest is not
 Go race-detector clean; focused checks do not establish general race cleanliness.
 

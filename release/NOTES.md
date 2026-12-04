@@ -1,8 +1,8 @@
 # Historical v0.1.0-alpha.2 notes
 
-The text below is the original alpha record. Current published notes are
-[v0.5.0](NOTES-v0.5.0.md); adopted changes after that release are documented
-[separately](../docs/changes-since-v050.md).
+The text below is the original alpha record. See the
+[published release notes](https://github.com/masahitojp/mariamem/releases) for
+later versions.
 
 mariamem v0.1.0-alpha.2 is an early Go and Python alpha for disposable MariaDB tests.
 The Python distribution version is 0.1.0a2.

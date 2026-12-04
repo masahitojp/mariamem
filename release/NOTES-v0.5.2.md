@@ -27,7 +27,7 @@ content checks. Borrowed file mappings are copied into owned memory, checked
 against their source contents and detached from the source instance's lifetime.
 There is no new public save/load API. See the
 [ownership contract](../docs/decisions/snapshot-product-contract.md) and
-[changes since v0.5.1](../docs/changes-since-v051.md).
+[changes since v0.5.1](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/changes-since-v051.md).
 
 ## Validation and distribution
 

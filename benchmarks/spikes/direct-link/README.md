@@ -79,7 +79,8 @@ int probe_cas(volatile int *p, int expected, int replacement) {
 ```
 
 Use the pinned reproducibility build image and LLVM prefix from
-`docs/v04-guest-reproducibility.md`, with `WASIXCC_WASM_EXCEPTIONS=legacy` and
+the [historical v0.4 recipe](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v04-guest-reproducibility.md),
+with `WASIXCC_WASM_EXCEPTIONS=legacy` and
 `WASIXCC_RUN_WASM_OPT=no`; run `wasixcc -O2 -matomics -mbulk-memory -pthread
 -S -emit-llvm` on each input. The first produces volatile non-atomic loads,
 the second sequentially consistent cmpxchg. No guest regeneration or manual

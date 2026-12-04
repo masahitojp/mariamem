@@ -139,7 +139,7 @@ before acquiring more and choose worker counts for your memory budget. See
 including failure paths that require a fresh lineage.
 
 [All documentation](docs/README.md) · [Architecture](docs/v04-generated-go-architecture.md) ·
-[Project status](docs/project-status.md) · [Migration from older APIs](docs/changes-since-v050.md).
+[Project status](docs/project-status.md).
 
 <details>
 <summary>Release audit files</summary>
