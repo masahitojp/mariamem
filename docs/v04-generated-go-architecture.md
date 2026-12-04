@@ -4,8 +4,8 @@ This document describes the current source architecture. The prepared-output
 reuse described below is an unreleased main integration; published0.6.2 uses the
 earlier output bind/refetch/reconstruction route. For the historical
 file-backed architecture, use the [v0.5.0 document](https://github.com/masahitojp/mariamem/blob/v0.5.0/docs/v04-generated-go-architecture.md).
-The [product contract](decisions/snapshot-product-contract.md) records WHY;
-[migration from 0.5.0](changes-since-v050.md) records API migration.
+The [product contract](decisions/snapshot-product-contract.md) records the
+ownership guarantees and why the earlier save/load API was removed.
 
 ## Execution and distribution
 
@@ -42,7 +42,7 @@ remain serial; see [wire limits](mysql-protocol.md).
 
 Provenance binds guest/source patches, toolchains, Wasm identity, converter
 patches, translated inventory, handwritten runtime owners and final artifacts.
-See [guest reproducibility](v04-guest-reproducibility.md),
+See [build and source verification](releasing.md#build-and-sourceprovenance-verification),
 [licenses](v04-license-inventory.md) and [source provenance](guest-source-provenance.md).
 No guest or converter update accompanied D adoption.
 

@@ -27,7 +27,7 @@ saved-Snapshot construction and path-based `snapshot=` acquisition. Go removes
 `SnapshotOptions.Destination` and `LoadSnapshot`; `SnapshotOptions` retains
 `Rollback`. Python capture remains keyword-only `rollback` and `timeout`;
 positional `snapshot(path)` was already unsupported in v0.5.0.
-See the [migration guide](../docs/changes-since-v050.md) for replacements.
+See the [migration guide](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/changes-since-v050.md) for replacements.
 
 Successful Snapshot still consumes its source. Each Fork has its own MariaDB
 runtime, SQL endpoint and mutable state. Normal SQL errors and child Close do

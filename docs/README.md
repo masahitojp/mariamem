@@ -19,7 +19,6 @@ changes not yet published.
 | Sequential browser/HTTP tests | [Live](live.md), [owned entries](examples/e2e_owned/README.md), [manual examples](examples/live/README.md) |
 | Connect Node ORMs | [TypeORM / MikroORM](node-orm.md) |
 | Understand protocol and toolchain limits | [MySQL protocol](mysql-protocol.md), [Go compatibility](go-compatibility.md) |
-| Migrate old Snapshot save/load usage | [Changes from 0.5.0](changes-since-v050.md), [0.5.2 ownership update](changes-since-v051.md) |
 
 ## Options and compatibility
 

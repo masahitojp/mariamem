@@ -32,7 +32,7 @@ absolute. They remain where they were created.
 The reproducibility scripts, pinned LLVM source/version/archive hashes, input
 lock, generated-source manifest and canonical guest hashes remain tracked. The
 51 generated files are regenerated, not version-controlled production artifacts.
-The [reproducibility recipe](v04-guest-reproducibility.md) and its
+For this checkpoint, the [reproducibility recipe](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v04-guest-reproducibility.md) and its
 [evidence](../benchmarks/v04-guest-reproducibility-evidence.json) are authoritative.
 Six complete compiler/source trees are not needed to retain that evidence.
 

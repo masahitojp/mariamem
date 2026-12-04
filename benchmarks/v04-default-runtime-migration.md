@@ -66,7 +66,7 @@ supported platform executable/encoded-source hashes. The committed generated
 source and platform images have machine-verifiable provenance and source/entry
 bindings; no manual patches, local candidate binaries or runtime downloads are
 needed by an ordinary consumer. Full source→WASM reproducibility remains the
-previous six-build evidence in [guest reproducibility](../docs/v04-guest-reproducibility.md).
+previous six-build evidence in [guest reproducibility](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v04-guest-reproducibility.md).
 
 Go images are 78,034,498 bytes (darwin-arm64) and 80,265,934 bytes (linux-amd64),
 compressed to ~40.75 / 43.15 MiB and encoded as Go source. The complete source set

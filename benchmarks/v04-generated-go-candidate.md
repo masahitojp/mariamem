@@ -501,7 +501,7 @@ integration on local macOS arm64. Unchanged Wasmer integration passes too.
 66 imports/signatures and shared memory limits match; no new EH instructions.
 Cross-runtime validation remains unavailable for legacy EH.
 
-[Build recipe/tool pins](../docs/v04-guest-reproducibility.md) and
+[Build recipe/tool pins](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v04-guest-reproducibility.md) and
 [machine-readable evidence](v04-guest-reproducibility-evidence.json) include
 stage inventories, compiler probes, checksums, timestamps and compatibility.
 Source reproducibility is no longer the local blocker. Portable/native release

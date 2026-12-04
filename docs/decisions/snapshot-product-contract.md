@@ -6,8 +6,8 @@ The ownership update below was approved for productization on 2026-10-17 and
 subsequently adopted on main at candidate `52c078b`, then published in
 [v0.5.2](../../release/NOTES-v0.5.2.md). Releases through 0.6.2 retain that
 ownership contract. Historical v0.5.1 has the earlier D/shared-host implementation;
-v0.5.0 retains the
-file-backed/save-load contract; see [version differences](../changes-since-v050.md).
+v0.5.0 retains the file-backed/save-load contract. See the
+[v0.5.1 release notes](../../release/NOTES-v0.5.1.md) for the API changes.
 
 ## Product boundary
 

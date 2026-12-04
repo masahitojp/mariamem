@@ -137,7 +137,7 @@ Default distribution/runtime selection, generated-Go CI regeneration, native sup
 
 The earlier LLVM21 checksum blocker is resolved by the pinned LLVM23.1.0 WASM
 profile: six independent full legacy-EH builds match, and two generated-Go
-regenerations match. [Evidence and recipe](v04-guest-reproducibility.md) record
+regenerations match. [Evidence and recipe](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v04-guest-reproducibility.md) record
 the upstream MapVector fix, target-header profile, bounded relaxed-madd generator
 adapter and new-candidate acceptance. The previous audit remains historical.
 Portable/native release CI, default resolver migration, failure-path hardening

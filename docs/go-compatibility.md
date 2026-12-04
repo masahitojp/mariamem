@@ -10,7 +10,8 @@ at their stated toolchains and are not relabelled.
 
 The recorded consumer results below belong to their stated historical sources.
 Since 0.5.1, the public API no longer includes `LoadSnapshot`; see
-[migration from 0.5.0](changes-since-v050.md). Earlier compiler
+[database lifetimes](go.md#low-level-database-lifetimes) for the current
+preparation flow. Earlier compiler
 checks do not qualify changed runtime/artifact bytes on main.
 
 The module minimum remains **Go 1.26.0**. `go-sql-driver/mysql v1.10.1`
