@@ -24,6 +24,6 @@ func F__ZN6ha_seq8rnd_initEb(m *base.Module, l0 int32, l1 int32) int32 {
 		v7 = int32(128)
 	}
 	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3+v7)), 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1288, 8))) = v9
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+1288)) = v9
 	return int32(0)
 }

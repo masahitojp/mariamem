@@ -67,9 +67,9 @@ func F_my_wc_mb_euc_jp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 					} else {
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))) = uint8(v33)
 						v40 = int32(143)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))) = uint8(v40)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))) = uint8(v40)
 						v43 = int32(base.Ui32(v33) >> (uint(int32(8)) % 32))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))) = uint8(v43)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)) = uint8(v43)
 						return int32(3)
 					}
 				} else {

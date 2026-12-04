@@ -60,7 +60,7 @@ L1:
 L2:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27550056, 0, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27550016, 0, 4))) = int32(16858824)
+	*(*int32)(unsafe.Add(mBase, _consts[954])) = int32(16858824)
 	v24 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27550053, 0, 1))) = uint8(v24)
 	goto L7
@@ -149,7 +149,7 @@ L16:
 	goto L17
 L17:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27550024, 0, 4))) = v36
+	*(*int32)(unsafe.Add(mBase, _consts[958])) = v36
 	if v54 == int32(0) {
 		goto L23
 	} else {
@@ -169,7 +169,7 @@ L18:
 	}
 L19:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27550020, 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, _consts[957]))
 	v54 = v53
 	goto L17
 L20:
@@ -225,7 +225,7 @@ func F___cxx_global_array_dtor_x2e35_1(m *base.Module, l0 int32) {
 	if v3 == int32(1) {
 		v6 = m.G0
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27461216, 0, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, _consts[544])) = uint8(v8)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27461200, 0, 4)))
 		F_my_free(m, v11)
 		mBase = m.M
@@ -310,7 +310,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500700, 0, 1))))
 	if v4 == int32(1) {
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500700, 0, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, _consts[914])) = uint8(v8)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500684, 0, 4)))
 		F_my_free(m, v11)
 		mBase = m.M
@@ -332,7 +332,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500676, 0, 1))))
 			if v21 == int32(1) {
 				v25 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500676, 0, 1))) = uint8(v25)
+				*(*uint8)(unsafe.Add(mBase, _consts[916])) = uint8(v25)
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500660, 0, 4)))
 				F_my_free(m, v28)
 				mBase = m.M
@@ -354,7 +354,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 					v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))))
 					if v38 == int32(1) {
 						v42 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))) = uint8(v42)
+						*(*uint8)(unsafe.Add(mBase, _consts[918])) = uint8(v42)
 						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500636, 0, 4)))
 						F_my_free(m, v45)
 						mBase = m.M
@@ -376,7 +376,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 							v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 							if v55 == int32(1) {
 								v59 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+								*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 								v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 								F_my_free(m, v62)
 								mBase = m.M
@@ -405,7 +405,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 						v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 						if v55 == int32(1) {
 							v59 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+							*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 							F_my_free(m, v62)
 							mBase = m.M
@@ -435,7 +435,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))))
 				if v38 == int32(1) {
 					v42 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))) = uint8(v42)
+					*(*uint8)(unsafe.Add(mBase, _consts[918])) = uint8(v42)
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500636, 0, 4)))
 					F_my_free(m, v45)
 					mBase = m.M
@@ -457,7 +457,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 						v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 						if v55 == int32(1) {
 							v59 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+							*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 							F_my_free(m, v62)
 							mBase = m.M
@@ -486,7 +486,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 					v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 					if v55 == int32(1) {
 						v59 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+						*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 						F_my_free(m, v62)
 						mBase = m.M
@@ -517,7 +517,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 		v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500676, 0, 1))))
 		if v21 == int32(1) {
 			v25 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500676, 0, 1))) = uint8(v25)
+			*(*uint8)(unsafe.Add(mBase, _consts[916])) = uint8(v25)
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500660, 0, 4)))
 			F_my_free(m, v28)
 			mBase = m.M
@@ -539,7 +539,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))))
 				if v38 == int32(1) {
 					v42 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))) = uint8(v42)
+					*(*uint8)(unsafe.Add(mBase, _consts[918])) = uint8(v42)
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500636, 0, 4)))
 					F_my_free(m, v45)
 					mBase = m.M
@@ -561,7 +561,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 						v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 						if v55 == int32(1) {
 							v59 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+							*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 							F_my_free(m, v62)
 							mBase = m.M
@@ -590,7 +590,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 					v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 					if v55 == int32(1) {
 						v59 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+						*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 						F_my_free(m, v62)
 						mBase = m.M
@@ -620,7 +620,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 			v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))))
 			if v38 == int32(1) {
 				v42 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500652, 0, 1))) = uint8(v42)
+				*(*uint8)(unsafe.Add(mBase, _consts[918])) = uint8(v42)
 				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500636, 0, 4)))
 				F_my_free(m, v45)
 				mBase = m.M
@@ -642,7 +642,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 					v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 					if v55 == int32(1) {
 						v59 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+						*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 						F_my_free(m, v62)
 						mBase = m.M
@@ -671,7 +671,7 @@ func F___cxx_global_array_dtor_x2e49_2(m *base.Module, l0 int32) {
 				v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))))
 				if v55 == int32(1) {
 					v59 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500628, 0, 1))) = uint8(v59)
+					*(*uint8)(unsafe.Add(mBase, _consts[920])) = uint8(v59)
 					v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500612, 0, 4)))
 					F_my_free(m, v62)
 					mBase = m.M

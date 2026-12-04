@@ -109,9 +109,9 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 	m.G0 = v12
 	base.MemoryFill(m, v12+int32(40), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 560, 4))) = l3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 552, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 36, 4))) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+552)) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+36)) = int32(16060348)
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v24 != 0 {
 		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 4)))
@@ -128,7 +128,7 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 	} else {
 		v39 = int32(32)
 	}
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 304, 4)))
 	v42 = m.T0[v41].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -145,26 +145,26 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 		} else {
 			if v49 != 0 {
 				v55 = int32(-2)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4))) = v55
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = v55
 				v57 = v55
 			} else {
-				v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4)))
+				v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32))
 				if v52 != 0 {
 					v57 = v52
 				} else {
 					v55 = int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4))) = v55
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = v55
 					v57 = v55
 				}
 			}
 			switch int32(base.Ui32(v48)>>(uint(int32(5))%32))&int32(3) - int32(1) {
 			case 0:
 				if v57 == int32(1) {
-					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4)))
+					v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24))
 					v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v42)<<(uint(int32(3))%32))), 18550368, 4)))
 					v86 = base.I32_rem_s(v80, v85)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = v80 - v86
-					v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v80 - v86
+					v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 					v93 = v89
 					v94 = v90
@@ -187,7 +187,7 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 						}
 					}
 				} else {
-					v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v103 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 					v105 = v104
 					v107 = v103
@@ -223,7 +223,7 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 				}
 			case 1:
 				if v57 != int32(1) {
-					v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v103 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 					v105 = v104
 					v107 = v103
@@ -263,9 +263,9 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 					if v69 != 0 {
 						return int32(0)
 					} else {
-						v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4)))
+						v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32))
 						v71 = v70
-						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 						if v71 == int32(1) {
 							v93 = v72
@@ -325,7 +325,7 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 				}
 			case 2:
 				v71 = v57
-				v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 				if v71 == int32(1) {
 					v93 = v72
@@ -383,7 +383,7 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 				}
 			default:
 				if v57 != int32(1) {
-					v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v103 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 					v105 = v104
 					v107 = v103
@@ -417,11 +417,11 @@ func F__ZN14Field_datetime5storeEPKcmPK15charset_info_st(m *base.Module, l0 int3
 						}
 					}
 				} else {
-					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4)))
+					v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24))
 					v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v42)<<(uint(int32(3))%32))), 18550368, 4)))
 					v86 = base.I32_rem_s(v80, v85)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = v80 - v86
-					v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v80 - v86
+					v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 564, 4)))
 					v93 = v89
 					v94 = v90
@@ -524,15 +524,15 @@ func F__ZN14Field_datetime8set_timeEv(m *base.Module, l0 int32) int32 {
 	m.G0 = v8
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4)))
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v12 != 0 {
 		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))))
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 102, 1))))
 		v17 = v13 & (v14 ^ int32(-1))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))) = uint8(v17)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12)))) = uint8(v17)
 	} else {
 	}
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 304, 4)))
 	v21 = m.T0[v20].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -542,18 +542,18 @@ func F__ZN14Field_datetime8set_timeEv(m *base.Module, l0 int32) int32 {
 	} else {
 		if v21 != 0 {
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 180, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 180, 4))) = v25 | int32(4)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+180)) = v25 | int32(4)
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 7420, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4))) = v29
-			v31 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 7416, 4))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = v31
+			v31 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[333]))))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v31
 			v37 = F__ZN8DatetimeC2EP3THDRK10my_timeval(m, v6+int32(-36), v11, v6+int32(-56))
 			mBase = m.M
 			v38 = m.ExcPending
 			if v38 != 0 {
 				return int32(0)
 			} else {
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 304, 4)))
 				v41 = m.T0[v40].(func(*base.Module, int32) int32)(m, l0)
 				mBase = m.M
@@ -563,13 +563,13 @@ func F__ZN14Field_datetime8set_timeEv(m *base.Module, l0 int32) int32 {
 				} else {
 					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 32, 4)))
 					if v43 == int32(1) {
-						v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 24, 4)))
+						v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+24))
 						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v41)<<(uint(int32(3))%32))), 18550368, 4)))
 						v52 = base.I32_rem_s(v46, v51)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 24, 4))) = v46 - v52
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+24)) = v46 - v52
 					} else {
 					}
-					v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 584, 4)))
 					m.T0[v57].(func(*base.Module, int32, int32))(m, l0, v37)
 					mBase = m.M
@@ -585,14 +585,14 @@ func F__ZN14Field_datetime8set_timeEv(m *base.Module, l0 int32) int32 {
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4))) = int32(0)
 			v62 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 7416, 4))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = v62
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v62
 			v68 = F__ZN8DatetimeC2EP3THDRK10my_timeval(m, v6+int32(-36), v11, v6+int32(-56))
 			mBase = m.M
 			v69 = m.ExcPending
 			if v69 != 0 {
 				return int32(0)
 			} else {
-				v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 584, 4)))
 				m.T0[v71].(func(*base.Module, int32, int32))(m, l0, v68)
 				mBase = m.M
@@ -791,7 +791,7 @@ func F__ZN14field_longlong3stdEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 
 	} else {
 		v22 = float64(0)
 		v23 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 408, 8)))
-		v24 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 400, 8)))
+		v24 = *(*float64)(unsafe.Add(mBase, uint64(uint32(l0))+400))
 		v28 = base.F64_div(base.F64_sub(v23, base.F64_div(base.F64_mul(v24, v24), v9)), v9)
 		if base.F64_le(v28, v22) != 0 {
 			v32 = v22

@@ -49,7 +49,7 @@ func F__ZThn140_N38Item_splocal_assoc_array_element_fieldD0Ev(m *base.Module, l0
 	if v10 == int32(1) {
 		v13 = m.G0
 		v14 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))) = uint8(v14)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9)))) = uint8(v14)
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(108))), 0, 4)))
 		F_my_free(m, v18)
 		mBase = m.M
@@ -108,10 +108,10 @@ func F__ZThn36_N19sp_instr_hpush_jumpD1Ev(m *base.Module, l0 int32) int32 {
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v7 + int32(4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v7 + int32(4)
 	v16 = l0 - int32(36)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = int32(17031416)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v2
 	F__ZN11Query_arena10free_itemsEv(m, v16)
 	mBase = m.M
 	v22 = m.ExcPending

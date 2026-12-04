@@ -118,15 +118,15 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))))
 					if v16 == int32(0) {
-						v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))))
+						v19 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)))
 						v22 = F_HmacKeyHashUpdate(m, v19, l0, l0+int32(224))
 						mBase = m.M
 						if v22 != 0 {
 							v96 = v22
 						} else {
 							v23 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v23)
-							v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v23)
+							v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)))
 							switch v27 - int32(3) {
 							case 0:
 								v31 = l0 + int32(480)
@@ -152,7 +152,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -182,7 +182,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -212,7 +212,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -242,7 +242,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -272,7 +272,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -302,7 +302,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v96 = v92
 											} else {
 												v93 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 												v96 = v93
 											}
 										}
@@ -313,7 +313,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							}
 						}
 					} else {
-						v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))))
+						v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)))
 						switch v27 - int32(3) {
 						case 0:
 							v31 = l0 + int32(480)
@@ -339,7 +339,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}
@@ -369,7 +369,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}
@@ -399,7 +399,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}
@@ -429,7 +429,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}
@@ -459,7 +459,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}
@@ -489,7 +489,7 @@ func F_wolfSSL_HMAC_Final(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v96 = v92
 										} else {
 											v93 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v93)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v93)
 											v96 = v93
 										}
 									}

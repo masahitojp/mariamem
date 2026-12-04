@@ -93,7 +93,7 @@ func F__ZNK17Field_new_decimal18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = int32(0)
 					v30 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 2))))
-					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 160, 4)))
 					v35 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v23, l2, v30, v9+int32(12))
 					mBase = m.M
@@ -104,7 +104,7 @@ func F__ZNK17Field_new_decimal18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_
 						if v35 == int32(0) {
 							v62 = int32(4)
 						} else {
-							v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+							v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 							if v41 < int32(0) {
 								v44 = int32(2)
 							} else {
@@ -123,7 +123,7 @@ func F__ZNK17Field_new_decimal18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_
 				}
 			} else {
 				v47 = int32(3)
-				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+				v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 				if v48 == int32(18769836) {
 					v62 = v47
 				} else {
@@ -265,7 +265,7 @@ func F__ZNK17Field_vers_trx_id38test_if_equality_guarantees_uniquenessEPK4Item(m
 		return int32(0)
 	} else {
 		if v6 == int32(4) {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 92, 4)))
 			v14 = m.T0[v13].(func(*base.Module, int32) int32)(m, l1)
 			mBase = m.M

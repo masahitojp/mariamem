@@ -68,10 +68,10 @@ func F__ZN15JOIN_CACHE_BKAH17save_explain_dataEP16EXPLAIN_BKA_TYPE(m *base.Modul
 	m.G0 = v7
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 172, 4)))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 1))) = uint8(base.B2i32(v9 != v3))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 1))) = uint8(v3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v13
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v13
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 80, 4)))
 	v19 = m.T0[v18].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -81,21 +81,21 @@ func F__ZN15JOIN_CACHE_BKAH17save_explain_dataEP16EXPLAIN_BKA_TYPE(m *base.Modul
 	} else {
 		switch v19 {
 		case 0:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(8759083)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8759083)
 		case 1:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(8765761)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8765761)
 		case 2:
 			v27 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 1))) = uint8(v27)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(8799692)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = uint8(v27)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8799692)
 		case 3:
 			v31 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 1))) = uint8(v31)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(8766214)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = uint8(v31)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8766214)
 		default:
 		}
 		v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 256, 4)))
-		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
+		v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
 		v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4)))
 		v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
 		v40 = int32(128)

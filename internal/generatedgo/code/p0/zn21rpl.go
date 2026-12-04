@@ -64,10 +64,10 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 			v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
 			v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 8)))
 			if base.Ui64(v12) < base.Ui64(v11) {
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 8))) = v11
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+72)) = v11
 			} else {
 			}
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 68, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+68))
 			if v15 == int32(0) {
 				v25 = int32(4)
 				v26 = v7 + v25
@@ -78,9 +78,9 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 					return int32(0)
 				} else {
 					if v30 != 0 {
-						v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
+						v32 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 8, 8))) = v32
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 68, 4))) = v30
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+68)) = v30
 						return int32(0)
 					} else {
 						v37 = int32(16)
@@ -111,7 +111,7 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 											return int32(1)
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 68, 4))) = v39
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+68)) = v39
 										return int32(0)
 									}
 								}
@@ -121,7 +121,7 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 				}
 			} else {
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4)))
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				if v18 != v19 {
 					v25 = int32(4)
 					v26 = v7 + v25
@@ -132,9 +132,9 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 						return int32(0)
 					} else {
 						if v30 != 0 {
-							v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
+							v32 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 8, 8))) = v32
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 68, 4))) = v30
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+68)) = v30
 							return int32(0)
 						} else {
 							v37 = int32(16)
@@ -165,7 +165,7 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 												return int32(1)
 											}
 										} else {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 68, 4))) = v39
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+68)) = v39
 											return int32(0)
 										}
 									}
@@ -174,7 +174,7 @@ func F__ZN21rpl_binlog_state_base13update_nolockEPK8rpl_gtid(m *base.Module, l0 
 						}
 					}
 				} else {
-					v21 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
+					v21 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 8))) = v21
 					return int32(0)
 				}

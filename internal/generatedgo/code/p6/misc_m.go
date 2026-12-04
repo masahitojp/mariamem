@@ -45,7 +45,7 @@ func F___multi3(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int64, l4 int64
 	v24 = int64(base.Ui64(v20)>>(uint(v10)%64)) + v17*v13
 	v31 = v19*v11 + v24&v16
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = l1*l4 + l2*l3 + v11*v13 + int64(base.Ui64(v24)>>(uint(v10)%64)) + int64(base.Ui64(v31)>>(uint(v10)%64))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v20&v16 | v31<<(uint(v10)%64)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v20&v16 | v31<<(uint(v10)%64)
 	return
 }
 func F_make_quick_table_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) {
@@ -203,7 +203,7 @@ L4:
 	;
 	v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v172<<(uint(int32(1))%32))), 0, 2))) = uint16(v189)
-	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+	v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 	v196 = v191
 	v197 = v170
 	goto L28
@@ -348,7 +348,7 @@ L26:
 	goto L6
 L27:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v217
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v217
 	return
 L28:
 	;
@@ -376,7 +376,7 @@ L31:
 	;
 	v209 = int32(2)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v205)), 0, 2))) = uint16(v209)
-	v211 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 2))))
+	v211 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v197)))))
 	v215 = F_copy_decode_table_1(m, l0, v202, v197+v211<<(uint(int32(1))%32))
 	mBase = m.M
 	v217 = v215

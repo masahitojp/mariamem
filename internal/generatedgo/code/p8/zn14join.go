@@ -20,7 +20,7 @@ func F__ZN14JOIN_CACHE_BNL29read_next_candidate_for_matchEPh(m *base.Module, l0 
 	_ = v9
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = l1 - v3
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 96, 4)))
 	v8 = m.T0[v7].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -46,7 +46,7 @@ func F__ZN14JOIN_CACHE_BNL29skip_next_candidate_for_matchEPh(m *base.Module, l0 
 	_ = v11
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = l1 - v3
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4)))
 	v8 = m.T0[v7].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -107,13 +107,13 @@ func F__ZN14JOIN_CACHE_BNL4initEb(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(1)
 		} else {
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = v28
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(16944516)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v27
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(16944516)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v27
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 648, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = v33
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 164, 4))) = v11
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12)) = v33
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+164)) = v11
 			v36 = F__ZN10JOIN_CACHE4initEb(m, l0, l1)
 			mBase = m.M
 			v37 = m.ExcPending

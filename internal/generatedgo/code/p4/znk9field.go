@@ -88,12 +88,12 @@ func F__ZNK9Field_bit13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module, l0
 	_ = v42
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
 	if v8 != 0 {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v12 = l3 + (v9 - v10)
 		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))))
 		v14 = int32(-1)
-		v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 1))))
+		v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+140)))
 		if base.Ui32(int32(9)) <= base.Ui32(v8+v18) {
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 1, 1))))
 			v26 = v22<<(uint(int32(8))%32) | v13
@@ -116,7 +116,7 @@ func F__ZNK9Field_bit13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module, l0
 		v41 = v39
 	}
 	if v41 != 0 {
-		v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		base.MemoryCopy(m, v34, v42, v41)
 	} else {
 	}

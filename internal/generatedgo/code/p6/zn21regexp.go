@@ -23,7 +23,7 @@ func F__ZN21Regexp_processor_pcre7cleanupEv(m *base.Module, l0 int32) {
 	if v4 != 0 {
 		return
 	} else {
-		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		F_pcre2_code_free_8(m, v5)
 		mBase = m.M
 		v7 = m.ExcPending
@@ -31,7 +31,7 @@ func F__ZN21Regexp_processor_pcre7cleanupEv(m *base.Module, l0 int32) {
 			return
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 			return
 		}
 	}

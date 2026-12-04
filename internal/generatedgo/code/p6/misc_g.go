@@ -26,14 +26,14 @@ func F_GetHandshakeHeader(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	_ = v29
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	v10 = v8 + int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v10
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v10
 	if base.Ui32(v10) <= base.Ui32(l5) {
 		v14 = v8 + l1
 		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 1))))
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 1))) = uint8(v15)
 		v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 3, 1))))
-		v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 2, 1))))
-		v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 1, 1))))
+		v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+2)))
+		v21 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+1)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v17 | (v18<<(uint(int32(8))%32) | v21<<(uint(int32(16))%32))
 		v29 = int32(0)
 	} else {
@@ -156,7 +156,7 @@ func F_GetSet_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int3
 							v202 = v15
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v175
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v177
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v177
 							v202 = v175
 						}
 					} else {
@@ -256,7 +256,7 @@ func F_GetSet_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int3
 												v202 = v15
 											} else {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v175
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v177
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v177
 												v202 = v175
 											}
 										}
@@ -366,7 +366,7 @@ func F_GetSet_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int3
 													v202 = v15
 												} else {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v175
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v177
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v177
 													v202 = v175
 												}
 											}
@@ -475,7 +475,7 @@ func F_GetSet_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int3
 											v202 = v15
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v175
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v177
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v177
 											v202 = v175
 										}
 									}
@@ -1267,7 +1267,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v68 = int32(0)
 	v70 = int32(16)
 	v76, v76__h = base.Simd_p_fx55(m, v48, l0, v68-v62)
-	v85 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v85 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv2, __sv2__h = base.Simd_p_i64x2_splat(v67 ^ v85)
 	__sv3, __sv3__h = base.Simd_p_i64x2_splat(v85)
 	__sv1, __sv1__h = base.Simd_p_fx56(m, __sv2, __sv2__h, v76, v76__h, __sv3, __sv3__h)
@@ -1277,7 +1277,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v101 = int32(0)
 	v103 = int32(16)
 	v109, v109__h = base.Simd_p_fx55(m, v95, v24, v101-v62)
-	v118 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v118 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv5, __sv5__h = base.Simd_p_i64x2_splat(v100 ^ v118)
 	__sv6, __sv6__h = base.Simd_p_i64x2_splat(v118)
 	__sv4, __sv4__h = base.Simd_p_fx56(m, __sv5, __sv5__h, v109, v109__h, __sv6, __sv6__h)
@@ -1287,7 +1287,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v134 = int32(0)
 	v136 = int32(16)
 	v142, v142__h = base.Simd_p_fx55(m, v128, v36, v134-v62)
-	v151 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v151 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv8, __sv8__h = base.Simd_p_i64x2_splat(v133 ^ v151)
 	__sv9, __sv9__h = base.Simd_p_i64x2_splat(v151)
 	__sv7, __sv7__h = base.Simd_p_fx56(m, __sv8, __sv8__h, v142, v142__h, __sv9, __sv9__h)
@@ -1298,7 +1298,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v175 = int32(0)
 	v177 = int32(16)
 	v183, v183__h = base.Simd_p_fx55(m, v161, l0, v175-v169)
-	v192 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v192 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv11, __sv11__h = base.Simd_p_i64x2_splat(v174 ^ v192)
 	__sv12, __sv12__h = base.Simd_p_i64x2_splat(v192)
 	__sv10, __sv10__h = base.Simd_p_fx56(m, __sv11, __sv11__h, v183, v183__h, __sv12, __sv12__h)
@@ -1308,7 +1308,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v208 = int32(0)
 	v210 = int32(16)
 	v216, v216__h = base.Simd_p_fx55(m, v202, v24, v208-v169)
-	v225 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v225 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv14, __sv14__h = base.Simd_p_i64x2_splat(v207 ^ v225)
 	__sv15, __sv15__h = base.Simd_p_i64x2_splat(v225)
 	__sv13, __sv13__h = base.Simd_p_fx56(m, __sv14, __sv14__h, v216, v216__h, __sv15, __sv15__h)
@@ -1318,7 +1318,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v241 = int32(0)
 	v243 = int32(16)
 	v249, v249__h = base.Simd_p_fx55(m, v235, v36, v241-v169)
-	v258 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v258 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv17, __sv17__h = base.Simd_p_i64x2_splat(v240 ^ v258)
 	__sv18, __sv18__h = base.Simd_p_i64x2_splat(v258)
 	__sv16, __sv16__h = base.Simd_p_fx56(m, __sv17, __sv17__h, v249, v249__h, __sv18, __sv18__h)
@@ -1329,7 +1329,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v282 = int32(0)
 	v284 = int32(16)
 	v290, v290__h = base.Simd_p_fx55(m, v268, l0, v282-v276)
-	v299 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v299 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv20, __sv20__h = base.Simd_p_i64x2_splat(v281 ^ v299)
 	__sv21, __sv21__h = base.Simd_p_i64x2_splat(v299)
 	__sv19, __sv19__h = base.Simd_p_fx56(m, __sv20, __sv20__h, v290, v290__h, __sv21, __sv21__h)
@@ -1339,7 +1339,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v315 = int32(0)
 	v317 = int32(16)
 	v323, v323__h = base.Simd_p_fx55(m, v309, v24, v315-v276)
-	v332 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v332 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv23, __sv23__h = base.Simd_p_i64x2_splat(v314 ^ v332)
 	__sv24, __sv24__h = base.Simd_p_i64x2_splat(v332)
 	__sv22, __sv22__h = base.Simd_p_fx56(m, __sv23, __sv23__h, v323, v323__h, __sv24, __sv24__h)
@@ -1349,7 +1349,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v348 = int32(0)
 	v350 = int32(16)
 	v356, v356__h = base.Simd_p_fx55(m, v342, v36, v348-v276)
-	v365 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v365 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv26, __sv26__h = base.Simd_p_i64x2_splat(v347 ^ v365)
 	__sv27, __sv27__h = base.Simd_p_i64x2_splat(v365)
 	__sv25, __sv25__h = base.Simd_p_fx56(m, __sv26, __sv26__h, v356, v356__h, __sv27, __sv27__h)
@@ -1360,7 +1360,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v389 = int32(0)
 	v391 = int32(16)
 	v397, v397__h = base.Simd_p_fx55(m, v375, l0, v389-v383)
-	v406 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v406 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv29, __sv29__h = base.Simd_p_i64x2_splat(v388 ^ v406)
 	__sv30, __sv30__h = base.Simd_p_i64x2_splat(v406)
 	__sv28, __sv28__h = base.Simd_p_fx56(m, __sv29, __sv29__h, v397, v397__h, __sv30, __sv30__h)
@@ -1370,7 +1370,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v422 = int32(0)
 	v424 = int32(16)
 	v430, v430__h = base.Simd_p_fx55(m, v416, v24, v422-v383)
-	v439 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v439 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv32, __sv32__h = base.Simd_p_i64x2_splat(v421 ^ v439)
 	__sv33, __sv33__h = base.Simd_p_i64x2_splat(v439)
 	__sv31, __sv31__h = base.Simd_p_fx56(m, __sv32, __sv32__h, v430, v430__h, __sv33, __sv33__h)
@@ -1380,7 +1380,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v455 = int32(0)
 	v457 = int32(16)
 	v463, v463__h = base.Simd_p_fx55(m, v449, v36, v455-v383)
-	v472 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v472 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv35, __sv35__h = base.Simd_p_i64x2_splat(v454 ^ v472)
 	__sv36, __sv36__h = base.Simd_p_i64x2_splat(v472)
 	__sv34, __sv34__h = base.Simd_p_fx56(m, __sv35, __sv35__h, v463, v463__h, __sv36, __sv36__h)
@@ -1391,7 +1391,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v496 = int32(0)
 	v498 = int32(16)
 	v504, v504__h = base.Simd_p_fx55(m, v482, l0, v496-v490)
-	v513 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v513 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv38, __sv38__h = base.Simd_p_i64x2_splat(v495 ^ v513)
 	__sv39, __sv39__h = base.Simd_p_i64x2_splat(v513)
 	__sv37, __sv37__h = base.Simd_p_fx56(m, __sv38, __sv38__h, v504, v504__h, __sv39, __sv39__h)
@@ -1401,7 +1401,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v529 = int32(0)
 	v531 = int32(16)
 	v537, v537__h = base.Simd_p_fx55(m, v523, v24, v529-v490)
-	v546 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v546 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv41, __sv41__h = base.Simd_p_i64x2_splat(v528 ^ v546)
 	__sv42, __sv42__h = base.Simd_p_i64x2_splat(v546)
 	__sv40, __sv40__h = base.Simd_p_fx56(m, __sv41, __sv41__h, v537, v537__h, __sv42, __sv42__h)
@@ -1411,7 +1411,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v562 = int32(0)
 	v564 = int32(16)
 	v570, v570__h = base.Simd_p_fx55(m, v556, v36, v562-v490)
-	v579 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v579 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv44, __sv44__h = base.Simd_p_i64x2_splat(v561 ^ v579)
 	__sv45, __sv45__h = base.Simd_p_i64x2_splat(v579)
 	__sv43, __sv43__h = base.Simd_p_fx56(m, __sv44, __sv44__h, v570, v570__h, __sv45, __sv45__h)
@@ -1422,7 +1422,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v603 = int32(0)
 	v605 = int32(16)
 	v611, v611__h = base.Simd_p_fx55(m, v589, l0, v603-v597)
-	v620 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v620 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv47, __sv47__h = base.Simd_p_i64x2_splat(v602 ^ v620)
 	__sv48, __sv48__h = base.Simd_p_i64x2_splat(v620)
 	__sv46, __sv46__h = base.Simd_p_fx56(m, __sv47, __sv47__h, v611, v611__h, __sv48, __sv48__h)
@@ -1432,7 +1432,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v636 = int32(0)
 	v638 = int32(16)
 	v644, v644__h = base.Simd_p_fx55(m, v630, v24, v636-v597)
-	v653 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v653 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv50, __sv50__h = base.Simd_p_i64x2_splat(v635 ^ v653)
 	__sv51, __sv51__h = base.Simd_p_i64x2_splat(v653)
 	__sv49, __sv49__h = base.Simd_p_fx56(m, __sv50, __sv50__h, v644, v644__h, __sv51, __sv51__h)
@@ -1442,7 +1442,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v669 = int32(0)
 	v671 = int32(16)
 	v677, v677__h = base.Simd_p_fx55(m, v663, v36, v669-v597)
-	v686 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v686 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv53, __sv53__h = base.Simd_p_i64x2_splat(v668 ^ v686)
 	__sv54, __sv54__h = base.Simd_p_i64x2_splat(v686)
 	__sv52, __sv52__h = base.Simd_p_fx56(m, __sv53, __sv53__h, v677, v677__h, __sv54, __sv54__h)
@@ -1453,7 +1453,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v710 = int32(0)
 	v712 = int32(16)
 	v718, v718__h = base.Simd_p_fx55(m, v696, l0, v710-v704)
-	v727 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v727 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv56, __sv56__h = base.Simd_p_i64x2_splat(v709 ^ v727)
 	__sv57, __sv57__h = base.Simd_p_i64x2_splat(v727)
 	__sv55, __sv55__h = base.Simd_p_fx56(m, __sv56, __sv56__h, v718, v718__h, __sv57, __sv57__h)
@@ -1463,7 +1463,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v743 = int32(0)
 	v745 = int32(16)
 	v751, v751__h = base.Simd_p_fx55(m, v737, v24, v743-v704)
-	v760 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v760 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv59, __sv59__h = base.Simd_p_i64x2_splat(v742 ^ v760)
 	__sv60, __sv60__h = base.Simd_p_i64x2_splat(v760)
 	__sv58, __sv58__h = base.Simd_p_fx56(m, __sv59, __sv59__h, v751, v751__h, __sv60, __sv60__h)
@@ -1473,7 +1473,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v776 = int32(0)
 	v778 = int32(16)
 	v784, v784__h = base.Simd_p_fx55(m, v770, v36, v776-v704)
-	v793 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v793 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv62, __sv62__h = base.Simd_p_i64x2_splat(v775 ^ v793)
 	__sv63, __sv63__h = base.Simd_p_i64x2_splat(v793)
 	__sv61, __sv61__h = base.Simd_p_fx56(m, __sv62, __sv62__h, v784, v784__h, __sv63, __sv63__h)
@@ -1484,7 +1484,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v817 = int32(0)
 	v819 = int32(16)
 	v825, v825__h = base.Simd_p_fx55(m, v803, l0, v817-v811)
-	v834 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
+	v834 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	__sv65, __sv65__h = base.Simd_p_i64x2_splat(v816 ^ v834)
 	__sv66, __sv66__h = base.Simd_p_i64x2_splat(v834)
 	__sv64, __sv64__h = base.Simd_p_fx56(m, __sv65, __sv65__h, v825, v825__h, __sv66, __sv66__h)
@@ -1494,7 +1494,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v850 = int32(0)
 	v852 = int32(16)
 	v858, v858__h = base.Simd_p_fx55(m, v844, v24, v850-v811)
-	v867 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 8)))
+	v867 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	__sv68, __sv68__h = base.Simd_p_i64x2_splat(v849 ^ v867)
 	__sv69, __sv69__h = base.Simd_p_i64x2_splat(v867)
 	__sv67, __sv67__h = base.Simd_p_fx56(m, __sv68, __sv68__h, v858, v858__h, __sv69, __sv69__h)
@@ -1504,27 +1504,27 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v883 = int32(0)
 	v885 = int32(16)
 	v891, v891__h = base.Simd_p_fx55(m, v877, v36, v883-v811)
-	v900 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v900 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv71, __sv71__h = base.Simd_p_i64x2_splat(v882 ^ v900)
 	__sv72, __sv72__h = base.Simd_p_i64x2_splat(v900)
 	__sv70, __sv70__h = base.Simd_p_fx56(m, __sv71, __sv71__h, v891, v891__h, __sv72, __sv72__h)
 	base.Simd_p_v128_store64_lane(m, v36, int32(32), v883, __sv70, __sv70__h)
 	v912 = int32(base.Ui32(l2&int32(128)) >> (uint(int32(7)) % 32))
 	v914 = int32(0)
-	v922 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
-	v923 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+	v922 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
+	v923 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 	v926 = int32(16)
 	v931 = v914 - v912
 	v925, v925__h, v927, v927__h, v929, v929__h, v932, v932__h = base.Simd_p_fx788(m, l0, v24, v931)
 	v937, v937__h = base.Simd_p_fx53(m, v24, v925, v925__h, v932, v932__h)
-	v941 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 36, 4)))
+	v941 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+36))
 	v943 = (v923 ^ v941) & v931
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 36, 4))) = v943 ^ v941
-	v946 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+36)) = v943 ^ v941
+	v946 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+32))
 	v948 = (v922 ^ v946) & v931
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 4))) = v948 ^ v946
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = v923 ^ v943
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v948 ^ v922
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+32)) = v948 ^ v946
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v923 ^ v943
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v948 ^ v922
 	v962 = v11 + int32(88)
 	v965 = int32(0)
 	v967 = int32(16)
@@ -1538,7 +1538,7 @@ func F_ge_select(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v986 = int32(0)
 	v988 = int32(16)
 	v994, v994__h = base.Simd_p_fx55(m, v962, v36, v986-v912)
-	v1003 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 8)))
+	v1003 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+32))
 	__sv75, __sv75__h = base.Simd_p_i64x2_splat(v985 ^ v1003)
 	__sv76, __sv76__h = base.Simd_p_i64x2_splat(v1003)
 	__sv74, __sv74__h = base.Simd_p_fx56(m, __sv75, __sv75__h, v994, v994__h, __sv76, __sv76__h)
@@ -1736,7 +1736,7 @@ L7:
 	goto L5
 L8:
 	;
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, _consts[190]))
 	v48 = l1
 	v49 = int32(8561953)
 	goto L11
@@ -1782,7 +1782,7 @@ L14:
 	goto L12
 L15:
 	;
-	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
+	v78 = *(*int32)(unsafe.Add(mBase, _consts[190]))
 	v79 = l1
 	v80 = int32(8821296)
 	goto L18
@@ -1829,7 +1829,7 @@ L21:
 L22:
 	;
 	v103 = int32(0)
-	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
+	v110 = *(*int32)(unsafe.Add(mBase, _consts[190]))
 	v111 = l1
 	v112 = int32(8625645)
 	goto L25
@@ -1875,7 +1875,7 @@ L28:
 	goto L26
 L29:
 	;
-	v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
+	v141 = *(*int32)(unsafe.Add(mBase, _consts[190]))
 	v142 = l1
 	v143 = int32(8609679)
 	goto L32
@@ -1921,7 +1921,7 @@ L35:
 	goto L33
 L36:
 	;
-	v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18522060, 0, 4)))
+	v172 = *(*int32)(unsafe.Add(mBase, _consts[190]))
 	v173 = l1
 	v174 = int32(8826259)
 	goto L39

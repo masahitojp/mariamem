@@ -84,11 +84,11 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 	case 0:
 		v12 = int32(0)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = int64(268435456)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v12
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = v12
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 		if v19 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4))) = int32(8)
+			*(*int32)(unsafe.Add(mBase, _consts[1])) = int32(8)
 		} else {
 		}
 		v26 = v8 + int32(12)
@@ -125,11 +125,11 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 	case 1:
 		v12 = int32(9)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = int64(268435456)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v12
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = v12
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 		if v19 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4))) = int32(8)
+			*(*int32)(unsafe.Add(mBase, _consts[1])) = int32(8)
 		} else {
 		}
 		v26 = v8 + int32(12)
@@ -260,15 +260,15 @@ func F_wolfSSLv23_method(m *base.Module) int32 {
 			v14 = int32(1027)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(14))), 0, 2))) = uint16(v14)
 			v16 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 14, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 12, 2))) = uint16(v16)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v5))+12)) = uint16(v16)
 			v20 = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v20)
 			v22 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(12))), 0, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v22)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint16(v22)
 			v24 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 3, 1))) = uint8(v24)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+3)) = uint8(v24)
 			v26 = int32(3)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 1))) = uint8(v26)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+2)) = uint8(v26)
 		} else {
 		}
 		m.G0 = v5 + int32(16)
@@ -309,13 +309,13 @@ func F_wolfSSLv23_server_method_ex(m *base.Module, l0 int32) int32 {
 			v14 = int32(1027)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(14))), 0, 2))) = uint16(v14)
 			v16 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 14, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 12, 2))) = uint16(v16)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v5))+12)) = uint16(v16)
 			v20 = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v20)
 			v22 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(12))), 0, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v22)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint16(v22)
 			v24 = int32(256)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v24)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+2)) = uint16(v24)
 		} else {
 		}
 		m.G0 = v5 + int32(16)

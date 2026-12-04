@@ -26,14 +26,14 @@ func F_InitCRL(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l1
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v6
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 	v17 = F_pthread_mutex_init(m, l0+int32(12), int32(0))
 	mBase = m.M
 	if v17 != 0 {
 		v22 = int32(-106)
 	} else {
 		v19 = int32(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = v19
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v19
 		v22 = v19
 	}
 	return v22
@@ -112,7 +112,7 @@ func F_StoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					m.G0 = v9 + int32(16)
 					return v62
 				} else {
-					v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+					v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 					v28 = F_wolfSSL_Malloc(m, v27)
 					mBase = m.M
 					v29 = m.ExcPending
@@ -162,7 +162,7 @@ func F_StoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												return v62
 											}
 										} else {
-											v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+											v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 											v47 = F_fwrite(m, v28, int32(1), v46, v40)
 											mBase = m.M
 											v48 = m.ExcPending

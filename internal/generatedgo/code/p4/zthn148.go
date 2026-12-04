@@ -59,7 +59,7 @@ func F__ZThn148_N16Item_method_funcI17Item_handled_funcE11init_methodERK13Lex_id
 		return int32(0)
 	} else {
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v23
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v23
 		F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, l0-int32(148), int32(13071), int32(0), int32(1))
 		mBase = m.M
 		v31 = m.ExcPending
@@ -69,12 +69,12 @@ func F__ZThn148_N16Item_method_funcI17Item_handled_funcE11init_methodERK13Lex_id
 			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 9, 1))))
 			v36 = int32(0)
-			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+			v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 48, 4)))
 			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 4396, 4)))
 			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 224, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(12))), 0, 4))) = v34 - base.B2i32(v35 != v36) - v42
-			v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+			v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(8))), 0, 4))) = v47
 			m.G0 = v7 + int32(16)
 			return v36

@@ -49,7 +49,7 @@ func F__ZN3_x24_48__invokeEPcPjS0_jiii(m *base.Module, l0 int32, l1 int32, l2 in
 				return int32(0)
 			} else {
 				v45 = int64(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622864, 0, 8))) = v45
+				*(*int64)(unsafe.Add(mBase, _consts[1803])) = v45
 				m.G0 = v10 + int32(32)
 				return int32(-1)
 			}
@@ -68,9 +68,9 @@ func F__ZN3_x24_48__invokeEPcPjS0_jiii(m *base.Module, l0 int32, l1 int32, l2 in
 			if v43 != 0 {
 				return int32(0)
 			} else {
-				v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 10192, 8)))
+				v44 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+uint64(_consts[390])))
 				v45 = v44
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622864, 0, 8))) = v45
+				*(*int64)(unsafe.Add(mBase, _consts[1803])) = v45
 				m.G0 = v10 + int32(32)
 				return int32(-1)
 			}
@@ -121,7 +121,7 @@ func F__ZN3_x24_88__invokeEP9bz_streamiii(m *base.Module, l0 int32, l1 int32, l2
 				return int32(0)
 			} else {
 				v42 = int64(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622896, 0, 8))) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[1804])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(-1)
 			}
@@ -140,9 +140,9 @@ func F__ZN3_x24_88__invokeEP9bz_streamiii(m *base.Module, l0 int32, l1 int32, l2
 			if v40 != 0 {
 				return int32(0)
 			} else {
-				v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 10192, 8)))
+				v41 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[390])))
 				v42 = v41
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622896, 0, 8))) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[1804])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(-1)
 			}

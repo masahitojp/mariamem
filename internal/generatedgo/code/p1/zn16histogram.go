@@ -21,7 +21,7 @@ func F__ZN16Histogram_binary9serializeEP5Field(m *base.Module, l0 int32, l1 int3
 	var v9 int32
 	_ = v9
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 48, 4)))
 	v8 = m.T0[v7].(func(*base.Module, int32, int32, int32, int32) int32)(m, l1, v3, v4, int32(18521900))

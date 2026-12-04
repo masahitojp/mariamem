@@ -64,7 +64,7 @@ func F___cxa_current_primary_exception(m *base.Module) int32 {
 				v36 = v11
 			} else {
 				if v17&int64(255) == int64(1) {
-					v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 44, 4)))
+					v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+44))
 					v29 = v26 - int32(80)
 				} else {
 					v29 = v14

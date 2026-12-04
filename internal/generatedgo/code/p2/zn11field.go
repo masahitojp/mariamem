@@ -25,7 +25,7 @@ func F__ZN11Field_short11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 139, 1))))
 	v11 = v5 ^ (v6^int32(-1))<<(uint(int32(7))%32)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v11)
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1, 1))) = uint8(v14)
 	return
@@ -88,7 +88,7 @@ func F__ZN11Field_timef12store_nativeERK6Native(m *base.Module, l0 int32, l1 int
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	if v4 != 0 {
 		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		base.MemoryCopy(m, v5, v6, v4)
 	} else {
 	}

@@ -23,7 +23,7 @@ func F_net_end(m *base.Module, l0 int32) {
 	} else {
 		v5 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 82, 1))) = uint8(v5)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v5
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v5
 		return
 	}
 }

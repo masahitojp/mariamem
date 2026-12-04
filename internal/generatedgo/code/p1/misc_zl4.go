@@ -53,10 +53,10 @@ func F__ZL43get_partition_id_range_for_endpoint_charsetP14partition_infobb(m *ba
 		if v13 != 0 {
 			return int32(0)
 		} else {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 			if v15 != 0 {
-				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
+				v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
 				v19 = v18
 				v20 = v14 + int32(4)
 				v21 = v15

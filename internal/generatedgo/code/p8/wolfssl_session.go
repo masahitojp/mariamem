@@ -148,7 +148,7 @@ func F_wolfSSL_SESSION_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 							if v26 != 0 {
 								v66 = v2
 							} else {
-								v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v27 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v28 = base.AtomicFence(m)
 								v35 = v18*int32(656) + int32(18973008) + v27*int32(216)
 								v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 108, 1))))
@@ -595,7 +595,7 @@ func F_wolfSSL_SESSION_get_ticket_lifetime_hint(m *base.Module, l0 int32) int32 
 							if v26 != 0 {
 								v66 = v2
 							} else {
-								v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v27 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v28 = base.AtomicFence(m)
 								v35 = v18*int32(656) + int32(18973008) + v27*int32(216)
 								v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 108, 1))))
@@ -659,7 +659,7 @@ func F_wolfSSL_SESSION_new(m *base.Module) int32 {
 			base.MemoryFill(m, v3, v7, int32(216))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3+int32(8))), 0, 4))) = int32(1)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 52, 4))) = v7
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 8))) = int64(-4294967293)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v3)))) = int64(-4294967293)
 		} else {
 		}
 		return v3

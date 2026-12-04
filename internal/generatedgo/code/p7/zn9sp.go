@@ -90,7 +90,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 			}
 			F_dlfree(m, v5)
 			mBase = m.M
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(0)
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 			if v28 != 0 {
 				F_my_hash_free(m, v28)
@@ -122,7 +122,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 					}
 					F_dlfree(m, v28)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(0)
 					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 					if v51 != 0 {
 						F_my_hash_free(m, v51)
@@ -154,7 +154,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 							}
 							F_dlfree(m, v51)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 							v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 							if v74 != 0 {
 								F_my_hash_free(m, v74)
@@ -186,7 +186,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 									}
 									F_dlfree(m, v74)
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 									return
 								}
 							} else {
@@ -225,7 +225,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 								}
 								F_dlfree(m, v74)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 								return
 							}
 						} else {
@@ -265,7 +265,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 						}
 						F_dlfree(m, v51)
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 						if v74 != 0 {
 							F_my_hash_free(m, v74)
@@ -297,7 +297,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 								}
 								F_dlfree(m, v74)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 								return
 							}
 						} else {
@@ -336,7 +336,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 							}
 							F_dlfree(m, v74)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 							return
 						}
 					} else {
@@ -377,7 +377,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 				}
 				F_dlfree(m, v28)
 				mBase = m.M
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(0)
 				v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 				if v51 != 0 {
 					F_my_hash_free(m, v51)
@@ -409,7 +409,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 						}
 						F_dlfree(m, v51)
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 						if v74 != 0 {
 							F_my_hash_free(m, v74)
@@ -441,7 +441,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 								}
 								F_dlfree(m, v74)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 								return
 							}
 						} else {
@@ -480,7 +480,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 							}
 							F_dlfree(m, v74)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 							return
 						}
 					} else {
@@ -520,7 +520,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 					}
 					F_dlfree(m, v51)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 					v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 					if v74 != 0 {
 						F_my_hash_free(m, v74)
@@ -552,7 +552,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 							}
 							F_dlfree(m, v74)
 							mBase = m.M
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 							return
 						}
 					} else {
@@ -591,7 +591,7 @@ func F__ZN9Sp_caches15sp_caches_clearEv(m *base.Module, l0 int32) {
 						}
 						F_dlfree(m, v74)
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(0)
 						return
 					}
 				} else {

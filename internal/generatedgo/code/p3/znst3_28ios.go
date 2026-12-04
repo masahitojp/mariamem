@@ -17,7 +17,7 @@ func F__ZNSt3__28ios_base15sync_with_stdioEb(m *base.Module, l0 int32) int32 {
 	v1 = l0
 	v3 = int32(18556436)
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18556436, 0, 1))))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18556436, 0, 1))) = uint8(v1)
+	*(*uint8)(unsafe.Add(mBase, _consts[480])) = uint8(v1)
 	return v4
 }
 func F__ZNSt3__28ios_base5imbueERKNS_6localeE(m *base.Module, l0 int32, l1 int32, l2 int32) {
@@ -120,9 +120,9 @@ L11:
 	goto L9
 L12:
 	;
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+36))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v25)), 0, 4)))
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+32))
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32+v25)), 0, 4)))
 	m.T0[v34].(func(*base.Module, int32, int32, int32))(m, int32(1), l1, v31)
 	mBase = m.M

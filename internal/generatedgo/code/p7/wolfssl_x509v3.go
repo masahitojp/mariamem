@@ -236,7 +236,7 @@ L26:
 	goto L27
 L27:
 	;
-	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v70 = v68
 	goto L16
 L28:

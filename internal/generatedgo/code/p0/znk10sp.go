@@ -277,7 +277,7 @@ L9:
 L10:
 	;
 	v53 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 8))) = l11
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+1880)) = l11
 	goto L14
 L11:
 	;
@@ -305,7 +305,7 @@ L14:
 	}
 L15:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 8))) = v53
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+1880)) = v53
 	v218 = int32(0)
 	goto L1
 L16:
@@ -356,7 +356,7 @@ L21:
 	goto L20
 L22:
 	;
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 20, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))+20))
 	if v69 == int32(2) {
 		goto L23
 	} else {
@@ -434,7 +434,7 @@ L31:
 	goto L32
 L32:
 	;
-	v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
+	v94 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+4))
 	if v94 != 0 {
 		goto L34
 	} else {
@@ -445,7 +445,7 @@ L33:
 	goto L32
 L34:
 	;
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+	v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 	v96 = F__Z17append_identifierP3THDP6StringPKcm(m, l1, l2, v95, v94)
 	mBase = m.M
 	v97 = m.ExcPending
@@ -459,8 +459,8 @@ L35:
 	goto L36
 L36:
 	;
-	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
-	v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4)))
+	v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))))
+	v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+4))
 	v107 = F__Z17append_identifierP3THDP6StringPKcm(m, l1, l2, v105, v106)
 	mBase = m.M
 	v108 = m.ExcPending
@@ -498,8 +498,8 @@ L39:
 	}
 L40:
 	;
-	v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 4)))
-	v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 4, 4)))
+	v116 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l5))))
+	v117 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l5))+4))
 	v118 = F__ZN6String6appendEPKcm(m, l2, v116, v117)
 	mBase = m.M
 	v119 = m.ExcPending
@@ -522,7 +522,7 @@ L41:
 	}
 L42:
 	;
-	v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v127 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v128 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 24, 4)))
 	v129 = m.T0[v128].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -563,8 +563,8 @@ L46:
 	}
 L47:
 	;
-	v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 4)))
-	v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 4, 4)))
+	v145 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l6))))
+	v146 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l6))+4))
 	v147 = F__ZN6String6appendEPKcm(m, l2, v145, v146)
 	mBase = m.M
 	v148 = m.ExcPending
@@ -607,7 +607,7 @@ L53:
 	goto L46
 L54:
 	;
-	v156 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 16, 4)))
+	v156 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))+16))
 	switch v156 - int32(2) {
 	case 0:
 		goto L58
@@ -620,7 +620,7 @@ L54:
 	}
 L55:
 	;
-	v171 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 12, 1))))
+	v171 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l8))+12)))
 	if v171 == int32(1) {
 		goto L62
 	} else {
@@ -680,7 +680,7 @@ L63:
 	goto L64
 L64:
 	;
-	v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 8, 4)))
+	v178 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))+8))
 	if v178 == int32(1) {
 		goto L66
 	} else {
@@ -704,7 +704,7 @@ L67:
 	goto L68
 L68:
 	;
-	v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 4, 4)))
+	v185 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))+4))
 	if v185 == int32(0) {
 		goto L70
 	} else {
@@ -744,8 +744,8 @@ L72:
 	}
 L73:
 	;
-	v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 0, 4)))
-	v193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 4, 4)))
+	v192 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))))
+	v193 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l8))+4))
 	F__Z16append_unescapedP6StringPKcmb(m, l2, v192, v193, int32(0))
 	mBase = m.M
 	v196 = m.ExcPending

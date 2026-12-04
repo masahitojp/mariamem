@@ -32,7 +32,7 @@ func F__ZN19Json_schema_keyword29fall_back_on_alternate_schemaEPK16st_json_engin
 			v20 = v8
 			return v20
 		} else {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))))
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4)))
 			v14 = m.T0[v13].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v7, l1, l3, l4, l2)
 			mBase = m.M
@@ -89,7 +89,7 @@ func F__ZN19Json_schema_maximum8validateEPK16st_json_engine_tP11st_mem_rootPKhS6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v10
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	if v13 == int32(4) {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 104, 4)))

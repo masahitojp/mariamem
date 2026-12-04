@@ -109,7 +109,7 @@ func F__ZN13Protocol_text10store_longEx(m *base.Module, l0 int32, l1 int64) int3
 	v34 = int32(10)
 	v35 = base.I32_div_u_s(v30, v34)
 	v40 = v35*int32(246) + v30 + int32(48)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 63, 1))) = uint8(v40)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v20))+63)) = uint8(v40)
 	v43 = v20 + int32(63)
 	if base.Ui32(v34) <= base.Ui32(v30) {
 		v48 = v35
@@ -152,7 +152,7 @@ func F__ZN13Protocol_text10store_longEx(m *base.Module, l0 int32, l1 int64) int3
 	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 2488, 4)))
 	if v83 == int32(0) {
-		v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4)))
 		v100 = m.T0[v99].(func(*base.Module, int32, int32, int32) int32)(m, l0, v8, v81)
 		mBase = m.M
@@ -167,7 +167,7 @@ func F__ZN13Protocol_text10store_longEx(m *base.Module, l0 int32, l1 int64) int3
 	} else {
 		v86 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 13, 1))))
 		if v86&int32(32) == int32(0) {
-			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4)))
 			v100 = m.T0[v99].(func(*base.Module, int32, int32, int32) int32)(m, l0, v8, v81)
 			mBase = m.M
@@ -180,7 +180,7 @@ func F__ZN13Protocol_text10store_longEx(m *base.Module, l0 int32, l1 int64) int3
 				return v102
 			}
 		} else {
-			v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 4, 4)))
 			v94 = m.T0[v93].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v81, int32(18522012), v83)
 			mBase = m.M
@@ -241,11 +241,11 @@ func F__ZN13Protocol_text12store_doubleEdj(m *base.Module, l0 int32, l1 float64,
 		return int32(0)
 	} else {
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 2488, 4)))
 		if v18 == int32(0) {
-			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
 			v34 = m.T0[v33].(func(*base.Module, int32, int32, int32) int32)(m, l0, v16, v15)
 			mBase = m.M
@@ -258,7 +258,7 @@ func F__ZN13Protocol_text12store_doubleEdj(m *base.Module, l0 int32, l1 float64,
 		} else {
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 13, 1))))
 			if v21&int32(32) == int32(0) {
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
 				v34 = m.T0[v33].(func(*base.Module, int32, int32, int32) int32)(m, l0, v16, v15)
 				mBase = m.M
@@ -269,7 +269,7 @@ func F__ZN13Protocol_text12store_doubleEdj(m *base.Module, l0 int32, l1 float64,
 					return v34
 				}
 			} else {
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 				v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v16, v15, int32(18522012), v18)
 				mBase = m.M

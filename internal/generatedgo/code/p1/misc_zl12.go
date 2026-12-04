@@ -22,7 +22,7 @@ func F__ZL12i_s_cmp_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12587)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18745232)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18745232)
 	return int32(0)
 }
 func F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) {
@@ -78,9 +78,9 @@ func F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_sta
 			v19 = int32(512)
 			base.MemoryFill(m, v17, int32(0), v19)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = l4
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 552, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 548, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4))) = int32(16060348)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+552)) = l3
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+548)) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(16060348)
 			v27 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v17, v19, l2, l3, l4)
 			mBase = m.M
 			v28 = m.ExcPending
@@ -92,8 +92,8 @@ func F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_sta
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2516, 4)))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 1168, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = l6
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v17
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = l6
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v17
 				v43 = m.T0[v31].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, int32(18522012), v12+int32(560), int32(512), v34, v12+int32(16))
 				mBase = m.M
 				v44 = m.ExcPending
@@ -121,17 +121,17 @@ func F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_sta
 			v59 = int32(512)
 			base.MemoryFill(m, v57, int32(0), v59)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = l4
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 552, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 548, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 32, 4))) = int32(16060348)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+552)) = l3
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+548)) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(16060348)
 			v67 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v57, v59, l2, l3, l4)
 			mBase = m.M
 			v68 = m.ExcPending
 			if v68 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v57
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = l6
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v57
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = l6
 				F_my_error(m, int32(1525), int32(0), v12)
 				mBase = m.M
 				v74 = m.ExcPending
@@ -149,7 +149,7 @@ func F__ZL12show_queriesP3THDP17st_mysql_show_varPvP17system_status_var13enum_va
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = l0 + int32(10192)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = l0 + int32(10192)
 	return int32(0)
 }
 func F__ZL12spike_deleteP6st_vio(m *base.Module, l0 int32) {

@@ -64,19 +64,19 @@ func F__ZN11Item_string8val_realEv(m *base.Module, l0 int32) float64 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v26
 		v28 = int32(257)
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 46, 2))) = uint16(v28)
-		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 6, 2))) = uint16(v28)
-		v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
-		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+6)) = uint16(v28)
+		v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8))
+		v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 		v35 = int32(0)
 		v37 = base.B2i32(v11 == v32) | base.B2i32(v34 != v35)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 1))) = uint8(v37)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = uint8(v37)
 		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v8+int32(8), v35, v8+int32(6), v26, v10, v11, v12)
 		mBase = m.M
 		v46 = m.ExcPending
 		if v46 != 0 {
 			return float64(0)
 		} else {
-			v47 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8)))
+			v47 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v8))+24))
 			m.G0 = v8 + int32(48)
 			return v47
 		}

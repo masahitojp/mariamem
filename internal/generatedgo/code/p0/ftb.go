@@ -78,9 +78,9 @@ L5:
 	return int32(0)
 L6:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4)))
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16))
+	v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v31 = m.T0[v30].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, v27, v28, int32(0))
 	mBase = m.M
 	v32 = m.ExcPending
@@ -94,7 +94,7 @@ L7:
 	goto L5
 L8:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	v37 = F_ft_simple_get_word(m, v33, v8+int32(28), v16, v8, int32(1))
 	mBase = m.M
 	v38 = m.ExcPending

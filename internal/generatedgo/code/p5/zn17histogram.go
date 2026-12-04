@@ -64,8 +64,8 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 	_ = v93
 	v5 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 43, 1))))
 	if v5 < int32(0) {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 		if v9 == int32(0) {
 		} else {
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -80,9 +80,9 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 		mBase = m.M
 	} else {
 	}
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 	if v22 != 0 {
-		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		if v22 != v23 {
 			v28 = v23 - int32(32)
 			for {
@@ -112,13 +112,13 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 				}
 				break
 			}
-			v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+			v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 			v57 = v55
 		} else {
 			v57 = v22
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v22
-		v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v22
+		v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 		if v57 == int32(0) {
 		} else {
 			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -133,10 +133,10 @@ func F__ZN17Histogram_json_hbD0Ev(m *base.Module, l0 int32) {
 		mBase = m.M
 	} else {
 	}
-	v78 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 19, 1))))
+	v78 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(l0))+19)))
 	if v78 < int32(0) {
-		v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-		v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+		v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		if v82 == int32(0) {
 		} else {
 			v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))

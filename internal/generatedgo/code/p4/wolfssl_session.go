@@ -45,13 +45,13 @@ func F_wolfSSL_get_session(m *base.Module, l0 int32) int32 {
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
 		if v9&int32(768) == int32(256) {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420))
 			if v14 != 0 {
 				v43 = v14
 				return v43
 			} else {
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 416, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+				v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+416))
 				v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 44, 1))))
 				v22 = v20 & int32(1)
 				if v22 != 0 {
@@ -65,7 +65,7 @@ func F_wolfSSL_get_session(m *base.Module, l0 int32) int32 {
 				} else {
 					v27 = v26
 				}
-				v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 56, 1))))
+				v30 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+56)))
 				v33 = l0 + int32(420)
 				v34 = F_AddSessionToCache(m, v16, v17, v17+v23, v27&int32(255), l0, v30, int32(0), v33)
 				mBase = m.M
@@ -83,7 +83,7 @@ func F_wolfSSL_get_session(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 416, 4)))
+			v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+416))
 			v43 = v40
 			return v43
 		}

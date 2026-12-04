@@ -60,7 +60,7 @@ func F_wolfSSL_RAND_Cleanup(m *base.Module) {
 					if v37 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, _consts[206])) = int32(0)
 						v46 = F___pthread_mutex_unlock(m, int32(18998020))
 						mBase = m.M
 						return
@@ -94,7 +94,7 @@ func F_wolfSSL_RAND_Cleanup(m *base.Module) {
 						if v37 != 0 {
 							return
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, _consts[206])) = int32(0)
 							v46 = F___pthread_mutex_unlock(m, int32(18998020))
 							mBase = m.M
 							return
@@ -132,7 +132,7 @@ func F_wolfSSL_RAND_Cleanup(m *base.Module) {
 							if v37 != 0 {
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, _consts[206])) = int32(0)
 								v46 = F___pthread_mutex_unlock(m, int32(18998020))
 								mBase = m.M
 								return
@@ -165,7 +165,7 @@ func F_wolfSSL_RAND_Cleanup(m *base.Module) {
 				if v37 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, _consts[206])) = int32(0)
 					v46 = F___pthread_mutex_unlock(m, int32(18998020))
 					mBase = m.M
 					return
@@ -253,7 +253,7 @@ func F_wolfSSL_RAND_seed(m *base.Module, l0 int32, l1 int32) int32 {
 							v56 = int32(18998020)
 						} else {
 							v49 = int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = v49
+							*(*int32)(unsafe.Add(mBase, _consts[206])) = v49
 							v55 = v49
 							v56 = int32(18998020)
 						}
@@ -295,7 +295,7 @@ func F_wolfSSL_RAND_seed(m *base.Module, l0 int32, l1 int32) int32 {
 								v56 = int32(18998020)
 							} else {
 								v49 = int32(1)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = v49
+								*(*int32)(unsafe.Add(mBase, _consts[206])) = v49
 								v55 = v49
 								v56 = int32(18998020)
 							}
@@ -349,7 +349,7 @@ func F_wolfSSL_RAND_seed(m *base.Module, l0 int32, l1 int32) int32 {
 						v56 = int32(18998020)
 					} else {
 						v49 = int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = v49
+						*(*int32)(unsafe.Add(mBase, _consts[206])) = v49
 						v55 = v49
 						v56 = int32(18998020)
 					}

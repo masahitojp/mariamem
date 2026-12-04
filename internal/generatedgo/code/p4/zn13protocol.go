@@ -55,11 +55,11 @@ func F__ZN13Protocol_text11store_floatEfj(m *base.Module, l0 int32, l1 float32, 
 		return int32(0)
 	} else {
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
-		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
+		v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 2488, 4)))
 		if v23 == int32(0) {
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4)))
 			v38 = m.T0[v37].(func(*base.Module, int32, int32, int32) int32)(m, l0, v21, v20)
 			mBase = m.M
@@ -74,7 +74,7 @@ func F__ZN13Protocol_text11store_floatEfj(m *base.Module, l0 int32, l1 float32, 
 		} else {
 			v26 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 13, 1))))
 			if v26&int32(32) == int32(0) {
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4)))
 				v38 = m.T0[v37].(func(*base.Module, int32, int32, int32) int32)(m, l0, v21, v20)
 				mBase = m.M
@@ -87,7 +87,7 @@ func F__ZN13Protocol_text11store_floatEfj(m *base.Module, l0 int32, l1 float32, 
 					return v40
 				}
 			} else {
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 4, 4)))
 				v34 = m.T0[v33].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v21, v20, int32(18522012), v23)
 				mBase = m.M

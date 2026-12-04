@@ -39,13 +39,13 @@ func F_wolfSSLv23_server_method(m *base.Module) int32 {
 			v14 = int32(1027)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(14))), 0, 2))) = uint16(v14)
 			v16 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 14, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 12, 2))) = uint16(v16)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v5))+12)) = uint16(v16)
 			v20 = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v20)
 			v22 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(12))), 0, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v22)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint16(v22)
 			v24 = int32(256)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v24)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+2)) = uint16(v24)
 		} else {
 		}
 		m.G0 = v5 + int32(16)
@@ -106,7 +106,7 @@ func F_wqueue_release_queue(m *base.Module, l0 int32) {
 			}
 		}
 		v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 84, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 84, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+84)) = int32(0)
 		if v9 != v6 {
 			v9 = v40
 			continue
@@ -115,7 +115,7 @@ func F_wqueue_release_queue(m *base.Module, l0 int32) {
 		}
 		break
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 	return
 }
 func F_wt_resource_init(m *base.Module, l0 int32, l1 int32, l2 int32) {

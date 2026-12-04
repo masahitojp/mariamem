@@ -100,7 +100,7 @@ func F__ZN24Field_timestamp_with_dec4sendEP8Protocol(m *base.Module, l0 int32, l
 	v8 = v6 - int32(48)
 	m.G0 = v8
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 204, 4)))
 	v15 = m.T0[v14].(func(*base.Module, int32, int32, int32) int32)(m, l0, v10, v8+int32(44))
 	mBase = m.M

@@ -541,7 +541,7 @@ func F_trinkle(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32,
 	m.G0 = v20
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4))) = l0
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 	if base.B2i32(v23 == v8)&base.B2i32(v26 == int32(1)) != 0 {
 		goto L6
 	} else {
@@ -954,7 +954,7 @@ L56:
 	goto L57
 L57:
 	;
-	v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
+	v240 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))))
 	v241 = int32(256)
 	if base.Ui32(v241) <= base.Ui32(v234) {
 		goto L59
@@ -985,7 +985,7 @@ L61:
 	}
 L62:
 	;
-	v249 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213)), 0, 4)))
+	v249 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v213))))
 	base.MemoryCopy(m, v249, v240, v244)
 	goto L64
 L63:
@@ -1039,7 +1039,7 @@ L71:
 	goto L72
 L72:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v269)), 0, 4))) = v244 + v270
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v269)))) = v244 + v270
 	v285 = v259 - int32(2)
 	if v285 != 0 {
 		v254 = v277
@@ -1081,7 +1081,7 @@ L78:
 	goto L79
 L79:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v277)), 0, 4))) = v244 + v278
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v277)))) = v244 + v278
 	goto L76
 L80:
 	;

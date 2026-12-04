@@ -36,12 +36,12 @@ func F__ZN9MHNSW_Trx7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int32,
 		v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27549872, 0, 8)))
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
 		v13 = int32(base.Ui32(v11) >> (uint(int32(2)) % 32))
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276))
 		v16 = int32(1)
 		if base.Ui64(base.I64_extend_i32_u(v13*v14*(v13+v16)<<(uint(v16)%32))) <= base.Ui64(v10) {
 			return
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 8, 4)))
 			m.T0[v25].(func(*base.Module, int32, int32))(m, l0, int32(0))
 			mBase = m.M

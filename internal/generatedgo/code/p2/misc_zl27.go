@@ -54,10 +54,10 @@ func F__ZL27create_json_schema_containsP3THD(m *base.Module, l0 int32) int32 {
 			base.Simd_p_v128_store(m, v7, int32(0), v2, v2__h)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 8))) = int64(0)
 			v26 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 28, 1))) = uint8(v26)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 36, 4))) = v7 + v20
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 32, 4))) = int32(18586424)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(16749844)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+28)) = uint8(v26)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+36)) = v7 + v20
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+32)) = int32(18586424)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16749844)
 		} else {
 		}
 		return v7
@@ -108,7 +108,7 @@ func F__ZL27create_json_schema_min_propP3THD(m *base.Module, l0 int32) int32 {
 			base.Simd_p_v128_store(m, v7, int32(0), v3, v3__h)
 			v22 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 28, 1))) = uint8(v22)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(16750368)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16750368)
 		} else {
 		}
 		return v7
@@ -164,8 +164,8 @@ func F__ZL27create_json_schema_requiredP3THD(m *base.Module, l0 int32) int32 {
 			v24 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 28, 1))) = uint8(v24)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 36, 4))) = v7 + v20
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 32, 4))) = int32(18586424)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(16750452)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+32)) = int32(18586424)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16750452)
 		} else {
 		}
 		return v7
@@ -238,9 +238,9 @@ func F__ZL27fts_create_in_mem_aux_tablePKcPK12dict_table_tm(m *base.Module, l0 i
 	v14 = F_strlen(m, l0)
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4))) = v14
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = l0
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = l0
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+32))
 	if v26 == int32(-2) {
 		v29 = int32(1)
 	} else {
@@ -257,9 +257,9 @@ func F__ZL27fts_create_in_mem_aux_tablePKcPK12dict_table_tm(m *base.Module, l0 i
 	if v35 != 0 {
 		return int32(0)
 	} else {
-		v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 1))))
+		v36 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+36)))
 		if v36&int32(64) != 0 {
-			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+			v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 			v40 = F_strlen(m, v39)
 			mBase = m.M
 			v42 = v40 + int32(1)
@@ -318,7 +318,7 @@ func F__ZL27i_s_innodb_buffer_page_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12605)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18749648)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18749648)
 	return int32(0)
 }
 func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32 {

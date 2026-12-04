@@ -64,8 +64,8 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 			v23, v23__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v6, int32(16), v23, v23__h)
 			base.Simd_p_v128_store(m, v6, int32(0), v4, v4__h)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = l1
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 24, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+32)) = l1
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+24)) = l0
 			if l0 != 0 {
 				v30 = int32(0)
 				v33 = F_wc_rng_new(m, v30, v30, v30)
@@ -74,9 +74,9 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 				if v34 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = v33
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = v33
 					if v33 != 0 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+28)) = int32(1)
 						return v6
 					} else {
 						v39 = int32(0)
@@ -88,10 +88,10 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 						} else {
 							v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4)))
 							if v49 == v6 {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, _consts[167])) = int32(0)
 							} else {
 							}
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 							if v54 != 0 {
 								F_wc_rng_free(m, v54)
 								mBase = m.M
@@ -100,8 +100,8 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 									return int32(0)
 								} else {
 									v57 = int32(0)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = v57
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = v57
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+28)) = v57
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = v57
 									F_wolfSSL_Free(m, v6)
 									mBase = m.M
 									v62 = m.ExcPending

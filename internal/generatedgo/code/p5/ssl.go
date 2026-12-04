@@ -76,7 +76,7 @@ func F_FreeSSL(m *base.Module, l0 int32, l1 int32) {
 					v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4)))
 					if int32(0) < v27 {
 						v31 = v27 - int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4))) = v31
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+24)) = v31
 						v33 = v31
 					} else {
 						v33 = v27

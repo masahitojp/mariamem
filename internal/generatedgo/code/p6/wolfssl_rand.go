@@ -240,7 +240,7 @@ L31:
 	goto L28
 L32:
 	;
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
+	v56 = *(*int32)(unsafe.Add(mBase, _consts[140]))
 	if v56 != 0 {
 		goto L33
 	} else {

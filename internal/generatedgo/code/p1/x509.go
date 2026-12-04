@@ -297,7 +297,7 @@ L45:
 	goto L46
 L46:
 	;
-	v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 108, 4)))
+	v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+108))
 	if v99 <= v10 {
 		goto L47
 	} else {
@@ -326,7 +326,7 @@ L49:
 	}
 L50:
 	;
-	v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 104, 4)))
+	v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+104))
 	base.MemoryCopy(m, v90, v101, v99)
 	goto L52
 L51:
@@ -334,7 +334,7 @@ L51:
 	goto L52
 L52:
 	;
-	v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 108, 4)))
+	v103 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+108))
 	v104 = F_X509PrintSignature_ex(m, l0, v90, v103, v88, l2, l3)
 	mBase = m.M
 	v105 = m.ExcPending

@@ -59,8 +59,8 @@ func F__Z8is_equalPK25st_mysql_const_lex_stringS1_(m *base.Module, l0 int32, l1 
 	}
 L1:
 	;
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	if v5 == int32(0) {
 		goto L5
 	} else {

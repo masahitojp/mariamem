@@ -27,11 +27,11 @@ func F_my_hasher_xxh3_finalize(m *base.Module, l0 int32) int64 {
 	var v23 int64
 	_ = v23
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))))
+	v4 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)))
 	if v4 != 0 {
 		v5 = F_XXH3_64bits_digest(m, v3)
 		mBase = m.M
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v5
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v5
 	} else {
 	}
 	if v3 != 0 {
@@ -51,6 +51,6 @@ func F_my_hasher_xxh3_finalize(m *base.Module, l0 int32) int64 {
 		mBase = m.M
 	} else {
 	}
-	v23 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+	v23 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 	return v23
 }

@@ -68,13 +68,13 @@ func F___wrap_ftruncate(m *base.Module, l0 int32, l1 int64) int32 {
 				} else {
 					v35 = v31 * int32(440)
 					v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18831984, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 18831984, 8))) = v36 + int64(1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v35))+uint64(_consts[5]))) = v36 + int64(1)
 				}
 			}
 			v42 = F___pthread_mutex_unlock(m, int32(18774108))
 			mBase = m.M
 		}
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = v20
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = v20
 	return v19
 }

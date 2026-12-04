@@ -377,7 +377,7 @@ func F__ZN13Protocol_text14store_longlongExb(m *base.Module, l0 int32, l1 int64,
 	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2488, 4)))
 	if v124 == int32(0) {
-		v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 0, 4)))
 		v141 = m.T0[v140].(func(*base.Module, int32, int32, int32) int32)(m, l0, v8, v122)
 		mBase = m.M
@@ -392,7 +392,7 @@ func F__ZN13Protocol_text14store_longlongExb(m *base.Module, l0 int32, l1 int64,
 	} else {
 		v127 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v124)), 13, 1))))
 		if v127&int32(32) == int32(0) {
-			v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 0, 4)))
 			v141 = m.T0[v140].(func(*base.Module, int32, int32, int32) int32)(m, l0, v8, v122)
 			mBase = m.M
@@ -405,7 +405,7 @@ func F__ZN13Protocol_text14store_longlongExb(m *base.Module, l0 int32, l1 int64,
 				return v143
 			}
 		} else {
-			v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 4, 4)))
 			v135 = m.T0[v134].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v8, v122, int32(18522012), v124)
 			mBase = m.M
@@ -446,8 +446,8 @@ func F__ZN13Protocol_textD0Ev(m *base.Module, l0 int32) {
 	if v5 == int32(1) {
 		v8 = m.G0
 		v9 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 1))) = uint8(v9)
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+56)) = uint8(v9)
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 		F_my_free(m, v11)
 		mBase = m.M
 		v13 = m.ExcPending

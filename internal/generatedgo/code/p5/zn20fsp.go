@@ -163,7 +163,7 @@ func F__ZN20fsp_binlog_page_fifo11flush_up_toEyj(m *base.Module, l0 int32, l1 in
 L1:
 	;
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152)) = int32(0)
 	v75 = F___pthread_mutex_unlock(m, l0)
 	mBase = m.M
 	if v72 != 0 {
@@ -232,7 +232,7 @@ L10:
 	}
 L11:
 	;
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))))
 	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 12, 4)))
 	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45+v46<<(uint(int32(2))%32))), 0, 4)))
 	v51 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 5, 1))))
@@ -291,7 +291,7 @@ L20:
 	return
 L21:
 	;
-	v61 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 8)))
+	v61 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+80))
 	if base.Ui64(v61) <= base.Ui64(l1) {
 		v33 = v61
 		goto L3

@@ -81,28 +81,28 @@ func F__ZN15JOIN_CACHE_BNLH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 	v9 = v7 - int32(16)
 	m.G0 = v9
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 248, 8))) = int64(0)
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 572, 4)))
 	if v15 == int32(64) {
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12))
 		v23 = v18
 	} else {
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 112, 4)))
 		v23 = v19 + v15*int32(120)
 	}
 	v24 = int32(1)
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 232, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 36, 4)))
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 228, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 	F__Z8key_copyPhPKhPK6st_keyjb(m, v25, v26, v23, v27, v24)
 	mBase = m.M
 	v32 = m.ExcPending
 	if v32 != 0 {
 		return int32(0)
 	} else {
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 232, 4)))
-		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 228, 4)))
+		v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
+		v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 		v37 = F__ZN17JOIN_CACHE_HASHED10key_searchEPhjPS0_(m, l0, v33, v34, v9+int32(12))
 		mBase = m.M
 		v38 = m.ExcPending
@@ -116,11 +116,11 @@ func F__ZN15JOIN_CACHE_BNLH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 				if v41 == int32(0) {
 					v59 = v24
 				} else {
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
+					v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 					v45 = v41 + v44
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+					v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 					v47 = int32(0)
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 					switch v49 - int32(1) {
 					case 0:
 						v52 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 1))))
@@ -134,7 +134,7 @@ func F__ZN15JOIN_CACHE_BNLH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
 						v55 = v54
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 248, 4))) = v55 + v46
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+248)) = v55 + v46
 					v59 = v47
 				}
 			}

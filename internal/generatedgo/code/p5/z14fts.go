@@ -112,10 +112,10 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 				v28 = v19
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = int32(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 8))) = int64(16)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = v12
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v12
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int64(16)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v12
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v12
 				v28 = v12
 			}
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28+int32(36))), 0, 4)))
@@ -146,7 +146,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 						return int32(0)
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 8, 4))) = v12
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4))) = v63
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+4)) = v63
 						return v59
 					}
 				}
@@ -164,7 +164,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 					return int32(0)
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 8, 4))) = v12
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 4, 4))) = v63
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+4)) = v63
 					return v59
 				}
 			}

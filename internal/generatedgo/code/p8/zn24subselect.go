@@ -60,7 +60,7 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 		if v13 != 0 {
 			return int32(0)
 		} else {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			if v14 != 0 {
 				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4)))
@@ -70,9 +70,9 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 				if v18 != 0 {
 					return int32(0)
 				} else {
-					v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+					v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 					if v19 != 0 {
-						v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+						v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 						F__Z14free_tmp_tableP3THDP5TABLE(m, v20, v19)
 						mBase = m.M
 						v22 = m.ExcPending
@@ -97,9 +97,9 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				if v19 != 0 {
-					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					F__Z14free_tmp_tableP3THDP5TABLE(m, v20, v19)
 					mBase = m.M
 					v22 = m.ExcPending
@@ -125,7 +125,7 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		if v14 != 0 {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4)))
@@ -135,9 +135,9 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 			if v18 != 0 {
 				return int32(0)
 			} else {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				if v19 != 0 {
-					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					F__Z14free_tmp_tableP3THDP5TABLE(m, v20, v19)
 					mBase = m.M
 					v22 = m.ExcPending
@@ -162,9 +162,9 @@ func F__ZN24subselect_hash_sj_engineD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			if v19 != 0 {
-				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+				v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 				F__Z14free_tmp_tableP3THDP5TABLE(m, v20, v19)
 				mBase = m.M
 				v22 = m.ExcPending

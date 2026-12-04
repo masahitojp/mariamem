@@ -138,7 +138,7 @@ L16:
 L17:
 	;
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 500, 4)))
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4)))
 	v37 = m.T0[v36].(func(*base.Module, int32) int32)(m, v32)
 	mBase = m.M

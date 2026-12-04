@@ -3821,7 +3821,7 @@ L87:
 L88:
 	;
 	v484 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
-	v485 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v485 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	v486 = v484 - v485
 	if v486 != 0 {
 		v962 = v486

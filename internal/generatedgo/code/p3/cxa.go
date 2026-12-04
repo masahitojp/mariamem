@@ -78,38 +78,38 @@ func F___cxa_rethrow_primary_exception(m *base.Module, l0 int32) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 44, 4))) = l0
 				v19 = base.AtomicRmwAdd32(m, l0-int32(36), v11, int32(1))
 				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-v12)), 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v22
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v22
 				v26 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v26
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v26
 				v30 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128724), int32(0), 4)))))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 8))) = int64(4849336966747728641)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v30
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = v30
 				v34 = m.G1
 				v36 = v34 + int32(348)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 56, 4))) = int32(63)
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4))) = v39 + int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+4)) = v39 + int32(1)
 				v45 = F__Unwind_RaiseException(m, v7+int32(48))
 				mBase = m.M
 				v46 = m.ExcPending
 				if v46 != 0 {
 					return
 				} else {
-					v47 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 8)))
+					v47 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+48))
 					v48 = m.G1
 					v50 = v48 + int32(348)
 					if v47&int64(-256) == int64(4849336966747728640) {
-						v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 20, 4)))
+						v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+20))
 						v60 = v58 >> (uint(int32(31)) % 32)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 20, 4))) = v58 ^ v60 - v60 + int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+20)) = v58 ^ v60 - v60 + int32(1)
 						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
 						if v66 != v7 {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4))) = v7
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = v66
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = v7
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = v66
 						} else {
 						}
 						v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 4, 4))) = v70 - int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+4)) = v70 - int32(1)
 						return
 					} else {
 						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
@@ -125,7 +125,7 @@ func F___cxa_rethrow_primary_exception(m *base.Module, l0 int32) {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4))) = v7
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = v7
 							return
 						}
 					}

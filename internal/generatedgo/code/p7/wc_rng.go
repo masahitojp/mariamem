@@ -59,7 +59,7 @@ func F_wc_rng_new_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				if v16 == int32(0) {
 					return int32(0)
 				} else {
-					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					if v22 != 0 {
 						F_wolfSSL_Free(m, v22)
 						mBase = m.M
@@ -67,11 +67,11 @@ func F_wc_rng_new_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						if v24 != 0 {
 							return int32(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 							return v16
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 						return v16
 					}
 				}

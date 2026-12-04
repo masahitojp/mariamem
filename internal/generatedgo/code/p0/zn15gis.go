@@ -65,7 +65,7 @@ func F__ZN15Gis_line_string14init_from_jsonEP16st_json_engine_tbP6String(m *base
 L1:
 	;
 	v85 = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = v85
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v85
 	return v85
 L2:
 	;
@@ -96,8 +96,8 @@ L5:
 	}
 L6:
 	;
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = v21 + int32(4)
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = v21 + int32(4)
 	v25 = F_json_scan_next(m, l1)
 	mBase = m.M
 	v26 = m.ExcPending
@@ -128,11 +128,11 @@ L10:
 	goto L11
 L11:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = int32(2)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = int32(2)
 	return int32(1)
 L12:
 	;
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+32))
 	if v36 != 0 {
 		goto L15
 	} else {
@@ -183,7 +183,7 @@ L19:
 	}
 L20:
 	;
-	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
+	v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+36))
 	if v42 != int32(2) {
 		goto L1
 	} else {

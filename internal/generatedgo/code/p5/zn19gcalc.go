@@ -17,9 +17,9 @@ func F__ZN19Gcalc_scan_iterator4initEP10Gcalc_heap(m *base.Module, l0 int32, l1 
 	if v4 != 0 {
 		v6 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v6
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v6
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = l0 + int32(40)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v6
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44)) = l0 + int32(40)
 	} else {
 	}
 	return

@@ -37,7 +37,7 @@ func F__ZN21Regexp_processor_pcre17convert_if_neededEP6StringS1_(m *base.Module,
 	if v9 == int32(1) {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 		v19 = F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m, l2, v13, v14, v15, v16, v7+int32(12))
 		mBase = m.M

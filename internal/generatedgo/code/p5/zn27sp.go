@@ -40,14 +40,14 @@ func F__ZN27sp_instr_cursor_copy_struct7executeEP3THDPj(m *base.Module, l0 int32
 	if v13 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 9964, 4))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[13766]))) = v10
 		v18 = F__ZN13sp_lex_keeper26validate_lex_and_exec_coreEP3THDPjbP12sp_lex_instr(m, l0+int32(36), l1, l2, int32(0), l0)
 		mBase = m.M
 		v19 = m.ExcPending
 		if v19 != 0 {
 			return int32(0)
 		} else {
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 9964, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[13766])))
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 4, 4)))
 			F__Z13cleanup_itemsP4Item(m, v21)
 			mBase = m.M
@@ -55,7 +55,7 @@ func F__ZN27sp_instr_cursor_copy_struct7executeEP3THDPj(m *base.Module, l0 int32
 			if v23 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 9964, 4))) = v6
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[13766]))) = v6
 				return v18
 			}
 		}
@@ -109,7 +109,7 @@ func F__ZN27sp_instr_cursor_copy_structD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4)))
 			m.T0[v19].(func(*base.Module, int32))(m, v6)
 			mBase = m.M
@@ -186,7 +186,7 @@ func F__ZN27sp_instr_cursor_copy_structD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 4, 4)))
 			m.T0[v21].(func(*base.Module, int32))(m, v6)
 			mBase = m.M
@@ -244,13 +244,13 @@ func F__ZN27sp_instr_set_ps_placeholderD0Ev(m *base.Module, l0 int32) {
 	var v24 int32
 	_ = v24
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(17031924)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17031820)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(17031820)
 	v7 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 220, 1))))
 	if v7 == int32(1) {
 		v10 = m.G0
 		v11 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 220, 1))) = uint8(v11)
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 204, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+220)) = uint8(v11)
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+204))
 		F_my_free(m, v13)
 		mBase = m.M
 		v15 = m.ExcPending

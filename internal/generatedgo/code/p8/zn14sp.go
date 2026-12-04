@@ -62,7 +62,7 @@ func F__ZN14sp_instr_cpush9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int32,
 	if v11 == int32(0) {
 		return int32(1)
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 12, 4)))
 		v19 = m.T0[v18].(func(*base.Module, int32) int32)(m, v16)
@@ -102,8 +102,8 @@ func F__ZN14sp_instr_cpush9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int32,
 							if v42 != 0 {
 								v49 = v32
 							} else {
-								v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 264, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 264, 4))) = v44 + int32(1)
+								v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+264))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+264)) = v44 + int32(1)
 								v49 = int32(0)
 							}
 							return v49

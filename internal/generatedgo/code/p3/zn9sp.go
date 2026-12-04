@@ -19,7 +19,7 @@ func F__ZN9sp_cursor7destroyEv(m *base.Module, l0 int32) {
 	if v4 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = int32(0)
 		return
 	}
 }

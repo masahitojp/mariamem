@@ -26,7 +26,7 @@ func F__ZNSt3__217__assoc_sub_state12__make_readyEv(m *base.Module, l0 int32) {
 		return
 	} else {
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v7 | int32(4)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v7 | int32(4)
 		F__ZNSt3__218condition_variable10notify_allEv(m, l0+int32(36))
 		mBase = m.M
 		v14 = m.ExcPending
@@ -106,7 +106,7 @@ func F__ZNSt3__217__assoc_sub_state28set_exception_at_thread_exitESt13exception_
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
 		if v14&int32(1) == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = int32(0)
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v24 = F__ZNSt13exception_ptrD2Ev(m, v8+int32(12))
 			mBase = m.M
 			v25 = m.ExcPending
@@ -304,7 +304,7 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 		} else {
 			v17 = l1
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v17
+		*(*int32)(unsafe.Add(mBase, _consts[10994])) = v17
 	} else {
 	}
 	v19 = int32(-1)
@@ -318,7 +318,7 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 	} else {
 		v24 = v21
 	}
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 	v27 = F_vsscanf(m, l0, int32(8541495), v26)
 	mBase = m.M
 	v30 = m.ExcPending
@@ -326,14 +326,14 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 		return int32(0)
 	} else {
 		if v24 != 0 {
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, _consts[10994]))
 			if v24 != 0 {
 				if v24 == int32(-1) {
 					v38 = int32(18772168)
 				} else {
 					v38 = v24
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v38
+				*(*int32)(unsafe.Add(mBase, _consts[10994])) = v38
 			} else {
 			}
 		} else {

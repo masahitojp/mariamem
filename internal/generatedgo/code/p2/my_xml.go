@@ -88,7 +88,7 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	_ = v114
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
 	v12 = v10 - v11
 	v14 = l2 + int32(2)
 	if base.Ui32(v12+v14) <= base.Ui32(v9) {
@@ -97,21 +97,21 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if base.Ui32(v61) < base.Ui32(v62) {
 			v64 = int32(47)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 1))) = uint8(v64)
-			v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+			v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 			v68 = v66 + int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v68
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v68
 			v86 = v68
 			if l2 != 0 {
 				base.MemoryCopy(m, v86, l1, l2)
 			} else {
 			}
-			v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+			v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 			v90 = v89 + l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 			v92 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 			v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-			v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+			v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 			if v96&int32(1) != 0 {
 				if v95 == int32(0) {
 					v114 = v92
@@ -131,8 +131,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v114 = v92
 					return v114
 				} else {
-					v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-					v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+					v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+					v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 					v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 					mBase = m.M
 					v110 = m.ExcPending
@@ -145,20 +145,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				}
 			}
 		} else {
-			v70 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+			v70 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 			if v70&int32(4) == int32(0) {
 				v86 = v62
 				if l2 != 0 {
 					base.MemoryCopy(m, v86, l1, l2)
 				} else {
 				}
-				v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+				v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 				v90 = v89 + l2
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 				v92 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 				v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-				v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+				v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 				if v96&int32(1) != 0 {
 					if v95 == int32(0) {
 						v114 = v92
@@ -178,8 +178,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v114 = v92
 						return v114
 					} else {
-						v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-						v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+						v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+						v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 						v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 						mBase = m.M
 						v110 = m.ExcPending
@@ -192,20 +192,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					}
 				}
 			} else {
-				v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				if v75 != 0 {
 					v86 = v62
 					if l2 != 0 {
 						base.MemoryCopy(m, v86, l1, l2)
 					} else {
 					}
-					v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+					v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 					v90 = v89 + l2
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 					v92 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 					v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-					v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+					v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 					if v96&int32(1) != 0 {
 						if v95 == int32(0) {
 							v114 = v92
@@ -225,8 +225,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v114 = v92
 							return v114
 						} else {
-							v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-							v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+							v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+							v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 							v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 							mBase = m.M
 							v110 = m.ExcPending
@@ -240,26 +240,26 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					}
 				} else {
 					v76 = int32(1)
-					v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = v77 + v76
+					v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136)) = v77 + v76
 					if v77 != 0 {
 						v114 = v76
 						return v114
 					} else {
-						v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = v81 + int32(1)
+						v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140)) = v81 + int32(1)
 						v86 = v62
 						if l2 != 0 {
 							base.MemoryCopy(m, v86, l1, l2)
 						} else {
 						}
-						v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+						v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 						v90 = v89 + l2
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 						v92 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 						v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-						v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+						v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 						if v96&int32(1) != 0 {
 							if v95 == int32(0) {
 								v114 = v92
@@ -279,8 +279,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v114 = v92
 								return v114
 							} else {
-								v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-								v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+								v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+								v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 								v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 								mBase = m.M
 								v110 = m.ExcPending
@@ -303,8 +303,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		} else {
 			v26 = v9<<(uint(v18)%32) + v14
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = v26
-		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276)) = v26
+		v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272))
 		if v28 == int32(0) {
 			v32 = F_my_malloc(m, v26, int32(0))
 			mBase = m.M
@@ -312,10 +312,10 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v35 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4))) = v32
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272)) = v32
 				if v32 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v12
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v12
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280)) = int32(0)
 					return int32(1)
 				} else {
 					v45 = v12 + int32(1)
@@ -323,32 +323,32 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						base.MemoryCopy(m, v32, l0+int32(144), v45)
 					} else {
 					}
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272))
 					v54 = v49
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4))) = v54
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280)) = v54
 					v57 = v54 + v12
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v57
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v57
 					if v54 != 0 {
 						v61 = v54
 						v62 = v57
 						if base.Ui32(v61) < base.Ui32(v62) {
 							v64 = int32(47)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 1))) = uint8(v64)
-							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+							v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 							v68 = v66 + int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v68
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v68
 							v86 = v68
 							if l2 != 0 {
 								base.MemoryCopy(m, v86, l1, l2)
 							} else {
 							}
-							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+							v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 							v90 = v89 + l2
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 							v92 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 							v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-							v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+							v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 							if v96&int32(1) != 0 {
 								if v95 == int32(0) {
 									v114 = v92
@@ -368,8 +368,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v114 = v92
 									return v114
 								} else {
-									v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-									v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+									v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+									v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 									v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 									mBase = m.M
 									v110 = m.ExcPending
@@ -382,20 +382,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								}
 							}
 						} else {
-							v70 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+							v70 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 							if v70&int32(4) == int32(0) {
 								v86 = v62
 								if l2 != 0 {
 									base.MemoryCopy(m, v86, l1, l2)
 								} else {
 								}
-								v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 								v90 = v89 + l2
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 								v92 = int32(0)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 								v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-								v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+								v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 								if v96&int32(1) != 0 {
 									if v95 == int32(0) {
 										v114 = v92
@@ -415,8 +415,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										v114 = v92
 										return v114
 									} else {
-										v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-										v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+										v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+										v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 										v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 										mBase = m.M
 										v110 = m.ExcPending
@@ -429,20 +429,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									}
 								}
 							} else {
-								v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+								v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 								if v75 != 0 {
 									v86 = v62
 									if l2 != 0 {
 										base.MemoryCopy(m, v86, l1, l2)
 									} else {
 									}
-									v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+									v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 									v90 = v89 + l2
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 									v92 = int32(0)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 									v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-									v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+									v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 									if v96&int32(1) != 0 {
 										if v95 == int32(0) {
 											v114 = v92
@@ -462,8 +462,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v114 = v92
 											return v114
 										} else {
-											v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-											v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+											v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+											v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 											v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 											mBase = m.M
 											v110 = m.ExcPending
@@ -477,26 +477,26 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									}
 								} else {
 									v76 = int32(1)
-									v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = v77 + v76
+									v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136)) = v77 + v76
 									if v77 != 0 {
 										v114 = v76
 										return v114
 									} else {
-										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = v81 + int32(1)
+										v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140)) = v81 + int32(1)
 										v86 = v62
 										if l2 != 0 {
 											base.MemoryCopy(m, v86, l1, l2)
 										} else {
 										}
-										v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+										v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 										v90 = v89 + l2
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 										v92 = int32(0)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 										v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-										v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+										v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 										if v96&int32(1) != 0 {
 											if v95 == int32(0) {
 												v114 = v92
@@ -516,8 +516,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												v114 = v92
 												return v114
 											} else {
-												v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-												v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+												v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+												v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 												v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 												mBase = m.M
 												v110 = m.ExcPending
@@ -545,32 +545,32 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if v52 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4))) = v51
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272)) = v51
 				v54 = v51
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4))) = v54
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280)) = v54
 				v57 = v54 + v12
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v57
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v57
 				if v54 != 0 {
 					v61 = v54
 					v62 = v57
 					if base.Ui32(v61) < base.Ui32(v62) {
 						v64 = int32(47)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 1))) = uint8(v64)
-						v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+						v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 						v68 = v66 + int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v68
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v68
 						v86 = v68
 						if l2 != 0 {
 							base.MemoryCopy(m, v86, l1, l2)
 						} else {
 						}
-						v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+						v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 						v90 = v89 + l2
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 						v92 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 						v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-						v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+						v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 						if v96&int32(1) != 0 {
 							if v95 == int32(0) {
 								v114 = v92
@@ -590,8 +590,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v114 = v92
 								return v114
 							} else {
-								v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-								v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+								v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+								v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 								v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 								mBase = m.M
 								v110 = m.ExcPending
@@ -604,20 +604,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							}
 						}
 					} else {
-						v70 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+						v70 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 						if v70&int32(4) == int32(0) {
 							v86 = v62
 							if l2 != 0 {
 								base.MemoryCopy(m, v86, l1, l2)
 							} else {
 							}
-							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+							v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 							v90 = v89 + l2
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 							v92 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 							v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-							v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+							v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 							if v96&int32(1) != 0 {
 								if v95 == int32(0) {
 									v114 = v92
@@ -637,8 +637,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v114 = v92
 									return v114
 								} else {
-									v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-									v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+									v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+									v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 									v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 									mBase = m.M
 									v110 = m.ExcPending
@@ -651,20 +651,20 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								}
 							}
 						} else {
-							v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+							v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 							if v75 != 0 {
 								v86 = v62
 								if l2 != 0 {
 									base.MemoryCopy(m, v86, l1, l2)
 								} else {
 								}
-								v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 								v90 = v89 + l2
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 								v92 = int32(0)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 								v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-								v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+								v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 								if v96&int32(1) != 0 {
 									if v95 == int32(0) {
 										v114 = v92
@@ -684,8 +684,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 										v114 = v92
 										return v114
 									} else {
-										v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-										v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+										v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+										v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 										v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 										mBase = m.M
 										v110 = m.ExcPending
@@ -699,26 +699,26 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								}
 							} else {
 								v76 = int32(1)
-								v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = v77 + v76
+								v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136)) = v77 + v76
 								if v77 != 0 {
 									v114 = v76
 									return v114
 								} else {
-									v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = v81 + int32(1)
+									v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140)) = v81 + int32(1)
 									v86 = v62
 									if l2 != 0 {
 										base.MemoryCopy(m, v86, l1, l2)
 									} else {
 									}
-									v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+									v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 									v90 = v89 + l2
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v90
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v90
 									v92 = int32(0)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))) = uint8(v92)
 									v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 304, 4)))
-									v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+									v96 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 									if v96&int32(1) != 0 {
 										if v95 == int32(0) {
 											v114 = v92
@@ -738,8 +738,8 @@ func F_my_xml_enter(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v114 = v92
 											return v114
 										} else {
-											v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
-											v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+											v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
+											v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 											v109 = m.T0[v95].(func(*base.Module, int32, int32, int32) int32)(m, l0, v106, v107-v106)
 											mBase = m.M
 											v110 = m.ExcPending
@@ -780,7 +780,7 @@ func F_my_xml_parser_free(m *base.Module, l0 int32) {
 		if v5 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 272, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272)) = int32(0)
 			return
 		}
 	} else {

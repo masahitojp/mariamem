@@ -117,7 +117,7 @@ L10:
 L11:
 	;
 	v20 = int32(4)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 72, 2))) = uint16(v20)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+72)) = uint16(v20)
 	goto L6
 L12:
 	;

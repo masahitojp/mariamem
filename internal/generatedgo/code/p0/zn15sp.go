@@ -39,13 +39,13 @@ func F__ZN15sp_instr_cclose7executeEP3THDPj(m *base.Module, l0 int32, l1 int32, 
 			return int32(0)
 		} else {
 			v17 = v12
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v18 + int32(1)
 			return v17
 		}
 	} else {
 		v17 = int32(-1)
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v18 + int32(1)
 		return v17
 	}

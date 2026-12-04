@@ -102,7 +102,7 @@ func F_my_xml_leave(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v12 = v10 - int32(96)
 	m.G0 = v12
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+280))
 	if base.Ui32(v15) < base.Ui32(v14) {
 		goto L4
 	} else {
@@ -179,7 +179,7 @@ L12:
 L13:
 	;
 	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 312, 4)))
-	v154 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v154 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v154&int32(1) != 0 {
 		goto L47
 	} else {
@@ -372,7 +372,7 @@ L46:
 	;
 	v169 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 1))) = uint8(v169)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = v61
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284)) = v61
 	v174 = v168
 	goto L12
 L47:

@@ -197,7 +197,7 @@ func F__ZN31select_max_min_finder_subselect8cmp_realEv(m *base.Module, l0 int32)
 			if v22 != 0 {
 				return int32(0)
 			} else {
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 				v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 74, 1))))
 				if v24 == int32(1) {
 					v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 74, 1))))

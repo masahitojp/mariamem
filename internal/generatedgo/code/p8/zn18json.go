@@ -116,12 +116,12 @@ func F__ZN18Json_writer_objectC2EP3THDPKc(m *base.Module, l0 int32, l1 int32, l2
 	if v4 != 0 {
 		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 36, 4)))
 		if v5 == int32(0) {
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 28, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+28))
 			v16 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 1))) = uint8(v16)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v15
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v15
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16259480)
 			if v15 != 0 {
 				if l2 != 0 {
 					v22 = F__ZN11Json_writer10add_memberEPKc(m, v15, l2)
@@ -130,7 +130,7 @@ func F__ZN18Json_writer_objectC2EP3THDPKc(m *base.Module, l0 int32, l1 int32, l2
 					if v25 != 0 {
 						return int32(0)
 					} else {
-						v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v27 = v26
 						F__ZN11Json_writer12start_objectEv(m, v27)
 						mBase = m.M
@@ -158,15 +158,15 @@ func F__ZN18Json_writer_objectC2EP3THDPKc(m *base.Module, l0 int32, l1 int32, l2
 		} else {
 			v8 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 1))) = uint8(v8)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16259480)
 			return l0
 		}
 	} else {
 		v8 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 1))) = uint8(v8)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16259480)
 		return l0
 	}
 }

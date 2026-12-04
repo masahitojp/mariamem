@@ -84,7 +84,7 @@ func F__ZNK22Item_func_group_concat14cut_max_lengthEP6Stringjj(m *base.Module, l
 		return
 	} else {
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v23 + (l2 - v14)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v23 + (l2 - v14)
 		m.G0 = v10 + int32(16)
 		return
 	}
@@ -115,7 +115,7 @@ func F__ZNK22Item_func_is_free_lock15check_argumentsEv(m *base.Module, l0 int32)
 	m.G0 = v6
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 860, 4)))
 	m.T0[v13].(func(*base.Module, int32, int32))(m, v6+int32(8), l0)
 	mBase = m.M

@@ -139,7 +139,7 @@ L5:
 	}
 L6:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	if v12 != 0 {
 		goto L7
 	} else {
@@ -222,7 +222,7 @@ L16:
 L17:
 	;
 	v37 = base.AtomicFence(m)
-	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
+	v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))))
 	if v38 == int32(0) {
 		goto L15
 	} else {
@@ -230,7 +230,7 @@ L17:
 	}
 L18:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4))
 	if v41 != 0 {
 		goto L15
 	} else {
@@ -254,7 +254,7 @@ L21:
 	goto L22
 L22:
 	;
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))))
 	if v52 == int32(0) {
 		goto L24
 	} else {
@@ -297,7 +297,7 @@ L28:
 	goto L27
 L29:
 	;
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4))
 	v77 = base.AtomicRmwCmpxchg32(m, v23, int32(4), v73, v73-int32(1))
 	if v73 != v77 {
 		goto L29
@@ -339,14 +339,14 @@ L35:
 	}
 L36:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = int32(0)
 	goto L9
 L37:
 	;
 	v131 = int32(27407496)
 	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407496, 0, 4)))
 	v135 = v133 - int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407496, 0, 4))) = v135
+	*(*int32)(unsafe.Add(mBase, _consts[805])) = v135
 	if v135 != 0 {
 		goto L47
 	} else {
@@ -402,7 +402,7 @@ L47:
 	goto L1
 L48:
 	;
-	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407504, 0, 4)))
+	v138 = *(*int32)(unsafe.Add(mBase, _consts[801]))
 	if v138 != int32(1) {
 		goto L47
 	} else {
@@ -420,6 +420,6 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407504, 0, 4))) = int32(2)
+	*(*int32)(unsafe.Add(mBase, _consts[801])) = int32(2)
 	goto L47
 }

@@ -45,7 +45,7 @@ func F_logger_sync(m *base.Module, l0 int32) int32 {
 				mBase = m.M
 				return v20
 			} else {
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v18 = F_my_sync(m, v16, int32(0))
 				mBase = m.M
 				v19 = m.ExcPending
@@ -60,7 +60,7 @@ func F_logger_sync(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v18 = F_my_sync(m, v16, int32(0))
 		mBase = m.M
 		v19 = m.ExcPending

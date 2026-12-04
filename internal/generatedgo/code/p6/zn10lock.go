@@ -375,7 +375,7 @@ L52:
 L53:
 	;
 	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
+	v87 = *(*int32)(unsafe.Add(mBase, _consts[1565]))
 	v88 = int32(1)
 	v92 = v87 & int32(2147483647)
 	if v92 != v88 {
@@ -472,7 +472,7 @@ L72:
 	goto L71
 L73:
 	;
-	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
+	v123 = *(*int32)(unsafe.Add(mBase, _consts[1565]))
 	switch v123&int32(2147483647) - int32(2147483646) {
 	case 0:
 		v135 = int32(6)
@@ -641,7 +641,7 @@ L112:
 L113:
 	;
 	v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v152)), 4, 4)))
-	v212 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v152)), 0, 4)))
+	v212 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v152))))
 	v213 = int32(1)
 	v217 = v212 & int32(2147483647)
 	if v217 != v213 {
@@ -719,7 +719,7 @@ L128:
 L129:
 	;
 	v250 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-	v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 0, 4)))
+	v251 = *(*int32)(unsafe.Add(mBase, _consts[1565]))
 	v252 = int32(1)
 	v256 = v251 & int32(2147483647)
 	if v256 != v252 {

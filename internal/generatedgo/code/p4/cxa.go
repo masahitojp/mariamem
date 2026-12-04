@@ -36,7 +36,7 @@ func F___cxa_current_exception_type(m *base.Module) int32 {
 			if v11&int64(-256) != int64(4849336966747728640) {
 				v18 = v1
 			} else {
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 				v18 = v16
 			}
 		}
@@ -101,28 +101,28 @@ func F___cxa_end_catch(m *base.Module) {
 	} else {
 		v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 8)))
 		if v12&int64(-256) == int64(4849336966747728640) {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20))
 			if v17 < int32(0) {
 				v21 = v17 + int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v21
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = v21
 				if v21 != 0 {
 				} else {
-					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4)))
+					v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16))
 					v64 = v23
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v64
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v64
 				}
 				return
 			} else {
 				v25 = v17 - int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v25
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = v25
 				if v25 != 0 {
 					return
 				} else {
-					v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v27
-					v29 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 1))))
+					v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v27
+					v29 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+48)))
 					if v29 == int64(1) {
-						v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 4)))
+						v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+44))
 						F__ZN10__cxxabiv128__aligned_free_with_fallbackEPv(m, v9)
 						mBase = m.M
 						v34 = m.ExcPending
@@ -274,7 +274,7 @@ func F___cxa_end_catch(m *base.Module) {
 				return
 			} else {
 				v64 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v64
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v64
 				return
 			}
 		}

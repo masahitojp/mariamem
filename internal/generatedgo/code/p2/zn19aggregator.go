@@ -52,7 +52,7 @@ func F__ZN19Aggregator_distinct11arg_is_nullEb(m *base.Module, l0 int32, l1 int3
 	_ = v38
 	v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 33, 1))))
 	if v3 == int32(1) {
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 116, 4)))
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
@@ -68,7 +68,7 @@ func F__ZN19Aggregator_distinct11arg_is_nullEb(m *base.Module, l0 int32, l1 int3
 		v38 = base.B2i32(v15&int32(255) != int32(0))
 		return v38 & int32(1)
 	} else {
-		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 84, 4)))
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
 		if l1 != 0 {
@@ -82,7 +82,7 @@ func F__ZN19Aggregator_distinct11arg_is_nullEb(m *base.Module, l0 int32, l1 int3
 				v38 = v24
 				return v38 & int32(1)
 			} else {
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 348, 4)))
 				v32 = m.T0[v31].(func(*base.Module, int32) int32)(m, v22)
 				mBase = m.M

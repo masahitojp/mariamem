@@ -70,7 +70,7 @@ func F__ZN14Arg_comparator20compare_int_unsignedEv(m *base.Module, l0 int32) int
 	if v12 != 0 {
 		return int32(0)
 	} else {
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 74, 1))))
 		if v15 != 0 {
@@ -79,7 +79,7 @@ func F__ZN14Arg_comparator20compare_int_unsignedEv(m *base.Module, l0 int32) int
 			if v38 != int32(1) {
 				v44 = v37
 			} else {
-				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v42 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 74, 1))) = uint8(v42)
 				v44 = v37
@@ -96,7 +96,7 @@ func F__ZN14Arg_comparator20compare_int_unsignedEv(m *base.Module, l0 int32) int
 			if v21 != 0 {
 				return int32(0)
 			} else {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 				v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 74, 1))))
 				if v24 != 0 {
@@ -105,7 +105,7 @@ func F__ZN14Arg_comparator20compare_int_unsignedEv(m *base.Module, l0 int32) int
 					if v38 != int32(1) {
 						v44 = v37
 					} else {
-						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v42 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 74, 1))) = uint8(v42)
 						v44 = v37
@@ -114,7 +114,7 @@ func F__ZN14Arg_comparator20compare_int_unsignedEv(m *base.Module, l0 int32) int
 				} else {
 					v25 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v25 == int32(1) {
-						v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v29 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 74, 1))) = uint8(v29)
 					} else {

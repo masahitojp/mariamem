@@ -48,10 +48,10 @@ func F__ZN24Mrr_ordered_index_reader11resume_readEv(m *base.Module, l0 int32) {
 	if v4 != int32(1) {
 		return
 	} else {
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 36, 4)))
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 112, 4)))
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 388, 4)))
 		v15 = v11 + v12*int32(120)
@@ -62,13 +62,13 @@ func F__ZN24Mrr_ordered_index_reader11resume_readEv(m *base.Module, l0 int32) {
 		if v18 != 0 {
 			return
 		} else {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108))
 			if v19 == int32(0) {
 				return
 			} else {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 36, 4)))
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 112, 4)))
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+36))
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+112))
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 684, 4)))
 				v28 = v23 + v25*int32(120)
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 12, 4)))

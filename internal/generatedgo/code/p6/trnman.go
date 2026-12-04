@@ -11,6 +11,6 @@ func F_trnman_increment_locked_tables(m *base.Module, l0 int32) int32 {
 	var v2 int32
 	_ = v2
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v2 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v2 + int32(1)
 	return v2
 }

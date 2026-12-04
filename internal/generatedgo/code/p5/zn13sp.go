@@ -27,7 +27,7 @@ func F__ZN13sp_instr_cpop7executeEP3THDPj(m *base.Module, l0 int32, l1 int32, l2
 	if v9 != 0 {
 		return int32(0)
 	} else {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v10 + int32(1)
 		return int32(0)
 	}

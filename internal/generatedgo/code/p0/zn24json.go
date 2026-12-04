@@ -16,7 +16,7 @@ func F__ZN24Json_writer_temp_disableC2EP3THD(m *base.Module, l0 int32, l1 int32)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+int32(10272))), 28, 4)))
 	if v6 != 0 {
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4))) = v7 + int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+36)) = v7 + int32(1)
 	} else {
 	}
 	return l0

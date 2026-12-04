@@ -1,0 +1,959 @@
+diff --git a/internal/codegen/bounds_subsumption.go b/internal/codegen/bounds_subsumption.go
+new file mode 100644
+index 0000000..db06209
+--- /dev/null
++++ b/internal/codegen/bounds_subsumption.go
+@@ -0,0 +1,365 @@
++package codegen
++
++import (
++	"github.com/goccy/wasm2go/internal/ssa"
++)
++
++type boundsKeyKind uint8
++
++const (
++	boundsKeyNone boundsKeyKind = iota
++	boundsKeySSAValue
++	boundsKeyConst32
++	boundsKeyLocal
++)
++
++type boundsKey struct {
++	kind boundsKeyKind
++	id   uint64
++}
++
++type scalarMemAccess struct {
++	key boundsKey
++	end uint64
++}
++
++func peelCopy(v *ssa.Value) *ssa.Value {
++	for v != nil && v.Op == ssa.OpCopy && len(v.Args) == 1 {
++		v = v.Args[0]
++	}
++	return v
++}
++
++// scalarMemWidth returns the accessed byte width for scalar memory loads and
++// stores handled by unsafeDerefExpr (pure memory32). Atomics, SIMD, and bulk
++// operations return (0, false) and always keep their own checks.
++func scalarMemWidth(v *ssa.Value) (uint64, bool) {
++	if spec, ok := loadSpec(v); ok {
++		return spec.accessWidth(), true
++	}
++	if spec, ok := storeSpec(v); ok {
++		return spec.accessWidth(), true
++	}
++	return 0, false
++}
++
++// classifyScalarMemAccess returns the monotonic bounds-tracking key and end
++// offset (`offset + width`) for a pure memory32 scalar load/store.
++//
++// In Wasm32, `addr` is unsigned uint32, `offset` is a static uint32, and
++// `width` is in {1,2,4,8}, so `uint64(addr) + uint64(offset) + uint64(width)`
++// cannot overflow uint64. Because Wasm32 linear memory grows monotonically and
++// never shrinks, a dominating bounds check proving `addr + end1 <= bound`
++// guarantees `addr + end2 <= bound` for every subsequent access on the same
++// unchanged base with `end2 <= end1`, even across calls and basic blocks,
++// without hoisting or altering any trap position.
++func classifyScalarMemAccess(
++	v *ssa.Value,
++	blk *ssa.Block,
++	valIdx int,
++	writtenLocals map[int64]bool,
++) (scalarMemAccess, bool) {
++	width, ok := scalarMemWidth(v)
++	if !ok || len(v.Args) < 1 || v.Args[0] == nil {
++		return scalarMemAccess{}, false
++	}
++	if v.AuxInt < 0 || uint64(v.AuxInt) >= (1<<32) {
++		return scalarMemAccess{}, false
++	}
++	end := uint64(v.AuxInt) + width
++	canon := peelCopy(v.Args[0])
++	if canon == nil {
++		return scalarMemAccess{}, false
++	}
++	switch canon.Op {
++	case ssa.OpConst32:
++		return scalarMemAccess{
++			key: boundsKey{kind: boundsKeyConst32, id: uint64(uint32(canon.AuxInt))},
++			end: end,
++		}, true
++	case ssa.OpLocalGet:
++		localIdx := canon.AuxInt
++		if !writtenLocals[localIdx] {
++			return scalarMemAccess{
++				key: boundsKey{kind: boundsKeyLocal, id: uint64(localIdx)},
++				end: end,
++			}, true
++		}
++		// If the local is mutable, only alias canon to boundsKeyLocal when
++		// canon is defined earlier in the same block with no intervening
++		// OpLocalSet of the same local. Otherwise track canon's own SSA value
++		// so a stale hoisted OpLocalGet never pollutes the local's current value.
++		if canon.Block == blk {
++			foundCanon := false
++			mutated := false
++			for i := 0; i < valIdx; i++ {
++				cur := blk.Values[i]
++				if cur == canon {
++					foundCanon = true
++					continue
++				}
++				if foundCanon && cur.Op == ssa.OpLocalSet && cur.AuxInt == localIdx {
++					mutated = true
++					break
++				}
++			}
++			if foundCanon && !mutated {
++				return scalarMemAccess{
++					key: boundsKey{kind: boundsKeyLocal, id: uint64(localIdx)},
++					end: end,
++				}, true
++			}
++		}
++		return scalarMemAccess{
++			key: boundsKey{kind: boundsKeySSAValue, id: uint64(canon.ID)},
++			end: end,
++		}, true
++	default:
++		return scalarMemAccess{
++			key: boundsKey{kind: boundsKeySSAValue, id: uint64(canon.ID)},
++			end: end,
++		}, true
++	}
++}
++
++func cloneBoundsMap(m map[boundsKey]uint64) map[boundsKey]uint64 {
++	out := make(map[boundsKey]uint64, len(m))
++	for k, v := range m {
++		out[k] = v
++	}
++	return out
++}
++
++func boundsMapsEqual(a, b map[boundsKey]uint64) bool {
++	if len(a) != len(b) {
++		return false
++	}
++	for k, v := range a {
++		if bv, ok := b[k]; !ok || bv != v {
++			return false
++		}
++	}
++	return true
++}
++
++// computeSubsumedBounds computes the set of scalar load/store SSA values whose
++// pure memory32 bounds check is strictly subsumed by preceding checks along
++// every reachable path from function entry (or exception landing pad).
++//
++// Soundness invariants:
++//   - No hoisting: only a later access with end2 <= end1 on an already-checked
++//     base is subsumed, preserving exact trap positions and prior writes.
++//   - Forward must-available dataflow: block entry state is the intersection of
++//     all reachable predecessor exit states, taking min(end) per key.
++//   - Loop/redefinition safety: every block entry kills all OpPhi ValueIDs
++//     defined in that block, every value definition kills its own ValueID, and
++//     every OpLocalSet kills its mutable local key.
++//   - Exception safety: every TryRegion handler and entry-less Dispatch block
++//     is treated as a root with empty incoming state so Post meets both normal
++//     and unwinding paths.
++func computeSubsumedBounds(f *ssa.Func) map[ssa.ValueID]bool {
++	if f == nil || f.Entry == nil || len(f.Blocks) == 0 {
++		return nil
++	}
++
++	writtenLocals := make(map[int64]bool)
++	if f.MutableLocals {
++		for _, b := range f.Blocks {
++			for _, v := range b.Values {
++				if v.Op == ssa.OpLocalSet {
++					writtenLocals[v.AuxInt] = true
++				}
++			}
++		}
++	}
++
++	// Collect all entry roots (function entry + EH landing pads).
++	isRoot := make(map[ssa.BlockID]bool, 1+len(f.TryRegions)*2)
++	var roots []*ssa.Block
++	addRoot := func(b *ssa.Block) {
++		if b == nil || isRoot[b.ID] {
++			return
++		}
++		isRoot[b.ID] = true
++		roots = append(roots, b)
++	}
++	addRoot(f.Entry)
++	for _, r := range f.TryRegions {
++		if r == nil {
++			continue
++		}
++		for _, h := range r.Handlers {
++			addRoot(h.Block)
++		}
++		if r.Dispatch != nil && len(r.Dispatch.Preds) == 0 {
++			addRoot(r.Dispatch)
++		}
++	}
++
++	// BFS reachability from all roots.
++	reach := make(map[ssa.BlockID]bool, len(f.Blocks))
++	var order []*ssa.Block
++	queue := make([]*ssa.Block, 0, len(f.Blocks))
++	for _, r := range roots {
++		if !reach[r.ID] {
++			reach[r.ID] = true
++			queue = append(queue, r)
++		}
++	}
++	for len(queue) > 0 {
++		b := queue[0]
++		queue = queue[1:]
++		order = append(order, b)
++		for _, e := range b.Succs {
++			if e.Block != nil && !reach[e.Block.ID] {
++				reach[e.Block.ID] = true
++				queue = append(queue, e.Block)
++			}
++		}
++	}
++
++	// Precompute scalar memory access metadata for reachable blocks.
++	type blockAccesses struct {
++		byIndex map[int]scalarMemAccess
++	}
++	accesses := make(map[ssa.BlockID]blockAccesses, len(order))
++	hasAnyAccess := false
++	for _, b := range order {
++		var ba blockAccesses
++		for i, v := range b.Values {
++			if acc, ok := classifyScalarMemAccess(v, b, i, writtenLocals); ok {
++				if ba.byIndex == nil {
++					ba.byIndex = make(map[int]scalarMemAccess)
++				}
++				ba.byIndex[i] = acc
++				hasAnyAccess = true
++			}
++		}
++		accesses[b.ID] = ba
++	}
++	if !hasAnyAccess {
++		return nil
++	}
++
++	applyBlock := func(b *ssa.Block, in map[boundsKey]uint64) map[boundsKey]uint64 {
++		cur := cloneBoundsMap(in)
++		// Kill all OpPhis defined at block entry before evaluating any body op.
++		for _, v := range b.Values {
++			if v.Op == ssa.OpPhi {
++				delete(cur, boundsKey{kind: boundsKeySSAValue, id: uint64(v.ID)})
++			}
++		}
++		ba := accesses[b.ID]
++		for i, v := range b.Values {
++			if v.Op == ssa.OpPhi {
++				continue
++			}
++			if acc, ok := ba.byIndex[i]; ok {
++				if prev, exists := cur[acc.key]; !exists || acc.end > prev {
++					cur[acc.key] = acc.end
++				}
++			}
++			// Redefining v (e.g. across a loop back-edge) invalidates any prior
++			// iteration's fact for v.ID.
++			delete(cur, boundsKey{kind: boundsKeySSAValue, id: uint64(v.ID)})
++			if v.Op == ssa.OpLocalSet {
++				delete(cur, boundsKey{kind: boundsKeyLocal, id: uint64(v.AuxInt)})
++			}
++		}
++		return cur
++	}
++
++	inMaps := make(map[ssa.BlockID]map[boundsKey]uint64, len(order))
++	outMaps := make(map[ssa.BlockID]map[boundsKey]uint64, len(order))
++	for _, r := range roots {
++		inMaps[r.ID] = make(map[boundsKey]uint64)
++		outMaps[r.ID] = applyBlock(r, inMaps[r.ID])
++	}
++
++	const maxIterations = 500
++	changed := true
++	for iter := 0; changed && iter < maxIterations; iter++ {
++		changed = false
++		for _, b := range order {
++			if isRoot[b.ID] {
++				continue
++			}
++			var newIn map[boundsKey]uint64
++			first := true
++			for _, e := range b.Preds {
++				p := e.Block
++				if p == nil || !reach[p.ID] {
++					continue
++				}
++				op := outMaps[p.ID]
++				if op == nil {
++					continue
++				}
++				if first {
++					newIn = cloneBoundsMap(op)
++					first = false
++				} else {
++					for k, v := range newIn {
++						ov, ok := op[k]
++						if !ok {
++							delete(newIn, k)
++						} else if ov < v {
++							newIn[k] = ov
++						}
++					}
++				}
++			}
++			if first {
++				continue
++			}
++			if prevIn, ok := inMaps[b.ID]; !ok || !boundsMapsEqual(prevIn, newIn) {
++				inMaps[b.ID] = newIn
++				outMaps[b.ID] = applyBlock(b, newIn)
++				changed = true
++			}
++		}
++	}
++	if changed {
++		// Safety bailout if fixed point did not converge within iteration cap.
++		return nil
++	}
++	for _, b := range order {
++		if outMaps[b.ID] == nil {
++			return nil
++		}
++	}
++
++	var subsumed map[ssa.ValueID]bool
++	for _, b := range order {
++		ba := accesses[b.ID]
++		if len(ba.byIndex) == 0 {
++			continue
++		}
++		cur := cloneBoundsMap(inMaps[b.ID])
++		for _, v := range b.Values {
++			if v.Op == ssa.OpPhi {
++				delete(cur, boundsKey{kind: boundsKeySSAValue, id: uint64(v.ID)})
++			}
++		}
++		for i, v := range b.Values {
++			if v.Op == ssa.OpPhi {
++				continue
++			}
++			if acc, ok := ba.byIndex[i]; ok {
++				if prev, exists := cur[acc.key]; exists && acc.end <= prev {
++					if subsumed == nil {
++						subsumed = make(map[ssa.ValueID]bool)
++					}
++					subsumed[v.ID] = true
++				} else if !exists || acc.end > prev {
++					cur[acc.key] = acc.end
++				}
++			}
++			delete(cur, boundsKey{kind: boundsKeySSAValue, id: uint64(v.ID)})
++			if v.Op == ssa.OpLocalSet {
++				delete(cur, boundsKey{kind: boundsKeyLocal, id: uint64(v.AuxInt)})
++			}
++		}
++	}
++	return subsumed
++}
+diff --git a/internal/codegen/bounds_subsumption_test.go b/internal/codegen/bounds_subsumption_test.go
+new file mode 100644
+index 0000000..63f48ae
+--- /dev/null
++++ b/internal/codegen/bounds_subsumption_test.go
+@@ -0,0 +1,470 @@
++package codegen
++
++import (
++	"bytes"
++	"go/format"
++	"go/token"
++	"os"
++	"os/exec"
++	"path/filepath"
++	"strings"
++	"testing"
++
++	"github.com/goccy/wasm2go/internal/ssa"
++	"github.com/goccy/wasm2go/internal/wasm"
++)
++
++func addVal(f *ssa.Func, b *ssa.Block, op ssa.Op, typ ssa.Type, auxInt int64, aux interface{}, args ...*ssa.Value) *ssa.Value {
++	return b.NewValueBefore(f, len(b.Values), op, typ, auxInt, aux, args...)
++}
++
++func newTestSSAFunc(name string, nParams int) (*ssa.Func, *ssa.Block, []*ssa.Value) {
++	params := make([]ssa.Type, nParams)
++	for i := range params {
++		params[i] = ssa.TypeI32
++	}
++	f := ssa.NewFunc(name, ssa.FuncSig{Params: params})
++	entry := f.NewBlock(ssa.BlockRet)
++	f.SetEntry(entry)
++	pvals := make([]*ssa.Value, nParams)
++	for i := 0; i < nParams; i++ {
++		pvals[i] = addVal(f, entry, ssa.OpParam, ssa.TypeI32, int64(i), nil)
++	}
++	return f, entry, pvals
++}
++
++func linkBlocks(from, to *ssa.Block) {
++	from.Succs = append(from.Succs, ssa.Edge{Block: to})
++	to.Preds = append(to.Preds, ssa.Edge{Block: from})
++}
++
++func TestComputeSubsumedBounds(t *testing.T) {
++	t.Run("same block descending vs exceeding", func(t *testing.T) {
++		f, b, p := newTestSSAFunc("f", 1)
++		l1 := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0])  // end = 20
++		l2 := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 12, nil, p[0])  // end = 16 <= 20
++		l3 := addVal(f, b, ssa.OpLoad64, ssa.TypeI64, 0, nil, p[0])   // end = 8 <= 20
++		l4 := addVal(f, b, ssa.OpLoad16U, ssa.TypeI32, 18, nil, p[0]) // end = 20 <= 20
++		l5 := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 18, nil, p[0])  // end = 22 > 20
++
++		sub := computeSubsumedBounds(f)
++		if sub[l1.ID] || !sub[l2.ID] || !sub[l3.ID] || !sub[l4.ID] || sub[l5.ID] {
++			t.Fatalf("unexpected subsumption map: %v (l1=%d l2=%d l3=%d l4=%d l5=%d)",
++				sub, l1.ID, l2.ID, l3.ID, l4.ID, l5.ID)
++		}
++	})
++
++	t.Run("cross call and branch preserves fact", func(t *testing.T) {
++		f, entry, p := newTestSSAFunc("f", 1)
++		entry.Kind = ssa.BlockPlain
++		l1 := addVal(f, entry, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0])
++		addVal(f, entry, ssa.OpCallDirect, ssa.TypeInvalid, 0, "callee")
++
++		next := f.NewBlock(ssa.BlockRet)
++		linkBlocks(entry, next)
++		l2 := addVal(f, next, ssa.OpLoad32, ssa.TypeI32, 4, nil, p[0])
++
++		sub := computeSubsumedBounds(f)
++		if sub[l1.ID] || !sub[l2.ID] {
++			t.Fatalf("expected cross-call subsumption, got %v", sub)
++		}
++	})
++
++	t.Run("if-else meet takes minimum", func(t *testing.T) {
++		f, entry, p := newTestSSAFunc("f", 2)
++		entry.Kind = ssa.BlockIf
++		entry.Control = p[1]
++		thenB := f.NewBlock(ssa.BlockPlain)
++		elseB := f.NewBlock(ssa.BlockPlain)
++		joinB := f.NewBlock(ssa.BlockRet)
++		linkBlocks(entry, thenB)
++		linkBlocks(entry, elseB)
++		linkBlocks(thenB, joinB)
++		linkBlocks(elseB, joinB)
++
++		addVal(f, thenB, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0]) // end = 20
++		addVal(f, elseB, ssa.OpLoad32, ssa.TypeI32, 8, nil, p[0])  // end = 12
++
++		j1 := addVal(f, joinB, ssa.OpLoad32, ssa.TypeI32, 8, nil, p[0])  // end = 12 <= min(20, 12)
++		j2 := addVal(f, joinB, ssa.OpLoad32, ssa.TypeI32, 12, nil, p[0]) // end = 16 > min(20, 12)
++
++		sub := computeSubsumedBounds(f)
++		if !sub[j1.ID] || sub[j2.ID] {
++			t.Fatalf("expected j1 subsumed and j2 checked, got %v", sub)
++		}
++	})
++
++	t.Run("if without else does not leak fact", func(t *testing.T) {
++		f, entry, p := newTestSSAFunc("f", 2)
++		entry.Kind = ssa.BlockIf
++		entry.Control = p[1]
++		thenB := f.NewBlock(ssa.BlockPlain)
++		joinB := f.NewBlock(ssa.BlockRet)
++		linkBlocks(entry, thenB)
++		linkBlocks(entry, joinB)
++		linkBlocks(thenB, joinB)
++
++		addVal(f, thenB, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0])
++		j1 := addVal(f, joinB, ssa.OpLoad32, ssa.TypeI32, 4, nil, p[0])
++
++		sub := computeSubsumedBounds(f)
++		if sub[j1.ID] {
++			t.Fatalf("fact leaked across empty else: %v", sub)
++		}
++	})
++
++	t.Run("loop invariant param subsumed while mutated phi is killed at header", func(t *testing.T) {
++		f, entry, p := newTestSSAFunc("f", 2)
++		entry.Kind = ssa.BlockPlain
++		initCheck := addVal(f, entry, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0])
++
++		hdr := f.NewBlock(ssa.BlockIf)
++		hdr.Control = p[1]
++		body := f.NewBlock(ssa.BlockPlain)
++		exit := f.NewBlock(ssa.BlockRet)
++		linkBlocks(entry, hdr)
++		linkBlocks(hdr, body)
++		linkBlocks(hdr, exit)
++		linkBlocks(body, hdr)
++
++		phi := addVal(f, hdr, ssa.OpPhi, ssa.TypeI32, 0, nil, p[0], nil)
++		hdrBefore := addVal(f, hdr, ssa.OpLoad32, ssa.TypeI32, 4, nil, phi)
++		hdrInv := addVal(f, hdr, ssa.OpLoad32, ssa.TypeI32, 4, nil, p[0])
++
++		bodyHi := addVal(f, body, ssa.OpLoad32, ssa.TypeI32, 16, nil, phi)
++		bodyLo := addVal(f, body, ssa.OpLoad32, ssa.TypeI32, 8, nil, phi)
++		step := addVal(f, body, ssa.OpAdd32, ssa.TypeI32, 0, nil, phi, p[1])
++		phi.Args[1] = step
++
++		sub := computeSubsumedBounds(f)
++		if sub[initCheck.ID] || sub[hdrBefore.ID] || !sub[hdrInv.ID] || sub[bodyHi.ID] || !sub[bodyLo.ID] {
++			t.Fatalf("unexpected loop subsumption: %v (hdrBefore=%d hdrInv=%d bodyHi=%d bodyLo=%d)",
++				sub, hdrBefore.ID, hdrInv.ID, bodyHi.ID, bodyLo.ID)
++		}
++	})
++
++	t.Run("mutable locals: immutable subsumed, OpLocalSet kills, stale OpLocalGet guarded", func(t *testing.T) {
++		f, b, p := newTestSSAFunc("f", 2)
++		f.MutableLocals = true
++		f.LocalTypes = []ssa.Type{ssa.TypeI32, ssa.TypeI32}
++
++		g1a := addVal(f, b, ssa.OpLocalGet, ssa.TypeI32, 1, nil)
++		addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 16, nil, g1a)
++		g1b := addVal(f, b, ssa.OpLocalGet, ssa.TypeI32, 1, nil)
++		l1b := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 4, nil, g1b)
++
++		// Stale OpLocalGet hazard:
++		g0old := addVal(f, b, ssa.OpLocalGet, ssa.TypeI32, 0, nil)
++		addVal(f, b, ssa.OpLocalSet, ssa.TypeInvalid, 0, nil, p[1])
++		l0stale := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 16, nil, g0old)
++		g0new := addVal(f, b, ssa.OpLocalGet, ssa.TypeI32, 0, nil)
++		l0after := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 4, nil, g0new)
++
++		// Same fresh local 0 with no intervening set -> subsumed.
++		g0same := addVal(f, b, ssa.OpLocalGet, ssa.TypeI32, 0, nil)
++		l0sub := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 0, nil, g0same)
++
++		sub := computeSubsumedBounds(f)
++		if !sub[l1b.ID] || sub[l0stale.ID] || sub[l0after.ID] || !sub[l0sub.ID] {
++			t.Fatalf("unexpected mutable-local subsumption: %v (l1b=%d l0stale=%d l0after=%d l0sub=%d)",
++				sub, l1b.ID, l0stale.ID, l0after.ID, l0sub.ID)
++		}
++	})
++
++	t.Run("EH TryRegion landing pad resets state at Post meet", func(t *testing.T) {
++		f, entry, p := newTestSSAFunc("f", 1)
++		entry.Kind = ssa.BlockPlain
++		tryBody := f.NewBlock(ssa.BlockPlain)
++		handler := f.NewBlock(ssa.BlockPlain)
++		post := f.NewBlock(ssa.BlockRet)
++		linkBlocks(entry, tryBody)
++		linkBlocks(tryBody, post)
++		linkBlocks(handler, post)
++
++		f.TryRegions = []*ssa.TryRegion{{
++			Entry: tryBody,
++			Post:  post,
++			Handlers: []ssa.TryHandler{{
++				CatchAll: true,
++				Block:    handler,
++			}},
++		}}
++
++		addVal(f, tryBody, ssa.OpLoad32, ssa.TypeI32, 16, nil, p[0])
++		postLoad := addVal(f, post, ssa.OpLoad32, ssa.TypeI32, 4, nil, p[0])
++
++		sub := computeSubsumedBounds(f)
++		if sub[postLoad.ID] {
++			t.Fatalf("fact from try body leaked across EH landing pad into Post: %v", sub)
++		}
++	})
++
++	t.Run("const address subsumption through OpCopy", func(t *testing.T) {
++		f, b, _ := newTestSSAFunc("f", 0)
++		c1 := addVal(f, b, ssa.OpConst32, ssa.TypeI32, 1000, nil)
++		c2 := addVal(f, b, ssa.OpConst32, ssa.TypeI32, 1000, nil)
++		cp := addVal(f, b, ssa.OpCopy, ssa.TypeI32, 0, nil, c2)
++
++		l1 := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 16, nil, c1)
++		l2 := addVal(f, b, ssa.OpLoad32, ssa.TypeI32, 4, nil, cp)
++
++		sub := computeSubsumedBounds(f)
++		if sub[l1.ID] || !sub[l2.ID] {
++			t.Fatalf("expected const address subsumption, got %v", sub)
++		}
++	})
++}
++
++func TestSubsumedMemOffsetExprLargeConst(t *testing.T) {
++	tr := &translator{mod: &wasm.Module{}, opts: Options{PureOnly: true}, imports: map[string]string{}}
++	em := &ssaEmitter{t: tr, memBaseHoisted: true}
++	_, _, p := newTestSSAFunc("f", 1)
++	spec := memOpSpec{elemType: "int32"}
++
++	exprSmall := em.unsafeDerefExpr(spec, newID("l0"), 84, p[0], true)
++	var buf bytes.Buffer
++	if err := format.Node(&buf, token.NewFileSet(), exprSmall); err != nil {
++		t.Fatal(err)
++	}
++	gotSmall := buf.String()
++	if strings.Contains(gotSmall, "memoryEA") || !strings.Contains(gotSmall, "uint64(uint32(l0))+84") {
++		t.Fatalf("unexpected small subsumed expr: %s", gotSmall)
++	}
++
++	exprLarge := em.unsafeDerefExpr(spec, newID("l0"), largeConstThreshold+16, p[0], true)
++	buf.Reset()
++	if err := format.Node(&buf, token.NewFileSet(), exprLarge); err != nil {
++		t.Fatal(err)
++	}
++	gotLarge := buf.String()
++	if strings.Contains(gotLarge, "memoryEA") || !strings.Contains(gotLarge, "uint64(_consts[") {
++		t.Fatalf("unexpected large subsumed expr: %s", gotLarge)
++	}
++}
++
++func wasmSection(id byte, body []byte) []byte {
++	out := []byte{id}
++	out = append(out, uleb(uint32(len(body)))...)
++	return append(out, body...)
++}
++
++func uleb(v uint32) []byte {
++	var out []byte
++	for {
++		b := byte(v & 0x7f)
++		v >>= 7
++		if v != 0 {
++			b |= 0x80
++		}
++		out = append(out, b)
++		if v == 0 {
++			return out
++		}
++	}
++}
++
++func buildSubsumptionTestWasm() []byte {
++	// 1-page memory (65536 B), 3 exported functions:
++	//   f0(p i32) -> i32: descending loads: i32.load off=16 + i32.load off=4 + i32.load off=0
++	//   f1(p i32) -> i32: store(p, off=0, 0x12345678) then i32.load(p, off=16) (ascending: must NOT hoist!)
++	//   f2(p i32, c i32) -> i32: if c { load(p, 16) } else { load(p, 8) }; return load(p, 8) + load(p, 12)
++	var mod []byte
++	mod = append(mod, 0x00, 0x61, 0x73, 0x6d, 0x01, 0x00, 0x00, 0x00)
++	// Type section: type 0 = (i32)->(i32), type 1 = (i32,i32)->(i32)
++	mod = append(mod, wasmSection(1, []byte{
++		2,
++		0x60, 1, 0x7f, 1, 0x7f,
++		0x60, 2, 0x7f, 0x7f, 1, 0x7f,
++	})...)
++	// Function section: f0:0, f1:0, f2:1
++	mod = append(mod, wasmSection(3, []byte{3, 0, 0, 1})...)
++	// Memory section: 1 memory, min=1 page, max=2 pages
++	mod = append(mod, wasmSection(5, []byte{1, 0x01, 1, 2})...)
++	// Export section: memory, f0, f1, f2
++	exp := []byte{4}
++	addExp := func(name string, kind byte, idx byte) {
++		exp = append(exp, byte(len(name)))
++		exp = append(exp, name...)
++		exp = append(exp, kind, idx)
++	}
++	addExp("memory", 0x02, 0)
++	addExp("f0", 0x00, 0)
++	addExp("f1", 0x00, 1)
++	addExp("f2", 0x00, 2)
++	mod = append(mod, wasmSection(7, exp)...)
++
++	bodyOf := func(code []byte) []byte {
++		b := append([]byte{0}, code...) // 0 locals
++		b = append(b, 0x0b)             // end
++		return append(uleb(uint32(len(b))), b...)
++	}
++	// f0: (local.get 0; i32.load align=2 off=16) + (local.get 0; i32.load off=4) + (local.get 0; i32.load off=0)
++	f0 := bodyOf([]byte{
++		0x20, 0, 0x28, 2, 16,
++		0x20, 0, 0x28, 2, 4,
++		0x6a,
++		0x20, 0, 0x28, 2, 0,
++		0x6a,
++	})
++	// f1: store(p, off=0, 0x1234); load(p, off=16)
++	f1 := bodyOf([]byte{
++		0x20, 0, 0x41, 0xb4, 0x24, 0x36, 2, 0, // i32.const 4660 (0x1234), i32.store off=0
++		0x20, 0, 0x28, 2, 16,
++	})
++	// f2: if (local.get 1) { drop(load(p, 16)) } else { drop(load(p, 8)) }; load(p, 8) + load(p, 12)
++	f2 := bodyOf([]byte{
++		0x20, 1, 0x04, 0x40,
++		0x20, 0, 0x28, 2, 16, 0x1a,
++		0x05,
++		0x20, 0, 0x28, 2, 8, 0x1a,
++		0x0b,
++		0x20, 0, 0x28, 2, 8,
++		0x20, 0, 0x28, 2, 12,
++		0x6a,
++	})
++	codeSec := []byte{3}
++	codeSec = append(codeSec, f0...)
++	codeSec = append(codeSec, f1...)
++	codeSec = append(codeSec, f2...)
++	mod = append(mod, wasmSection(10, codeSec)...)
++	return mod
++}
++
++func TestPureMemory32BoundsSubsumptionEndToEnd(t *testing.T) {
++	raw := buildSubsumptionTestWasm()
++	mod, err := wasm.Parse(bytes.NewReader(raw))
++	if err != nil {
++		t.Fatalf("parse wasm: %v", err)
++	}
++	var buf bytes.Buffer
++	res, err := Translate(&buf, mod, Options{
++		Package:          "subpkg",
++		OutputImportPath: "subtest/subpkg",
++		PureOnly:         true,
++	})
++	if err != nil {
++		t.Fatalf("translate: %v", err)
++	}
++	var allSrc strings.Builder
++	allSrc.WriteString(buf.String())
++	for _, content := range res.Files {
++		allSrc.Write(content)
++	}
++	for _, content := range res.Sidecars {
++		allSrc.Write(content)
++	}
++	for _, content := range res.AuxFiles {
++		allSrc.Write(content)
++	}
++	src := allSrc.String()
++	// f0 should have 1 memoryEA call (not 3); f1 should have 2 (no hoisting); f2 should have 3 (not 4).
++	// Total memoryEA( calls in generated code (excluding helper definition): 1 + 2 + 3 = 6!
++	calls := strings.Count(src, "memoryEA(m,")
++	if calls != 6 {
++		t.Fatalf("expected 6 memoryEA(m, calls (1+2+3), got %d\n%s", calls, src)
++	}
++
++	dir := t.TempDir()
++	pkgDir := filepath.Join(dir, "subpkg")
++	if err := os.MkdirAll(pkgDir, 0o755); err != nil {
++		t.Fatal(err)
++	}
++	if err := os.WriteFile(filepath.Join(dir, "go.mod"), []byte("module subtest\n\ngo 1.24\n"), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	if err := os.WriteFile(filepath.Join(pkgDir, "mod.go"), buf.Bytes(), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	for name, content := range res.Files {
++		p := filepath.Join(pkgDir, name)
++		if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
++			t.Fatal(err)
++		}
++		if err := os.WriteFile(p, content, 0o644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	for name, content := range res.Sidecars {
++		if err := os.WriteFile(filepath.Join(pkgDir, name), content, 0o644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	for name, content := range res.AuxFiles {
++		p := filepath.Join(pkgDir, name)
++		if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
++			t.Fatal(err)
++		}
++		if err := os.WriteFile(p, content, 0o644); err != nil {
++			t.Fatal(err)
++		}
++	}
++	driver := `package main
++
++import (
++	"encoding/binary"
++	"fmt"
++	"strings"
++	"subtest/subpkg"
++)
++
++func mustTrap(name string, fn func()) {
++	var got any
++	func() {
++		defer func() { got = recover() }()
++		fn()
++	}()
++	if got == nil || !strings.Contains(fmt.Sprint(got), "wasm: memory access out of bounds") {
++		panic(fmt.Sprintf("%s: expected OOB trap, got %v", name, got))
++	}
++}
++
++func main() {
++	m := subpkg.New()
++	mem := m.Memory()
++	// f0: valid at 65536-20 (reads 65536-4, 65536-16, 65536-20)
++	base := 65536 - 20
++	binary.LittleEndian.PutUint32(mem[base+0:], 10)
++	binary.LittleEndian.PutUint32(mem[base+4:], 20)
++	binary.LittleEndian.PutUint32(mem[base+16:], 30)
++	if got := m.F0(int32(base)); got != 60 {
++		panic(fmt.Sprintf("f0 valid: got %d want 60", got))
++	}
++	// f0: OOB at 65536-19
++	mustTrap("f0 OOB", func() { m.F0(int32(65536 - 19)) })
++
++	// f1: store at p+0 MUST persist before load at p+16 traps when p = 65536-8!
++	p1 := 65536 - 8
++	binary.LittleEndian.PutUint32(mem[p1:], 0)
++	mustTrap("f1 ascending OOB", func() { m.F1(int32(p1)) })
++	if got := binary.LittleEndian.Uint32(mem[p1:]); got != 0x1234 {
++		panic(fmt.Sprintf("f1 prior write lost: got 0x%x want 0x1234", got))
++	}
++
++	// f2: else branch checks p+8 (end=12), join checks p+8 (subsumed) and p+12 (MUST still trap at 65536-12!)
++	mustTrap("f2 else branch join off=12 OOB", func() { m.F2(int32(65536-12), 0) })
++	// f2: then branch at 65536-20 succeeds
++	binary.LittleEndian.PutUint32(mem[base+8:], 100)
++	binary.LittleEndian.PutUint32(mem[base+12:], 200)
++	if got := m.F2(int32(base), 1); got != 300 {
++		panic(fmt.Sprintf("f2 then valid: got %d want 300", got))
++	}
++	// f2: else branch at 65536-16 succeeds
++	p2 := 65536 - 16
++	binary.LittleEndian.PutUint32(mem[p2+8:], 7)
++	binary.LittleEndian.PutUint32(mem[p2+12:], 8)
++	if got := m.F2(int32(p2), 0); got != 15 {
++		panic(fmt.Sprintf("f2 else valid: got %d want 15", got))
++	}
++	fmt.Println("E2E_OK")
++}
++`
++	if err := os.WriteFile(filepath.Join(dir, "main.go"), []byte(driver), 0o644); err != nil {
++		t.Fatal(err)
++	}
++	cmd := exec.Command("go", "run", ".")
++	cmd.Dir = dir
++	out, err := cmd.CombinedOutput()
++	if err != nil || !strings.Contains(string(out), "E2E_OK") {
++		t.Fatalf("e2e run failed: %v\n%s", err, out)
++	}
++}
+diff --git a/internal/codegen/emit_memops.go b/internal/codegen/emit_memops.go
+index d9e517c..f5c2c17 100644
+--- a/internal/codegen/emit_memops.go
++++ b/internal/codegen/emit_memops.go
+@@ -73,7 +73,7 @@ func (em *ssaEmitter) emitMemLoadExpr(v *ssa.Value, emitExpr func(*ssa.Value) (a
+ 	// module, shared or not. wasm gives non-atomic accesses hardware-like
+ 	// coherence and the CPU keeps another agent's stores visible; only the
+ 	// explicit atomic ops (lowered to OpAtomicCall helpers) need ordering.
+-	expr := em.unsafeDerefExpr(spec, baseExpr, uint64(v.AuxInt), v.Args[0])
++	expr := em.unsafeDerefExpr(spec, baseExpr, uint64(v.AuxInt), v.Args[0], em.subsumedBounds[v.ID])
+ 	if spec.outerCast != "" {
+ 		expr = &ast.CallExpr{Fun: newID(spec.outerCast), Args: []ast.Expr{expr}}
+ 	}
+@@ -106,7 +106,7 @@ func (em *ssaEmitter) emitMemStoreStmt(v *ssa.Value, emitExpr func(*ssa.Value) (
+ 	if err != nil {
+ 		return nil, err
+ 	}
+-	dst := em.unsafeDerefExpr(spec, baseExpr, uint64(v.AuxInt), v.Args[0])
++	dst := em.unsafeDerefExpr(spec, baseExpr, uint64(v.AuxInt), v.Args[0], em.subsumedBounds[v.ID])
+ 	rhs := valExpr
+ 	if spec.elemType != spec.valSrcType {
+ 		rhs = &ast.CallExpr{Fun: newID(spec.elemType), Args: []ast.Expr{valExpr}}
+@@ -142,20 +142,24 @@ func (em *ssaEmitter) emitMemStoreStmt(v *ssa.Value, emitExpr func(*ssa.Value) (
+ //
+ // Registers "unsafe" with the translator so the generated file picks
+ // up the import.
+-func (em *ssaEmitter) unsafeDerefExpr(spec memOpSpec, baseExpr ast.Expr, offset uint64, baseVal *ssa.Value) ast.Expr {
++func (em *ssaEmitter) unsafeDerefExpr(spec memOpSpec, baseExpr ast.Expr, offset uint64, baseVal *ssa.Value, subsumed bool) ast.Expr {
+ 	em.useImport("unsafe")
+ 	address := em.memOffsetExpr(baseExpr, offset, baseVal)
+ 	if em.t != nil && em.t.pureMemory32() {
+-		em.useHelper("memoryEA")
+-		addr := ast.Expr(&ast.CallExpr{Fun: newID("uint64"), Args: []ast.Expr{
+-			&ast.CallExpr{Fun: newID("uint32"), Args: []ast.Expr{baseExpr}},
+-		}})
+-		// Constants need their unsigned memory32 bit pattern, including negative i32.
+-		if c := ssaConstBase(baseVal); c != nil {
+-			addr = uintLit(uint64(uint32(c.AuxInt)))
++		if subsumed {
++			address = em.subsumedMemOffsetExpr(baseExpr, offset, baseVal)
++		} else {
++			em.useHelper("memoryEA")
++			addr := ast.Expr(&ast.CallExpr{Fun: newID("uint64"), Args: []ast.Expr{
++				&ast.CallExpr{Fun: newID("uint32"), Args: []ast.Expr{baseExpr}},
++			}})
++			// Constants need their unsigned memory32 bit pattern, including negative i32.
++			if c := ssaConstBase(baseVal); c != nil {
++				addr = uintLit(uint64(uint32(c.AuxInt)))
++			}
++			width := spec.accessWidth()
++			address = &ast.CallExpr{Fun: em.helperRef("memoryEA"), Args: []ast.Expr{newID("m"), addr, uintLit(offset), uintLit(width)}}
+ 		}
+-		width := spec.accessWidth()
+-		address = &ast.CallExpr{Fun: em.helperRef("memoryEA"), Args: []ast.Expr{newID("m"), addr, uintLit(offset), uintLit(width)}}
+ 	}
+ 	added := &ast.CallExpr{
+ 		Fun:  &ast.SelectorExpr{X: newID("unsafe"), Sel: newID("Add")},
+@@ -166,6 +170,27 @@ func (em *ssaEmitter) unsafeDerefExpr(spec memOpSpec, baseExpr ast.Expr, offset
+ 	return &ast.StarExpr{X: cast}
+ }
+ 
++// subsumedMemOffsetExpr renders the non-wrapping uint64 effective address for a
++// pure memory32 access whose bounds check was already proved by a dominating
++// access. Large static offsets still route through _consts to preserve ARM64
++// literal-pool reachability.
++func (em *ssaEmitter) subsumedMemOffsetExpr(baseExpr ast.Expr, offset uint64, baseVal *ssa.Value) ast.Expr {
++	if _, ok := constInt32(baseExpr); ok || ssaConstBase(baseVal) != nil {
++		return em.memOffsetExpr(baseExpr, offset, baseVal)
++	}
++	addr := ast.Expr(&ast.CallExpr{Fun: newID("uint64"), Args: []ast.Expr{
++		&ast.CallExpr{Fun: newID("uint32"), Args: []ast.Expr{baseExpr}},
++	}})
++	if offset != 0 {
++		var off ast.Expr = uintLit(offset)
++		if offset >= largeConstThreshold && em.t != nil {
++			off = &ast.CallExpr{Fun: newID("uint64"), Args: []ast.Expr{em.constsIndexExpr(offset)}}
++		}
++		addr = &ast.BinaryExpr{X: addr, Op: token.ADD, Y: off}
++	}
++	return addr
++}
++
+ // memBasePtrExpr returns the expression for the linear-memory base
+ // pointer at a load/store site. When the function hoisted the base
+ // (see emitFuncBody) this is the `mBase` LOCAL — which the Go
+diff --git a/internal/codegen/emit_ssa.go b/internal/codegen/emit_ssa.go
+index abe6068..f8786af 100644
+--- a/internal/codegen/emit_ssa.go
++++ b/internal/codegen/emit_ssa.go
+@@ -63,6 +63,10 @@ type ssaEmitter struct {
+ 	// curFn is the function whose body is being emitted; the fusion
+ 	// pass keys direct-asm window retention off its name.
+ 	curFn *ssa.Func
++	// subsumedBounds marks pure memory32 scalar load/store values whose
++	// bounds check is strictly subsumed by preceding checks along every
++	// reachable path. Reset per function.
++	subsumedBounds map[ssa.ValueID]bool
+ }
+ 
+ // simdCallMark records, for one emitted SIMD helper call, which
+@@ -119,6 +123,11 @@ func (em *ssaEmitter) emitFuncBody(f *ssa.Func) (*ast.BlockStmt, error) {
+ 	em.simdCalls = nil
+ 	em.simdConsts = nil
+ 	em.curFn = f
++	if em.t != nil && em.t.pureMemory32() {
++		em.subsumedBounds = computeSubsumedBounds(f)
++	} else {
++		em.subsumedBounds = nil
++	}
+ 	em.spinHeaders = spinGuardHeaders(f)
+ 	em.spinGuardEmitted = false
+ 	// Hoist the linear-memory base pointer into a function-level local

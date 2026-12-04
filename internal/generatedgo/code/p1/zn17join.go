@@ -37,7 +37,7 @@ func F__ZN17JOIN_CACHE_HASHED14realloc_bufferEv(m *base.Module, l0 int32) int32 
 	if v8 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = int32(0)
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414692, 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 		v15 = F_my_malloc(m, v13, int32(65536))
@@ -46,14 +46,14 @@ func F__ZN17JOIN_CACHE_HASHED14realloc_bufferEv(m *base.Module, l0 int32) int32 
 		if v16 != 0 {
 			return int32(0)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = v15
 			F__ZN17JOIN_CACHE_HASHED15init_hash_tableEv(m, l0)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 88, 4)))
 				m.T0[v22].(func(*base.Module, int32, int32))(m, l0, int32(1))
 				mBase = m.M
@@ -61,7 +61,7 @@ func F__ZN17JOIN_CACHE_HASHED14realloc_bufferEv(m *base.Module, l0 int32) int32 
 				if v24 != 0 {
 					return int32(0)
 				} else {
-					v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+					v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 					return base.B2i32(v25 == int32(0))
 				}
 			}
@@ -120,7 +120,7 @@ func F__ZN17JOIN_TAB_SCAN_MRR4nextEv(m *base.Module, l0 int32) int32 {
 	if v10 != 0 {
 		return int32(0)
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
@@ -132,15 +132,15 @@ func F__ZN17JOIN_TAB_SCAN_MRR4nextEv(m *base.Module, l0 int32) int32 {
 			return int32(0)
 		} else {
 			if v16 == int32(0) {
-				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 80, 4)))
 				v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 8)))
 				v23 = int64(1)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 8))) = v22 + v23
-				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v22 + v23
+				v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 80, 4)))
 				v28 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 16, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 16, 8))) = v28 + v23
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v27))+16)) = v28 + v23
 			} else {
 			}
 			if v16 != 0 {

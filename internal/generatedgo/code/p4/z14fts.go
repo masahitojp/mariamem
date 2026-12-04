@@ -269,7 +269,7 @@ L12:
 	goto L5
 L13:
 	;
-	v35 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 8)))
+	v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l4))))
 	v36 = int64(56)
 	v38 = int64(65280)
 	v40 = int64(40)
@@ -288,7 +288,7 @@ L13:
 	}
 L14:
 	;
-	v77 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 8)))
+	v77 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l4))+8))
 	v78 = int64(56)
 	v80 = int64(65280)
 	v82 = int64(40)
@@ -307,8 +307,8 @@ L14:
 	}
 L15:
 	;
-	v119 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 8)))
-	v120 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 8)))
+	v119 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l4))+8))
+	v120 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l4))))
 	if base.Ui64(v119) < base.Ui64(v120) {
 		goto L1
 	} else {
@@ -329,7 +329,7 @@ L16:
 	}
 L17:
 	;
-	v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 16, 4)))
+	v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+16))
 	v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 24, 4)))
 	if v29 == int32(0) {
 		goto L19
@@ -338,7 +338,7 @@ L17:
 	}
 L18:
 	;
-	v236 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v236 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	if v236 == int32(0) {
 		goto L39
 	} else {
@@ -373,7 +373,7 @@ L21:
 L22:
 	;
 	v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 16, 4)))
-	v152 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 4, 4)))
+	v152 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v143))+4))
 	v156 = v152
 	v162 = v148
 	goto L23
@@ -502,16 +502,16 @@ L41:
 	v253 = int64(1000000000)
 	v256 = F___wasi_clock_time_get(m, int32(0), v253, v248+int32(8))
 	mBase = m.M
-	v257 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 8, 8)))
+	v257 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v248))+8))
 	v259 = base.I64_div_u_s(v257, v253)
 	goto L45
 L42:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v240
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v240
 	goto L41
 L43:
 	;
-	v264 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v264 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v265 = F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m, l0, v264)
 	mBase = m.M
 	v266 = m.ExcPending
@@ -536,16 +536,16 @@ L47:
 	v278 = int64(1000000000)
 	v281 = F___wasi_clock_time_get(m, int32(0), v278, v273+int32(8))
 	mBase = m.M
-	v282 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v273)), 8, 8)))
+	v282 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v273))+8))
 	v284 = base.I64_div_u_s(v282, v278)
 	goto L50
 L48:
 	;
 	v291 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27570336, 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27570336, 0, 8))) = v284 - v259 + v291
+	*(*int64)(unsafe.Add(mBase, _consts[1278])) = v284 - v259 + v291
 	v294 = int32(27570344)
 	v296 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27570344, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27570344, 0, 4))) = v296 + int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[1276])) = v296 + int32(1)
 	m.G0 = v14 + int32(688)
 	return v265
 L50:

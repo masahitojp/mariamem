@@ -31,7 +31,7 @@ func F__ZN19select_union_direct13change_resultEP13select_result(m *base.Module, 
 	var v25 int32
 	_ = v25
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4))) = l1
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4)))
 	v12 = m.T0[v11].(func(*base.Module, int32, int32, int32) int32)(m, l1, v7+int32(1460), v7)
@@ -44,7 +44,7 @@ func F__ZN19select_union_direct13change_resultEP13select_result(m *base.Module, 
 			v25 = int32(1)
 			return v25
 		} else {
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
 			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 20, 4)))
 			v20 = m.T0[v19].(func(*base.Module, int32, int32) int32)(m, v16, int32(0))

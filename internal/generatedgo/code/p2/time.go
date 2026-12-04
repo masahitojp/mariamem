@@ -27,7 +27,7 @@ func F_time(m *base.Module, l0 int32) int64 {
 	v11 = int64(1000000000)
 	v14 = F___wasi_clock_time_get(m, int32(0), v11, v6+int32(8))
 	mBase = m.M
-	v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
+	v15 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+8))
 	v17 = base.I64_div_u_s(v15, v11)
 	if l0 != 0 {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v17

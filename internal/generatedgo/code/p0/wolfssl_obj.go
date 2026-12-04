@@ -31,7 +31,7 @@ func F_wolfSSL_OBJ_length(m *base.Module, l0 int32) int32 {
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v2
 	if l0 == v2 {
 		v32 = v2
 	} else {
@@ -42,7 +42,7 @@ func F_wolfSSL_OBJ_length(m *base.Module, l0 int32) int32 {
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 			v24 = F_GetASNHeader_ex(m, v15, int32(6), v7+int32(12), v7+int32(8), v22)
 			mBase = m.M
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8))
 			if v24&(v24>>(uint(int32(31))%32)) != 0 {
 				v30 = int32(0)
 			} else {

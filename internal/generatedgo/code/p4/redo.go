@@ -127,7 +127,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(16))), 0, 4)))
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4)))
 		if base.Ui32(v27) < base.Ui32(v25) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4))) = v25
+			*(*int32)(unsafe.Add(mBase, _consts[371])) = v25
 			v31 = int32(27396528)
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 			v35 = F_my_realloc(m, v33, v25, int32(80))
@@ -136,10 +136,10 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 			if v36 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4))) = v35
+				*(*int32)(unsafe.Add(mBase, _consts[372])) = v35
 				v40 = v35
 				if v40 != 0 {
-					v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+					v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v45 = l0 + int32(16)
 					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
 					v47 = F_translog_read_record(m, v42, int32(0), v46, v40)
@@ -148,10 +148,10 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 					if v48 != 0 {
 						return int32(0)
 					} else {
-						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
+						v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))))
 						if v47 == v49 {
 							v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
-							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+							v62 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 							v63 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 2))))
 							v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60+v63<<(uint(int32(2))%32))), 0, 4)))
 							if v67 != 0 {
@@ -165,14 +165,14 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 								if v75 != 0 {
 									return int32(0)
 								} else {
-									v76 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+									v76 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 									F_prepare_table_for_close(m, v67, v76)
 									mBase = m.M
 									v78 = m.ExcPending
 									if v78 != 0 {
 										return int32(0)
 									} else {
-										v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+										v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 										v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 332, 4)))
 										if v80 == int32(0) {
 										} else {
@@ -180,10 +180,10 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 											if v83 != int32(1) {
 											} else {
 												v86 = int32(1)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 332, 4))) = v86
-												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v79))+332)) = v86
+												v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1535, 1))) = uint8(v86)
-												v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+												v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 1534, 1))) = uint8(v86)
 											}
 										}
@@ -194,7 +194,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 											return int32(0)
 										} else {
 											if v94 != 0 {
-												v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+												v97 = *(*int32)(unsafe.Add(mBase, _consts[370]))
 												F_eprint(m, v97, int32(8645441), int32(0))
 												mBase = m.M
 												v101 = m.ExcPending
@@ -206,11 +206,11 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 													return v118
 												}
 											} else {
-												v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
+												v104 = *(*int32)(unsafe.Add(mBase, _consts[373]))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104+v63<<(uint(int32(2))%32))), 0, 4))) = int32(0)
-												v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+												v111 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 												v112 = v111
-												v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+												v115 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v116 = F_new_table(m, v63, v112+int32(2), v115)
 												mBase = m.M
 												v117 = m.ExcPending
@@ -227,7 +227,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 								}
 							} else {
 								v112 = v62
-								v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+								v115 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v116 = F_new_table(m, v63, v112+int32(2), v115)
 								mBase = m.M
 								v117 = m.ExcPending
@@ -271,7 +271,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 			v40 = v39
 			if v40 != 0 {
-				v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+				v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v45 = l0 + int32(16)
 				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
 				v47 = F_translog_read_record(m, v42, int32(0), v46, v40)
@@ -280,10 +280,10 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 				if v48 != 0 {
 					return int32(0)
 				} else {
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))))
 					if v47 == v49 {
 						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
-						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+						v62 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 						v63 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 2))))
 						v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60+v63<<(uint(int32(2))%32))), 0, 4)))
 						if v67 != 0 {
@@ -297,14 +297,14 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 							if v75 != 0 {
 								return int32(0)
 							} else {
-								v76 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+								v76 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 								F_prepare_table_for_close(m, v67, v76)
 								mBase = m.M
 								v78 = m.ExcPending
 								if v78 != 0 {
 									return int32(0)
 								} else {
-									v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+									v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 									v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 332, 4)))
 									if v80 == int32(0) {
 									} else {
@@ -312,10 +312,10 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 										if v83 != int32(1) {
 										} else {
 											v86 = int32(1)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 332, 4))) = v86
-											v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v79))+332)) = v86
+											v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1535, 1))) = uint8(v86)
-											v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 4)))
+											v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v67))))
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 1534, 1))) = uint8(v86)
 										}
 									}
@@ -326,7 +326,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 										return int32(0)
 									} else {
 										if v94 != 0 {
-											v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
+											v97 = *(*int32)(unsafe.Add(mBase, _consts[370]))
 											F_eprint(m, v97, int32(8645441), int32(0))
 											mBase = m.M
 											v101 = m.ExcPending
@@ -338,11 +338,11 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 												return v118
 											}
 										} else {
-											v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396484, 0, 4)))
+											v104 = *(*int32)(unsafe.Add(mBase, _consts[373]))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104+v63<<(uint(int32(2))%32))), 0, 4))) = int32(0)
-											v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+											v111 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 											v112 = v111
-											v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+											v115 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v116 = F_new_table(m, v63, v112+int32(2), v115)
 											mBase = m.M
 											v117 = m.ExcPending
@@ -359,7 +359,7 @@ func F_exec_REDO_LOGREC_FILE_ID(m *base.Module, l0 int32) int32 {
 							}
 						} else {
 							v112 = v62
-							v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+							v115 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v116 = F_new_table(m, v63, v112+int32(2), v115)
 							mBase = m.M
 							v117 = m.ExcPending
@@ -847,7 +847,7 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4))) = v31
+	*(*int32)(unsafe.Add(mBase, _consts[371])) = v31
 	v37 = int32(27396528)
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 	v41 = F_my_realloc(m, v39, v31, int32(80))
@@ -868,22 +868,22 @@ L9:
 	goto L6
 L10:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4))) = v41
+	*(*int32)(unsafe.Add(mBase, _consts[372])) = v41
 	v46 = v41
 	goto L6
 L11:
 	;
 	v67 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396600, 0, 8)))
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 	v70 = int32(2)
 	v71 = v69 + v70
 	v74 = m.G0
 	v76 = v74 + int32(-64)
 	m.G0 = v76
-	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
+	v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))))
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1468, 4)))
 	v80 = int32(1)
-	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1196, 4)))
+	v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1196))
 	v84 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 0, 4))))
 	v87 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69+int32(6))), 0, 1))))
 	v90 = v84 | v87<<(uint(int64(32))%64)
@@ -925,7 +925,7 @@ L14:
 	}
 L15:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v50))))
 	if v52 == v54 {
 		goto L11
 	} else {
@@ -944,14 +944,14 @@ L18:
 	goto L1
 L19:
 	;
-	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1120, 4)))
-	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1380, 4)))
+	v137 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1120))
+	v138 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1380))
 	v142 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+v138-int32(4))), 0, 1))))
-	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
+	v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 8))) = v90
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 8, 4))) = v97
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = v137 + v142*int32(116)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4))) = v19
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+8)) = v97
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = v137 + v142*int32(116)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76)))) = v19
 	v152 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 1380, 4)))
 	v153 = v97 + v152
 	v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153-int32(2))), 0, 1))))
@@ -959,8 +959,8 @@ L19:
 	v161 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153-v159)), 0, 1))))
 	v162 = v156<<(uint(int32(8))%32) | v161
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 28, 4))) = v162
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 24, 4))) = v162
-	v165 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 1380, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+24)) = v162
+	v165 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+1380))
 	v169 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+v165-int32(3))), 0, 1))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 36, 4))) = v169
 	if v169&v159 != 0 {
@@ -970,7 +970,7 @@ L19:
 	}
 L20:
 	;
-	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1196, 4)))
+	v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1196))
 	v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 48, 4)))
 	v130 = int64(0)
 	F_pagecache_unlock_by_link(m, v126, v127, int32(6), int32(3), v130, v130, int32(0))
@@ -996,7 +996,7 @@ L24:
 	;
 	v108 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 3, 4))))
 	v111 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+int32(2))), 0, 1))))
-	v114 = int64(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 2))))
+	v114 = int64(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v97)))))
 	v118 = v108 | (v111<<(uint(int64(48))%64) | v114<<(uint(int64(32))%64))
 	if v118 < v67 {
 		goto L19
@@ -1035,16 +1035,16 @@ L28:
 	goto L20
 L29:
 	;
-	v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1380, 4)))
+	v177 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1380))
 	v178 = v97 + v177
-	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 24, 4)))
+	v179 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+24))
 	v181 = v179
 	v182 = v69 + int32(7)
 	v187 = v2
 	goto L34
 L30:
 	;
-	v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 888, 4)))
+	v174 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+888))
 	v175 = v174
 	goto L32
 L31:
@@ -1053,11 +1053,11 @@ L31:
 	goto L32
 L32:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 32, 4))) = v175
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+32)) = v175
 	goto L29
 L33:
 	;
-	v647 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1196, 4)))
+	v647 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1196))
 	v648 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 48, 4)))
 	v651 = int64(0)
 	F_pagecache_unlock_by_link(m, v647, v648, int32(6), int32(3), v651, v651, int32(0))
@@ -1113,10 +1113,10 @@ L34:
 	}
 L35:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 24, 4))) = v598
-	v616 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1380, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+24)) = v598
+	v616 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1380))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+v616-int32(1))), 0, 1))) = uint8(v598)
-	v621 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1380, 4)))
+	v621 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1380))
 	v626 = int32(base.Ui32(v598) >> (uint(int32(8)) % 32))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+v621-int32(2))), 0, 1))) = uint8(v626)
 	if base.Ui32(v179) <= base.Ui32(v598) {
@@ -1157,7 +1157,7 @@ L39:
 	goto L37
 L40:
 	;
-	v558 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 1380, 4)))
+	v558 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v78))+1380))
 	v562 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 1, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97+v558-int32(3))), 0, 1))) = uint8(v562)
 	goto L39
@@ -1204,7 +1204,7 @@ L46:
 	;
 	v361 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 3, 2))))
 	v362 = v181 + v97
-	v363 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 1, 2))))
+	v363 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v182))+1)))
 	v364 = v362 + v363
 	v365 = v181 - v177
 	if v365 == int32(0) {
@@ -1669,7 +1669,7 @@ L117:
 	goto L118
 L118:
 	;
-	v529 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 1, 2))))
+	v529 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v182))+1)))
 	v533 = v524
 	goto L119
 L119:
@@ -1715,7 +1715,7 @@ L125:
 	}
 L126:
 	;
-	v577 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 24, 4)))
+	v577 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+24))
 	v578 = v577
 	v581 = v182 + int32(7)
 	v585 = v187
@@ -1728,7 +1728,7 @@ L128:
 	;
 	v636 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 60, 1))) = uint8(v636)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 52, 4))) = int32(6)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+52)) = int32(6)
 	v644 = F_insert_dynamic(m, v19+int32(512), v74+int32(-16))
 	mBase = m.M
 	v645 = m.ExcPending
@@ -1973,7 +1973,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(16))), 0, 4)))
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4)))
 				if base.Ui32(v32) < base.Ui32(v30) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4))) = v30
+					*(*int32)(unsafe.Add(mBase, _consts[371])) = v30
 					v36 = int32(27396528)
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 					v40 = F_my_realloc(m, v38, v30, int32(80))
@@ -1982,7 +1982,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 					if v41 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4))) = v40
+						*(*int32)(unsafe.Add(mBase, _consts[372])) = v40
 						v45 = v40
 						if v45 != 0 {
 							v46 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
@@ -1994,10 +1994,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 							if v52 != 0 {
 								return int32(0)
 							} else {
-								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4)))
+								v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))))
 								if v51 == v53 {
 									v66 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396600, 0, 8)))
-									v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+									v68 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 									v69 = int32(2)
 									v70 = v68 + v69
 									v72 = v51 - v69
@@ -2008,16 +2008,16 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 									v80 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68+int32(6))), 0, 1))))
 									v83 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68+int32(11))), 0, 1))))
 									v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 11, 1))))
-									v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 10, 1))))
-									v86 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))))
-									v87 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 5, 4))))
-									v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4)))
+									v85 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+10)))
+									v86 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v70)))))
+									v87 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v70))+5)))
+									v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))))
 									v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 336, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 336, 4))) = v89 | int32(433)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+336)) = v89 | int32(433)
 									v93 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4))))
 									v96 = v86 | v80<<(uint(int64(32))%64)
 									v99 = v93 * (v96 + int64(1))
-									v100 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 352, 8)))
+									v100 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+352))
 									if v66 < v100 {
 									} else {
 										v104 = v83<<(uint(int64(32))%64) | v87
@@ -2027,27 +2027,27 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											} else {
 												v111 = v104 * v93
 											}
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 264, 8))) = v111
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+264)) = v111
 										} else {
 										}
 										if v84&int32(255) == int32(0) {
 										} else {
-											v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 260, 4)))
+											v117 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+260))
 											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v117+v85<<(uint(int32(3))%32))), 0, 8))) = v96 * v93
 										}
 									}
-									v124 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 56, 8)))
+									v124 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+56))
 									v125 = base.B2i32(base.Ui64(v99) <= base.Ui64(v124))
 									if v125 == int32(0) {
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 56, 8))) = v99
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+56)) = v99
 										v129 = int32(1)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 1117, 1))) = uint8(v129)
-										v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 600, 4)))
+										v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+600))
 										v201 = int32(2)
 										v202 = v131
 										v204 = int32(0)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 										v210 = v202 + int32(7)
 										v212 = v72 - int32(12)
 										if v212 != 0 {
@@ -2060,10 +2060,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											base.MemoryFill(m, v210+v212, int32(0), v219)
 										} else {
 										}
-										v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+										v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 										if v125 == int32(0) {
-											v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+											v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 											v234 = int32(0)
 											v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 											v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2075,7 +2075,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 												v246 = base.B2i32(v241 != int32(0))
 												v247 = int32(1)
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 												v253 = F_insert_dynamic(m, v18+int32(512), v76)
 												mBase = m.M
 												v254 = m.ExcPending
@@ -2092,7 +2092,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											v246 = v204
 											v247 = int32(1)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 											v253 = F_insert_dynamic(m, v18+int32(512), v76)
 											mBase = m.M
 											v254 = m.ExcPending
@@ -2106,7 +2106,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											}
 										}
 									} else {
-										v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+										v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 										v136 = int32(0)
 										v140 = F_pagecache_read(m, v133, v88+int32(1388), v96, v136, v136, int32(1), int32(4), v76)
 										mBase = m.M
@@ -2125,7 +2125,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													v202 = v200
 													v204 = int32(0)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 													v210 = v202 + int32(7)
 													v212 = v72 - int32(12)
 													if v212 != 0 {
@@ -2138,10 +2138,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														base.MemoryFill(m, v210+v212, int32(0), v219)
 													} else {
 													}
-													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+													v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 													if v125 == int32(0) {
-														v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+														v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 														v234 = int32(0)
 														v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 														v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2153,7 +2153,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v246 = base.B2i32(v241 != int32(0))
 															v247 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 															v253 = F_insert_dynamic(m, v18+int32(512), v76)
 															mBase = m.M
 															v254 = m.ExcPending
@@ -2170,7 +2170,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v246 = v204
 														v247 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 														v253 = F_insert_dynamic(m, v18+int32(512), v76)
 														mBase = m.M
 														v254 = m.ExcPending
@@ -2194,7 +2194,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v202 = v200
 														v204 = int32(0)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 														v210 = v202 + int32(7)
 														v212 = v72 - int32(12)
 														if v212 != 0 {
@@ -2207,10 +2207,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															base.MemoryFill(m, v210+v212, int32(0), v219)
 														} else {
 														}
-														v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+														v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 														if v125 == int32(0) {
-															v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+															v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 															v234 = int32(0)
 															v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 															v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2222,7 +2222,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																v246 = base.B2i32(v241 != int32(0))
 																v247 = int32(1)
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 																v253 = F_insert_dynamic(m, v18+int32(512), v76)
 																mBase = m.M
 																v254 = m.ExcPending
@@ -2239,7 +2239,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v246 = v204
 															v247 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 															v253 = F_insert_dynamic(m, v18+int32(512), v76)
 															mBase = m.M
 															v254 = m.ExcPending
@@ -2263,7 +2263,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v202 = v200
 															v204 = int32(0)
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 															v210 = v202 + int32(7)
 															v212 = v72 - int32(12)
 															if v212 != 0 {
@@ -2276,10 +2276,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																base.MemoryFill(m, v210+v212, int32(0), v219)
 															} else {
 															}
-															v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+															v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 															if v125 == int32(0) {
-																v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+																v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 																v234 = int32(0)
 																v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 																v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2291,7 +2291,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																	v246 = base.B2i32(v241 != int32(0))
 																	v247 = int32(1)
 																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 																	v253 = F_insert_dynamic(m, v18+int32(512), v76)
 																	mBase = m.M
 																	v254 = m.ExcPending
@@ -2308,7 +2308,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																v246 = v204
 																v247 = int32(1)
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 																v253 = F_insert_dynamic(m, v18+int32(512), v76)
 																mBase = m.M
 																v254 = m.ExcPending
@@ -2332,7 +2332,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																return int32(0)
 															} else {
 																v189 = int32(1)
-																v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+																v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 																v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
 																v195 = int64(0)
 																F_pagecache_unlock_by_link(m, v191, v192, int32(6), int32(3), v195, v195, int32(0))
@@ -2348,14 +2348,14 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											} else {
 												v173 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140)), 3, 4))))
 												v176 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140+int32(2))), 0, 1))))
-												v179 = int64(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140)), 0, 2))))
+												v179 = int64(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v140)))))
 												v183 = v173 | (v176<<(uint(int64(48))%64) | v179<<(uint(int64(32))%64))
 												if v183 < v66 {
 													v201 = v73
 													v202 = v140
 													v204 = int32(0)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 													v210 = v202 + int32(7)
 													v212 = v72 - int32(12)
 													if v212 != 0 {
@@ -2368,10 +2368,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														base.MemoryFill(m, v210+v212, int32(0), v219)
 													} else {
 													}
-													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+													v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 													if v125 == int32(0) {
-														v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+														v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 														v234 = int32(0)
 														v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 														v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2383,7 +2383,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v246 = base.B2i32(v241 != int32(0))
 															v247 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 															v253 = F_insert_dynamic(m, v18+int32(512), v76)
 															mBase = m.M
 															v254 = m.ExcPending
@@ -2400,7 +2400,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v246 = v204
 														v247 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 														v253 = F_insert_dynamic(m, v18+int32(512), v76)
 														mBase = m.M
 														v254 = m.ExcPending
@@ -2422,7 +2422,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														return int32(0)
 													} else {
 														v189 = v185
-														v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+														v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 														v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
 														v195 = int64(0)
 														F_pagecache_unlock_by_link(m, v191, v192, int32(6), int32(3), v195, v195, int32(0))
@@ -2473,10 +2473,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 						if v52 != 0 {
 							return int32(0)
 						} else {
-							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4)))
+							v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))))
 							if v51 == v53 {
 								v66 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396600, 0, 8)))
-								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
+								v68 = *(*int32)(unsafe.Add(mBase, _consts[372]))
 								v69 = int32(2)
 								v70 = v68 + v69
 								v72 = v51 - v69
@@ -2487,16 +2487,16 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 								v80 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68+int32(6))), 0, 1))))
 								v83 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68+int32(11))), 0, 1))))
 								v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 11, 1))))
-								v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 10, 1))))
-								v86 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))))
-								v87 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 5, 4))))
-								v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4)))
+								v85 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+10)))
+								v86 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v70)))))
+								v87 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v70))+5)))
+								v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))))
 								v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 336, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 336, 4))) = v89 | int32(433)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+336)) = v89 | int32(433)
 								v93 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4))))
 								v96 = v86 | v80<<(uint(int64(32))%64)
 								v99 = v93 * (v96 + int64(1))
-								v100 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 352, 8)))
+								v100 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+352))
 								if v66 < v100 {
 								} else {
 									v104 = v83<<(uint(int64(32))%64) | v87
@@ -2506,27 +2506,27 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 										} else {
 											v111 = v104 * v93
 										}
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 264, 8))) = v111
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+264)) = v111
 									} else {
 									}
 									if v84&int32(255) == int32(0) {
 									} else {
-										v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 260, 4)))
+										v117 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+260))
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v117+v85<<(uint(int32(3))%32))), 0, 8))) = v96 * v93
 									}
 								}
-								v124 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 56, 8)))
+								v124 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+56))
 								v125 = base.B2i32(base.Ui64(v99) <= base.Ui64(v124))
 								if v125 == int32(0) {
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 56, 8))) = v99
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v88))+56)) = v99
 									v129 = int32(1)
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 1117, 1))) = uint8(v129)
-									v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 600, 4)))
+									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+600))
 									v201 = int32(2)
 									v202 = v131
 									v204 = int32(0)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 									v210 = v202 + int32(7)
 									v212 = v72 - int32(12)
 									if v212 != 0 {
@@ -2539,10 +2539,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 										base.MemoryFill(m, v210+v212, int32(0), v219)
 									} else {
 									}
-									v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+									v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 									if v125 == int32(0) {
-										v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+										v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 										v234 = int32(0)
 										v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 										v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2554,7 +2554,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 											v246 = base.B2i32(v241 != int32(0))
 											v247 = int32(1)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 											v253 = F_insert_dynamic(m, v18+int32(512), v76)
 											mBase = m.M
 											v254 = m.ExcPending
@@ -2571,7 +2571,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 										v246 = v204
 										v247 = int32(1)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 										v253 = F_insert_dynamic(m, v18+int32(512), v76)
 										mBase = m.M
 										v254 = m.ExcPending
@@ -2585,7 +2585,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+									v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 									v136 = int32(0)
 									v140 = F_pagecache_read(m, v133, v88+int32(1388), v96, v136, v136, int32(1), int32(4), v76)
 									mBase = m.M
@@ -2604,7 +2604,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 												v202 = v200
 												v204 = int32(0)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 												v210 = v202 + int32(7)
 												v212 = v72 - int32(12)
 												if v212 != 0 {
@@ -2617,10 +2617,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													base.MemoryFill(m, v210+v212, int32(0), v219)
 												} else {
 												}
-												v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+												v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 												if v125 == int32(0) {
-													v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+													v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 													v234 = int32(0)
 													v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 													v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2632,7 +2632,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v246 = base.B2i32(v241 != int32(0))
 														v247 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 														v253 = F_insert_dynamic(m, v18+int32(512), v76)
 														mBase = m.M
 														v254 = m.ExcPending
@@ -2649,7 +2649,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													v246 = v204
 													v247 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 													v253 = F_insert_dynamic(m, v18+int32(512), v76)
 													mBase = m.M
 													v254 = m.ExcPending
@@ -2673,7 +2673,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													v202 = v200
 													v204 = int32(0)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 													v210 = v202 + int32(7)
 													v212 = v72 - int32(12)
 													if v212 != 0 {
@@ -2686,10 +2686,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														base.MemoryFill(m, v210+v212, int32(0), v219)
 													} else {
 													}
-													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+													v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 													if v125 == int32(0) {
-														v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+														v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 														v234 = int32(0)
 														v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 														v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2701,7 +2701,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v246 = base.B2i32(v241 != int32(0))
 															v247 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 															v253 = F_insert_dynamic(m, v18+int32(512), v76)
 															mBase = m.M
 															v254 = m.ExcPending
@@ -2718,7 +2718,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v246 = v204
 														v247 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 														v253 = F_insert_dynamic(m, v18+int32(512), v76)
 														mBase = m.M
 														v254 = m.ExcPending
@@ -2742,7 +2742,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v202 = v200
 														v204 = int32(0)
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 														v210 = v202 + int32(7)
 														v212 = v72 - int32(12)
 														if v212 != 0 {
@@ -2755,10 +2755,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															base.MemoryFill(m, v210+v212, int32(0), v219)
 														} else {
 														}
-														v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+														v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 														if v125 == int32(0) {
-															v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+															v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 															v234 = int32(0)
 															v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 															v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2770,7 +2770,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 																v246 = base.B2i32(v241 != int32(0))
 																v247 = int32(1)
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 																v253 = F_insert_dynamic(m, v18+int32(512), v76)
 																mBase = m.M
 																v254 = m.ExcPending
@@ -2787,7 +2787,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															v246 = v204
 															v247 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 															v253 = F_insert_dynamic(m, v18+int32(512), v76)
 															mBase = m.M
 															v254 = m.ExcPending
@@ -2811,7 +2811,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 															return int32(0)
 														} else {
 															v189 = int32(1)
-															v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+															v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 															v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
 															v195 = int64(0)
 															F_pagecache_unlock_by_link(m, v191, v192, int32(6), int32(3), v195, v195, int32(0))
@@ -2827,14 +2827,14 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 										} else {
 											v173 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140)), 3, 4))))
 											v176 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140+int32(2))), 0, 1))))
-											v179 = int64(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v140)), 0, 2))))
+											v179 = int64(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v140)))))
 											v183 = v173 | (v176<<(uint(int64(48))%64) | v179<<(uint(int64(32))%64))
 											if v183 < v66 {
 												v201 = v73
 												v202 = v140
 												v204 = int32(0)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 3, 4))) = v204
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202)), 0, 4))) = v204
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v202)))) = v204
 												v210 = v202 + int32(7)
 												v212 = v72 - int32(12)
 												if v212 != 0 {
@@ -2847,10 +2847,10 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													base.MemoryFill(m, v210+v212, int32(0), v219)
 												} else {
 												}
-												v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1464, 4)))
+												v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1464))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v202+v223-int32(4))), 0, 4))) = int32(-1)
 												if v125 == int32(0) {
-													v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+													v231 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 													v234 = int32(0)
 													v240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v231)), 72, 4)))
 													v241 = F_pagecache_write_part(m, v231, v88+int32(1388), v96, v234, v202, int32(1), int32(4), v201, v234, v76, int64(0), v234, v240)
@@ -2862,7 +2862,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 														v246 = base.B2i32(v241 != int32(0))
 														v247 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 														v253 = F_insert_dynamic(m, v18+int32(512), v76)
 														mBase = m.M
 														v254 = m.ExcPending
@@ -2879,7 +2879,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													v246 = v204
 													v247 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 12, 1))) = uint8(v247)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 4, 4))) = int32(6)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4)) = int32(6)
 													v253 = F_insert_dynamic(m, v18+int32(512), v76)
 													mBase = m.M
 													v254 = m.ExcPending
@@ -2901,7 +2901,7 @@ func F_exec_REDO_LOGREC_REDO_INDEX_NEW_PAGE(m *base.Module, l0 int32) int32 {
 													return int32(0)
 												} else {
 													v189 = v185
-													v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 1196, 4)))
+													v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+1196))
 													v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
 													v195 = int64(0)
 													F_pagecache_unlock_by_link(m, v191, v192, int32(6), int32(3), v195, v195, int32(0))
@@ -2964,12 +2964,12 @@ func F_exec_REDO_LOGREC_UNDO_BULK_INSERT(m *base.Module, l0 int32) int32 {
 	v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 8)))
 	if v10 == int64(0) {
 	} else {
-		v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = v13
-		v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 8)))
+		v13 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v13
+		v15 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+16))
 		if v15 != int64(0) {
 		} else {
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 8))) = v13
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = v13
 		}
 	}
 	return int32(0)

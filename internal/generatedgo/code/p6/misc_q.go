@@ -16,7 +16,7 @@ func F_queue_insert(m *base.Module, l0 int32, l1 int32) {
 	_ = v9
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	v6 = v4 + int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v6
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v6
 	F_insert_at(m, l0, l1, v6)
 	mBase = m.M
 	v9 = m.ExcPending

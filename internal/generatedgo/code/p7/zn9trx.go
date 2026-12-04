@@ -173,7 +173,7 @@ L24:
 L25:
 	;
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 4, 4)))
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v62))))
 	v74 = int32(1)
 	v78 = v73 & int32(2147483647)
 	if v78 != v74 {

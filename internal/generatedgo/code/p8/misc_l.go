@@ -48,9 +48,9 @@ func F_lex_string_casedn_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 		if v18 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v17
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v17
 			if v17 != 0 {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485192, 0, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, _consts[80]))
 				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 36, 4)))
 				v24 = m.T0[v23].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, int32(18485088), l2, l3, v17, v14)
 				mBase = m.M
@@ -58,7 +58,7 @@ func F_lex_string_casedn_root(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 				if v25 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v24
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v24
 					v28 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24+v17)), 0, 1))) = uint8(v28)
 					return
@@ -110,7 +110,7 @@ func F_logAPIs(m *base.Module) int32 {
 			return int32(0)
 		} else {
 			v12 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18890896, 0, 1))) = uint8(v12)
+			*(*uint8)(unsafe.Add(mBase, _consts[46])) = uint8(v12)
 			v16 = base.B2i32(v7 != int32(0))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18890897, 0, 1))) = uint8(v16)
 			v18 = v16
@@ -640,7 +640,7 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 1))) = uint8(v12)
 	if l0 < int64(0) {
 		if l0 == int64(-9223372036854775807-1) {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 			if v19 <= int32(2) {
 				v23 = v19
 				v24 = int32(2)
@@ -649,8 +649,8 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 				v24 = v3
 			}
 			v25 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v25
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v23*int32(9) - int32(8)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v25
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v23*int32(9) - int32(8)
 			if v23 == v25 {
 				v340 = v24
 				return v340
@@ -725,7 +725,7 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 				v105 = v81
 				v106 = v83
 			}
-			v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+			v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 			if v112 < v105 {
 				v115 = v112
 				v116 = int32(2)
@@ -733,10 +733,10 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 				v115 = v105
 				v116 = v3
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = int32(0)
 			v119 = int32(9)
 			v122 = v115*v119 - v119
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v122
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v122
 			if v106 != int64(0) {
 				v128 = v122
 				v130 = v106
@@ -752,7 +752,7 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 					}
 					break
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v137
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v137
 			} else {
 			}
 			if v115 == int32(0) {
@@ -808,8 +808,8 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 			v344 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
 			v345 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v344)), 0, 4))) = v345
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 1))) = uint8(v345)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8))) = int64(1)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = uint8(v345)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1)))) = int64(1)
 			return v345
 		} else {
 			v208 = int32(1)
@@ -834,7 +834,7 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 				v230 = v208
 				v231 = l0
 			}
-			v237 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+			v237 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 			if v237 < v230 {
 				v240 = v237
 				v241 = int32(2)
@@ -842,10 +842,10 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 				v240 = v230
 				v241 = v3
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = int32(0)
 			v244 = int32(9)
 			v247 = v240*v244 - v244
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v247
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v247
 			if v231 != int64(0) {
 				v253 = v247
 				v255 = v231
@@ -861,7 +861,7 @@ func F_longlong2decimal(m *base.Module, l0 int64, l1 int32) int32 {
 					}
 					break
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v262
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v262
 			} else {
 			}
 			if v240 == int32(0) {

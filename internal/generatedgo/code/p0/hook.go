@@ -64,47 +64,47 @@ func F_write_hook_for_clr_end(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 	switch v11 - int32(18) {
 	case 0:
 		v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8))) = v22 - int64(1)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+24)) = v22 - int64(1)
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4)))
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4))) = v26 + v27
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+72)) = v26 + v27
 		v48 = v10
-		v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+		v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 		v51 = v48
 		v53 = v50
 		if v53 == int64(0) {
 			v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 		} else {
 		}
 		return v51
 	case 1:
 		v14 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8))) = v14 + int64(1)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+24)) = v14 + int64(1)
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4)))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4))) = v18 + v19
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+72)) = v18 + v19
 		v48 = v10
-		v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+		v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 		v51 = v48
 		v53 = v50
 		if v53 == int64(0) {
 			v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 		} else {
 		}
 		return v51
 	case 2:
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4)))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 12, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 72, 4))) = v30 + v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+72)) = v30 + v31
 		v48 = v10
-		v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+		v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 		v51 = v48
 		v53 = v50
 		if v53 == int64(0) {
 			v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 		} else {
 		}
 		return v51
@@ -113,7 +113,7 @@ func F_write_hook_for_clr_end(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 		v53 = v8
 		if v53 == int64(0) {
 			v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 		} else {
 		}
 		return v51
@@ -123,12 +123,12 @@ func F_write_hook_for_clr_end(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 		v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 8))) = v36
 		v48 = v10
-		v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+		v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 		v51 = v48
 		v53 = v50
 		if v53 == int64(0) {
 			v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 		} else {
 		}
 		return v51
@@ -141,12 +141,12 @@ func F_write_hook_for_clr_end(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 		} else {
 			if v39 != 0 {
 				v48 = int32(1)
-				v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+				v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 				v51 = v48
 				v53 = v50
 				if v53 == int64(0) {
 					v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 				} else {
 				}
 				return v51
@@ -158,12 +158,12 @@ func F_write_hook_for_clr_end(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 					return int32(0)
 				} else {
 					v48 = base.B2i32(v44 != int32(0))
-					v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
+					v50 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88))
 					v51 = v48
 					v53 = v50
 					if v53 == int64(0) {
 						v56 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 103, 1))))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v56 << (uint(int64(56)) % 64)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v56 << (uint(int64(56)) % 64)
 					} else {
 					}
 					return v51

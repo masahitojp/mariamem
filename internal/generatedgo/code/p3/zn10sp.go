@@ -101,7 +101,7 @@ L8:
 	}
 L9:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4396, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[735])))
 	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 28, 8)))
 	v28 = int64(32)
 	v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8)))

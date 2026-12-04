@@ -84,12 +84,12 @@ func F_DoCertFatalAlert(m *base.Module, l0 int32, l1 int32) {
 						return
 					} else {
 						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v60 | int32(16777216)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v60 | int32(16777216)
 						return
 					}
 				} else {
-					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 440, 4)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 440, 8))) = int64(0)
+					v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+440))
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+440)) = int64(0)
 					v45 = F_SendAlert_ex(m, l0, v39, v42)
 					mBase = m.M
 					v46 = m.ExcPending
@@ -104,18 +104,18 @@ func F_DoCertFatalAlert(m *base.Module, l0 int32, l1 int32) {
 								return
 							} else {
 								v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v60 | int32(16777216)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v60 | int32(16777216)
 								return
 							}
 						} else {
-							v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 444, 4)))
+							v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+444))
 							if v49 == int32(2) {
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 444, 4))) = int32(2)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 440, 4))) = v38
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+444)) = int32(2)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+440)) = v38
 							}
 							v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v60 | int32(16777216)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v60 | int32(16777216)
 							return
 						}
 					}

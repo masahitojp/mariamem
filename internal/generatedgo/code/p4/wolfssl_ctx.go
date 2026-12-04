@@ -38,7 +38,7 @@ func F_wolfSSL_CTX_SetCRL_ErrorCb(m *base.Module, l0 int32, l1 int32, l2 int32) 
 			v15 = v5
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 80, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 76, 4))) = l1
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+76)) = l1
 			v15 = int32(1)
 		}
 	}
@@ -95,7 +95,7 @@ func F_wolfSSL_CTX_clear_options(m *base.Module, l0 int32, l1 int32) int32 {
 	} else {
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
 		v10 = v7 & (l1 ^ int32(-1))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140)) = v10
 		return v10
 	}
 }
@@ -328,7 +328,7 @@ L18:
 	goto L19
 L19:
 	;
-	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+	v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 	if int32(0) <= v50 {
 		goto L21
 	} else {

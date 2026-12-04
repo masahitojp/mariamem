@@ -79,7 +79,7 @@ func F__ZN15Sys_var_integerIyLm8EL20enum_mysql_show_type4EE8do_checkEP3THDP7set_
 		return int32(0)
 	} else {
 		v20 = int64(0)
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 10, 1))))
 		v25 = v22 | base.B2i32(v20 <= v16)
 		if v25&int32(1) != 0 {
@@ -103,12 +103,12 @@ func F__ZN15Sys_var_integerIyLm8EL20enum_mysql_show_type4EE8do_checkEP3THDP7set_
 				if base.Ui64(v33) <= base.Ui64(v44) {
 					v47 = v33
 				} else {
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8))) = v44
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v44
 					v47 = v44
 				}
 			}
-			v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-			v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
+			v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+			v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 			v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 10, 1))))
 			v58 = F__Z20throw_bounds_warningP3THDPKcbbx(m, l1, v49, (v25^int32(-1)|base.B2i32(v16 != v47))&int32(1), v57, v16)
 			mBase = m.M

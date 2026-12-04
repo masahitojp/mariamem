@@ -24,8 +24,8 @@ func F_vsscanf(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v10 = v7 + int32(8)
 	base.MemoryFill(m, v10, int32(0), int32(136))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 80, 4))) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 4))) = l0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 36, 4))) = int32(698)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+48)) = l0
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+36)) = int32(698)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 88, 4))) = l0
 	v22 = F_vfscanf(m, v10, l1, l2)
 	mBase = m.M

@@ -64,7 +64,7 @@ func F__ft_make_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 4)))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 2))) = uint16(v31)
 	if v31 != 0 {
-		v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+		v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 		base.MemoryCopy(m, v10|int32(6), v35, v31)
 	} else {
 	}

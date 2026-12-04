@@ -65,9 +65,9 @@ L4:
 	}
 L5:
 	;
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4)))
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v28 = m.T0[v27].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, v24, v25, int32(0))
 	mBase = m.M
 	v29 = m.ExcPending

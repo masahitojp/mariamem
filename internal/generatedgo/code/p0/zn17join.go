@@ -91,8 +91,8 @@ func F__ZN17JOIN_CACHE_HASHED9rem_spaceEv(m *base.Module, l0 int32) int32 {
 	var v4 int32
 	_ = v4
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 240, 4)))
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
+	v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 	return v2 - (v3 + v4)
 }
 func F__ZN17JOIN_TAB_SCAN_MRR13init_mrr_buffEv(m *base.Module, l0 int32) {

@@ -193,7 +193,7 @@ L14:
 	}
 L15:
 	;
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 44, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+44))
 	if v50 <= int32(2) {
 		goto L16
 	} else {
@@ -201,7 +201,7 @@ L15:
 	}
 L16:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 104, 4)))
+	v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+104))
 	v56 = F_json_skip_to_level(m, v11+int32(8), v55)
 	mBase = m.M
 	v57 = m.ExcPending
@@ -243,7 +243,7 @@ L21:
 	}
 L22:
 	;
-	v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 104, 4)))
+	v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+104))
 	if v20 <= v67 {
 		v33 = v60
 		goto L11
@@ -341,7 +341,7 @@ func F__ZN20Json_schema_max_prop14handle_keywordEP3THDP11st_mem_rootP16st_json_e
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4))) = int32(0)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v15 != int32(4) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = int32(8493658)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8493658)
 		F_my_error(m, int32(4193), int32(0), v11+int32(16))
 		mBase = m.M
 		v27 = m.ExcPending
@@ -353,7 +353,7 @@ func F__ZN20Json_schema_max_prop14handle_keywordEP3THDP11st_mem_rootP16st_json_e
 			return v55
 		}
 	} else {
-		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 20, 4)))
+		v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+20))
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 40, 4)))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 60, 4)))
 		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 104, 4)))
@@ -365,7 +365,7 @@ func F__ZN20Json_schema_max_prop14handle_keywordEP3THDP11st_mem_rootP16st_json_e
 			return int32(0)
 		} else {
 			if base.F64_lt(v38, float64(0)) != 0 {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(8493658)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8493658)
 				F_my_error(m, int32(4193), int32(0), v11)
 				mBase = m.M
 				v47 = m.ExcPending

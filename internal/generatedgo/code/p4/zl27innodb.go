@@ -40,7 +40,7 @@ func F__ZL27innodb_status_output_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))) = uint8(v7)
 		v10 = F___pthread_mutex_unlock(m, int32(27406416))
 		mBase = m.M
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745088, 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, _consts[1550]))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
 		m.T0[v16].(func(*base.Module, int32, int32, int32))(m, v12, int32(0), int32(15000))

@@ -178,12 +178,12 @@ func F_X509StoreLoadCertBuffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 									v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 20, 4)))
 									if v33 == int32(5) {
 										v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 8)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 8))) = v36
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v27))+4)) = v36
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4))) = v15
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+4)) = v15
 									}
 									v39 = int32(1)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4))) = v39
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v27)))) = v39
 									return v39
 								} else {
 									v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 12, 4)))
@@ -228,20 +228,20 @@ func F_X509StoreLoadCertBuffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 											v50, v50__h = 0x0, 0x0
 											base.Simd_p_v128_store(m, v46, int32(0), v50, v50__h)
 											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16, 8))) = int64(0)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 12, 4))) = v43
-											v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4)))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+12)) = v43
+											v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))))
 											v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 20, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 20, 4))) = v57
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+20)) = v57
 											if v57 == int32(5) {
 												v61 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 8)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 4, 8))) = v61
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v46))+4)) = v61
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 4, 4))) = v15
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+4)) = v15
 											}
 											v64 = int32(1)
-											v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4))) = v65 + v64
-											v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 16, 4)))
+											v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v27)))) = v65 + v64
+											v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+16))
 											if v69 == int32(0) {
 												v83 = v56
 												v84 = v27
@@ -264,12 +264,12 @@ func F_X509StoreLoadCertBuffer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 												v83 = v81
 												v84 = v75
 											}
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 0, 4))) = v83
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v46)))) = v83
 											v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 16, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16, 4))) = v91
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 16, 4))) = v46
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+16)) = v91
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+16)) = v46
 											v94 = int32(0)
-											v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4)))
+											v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))))
 											if v94 < v95 {
 												v125 = v64
 												return v125
@@ -560,7 +560,7 @@ L3:
 	}
 L4:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 112, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+112))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 176, 4)))
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 336, 4)))
 	if v30 == int32(20) {
@@ -726,7 +726,7 @@ L31:
 	goto L29
 L32:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v59 - int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v59 - int32(1)
 	if v71 == int32(0) {
 		goto L39
 	} else {
@@ -835,8 +835,8 @@ L46:
 	goto L47
 L47:
 	;
-	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 0, 4))) = v136 - int32(1)
+	v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v128)))) = v136 - int32(1)
 	if v71 != int32(2) {
 		goto L38
 	} else {
@@ -849,7 +849,7 @@ L48:
 	goto L37
 L49:
 	;
-	v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+	v154 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 	if v154 == int32(0) {
 		v229 = v153
 		goto L35
@@ -858,7 +858,7 @@ L49:
 	}
 L50:
 	;
-	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	if v147 == int32(0) {
 		v153 = v143
 		goto L49
@@ -867,13 +867,13 @@ L50:
 	}
 L51:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = int32(0)
 	v153 = v147
 	goto L49
 L52:
 	;
 	v157 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 16, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8))) = v157
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v157
 	v159 = int32(0)
 	base.Simd_p_fx0(m, v154, l1)
 	v212 = v154
@@ -902,9 +902,9 @@ L56:
 	goto L57
 L57:
 	;
-	v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168)), 0, 4)))
+	v180 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v168))))
 	v181 = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168)), 0, 4))) = v180 - v181
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v168)))) = v180 - v181
 	v185 = v172 + v181
 	if v185 != 0 {
 		__phi168 = v177
@@ -922,7 +922,7 @@ L58:
 	goto L54
 L59:
 	;
-	v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191)), 4, 4)))
+	v206 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v191))+4))
 	v212 = v191
 	v213 = v206
 	goto L36
@@ -962,19 +962,19 @@ L64:
 	}
 L65:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(1)
 	goto L15
 L66:
 	;
 	v245 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v229)), 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 8))) = v245
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = v245
 	goto L65
 L67:
 	;
 	goto L68
 L68:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v229
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = v229
 	goto L65
 L69:
 	;
@@ -988,10 +988,10 @@ L70:
 	v256, v256__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v252, int32(0), v256, v256__h)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 16, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 12, 4))) = v250
-	v262 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v252))+12)) = v250
+	v262 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 	v263 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 20, 4))) = v263
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v252))+20)) = v263
 	if v263 == int32(5) {
 		goto L72
 	} else {
@@ -999,9 +999,9 @@ L70:
 	}
 L71:
 	;
-	v270 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v270 + int32(1)
-	v274 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
+	v270 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v270 + int32(1)
+	v274 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
 	if v274 != 0 {
 		goto L75
 	} else {
@@ -1010,14 +1010,14 @@ L71:
 L72:
 	;
 	v267 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v229)), 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 4, 8))) = v267
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v252))+4)) = v267
 	goto L71
 L73:
 	;
 	goto L74
 L74:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 4, 4))) = v229
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v252))+4)) = v229
 	goto L71
 L75:
 	;
@@ -1031,10 +1031,10 @@ L76:
 	goto L77
 L77:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 0, 4))) = v298
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v252)))) = v298
 	v308 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295)), 16, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v252)), 16, 4))) = v308
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295)), 16, 4))) = v252
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v252))+16)) = v308
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v295))+16)) = v252
 	goto L15
 L78:
 	;
@@ -1061,7 +1061,7 @@ L81:
 	goto L20
 L82:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v400
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v400
 	v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 	if v408 < l4 {
 		goto L100
@@ -1079,7 +1079,7 @@ L83:
 	}
 L84:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331)), 0, 4))) = v334 - int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v331)))) = v334 - int32(1)
 	v340 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331)), 16, 4)))
 	if v340 != 0 {
 		goto L85
@@ -1131,7 +1131,7 @@ L90:
 L91:
 	;
 	v356 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v348)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v348)), 0, 4))) = v356 - int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v348)))) = v356 - int32(1)
 	v360 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v349)), 16, 4)))
 	if v360 != 0 {
 		__phi348 = v349
@@ -1152,7 +1152,7 @@ L93:
 	goto L92
 L94:
 	;
-	v381 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v367)), 4, 4)))
+	v381 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v367))+4))
 	v382 = v381
 	goto L96
 L95:
@@ -1175,7 +1175,7 @@ L97:
 	goto L82
 L98:
 	;
-	v388 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331)), 4, 4)))
+	v388 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v331))+4))
 	if v388 == int32(0) {
 		v400 = v330
 		goto L82
@@ -1184,12 +1184,12 @@ L98:
 	}
 L99:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331)), 4, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v331))+4)) = int32(0)
 	v400 = v388
 	goto L82
 L100:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v408 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v408 + int32(1)
 	goto L102
 L101:
 	;
@@ -1275,11 +1275,11 @@ func F_x509_aia_append_string(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 				if v23 == int32(5) {
 					v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = v26
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v26
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v10
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v10
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(1)
 				return int32(0)
 			} else {
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
@@ -1293,19 +1293,19 @@ func F_x509_aia_append_string(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 						v37, v37__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v35, int32(0), v37, v37__h)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 16, 8))) = int64(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 12, 4))) = v33
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+12)) = v33
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 20, 4))) = v44
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+20)) = v44
 						if v44 == int32(5) {
 							v48 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 8)))
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 4, 8))) = v48
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(v35))+4)) = v48
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 4, 4))) = v10
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+4)) = v10
 						}
-						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v51 + int32(1)
-						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+						v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v51 + int32(1)
+						v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 						if v55 == int32(0) {
 							v70 = v43
 							v71 = l0
@@ -1328,12 +1328,12 @@ func F_x509_aia_append_string(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 							v70 = v66
 							v71 = v59
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4))) = v70
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35)))) = v70
 						v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 16, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 16, 4))) = v75
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 16, 4))) = v35
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+16)) = v75
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v71))+16)) = v35
 						v78 = int32(0)
-						v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						if v78 < v79 {
 							v94 = v78
 							return v94

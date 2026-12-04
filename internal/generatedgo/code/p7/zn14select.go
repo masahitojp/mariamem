@@ -65,10 +65,10 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 	v8 = v6 - int32(16)
 	m.G0 = v8
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l2
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
 	if v13 == int32(1) {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 12, 4)))
@@ -81,7 +81,7 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 			if v20 != 0 {
 				v28 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 15, 1))) = uint8(v28)
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 20, 4)))
 				v35 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32) int32)(m, v20, v30, l1, v8+int32(15))
@@ -91,7 +91,7 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 					return int32(0)
 				} else {
 					if v35 != 0 {
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 2516, 4)))
 						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 4)))
 						v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 888, 4)))
@@ -106,9 +106,9 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 							return v52
 						}
 					} else {
-						v37 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 15, 1))))
+						v37 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+15)))
 						if v37 == int32(1) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v20
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = v20
 						} else {
 						}
 						v52 = v4
@@ -117,7 +117,7 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 					}
 				}
 			} else {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 				v25 = v24
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 				if v25 == v26 {
@@ -125,7 +125,7 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 					m.G0 = v8 + int32(16)
 					return v52
 				} else {
-					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+					v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 2516, 4)))
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 4)))
 					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 888, 4)))
@@ -150,7 +150,7 @@ func F__ZN14select_dumpvar7prepareER4ListI4ItemEP18st_select_lex_unit(m *base.Mo
 			m.G0 = v8 + int32(16)
 			return v52
 		} else {
-			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 2516, 4)))
 			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 4)))
 			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 888, 4)))

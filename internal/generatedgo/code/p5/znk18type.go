@@ -25,10 +25,10 @@ func F__ZNK18Type_handler_float32Column_definition_prepare_stage2EP17Column_defi
 	} else {
 		v9 = v6
 	}
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 2))) = uint16(v9)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+32)) = uint16(v9)
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 68, 4)))
 	v16 = int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 4))) = int32(base.Ui32(v11)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v11)>>(uint(v16)%32))&v16 ^ int32(3) | int32(32)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28)) = int32(base.Ui32(v11)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v11)>>(uint(v16)%32))&v16 ^ int32(3) | int32(32)
 	return int32(0)
 }
 func F__ZNK18Type_handler_int2432Column_definition_fix_attributesEP17Column_definition(m *base.Module, l0 int32, l1 int32) int32 {
@@ -62,7 +62,7 @@ func F__ZNK18Type_handler_short32Column_definition_prepare_stage2EP17Column_defi
 	_ = v10
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 68, 4)))
 	v10 = int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 4))) = int32(base.Ui32(v5)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v5)>>(uint(v10)%32))&v10 ^ int32(3) | int32(16)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28)) = int32(base.Ui32(v5)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v5)>>(uint(v10)%32))&v10 ^ int32(3) | int32(16)
 	return int32(0)
 }
 func F__ZNK18Type_handler_time232Column_definition_prepare_stage2EP17Column_definitionP7handlery(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int32 {

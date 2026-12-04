@@ -36,7 +36,7 @@ func F__ZN8Datafile5closeEv(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(-1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(-1)
 				return
 			}
 		}

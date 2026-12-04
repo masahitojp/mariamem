@@ -89,8 +89,8 @@ L6:
 	}
 L7:
 	;
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 52, 4)))
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+52))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+4))
 	v23 = int32(0)
 	if v12 == v23 {
 		v47 = v23

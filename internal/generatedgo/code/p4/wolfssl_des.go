@@ -110,7 +110,7 @@ func F_wolfSSL_DES_ede3_cbc_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32
 					v56 = int32(0)
 					base.MemoryFill(m, v44, v56, int32(128))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 392, 4))) = v56
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 384, 4))) = v56
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+384)) = v56
 					F_DesSetKey(m, v12+int32(16), v47, v44)
 					mBase = m.M
 					F_DesSetKey(m, v12+int32(24), int32(1), v12+int32(176))
@@ -123,7 +123,7 @@ func F_wolfSSL_DES_ede3_cbc_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32
 					} else {
 						v86 = int64(0)
 					}
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 384, 8))) = v86
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v44))+384)) = v86
 					v89 = int32(0)
 				}
 			}
@@ -132,7 +132,7 @@ func F_wolfSSL_DES_ede3_cbc_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32
 				v92 = F_wc_Des3_CbcEncrypt(m, v12+int32(48), l1, l0, v38)
 				mBase = m.M
 				if v40 != 0 {
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 8))) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int64(0)
 					if v40 != 0 {
 						base.MemoryCopy(m, v12+int32(8), l0+v38, v40)
 					} else {
@@ -161,7 +161,7 @@ func F_wolfSSL_DES_ede3_cbc_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32
 					v126 = int32(0)
 					base.MemoryFill(m, v114, v126, int32(128))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 392, 4))) = v126
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 384, 4))) = v126
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v114))+384)) = v126
 					F_DesSetKey(m, v12+int32(32), v117, v114)
 					mBase = m.M
 					F_DesSetKey(m, v12+int32(24), int32(0), v12+int32(176))
@@ -174,7 +174,7 @@ func F_wolfSSL_DES_ede3_cbc_encrypt(m *base.Module, l0 int32, l1 int32, l2 int32
 					} else {
 						v156 = int64(0)
 					}
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 384, 8))) = v156
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v114))+384)) = v156
 					v159 = int32(0)
 				}
 			}

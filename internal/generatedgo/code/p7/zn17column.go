@@ -32,7 +32,7 @@ func F__ZN17Column_definition18fix_attributes_intEj(m *base.Module, l0 int32, l1
 		} else {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(255)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v15
 			F_my_error(m, int32(1439), int32(0), v7)
 			mBase = m.M
 			v24 = m.ExcPending
@@ -45,7 +45,7 @@ func F__ZN17Column_definition18fix_attributes_intEj(m *base.Module, l0 int32, l1
 			}
 		}
 	} else {
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = base.I64_extend_i32_u(l1)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = base.I64_extend_i32_u(l1)
 		v30 = int32(0)
 		m.G0 = v7 + int32(16)
 		return v30

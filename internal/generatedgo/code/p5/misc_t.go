@@ -326,7 +326,7 @@ func F___tzset(m *base.Module) {
 	if int32(0) <= v5 {
 	} else {
 		for {
-			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972736, 0, 4)))
+			v10 = *(*int32)(unsafe.Add(mBase, _consts[11103]))
 			v14 = base.AtomicRmwCmpxchg32(m, v1, int32(0), v10, v10+int32(2147483647))
 			if v10 != v14 {
 				continue
@@ -371,7 +371,7 @@ func F_tprint(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
 	if l0 != 0 {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 		v11 = F_vfprintf(m, l0, l1, v10)
 		mBase = m.M
 		v12 = m.ExcPending

@@ -105,7 +105,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 			if v62 != 0 {
 				v73 = l2 + int32(16)
 			} else {
-				v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+				v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 				v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 1, 1))))
 				if v64&int32(1) != 0 {
 					v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
@@ -118,7 +118,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 			}
 			v75 = F___pthread_mutex_unlock(m, int32(27406416))
 			mBase = m.M
-			v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+			v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 			v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 4)))
 			m.T0[v77].(func(*base.Module, int32, int32, int32, int32))(m, l1, v76, v59, v73)
 			mBase = m.M
@@ -141,7 +141,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					if v62 != 0 {
 						v73 = l2 + int32(16)
 					} else {
-						v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+						v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 						v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 1, 1))))
 						if v64&int32(1) != 0 {
 							v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
@@ -154,7 +154,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					}
 					v75 = F___pthread_mutex_unlock(m, int32(27406416))
 					mBase = m.M
-					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+					v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 					v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 4)))
 					m.T0[v77].(func(*base.Module, int32, int32, int32, int32))(m, l1, v76, v59, v73)
 					mBase = m.M
@@ -169,7 +169,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					v22 = F___pthread_mutex_lock(m, v21)
 					mBase = m.M
 					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v23 + int32(1)
+					*(*int32)(unsafe.Add(mBase, _consts[1225])) = v23 + int32(1)
 					v27 = F___pthread_mutex_unlock(m, v21)
 					mBase = m.M
 					F__Z30sync_dynamic_session_variablesP3THDb(m, l1, int32(0))
@@ -182,8 +182,8 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 						v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 						if v35 != 0 {
 							v36 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v36)
-							v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+							*(*uint8)(unsafe.Add(mBase, _consts[1226])) = uint8(v36)
+							v38 = *(*int32)(unsafe.Add(mBase, _consts[1227]))
 							if v38 != 0 {
 								v50 = F_pthread_cond_signal(m, int32(27406984))
 								mBase = m.M
@@ -192,12 +192,12 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 						} else {
 							v39 = F___pthread_mutex_lock(m, v33)
 							mBase = m.M
-							v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+							v40 = *(*int32)(unsafe.Add(mBase, _consts[1225]))
 							v42 = v40 - int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v42
+							*(*int32)(unsafe.Add(mBase, _consts[1225])) = v42
 							if v42 != 0 {
 							} else {
-								v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+								v44 = *(*int32)(unsafe.Add(mBase, _consts[1227]))
 								if v44 == int32(0) {
 								} else {
 									v50 = F_pthread_cond_signal(m, int32(27406984))
@@ -214,7 +214,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 						if v62 != 0 {
 							v73 = l2 + int32(16)
 						} else {
-							v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+							v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 							v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 1, 1))))
 							if v64&int32(1) != 0 {
 								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
@@ -227,7 +227,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 						}
 						v75 = F___pthread_mutex_unlock(m, int32(27406416))
 						mBase = m.M
-						v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+						v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 						v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 4)))
 						m.T0[v77].(func(*base.Module, int32, int32, int32, int32))(m, l1, v76, v59, v73)
 						mBase = m.M
@@ -244,7 +244,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 				v22 = F___pthread_mutex_lock(m, v21)
 				mBase = m.M
 				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v23 + int32(1)
+				*(*int32)(unsafe.Add(mBase, _consts[1225])) = v23 + int32(1)
 				v27 = F___pthread_mutex_unlock(m, v21)
 				mBase = m.M
 				F__Z30sync_dynamic_session_variablesP3THDb(m, l1, int32(0))
@@ -257,8 +257,8 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))))
 					if v35 != 0 {
 						v36 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v36)
-						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+						*(*uint8)(unsafe.Add(mBase, _consts[1226])) = uint8(v36)
+						v38 = *(*int32)(unsafe.Add(mBase, _consts[1227]))
 						if v38 != 0 {
 							v50 = F_pthread_cond_signal(m, int32(27406984))
 							mBase = m.M
@@ -267,12 +267,12 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					} else {
 						v39 = F___pthread_mutex_lock(m, v33)
 						mBase = m.M
-						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4)))
+						v40 = *(*int32)(unsafe.Add(mBase, _consts[1225]))
 						v42 = v40 - int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 72, 4))) = v42
+						*(*int32)(unsafe.Add(mBase, _consts[1225])) = v42
 						if v42 != 0 {
 						} else {
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 76, 4)))
+							v44 = *(*int32)(unsafe.Add(mBase, _consts[1227]))
 							if v44 == int32(0) {
 							} else {
 								v50 = F_pthread_cond_signal(m, int32(27406984))
@@ -289,7 +289,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					if v62 != 0 {
 						v73 = l2 + int32(16)
 					} else {
-						v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+						v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 						v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 1, 1))))
 						if v64&int32(1) != 0 {
 							v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
@@ -302,7 +302,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 					}
 					v75 = F___pthread_mutex_unlock(m, int32(27406416))
 					mBase = m.M
-					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+					v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 					v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 4)))
 					m.T0[v77].(func(*base.Module, int32, int32, int32, int32))(m, l1, v76, v59, v73)
 					mBase = m.M
@@ -322,7 +322,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 		if v62 != 0 {
 			v73 = l2 + int32(16)
 		} else {
-			v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+			v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 			v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 1, 1))))
 			if v64&int32(1) != 0 {
 				v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402860, 0, 4)))
@@ -335,7 +335,7 @@ func F__ZN17sys_var_pluginvar14session_updateEP3THDP7set_var(m *base.Module, l0 
 		}
 		v75 = F___pthread_mutex_unlock(m, int32(27406416))
 		mBase = m.M
-		v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+		v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 		v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 16, 4)))
 		m.T0[v77].(func(*base.Module, int32, int32, int32, int32))(m, l1, v76, v59, v73)
 		mBase = m.M

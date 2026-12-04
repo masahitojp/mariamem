@@ -32,7 +32,7 @@ func F_decimal_is_zero(m *base.Module, l0 int32) int32 {
 	_ = v35
 	v2 = int32(0)
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v2 < v7 {
 		goto L1
 	} else {
@@ -50,7 +50,7 @@ L3:
 	;
 	v13 = base.I32_div_s(v10+v7, int32(9))
 	v18 = int32(0)
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if v18 < v19 {
 		goto L4
 	} else {

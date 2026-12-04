@@ -33,10 +33,10 @@ func F_vio_io_wait(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	m.G0 = v7
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 8))) = int64(0)
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v11
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v11
 	if base.Ui32(l1) <= base.Ui32(int32(2)) {
 		v19 = int64(base.Ui64(int64(8590065665)) >> (uint(base.I64_extend_i32_u(l1<<(uint(int32(4))%32))) % 64))
-		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 2))) = uint16(v19)
+		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = uint16(v19)
 	} else {
 	}
 	if l2 == int32(0) {
@@ -198,7 +198,7 @@ L2:
 	v25 = v23 - int32(16)
 	m.G0 = v25
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 12, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 8, 4))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+8)) = l1
 	v37 = m.Wasi_snapshot_preview1.Sock_recv(m, v22, v25+int32(8), int32(1), int32(0), v25+int32(4), v25+int32(2))
 	mBase = m.M
 	v39 = v37 & int32(65535)
@@ -209,8 +209,8 @@ L2:
 	}
 L3:
 	;
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 8))) = int64(1)
+	v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = int64(1)
 	v92 = int32(8)
 	v95 = F_setsockopt(m, v87, int32(2147483647), int32(13), v11+v92, v92)
 	mBase = m.M
@@ -234,7 +234,7 @@ L6:
 	goto L7
 L7:
 	;
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 4, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+4))
 	v44 = v43
 	goto L4
 L8:
@@ -249,8 +249,8 @@ L9:
 	;
 	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 8))) = int64(4294967296)
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v56
+	v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v56
 	if v53 == int32(0) {
 		goto L10
 	} else {
@@ -291,7 +291,7 @@ L14:
 	goto L10
 L15:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(73)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(73)
 	goto L17
 L16:
 	;
@@ -380,12 +380,12 @@ func F_vio_read_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			base.MemoryCopy(m, l1, v6, v11)
 		} else {
 		}
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4))) = v13 + v11
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144)) = v13 + v11
 		return v11
 	} else {
 		if base.Ui32(l2) <= base.Ui32(int32(2047)) {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
 			v21 = F_vio_read(m, l0, v19, int32(16384))
 			mBase = m.M
 			v24 = m.ExcPending
@@ -395,12 +395,12 @@ func F_vio_read_buff(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if base.Ui32(int32(-3)) < base.Ui32(v21-int32(1)) {
 					return v21
 				} else {
-					v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
+					v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
 					if base.Ui32(v21) <= base.Ui32(l2) {
 						v36 = v21
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4))) = v21 + v30
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4))) = l2 + v30
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148)) = v21 + v30
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144)) = l2 + v30
 						v36 = l2
 					}
 					if v36 == int32(0) {

@@ -51,12 +51,12 @@ func F__ZN15Sys_var_charptr14session_updateEP3THDP7set_var(m *base.Module, l0 in
 		if v39 != 0 {
 			return int32(0)
 		} else {
-			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
+			v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+v40)), 0, 4))) = v28
 			if v28 != 0 {
 				v46 = v4
 			} else {
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
 				v46 = base.B2i32(v43 != int32(0))
 			}
 			return v46
@@ -86,12 +86,12 @@ func F__ZN15Sys_var_charptr14session_updateEP3THDP7set_var(m *base.Module, l0 in
 			if v39 != 0 {
 				return int32(0)
 			} else {
-				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
+				v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+v40)), 0, 4))) = v28
 				if v28 != 0 {
 					v46 = v4
 				} else {
-					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
+					v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
 					v46 = base.B2i32(v43 != int32(0))
 				}
 				return v46
@@ -160,7 +160,7 @@ func F__ZN15Sys_var_integerIiLm3EL20enum_mysql_show_type10EE8do_checkEP3THDP7set
 	if v21 != 0 {
 		return int32(0)
 	} else {
-		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
+		v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 		v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 10, 1))))
 		v26 = v23 & base.B2i32(v18 < int64(0))
 		if v26 != 0 {
@@ -185,12 +185,12 @@ func F__ZN15Sys_var_integerIiLm3EL20enum_mysql_show_type10EE8do_checkEP3THDP7set
 					v48 = v32
 				} else {
 					v46 = base.I64_extend_i32_s(v43)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8))) = v46
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v46
 					v48 = v46
 				}
 			}
-			v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
+			v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+			v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 			v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 10, 1))))
 			v55 = F__Z20throw_bounds_warningP3THDPKcbbx(m, l1, v50, v26|base.B2i32(v48 != v18), v54, v27)
 			mBase = m.M

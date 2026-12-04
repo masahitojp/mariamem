@@ -42,18 +42,18 @@ func F__ZN15JOIN_CACHE_BNLH29skip_next_candidate_for_matchEPh(m *base.Module, l0
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 672, 4)))
 	if v6 == v3 {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 44, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+44))
 		if v9 == int32(0) {
 			v24 = v3
 			return v24
 		} else {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 557, 1))))
 			if v13 != int32(1) {
 				v24 = v3
 				return v24
 			} else {
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 104, 4)))
 				v18 = m.T0[v17].(func(*base.Module, int32, int32) int32)(m, l0, l1)
 				mBase = m.M
@@ -67,7 +67,7 @@ func F__ZN15JOIN_CACHE_BNLH29skip_next_candidate_for_matchEPh(m *base.Module, l0
 			}
 		}
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 104, 4)))
 		v18 = m.T0[v17].(func(*base.Module, int32, int32) int32)(m, l0, l1)
 		mBase = m.M

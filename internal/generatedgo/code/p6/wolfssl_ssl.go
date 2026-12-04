@@ -83,7 +83,7 @@ func F_wolfSSL_SSL_renegotiate_pending(m *base.Module, l0 int32) int32 {
 		if v5 == int32(0) {
 			v11 = v2
 		} else {
-			v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 827, 1))))
+			v8 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+827)))
 			v11 = base.B2i32(v8 != int32(16))
 		}
 	}

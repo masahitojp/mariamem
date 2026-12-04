@@ -107,7 +107,7 @@ L11:
 L12:
 	;
 	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 252, 4)))
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 36, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+36))
 	if v46 == int32(1) {
 		goto L14
 	} else {
@@ -230,7 +230,7 @@ L2:
 	}
 L3:
 	;
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16994972, 0, 4)))
 	if v14 == v16 {
 		goto L2
@@ -275,7 +275,7 @@ L11:
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4))) = v73
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = v72
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = v72
 	F_my_error(m, int32(4082), int32(0), v11+int32(16))
 	mBase = m.M
 	v81 = m.ExcPending
@@ -312,8 +312,8 @@ L14:
 	}
 L15:
 	;
-	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v58 + int32(1)
+	v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v58 + int32(1)
 	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4)))
 	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 4, 4)))
 	if v63 != 0 {

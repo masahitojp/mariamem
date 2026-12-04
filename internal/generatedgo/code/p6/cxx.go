@@ -31,7 +31,7 @@ func F___cxx_global_array_dtor_x2e15_7(m *base.Module, l0 int32) {
 	_ = v10
 	v2 = int32(27746572)
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746572, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746572, 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, _consts[1814])) = int32(0)
 	if v3 != 0 {
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4)))
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
@@ -104,7 +104,7 @@ L3:
 	;
 	v40 = int32(27397284)
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397284, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397284, 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, _consts[330])) = int32(0)
 	if v41 != 0 {
 		goto L20
 	} else {
@@ -138,7 +138,7 @@ L8:
 	}
 L9:
 	;
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16))
 	m.T0[v14].(func(*base.Module, int32))(m, v15)
 	mBase = m.M
 	v17 = m.ExcPending
@@ -259,7 +259,7 @@ func F___cxx_global_array_dtor_x2e32_3(m *base.Module, l0 int32) {
 	if v3 == int32(1) {
 		v6 = m.G0
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27501064, 0, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, _consts[1051])) = uint8(v8)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27501048, 0, 4)))
 		F_my_free(m, v11)
 		mBase = m.M

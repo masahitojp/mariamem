@@ -113,7 +113,7 @@ L3:
 	goto L4
 L4:
 	;
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v24 = v23 + v18
 	v26 = v24 - int32(16)
 	v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 1))))
@@ -128,7 +128,7 @@ L5:
 L6:
 	;
 	v30 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 1))) = uint8(v30)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v24)))) = uint8(v30)
 	goto L9
 L7:
 	;
@@ -138,7 +138,7 @@ L8:
 	v43, v43__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v26, int32(0), v43, v43__h)
 	v49 = v20 + int32(1)
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 	if base.Ui32(v49) < base.Ui32(v50) {
 		v18 = v18 + int32(24)
 		v20 = v49
@@ -189,7 +189,7 @@ L15:
 L16:
 	;
 	v61 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 1))) = uint8(v61)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+128)) = uint8(v61)
 	goto L19
 L17:
 	;
@@ -199,7 +199,7 @@ L18:
 	return l0
 L19:
 	;
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4)))
+	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112))
 	F_my_free(m, v63)
 	mBase = m.M
 	v65 = m.ExcPending

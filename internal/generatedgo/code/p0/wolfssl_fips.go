@@ -21,7 +21,7 @@ func F_wolfSSL_FIPS_drbg_free(m *base.Module, l0 int32) {
 	if l0 != 0 {
 		v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4)))
 		if v4 == l0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997996, 0, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, _consts[119])) = int32(0)
 		} else {
 		}
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
@@ -34,7 +34,7 @@ func F_wolfSSL_FIPS_drbg_free(m *base.Module, l0 int32) {
 			} else {
 				v12 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v12
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v12
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v12
 				F_wolfSSL_Free(m, l0)
 				mBase = m.M
 				v17 = m.ExcPending
@@ -85,7 +85,7 @@ func F_wolfSSL_FIPS_drbg_instantiate(m *base.Module, l0 int32, l1 int32, l2 int3
 			if v16 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v13
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v13
 				if v13 == int32(0) {
 					v25 = v4
 				} else {
@@ -185,7 +185,7 @@ func F_wolfSSL_FIPS_drbg_reseed(m *base.Module, l0 int32, l1 int32, l2 int32) in
 						if v41 != 0 {
 							v69 = v36
 						} else {
-							v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 47, 8)))
+							v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+47))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 47, 8))) = v42
 							v44 = int32(32)
 							v48 = int32(16)

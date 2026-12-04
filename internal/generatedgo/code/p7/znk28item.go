@@ -93,7 +93,7 @@ func F__ZNK28Item_str_ascii_checksum_func2eqEPK4ItemRKNS0_9Eq_configE(m *base.Mo
 	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 14, 1))) = uint8(v11)
 	v13 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))) = uint8(v13)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = uint8(v13)
 	v17 = F__ZNK9Item_func2eqEPK4ItemRKNS0_9Eq_configE(m, l0, l1, v7+int32(12))
 	mBase = m.M
 	v20 = m.ExcPending

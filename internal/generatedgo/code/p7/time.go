@@ -42,10 +42,10 @@ func F_GetTime(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		} else {
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			v31 = v26 + v10*int32(10) - int32(480)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v31
-			v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 1))))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v31 + v33 - int32(48)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v8 + int32(2)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v31
+			v33 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v18)))))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v31 + v33 - int32(48)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v8 + int32(2)
 			v43 = int32(0)
 		}
 	}
@@ -97,23 +97,23 @@ func F_TIME_to_double(m *base.Module, l0 int32) float64 {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	switch v4 {
 	case 0:
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		return base.F64_convert_i32_u(v15 + (v16*int32(100) + v19*int32(10000)))
 	case 1:
-		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+		v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+		v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 		v28 = int32(100)
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v31 = int32(10000)
-		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+		v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v49 = base.I64_extend_i32_u(v26+(v27*v28+v30*v31)) + base.I64_extend_i32_u(v36+(v37*v28+v40*v31))*int64(1000000)
-		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		v55 = base.F64_add(base.F64_div(base.F64_convert_i32_u(v50), float64(1e+06)), base.F64_convert_i64_u(v49))
-		v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
+		v57 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+28)))
 		if v57 != 0 {
 			v58 = base.F64_neg(v55)
 		} else {
@@ -121,13 +121,13 @@ func F_TIME_to_double(m *base.Module, l0 int32) float64 {
 		}
 		return v58
 	case 2:
-		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v49 = base.I64_extend_i32_u(v5 + (v6*int32(100) + v9*int32(10000)))
-		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		v55 = base.F64_add(base.F64_div(base.F64_convert_i32_u(v50), float64(1e+06)), base.F64_convert_i64_u(v49))
-		v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
+		v57 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+28)))
 		if v57 != 0 {
 			v58 = base.F64_neg(v55)
 		} else {
@@ -136,9 +136,9 @@ func F_TIME_to_double(m *base.Module, l0 int32) float64 {
 		return v58
 	default:
 		v49 = int64(0)
-		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+		v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		v55 = base.F64_add(base.F64_div(base.F64_convert_i32_u(v50), float64(1e+06)), base.F64_convert_i64_u(v49))
-		v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
+		v57 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+28)))
 		if v57 != 0 {
 			v58 = base.F64_neg(v55)
 		} else {
@@ -157,7 +157,7 @@ func F_TIME_to_ulonglong_date(m *base.Module, l0 int32) int64 {
 	var v6 int32
 	_ = v6
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	return base.I64_extend_i32_u(v2 + (v3*int32(100) + v6*int32(10000)))
 }

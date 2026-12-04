@@ -19,10 +19,10 @@ func F__Z46create_table_set_open_action_and_adjust_tablesP3LEX(m *base.Module, l
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3328, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 616, 4))) = int32(2) - v5&int32(1)
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+132))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 368, 4)))
 	if v11 == int32(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 556, 4))) = int32(3)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+556)) = int32(3)
 	} else {
 	}
 	return

@@ -395,7 +395,7 @@ func F_wolfSSL_RAND_poll(m *base.Module) int32 {
 							if v56 != 0 {
 								v84 = v51
 							} else {
-								v57 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 47, 8)))
+								v57 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v31))+47))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 47, 8))) = v57
 								v59 = int32(32)
 								v63 = int32(16)

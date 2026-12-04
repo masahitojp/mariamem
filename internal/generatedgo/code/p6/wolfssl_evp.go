@@ -24,7 +24,7 @@ func F_wolfSSL_EVP_CIPHER_CTX_block_size(m *base.Module, l0 int32) int32 {
 		if base.B2i32(base.Ui32(int32(13)) <= base.Ui32(v6-int32(1)))&base.B2i32(base.Ui32(int32(2)) < base.Ui32(v6-int32(21))) != 0 {
 			v17 = v2
 		} else {
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v17 = v16
 		}
 	}
@@ -516,8 +516,8 @@ func F_wolfSSL_EVP_Digest(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 				if v81 == int32(0) {
 					v94 = v7
 				} else {
-					v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-					v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4)))
+					v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+					v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8))
 					v88 = F_wc_Hash_ex(m, v84, l0, l1, l2, v85, int32(0), int32(-2))
 					mBase = m.M
 					if v88 != 0 {
@@ -888,7 +888,7 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 					v24 = int32(128)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22+v18)), 0, 1))) = uint8(v24)
 					v27 = v18 + int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v27
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v27
 					if base.Ui32(int32(56)) <= base.Ui32(v18) {
 						if v18 == int32(63) {
 						} else {
@@ -898,11 +898,11 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 								base.MemoryFill(m, v27+v22, int32(0), v34)
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(64)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(64)
 						F_Transform_1(m, l0, v22)
 						mBase = m.M
 						v44 = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v44
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v44
 						v47 = v44
 					} else {
 						v47 = v27
@@ -916,18 +916,18 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 					v56 = int32(3)
 					v57 = v55 << (uint(v56) % 32)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4))) = v57
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v57
-					v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v57
+					v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 					v65 = v60<<(uint(v56)%32) | int32(base.Ui32(v55)>>(uint(int32(29))%32))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v65
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v65
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v65
 					F_Transform_1(m, l0, v22)
 					mBase = m.M
 					v69 = int32(76)
 					v71 = int32(0)
 					base.Simd_p_fx24(m, l0, l1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v71
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v71
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 					v77, v77__h = 0xefcdab8967452301, 0x1032547698badcfe
 					base.Simd_p_v128_store(m, l0, v69, v77, v77__h)
 					v82 = int32(0)
@@ -972,27 +972,27 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 					v107 = int32(16)
 					v110 = int32(-16711936)
 					v112 = int32(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(base.Ui32((v106^base.I32_rotr(v106, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v106, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(base.Ui32((v106^base.I32_rotr(v106, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v106, v112)
 					v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(base.Ui32((v118^base.I32_rotr(v118, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v118, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(base.Ui32((v118^base.I32_rotr(v118, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v118, v112)
 					v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(base.Ui32((v130^base.I32_rotr(v130, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v130, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(base.Ui32((v130^base.I32_rotr(v130, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v130, v112)
 					v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(base.Ui32((v142^base.I32_rotr(v142, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v142, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(base.Ui32((v142^base.I32_rotr(v142, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v142, v112)
 					v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(base.Ui32((v154^base.I32_rotr(v154, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v154, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(base.Ui32((v154^base.I32_rotr(v154, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v154, v112)
 					v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = int32(base.Ui32((v166^base.I32_rotr(v166, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v166, v112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int32(base.Ui32((v166^base.I32_rotr(v166, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v166, v112)
 					v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 					v188 = int32(base.Ui32((v178^base.I32_rotr(v178, v107))&v110)>>(uint(v112)%32)) ^ base.I32_rotr(v178, v112)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v188
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v188
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v188
-					v191 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8))) = v191
+					v191 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v191
 					v193 = int32(0)
 					base.Simd_p_fx0(m, l0, l1)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v193
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 8))) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = int64(0)
 					v202, v202__h = 0x367cd507c1059ed8, 0xf70e59393070dd17
 					base.Simd_p_v128_store(m, l0, v193, v202, v202__h)
 					v205, v205__h = 0x68581511ffc00b31, 0xbefa4fa464f98fa7
@@ -1052,27 +1052,27 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 					v256 = int32(16)
 					v259 = int32(-16711936)
 					v261 = int32(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(base.Ui32((v255^base.I32_rotr(v255, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v255, v261)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(base.Ui32((v255^base.I32_rotr(v255, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v255, v261)
 					v267 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = int32(base.Ui32((v267^base.I32_rotr(v267, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v267, v261)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int32(base.Ui32((v267^base.I32_rotr(v267, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v267, v261)
 					v279 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(base.Ui32((v279^base.I32_rotr(v279, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v279, v261)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(base.Ui32((v279^base.I32_rotr(v279, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v279, v261)
 					v291 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(base.Ui32((v291^base.I32_rotr(v291, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v291, v261)
-					v303 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(base.Ui32((v303^base.I32_rotr(v303, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v303, v261)
-					v315 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(base.Ui32((v315^base.I32_rotr(v315, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v315, v261)
-					v327 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(base.Ui32((v327^base.I32_rotr(v327, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v327, v261)
-					v339 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(base.Ui32((v339^base.I32_rotr(v339, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v339, v261)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(base.Ui32((v291^base.I32_rotr(v291, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v291, v261)
+					v303 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(base.Ui32((v303^base.I32_rotr(v303, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v303, v261)
+					v315 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(base.Ui32((v315^base.I32_rotr(v315, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v315, v261)
+					v327 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(base.Ui32((v327^base.I32_rotr(v327, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v327, v261)
+					v339 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(base.Ui32((v339^base.I32_rotr(v339, v256))&v259)>>(uint(v261)%32)) ^ base.I32_rotr(v339, v261)
 					v355 = int32(0)
 					v359, v359__h = 0x9b05688c510e527f, 0x5be0cd191f83d9ab
 					v362, v362__h = 0xbb67ae856a09e667, 0xa54ff53a3c6ef372
 					base.Simd_p_fx59(m, l0, l1, v359, v359__h, v362, v362__h)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v355
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 8))) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = int64(0)
 					v370 = v355
 				}
 			}
@@ -1257,8 +1257,8 @@ func F_wolfSSL_EVP_DigestFinal_Common(m *base.Module, l0 int32, l1 int32, l2 int
 				} else {
 					v575 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v575
-					v577 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8))) = v577
+					v577 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v577
 					v579 = int32(0)
 					v583, v583__h = 0x3f9d85a86a1d36c8, 0x1112e6ad91d692a1
 					v586, v586__h = 0xf6d2b697bd44da8, 0x77e36f7304c48942
@@ -1846,7 +1846,7 @@ L23:
 L24:
 	;
 	v180 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8812339, 0, 1))))
-	v181 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v181 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v181 == int32(0) {
 		v204 = v180
 		v205 = v181
@@ -1910,7 +1910,7 @@ L32:
 L33:
 	;
 	v134 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819077, 0, 1))))
-	v135 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v135 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v135 == int32(0) {
 		v158 = v134
 		v159 = v135
@@ -1999,7 +1999,7 @@ L48:
 	v164, v164__h = 0xefcdab8967452301, 0x1032547698badcfe
 	v165 = int32(76)
 	base.Simd_p_v128_store(m, l0, v165, v164, v164__h)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 8))) = int64(3285377520)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+92)) = int64(3285377520)
 	v169 = int32(0)
 	base.MemoryFill(m, l0, v169, v165)
 	v173 = v169
@@ -2070,7 +2070,7 @@ L58:
 L59:
 	;
 	v229 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814951, 0, 1))))
-	v230 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v230 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v230 == int32(0) {
 		v253 = v229
 		v254 = v230
@@ -2165,7 +2165,7 @@ L73:
 L74:
 	;
 	v278 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814540, 0, 1))))
-	v279 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v279 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v279 == int32(0) {
 		v302 = v278
 		v303 = v279
@@ -2260,7 +2260,7 @@ L88:
 L89:
 	;
 	v337 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814979, 0, 1))))
-	v338 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v338 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v338 == int32(0) {
 		v361 = v337
 		v362 = v338
@@ -2289,8 +2289,8 @@ L93:
 	v319, v319__h = 0xcbbb9d5dc1059ed8, 0x629a292a367cd507
 	v320 = int32(0)
 	base.Simd_p_v128_store(m, l0, v320, v319, v319__h)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 192, 4))) = v320
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 216, 4))) = v320
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+192)) = v320
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+216)) = v320
 	v326, v326__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, l0, int32(200), v326, v326__h)
 	v330 = v320
@@ -2361,7 +2361,7 @@ L103:
 L104:
 	;
 	v397 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8812438, 0, 1))))
-	v398 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v398 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v398 == int32(0) {
 		v421 = v397
 		v422 = v398
@@ -2461,7 +2461,7 @@ L118:
 L119:
 	;
 	v457 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817854, 0, 1))))
-	v458 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v458 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v458 == int32(0) {
 		v481 = v457
 		v482 = v458
@@ -2561,7 +2561,7 @@ L133:
 L134:
 	;
 	v517 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8813334, 0, 1))))
-	v518 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v518 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v518 == int32(0) {
 		v541 = v517
 		v542 = v518
@@ -2661,7 +2661,7 @@ L148:
 L149:
 	;
 	v563 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 4))) = v563
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552)) = v563
 	return v563
 L150:
 	;
@@ -2678,9 +2678,9 @@ L153:
 	v549, v549__h = 0xefcdab8967452301, 0x1032547698badcfe
 	base.Simd_p_v128_store(m, l0, int32(76), v549, v549__h)
 	v552 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v552
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v552
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92)) = v552
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v552
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 	v559 = v552
 	goto L150
 }
@@ -2854,7 +2854,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 		} else {
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 560, 4)))
 			if v18 != 0 {
-				v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))))
+				v19 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)))
 				v23 = (v19 - int32(3)) & int32(255)
 				if base.Ui32(v23) <= base.Ui32(int32(5)) {
 					v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23+int32(15930312))), 0, 1))))
@@ -2862,7 +2862,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 				} else {
 					v29 = v4
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = v29
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12)) = v29
 				if base.Ui32(v29) < base.Ui32(l2) {
 					v268 = v4
 					m.G0 = v11 + int32(96)
@@ -2879,7 +2879,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 							m.G0 = v11 + int32(96)
 							return v268
 						} else {
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 560, 4)))
+							v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+560))
 							if v44 != 0 {
 								if int32(0) < l2 {
 									v47 = int32(0)
@@ -2974,12 +2974,12 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 								m.G0 = v11 + int32(96)
 								return v268
 							} else {
-								v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 556, 4)))
+								v134 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+556))
 								v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 0, 4)))
 								v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 4, 4)))
 								switch v136 - int32(16) {
 								case 0:
-									v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 4)))
+									v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 									v141 = v139 - int32(3)
 									if base.Ui32(int32(14)) < base.Ui32(v141) {
 										v268 = v4
@@ -3107,7 +3107,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 												m.G0 = v11 + int32(96)
 												return v268
 											} else {
-												v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+												v242 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 												v243 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 24, 4)))
 												v244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 12, 4)))
 												v246 = F_wolfSSL_RSA_verify_mgf(m, v237, v11+int32(16), v242, l1, l2, v243, v244, v237, int32(-1))
@@ -3139,8 +3139,8 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 											m.G0 = v11 + int32(96)
 											return v268
 										} else {
-											v257 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
-											v258 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 556, 4)))
+											v257 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
+											v258 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+556))
 											v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v258)), 0, 4)))
 											v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 28, 4)))
 											v261 = F_wolfSSL_ECDSA_do_verify(m, v11+int32(16), v257, v251, v260)
@@ -3179,7 +3179,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 						m.G0 = v11 + int32(96)
 						return v268
 					} else {
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 560, 4)))
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+560))
 						if v44 != 0 {
 							if int32(0) < l2 {
 								v47 = int32(0)
@@ -3274,12 +3274,12 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 							m.G0 = v11 + int32(96)
 							return v268
 						} else {
-							v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 556, 4)))
+							v134 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+556))
 							v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 0, 4)))
 							v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 4, 4)))
 							switch v136 - int32(16) {
 							case 0:
-								v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 4)))
+								v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 								v141 = v139 - int32(3)
 								if base.Ui32(int32(14)) < base.Ui32(v141) {
 									v268 = v4
@@ -3407,7 +3407,7 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 											m.G0 = v11 + int32(96)
 											return v268
 										} else {
-											v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+											v242 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 											v243 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 24, 4)))
 											v244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 12, 4)))
 											v246 = F_wolfSSL_RSA_verify_mgf(m, v237, v11+int32(16), v242, l1, l2, v243, v244, v237, int32(-1))
@@ -3439,8 +3439,8 @@ func F_wolfSSL_EVP_DigestVerifyFinal(m *base.Module, l0 int32, l1 int32, l2 int3
 										m.G0 = v11 + int32(96)
 										return v268
 									} else {
-										v257 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
-										v258 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 556, 4)))
+										v257 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
+										v258 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+556))
 										v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v258)), 0, 4)))
 										v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 28, 4)))
 										v261 = F_wolfSSL_ECDSA_do_verify(m, v11+int32(16), v257, v251, v260)
@@ -3647,7 +3647,7 @@ func F_wolfSSL_EVP_MD_CTX_block_size(m *base.Module, l0 int32) int32 {
 			}
 			return v44
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 			v48 = v46 - int32(3)
 			if base.Ui32(int32(14)) < base.Ui32(v48) {
 				v57 = v2
@@ -3960,13 +3960,13 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 560, 4)))
 								if v53 != 0 {
 									v54 = int32(0)
-									v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 544, 4)))
+									v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+544))
 									v58 = F_wc_HmacInit(m, l0, v56, v54)
 									mBase = m.M
 									if v58 != 0 {
 										v103 = v54
 									} else {
-										v59 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+										v59 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 										switch v59 - int32(3) {
 										case 0:
 											v62 = F_wc_Md5Copy(m, l1, l0)
@@ -3986,9 +3986,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4010,9 +4010,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4034,9 +4034,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4058,9 +4058,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4082,9 +4082,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4106,9 +4106,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 												v93 = int32(480)
 												v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-												v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+												v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-												v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+												v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 												v103 = int32(1)
 											}
@@ -4118,7 +4118,7 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									}
 									return v103
 								} else {
-									v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 552, 4)))
+									v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+552))
 									switch v106 - int32(3) {
 									case 0:
 										v110 = int32(-173)
@@ -4352,13 +4352,13 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 560, 4)))
 					if v53 != 0 {
 						v54 = int32(0)
-						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 544, 4)))
+						v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+544))
 						v58 = F_wc_HmacInit(m, l0, v56, v54)
 						mBase = m.M
 						if v58 != 0 {
 							v103 = v54
 						} else {
-							v59 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+							v59 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 							switch v59 - int32(3) {
 							case 0:
 								v62 = F_wc_Md5Copy(m, l1, l0)
@@ -4378,9 +4378,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4402,9 +4402,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4426,9 +4426,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4450,9 +4450,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4474,9 +4474,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4498,9 +4498,9 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 									v93 = int32(480)
 									v82, v82__h, v86, v86__h, v90, v90__h, v94, v94__h = base.Simd_p_fx19(m, l1, v81, l0, v85, v89, v93)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v56
-									v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+									v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v98)
-									v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
+									v100 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v100)
 									v103 = int32(1)
 								}
@@ -4510,7 +4510,7 @@ func F_wolfSSL_EVP_MD_CTX_copy_ex(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 						return v103
 					} else {
-						v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 552, 4)))
+						v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+552))
 						switch v106 - int32(3) {
 						case 0:
 							v110 = int32(-173)
@@ -5069,7 +5069,7 @@ L11:
 L12:
 	;
 	v45 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8819077, 0, 1))))
-	v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v46 == int32(0) {
 		v69 = v45
 		v70 = v46
@@ -5134,7 +5134,7 @@ L20:
 L21:
 	;
 	v79 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8800273, 0, 1))))
-	v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v80 == int32(0) {
 		v103 = v79
 		v104 = v80
@@ -5199,7 +5199,7 @@ L29:
 L30:
 	;
 	v113 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814951, 0, 1))))
-	v114 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v114 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v114 == int32(0) {
 		v137 = v113
 		v138 = v114
@@ -5264,7 +5264,7 @@ L38:
 L39:
 	;
 	v147 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8812339, 0, 1))))
-	v148 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v148 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v148 == int32(0) {
 		v171 = v147
 		v172 = v148
@@ -5329,7 +5329,7 @@ L47:
 L48:
 	;
 	v181 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814540, 0, 1))))
-	v182 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v182 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v182 == int32(0) {
 		v205 = v181
 		v206 = v182
@@ -5394,7 +5394,7 @@ L56:
 L57:
 	;
 	v215 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817854, 0, 1))))
-	v216 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v216 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v216 == int32(0) {
 		v239 = v215
 		v240 = v216
@@ -5459,7 +5459,7 @@ L65:
 L66:
 	;
 	v249 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814979, 0, 1))))
-	v250 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v250 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v250 == int32(0) {
 		v273 = v249
 		v274 = v250
@@ -5524,7 +5524,7 @@ L74:
 L75:
 	;
 	v283 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8812438, 0, 1))))
-	v284 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v284 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v284 == int32(0) {
 		v307 = v283
 		v308 = v284
@@ -5589,7 +5589,7 @@ L83:
 L84:
 	;
 	v317 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814970, 0, 1))))
-	v318 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v318 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v318 == int32(0) {
 		v341 = v317
 		v342 = v318
@@ -5654,7 +5654,7 @@ L92:
 L93:
 	;
 	v351 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8812429, 0, 1))))
-	v352 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v352 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v352 == int32(0) {
 		v375 = v351
 		v376 = v352
@@ -5719,7 +5719,7 @@ L101:
 L102:
 	;
 	v385 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8814559, 0, 1))))
-	v386 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v386 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v386 == int32(0) {
 		v409 = v385
 		v410 = v386
@@ -5784,7 +5784,7 @@ L110:
 L111:
 	;
 	v417 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8817875, 0, 1))))
-	v418 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))))
+	v418 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))))
 	if v418 == int32(0) {
 		v441 = v417
 		v442 = v418
@@ -5922,18 +5922,18 @@ func F_wolfSSL_EVP_PKEY_CTX_add1_hkdf_info(m *base.Module, l0 int32, l1 int32, l
 								if v29 == int32(0) {
 									v49 = int32(0)
 								} else {
-									v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+									v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 72, 4))) = v29
 									if l2 != 0 {
-										v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 72, 4)))
 										v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 76, 4)))
 										base.MemoryCopy(m, v38+v39, l1, l2)
 									} else {
 									}
-									v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+									v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 									v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 76, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 76, 4))) = v44 + l2
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+76)) = v44 + l2
 									v49 = int32(1)
 								}
 								return v49
@@ -5997,30 +5997,30 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 			if v10 == int32(0) {
 				v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
 				v26 = v24 & int32(247)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v26)
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v26)
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 				if v28 == int32(0) {
 					v40 = v26
 					v42 = v40 & int32(254)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+					v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 					if v44 == int32(0) {
 						v56 = v42
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 						v60 = int32(1)
 						v64 = v56&int32(252) | v60
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 						v66 = v60
 						return v66
 					} else {
 						if v40&int32(2) == int32(0) {
 							v56 = v42
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 							v60 = int32(1)
 							v64 = v56&int32(252) | v60
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 							v66 = v60
 							return v66
 						} else {
@@ -6030,14 +6030,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 							if v52 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-								v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+								v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 								v56 = v55
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							}
@@ -6047,25 +6047,25 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 					if v24&int32(1) == int32(0) {
 						v40 = v26
 						v42 = v40 & int32(254)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 						if v44 == int32(0) {
 							v56 = v42
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 							v60 = int32(1)
 							v64 = v56&int32(252) | v60
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 							v66 = v60
 							return v66
 						} else {
 							if v40&int32(2) == int32(0) {
 								v56 = v42
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							} else {
@@ -6075,14 +6075,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 								if v52 != 0 {
 									return int32(0)
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-									v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+									v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 									v56 = v55
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								}
@@ -6095,29 +6095,29 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 						if v36 != 0 {
 							return int32(0)
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(0)
-							v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(0)
+							v39 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 							v40 = v39
 							v42 = v40 & int32(254)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+							v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 							if v44 == int32(0) {
 								v56 = v42
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							} else {
 								if v40&int32(2) == int32(0) {
 									v56 = v42
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								} else {
@@ -6127,14 +6127,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 									if v52 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-										v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+										v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 										v56 = v55
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									}
@@ -6148,30 +6148,30 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 				if v13&int32(8) == int32(0) {
 					v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
 					v26 = v24 & int32(247)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v26)
-					v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v26)
+					v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 					if v28 == int32(0) {
 						v40 = v26
 						v42 = v40 & int32(254)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 						if v44 == int32(0) {
 							v56 = v42
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 							v60 = int32(1)
 							v64 = v56&int32(252) | v60
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 							v66 = v60
 							return v66
 						} else {
 							if v40&int32(2) == int32(0) {
 								v56 = v42
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							} else {
@@ -6181,14 +6181,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 								if v52 != 0 {
 									return int32(0)
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-									v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+									v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 									v56 = v55
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								}
@@ -6198,25 +6198,25 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 						if v24&int32(1) == int32(0) {
 							v40 = v26
 							v42 = v40 & int32(254)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+							v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 							if v44 == int32(0) {
 								v56 = v42
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							} else {
 								if v40&int32(2) == int32(0) {
 									v56 = v42
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								} else {
@@ -6226,14 +6226,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 									if v52 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-										v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+										v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 										v56 = v55
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									}
@@ -6246,29 +6246,29 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 							if v36 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(0)
-								v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(0)
+								v39 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 								v40 = v39
 								v42 = v40 & int32(254)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-								v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+								v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 								if v44 == int32(0) {
 									v56 = v42
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								} else {
 									if v40&int32(2) == int32(0) {
 										v56 = v42
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									} else {
@@ -6278,14 +6278,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 										if v52 != 0 {
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-											v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+											v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 											v56 = v55
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 											v60 = int32(1)
 											v64 = v56&int32(252) | v60
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 											v66 = v60
 											return v66
 										}
@@ -6301,33 +6301,33 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 					if v21 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(0)
 						v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
 						v26 = v24 & int32(247)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v26)
-						v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v26)
+						v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 						if v28 == int32(0) {
 							v40 = v26
 							v42 = v40 & int32(254)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+							v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 							if v44 == int32(0) {
 								v56 = v42
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 								v60 = int32(1)
 								v64 = v56&int32(252) | v60
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 								v66 = v60
 								return v66
 							} else {
 								if v40&int32(2) == int32(0) {
 									v56 = v42
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								} else {
@@ -6337,14 +6337,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 									if v52 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-										v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+										v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 										v56 = v55
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									}
@@ -6354,25 +6354,25 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 							if v24&int32(1) == int32(0) {
 								v40 = v26
 								v42 = v40 & int32(254)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-								v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+								v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 								if v44 == int32(0) {
 									v56 = v42
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 									v60 = int32(1)
 									v64 = v56&int32(252) | v60
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 									v66 = v60
 									return v66
 								} else {
 									if v40&int32(2) == int32(0) {
 										v56 = v42
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									} else {
@@ -6382,14 +6382,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 										if v52 != 0 {
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-											v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+											v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 											v56 = v55
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 											v60 = int32(1)
 											v64 = v56&int32(252) | v60
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 											v66 = v60
 											return v66
 										}
@@ -6402,29 +6402,29 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 								if v36 != 0 {
 									return int32(0)
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(0)
-									v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(0)
+									v39 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 									v40 = v39
 									v42 = v40 & int32(254)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v42)
-									v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v42)
+									v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 									if v44 == int32(0) {
 										v56 = v42
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 										v60 = int32(1)
 										v64 = v56&int32(252) | v60
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 										v66 = v60
 										return v66
 									} else {
 										if v40&int32(2) == int32(0) {
 											v56 = v42
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 											v60 = int32(1)
 											v64 = v56&int32(252) | v60
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 											v66 = v60
 											return v66
 										} else {
@@ -6434,14 +6434,14 @@ func F_wolfSSL_EVP_PKEY_assign_DH(m *base.Module, l0 int32, l1 int32) int32 {
 											if v52 != 0 {
 												return int32(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(0)
-												v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int32(0)
+												v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)))
 												v56 = v55
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = l1
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(28)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = l1
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(28)
 												v60 = int32(1)
 												v64 = v56&int32(252) | v60
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 90, 1))) = uint8(v64)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+90)) = uint8(v64)
 												v66 = v60
 												return v66
 											}
@@ -6619,7 +6619,7 @@ L9:
 	goto L10
 L10:
 	;
-	v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4)))
+	v127 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36))
 	if v127 == int32(0) {
 		goto L66
 	} else {
@@ -6635,7 +6635,7 @@ L11:
 	}
 L12:
 	;
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 	if v23 == int32(0) {
 		goto L19
 	} else {
@@ -6643,7 +6643,7 @@ L12:
 	}
 L13:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36))
 	if v20 != 0 {
 		goto L12
 	} else {
@@ -6662,7 +6662,7 @@ L16:
 L17:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 16488, 4))) = int32(0)
-	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4)))
+	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8))
 	if v51 != 0 {
 		goto L26
 	} else {
@@ -6675,7 +6675,7 @@ L18:
 	goto L11
 L19:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4))
 	if v33 == int32(0) {
 		goto L17
 	} else {
@@ -6734,7 +6734,7 @@ L27:
 	goto L28
 L28:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 	if v62 == int32(0) {
 		goto L34
 	} else {
@@ -6742,7 +6742,7 @@ L28:
 	}
 L29:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 16488, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+uint64(_consts[103]))) = int32(1)
 	goto L28
 L30:
 	;
@@ -6765,7 +6765,7 @@ L33:
 	goto L32
 L34:
 	;
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16))
 	if v73 == int32(0) {
 		goto L40
 	} else {
@@ -6800,7 +6800,7 @@ L39:
 	goto L38
 L40:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20))
 	if v84 == int32(0) {
 		goto L46
 	} else {
@@ -6835,7 +6835,7 @@ L45:
 	goto L44
 L46:
 	;
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4)))
+	v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24))
 	if v95 == int32(0) {
 		goto L52
 	} else {
@@ -6870,7 +6870,7 @@ L51:
 	goto L50
 L52:
 	;
-	v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
+	v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+28))
 	if v106 == int32(0) {
 		goto L58
 	} else {
@@ -6905,10 +6905,10 @@ L57:
 	goto L56
 L58:
 	;
-	v117 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 1))))
+	v117 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+56)))
 	v118 = int32(1)
 	v119 = v117 | v118
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 1))) = uint8(v119)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = uint8(v119)
 	v124 = v118
 	goto L11
 L59:
@@ -7061,7 +7061,7 @@ func F_wolfSSL_EVP_PKEY_get1_RSA(m *base.Module, l0 int32) int32 {
 			v16 = v2
 		} else {
 			v13 = base.AtomicRmwAdd32(m, v6+int32(44), int32(0), int32(1))
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			v16 = v14
 		}
 	}
@@ -7267,7 +7267,7 @@ L12:
 	goto L10
 L13:
 	;
-	v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v43 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	switch v43 - int32(68) {
 	case 0:
 		goto L15
@@ -7279,7 +7279,7 @@ L13:
 L14:
 	;
 	v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8799197, 0, 1))))
-	v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
+	v62 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v62 == int32(0) {
 		v85 = v61
 		v86 = v62
@@ -7527,8 +7527,8 @@ func F_wolfSSL_EVP_PKEY_new_mac_key(m *base.Module, l0 int32, l1 int32, l2 int32
 											base.MemoryCopy(m, v40, l2, l3)
 										}
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = l3
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 8))) = int64(3672197038935)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = l3
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int64(3672197038935)
 									v58 = v13
 									return v58
 								} else {
@@ -7540,8 +7540,8 @@ func F_wolfSSL_EVP_PKEY_new_mac_key(m *base.Module, l0 int32, l1 int32, l2 int32
 												base.MemoryCopy(m, v40, l2, l3)
 											}
 										}
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = l3
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 8))) = int64(3672197038935)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = l3
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int64(3672197038935)
 										v58 = v13
 										return v58
 									} else {
@@ -7679,7 +7679,7 @@ func F_wolfSSL_EVP_SignInit_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int
 													v81 = base.B2i32(v75 == int32(0))
 												} else {
 													v78 = int32(0)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 552, 4))) = v78
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552)) = v78
 													v81 = v78
 												}
 											}

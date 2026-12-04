@@ -65,7 +65,7 @@ func F__ZThn80_NK10Item_param16const_ptr_doubleEv(m *base.Module, l0 int32) int3
 				v41 = v2
 				return v41
 			} else {
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 56, 4)))
 				v35 = m.T0[v34].(func(*base.Module, int32) int32)(m, v32)

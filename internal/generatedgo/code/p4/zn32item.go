@@ -75,10 +75,10 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 	v8 = v6 - int32(112)
 	m.G0 = v8
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(18521900)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(18521900)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 2))) = uint16(v4)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(343597383680)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v8 + int32(30)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(343597383680)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = v8 + int32(30)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
 	v22 = F__ZNK12Item_splocal12get_variableEP11sp_rcontext(m, l0, v21)
 	mBase = m.M
@@ -91,8 +91,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 		v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 		if v49 == int32(1) {
 			v52 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-			v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+			v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 			F_my_free(m, v54)
 			mBase = m.M
 			v56 = m.ExcPending
@@ -138,8 +138,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 				v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 				if v49 == int32(1) {
 					v52 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-					v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+					v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 					F_my_free(m, v54)
 					mBase = m.M
 					v56 = m.ExcPending
@@ -189,8 +189,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 					v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 					if v49 == int32(1) {
 						v52 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 						F_my_free(m, v54)
 						mBase = m.M
 						v56 = m.ExcPending
@@ -237,8 +237,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 						v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 						if v49 == int32(1) {
 							v52 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 							F_my_free(m, v54)
 							mBase = m.M
 							v56 = m.ExcPending
@@ -272,11 +272,11 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 							return int32(0)
 						}
 					} else {
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)))
 						if v66 == int32(1) {
 							v69 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v69)
-							v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v69)
+							v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 							F_my_free(m, v71)
 							mBase = m.M
 							v73 = m.ExcPending
@@ -321,8 +321,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 				v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 				if v49 == int32(1) {
 					v52 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-					v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+					v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 					F_my_free(m, v54)
 					mBase = m.M
 					v56 = m.ExcPending
@@ -369,8 +369,8 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 					v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
 					if v49 == int32(1) {
 						v52 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v52)
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v52)
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 						F_my_free(m, v54)
 						mBase = m.M
 						v56 = m.ExcPending
@@ -404,11 +404,11 @@ func F__ZN32Item_splocal_assoc_array_element14this_item_addrEP3THDPP4Item(m *bas
 						return int32(0)
 					}
 				} else {
-					v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))))
+					v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)))
 					if v66 == int32(1) {
 						v69 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 1))) = uint8(v69)
-						v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = uint8(v69)
+						v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 						F_my_free(m, v71)
 						mBase = m.M
 						v73 = m.ExcPending

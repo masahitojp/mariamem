@@ -44,7 +44,7 @@ func F__ZNSt3__217__assoc_sub_state4waitEv(m *base.Module, l0 int32) {
 	v9 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))) = uint8(v9)
 	v12 = l0 + int32(12)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v12
 	F__ZNSt3__25mutex4lockEv(m, v12)
 	mBase = m.M
 	v15 = m.ExcPending
@@ -70,7 +70,7 @@ L3:
 	return
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v16 & int32(-13)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v16 & int32(-13)
 	F__ZNSt3__25mutex6unlockEv(m, v12)
 	mBase = m.M
 	v52 = m.ExcPending
@@ -91,7 +91,7 @@ L6:
 	goto L7
 L7:
 	;
-	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
+	v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8))
 	F__ZNSt3__25mutex6unlockEv(m, v45)
 	mBase = m.M
 	v47 = m.ExcPending
@@ -115,7 +115,7 @@ L9:
 	}
 L10:
 	;
-	v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))))
+	v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+12)))
 	if v38 != int32(1) {
 		goto L3
 	} else {
@@ -123,7 +123,7 @@ L10:
 	}
 L11:
 	;
-	v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
+	v33 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+84)))
 	if v33&int32(4) == int32(0) {
 		goto L9
 	} else {
@@ -140,7 +140,7 @@ L14:
 	goto L3
 L15:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 12, 4)))
 	m.T0[v54].(func(*base.Module, int32))(m, l0)
 	mBase = m.M

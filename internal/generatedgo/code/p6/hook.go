@@ -16,7 +16,7 @@ func F_write_hook_for_undo(m *base.Module, l0 int32, l1 int32) int32 {
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 8))) = v5
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 8)))
 	if v7&int64(72057594037927935) == int64(0) {
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 8))) = v5 | v7
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = v5 | v7
 	} else {
 	}
 	return int32(0)
@@ -65,32 +65,32 @@ func F_write_hook_for_undo_bulk_insert(m *base.Module, l0 int32, l1 int32, l2 in
 	v10, v10__h = 0x0, 0x0
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 336, 4))) = v8
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 192, 8))) = v6
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+192)) = v6
 	base.Simd_p_v128_store(m, v11, int32(24), v10, v10__h)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 64, 8))) = v6
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 328, 8))) = int64(65535)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+64)) = v6
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+328)) = int64(65535)
 	v23 = int64(-1)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 200, 8))) = v23
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 72, 4))) = v8
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+200)) = v23
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+72)) = v8
 	base.Simd_p_v128_store(m, v11, int32(40), v10, v10__h)
 	v29 = int32(1)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 1534, 2))) = uint16(v29)
-	v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 784, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 56, 8))) = v31
+	v31 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+784))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+56)) = v31
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
-	v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 72, 8)))
+	v34 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+72))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 48, 8))) = v34
 	base.Simd_p_fx647(m, v33, v11, v10, v10__h)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 264, 8))) = v23
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 892, 4)))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+264)) = v23
+	v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+892))
 	if v46 != 0 {
 		v48 = int32(0)
 		v50 = v8
 		for {
-			v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 260, 4)))
+			v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+260))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+v50)), 0, 8))) = int64(-1)
 			v59 = v48 + int32(1)
-			v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 892, 4)))
+			v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+892))
 			if base.Ui32(v59) < base.Ui32(v60) {
 				v48 = v59
 				v50 = v50 + int32(8)
@@ -106,7 +106,7 @@ func F_write_hook_for_undo_bulk_insert(m *base.Module, l0 int32, l1 int32, l2 in
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8))) = v66
 	v68 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8)))
 	if v68&int64(72057594037927935) == int64(0) {
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 8))) = v66 | v68
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v66 | v68
 	} else {
 	}
 	return int32(0)

@@ -3451,7 +3451,7 @@ L38:
 L39:
 	;
 	v468 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
-	v469 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v469 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	if v468 != v469 {
 		v941 = v468
 		v947 = v469
@@ -4046,8 +4046,8 @@ L119:
 	goto L117
 L120:
 	;
-	v937 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
-	v938 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v937 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
+	v938 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	if v937 != v938 {
 		v941 = v937
 		v947 = v938

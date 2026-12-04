@@ -75,9 +75,9 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 		if v26 != 0 {
 			return
 		} else {
-			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v28 = v27 + v20
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			if base.Ui32(v29) < base.Ui32(v28) {
 				v95 = F__ZN3fmt3v126detail14format_decimalIcjNS0_14basic_appenderIcEETnNSt3__29enable_ifIXntsr3std10is_pointerINS5_9remove_cvINS5_16remove_referenceIT1_E4typeEE4typeEEE5valueEiE4typeELi0EEES9_S9_T0_i(m, l0, l1, v20)
 				mBase = m.M
@@ -90,8 +90,8 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 			} else {
 				v31 = v28
 				v32 = v27
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v31
-				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v31
+				v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				if v34 == int32(0) {
 					v95 = F__ZN3fmt3v126detail14format_decimalIcjNS0_14basic_appenderIcEETnNSt3__29enable_ifIXntsr3std10is_pointerINS5_9remove_cvINS5_16remove_referenceIT1_E4typeEE4typeEEE5valueEiE4typeELi0EEES9_S9_T0_i(m, l0, l1, v20)
 					mBase = m.M
@@ -147,8 +147,8 @@ func F__ZN3fmt3v126detail5writeIcNS0_14basic_appenderIcEEjTnNSt3__29enable_ifIXa
 	} else {
 		v31 = v21
 		v32 = v7
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v31
-		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v31
+		v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		if v34 == int32(0) {
 			v95 = F__ZN3fmt3v126detail14format_decimalIcjNS0_14basic_appenderIcEETnNSt3__29enable_ifIXntsr3std10is_pointerINS5_9remove_cvINS5_16remove_referenceIT1_E4typeEE4typeEEE5valueEiE4typeELi0EEES9_S9_T0_i(m, l0, l1, v20)
 			mBase = m.M

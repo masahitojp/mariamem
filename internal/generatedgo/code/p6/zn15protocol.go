@@ -50,9 +50,9 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 	var v33 int32
 	_ = v33
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v6 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v6 + int32(1)
 	if l4 == int32(0) {
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 		v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
 		mBase = m.M
@@ -64,7 +64,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 		}
 	} else {
 		if l4 == int32(18521900) {
-			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 			v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
 			mBase = m.M
@@ -76,7 +76,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 			}
 		} else {
 			if l3 == int32(18521900) {
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 				v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
 				mBase = m.M
@@ -91,7 +91,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3+v16)), 0, 4)))
 				v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+v16)), 0, 4)))
 				if v18 == v21 {
-					v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4)))
 					v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, l1, l2)
 					mBase = m.M
@@ -102,7 +102,7 @@ func F__ZN15Protocol_binary9store_strEPKcmPK15charset_info_stS4_(m *base.Module,
 						return v32
 					}
 				} else {
-					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
 					v25 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, l1, l2, l3, l4)
 					mBase = m.M

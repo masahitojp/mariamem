@@ -115,7 +115,7 @@ L4:
 	}
 L5:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 	if v28 == int32(0) {
 		goto L3

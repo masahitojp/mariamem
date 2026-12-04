@@ -15,7 +15,7 @@ func F_InitSSL_Method(m *base.Module, l0 int32, l1 int32) {
 	v3 = int32(1)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))) = uint16(v3)
 	v5 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 2))))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 2))) = uint16(v5)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0)))) = uint16(v5)
 	return
 }
 func F_IsAtLeastTLSv1_2(m *base.Module, l0 int32) int32 {

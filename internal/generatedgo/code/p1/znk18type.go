@@ -67,16 +67,16 @@ func F__ZNK18Type_handler_float14Item_get_cacheEP3THDPK4Item(m *base.Module, l0 
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 80, 4))) = int32(18769836)
 			v20 = int64(0)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 96, 8))) = v20
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(16303096)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 84, 8))) = v20
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16303096)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+84)) = v20
 			v26 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 92, 1))) = uint8(v26)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+92)) = uint8(v26)
 			v28 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 104, 1))) = uint8(v28)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 74, 1))) = uint8(v28)
-			v32 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 68, 2))))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+74)) = uint8(v28)
+			v32 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v17))+68)))
 			v36 = v32&int32(65530) | v28
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 68, 2))) = uint16(v36)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v17))+68)) = uint16(v36)
 			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16303156, 0, 4)))
 			m.T0[v39].(func(*base.Module, int32))(m, v17)
 			mBase = m.M
@@ -100,7 +100,7 @@ func F__ZNK18Type_handler_float14Item_get_cacheEP3THDPK4Item(m *base.Module, l0 
 				return int32(0)
 			} else {
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 112, 8))) = int64(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(16311556)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16311556)
 				return v7
 			}
 		} else {
@@ -142,7 +142,7 @@ func F__ZNK18Type_handler_float35Item_func_hybrid_field_type_val_strEP27Item_fun
 			v20 = int32(0)
 			return v20
 		} else {
-			v15 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 2))))
+			v15 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+8)))
 			v18 = F__ZN6String18set_real_with_typeEdjPK15charset_info_st16my_gcvt_arg_type(m, l2, base.F64_promote_f32(base.F32_demote_f64(v7)), v15, int32(18522012), int32(0))
 			mBase = m.M
 			v19 = m.ExcPending

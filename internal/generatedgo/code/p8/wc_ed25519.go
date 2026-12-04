@@ -275,10 +275,10 @@ func F_wc_ed25519_make_public(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 							} else {
 								v173 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 1))))
 								v175 = v173 & int32(248)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 1))) = uint8(v175)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint8(v175)
 								v177 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 31, 1))))
 								v181 = v177&int32(63) | int32(64)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 31, 1))) = uint8(v181)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+31)) = uint8(v181)
 								v184 = v8 - int32(-64)
 								F_ge_scalarmult_base(m, v184, v8)
 								mBase = m.M
@@ -300,11 +300,11 @@ func F_wc_ed25519_make_public(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 								mBase = m.M
 								v214 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 31, 1))))
 								v215 = v211<<(uint(int32(7))%32) ^ v214
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 31, 1))) = uint8(v215)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+31)) = uint8(v215)
 								m.G0 = v191 + v190
-								v220 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
+								v220 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)))
 								v222 = v220 | int32(2)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))) = uint8(v222)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = uint8(v222)
 								v225 = int32(0)
 							}
 						}

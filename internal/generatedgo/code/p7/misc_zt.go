@@ -44,7 +44,7 @@ func F__ZThn144_N27Item_func_assoc_array_countD0Ev(m *base.Module, l0 int32) {
 	if v10 == int32(1) {
 		v13 = m.G0
 		v14 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))) = uint8(v14)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9)))) = uint8(v14)
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(112))), 0, 4)))
 		F_my_free(m, v18)
 		mBase = m.M
@@ -100,22 +100,22 @@ func F__ZThn200_N3THD9exit_condEPK19PSI_stage_info_nonePKcS4_i(m *base.Module, l
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 92, 4)))
 	v8 = F___pthread_mutex_unlock(m, v7)
 	mBase = m.M
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7196, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[435])))
 	v12 = F___pthread_mutex_lock(m, v9+int32(56))
 	mBase = m.M
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7196, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[435])))
 	v14 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 92, 4))) = v14
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7196, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[435])))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 96, 4))) = v14
 	if l1 != 0 {
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 6968, 4))) = v19
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1168]))) = v19
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 6964, 4))) = v21
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1169]))) = v21
 	} else {
 	}
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7196, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[435])))
 	v26 = F___pthread_mutex_unlock(m, v23+int32(56))
 	mBase = m.M
 	return
@@ -174,8 +174,8 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 184, 1))))
 	if v5 == int32(1) {
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 184, 1))) = uint8(v8)
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+184)) = uint8(v8)
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
 		F_my_free(m, v10)
 		mBase = m.M
 		v12 = m.ExcPending
@@ -193,11 +193,11 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))))
+			v19 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+160)))
 			if v19 == int32(1) {
 				v22 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))) = uint8(v22)
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = uint8(v22)
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
 				F_my_free(m, v24)
 				mBase = m.M
 				v26 = m.ExcPending
@@ -220,7 +220,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 					v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 					if v39 == int32(1) {
 						v42 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))) = uint8(v42)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v38)))) = uint8(v42)
 						v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(52))), 0, 4)))
 						F_my_free(m, v46)
 						mBase = m.M
@@ -251,7 +251,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 				v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 				if v39 == int32(1) {
 					v42 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))) = uint8(v42)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v38)))) = uint8(v42)
 					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(52))), 0, 4)))
 					F_my_free(m, v46)
 					mBase = m.M
@@ -278,11 +278,11 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))))
+		v19 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+160)))
 		if v19 == int32(1) {
 			v22 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))) = uint8(v22)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = uint8(v22)
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
 			F_my_free(m, v24)
 			mBase = m.M
 			v26 = m.ExcPending
@@ -305,7 +305,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 				v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 				if v39 == int32(1) {
 					v42 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))) = uint8(v42)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v38)))) = uint8(v42)
 					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(52))), 0, 4)))
 					F_my_free(m, v46)
 					mBase = m.M
@@ -336,7 +336,7 @@ func F__ZThn84_N10Item_paramD0Ev(m *base.Module, l0 int32) {
 			v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))))
 			if v39 == int32(1) {
 				v42 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 1))) = uint8(v42)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v38)))) = uint8(v42)
 				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(52))), 0, 4)))
 				F_my_free(m, v46)
 				mBase = m.M

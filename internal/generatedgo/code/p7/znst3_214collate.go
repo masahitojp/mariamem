@@ -116,8 +116,8 @@ func F__ZNSt3__214collate_bynameIcEC1ERKNS_12basic_stringIcNS_11char_traitsIcEEN
 					m.G0 = v7
 					v40 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 15, 1))))
 					if v40 < int32(0) {
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4))
 						if v44 == int32(0) {
 						} else {
 							v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))

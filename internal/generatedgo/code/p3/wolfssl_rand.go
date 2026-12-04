@@ -152,7 +152,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 				m.G0 = v7 + int32(1024)
 				return v85
 			} else {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, _consts[137]))
 				if v19 == int32(0) {
 					v23 = F_wc_InitRng(m, int32(18997860))
 					mBase = m.M
@@ -243,7 +243,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = int32(1)
+							*(*int32)(unsafe.Add(mBase, _consts[137])) = int32(1)
 							v34 = F___pthread_mutex_unlock(m, int32(18998020))
 							mBase = m.M
 							v46 = F_wc_RNG_GenerateBlock(m, int32(18997860), v7, int32(1024))

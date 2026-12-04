@@ -33,28 +33,28 @@ func F_DecodeKeyUsage(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v7 = v5 - int32(48)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 40, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = v4
 	v13, v13__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v7, int32(24), v13, v13__h)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = int64(0)
 	v18 = int32(5)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 40, 1))) = uint8(v18)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 10, 2))) = uint16(v4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(2)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 28, 4))) = v7 + int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 4))) = v7 + int32(10)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+40)) = uint8(v18)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v7))+10)) = uint16(v4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(2)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+28)) = v7 + int32(4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+24)) = v7 + int32(10)
 	v37 = F_GetASN_Items(m, int32(15940814), v7+int32(16), int32(1), v4, l0, v7+int32(12), l1)
 	mBase = m.M
 	if v37 != 0 {
 	} else {
-		v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 10, 1))))
+		v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+10)))
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 2))) = uint16(v38)
-		v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
+		v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4))
 		if v40 != int32(2) {
 		} else {
-			v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 11, 1))))
+			v43 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+11)))
 			v46 = v43<<(uint(int32(8))%32) | v38
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 2))) = uint16(v46)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(l2)))) = uint16(v46)
 		}
 	}
 	m.G0 = v7 + int32(48)
@@ -105,9 +105,9 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 					if v48 != 0 {
 						return
 					} else {
-						v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+						v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 						if v70 == int32(0) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 							return
 						} else {
 							v73 = v70
@@ -117,7 +117,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 							if v75 != 0 {
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 								return
 							}
 						}
@@ -130,7 +130,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 					if v75 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 						return
 					}
 				case 5:
@@ -143,9 +143,9 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 						mBase = m.M
 					} else {
 					}
-					v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+					v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 					if v70 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 						return
 					} else {
 						v73 = v70
@@ -155,7 +155,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 						if v75 != 0 {
 							return
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 							return
 						}
 					}
@@ -171,9 +171,9 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 						mBase = m.M
 					} else {
 					}
-					v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+					v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 					if v70 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 						return
 					} else {
 						v73 = v70
@@ -183,7 +183,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 						if v75 != 0 {
 							return
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 							return
 						}
 					}
@@ -196,7 +196,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 						if v75 != 0 {
 							return
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 							return
 						}
 					} else {
@@ -225,9 +225,9 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 							v43 = base.AtomicFence(m)
 						} else {
 						}
-						v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+						v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 						if v70 == int32(0) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 							return
 						} else {
 							v73 = v70
@@ -237,7 +237,7 @@ func F_FreeKey(m *base.Module, l0 int32, l1 int32, l2 int32) {
 							if v75 != 0 {
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(0)
 								return
 							}
 						}
@@ -275,8 +275,8 @@ func F_reset_key_cache_counters(m *base.Module, l0 int32, l1 int32, l2 int32) in
 		v10 = l1 + int32(76)
 		v11 = F___pthread_mutex_lock(m, v10)
 		mBase = m.M
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 		v15 = m.T0[v14].(func(*base.Module, int32, int32) int32)(m, l0, v12)
 		mBase = m.M

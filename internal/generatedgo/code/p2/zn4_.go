@@ -49,7 +49,7 @@ func F__ZN4_x24_168__invokeEi(m *base.Module, l0 int32) int32 {
 				return int32(0)
 			} else {
 				v40 = int64(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622960, 0, 8))) = v40
+				*(*int64)(unsafe.Add(mBase, _consts[1805])) = v40
 				m.G0 = v5 + int32(32)
 				return int32(0)
 			}
@@ -68,9 +68,9 @@ func F__ZN4_x24_168__invokeEi(m *base.Module, l0 int32) int32 {
 			if v38 != 0 {
 				return int32(0)
 			} else {
-				v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 10192, 8)))
+				v39 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[390])))
 				v40 = v39
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622960, 0, 8))) = v40
+				*(*int64)(unsafe.Add(mBase, _consts[1805])) = v40
 				m.G0 = v5 + int32(32)
 				return int32(0)
 			}

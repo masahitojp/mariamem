@@ -37,19 +37,19 @@ func F__ZN14sp_instr_cpush7executeEP3THDPj(m *base.Module, l0 int32, l1 int32, l
 	v7, v7__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, l0, int32(112), v7, v7__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 176, 4))) = v4
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))) = uint8(v4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = l1
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = uint8(v4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144)) = v4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140)) = l1
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4058, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4058, 4))) = v18 & int32(-2049)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+4058)) = v18 & int32(-2049)
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 104, 4)))
 	v24 = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 104, 4))) = v23 + v24
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 96, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+104)) = v23 + v24
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+96))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27+v23<<(uint(int32(2))%32))), 0, 4))) = l0 + int32(104)
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v34 + v24
 	return v4
 }

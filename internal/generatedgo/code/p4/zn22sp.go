@@ -54,24 +54,24 @@ func F__ZN22sp_instr_cfetch_by_ref5printEP6String(m *base.Module, l0 int32, l1 i
 	if v14 != 0 {
 		return
 	} else {
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 		F__ZNK8sp_instr27print_cmd_and_array_elementEP6StringRK25st_mysql_const_lex_stringS4_S4_jm(m, l0, l1, int32(17031400), v13, v15, int32(0))
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
 			return
 		} else {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v19
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v21
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = v21
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 			if v19 != 0 {
 				v26 = v23
 			} else {
 				v26 = v7 + int32(4)
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v26
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v26
 			F__ZN8sp_instr16print_fetch_intoEP6String4ListI15sp_fetch_targetE(m, l1, v7+int32(4))
 			mBase = m.M
 			v31 = m.ExcPending

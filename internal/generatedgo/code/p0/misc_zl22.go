@@ -87,14 +87,14 @@ func F__ZL22item_sum_distinct_walkPvjS_(m *base.Module, l0 int32, l1 int32, l2 i
 	_ = v16
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 28, 4)))
 	if v4 != 0 {
-		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
+		v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12))
 		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 116, 4)))
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
 		base.MemoryCopy(m, v8, l0, v4)
 	} else {
 	}
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 900, 4)))
 	v13 = m.T0[v12].(func(*base.Module, int32) int32)(m, v10)

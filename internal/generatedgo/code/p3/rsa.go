@@ -71,8 +71,8 @@ func F_RsaDec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, 
 			v34 = int32(31)
 			v37 = int32(base.Ui32(v33)>>(uint(v34)%32)) - v32
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v28 & v37
-			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+			v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
+			v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 			v48 = int32(0)
 			__sv1, __sv1__h = base.Simd_p_fx503(m, v40^v41, v37, v40)
 			base.Simd_p_v128_store32_lane(m, l3, v48, v48, __sv1, __sv1__h)

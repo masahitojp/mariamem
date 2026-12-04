@@ -86,7 +86,7 @@ func F_wolfSSL_SESSION_free(m *base.Module, l0 int32) {
 							if v26 != 0 {
 								v66 = v2
 							} else {
-								v27 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v27 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v28 = base.AtomicFence(m)
 								v35 = v18*int32(656) + int32(18973008) + v27*int32(216)
 								v36 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 108, 1))))

@@ -155,7 +155,7 @@ L9:
 	}
 L10:
 	;
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 64, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+64))
 	v31 = v30
 	goto L8
 L11:
@@ -183,7 +183,7 @@ L13:
 L14:
 	;
 	atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27587328), int32(0), 4))), uint32(v11))
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+48))
 	if v36 != int32(1) {
 		goto L1
 	} else {
@@ -191,7 +191,7 @@ L14:
 	}
 L15:
 	;
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 52, 4)))
+	v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+52))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v40
 	F__Z21sql_print_informationPKcz(m, int32(8510356), v9)
@@ -314,7 +314,7 @@ L39:
 L40:
 	;
 	v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4)))
-	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 0, 4)))
+	v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v58))))
 	v101 = int32(1)
 	v105 = v100 & int32(2147483647)
 	if v105 != v101 {

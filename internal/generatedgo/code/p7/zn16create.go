@@ -60,31 +60,31 @@ func F__ZN16Create_func_sign12create_1_argEP3THDP4Item(m *base.Module, l0 int32,
 			mBase = m.M
 			v19 = int32(1)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 96, 4))) = v19
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 80, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+80)) = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 112, 1))) = uint8(v19)
 			v25 = int64(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 104, 8))) = v25
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 88, 4))) = l2
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v18))+104)) = v25
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+88)) = l2
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 120, 8))) = v25
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16362360)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 84, 4))) = v18 + int32(88)
-			v35 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 68, 2))))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16362360)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+84)) = v18 + int32(88)
+			v35 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v18))+68)))
 			v37 = v35 & int32(65531)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 68, 2))) = uint16(v37)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v18))+68)) = uint16(v37)
 			v39 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 70, 2))))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 16, 8))) = int64(957777707015)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 12, 4))) = int32(18522012)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16363304)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 70, 2))) = uint16(v39)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v18))+16)) = int64(957777707015)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+12)) = int32(18522012)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16363304)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v18))+70)) = uint16(v39)
 			v48 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16395248)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16395248)
 			v53 = v48 * int64(21)
 			if base.I32_wrap_i64(int64(base.Ui64(v53)>>(uint(int64(32))%64))) != 0 {
 				v58 = int32(-1)
 			} else {
 				v58 = base.I32_wrap_i64(v53)
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = v58
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+4)) = v58
 		} else {
 		}
 		return v8
@@ -197,7 +197,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 		if v24 != 0 {
 			return int32(0)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 432, 4))) = v21
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+432)) = v21
 			v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 727, 1))))
 			if v29 != 0 {
 				v36 = int32(1)
@@ -219,7 +219,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v37
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 				if v40 == int32(0) {
-					v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+					v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 					return base.B2i32(v101 == int32(0))
 				} else {
 					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 84, 4)))
@@ -232,7 +232,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 						return int32(0)
 					} else {
 						if base.Ui32(v47) <= base.Ui32(int32(32)) {
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
+							v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
 							v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 480, 4)))
 							v53 = m.T0[v52].(func(*base.Module, int32) int32)(m, v37)
 							mBase = m.M
@@ -243,7 +243,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 								v55 = v53
 								if base.Ui32(v43) <= base.Ui32(v55) {
 									v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-									v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+									v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 									v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 									v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 									v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -253,7 +253,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 										return int32(0)
 									} else {
 										if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-											v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+											v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 											v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 											v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 											mBase = m.M
@@ -265,9 +265,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												if base.Ui32(v57) <= base.Ui32(v70) {
 												} else {
 													v75 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 												}
-												v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												return base.B2i32(v101 == int32(0))
 											}
 										} else {
@@ -275,16 +275,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											if base.Ui32(v57) <= base.Ui32(v70) {
 											} else {
 												v75 = int32(1)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 											}
-											v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											return base.B2i32(v101 == int32(0))
 										}
 									}
 								} else {
 									v75 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-									v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+									v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 									return base.B2i32(v101 == int32(0))
 								}
 							}
@@ -292,7 +292,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 							v55 = int32(32)
 							if base.Ui32(v43) <= base.Ui32(v55) {
 								v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-								v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+								v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 								v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 								v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 								v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -302,7 +302,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 									return int32(0)
 								} else {
 									if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-										v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+										v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 										v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 										v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 										mBase = m.M
@@ -314,9 +314,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											if base.Ui32(v57) <= base.Ui32(v70) {
 											} else {
 												v75 = int32(1)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 											}
-											v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											return base.B2i32(v101 == int32(0))
 										}
 									} else {
@@ -324,16 +324,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 										if base.Ui32(v57) <= base.Ui32(v70) {
 										} else {
 											v75 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 										}
-										v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+										v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 										return base.B2i32(v101 == int32(0))
 									}
 								}
 							} else {
 								v75 = int32(1)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-								v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+								v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 								return base.B2i32(v101 == int32(0))
 							}
 						}
@@ -351,7 +351,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 			if v24 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 432, 4))) = v21
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+432)) = v21
 				v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 727, 1))))
 				if v29 != 0 {
 					v36 = int32(1)
@@ -373,7 +373,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v37
 					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 					if v40 == int32(0) {
-						v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+						v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 						return base.B2i32(v101 == int32(0))
 					} else {
 						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 84, 4)))
@@ -386,7 +386,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 							return int32(0)
 						} else {
 							if base.Ui32(v47) <= base.Ui32(int32(32)) {
-								v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
+								v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
 								v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 480, 4)))
 								v53 = m.T0[v52].(func(*base.Module, int32) int32)(m, v37)
 								mBase = m.M
@@ -397,7 +397,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 									v55 = v53
 									if base.Ui32(v43) <= base.Ui32(v55) {
 										v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-										v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+										v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 										v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 										v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 										v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -407,7 +407,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											return int32(0)
 										} else {
 											if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-												v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+												v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 												v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 												v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 												mBase = m.M
@@ -419,9 +419,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 													if base.Ui32(v57) <= base.Ui32(v70) {
 													} else {
 														v75 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 													}
-													v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+													v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 													return base.B2i32(v101 == int32(0))
 												}
 											} else {
@@ -429,16 +429,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												if base.Ui32(v57) <= base.Ui32(v70) {
 												} else {
 													v75 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 												}
-												v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												return base.B2i32(v101 == int32(0))
 											}
 										}
 									} else {
 										v75 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-										v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+										v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 										return base.B2i32(v101 == int32(0))
 									}
 								}
@@ -446,7 +446,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 								v55 = int32(32)
 								if base.Ui32(v43) <= base.Ui32(v55) {
 									v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-									v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+									v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 									v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 									v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 									v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -456,7 +456,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 										return int32(0)
 									} else {
 										if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-											v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+											v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 											v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 											v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 											mBase = m.M
@@ -468,9 +468,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												if base.Ui32(v57) <= base.Ui32(v70) {
 												} else {
 													v75 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 												}
-												v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												return base.B2i32(v101 == int32(0))
 											}
 										} else {
@@ -478,16 +478,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											if base.Ui32(v57) <= base.Ui32(v70) {
 											} else {
 												v75 = int32(1)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 											}
-											v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											return base.B2i32(v101 == int32(0))
 										}
 									}
 								} else {
 									v75 = int32(1)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-									v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+									v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 									return base.B2i32(v101 == int32(0))
 								}
 							}
@@ -505,7 +505,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 				if v24 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 432, 4))) = v21
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+432)) = v21
 					v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 727, 1))))
 					if v29 != 0 {
 						v36 = int32(1)
@@ -527,7 +527,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v37
 						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 						if v40 == int32(0) {
-							v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+							v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 							return base.B2i32(v101 == int32(0))
 						} else {
 							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 84, 4)))
@@ -540,7 +540,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 								return int32(0)
 							} else {
 								if base.Ui32(v47) <= base.Ui32(int32(32)) {
-									v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
+									v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
 									v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 480, 4)))
 									v53 = m.T0[v52].(func(*base.Module, int32) int32)(m, v37)
 									mBase = m.M
@@ -551,7 +551,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 										v55 = v53
 										if base.Ui32(v43) <= base.Ui32(v55) {
 											v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-											v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 											v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 											v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -561,7 +561,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												return int32(0)
 											} else {
 												if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-													v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+													v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 													v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 													v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 													mBase = m.M
@@ -573,9 +573,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 														if base.Ui32(v57) <= base.Ui32(v70) {
 														} else {
 															v75 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 														}
-														v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+														v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 														return base.B2i32(v101 == int32(0))
 													}
 												} else {
@@ -583,16 +583,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 													if base.Ui32(v57) <= base.Ui32(v70) {
 													} else {
 														v75 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 													}
-													v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+													v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 													return base.B2i32(v101 == int32(0))
 												}
 											}
 										} else {
 											v75 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-											v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+											v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											return base.B2i32(v101 == int32(0))
 										}
 									}
@@ -600,7 +600,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 									v55 = int32(32)
 									if base.Ui32(v43) <= base.Ui32(v55) {
 										v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-										v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+										v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 										v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 										v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 										v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -610,7 +610,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											return int32(0)
 										} else {
 											if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-												v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+												v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 												v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 												v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 												mBase = m.M
@@ -622,9 +622,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 													if base.Ui32(v57) <= base.Ui32(v70) {
 													} else {
 														v75 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 													}
-													v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+													v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 													return base.B2i32(v101 == int32(0))
 												}
 											} else {
@@ -632,16 +632,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												if base.Ui32(v57) <= base.Ui32(v70) {
 												} else {
 													v75 = int32(1)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 												}
-												v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												return base.B2i32(v101 == int32(0))
 											}
 										}
 									} else {
 										v75 = int32(1)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-										v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+										v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 										return base.B2i32(v101 == int32(0))
 									}
 								}
@@ -659,7 +659,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 					if v81 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 432, 4))) = v80
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+432)) = v80
 						v86 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 727, 1))))
 						if v86 != 0 {
 							v93 = int32(1)
@@ -679,7 +679,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 							return int32(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v94
-							v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+							v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 							return base.B2i32(v101 == int32(0))
 						}
 					}
@@ -691,7 +691,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 					if v24 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 432, 4))) = v21
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+432)) = v21
 						v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 727, 1))))
 						if v29 != 0 {
 							v36 = int32(1)
@@ -713,7 +713,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v37
 							v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 							if v40 == int32(0) {
-								v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+								v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 								return base.B2i32(v101 == int32(0))
 							} else {
 								v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 84, 4)))
@@ -726,7 +726,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 									return int32(0)
 								} else {
 									if base.Ui32(v47) <= base.Ui32(int32(32)) {
-										v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
+										v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
 										v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 480, 4)))
 										v53 = m.T0[v52].(func(*base.Module, int32) int32)(m, v37)
 										mBase = m.M
@@ -737,7 +737,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 											v55 = v53
 											if base.Ui32(v43) <= base.Ui32(v55) {
 												v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-												v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 												v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 												v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -747,7 +747,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 													return int32(0)
 												} else {
 													if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-														v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+														v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 														v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 														v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 														mBase = m.M
@@ -759,9 +759,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 															if base.Ui32(v57) <= base.Ui32(v70) {
 															} else {
 																v75 = int32(1)
-																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+																*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 															}
-															v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+															v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 															return base.B2i32(v101 == int32(0))
 														}
 													} else {
@@ -769,16 +769,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 														if base.Ui32(v57) <= base.Ui32(v70) {
 														} else {
 															v75 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 														}
-														v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+														v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 														return base.B2i32(v101 == int32(0))
 													}
 												}
 											} else {
 												v75 = int32(1)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-												v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+												v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 												return base.B2i32(v101 == int32(0))
 											}
 										}
@@ -786,7 +786,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 										v55 = int32(32)
 										if base.Ui32(v43) <= base.Ui32(v55) {
 											v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4)))
-											v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
 											v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 484, 4)))
 											v62 = m.T0[v61].(func(*base.Module, int32) int32)(m, v59)
@@ -796,7 +796,7 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 												return int32(0)
 											} else {
 												if base.Ui32(v62) <= base.Ui32(int32(3072)) {
-													v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4)))
+													v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v59))))
 													v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 484, 4)))
 													v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v59)
 													mBase = m.M
@@ -808,9 +808,9 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 														if base.Ui32(v57) <= base.Ui32(v70) {
 														} else {
 															v75 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 														}
-														v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+														v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 														return base.B2i32(v101 == int32(0))
 													}
 												} else {
@@ -818,16 +818,16 @@ func F__ZN16Create_tmp_table13choose_engineEP3THDP5TABLEP15TMP_TABLE_PARAM(m *ba
 													if base.Ui32(v57) <= base.Ui32(v70) {
 													} else {
 														v75 = int32(1)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
 													}
-													v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+													v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 													return base.B2i32(v101 == int32(0))
 												}
 											}
 										} else {
 											v75 = int32(1)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 1))) = uint8(v75)
-											v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = uint8(v75)
+											v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 											return base.B2i32(v101 == int32(0))
 										}
 									}

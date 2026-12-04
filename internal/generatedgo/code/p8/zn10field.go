@@ -160,8 +160,8 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 		v231 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
 		if v231 == int32(1) {
 			v234 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v234)
-			v236 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v234)
+			v236 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 			F_my_free(m, v236)
 			mBase = m.M
 			v238 = m.ExcPending
@@ -196,7 +196,7 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 		}
 	} else {
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4)))
+		v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32))
 		if v27 != 0 {
 			if v26 == int32(18521900) {
 				v35 = base.I64_extend_i32_u(v27)
@@ -273,14 +273,14 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 					base.Simd_p_v128_store64_lane(m, v38, v197, v197, __sv17, __sv17__h)
 				default:
 				}
-				v202 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+				v202 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 				v203 = v37
 				v204 = v202
 			} else {
 				v203 = l2
 				v204 = v26
 			}
-			v207 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+			v207 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 			v209 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v204)), 108, 4)))
 			v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209)), 16, 4)))
 			m.T0[v210].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, v9+int32(12), v204, l1, v203, v203, v207, v27, int32(192))
@@ -294,8 +294,8 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 				v231 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
 				if v231 == int32(1) {
 					v234 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v234)
-					v236 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v234)
+					v236 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 					F_my_free(m, v236)
 					mBase = m.M
 					v238 = m.ExcPending
@@ -329,10 +329,10 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 					return
 				}
 			} else {
-				v213 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 1))))
+				v213 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+20)))
 				if v213&int32(2) == int32(0) {
 				} else {
-					v218 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v218 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					if v218 != 0 {
 						v219 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218)), 32, 4)))
 						v246 = v219
@@ -342,13 +342,13 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 						v246 = v223
 					}
 					v247 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8))) = v247 + int64(1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[628]))) = v247 + int64(1)
 				}
-				v254 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
+				v254 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)))
 				if v254 == int32(1) {
 					v257 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v257)
-					v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v257)
+					v259 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 					F_my_free(m, v259)
 					mBase = m.M
 					v261 = m.ExcPending
@@ -452,14 +452,14 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 						base.Simd_p_v128_store64_lane(m, v38, v197, v197, __sv41, __sv41__h)
 					default:
 					}
-					v202 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+					v202 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 					v203 = v37
 					v204 = v202
 				} else {
 					v203 = l2
 					v204 = v26
 				}
-				v207 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+				v207 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 				v209 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v204)), 108, 4)))
 				v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209)), 16, 4)))
 				m.T0[v210].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, v9+int32(12), v204, l1, v203, v203, v207, v27, int32(192))
@@ -473,8 +473,8 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 					v231 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
 					if v231 == int32(1) {
 						v234 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v234)
-						v236 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v234)
+						v236 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 						F_my_free(m, v236)
 						mBase = m.M
 						v238 = m.ExcPending
@@ -508,10 +508,10 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 						return
 					}
 				} else {
-					v213 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 1))))
+					v213 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+20)))
 					if v213&int32(2) == int32(0) {
 					} else {
-						v218 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+						v218 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 						if v218 != 0 {
 							v219 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218)), 32, 4)))
 							v246 = v219
@@ -521,13 +521,13 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 							v246 = v223
 						}
 						v247 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8)))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8))) = v247 + int64(1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[628]))) = v247 + int64(1)
 					}
-					v254 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
+					v254 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)))
 					if v254 == int32(1) {
 						v257 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v257)
-						v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v257)
+						v259 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 						F_my_free(m, v259)
 						mBase = m.M
 						v261 = m.ExcPending
@@ -558,11 +558,11 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 				} else {
 					base.MemoryFill(m, l1, int32(0), l2)
 				}
-				v254 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))))
+				v254 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)))
 				if v254 == int32(1) {
 					v257 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 1))) = uint8(v257)
-					v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)) = uint8(v257)
+					v259 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 					F_my_free(m, v259)
 					mBase = m.M
 					v261 = m.ExcPending
@@ -635,7 +635,7 @@ func F__ZN10Field_blob12do_conv_blobEPK10Copy_field(m *base.Module, l0 int32) {
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 48, 4)))
 		v17 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32) int32)(m, v11, v12, v13, v14)
@@ -683,7 +683,7 @@ func F__ZN10Field_blob13hash_not_nullEP6Hasher(m *base.Module, l0 int32, l1 int3
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+v8)), 0, 4)))
 	if v10 != 0 {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 		switch v8 - int32(1) {
 		case 0:
 			v14 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 1))))
@@ -765,7 +765,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30
@@ -786,7 +786,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30
@@ -808,7 +808,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30
@@ -829,7 +829,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30
@@ -849,7 +849,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30
@@ -870,7 +870,7 @@ func F__ZN10Field_enum11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v27)
 			v30 = int32(1)
 			v35 = v25 + v30
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 			if base.Ui32(v35) < base.Ui32(v36) {
 				v25 = v35
 				v26 = v26 - v30

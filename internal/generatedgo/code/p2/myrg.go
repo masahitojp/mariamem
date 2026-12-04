@@ -25,7 +25,7 @@ func F__myrg_mi_read_record(m *base.Module, l0 int32, l1 int32) int32 {
 	var v21 int32
 	_ = v21
 	v3 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 224, 8)))
-	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 4)))
+	v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+200))
 	v5 = m.T0[v4].(func(*base.Module, int32, int64, int32) int32)(m, l0, v3, l1)
 	mBase = m.M
 	v8 = m.ExcPending
@@ -34,7 +34,7 @@ func F__myrg_mi_read_record(m *base.Module, l0 int32, l1 int32) int32 {
 	} else {
 		if v5 == int32(0) {
 			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 308, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 308, 4))) = v11 | int32(2)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+308)) = v11 | int32(2)
 			return int32(0)
 		} else {
 			v17 = m.G1

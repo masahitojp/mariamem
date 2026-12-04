@@ -122,25 +122,25 @@ func F_send_client_connect_attrs(m *base.Module, l0 int32, l1 int32) int32 {
 			if base.Ui64(v16) <= base.Ui64(int64(65535)) {
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1, 2))) = uint16(v16)
 				v25 = int32(252)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v25)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))) = uint8(v25)
 				v44 = l1 + int32(3)
 			} else {
 				if base.Ui64(v16) <= base.Ui64(int64(16777215)) {
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1, 2))) = uint16(v16)
 					v32 = int32(253)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v32)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))) = uint8(v32)
 					v35 = int64(base.Ui64(v16) >> (uint(int64(16)) % 64))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 3, 1))) = uint8(v35)
 					v44 = l1 + int32(4)
 				} else {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1, 8))) = v16
 					v40 = int32(254)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v40)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))) = uint8(v40)
 					v44 = l1 + int32(9)
 				}
 			}
 		}
-		v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 892, 4)))
+		v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+892))
 		if v45 == int32(0) {
 			v143 = v44
 		} else {
@@ -174,20 +174,20 @@ func F_send_client_connect_attrs(m *base.Module, l0 int32, l1 int32) int32 {
 							if base.Ui64(v74) <= base.Ui64(int64(65535)) {
 								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 1, 2))) = uint16(v74)
 								v83 = int32(252)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 0, 1))) = uint8(v83)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57)))) = uint8(v83)
 								v102 = v57 + int32(3)
 							} else {
 								if base.Ui64(v74) <= base.Ui64(int64(16777215)) {
 									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 1, 2))) = uint16(v74)
 									v90 = int32(253)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 0, 1))) = uint8(v90)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57)))) = uint8(v90)
 									v93 = int64(base.Ui64(v74) >> (uint(int64(16)) % 64))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 3, 1))) = uint8(v93)
 									v102 = v57 + int32(4)
 								} else {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 1, 8))) = v74
 									v98 = int32(254)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 0, 1))) = uint8(v98)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57)))) = uint8(v98)
 									v102 = v57 + int32(9)
 								}
 							}
@@ -207,20 +207,20 @@ func F_send_client_connect_attrs(m *base.Module, l0 int32, l1 int32) int32 {
 							if base.Ui64(v107) <= base.Ui64(int64(65535)) {
 								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 1, 2))) = uint16(v107)
 								v116 = int32(252)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v105)))) = uint8(v116)
 								v135 = v105 + int32(3)
 							} else {
 								if base.Ui64(v107) <= base.Ui64(int64(16777215)) {
 									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 1, 2))) = uint16(v107)
 									v123 = int32(253)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 1))) = uint8(v123)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v105)))) = uint8(v123)
 									v126 = int64(base.Ui64(v107) >> (uint(int64(16)) % 64))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 3, 1))) = uint8(v126)
 									v135 = v105 + int32(4)
 								} else {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 1, 8))) = v107
 									v131 = int32(254)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 1))) = uint8(v131)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v105)))) = uint8(v131)
 									v135 = v105 + int32(9)
 								}
 							}
@@ -231,7 +231,7 @@ func F_send_client_connect_attrs(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 						v137 = v106 + v135
 						v139 = v60 + int32(1)
-						v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 32, 4)))
+						v140 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+32))
 						if base.Ui32(v139) < base.Ui32(v140) {
 							v57 = v137
 							v60 = v139

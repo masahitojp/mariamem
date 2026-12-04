@@ -27,7 +27,7 @@ func F_wolfSSL_CIPHER_get_id(m *base.Module, l0 int32) int32 {
 			v14 = v2
 		} else {
 			v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 818, 1))))
-			v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 817, 1))))
+			v9 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v5))+817)))
 			v14 = v8 | v9<<(uint(int32(8))%32)
 		}
 	}

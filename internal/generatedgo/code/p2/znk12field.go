@@ -98,7 +98,7 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 			if v15 != 0 {
 				return int32(0)
 			} else {
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 236, 4)))
 				v18 = m.T0[v17].(func(*base.Module, int32) int32)(m, l1)
 				mBase = m.M
@@ -111,7 +111,7 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 						return v56
 					} else {
 						v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-						v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+						v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 						v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 444, 4)))
 						v24 = m.T0[v23].(func(*base.Module, int32) int32)(m, l1)
 						mBase = m.M
@@ -123,8 +123,8 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 								v56 = v13
 								return v56
 							} else {
-								v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-								v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+								v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+								v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 								v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 152, 4)))
 								v30 = m.T0[v29].(func(*base.Module, int32) int32)(m, l1)
 								mBase = m.M
@@ -133,7 +133,7 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 									return int32(0)
 								} else {
 									if base.Ui32(v27) < base.Ui32(v30) {
-										v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+										v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 										v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 88, 4)))
 										if v36 == int32(1) {
 											v39 = int32(3001)
@@ -142,8 +142,8 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 										}
 										return v39
 									} else {
-										v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-										v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+										v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+										v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 										v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 152, 4)))
 										v44 = m.T0[v43].(func(*base.Module, int32) int32)(m, l1)
 										mBase = m.M
@@ -152,7 +152,7 @@ func F__ZNK12Field_string13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 											return int32(0)
 										} else {
 											if base.Ui32(v44) < base.Ui32(v41) {
-												v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+												v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 												if v49 == int32(18521900) {
 													v52 = int32(3003)
 												} else {
@@ -206,8 +206,8 @@ func F__ZNK12Field_string17packed_col_lengthEv(m *base.Module, l0 int32) int32 {
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = v8
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v10
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = v10
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v15 = F__ZNK10StringPack15rtrimmed_lengthEPKc(m, v6+int32(8), v14)
 	mBase = m.M
 	v18 = m.ExcPending
@@ -314,11 +314,11 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 32, 4)))
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 104, 4)))
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 40, 4)))
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 236, 4)))
 	v27 = m.T0[v26].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -337,7 +337,7 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
 			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 88, 4)))
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 236, 4)))
 			v38 = m.T0[v37].(func(*base.Module, int32) int32)(m, l0)
 			mBase = m.M
@@ -371,7 +371,7 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 					} else {
 						v56 = v53
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v56
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v56
 					if v42 == int32(253) {
 						v62 = int32(8827039)
 					} else {
@@ -384,13 +384,13 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 					if v66 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v65
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v65
 						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 1882, 1))))
 						if v68&int32(3) == int32(0) {
 							m.G0 = v16 + int32(16)
 							return
 						} else {
-							v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+							v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 							if v73 == int32(18521900) {
 								m.G0 = v16 + int32(16)
 								return

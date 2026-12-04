@@ -37,9 +37,9 @@ func F__ZN13rw_trx_hash_t5eraseEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1768, 4)))
 	v8 = F___pthread_mutex_lock(m, v5+int32(12))
 	mBase = m.M
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1768, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1768))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(0)
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1768, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1768))
 	v18 = F___pthread_mutex_unlock(m, v15+int32(12))
 	mBase = m.M
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1772, 4)))
@@ -50,7 +50,7 @@ func F__ZN13rw_trx_hash_t5eraseEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 		if v28 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1772, 4))) = v27
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1772)) = v27
 			if v27 == int32(0) {
 				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477196), int32(8594914), int32(456))
 				mBase = m.M

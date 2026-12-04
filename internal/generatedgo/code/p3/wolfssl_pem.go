@@ -71,7 +71,7 @@ func F_wolfSSL_PEM_write_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l2 in
 	m.G0 = v10
 	v12 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4))) = v12
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v12
 	if l0 == v12 {
 		v52 = v12
 		m.G0 = v10 + int32(16)
@@ -95,7 +95,7 @@ func F_wolfSSL_PEM_write_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l2 in
 					return int32(0)
 				} else {
 					if v28 == int32(0) {
-						v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+						v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 						v43 = v34
 						v45 = v12
 						if v43 == int32(0) {
@@ -116,8 +116,8 @@ func F_wolfSSL_PEM_write_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l2 in
 						}
 					} else {
 						v35 = int32(1)
-						v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4)))
+						v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+						v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8))
 						v39 = F_fwrite(m, v36, v35, v38, l0)
 						mBase = m.M
 						v40 = m.ExcPending
@@ -220,7 +220,7 @@ func F_wolfSSL_PEM_write_bio_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l
 	m.G0 = v10
 	v12 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4))) = v12
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v12
 	if l0 == v12 {
 		v50 = v12
 		m.G0 = v10 + int32(16)
@@ -244,7 +244,7 @@ func F_wolfSSL_PEM_write_bio_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l
 					return int32(0)
 				} else {
 					if v28 == int32(0) {
-						v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+						v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 						v43 = v34
 						v44 = v12
 						if v43 == int32(0) {
@@ -264,8 +264,8 @@ func F_wolfSSL_PEM_write_bio_RSAPrivateKey(m *base.Module, l0 int32, l1 int32, l
 							}
 						}
 					} else {
-						v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4)))
+						v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+						v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8))
 						v38 = F_wolfSSL_BIO_write(m, l0, v36, v37)
 						mBase = m.M
 						v39 = m.ExcPending

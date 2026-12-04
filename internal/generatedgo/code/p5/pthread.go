@@ -101,7 +101,7 @@ L8:
 	v32 = int32(2147483647)
 	F___wasilibc_futex_wake_wasix(m, v22, v32)
 	mBase = m.M
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v34&v32 == int32(0) {
 		goto L1
 	} else {
@@ -123,7 +123,7 @@ L12:
 	goto L1
 L13:
 	;
-	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v105&int32(2147483647) != 0 {
 		v40 = v105
 		goto L11
@@ -135,7 +135,7 @@ L14:
 	goto L13
 L15:
 	;
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v40 == v77 {
 		goto L34
 	} else {
@@ -152,7 +152,7 @@ L20:
 	goto L21
 L21:
 	;
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v50 != v40 {
 		goto L14
 	} else {
@@ -167,7 +167,7 @@ L25:
 	goto L26
 L26:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v54 != v40 {
 		goto L14
 	} else {
@@ -202,7 +202,7 @@ L37:
 	;
 	v84 = F___wasilibc_futex_wait_wasix(m, v11, v40, int64(-1))
 	mBase = m.M
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 	if v85 == v40 {
 		goto L37
 	} else {

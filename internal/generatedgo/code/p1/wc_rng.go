@@ -266,8 +266,8 @@ func F_wc_RNG_TestSeed(m *base.Module, l0 int32, l1 int32) int32 {
 				v78 = v65
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = base.I32_wrap_i64(int64(base.Ui64(base.I64_extend_i32_u(l1)-int64(512))>>(uint(int64(63))%64))) - int32(1)
-			v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
-			v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
+			v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))))
+			v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))))
 			v90 = int32(0)
 			v92 = int32(512)
 			base.MemoryFill(m, v15, v90, v92)
@@ -285,22 +285,22 @@ func F_wc_RNG_TestSeed(m *base.Module, l0 int32, l1 int32) int32 {
 						v123 = v15 + v120<<(uint(v121)%32)
 						v124 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 0, 2))))
 						v126 = v124 + v121
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 0, 2))) = uint16(v126)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v123)))) = uint16(v126)
 						v130 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119+v121)), 0, 1))))
 						v133 = v15 + v130<<(uint(v121)%32)
 						v134 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 0, 2))))
 						v136 = v134 + v121
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 0, 2))) = uint16(v136)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v133)))) = uint16(v136)
 						v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119+int32(2))), 0, 1))))
 						v143 = v15 + v140<<(uint(v121)%32)
 						v144 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 0, 2))))
 						v146 = v144 + v121
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 0, 2))) = uint16(v146)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v143)))) = uint16(v146)
 						v150 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119+int32(3))), 0, 1))))
 						v153 = v15 + v150<<(uint(v121)%32)
 						v154 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 0, 2))))
 						v156 = v154 + v121
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 0, 2))) = uint16(v156)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v153)))) = uint16(v156)
 						v159 = v113 + int32(4)
 						if v99-v103 != v159 {
 							v113 = v159
@@ -321,7 +321,7 @@ func F_wc_RNG_TestSeed(m *base.Module, l0 int32, l1 int32) int32 {
 							v191 = v15 + v188<<(uint(v189)%32)
 							v192 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191)), 0, 2))))
 							v194 = v192 + v189
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191)), 0, 2))) = uint16(v194)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v191)))) = uint16(v194)
 							v199 = v178 - v189
 							if v199 != 0 {
 								v178 = v199
@@ -343,7 +343,7 @@ func F_wc_RNG_TestSeed(m *base.Module, l0 int32, l1 int32) int32 {
 						v191 = v15 + v188<<(uint(v189)%32)
 						v192 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191)), 0, 2))))
 						v194 = v192 + v189
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191)), 0, 2))) = uint16(v194)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v191)))) = uint16(v194)
 						v199 = v178 - v189
 						if v199 != 0 {
 							v178 = v199
@@ -391,12 +391,12 @@ func F_wc_RNG_TestSeed(m *base.Module, l0 int32, l1 int32) int32 {
 					v286 = v15 + v283<<(uint(v284)%32)
 					v287 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v286)), 0, 2))))
 					v289 = v287 - v284
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v286)), 0, 2))) = uint16(v289)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v286)))) = uint16(v289)
 					v292 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v271+v99)), 0, 1))))
 					v295 = v15 + v292<<(uint(v284)%32)
 					v296 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295)), 0, 2))))
 					v298 = v296 + v284
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295)), 0, 2))) = uint16(v298)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v295)))) = uint16(v298)
 					v306 = v274 | base.B2i32(base.Ui32(int32(324)) < base.Ui32(v298&int32(65535)))
 					v308 = v272 - v284
 					if v99 != v308 {

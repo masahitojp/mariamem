@@ -98,17 +98,17 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v171
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 156, 4)))
 	if v6 == int32(0) {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 		if v9 == int32(0) {
 			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 			if v61 != 0 {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = int32(1)
 				v121 = l1 + int32(72)
 				v122 = F___pthread_mutex_lock(m, v121)
 				mBase = m.M
-				v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+				v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 				if v123 < int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v123 & int32(2147483647)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v123 & int32(2147483647)
 					v139 = l1 + int32(24)
 					v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 0, 4)))
 					if v141 == int32(0) {
@@ -135,7 +135,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 				} else {
 					v132 = (v123 - int32(1)) & int32(65535)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v132 | v123&int32(2147418112)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v132 | v123&int32(2147418112)
 					if v132 != 0 {
 					} else {
 						v139 = l1 + int32(24)
@@ -166,7 +166,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 				v166 = F___pthread_mutex_unlock(m, v121)
 				mBase = m.M
-				v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+				v168 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 				v170 = F_lf_hash_delete(m, int32(18999884), v168, l1, int32(12))
 				mBase = m.M
 				v171 = m.ExcPending
@@ -182,15 +182,15 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 				if v66 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v63
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v63
 					if v63 != 0 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = int32(1)
 						v121 = l1 + int32(72)
 						v122 = F___pthread_mutex_lock(m, v121)
 						mBase = m.M
-						v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+						v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 						if v123 < int32(0) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v123 & int32(2147483647)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v123 & int32(2147483647)
 							v139 = l1 + int32(24)
 							v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 0, 4)))
 							if v141 == int32(0) {
@@ -217,7 +217,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 							}
 						} else {
 							v132 = (v123 - int32(1)) & int32(65535)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v132 | v123&int32(2147418112)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v132 | v123&int32(2147418112)
 							if v132 != 0 {
 							} else {
 								v139 = l1 + int32(24)
@@ -248,7 +248,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 						v166 = F___pthread_mutex_unlock(m, v121)
 						mBase = m.M
-						v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+						v168 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 						v170 = F_lf_hash_delete(m, int32(18999884), v168, l1, int32(12))
 						mBase = m.M
 						v171 = m.ExcPending
@@ -261,9 +261,9 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 						v69 = l1 + int32(72)
 						v70 = F___pthread_mutex_lock(m, v69)
 						mBase = m.M
-						v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+						v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 						if v71 < int32(0) {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v71 & int32(2147483647)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v71 & int32(2147483647)
 							v87 = l1 + int32(24)
 							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 0, 4)))
 							if v89 == int32(0) {
@@ -290,7 +290,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 							}
 						} else {
 							v80 = (v71 - int32(1)) & int32(65535)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v80 | v71&int32(2147418112)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v80 | v71&int32(2147418112)
 							if v80 != 0 {
 							} else {
 								v87 = l1 + int32(24)
@@ -329,9 +329,9 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 			v13 = l1 + int32(72)
 			v14 = F___pthread_mutex_lock(m, v13)
 			mBase = m.M
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 			if v15 < int32(0) {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v15 & int32(2147483647)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v15 & int32(2147483647)
 				v31 = l1 + int32(24)
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4)))
 				if v33 == int32(0) {
@@ -358,7 +358,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 			} else {
 				v24 = (v15 - int32(1)) & int32(65535)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v24 | v15&int32(2147418112)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v24 | v15&int32(2147418112)
 				if v24 != 0 {
 				} else {
 					v31 = l1 + int32(24)
@@ -395,9 +395,9 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 		v13 = l1 + int32(72)
 		v14 = F___pthread_mutex_lock(m, v13)
 		mBase = m.M
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 		if v15 < int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v15 & int32(2147483647)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v15 & int32(2147483647)
 			v31 = l1 + int32(24)
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4)))
 			if v33 == int32(0) {
@@ -424,7 +424,7 @@ func F_unlock_lock_and_free_resource(m *base.Module, l0 int32, l1 int32) int32 {
 			}
 		} else {
 			v24 = (v15 - int32(1)) & int32(65535)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v24 | v15&int32(2147418112)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = v24 | v15&int32(2147418112)
 			if v24 != 0 {
 			} else {
 				v31 = l1 + int32(24)

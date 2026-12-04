@@ -43,8 +43,8 @@ func F__ZN10dict_stats5closeEv(m *base.Module, l0 int32) {
 	v7 = base.AtomicRmwSub32(m, v4, v6, v5)
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 	v11 = base.AtomicRmwSub32(m, v8, v6, v5)
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v12, v13)
 	mBase = m.M
 	v15 = m.ExcPending
@@ -62,8 +62,8 @@ func F__ZN10dict_stats5closeEv(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v16, v17)
 		mBase = m.M
 		v19 = m.ExcPending

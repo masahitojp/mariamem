@@ -17,11 +17,11 @@ func F__ZNK15Field_datetimef16binlog_type_infoEv(m *base.Module, l0 int32, l1 in
 	v3 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 1))) = uint8(v3)
 	v5 = int32(4609)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 18, 2))) = uint16(v5)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = int64(8589934592)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+18)) = uint16(v5)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int64(8589934592)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 	v11 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 136, 2))))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 2))) = uint16(v11)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = uint16(v11)
 	return
 }
 func F__ZNK15Field_datetimef25pack_length_from_metadataEj(m *base.Module, l0 int32, l1 int32) int32 {
@@ -112,7 +112,7 @@ func F__ZNK15Field_datetimef8get_TIMEEP13st_mysql_timePKh11date_mode_t(m *base.M
 				if v37&int32(96) != 0 {
 					v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 6, 1))))
 					v59 = v57 << (uint(int32(8)) % 32)
-					v60 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 5, 1))))
+					v60 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(l2))+5)))
 					v64 = v60 & int32(255) << (uint(int32(16)) % 32)
 					v65 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 7, 1))))
 					if v60 < int32(0) {
@@ -133,15 +133,15 @@ func F__ZNK15Field_datetimef8get_TIMEEP13st_mysql_timePKh11date_mode_t(m *base.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4))) = v90
 	v92 = int64(63)
 	v93 = int64(base.Ui64(v87) >> (uint(v92) % 64))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 1))) = uint8(v93)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+28)) = uint8(v93)
 	v96 = v87 >> (uint(v92) % 64)
 	v98 = v87 ^ v96 - v96
 	v100 = base.I64_div_u_s(v98, int64(914793674309632))
-	*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = uint32(v100)
+	*(*uint32)(unsafe.Add(mBase, uint64(uint32(l1)))) = uint32(v100)
 	v102 = base.I32_wrap_i64(v98)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v102 & int32(16777215)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24)) = v102 & int32(16777215)
 	v110 = base.I32_rem_u_s(base.I32_wrap_i64(int64(base.Ui64(v98)>>(uint(int64(46))%64))), int32(13))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v110
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v110
 	__sv4, __sv4__h = base.Simd_p_i32x4_splat(base.I32_wrap_i64(int64(base.Ui64(v98) >> (uint(int64(41)) % 64))))
 	__sv3, __sv3__h = base.Simd_p_i32x4_replace_lane(__sv4, __sv4__h, v90, base.I32_wrap_i64(int64(base.Ui64(v98)>>(uint(int64(36))%64))))
 	__sv2, __sv2__h = base.Simd_p_i32x4_replace_lane(__sv3, __sv3__h, int32(2), base.I32_wrap_i64(int64(base.Ui64(v98)>>(uint(int64(30))%64))))
@@ -150,9 +150,9 @@ func F__ZNK15Field_datetimef8get_TIMEEP13st_mysql_timePKh11date_mode_t(m *base.M
 	if v87 == int64(0) {
 		return int32(base.Ui32(l3&int32(16777216)) >> (uint(int32(24)) % 32))
 	} else {
-		v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+		v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 		if v141 != 0 {
-			v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v143 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			if v143 != 0 {
 				v148 = int32(0)
 			} else {
@@ -221,10 +221,10 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 	}
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27460172, 0, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770012, 0, 4)))
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770008, 0, 4)))
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 104, 4)))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 40, 4)))
 	v37 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
@@ -233,9 +233,9 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-12))), 0, 4))) = v27
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-16))), 0, 4))) = v21
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 44, 4))) = v25
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 40, 4))) = v37
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 36, 4))) = v33
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 32, 4))) = v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+40)) = v37
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+36)) = v33
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+32)) = v31
 		v54 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505579), v14+int32(-32))
 		mBase = m.M
 		v55 = m.ExcPending
@@ -243,7 +243,7 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 			return
 		} else {
 			v69 = v54
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v69
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v69
 			m.G0 = v16 - int32(-64)
 			return
 		}
@@ -251,9 +251,9 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-44))), 0, 4))) = v22
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-48))), 0, 4))) = v27
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4))) = v21
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = v25
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4))) = v33
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = v25
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = v33
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v31
 		v67 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505566), v16)
 		mBase = m.M
 		v68 = m.ExcPending
@@ -261,7 +261,7 @@ func F__ZNK15Field_datetimef8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 			return
 		} else {
 			v69 = v67
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v69
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v69
 			m.G0 = v16 - int32(-64)
 			return
 		}
@@ -275,7 +275,7 @@ func F__ZNK15Field_varstring11pack_lengthEv(m *base.Module, l0 int32) int32 {
 	var v3 int32
 	_ = v3
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	return v2 + v3
 }
 func F__ZNK15Field_varstring12type_handlerEv(m *base.Module, l0 int32) int32 {

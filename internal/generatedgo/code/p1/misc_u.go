@@ -278,7 +278,7 @@ func F_update_backward_delete_link_2(m *base.Module, l0 int32, l1 int64, l2 int6
 				__sv2, __sv2__h = base.Simd_p_i8x16_replace_lane(__sv3, __sv3__h, int32(6), int32(base.Ui32(v44)>>(uint(v53)%32)))
 				__sv1, __sv1__h = base.Simd_p_i8x16_replace_lane(__sv2, __sv2__h, int32(7), v44)
 				base.Simd_p_v128_store64_lane(m, v8, v59, v59, __sv1, __sv1__h)
-				v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 1320, 4)))
 				v69 = m.T0[v68].(func(*base.Module, int32, int32, int32, int64, int32) int32)(m, l0, v8, v53, l1+int64(12), v47)
 				mBase = m.M

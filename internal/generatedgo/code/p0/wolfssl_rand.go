@@ -55,7 +55,7 @@ func F_wolfSSL_RAND_Init(m *base.Module) int32 {
 					v21 = v13
 				} else {
 					v17 = int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18997856, 0, 4))) = v17
+					*(*int32)(unsafe.Add(mBase, _consts[108])) = v17
 					v21 = v17
 				}
 				v25 = F___pthread_mutex_unlock(m, int32(18998020))

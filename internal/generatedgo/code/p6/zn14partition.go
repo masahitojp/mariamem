@@ -30,8 +30,8 @@ func F__ZN14partition_info14vers_init_infoEP3THD(m *base.Module, l0 int32, l1 in
 	v4 = m.G0
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 384, 1))) = uint8(v3)
 	v7 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 378, 1))) = uint8(v7)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 316, 4))) = int32(4)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+378)) = uint8(v7)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+316)) = int32(4)
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 	v13 = F_alloc_root(m, v11, int32(88))
 	mBase = m.M
@@ -54,12 +54,12 @@ func F__ZN14partition_info14vers_init_infoEP3THD(m *base.Module, l0 int32, l1 in
 			v23 = int64(0)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 76, 8))) = v23
 			v25 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 72, 1))) = uint8(v25)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 64, 8))) = v23
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 56, 4))) = int32(20)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+72)) = uint8(v25)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+64)) = v23
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+56)) = int32(20)
 		} else {
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 224, 4))) = v13
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+224)) = v13
 		return base.B2i32(v13 == int32(0))
 	}
 }

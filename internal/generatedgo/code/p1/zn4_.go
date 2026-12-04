@@ -49,7 +49,7 @@ func F__ZN4_x24_138__invokeEPKcmPcPm(m *base.Module, l0 int32, l1 int32, l2 int3
 				return int32(0)
 			} else {
 				v42 = int64(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622936, 0, 8))) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[891])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(1)
 			}
@@ -68,9 +68,9 @@ func F__ZN4_x24_138__invokeEPKcmPcPm(m *base.Module, l0 int32, l1 int32, l2 int3
 			if v40 != 0 {
 				return int32(0)
 			} else {
-				v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 10192, 8)))
+				v41 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[701])))
 				v42 = v41
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622936, 0, 8))) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[891])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(1)
 			}

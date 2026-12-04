@@ -42,15 +42,15 @@ func F__ZNSt13exception_ptraSERKS_(m *base.Module, l0 int32, l1 int32) int32 {
 			v11 = base.AtomicRmwAdd32(m, v4-int32(36), int32(0), int32(1))
 		} else {
 		}
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		F___cxa_decrement_exception_refcount(m, v12)
 		mBase = m.M
 		v16 = m.ExcPending
 		if v16 != 0 {
 			return int32(0)
 		} else {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v17
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v17
 			return l0
 		}
 	} else {

@@ -26,7 +26,7 @@ func F_wolfSSL_GENERAL_NAME_set0_value(m *base.Module, l0 int32, l1 int32, l2 in
 					return
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l2
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(2)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(2)
 					return
 				}
 			}
@@ -77,7 +77,7 @@ func F_wolfSSL_GENERAL_NAME_set_type(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 				}
 			default:
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(9)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(9)
 				v41 = F_wolfSSL_Malloc(m, int32(88))
 				mBase = m.M
 				v42 = m.ExcPending

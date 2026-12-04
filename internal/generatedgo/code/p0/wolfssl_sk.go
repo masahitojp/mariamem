@@ -129,7 +129,7 @@ L7:
 	goto L1
 L8:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 4, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+4))
 	m.T0[v19].(func(*base.Module, int32))(m, v27)
 	mBase = m.M
 	v29 = m.ExcPending
@@ -216,10 +216,10 @@ func F_wolfSSL_sk_push_node(m *base.Module, l0 int32, l1 int32) int32 {
 		} else {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v15 + int32(1)
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = v19
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l1
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = l1
 	} else {
 	}
 	return v9

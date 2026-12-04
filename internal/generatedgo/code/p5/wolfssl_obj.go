@@ -31,7 +31,7 @@ func F_wolfSSL_OBJ_get0_data(m *base.Module, l0 int32) int32 {
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v2
 	if l0 == v2 {
 		v31 = v2
 	} else {
@@ -45,8 +45,8 @@ func F_wolfSSL_OBJ_get0_data(m *base.Module, l0 int32) int32 {
 			if v24&(v24>>(uint(int32(31))%32)) != 0 {
 				v31 = v2
 			} else {
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 				v31 = v28 + v29
 			}
 		}

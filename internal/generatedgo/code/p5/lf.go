@@ -84,30 +84,30 @@ func F_lf_hash_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 36, 4))) = v17
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 40, 4))) = v17
 	v23 = int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4))) = v23
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 20, 4))) = int32(1175)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+28)) = v23
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20)) = int32(1175)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 52, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 44, 4))) = l1 + int32(16)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4))) = v17
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 4))) = v11
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+44)) = l1 + int32(16)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+48)) = v17
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = v11
 	v34, v34__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, l0, v17, v34, v34__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v23
 	v38 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v38
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4))) = v38
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108)) = v38
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = int32(0)
 	if l4 != 0 {
 		v47 = l4
 	} else {
 		v47 = int32(18521900)
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v47
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(1176)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = int32(1177)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = l3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92)) = v47
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = int32(1176)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(1177)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+80)) = l3
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(0)
 	return
 }
@@ -127,7 +127,7 @@ func F_lf_hash_search(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 	var v14 int32
 	_ = v14
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 	v7 = m.T0[v6].(func(*base.Module, int32, int32, int32) int32)(m, v5, l2, l3)
 	mBase = m.M
 	v10 = m.ExcPending
@@ -193,8 +193,8 @@ func F_lf_pinbox_put_pins(m *base.Module, l0 int32) {
 	v12 = v10 - int32(16)
 	m.G0 = v12
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+	v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 	if v16 == int32(0) {
 		goto L1
 	} else {
@@ -210,11 +210,11 @@ L2:
 	goto L3
 L3:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 8))) = int64(0)
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int64(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = v28
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = l0
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = l0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4))) = v29
 	F_lf_dynarray_iterate(m, v28, v12+int32(4))
 	mBase = m.M
@@ -232,7 +232,7 @@ L5:
 	return
 L6:
 	;
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+	v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 	if v39 != 0 {
 		goto L7
 	} else {
@@ -248,7 +248,7 @@ L8:
 	goto L9
 L9:
 	;
-	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+	v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 	if v65 == int32(0) {
 		goto L1
 	} else {
@@ -265,8 +265,8 @@ L10:
 	}
 L11:
 	;
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 24, 4)))
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 20, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+24))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+20))
 	m.T0[v53].(func(*base.Module, int32, int32, int32))(m, v39, v42, v52)
 	mBase = m.M
 	v55 = m.ExcPending
@@ -285,7 +285,7 @@ L14:
 	;
 	F_sched_yield(m)
 	mBase = m.M
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 	if v69 != 0 {
 		goto L3
 	} else {
@@ -296,8 +296,8 @@ L15:
 	goto L4
 L16:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v83 & int32(65535)
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v83 & int32(65535)
+	v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 	v98 = base.AtomicRmwCmpxchg32(m, v15, int32(32), v83, v83+(v14+int32(65536))-v95)
 	if v98 != v83 {
 		v83 = v98

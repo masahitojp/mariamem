@@ -26,8 +26,8 @@ func F__ZN13Binary_string9qs_appendEd(m *base.Module, l0 int32, l1 float64) {
 	if v10 != 0 {
 		return
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v9 + v11
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v9 + v11
 		return
 	}
 }

@@ -44,7 +44,7 @@ func F_cli_list_fields(m *base.Module, l0 int32) int32 {
 		if v11 != 0 {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 744, 4))) = v15
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 736, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+736))
 			v21 = F_unpack_fields(m, l0, v11, l0+int32(660), v15, int32(1), v20)
 			mBase = m.M
 			v22 = m.ExcPending

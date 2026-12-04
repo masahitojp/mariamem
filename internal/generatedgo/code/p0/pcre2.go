@@ -199,7 +199,7 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 			if v207 != base.B2i32(l2 != v16) {
 				v212 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 1))))
 				v215 = v212 | int32(1)<<(uint(v210)%32)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 1))) = uint8(v215)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v30)))) = uint8(v215)
 			} else {
 			}
 			v221 = v29 + int32(1)
@@ -217,9 +217,9 @@ func F__pcre2_update_classbits_8(m *base.Module, l0 int32, l1 int32, l2 int32, l
 		} else {
 			v224 = int64(-1)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 24, 8))) = v224
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 16, 8))) = v224
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 8))) = v224
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = v224
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l3))+16)) = v224
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = v224
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = v224
 		}
 	}
 	return

@@ -52,7 +52,7 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI22Type_handler_tiny_blo
 					}
 				}
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v34
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v34
 		} else {
 		}
 		return v8

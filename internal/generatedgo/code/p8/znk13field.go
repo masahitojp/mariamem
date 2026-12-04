@@ -141,8 +141,8 @@ func F__ZNK13Field_longstr22can_optimize_hash_joinEPK14Item_bool_funcPK4Item(m *
 							m.G0 = v8 + int32(16)
 							return v64
 						} else {
-							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
-							v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
+							v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 236, 4)))
 							v38 = m.T0[v37].(func(*base.Module, int32) int32)(m, l0)
 							mBase = m.M
@@ -163,7 +163,7 @@ func F__ZNK13Field_longstr22can_optimize_hash_joinEPK14Item_bool_funcPK4Item(m *
 										m.G0 = v8 + int32(16)
 										return v64
 									} else {
-										v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 444, 4)))
 										v48 = m.T0[v47].(func(*base.Module, int32) int32)(m, l0)
 										mBase = m.M

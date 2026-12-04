@@ -68,16 +68,16 @@ func F__ZNK12Field_string16binlog_type_infoEv(m *base.Module, l0 int32, l1 int32
 	} else {
 		v8 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 1))) = uint8(v8)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 19, 1))) = uint8(v6)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+19)) = uint8(v6)
 		v11 = int32(2)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 18, 1))) = uint8(v11)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v11
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+18)) = uint8(v11)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v11
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 136, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v17
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 92, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v17
+		v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+92))
 		v29 = int32(base.Ui32(v19)>>(uint(int32(4))%32))&int32(48) ^ v6&int32(255) | v19<<(uint(int32(8))%32)
-		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 2))) = uint16(v29)
+		*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = uint16(v29)
 		return
 	}
 }
@@ -91,10 +91,10 @@ func F__ZNK12Field_string27update_data_type_statisticsEP20Data_type_statistics(m
 	var v8 int32
 	_ = v8
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v3 + int32(1)
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v3 + int32(1)
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v7 + v8
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v7 + v8
 	return
 }
 func F__ZNK12Field_string8key_typeEv(m *base.Module, l0 int32) int32 {

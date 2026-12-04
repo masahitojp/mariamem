@@ -81,7 +81,7 @@ func F__ZN19binlog_chunk_readerD2Ev(m *base.Module, l0 int32) {
 			}
 		} else {
 			v20 = v11 - int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v20
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v20
 			if v20 != 0 {
 			} else {
 				v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 5, 1))))
@@ -143,7 +143,7 @@ func F__ZN19binlog_chunk_readerD2Ev(m *base.Module, l0 int32) {
 			}
 			v55 = F___pthread_mutex_unlock(m, v9)
 			mBase = m.M
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 8))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = int64(0)
 			v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
 			if v60 < int32(0) {
 				return

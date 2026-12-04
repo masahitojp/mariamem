@@ -29,8 +29,8 @@ func F__ZN16Field_timestamp010val_nativeEP6Native(m *base.Module, l0 int32, l1 i
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 1))) = uint8(base.B2i32(v10 == int64(0)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = v3
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 8))) = v10
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = v3
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v10
 	v20 = F__ZNK26Timestamp_or_zero_datetime9to_nativeEP6Nativej(m, v7+int32(8), l1, v3)
 	mBase = m.M
 	v23 = m.ExcPending

@@ -17,7 +17,7 @@ func F__ZN18QUICK_RANGE_SELECT18need_sorted_outputEv(m *base.Module, l0 int32) {
 	var v2 int32
 	_ = v2
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v2 | (v2^int32(-1))<<(uint(int32(3))%32)&int32(64) | int32(8)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112)) = v2 | (v2^int32(-1))<<(uint(int32(3))%32)&int32(64) | int32(8)
 	return
 }
 func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32 {
@@ -98,23 +98,23 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 	v9 = int64(0)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8))) = v9
 	v11 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 1))) = uint8(v11)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = uint8(v11)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 1))) = uint8(v11)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 8))) = v9
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))) = uint8(v11)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = l5
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 1))) = uint8(v5)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16757364)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 1))) = uint8(v11)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = l3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = l2
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+152)) = v9
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = uint8(v11)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = l5
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+56)) = uint8(v5)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16757364)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+68)) = uint8(v11)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = l3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = l2
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 112, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28+l3*int32(120))), 72, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 164, 4))) = v32
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+164)) = v32
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2260, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = v34
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120)) = v11
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = v34
 	if v5 != 0 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 204, 4))) = int32(0)
 		v53, v53__h = 0x0, 0x0
@@ -122,10 +122,10 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 		base.Simd_p_v128_store(m, l0, int32(172), v8, v8__h)
 		v58 = l2
 		v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = v59
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = v59
 		v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 36, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v61
-		v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v61
+		v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 		v69 = F_alloc_root(m, v67, int32(384))
 		mBase = m.M
 		v70 = m.ExcPending
@@ -140,8 +140,8 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 				return int32(0)
 			} else {
 				v77 = l0 + int32(72)
-				v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-				v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
+				v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4)))
 				v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 708, 4)))
 				v82 = F_alloc_root(m, v78, v81)
@@ -156,7 +156,7 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 1))) = uint8(v88)
 						return l0
 					} else {
-						v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 0, 4)))
 						v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 588, 4)))
 						v94 = F_my_bitmap_init(m, v77, v82, v93)
@@ -179,10 +179,10 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 			base.Simd_p_v128_store(m, l0, int32(172), v8, v8__h)
 			v58 = l2
 			v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = v59
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = v59
 			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 36, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v61
-			v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v61
+			v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 			v69 = F_alloc_root(m, v67, int32(384))
 			mBase = m.M
 			v70 = m.ExcPending
@@ -197,8 +197,8 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 					return int32(0)
 				} else {
 					v77 = l0 + int32(72)
-					v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-					v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+					v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
+					v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4)))
 					v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 708, 4)))
 					v82 = F_alloc_root(m, v78, v81)
@@ -213,7 +213,7 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 1))) = uint8(v88)
 							return l0
 						} else {
-							v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+							v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 							v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 0, 4)))
 							v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 588, 4)))
 							v94 = F_my_bitmap_init(m, v77, v82, v93)
@@ -238,14 +238,14 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 			if v48 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = v41
-				v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = v41
+				v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v58 = v50
 				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = v59
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = v59
 				v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 36, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v61
-				v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v61
+				v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 				v69 = F_alloc_root(m, v67, int32(384))
 				mBase = m.M
 				v70 = m.ExcPending
@@ -260,8 +260,8 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 						return int32(0)
 					} else {
 						v77 = l0 + int32(72)
-						v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-						v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
+						v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4)))
 						v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 708, 4)))
 						v82 = F_alloc_root(m, v78, v81)
@@ -276,7 +276,7 @@ func F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m *base.Module, 
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 1))) = uint8(v88)
 								return l0
 							} else {
-								v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+								v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 								v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 0, 4)))
 								v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 588, 4)))
 								v94 = F_my_bitmap_init(m, v77, v82, v93)

@@ -103,10 +103,10 @@ func F__ZN24subselect_hash_sj_engine7prepareEP3THD(m *base.Module, l0 int32, l1 
 	var v15 int32
 	_ = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = l1
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v5 != 0 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = l1
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v8 = v7
 	} else {
 		v8 = l1

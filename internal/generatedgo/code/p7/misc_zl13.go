@@ -376,7 +376,7 @@ func F__ZL13rr_index_lastP11READ_RECORD(m *base.Module, l0 int32) int32 {
 	var v17 int32
 	_ = v17
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(9891)
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 36, 4)))
 	v8 = F__ZN7handler13ha_index_lastEPh(m, v6, v7)
@@ -426,7 +426,7 @@ func F__ZL13send_header_2P8Protocolb(m *base.Module, l0 int32, l1 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(0)
 	v13 = v6 + int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v13
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = v13
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	F__ZL20fill_header_2_fieldsP3THDP4ListI4ItemEb(m, v15, v13, l1)
 	mBase = m.M
@@ -434,7 +434,7 @@ func F__ZL13send_header_2P8Protocolb(m *base.Module, l0 int32, l1 int32) int32 {
 	if v21 != 0 {
 		return int32(0)
 	} else {
-		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 36, 4)))
 		v27 = m.T0[v26].(func(*base.Module, int32, int32, int32) int32)(m, l0, v6+int32(4), int32(3))
 		mBase = m.M

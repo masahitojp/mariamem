@@ -51,11 +51,11 @@ func F_vsnprintf(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	v23 = int32(0)
 	base.MemoryFill(m, v9+int32(8), v23, int32(136))
 	v26 = int32(-1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 80, 4))) = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 40, 4))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 84, 4))) = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 4))) = v9 + int32(159)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 88, 4))) = v9 + int32(148)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+80)) = v26
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+40)) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+84)) = v26
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+48)) = v9 + int32(159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+88)) = v9 + int32(148)
 	if l1 < v23 {
 		v40 = m.G1
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4))) = int32(61)

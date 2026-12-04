@@ -12,7 +12,7 @@ func F__ZThn100_N22sp_instr_set_case_expr15set_destinationEjj(m *base.Module, l0
 	_ = v4
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	if l1 == v4 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l2
 	} else {
 	}
 	return
@@ -46,7 +46,7 @@ func F__ZThn152_N22Item_func_get_user_varD1Ev(m *base.Module, l0 int32) int32 {
 	if v11 == int32(1) {
 		v14 = m.G0
 		v15 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))) = uint8(v15)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10)))) = uint8(v15)
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(120))), 0, 4)))
 		F_my_free(m, v19)
 		mBase = m.M
@@ -104,6 +104,6 @@ func F__ZThn84_N10Item_param18set_out_param_infoEP10Send_field(m *base.Module, l
 	_ = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 192, 4))) = l1
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v4
 	return
 }

@@ -137,10 +137,10 @@ func F__ZThn176_NK26Item_field_packable_scalar6unpackEv(m *base.Module, l0 int32
 				v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 1))))
 				v41 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 102, 1))))
 				v44 = v40 & (v41 ^ int32(-1))
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 1))) = uint8(v44)
-				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
-				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v39)))) = uint8(v44)
+				v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+				v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
+				v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4)))
 				v50 = v49
 				v51 = v48
@@ -160,7 +160,7 @@ func F__ZThn176_NK26Item_field_packable_scalar6unpackEv(m *base.Module, l0 int32
 			} else {
 				v61 = int32(0)
 			}
-			v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 4)))
+			v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v53))))
 			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 412, 4)))
 			v66 = m.T0[v65].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v53, v54, v55+int32(1), v58-v52+v61, int32(0))
 			mBase = m.M
@@ -177,8 +177,8 @@ func F__ZThn176_NK26Item_field_packable_scalar6unpackEv(m *base.Module, l0 int32
 				v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))))
 				v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 102, 1))))
 				v22 = v20 | v21
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))) = uint8(v22)
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v19)))) = uint8(v22)
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 				v26 = v25
 			} else {
@@ -204,8 +204,8 @@ func F__ZThn176_NK26Item_field_packable_scalar6unpackEv(m *base.Module, l0 int32
 			v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))))
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 102, 1))))
 			v22 = v20 | v21
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))) = uint8(v22)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v19)))) = uint8(v22)
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 			v26 = v25
 		} else {

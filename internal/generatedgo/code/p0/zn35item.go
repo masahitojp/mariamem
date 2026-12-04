@@ -63,18 +63,18 @@ func F__ZN35Item_func_case_abbreviation2_switch7time_opEP3THDP13st_mysql_time(m 
 		}
 		v29 = base.I64_extend_i32_u(v26) | int64(4328521732)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 8))) = v29
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8))) = v29
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v9)))) = v29
 		F__ZN4Time14make_from_itemEP3THDPiP4ItemNS_7OptionsE(m, v7+int32(-52), v20, v7+int32(-4), v13, v9)
 		mBase = m.M
 		v37 = m.ExcPending
 		if v37 != 0 {
 			return int32(0)
 		} else {
-			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 4)))
+			v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+44))
 			if v38 == int32(-2) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4))) = int32(-2)
 			} else {
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+44))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4))) = v43
 				base.Simd_p_fx116(m, v9, l2)
 			}
@@ -120,7 +120,7 @@ func F__ZN35Item_func_case_abbreviation2_switch9native_opEP3THDP6Native(m *base.
 	if v10 != 0 {
 		return int32(0)
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 92, 4)))
 		v13 = m.T0[v12].(func(*base.Module, int32) int32)(m, l0)
 		mBase = m.M

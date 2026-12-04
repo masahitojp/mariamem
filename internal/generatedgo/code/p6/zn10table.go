@@ -68,7 +68,7 @@ func F__ZN10TABLE_LIST14handle_derivedEP3LEXj(m *base.Module, l0 int32, l1 int32
 	var v45 int32
 	_ = v45
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 244, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 	if v5 != 0 {
 		goto L2
 	} else {
@@ -94,7 +94,7 @@ L4:
 	}
 L5:
 	;
-	v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
+	v13 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+200))
 	if v13 == int64(0) {
 		goto L8
 	} else {
@@ -126,7 +126,7 @@ L9:
 	goto L10
 L10:
 	;
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 184, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+184))
 	v18 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 56, 8)))
 	v22 = base.B2i32(v18&v13 != int64(0))
 	goto L7
@@ -192,7 +192,7 @@ func F__ZN10TABLE_LIST17get_single_selectEv(m *base.Module, l0 int32) int32 {
 	var v12 int32
 	_ = v12
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 244, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 	if v3 != 0 {
 		v7 = v3 + int32(120)
 	} else {
@@ -262,7 +262,7 @@ L4:
 	goto L9
 L5:
 	;
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 640, 4)))
 	v8 = F_alloc_root(m, l1, v7)
 	mBase = m.M
@@ -277,7 +277,7 @@ L6:
 	return int32(0)
 L7:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 4))) = v8
 	if v8 != 0 {
 		goto L1

@@ -172,11 +172,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 		if v14 == int32(0) {
 			return int32(18770460)
 		} else {
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770476, 0, 4)))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770480, 0, 4)))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 108, 4)))
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4)))
 			v33 = m.T0[v32].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v23, v25, v27, v28, v29, int32(0))
@@ -188,11 +188,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 				if v33 == int32(0) {
 					return int32(18770472)
 				} else {
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+					v40 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770488, 0, 4)))
 					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770492, 0, 4)))
-					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+					v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 108, 4)))
 					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 4, 4)))
 					v50 = m.T0[v49].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v40, v42, v44, v45, v46, int32(0))
@@ -204,11 +204,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 						if v50 == int32(0) {
 							return int32(18770484)
 						} else {
-							v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+							v57 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 							v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770500, 0, 4)))
 							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770504, 0, 4)))
-							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-							v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+							v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+							v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 							v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 108, 4)))
 							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 4, 4)))
 							v67 = m.T0[v66].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v57, v59, v61, v62, v63, int32(0))
@@ -220,11 +220,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 								if v67 == int32(0) {
 									return int32(18770496)
 								} else {
-									v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+									v74 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770512, 0, 4)))
 									v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770516, 0, 4)))
-									v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+									v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 108, 4)))
 									v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 4, 4)))
 									v84 = m.T0[v83].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v74, v76, v78, v79, v80, int32(0))
@@ -236,11 +236,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 										if v84 == int32(0) {
 											return int32(18770508)
 										} else {
-											v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+											v91 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770524, 0, 4)))
 											v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770528, 0, 4)))
-											v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+											v96 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 											v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v91)), 108, 4)))
 											v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 4, 4)))
 											v101 = m.T0[v100].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v91, v93, v95, v96, v97, int32(0))
@@ -252,11 +252,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 												if v101 == int32(0) {
 													return int32(18770520)
 												} else {
-													v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+													v108 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 													v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770452, 0, 4)))
 													v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770456, 0, 4)))
-													v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+													v113 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													v114 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v108)), 108, 4)))
 													v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 4, 4)))
 													v118 = m.T0[v117].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v108, v110, v112, v113, v114, int32(0))
@@ -269,11 +269,11 @@ func F__Z40Type_collection_geometry_handler_by_nameRK25st_mysql_const_lex_string
 															return int32(18770448)
 														} else {
 															v124 = int32(0)
-															v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
+															v127 = *(*int32)(unsafe.Add(mBase, _consts[332]))
 															v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770536, 0, 4)))
 															v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770540, 0, 4)))
-															v132 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-															v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+															v132 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+															v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 															v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 108, 4)))
 															v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 4, 4)))
 															v137 = m.T0[v136].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, v127, v129, v131, v132, v133, v124)
@@ -561,7 +561,7 @@ L18:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 0, 4))) = v72
 	v74 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 4, 1))))
 	v76 = v74 & int32(254)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 4, 1))) = uint8(v76)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v65))+4)) = uint8(v76)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 8, 4))) = v69
 	v81 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61+int32(12))), 0, 1))))
 	if v81&int32(1) == int32(0) {
@@ -583,7 +583,7 @@ L20:
 L21:
 	;
 	v87 = v74 | int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 4, 1))) = uint8(v87)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v65))+4)) = uint8(v87)
 	goto L17
 L22:
 	;
@@ -641,7 +641,7 @@ L31:
 L32:
 	;
 	v143 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))) = uint8(v143)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))) = uint8(v143)
 	v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4)))
 	v147 = v145 & int32(1023)
 	if v147 != 0 {

@@ -49,18 +49,18 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27472008, 0, 4)))
 	if v10 != 0 {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27472008, 0, 4))) = v12
+		*(*int32)(unsafe.Add(mBase, _consts[882])) = v12
 		v23 = v10
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = l0
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 8))) = int64(4294967296)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 12, 4))) = l1
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 4))) = l3
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+12)) = l1
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+8)) = l3
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4)) = l2
 		v31 = int32(0)
 		v32 = int32(18560480)
 		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v23
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4))) = v23 + int32(16)
+		*(*int32)(unsafe.Add(mBase, _consts[883])) = v23 + int32(16)
 		v39 = int32(27469580)
 		v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 0, 4)))
 		if v41 == v31 {
@@ -102,14 +102,14 @@ func F__ZL41queue_binlog_background_gtid_index_updateP17Gtid_index_writerjP8rpl_
 				v23 = v17
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = l0
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 8))) = int64(4294967296)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 12, 4))) = l1
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 4))) = l3
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = l2
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+12)) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+8)) = l3
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4)) = l2
 				v31 = int32(0)
 				v32 = int32(18560480)
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v23
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18560480, 0, 4))) = v23 + int32(16)
+				*(*int32)(unsafe.Add(mBase, _consts[883])) = v23 + int32(16)
 				v39 = int32(27469580)
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469580, 0, 4)))
 				if v41 == v31 {

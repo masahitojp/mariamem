@@ -12,11 +12,11 @@ func F__ZN23Gcalc_operation_reducer4initEP14Gcalc_functionNS_5modesE(m *base.Mod
 	_ = v3
 	v3 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4))) = v3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v3
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = l0 + int32(40)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = l0 + int32(32)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = v3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = v3
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int64(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44)) = l0 + int32(40)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = l0 + int32(32)
 	return
 }

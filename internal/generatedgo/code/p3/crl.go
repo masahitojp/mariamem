@@ -115,7 +115,7 @@ L7:
 	}
 L8:
 	;
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 428, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+428))
 	if v22 == int32(0) {
 		goto L5
 	} else {
@@ -196,7 +196,7 @@ L21:
 	}
 L22:
 	;
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 428, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+428))
 	if v52 != 0 {
 		v32 = v52
 		goto L13
@@ -255,7 +255,7 @@ L30:
 	}
 L31:
 	;
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 428, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+428))
 	if v73 != 0 {
 		v58 = v73
 		goto L24
@@ -289,7 +289,7 @@ L37:
 	goto L36
 L38:
 	;
-	v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4)))
+	v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4))
 	if v88 == int32(0) {
 		goto L37
 	} else {
@@ -299,6 +299,6 @@ L39:
 	;
 	F_closedir(m, v88)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = int32(0)
 	goto L37
 }

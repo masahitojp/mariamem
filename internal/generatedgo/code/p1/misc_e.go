@@ -21,6 +21,6 @@ func F_end_object(m *base.Module, l0 int32) int32 {
 	_ = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(3)
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = v4 - int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = v4 - int32(1)
 	return int32(0)
 }

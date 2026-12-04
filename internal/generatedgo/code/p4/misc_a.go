@@ -64,11 +64,11 @@ func F_AddHeaders(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 		}
 	}
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v2)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 5, 1))) = uint8(v3)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+5)) = uint8(v3)
 	v41 = int32(base.Ui32(v2) >> (uint(int32(8)) % 32))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7, 1))) = uint8(v41)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+7)) = uint8(v41)
 	v44 = int32(base.Ui32(v2) >> (uint(int32(16)) % 32))
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 6, 1))) = uint8(v44)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+6)) = uint8(v44)
 	return
 }
 func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
@@ -140,16 +140,16 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v68 = int32(8)
 					v69 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 113, 1))) = uint8(v69)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v65
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v68
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = v65
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+88)) = v68
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 					v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 					mBase = m.M
 					if v85 != 0 {
 						v135 = v85
 					} else {
-						v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v88 = v87 + l1
 						if base.Ui32(v88) < base.Ui32(int32(128)) {
 							v102 = int32(1)
@@ -176,15 +176,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 								base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 						v112 = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 						v114 = int32(7)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 						v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 						mBase = m.M
 						if l0 == v112 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -193,7 +193,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							v135 = v132
 						} else {
 							if v122 != 0 {
-								v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								if v122 != 0 {
 									v132 = v122
 								} else {
@@ -203,7 +203,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							} else {
 								v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 								mBase = m.M
-								v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								v135 = v130
 							}
 						}
@@ -214,16 +214,16 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 				v68 = int32(7)
 				v69 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 113, 1))) = uint8(v69)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v65
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v68
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = v65
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+88)) = v68
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 				v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 				mBase = m.M
 				if v85 != 0 {
 					v135 = v85
 				} else {
-					v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					v88 = v87 + l1
 					if base.Ui32(v88) < base.Ui32(int32(128)) {
 						v102 = int32(1)
@@ -250,15 +250,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 					v112 = int32(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 					v114 = int32(7)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 					v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 					mBase = m.M
 					if l0 == v112 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -267,7 +267,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						v135 = v132
 					} else {
 						if v122 != 0 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -277,7 +277,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						} else {
 							v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 							mBase = m.M
-							v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							v135 = v130
 						}
 					}
@@ -290,16 +290,16 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 				v68 = int32(8)
 				v69 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 113, 1))) = uint8(v69)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v65
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v68
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = v65
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+88)) = v68
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 				v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 				mBase = m.M
 				if v85 != 0 {
 					v135 = v85
 				} else {
-					v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					v88 = v87 + l1
 					if base.Ui32(v88) < base.Ui32(int32(128)) {
 						v102 = int32(1)
@@ -326,15 +326,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 					v112 = int32(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 					v114 = int32(7)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 					v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 					mBase = m.M
 					if l0 == v112 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -343,7 +343,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						v135 = v132
 					} else {
 						if v122 != 0 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -353,7 +353,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						} else {
 							v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 							mBase = m.M
-							v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							v135 = v130
 						}
 					}
@@ -367,16 +367,16 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v68 = int32(8)
 					v69 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 113, 1))) = uint8(v69)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v65
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v68
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = v65
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+88)) = v68
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 					v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 					mBase = m.M
 					if v85 != 0 {
 						v135 = v85
 					} else {
-						v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v88 = v87 + l1
 						if base.Ui32(v88) < base.Ui32(int32(128)) {
 							v102 = int32(1)
@@ -403,15 +403,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 								base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 						v112 = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 						v114 = int32(7)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 						v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 						mBase = m.M
 						if l0 == v112 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -420,7 +420,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							v135 = v132
 						} else {
 							if v122 != 0 {
-								v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								if v122 != 0 {
 									v132 = v122
 								} else {
@@ -430,7 +430,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							} else {
 								v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 								mBase = m.M
-								v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								v135 = v130
 							}
 						}
@@ -447,13 +447,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -480,15 +480,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -497,7 +497,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -507,7 +507,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -518,13 +518,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -551,15 +551,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -568,7 +568,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -578,7 +578,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -589,13 +589,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -622,15 +622,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -639,7 +639,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -649,7 +649,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -660,13 +660,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -693,15 +693,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -710,7 +710,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -720,7 +720,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -733,13 +733,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -766,15 +766,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -783,7 +783,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -793,7 +793,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -804,13 +804,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -837,15 +837,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -854,7 +854,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -864,7 +864,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -875,13 +875,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 			v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 			mBase = m.M
 			if v85 != 0 {
 				v135 = v85
 			} else {
-				v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+				v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 				v88 = v87 + l1
 				if base.Ui32(v88) < base.Ui32(int32(128)) {
 					v102 = int32(1)
@@ -908,15 +908,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 				v112 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 				v114 = int32(7)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 				v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 				mBase = m.M
 				if l0 == v112 {
-					v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					if v122 != 0 {
 						v132 = v122
 					} else {
@@ -925,7 +925,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v135 = v132
 				} else {
 					if v122 != 0 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -935,7 +935,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 						mBase = m.M
-						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v135 = v130
 					}
 				}
@@ -947,13 +947,13 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v58
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v59
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 				v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 				mBase = m.M
 				if v85 != 0 {
 					v135 = v85
 				} else {
-					v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+					v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 					v88 = v87 + l1
 					if base.Ui32(v88) < base.Ui32(int32(128)) {
 						v102 = int32(1)
@@ -980,15 +980,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 					v112 = int32(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 					v114 = int32(7)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 					v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 					mBase = m.M
 					if l0 == v112 {
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						if v122 != 0 {
 							v132 = v122
 						} else {
@@ -997,7 +997,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						v135 = v132
 					} else {
 						if v122 != 0 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -1007,7 +1007,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						} else {
 							v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 							mBase = m.M
-							v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							v135 = v130
 						}
 					}
@@ -1020,16 +1020,16 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					v68 = int32(3)
 					v69 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 113, 1))) = uint8(v69)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 4))) = v65
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 88, 4))) = v68
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = v65
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+88)) = v68
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 128, 4))) = l3
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 124, 4))) = l2
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+124)) = l2
 					v85 = F_SizeASN_Items(m, int32(15942136), v12+int32(56), int32(4), v12+int32(12))
 					mBase = m.M
 					if v85 != 0 {
 						v135 = v85
 					} else {
-						v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+						v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 						v88 = v87 + l1
 						if base.Ui32(v88) < base.Ui32(int32(128)) {
 							v102 = int32(1)
@@ -1056,15 +1056,15 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 								base.MemoryCopy(m, l0+v102+int32(1), l0, l1)
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 4))) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = l1
 						v112 = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4))) = v112
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v112
 						v114 = int32(7)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 52, 1))) = uint8(v114)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+52)) = uint8(v114)
 						v122 = F_SizeASN_Items(m, int32(15942128), v12+int32(16), int32(6), v12+int32(12))
 						mBase = m.M
 						if l0 == v112 {
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 							if v122 != 0 {
 								v132 = v122
 							} else {
@@ -1073,7 +1073,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							v135 = v132
 						} else {
 							if v122 != 0 {
-								v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								if v122 != 0 {
 									v132 = v122
 								} else {
@@ -1083,7 +1083,7 @@ func F_AddSignature(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 							} else {
 								v129 = F_SetASN_Items(m, int32(15942128), v12+int32(16), int32(6), l0)
 								mBase = m.M
-								v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
+								v130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
 								v135 = v130
 							}
 						}
@@ -1159,9 +1159,9 @@ L3:
 	v12, v12__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v6, v10, v12, v12__h)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v15
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v17
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = v17
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v19 == v10 {
 		goto L6
@@ -1176,7 +1176,7 @@ L5:
 	return int32(0)
 L6:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 8))) = int64(4294967296)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+12)) = int64(4294967296)
 	v45 = v6
 	goto L16
 L7:
@@ -1231,8 +1231,8 @@ L15:
 	;
 	v34 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28+v25)), 0, 1))) = uint8(v34)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = v28
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+16)) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+12)) = v28
 	return v6
 L16:
 	;
@@ -1248,7 +1248,7 @@ L17:
 	goto L5
 L18:
 	;
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 12, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+12))
 	if v50 != 0 {
 		goto L21
 	} else {
@@ -1282,7 +1282,7 @@ L22:
 	goto L23
 L23:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 16, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+16)) = int32(0)
 	goto L20
 L24:
 	;
@@ -1319,7 +1319,7 @@ func F_add_compiled_collation(m *base.Module, l0 int32) int32 {
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2<<(uint(int32(2))%32))), 18919296, 4))) = l0
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v6 | int32(512)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v6 | int32(512)
 	v11 = F_my_hash_insert(m, int32(18935680), l0)
 	mBase = m.M
 	v14 = m.ExcPending

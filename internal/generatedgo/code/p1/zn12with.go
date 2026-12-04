@@ -50,10 +50,10 @@ func F__ZN12With_element17set_unparsed_specEP3THDPKcS3_l(m *base.Module, l0 int3
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 1))) = uint8(v20)
 	if v20 != 0 {
 		v31 = l2
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = l4
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = l4
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = v31
 		if v31 == int32(0) {
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v36
 			F_my_error(m, int32(1037), int32(4096), v11)
 			mBase = m.M
@@ -69,14 +69,14 @@ func F__ZN12With_element17set_unparsed_specEP3THDPKcS3_l(m *base.Module, l0 int3
 			return base.B2i32(v31 == int32(0))
 		}
 	} else {
-		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4)))
+		v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+48))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4396, 4)))
 		if v23 == int32(0) {
 			v31 = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = l4
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v31
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = l4
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = v31
 			if v31 == int32(0) {
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v36
 				F_my_error(m, int32(1037), int32(4096), v11)
 				mBase = m.M
@@ -92,7 +92,7 @@ func F__ZN12With_element17set_unparsed_specEP3THDPKcS3_l(m *base.Module, l0 int3
 				return base.B2i32(v31 == int32(0))
 			}
 		} else {
-			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+			v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 			v27 = F_strmake_root(m, v26, l2, v15)
 			mBase = m.M
 			v30 = m.ExcPending
@@ -100,10 +100,10 @@ func F__ZN12With_element17set_unparsed_specEP3THDPKcS3_l(m *base.Module, l0 int3
 				return int32(0)
 			} else {
 				v31 = v27
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = l4
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v31
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = l4
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = v31
 				if v31 == int32(0) {
-					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+					v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v36
 					F_my_error(m, int32(1037), int32(4096), v11)
 					mBase = m.M

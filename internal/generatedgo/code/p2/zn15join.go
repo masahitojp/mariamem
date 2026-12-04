@@ -81,9 +81,9 @@ func F__ZN15JOIN_CACHE_BKAH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 	if v13 == int32(0) {
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4)))
 		v53 = v16
-		v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+		v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 		v57 = int32(0)
-		v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		switch v59 - int32(1) {
 		case 0:
 			v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 1))))
@@ -97,33 +97,33 @@ func F__ZN15JOIN_CACHE_BKAH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 			v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 4)))
 			v65 = v64
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 248, 4))) = v65 + v56
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+248)) = v65 + v56
 		v70 = v57
 		m.G0 = v9 + int32(16)
 		return v70
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 572, 4)))
 		if v19 == int32(64) {
-			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 12, 4)))
+			v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+12))
 			v27 = v22
 		} else {
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 112, 4)))
 			v27 = v23 + v19*int32(120)
 		}
 		v28 = int32(1)
-		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 232, 4)))
+		v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 36, 4)))
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 228, 4)))
+		v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 		F__Z8key_copyPhPKhPK6st_keyjb(m, v29, v30, v27, v31, v28)
 		mBase = m.M
 		v36 = m.ExcPending
 		if v36 != 0 {
 			return int32(0)
 		} else {
-			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 232, 4)))
-			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 228, 4)))
+			v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
+			v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 			v41 = F__ZN17JOIN_CACHE_HASHED10key_searchEPhjPS0_(m, l0, v37, v38, v9+int32(12))
 			mBase = m.M
 			v42 = m.ExcPending
@@ -135,16 +135,16 @@ func F__ZN15JOIN_CACHE_BKAH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 					v70 = v28
 				} else {
 					v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
-					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
+					v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 					v49 = v47 + v48
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 4))) = v49
 					if v47 == int32(0) {
 						v70 = v28
 					} else {
 						v53 = v49
-						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+						v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 						v57 = int32(0)
-						v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						switch v59 - int32(1) {
 						case 0:
 							v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 1))))
@@ -158,7 +158,7 @@ func F__ZN15JOIN_CACHE_BKAH24prepare_look_for_matchesEb(m *base.Module, l0 int32
 							v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 4)))
 							v65 = v64
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 248, 4))) = v65 + v56
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+248)) = v65 + v56
 						v70 = v57
 					}
 				}

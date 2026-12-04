@@ -66,7 +66,7 @@ func F_wc_ed25519_export_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 				} else {
 					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 					v21 = int32(64)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v21
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v21
 					if base.Ui32(v20) < base.Ui32(v21) {
 						return int32(-132)
 					} else {
@@ -84,15 +84,15 @@ func F_wc_ed25519_export_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 							} else {
 								v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
 								if base.Ui32(v47) <= base.Ui32(int32(31)) {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = int32(32)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = int32(32)
 									return int32(-132)
 								} else {
 									v54 = int32(0)
-									v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
+									v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)))
 									if v55&int32(2) == v54 {
 										v70 = v54
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = int32(32)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = int32(32)
 										v62 = int32(16)
 										v66 = int32(0)
 										base.Simd_p_fx42(m, l0, l3)
@@ -151,7 +151,7 @@ func F_wc_ed25519_export_private(m *base.Module, l0 int32, l1 int32, l2 int32) i
 				} else {
 					v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 					v19 = int32(64)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v19
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v19
 					if base.Ui32(v18) < base.Ui32(v19) {
 						v41 = int32(-132)
 					} else {

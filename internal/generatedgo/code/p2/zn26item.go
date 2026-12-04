@@ -118,10 +118,10 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 	if v19 != 0 {
 		return int32(0)
 	} else {
-		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+		v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 74, 1))))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 74, 1))) = uint8(v22)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+74)) = uint8(v22)
 		v24 = int32(0)
 		if v22 == v24 {
 			v27 = float64(8.64e+16)
@@ -133,7 +133,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 				v62 = base.F64_div(v16, v58)
 				if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-					*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+					*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 					v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 					mBase = m.M
 					v73 = m.ExcPending
@@ -148,7 +148,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 					}
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-					*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+					*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 					v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 					mBase = m.M
 					v81 = m.ExcPending
@@ -171,7 +171,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 					v62 = base.F64_div(v16, v58)
 					if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 						v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 						mBase = m.M
 						v73 = m.ExcPending
@@ -186,7 +186,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 						}
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 						v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 						mBase = m.M
 						v81 = m.ExcPending
@@ -209,7 +209,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 						v62 = base.F64_div(v16, v58)
 						if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-							*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+							*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 							v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 							mBase = m.M
 							v73 = m.ExcPending
@@ -224,7 +224,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 							}
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-							*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+							*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 							v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 							mBase = m.M
 							v81 = m.ExcPending
@@ -247,7 +247,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 							v62 = base.F64_div(v16, v58)
 							if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-								*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+								*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 								v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 								mBase = m.M
 								v73 = m.ExcPending
@@ -262,7 +262,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 								}
 							} else {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-								*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+								*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 								v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 								mBase = m.M
 								v81 = m.ExcPending
@@ -285,7 +285,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 								v62 = base.F64_div(v16, v58)
 								if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-									*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+									*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 									v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 									mBase = m.M
 									v73 = m.ExcPending
@@ -300,7 +300,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 									}
 								} else {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-									*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+									*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 									v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 									mBase = m.M
 									v81 = m.ExcPending
@@ -323,7 +323,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 									v62 = base.F64_div(v16, v58)
 									if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-										*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+										*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 										v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 										mBase = m.M
 										v73 = m.ExcPending
@@ -338,7 +338,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 										}
 									} else {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-										*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+										*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 										v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 										mBase = m.M
 										v81 = m.ExcPending
@@ -356,7 +356,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 									v52 = float64(1000)
 									if base.F64_ge(v29, v52) == int32(0) {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = int32(8469299)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = base.I32_trunc_sat_f64_s(v16)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = base.I32_trunc_sat_f64_s(v16)
 										v90 = F_my_snprintf(m, l0+int32(152), int32(12), int32(8511952), v10)
 										mBase = m.M
 										v91 = m.ExcPending
@@ -376,7 +376,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 										v62 = base.F64_div(v16, v58)
 										if base.F64_ge(base.F64_abs(v62), float64(100000)) != 0 {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v59
-											*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 8))) = v62
+											*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v62
 											v72 = F_snprintf(m, v61, int32(12), int32(8511671), v10+int32(32))
 											mBase = m.M
 											v73 = m.ExcPending
@@ -391,7 +391,7 @@ func F__ZN26Item_func_format_pico_time13val_str_asciiEP6String(m *base.Module, l
 											}
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v59
-											*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 8))) = v62
+											*(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v62
 											v80 = F_my_snprintf(m, v61, int32(12), int32(8510287), v10+int32(16))
 											mBase = m.M
 											v81 = m.ExcPending

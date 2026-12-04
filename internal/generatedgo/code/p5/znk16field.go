@@ -84,7 +84,7 @@ func F__ZNK16Field_timestampf18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_i
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = int32(0)
 					v32 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 2))))
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 160, 4)))
 					v37 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v24, l2, v32, v11+int32(12))
 					mBase = m.M
@@ -95,7 +95,7 @@ func F__ZNK16Field_timestampf18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_i
 						if v37 == int32(0) {
 							v55 = int32(4)
 						} else {
-							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+							v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 							if v43 < int32(0) {
 								v46 = int32(2)
 							} else {
@@ -116,7 +116,7 @@ func F__ZNK16Field_timestampf18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_i
 				if v24 != 0 {
 					v55 = int32(4)
 				} else {
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 					if v49 != int32(18769944) {
 						v55 = int32(4)
 					} else {
@@ -186,10 +186,10 @@ func F__ZNK16Field_timestampf8sql_typeER6String(m *base.Module, l0 int32, l1 int
 	}
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27460172, 0, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18769964, 0, 4)))
 	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18769960, 0, 4)))
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 104, 4)))
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 40, 4)))
 	v37 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
@@ -198,9 +198,9 @@ func F__ZNK16Field_timestampf8sql_typeER6String(m *base.Module, l0 int32, l1 int
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-12))), 0, 4))) = v27
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-16))), 0, 4))) = v21
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 44, 4))) = v25
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 40, 4))) = v37
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 36, 4))) = v33
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 32, 4))) = v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+40)) = v37
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+36)) = v33
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+32)) = v31
 		v54 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505579), v14+int32(-32))
 		mBase = m.M
 		v55 = m.ExcPending
@@ -208,7 +208,7 @@ func F__ZNK16Field_timestampf8sql_typeER6String(m *base.Module, l0 int32, l1 int
 			return
 		} else {
 			v69 = v54
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v69
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v69
 			m.G0 = v16 - int32(-64)
 			return
 		}
@@ -216,9 +216,9 @@ func F__ZNK16Field_timestampf8sql_typeER6String(m *base.Module, l0 int32, l1 int
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-44))), 0, 4))) = v22
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(-48))), 0, 4))) = v27
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4))) = v21
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = v25
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4))) = v33
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v31
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = v25
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = v33
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v31
 		v67 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v34, v29, v28, int32(8505566), v16)
 		mBase = m.M
 		v68 = m.ExcPending
@@ -226,7 +226,7 @@ func F__ZNK16Field_timestampf8sql_typeER6String(m *base.Module, l0 int32, l1 int
 			return
 		} else {
 			v69 = v67
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v69
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v69
 			m.G0 = v16 - int32(-64)
 			return
 		}

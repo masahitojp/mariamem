@@ -138,14 +138,14 @@ func F_delete_tree_element(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						}
 					}
 				} else {
-					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 260, 4)))
+					v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+260))
 					if v21 != 0 {
 						v24 = l1 + v21
 					} else {
 						v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 						v24 = v23
 					}
-					v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4)))
+					v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+284))
 					v27 = m.T0[v17].(func(*base.Module, int32, int32, int32) int32)(m, v24, int32(1), v26)
 					mBase = m.M
 					v28 = m.ExcPending

@@ -55,7 +55,7 @@ func F_thd_increment_bytes_received(m *base.Module, l0 int32, l1 int32) {
 	_ = v3
 	if l0 != 0 {
 		v3 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3784, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3784, 8))) = v3 + base.I64_extend_i32_u(l1)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+3784)) = v3 + base.I64_extend_i32_u(l1)
 	} else {
 	}
 	return

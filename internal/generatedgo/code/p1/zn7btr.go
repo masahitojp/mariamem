@@ -145,7 +145,7 @@ L22:
 L23:
 	;
 	v47 = v29 + int32(1)
-	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18673672, 0, 4)))
+	v49 = *(*int32)(unsafe.Add(mBase, _consts[1144]))
 	if base.Ui32(v47) < base.Ui32(v49) {
 		v28 = v28 + int32(128)
 		v29 = v47

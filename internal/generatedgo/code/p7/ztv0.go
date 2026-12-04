@@ -32,7 +32,7 @@ func F__ZTv0_n12_NSt3__214basic_ifstreamIcNS_11char_traitsIcEEED0Ev(m *base.Modu
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2-int32(12))), 0, 4)))
 	v6 = l0 + v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 108, 4))) = int32(16857768)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16857748)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16857748)
 	v13 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, v6+int32(8))
 	mBase = m.M
 	v14 = m.ExcPending
@@ -82,7 +82,7 @@ func F__ZTv0_n12_NSt3__214basic_ofstreamIcNS_11char_traitsIcEEED1Ev(m *base.Modu
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2-int32(12))), 0, 4)))
 	v6 = l0 + v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 4))) = int32(16857924)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16857904)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16857904)
 	v13 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, v6+int32(4))
 	mBase = m.M
 	v16 = m.ExcPending

@@ -136,7 +136,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 	v37 = int32(58)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 1))) = uint8(v37)
 	if l2 == int32(39) {
-		v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+		v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 		if v43 != 0 {
 			v44 = int32(6)
 		} else {
@@ -146,19 +146,19 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 	} else {
 		v45 = l2
 	}
-	v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 1))))
+	v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+16)))
 	v47 = int32(58)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 3, 1))) = uint8(v47)
 	v49 = int32(1)
 	v51 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46<<(uint(v49)%32))), 16019760, 2))))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 1, 2))) = uint16(v51)
-	v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 1))))
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v36))+1)) = uint16(v51)
+	v53 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+20)))
 	v56 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53<<(uint(v49)%32))), 16019760, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 2))) = uint16(v56)
 	if v45 != 0 {
 		v58 = int32(46)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 6, 1))) = uint8(v58)
-		v60 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))))
+		v60 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l1))+24)))
 		v65 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((int32(6)-v45)<<(uint(int32(3))%32))), 18550368, 8)))
 		v66 = base.I64_div_s(v60, v65)
 		v70 = F_fmt_usec(m, base.I32_wrap_i64(v66), v36+int32(7), v45)
@@ -173,7 +173,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 2488, 4)))
 	if v78 == int32(0) {
-		v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 0, 4)))
 		v95 = m.T0[v94].(func(*base.Module, int32, int32, int32) int32)(m, l0, v7, v76)
 		mBase = m.M
@@ -188,7 +188,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 	} else {
 		v81 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78)), 13, 1))))
 		if v81&int32(32) == int32(0) {
-			v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 0, 4)))
 			v95 = m.T0[v94].(func(*base.Module, int32, int32, int32) int32)(m, l0, v7, v76)
 			mBase = m.M
@@ -201,7 +201,7 @@ func F__ZN13Protocol_text10store_timeEP13st_mysql_timei(m *base.Module, l0 int32
 				return v97
 			}
 		} else {
-			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 4, 4)))
 			v89 = m.T0[v88].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v7, v76, int32(18522012), v78)
 			mBase = m.M
@@ -258,17 +258,17 @@ func F__ZN13Protocol_text18prepare_for_resendEv(m *base.Module, l0 int32) {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 572, 1))))
 	if v5 == int32(1) {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(0)
 		return
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 528, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+528))
 		if v11 != 0 {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 552, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+552))
 			v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 8)))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 48, 8))) = v13 + int64(1)
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = v13 + int64(1)
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 			v23 = F_alloc_root(m, v17, v18<<(uint(int32(2))%32)+int32(16))
 			mBase = m.M
 			v24 = m.ExcPending
@@ -287,16 +287,16 @@ func F__ZN13Protocol_text18prepare_for_resendEv(m *base.Module, l0 int32) {
 					}
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = v23 + int32(12)
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
+					v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
 					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4))) = v23
-					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
+					v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = v23
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v40
-					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
+					v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v40
+					v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
 					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 544, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v43
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v43
 					return
 				}
 			}
@@ -358,7 +358,7 @@ func F__ZN13Protocol_text5storeEP5Field(m *base.Module, l0 int32, l1 int32) int3
 			return v15
 		}
 	} else {
-		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 404, 4)))
 		v22 = m.T0[v21].(func(*base.Module, int32, int32) int32)(m, l1, l0)
 		mBase = m.M

@@ -76,15 +76,15 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 	_ = v177
 	v12 = m.G0
 	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 1))))
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+4))
 	if v17 != 0 {
 		v18 = int32(1) << (uint(v14) % 32)
 	} else {
 		v18 = int32(0)
 	}
 	v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 26, 1))))
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
-	v21 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 8, 8)))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))))
+	v21 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l6))+8))
 	if base.Ui64(int64(20)) <= base.Ui64(v21) {
 		v26 = base.I32_wrap_i64(v21) - int32(20)
 		if v26&int32(65535) != 0 {
@@ -116,10 +116,10 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 					v65 = v18 & int32(255)
 					v66 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 20, 4))) = v66
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 12, 8))) = int64(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 8, 4))) = v17
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 4, 4))) = v20
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(16040584)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v42))+12)) = int64(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+8)) = v17
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+4)) = v20
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42)))) = int32(16040584)
 					v74 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 24, 8))) = v74
 					v76, v76__h = 0x0, 0x0
@@ -127,29 +127,29 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 					base.Simd_p_v128_store(m, v42, int32(56), v76, v76__h)
 					base.Simd_p_v128_store(m, v42, int32(72), v76, v76__h)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 103, 1))) = uint8(v66)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 102, 1))) = uint8(v65)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 92, 4))) = (v59 + int32(20)) & int32(65535)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 89, 1))) = uint8(v66)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 88, 1))) = uint8(v19)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v42))+102)) = uint8(v65)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+92)) = (v59 + int32(20)) & int32(65535)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v42))+89)) = uint8(v66)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v42))+88)) = uint8(v19)
 					base.Simd_p_v128_store(m, v42, int32(116), v76, v76__h)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 132, 4))) = v66
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 112, 4))) = v66
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 104, 8))) = int64(4607182418800017408)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 100, 2))) = uint16(v66)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 36, 4))) = v66
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 32, 4))) = int32(8953159)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+112)) = v66
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v42))+104)) = int64(4607182418800017408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v42))+100)) = uint16(v66)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+36)) = v66
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+32)) = int32(8953159)
 					v108 = base.B2i32(v17 == v66)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 96, 4))) = v108 | int32(160)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(16946888)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+96)) = v108 | int32(160)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42)))) = int32(16946888)
 					if v19 == v66 {
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 96, 4))) = v108 | int32(1184)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+96)) = v108 | int32(1184)
 						if v19 == int32(21) {
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 96, 4))) = v108 | int32(9376)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+96)) = v108 | int32(9376)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4))) = int32(16049408)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42)))) = int32(16049408)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 136, 2))) = uint16(v59)
 					return v42
 				}
@@ -178,10 +178,10 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 					v134 = v18 & int32(255)
 					v135 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 20, 4))) = v135
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 12, 8))) = int64(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 8, 4))) = v17
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = v20
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16040584)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v31))+12)) = int64(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+8)) = v17
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+4)) = v20
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16040584)
 					v143 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 24, 8))) = v143
 					v145, v145__h = 0x0, 0x0
@@ -189,29 +189,29 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 					base.Simd_p_v128_store(m, v31, int32(56), v145, v145__h)
 					base.Simd_p_v128_store(m, v31, int32(72), v145, v145__h)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 103, 1))) = uint8(v135)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 102, 1))) = uint8(v134)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 92, 4))) = int32(19)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 89, 1))) = uint8(v135)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 88, 1))) = uint8(v19)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+102)) = uint8(v134)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+92)) = int32(19)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+89)) = uint8(v135)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+88)) = uint8(v19)
 					base.Simd_p_v128_store(m, v31, int32(116), v145, v145__h)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 132, 4))) = v135
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 112, 4))) = v135
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 104, 8))) = int64(4607182418800017408)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 100, 2))) = uint16(v135)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 36, 4))) = v135
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 32, 4))) = int32(8953159)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+112)) = v135
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v31))+104)) = int64(4607182418800017408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v31))+100)) = uint16(v135)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+36)) = v135
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+32)) = int32(8953159)
 					v177 = base.B2i32(v17 == v135)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(160)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16946888)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(160)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16946888)
 					if v19 == v135 {
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(1184)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(1184)
 						if v19 == int32(21) {
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(9376)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(9376)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16048740)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16048740)
 					return v31
 				}
 			}
@@ -240,10 +240,10 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 				v134 = v18 & int32(255)
 				v135 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 20, 4))) = v135
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 12, 8))) = int64(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 8, 4))) = v17
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = v20
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16040584)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v31))+12)) = int64(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+8)) = v17
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+4)) = v20
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16040584)
 				v143 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 24, 8))) = v143
 				v145, v145__h = 0x0, 0x0
@@ -251,29 +251,29 @@ func F__ZNK22Type_handler_timestamp25make_table_field_from_defEP11TABLE_SHAREP11
 				base.Simd_p_v128_store(m, v31, int32(56), v145, v145__h)
 				base.Simd_p_v128_store(m, v31, int32(72), v145, v145__h)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 103, 1))) = uint8(v135)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 102, 1))) = uint8(v134)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 92, 4))) = int32(19)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 89, 1))) = uint8(v135)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 88, 1))) = uint8(v19)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+102)) = uint8(v134)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+92)) = int32(19)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+89)) = uint8(v135)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+88)) = uint8(v19)
 				base.Simd_p_v128_store(m, v31, int32(116), v145, v145__h)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 132, 4))) = v135
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 112, 4))) = v135
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 104, 8))) = int64(4607182418800017408)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 100, 2))) = uint16(v135)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 36, 4))) = v135
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 32, 4))) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+112)) = v135
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v31))+104)) = int64(4607182418800017408)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v31))+100)) = uint16(v135)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+36)) = v135
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+32)) = int32(8953159)
 				v177 = base.B2i32(v17 == v135)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(160)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16946888)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(160)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16946888)
 				if v19 == v135 {
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(1184)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(1184)
 					if v19 == int32(21) {
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 96, 4))) = v177 | int32(9376)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+96)) = v177 | int32(9376)
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = int32(16048740)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = int32(16048740)
 				return v31
 			}
 		}

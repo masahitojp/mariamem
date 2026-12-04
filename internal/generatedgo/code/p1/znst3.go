@@ -166,32 +166,32 @@ L1:
 L2:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4))) = int32(-2147483626)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v15
 	v20 = int32(0)
 	base.MemoryFill(m, v15, v20, int32(84))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 84, 4))) = v20
 	v25 = int32(21)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v25
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v25
 	v33 = int32(128)
 	v34 = v15
 	v35 = v25
 	goto L3
 L3:
 	;
-	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 8))) = base.F64_promote_f32(l1)
+	*(*float64)(unsafe.Add(mBase, uint64(uint32(v12)))) = base.F64_promote_f32(l1)
 	goto L11
 L5:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v224+v113<<(uint(int32(2))%32))), 0, 4))) = int32(0)
-	v232 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4)))
-	v233 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	v232 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16))
+	v233 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	v33 = v233
 	v34 = v232
 	v35 = v113
 	goto L3
 L6:
 	;
-	v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4)))
+	v203 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	if base.I32_extend8_s(v202) < int32(0) {
 		goto L69
 	} else {
@@ -199,8 +199,8 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v118
-	v201 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v118
+	v201 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	v202 = v201
 	goto L6
 L8:
@@ -214,13 +214,13 @@ L9:
 	;
 	v166 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v160+v49<<(uint(int32(2))%32))), 0, 4))) = v166
-	v168 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8)))
+	v168 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v168
 	v173 = v12 + int32(24)
 	v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(8))), 0, 4))) = v174
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 0, 4))) = v166
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8))) = int64(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v173)))) = v166
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int64(0)
 	v181 = v12 + int32(16)
 	v182 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 11, 1))))
 	if v182 < v166 {
@@ -231,7 +231,7 @@ L9:
 L10:
 	;
 	v158 = v49 & int32(127)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))) = uint8(v158)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)) = uint8(v158)
 	v160 = v88
 	goto L9
 L11:
@@ -256,8 +256,8 @@ L13:
 	}
 L14:
 	;
-	v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4)))
-	v115 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	v114 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20))
+	v115 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	v117 = base.B2i32(v115 < int32(0))
 	if v115 < int32(0) {
 		goto L47
@@ -307,8 +307,8 @@ L21:
 	goto L14
 L22:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4)))
-	v55 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20))
+	v55 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	v57 = base.B2i32(v55 < int32(0))
 	if v55 < int32(0) {
 		goto L23
@@ -332,7 +332,7 @@ L25:
 	}
 L26:
 	;
-	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4)))
+	v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24))
 	v63 = int32(1)
 	if v55 < int32(0) {
 		goto L30
@@ -351,7 +351,7 @@ L28:
 	}
 L29:
 	;
-	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4)))
+	v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	if base.I32_extend8_s(v81) < int32(0) {
 		goto L37
 	} else {
@@ -393,8 +393,8 @@ L35:
 	}
 L36:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v58
-	v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v58
+	v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	v81 = v80
 	goto L29
 L37:
@@ -422,7 +422,7 @@ L41:
 	goto L42
 L42:
 	;
-	v96 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	v96 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	if int32(0) <= v96 {
 		goto L10
 	} else {
@@ -430,13 +430,13 @@ L42:
 	}
 L43:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v49
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v49
 	v160 = v88
 	goto L9
 L44:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v49
-	v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v49
+	v103 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	v160 = v103
 	goto L9
 L45:
@@ -445,7 +445,7 @@ L45:
 L46:
 	;
 	v105 = v49 & int32(127)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))) = uint8(v105)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)) = uint8(v105)
 	v160 = v12 + int32(16)
 	goto L9
 L47:
@@ -465,7 +465,7 @@ L49:
 	}
 L50:
 	;
-	v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 4)))
+	v120 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24))
 	v123 = int32(1)
 	if v115 < int32(0) {
 		goto L51
@@ -519,8 +519,8 @@ L58:
 	goto L1
 L59:
 	;
-	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v149)), 8, 4)))
-	v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v149)), 0, 4)))
+	v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v149))+8))
+	v154 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v149))))
 	F___wrap_free(m, v154)
 	mBase = m.M
 	goto L61
@@ -536,8 +536,8 @@ L62:
 	return
 L63:
 	;
-	v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 8, 4)))
-	v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 0, 4)))
+	v185 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v181))+8))
+	v186 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v181))))
 	F___wrap_free(m, v186)
 	mBase = m.M
 	goto L65
@@ -549,8 +549,8 @@ L65:
 	goto L62
 L66:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v113
-	v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v113
+	v194 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	v224 = v194
 	goto L5
 L67:
@@ -559,7 +559,7 @@ L67:
 L68:
 	;
 	v196 = v113 & int32(127)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))) = uint8(v196)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)) = uint8(v196)
 	v224 = v12 + int32(16)
 	goto L5
 L69:
@@ -587,7 +587,7 @@ L73:
 	goto L74
 L74:
 	;
-	v217 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))))
+	v217 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v12))+27)))
 	if v217 < int32(0) {
 		goto L75
 	} else {
@@ -595,7 +595,7 @@ L74:
 	}
 L75:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v113
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = v113
 	v224 = v209
 	goto L5
 L76:
@@ -604,7 +604,7 @@ L76:
 L77:
 	;
 	v222 = v113 & int32(127)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 27, 1))) = uint8(v222)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+27)) = uint8(v222)
 	v224 = v209
 	goto L5
 }
@@ -634,7 +634,7 @@ func F__ZNSt3__210unique_ptrINS_11__hash_nodeINS_17__hash_value_typeINS_17basic_
 	var v35 int64
 	_ = v35
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 	if v4 != 0 {
 		v7 = m.G0
 		v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))))
@@ -670,7 +670,7 @@ func F__ZNSt3__210unique_ptrINS_11__hash_nodeINS_17__hash_value_typeINS_17basic_
 				mBase = m.M
 				return
 			} else {
-				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 16, 4)))
+				v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+16))
 				m.T0[v12].(func(*base.Module, int32))(m, v15)
 				mBase = m.M
 				v17 = m.ExcPending
@@ -732,10 +732,10 @@ func F__ZNSt3__210unique_ptrINS_5tupleIJNS0_INS_15__thread_structENS_14default_d
 	var v33 int64
 	_ = v33
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 	if v3 != 0 {
 		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v3)))) = int32(0)
 		if v6 != 0 {
 			v9 = F__ZNSt3__215__thread_structD2Ev(m, v6)
 			mBase = m.M
@@ -816,10 +816,10 @@ func F__ZNSt3__215numpunct_bynameIcEC1ERKNS_12basic_stringIcNS_11char_traitsIcEE
 	v5 = m.G0
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 8))) = int64(0)
 	v8 = int32(11310)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 2))) = uint16(v8)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l2 - int32(1)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v8)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l2 - int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(20))), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16503628)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16503628)
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v20 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 11, 1))))
 	if v20 < int32(0) {
@@ -838,8 +838,8 @@ func F__ZNSt3__215numpunct_bynameIcEC1ERKNS_12basic_stringIcNS_11char_traitsIcEE
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16503504)
 		v32 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 23, 1))))
 		if v32 < int32(0) {
-			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+			v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+			v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 			F___wrap_free(m, v36)
 			mBase = m.M
 		} else {
@@ -1002,8 +1002,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 							m.G0 = v7
 							v64 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 11, 1))))
 							if v64 < int32(0) {
-								v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4)))
-								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+								v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+8))
+								v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 								if v68 == int32(0) {
 								} else {
 									v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1040,8 +1040,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 							}
 							return
 						} else {
-							v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4)))
-							v32 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 27, 1))))
+							v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16))
+							v32 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v7))+27)))
 							if v32 < int32(0) {
 								v35 = v29
 							} else {
@@ -1057,8 +1057,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 								m.G0 = v7
 								v42 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 27, 1))))
 								if v42 < int32(0) {
-									v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 4)))
-									v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4)))
+									v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+24))
+									v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16))
 									if v46 == int32(0) {
 									} else {
 										v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1084,8 +1084,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 								m.G0 = v7
 								v64 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 11, 1))))
 								if v64 < int32(0) {
-									v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4)))
-									v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+									v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+8))
+									v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 									if v68 == int32(0) {
 									} else {
 										v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1136,7 +1136,7 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 						} else {
 							v89 = v15
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v89
+						*(*int32)(unsafe.Add(mBase, _consts[536])) = v89
 					} else {
 					}
 					v91 = int32(-1)
@@ -1150,16 +1150,16 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 					} else {
 						v96 = v93
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = v96
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = v96
 					if v96 != 0 {
-						v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
+						v100 = *(*int32)(unsafe.Add(mBase, _consts[536]))
 						if v96 != 0 {
 							if v96 == int32(-1) {
 								v105 = int32(18772168)
 							} else {
 								v105 = v96
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v105
+							*(*int32)(unsafe.Add(mBase, _consts[536])) = v105
 						} else {
 						}
 					} else {
@@ -1283,8 +1283,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 						m.G0 = v7
 						v64 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 11, 1))))
 						if v64 < int32(0) {
-							v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4)))
-							v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+							v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+8))
+							v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 							if v68 == int32(0) {
 							} else {
 								v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1321,8 +1321,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 						}
 						return
 					} else {
-						v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4)))
-						v32 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 27, 1))))
+						v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16))
+						v32 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v7))+27)))
 						if v32 < int32(0) {
 							v35 = v29
 						} else {
@@ -1338,8 +1338,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 							m.G0 = v7
 							v42 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 27, 1))))
 							if v42 < int32(0) {
-								v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 4)))
-								v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4)))
+								v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+24))
+								v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16))
 								if v46 == int32(0) {
 								} else {
 									v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1365,8 +1365,8 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 							m.G0 = v7
 							v64 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 11, 1))))
 							if v64 < int32(0) {
-								v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4)))
-								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+								v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+8))
+								v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 								if v68 == int32(0) {
 								} else {
 									v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -1417,7 +1417,7 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 					} else {
 						v89 = v15
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v89
+					*(*int32)(unsafe.Add(mBase, _consts[536])) = v89
 				} else {
 				}
 				v91 = int32(-1)
@@ -1431,16 +1431,16 @@ func F__ZNSt3__215numpunct_bynameIwE6__initEPKc(m *base.Module, l0 int32, l1 int
 				} else {
 					v96 = v93
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = v96
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = v96
 				if v96 != 0 {
-					v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
+					v100 = *(*int32)(unsafe.Add(mBase, _consts[536]))
 					if v96 != 0 {
 						if v96 == int32(-1) {
 							v105 = int32(18772168)
 						} else {
 							v105 = v96
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v105
+						*(*int32)(unsafe.Add(mBase, _consts[536])) = v105
 					} else {
 					}
 				} else {
@@ -1616,7 +1616,7 @@ func F__ZNSt3__221recursive_timed_mutex6unlockEv(m *base.Module, l0 int32) {
 	if v5 == int32(0) {
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
 		v19 = v17 - int32(1)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v19
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = v19
 		if v19 == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4))) = int32(0)
 			v25 = F___pthread_mutex_unlock(m, l0)
@@ -1936,7 +1936,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 	v14 = v12 - int32(32)
 	m.G0 = v14
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 1))) = uint8(v3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4))) = int32(1685025907)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(1685025907)
 	v20 = int32(4)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))) = uint8(v20)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4))) = v3
@@ -1950,7 +1950,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 	v29 = m.G1
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4)))
 	v31 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4))) = v31
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v29)))) = v31
 	v34 = v14 + int32(12)
 	v35 = m.G0
 	v37 = v35 - int32(224)
@@ -1961,9 +1961,9 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 32, 4))) = v47
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 64, 4))) = v47
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 96, 4))) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 68, 4))) = int32(60)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 28, 4))) = v47
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 52, 4))) = int32(65)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+68)) = int32(60)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+28)) = v47
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+52)) = int32(65)
 	v65 = v28 - v46
 	for {
 		v71 = v65 + int32(4)
@@ -1986,11 +1986,11 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 104, 4))) = v71
 	v82 = v37 + int32(24)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 104, 8))) = int64(0)
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 40, 4)))
-	v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 4, 4)))
+	v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v82))+40))
+	v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v82))+4))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 112, 8))) = base.I64_extend_i32_s(v87 - v88)
-	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 100, 4))) = v92
+	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v82))+8))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v82))+100)) = v92
 	v104 = int32(1)
 	F___floatscan(m, v37, v37+int32(24), v104, v104)
 	mBase = m.M
@@ -2002,8 +2002,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 		m.G0 = v14
 		v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 		if v437 < int32(0) {
-			v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-			v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+			v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+			v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 			F___wrap_free(m, v441)
 			mBase = m.M
 		} else {
@@ -2015,12 +2015,12 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 		}
 		return float64(0)
 	} else {
-		v108 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 8, 8)))
-		v109 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
+		v108 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v37))+8))
+		v109 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v37))))
 		if v34 != 0 {
 			v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 136, 4)))
-			v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 28, 4)))
-			v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 64, 4)))
+			v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+28))
+			v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+64))
 			v114 = v110 + (v111 - v112)
 			if v114 != 0 {
 				v118 = v71 + v114<<(uint(int32(2))%32)
@@ -2084,7 +2084,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						F___lshrti3(m, v130, v109, v200, v191)
 						mBase = m.M
 						v205 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 8, 8)))
-						v208 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 0, 8)))
+						v208 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v130))))
 						v211 = v205<<(uint(int64(4))%64) | int64(base.Ui64(v208)>>(uint(int64(60))%64))
 						v213 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 16, 8)))
 						v214 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 24, 8)))
@@ -2136,7 +2136,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							F___lshrti3(m, v130, v109, v200, v191)
 							mBase = m.M
 							v205 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 8, 8)))
-							v208 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 0, 8)))
+							v208 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v130))))
 							v211 = v205<<(uint(int64(4))%64) | int64(base.Ui64(v208)>>(uint(int64(60))%64))
 							v213 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 16, 8)))
 							v214 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 24, 8)))
@@ -2168,11 +2168,11 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 		}
 		m.G0 = v130 + int32(32)
 		m.G0 = v37 + int32(224)
-		v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4))) = v30
+		v260 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v29)))) = v30
 		if v260 == int32(68) {
-			v264 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
-			v265 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
+			v264 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+4))
+			v265 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+11)))
 			if v265 < int32(0) {
 				v268 = v264
 			} else {
@@ -2190,8 +2190,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 					m.G0 = v14
 					v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 					if v437 < int32(0) {
-						v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-						v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+						v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+						v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 						F___wrap_free(m, v441)
 						mBase = m.M
 					} else {
@@ -2216,7 +2216,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 					if v268 == int32(0) {
 						v309 = v300
 					} else {
-						v303 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+						v303 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 						if v265 < int32(0) {
 							v306 = v303
 						} else {
@@ -2232,8 +2232,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v310)), 14, 1))) = uint8(v314)
 					v319 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8652412, 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v310+int32(6))), 0, 8))) = v319
-					v321 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-					v324 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 27, 1))))
+					v321 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16))
+					v324 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+27)))
 					if v324 < int32(0) {
 						v327 = v321
 					} else {
@@ -2250,8 +2250,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						v335 = v14 + int32(16)
 						v336 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 11, 1))))
 						if v336 < int32(0) {
-							v339 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 8, 4)))
-							v340 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 0, 4)))
+							v339 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v335))+8))
+							v340 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v335))))
 							F___wrap_free(m, v340)
 							mBase = m.M
 						} else {
@@ -2267,8 +2267,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						m.G0 = v14
 						v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 						if v437 < int32(0) {
-							v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-							v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+							v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+							v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 							F___wrap_free(m, v441)
 							mBase = m.M
 						} else {
@@ -2296,8 +2296,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						m.G0 = v14
 						v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 						if v437 < int32(0) {
-							v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-							v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+							v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+							v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 							F___wrap_free(m, v441)
 							mBase = m.M
 						} else {
@@ -2310,7 +2310,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						return float64(0)
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4))) = v270
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4))) = v290
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v290
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 24, 4))) = v289 | int32(-2147483648)
 						if v268 == int32(0) {
 							v309 = v290
@@ -2319,7 +2319,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							if v268 == int32(0) {
 								v309 = v300
 							} else {
-								v303 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+								v303 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 								if v265 < int32(0) {
 									v306 = v303
 								} else {
@@ -2336,8 +2336,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v310)), 14, 1))) = uint8(v314)
 						v319 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8652412, 0, 8)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v310+int32(6))), 0, 8))) = v319
-						v321 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-						v324 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 27, 1))))
+						v321 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16))
+						v324 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+27)))
 						if v324 < int32(0) {
 							v327 = v321
 						} else {
@@ -2354,8 +2354,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							v335 = v14 + int32(16)
 							v336 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 11, 1))))
 							if v336 < int32(0) {
-								v339 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 8, 4)))
-								v340 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 0, 4)))
+								v339 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v335))+8))
+								v340 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v335))))
 								F___wrap_free(m, v340)
 								mBase = m.M
 							} else {
@@ -2371,8 +2371,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							m.G0 = v14
 							v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 							if v437 < int32(0) {
-								v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-								v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+								v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+								v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 								F___wrap_free(m, v441)
 								mBase = m.M
 							} else {
@@ -2392,16 +2392,16 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 				}
 			}
 		} else {
-			v343 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4)))
+			v343 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+12))
 			if v343 != v28 {
 				if l1 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = (v343 - v28) >> (uint(int32(2)) % 32)
 				} else {
 				}
-				v450 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
+				v450 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+11)))
 				if v450 < int32(0) {
-					v453 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-					v454 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+					v453 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+					v454 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 					F___wrap_free(m, v454)
 					mBase = m.M
 				} else {
@@ -2409,8 +2409,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 				m.G0 = v14 + int32(32)
 				return base.F64_reinterpret_i64(v108&int64(-9223372036854775807-1) | v246<<(uint(int64(52))%64) | v239)
 			} else {
-				v345 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
-				v346 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
+				v345 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+4))
+				v346 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+11)))
 				if v346 < int32(0) {
 					v349 = v345
 				} else {
@@ -2428,8 +2428,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						m.G0 = v14
 						v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 						if v437 < int32(0) {
-							v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-							v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+							v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+							v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 							F___wrap_free(m, v441)
 							mBase = m.M
 						} else {
@@ -2454,7 +2454,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						if v349 == int32(0) {
 							v390 = v381
 						} else {
-							v384 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+							v384 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 							if v346 < int32(0) {
 								v387 = v384
 							} else {
@@ -2470,8 +2470,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v391)), 15, 1))) = uint8(v395)
 						v400 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8559992, 0, 8)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v391+int32(7))), 0, 8))) = v400
-						v402 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-						v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 27, 1))))
+						v402 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16))
+						v405 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+27)))
 						if v405 < int32(0) {
 							v408 = v402
 						} else {
@@ -2488,8 +2488,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							v416 = v14 + int32(16)
 							v417 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 11, 1))))
 							if v417 < int32(0) {
-								v420 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 8, 4)))
-								v421 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 0, 4)))
+								v420 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v416))+8))
+								v421 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v416))))
 								F___wrap_free(m, v421)
 								mBase = m.M
 							} else {
@@ -2505,8 +2505,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							m.G0 = v14
 							v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 							if v437 < int32(0) {
-								v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-								v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+								v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+								v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 								F___wrap_free(m, v441)
 								mBase = m.M
 							} else {
@@ -2534,8 +2534,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							m.G0 = v14
 							v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 							if v437 < int32(0) {
-								v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-								v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+								v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+								v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 								F___wrap_free(m, v441)
 								mBase = m.M
 							} else {
@@ -2548,7 +2548,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							return float64(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4))) = v351
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4))) = v371
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v371
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 24, 4))) = v370 | int32(-2147483648)
 							if v349 == int32(0) {
 								v390 = v371
@@ -2557,7 +2557,7 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 								if v349 == int32(0) {
 									v390 = v381
 								} else {
-									v384 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+									v384 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 									if v346 < int32(0) {
 										v387 = v384
 									} else {
@@ -2574,8 +2574,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v391)), 15, 1))) = uint8(v395)
 							v400 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8559992, 0, 8)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v391+int32(7))), 0, 8))) = v400
-							v402 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4)))
-							v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 27, 1))))
+							v402 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16))
+							v405 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v14))+27)))
 							if v405 < int32(0) {
 								v408 = v402
 							} else {
@@ -2592,8 +2592,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 								v416 = v14 + int32(16)
 								v417 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 11, 1))))
 								if v417 < int32(0) {
-									v420 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 8, 4)))
-									v421 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v416)), 0, 4)))
+									v420 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v416))+8))
+									v421 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v416))))
 									F___wrap_free(m, v421)
 									mBase = m.M
 								} else {
@@ -2609,8 +2609,8 @@ func F__ZNSt3__24stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEE
 								m.G0 = v14
 								v437 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 11, 1))))
 								if v437 < int32(0) {
-									v440 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 8, 4)))
-									v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+									v440 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8))
+									v441 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 									F___wrap_free(m, v441)
 									mBase = m.M
 								} else {
@@ -2875,7 +2875,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 	v13 = v11 - int32(32)
 	m.G0 = v13
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 1))) = uint8(v3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(1718580339)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(1718580339)
 	v19 = int32(4)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))) = uint8(v19)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = v3
@@ -2888,21 +2888,21 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 	}
 	v28 = m.G1
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28)))) = int32(0)
 	v33 = v13 + int32(12)
 	v34 = m.G0
 	v36 = v34 - int32(160)
 	m.G0 = v36
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 64, 4))) = v27
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 28, 4))) = v27
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 32, 4))) = int32(-1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+28)) = v27
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+32)) = int32(-1)
 	v43 = v36 + int32(24)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 104, 8))) = int64(0)
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 40, 4)))
-	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 4, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+40))
+	v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+4))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 112, 8))) = base.I64_extend_i32_s(v48 - v49)
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 100, 4))) = v53
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+8))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+100)) = v53
 	F___floatscan(m, v36, v36+int32(24), int32(0), int32(1))
 	mBase = m.M
 	v68 = m.ExcPending
@@ -2913,8 +2913,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 		m.G0 = v13
 		v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 		if v405 < int32(0) {
-			v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-			v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+			v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+			v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 			F___wrap_free(m, v409)
 			mBase = m.M
 		} else {
@@ -2926,12 +2926,12 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 		}
 		return float32(0)
 	} else {
-		v69 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 8, 8)))
-		v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 8)))
+		v69 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))+8))
+		v70 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))))
 		if v33 != 0 {
 			v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 136, 4)))
-			v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 28, 4)))
-			v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 64, 4)))
+			v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+28))
+			v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+64))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v71 + (v27 + (v72 - v73))
 		} else {
 		}
@@ -3001,7 +3001,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						mBase = m.M
 						v166 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 8, 8)))
 						v169 = base.I32_wrap_i64(int64(base.Ui64(v166) >> (uint(int64(25)) % 64)))
-						v170 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 0, 8)))
+						v170 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v87))))
 						v172 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 16, 8)))
 						v173 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 24, 8)))
 						v175 = int64(0)
@@ -3061,7 +3061,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							mBase = m.M
 							v166 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 8, 8)))
 							v169 = base.I32_wrap_i64(int64(base.Ui64(v166) >> (uint(int64(25)) % 64)))
-							v170 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 0, 8)))
+							v170 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v87))))
 							v172 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 16, 8)))
 							v173 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 24, 8)))
 							v175 = int64(0)
@@ -3100,11 +3100,11 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 		}
 		m.G0 = v87 + int32(32)
 		m.G0 = v36 + int32(160)
-		v229 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4))) = v29
+		v229 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v28)))) = v29
 		if v229 == int32(68) {
-			v233 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4)))
-			v234 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
+			v233 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4))
+			v234 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+11)))
 			if v234 < int32(0) {
 				v237 = v233
 			} else {
@@ -3122,8 +3122,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 					m.G0 = v13
 					v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 					if v405 < int32(0) {
-						v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-						v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+						v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+						v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 						F___wrap_free(m, v409)
 						mBase = m.M
 					} else {
@@ -3148,7 +3148,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 					if v237 == int32(0) {
 						v278 = v269
 					} else {
-						v272 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+						v272 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 						if v234 < int32(0) {
 							v275 = v272
 						} else {
@@ -3164,8 +3164,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279)), 14, 1))) = uint8(v283)
 					v288 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8652412, 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279+int32(6))), 0, 8))) = v288
-					v290 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
-					v293 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 27, 1))))
+					v290 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
+					v293 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+27)))
 					if v293 < int32(0) {
 						v296 = v290
 					} else {
@@ -3182,8 +3182,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						v304 = v13 + int32(16)
 						v305 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 11, 1))))
 						if v305 < int32(0) {
-							v308 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 8, 4)))
-							v309 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 0, 4)))
+							v308 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v304))+8))
+							v309 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v304))))
 							F___wrap_free(m, v309)
 							mBase = m.M
 						} else {
@@ -3199,8 +3199,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						m.G0 = v13
 						v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 						if v405 < int32(0) {
-							v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-							v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+							v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+							v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 							F___wrap_free(m, v409)
 							mBase = m.M
 						} else {
@@ -3228,8 +3228,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						m.G0 = v13
 						v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 						if v405 < int32(0) {
-							v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-							v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+							v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+							v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 							F___wrap_free(m, v409)
 							mBase = m.M
 						} else {
@@ -3242,7 +3242,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						return float32(0)
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = v239
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = v259
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16)) = v259
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4))) = v258 | int32(-2147483648)
 						if v237 == int32(0) {
 							v278 = v259
@@ -3251,7 +3251,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							if v237 == int32(0) {
 								v278 = v269
 							} else {
-								v272 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+								v272 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 								if v234 < int32(0) {
 									v275 = v272
 								} else {
@@ -3268,8 +3268,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279)), 14, 1))) = uint8(v283)
 						v288 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8652412, 0, 8)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v279+int32(6))), 0, 8))) = v288
-						v290 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
-						v293 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 27, 1))))
+						v290 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
+						v293 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+27)))
 						if v293 < int32(0) {
 							v296 = v290
 						} else {
@@ -3286,8 +3286,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							v304 = v13 + int32(16)
 							v305 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 11, 1))))
 							if v305 < int32(0) {
-								v308 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 8, 4)))
-								v309 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v304)), 0, 4)))
+								v308 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v304))+8))
+								v309 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v304))))
 								F___wrap_free(m, v309)
 								mBase = m.M
 							} else {
@@ -3303,8 +3303,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							m.G0 = v13
 							v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 							if v405 < int32(0) {
-								v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-								v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+								v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+								v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 								F___wrap_free(m, v409)
 								mBase = m.M
 							} else {
@@ -3324,16 +3324,16 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 				}
 			}
 		} else {
-			v312 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4)))
+			v312 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12))
 			if v312 != v27 {
 				if l1 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v312 - v27
 				} else {
 				}
-				v416 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
+				v416 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+11)))
 				if v416 < int32(0) {
-					v419 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-					v420 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+					v419 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+					v420 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 					F___wrap_free(m, v420)
 					mBase = m.M
 				} else {
@@ -3341,8 +3341,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 				m.G0 = v13 + int32(32)
 				return base.F32_reinterpret_i32(base.I32_wrap_i64(int64(base.Ui64(v69)>>(uint(int64(32))%64)))&int32(-2147483648) | v210<<(uint(int32(23))%32) | v208)
 			} else {
-				v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4)))
-				v315 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
+				v314 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4))
+				v315 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+11)))
 				if v315 < int32(0) {
 					v318 = v314
 				} else {
@@ -3360,8 +3360,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						m.G0 = v13
 						v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 						if v405 < int32(0) {
-							v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-							v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+							v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+							v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 							F___wrap_free(m, v409)
 							mBase = m.M
 						} else {
@@ -3386,7 +3386,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						if v318 == int32(0) {
 							v359 = v350
 						} else {
-							v353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+							v353 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 							if v315 < int32(0) {
 								v356 = v353
 							} else {
@@ -3402,8 +3402,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v360)), 15, 1))) = uint8(v364)
 						v369 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8559992, 0, 8)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v360+int32(7))), 0, 8))) = v369
-						v371 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
-						v374 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 27, 1))))
+						v371 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
+						v374 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+27)))
 						if v374 < int32(0) {
 							v377 = v371
 						} else {
@@ -3420,8 +3420,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							v385 = v13 + int32(16)
 							v386 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 11, 1))))
 							if v386 < int32(0) {
-								v389 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 8, 4)))
-								v390 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 0, 4)))
+								v389 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v385))+8))
+								v390 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v385))))
 								F___wrap_free(m, v390)
 								mBase = m.M
 							} else {
@@ -3437,8 +3437,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							m.G0 = v13
 							v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 							if v405 < int32(0) {
-								v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-								v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+								v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+								v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 								F___wrap_free(m, v409)
 								mBase = m.M
 							} else {
@@ -3466,8 +3466,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							m.G0 = v13
 							v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 							if v405 < int32(0) {
-								v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-								v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+								v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+								v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 								F___wrap_free(m, v409)
 								mBase = m.M
 							} else {
@@ -3480,7 +3480,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							return float32(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 20, 4))) = v320
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = v340
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16)) = v340
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 4))) = v339 | int32(-2147483648)
 							if v318 == int32(0) {
 								v359 = v340
@@ -3489,7 +3489,7 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 								if v318 == int32(0) {
 									v359 = v350
 								} else {
-									v353 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+									v353 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 									if v315 < int32(0) {
 										v356 = v353
 									} else {
@@ -3506,8 +3506,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v360)), 15, 1))) = uint8(v364)
 							v369 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8559992, 0, 8)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v360+int32(7))), 0, 8))) = v369
-							v371 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
-							v374 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 27, 1))))
+							v371 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
+							v374 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v13))+27)))
 							if v374 < int32(0) {
 								v377 = v371
 							} else {
@@ -3524,8 +3524,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 								v385 = v13 + int32(16)
 								v386 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 11, 1))))
 								if v386 < int32(0) {
-									v389 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 8, 4)))
-									v390 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v385)), 0, 4)))
+									v389 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v385))+8))
+									v390 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v385))))
 									F___wrap_free(m, v390)
 									mBase = m.M
 								} else {
@@ -3541,8 +3541,8 @@ func F__ZNSt3__24stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEE
 								m.G0 = v13
 								v405 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 11, 1))))
 								if v405 < int32(0) {
-									v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4)))
-									v409 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+									v408 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8))
+									v409 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 									F___wrap_free(m, v409)
 									mBase = m.M
 								} else {
@@ -3572,11 +3572,11 @@ func F__ZNSt3__25ctypeIcEC1EPKmbm(m *base.Module, l0 int32, l1 int32, l2 int32, 
 	_ = v3
 	v3 = l2
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 1))) = uint8(v3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16502260)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l3 - int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16502260)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l3 - int32(1)
 	if l1 == int32(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(16502304)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(16502304)
 	} else {
 	}
 	return l0
@@ -3719,8 +3719,8 @@ func F__ZNSt3__25dequeI15trx_purge_rec_tNS_9allocatorIS1_EEED2B8ne200100Ev(m *ba
 	var v104 int64
 	_ = v104
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = int32(0)
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v12 = (v8 - v9) >> (uint(int32(2)) % 32)
 	if base.Ui32(int32(3)) <= base.Ui32(v12) {
 		v16 = v9
@@ -3738,10 +3738,10 @@ func F__ZNSt3__25dequeI15trx_purge_rec_tNS_9allocatorIS1_EEED2B8ne200100Ev(m *ba
 			}
 			F_dlfree(m, v20)
 			mBase = m.M
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v35 = v33 + int32(4)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v35
-			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v35
+			v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v39 = int32(2)
 			v40 = (v37 - v35) >> (uint(v39) % 32)
 			if base.Ui32(v39) < base.Ui32(v40) {
@@ -3763,10 +3763,10 @@ func F__ZNSt3__25dequeI15trx_purge_rec_tNS_9allocatorIS1_EEED2B8ne200100Ev(m *ba
 	switch v46 - int32(1) {
 	case 0:
 		v52 = int32(128)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v52
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v52
 	case 1:
 		v52 = int32(256)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v52
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v52
 	default:
 	}
 	if v44 == v45 {
@@ -3795,16 +3795,16 @@ func F__ZNSt3__25dequeI15trx_purge_rec_tNS_9allocatorIS1_EEED2B8ne200100Ev(m *ba
 			}
 			break
 		}
-		v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		if v77 == v78 {
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v78 + (v77-v78+int32(3))&int32(-4)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v78 + (v77-v78+int32(3))&int32(-4)
 		}
 	}
-	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v92 != 0 {
-		v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		if v92 == int32(0) {
 		} else {
 			v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -4129,7 +4129,7 @@ func F__ZNSt3__25dequeIhNS_9allocatorIhEEE20__add_front_capacityEm(m *base.Modul
 	v21 = v19 - int32(32)
 	m.G0 = v21
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v25 = base.B2i32(v23 == v24)
 	v26 = l1 + v25
 	v33 = int32(base.Ui32(v26)>>(uint(int32(12))%32)) + base.B2i32(v26&int32(4095) != v3)
@@ -4178,7 +4178,7 @@ L7:
 	return
 L8:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v48<<(uint(int32(12))%32) + v41
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v48<<(uint(int32(12))%32) + v41
 	if v48 == int32(0) {
 		goto L7
 	} else {
@@ -4190,8 +4190,8 @@ L9:
 L10:
 	;
 	v84 = v33 - v48
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
+	v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v87 = v85 - v86
 	v88 = int32(2)
 	v91 = v35 >> (uint(v88) % 32)
@@ -4206,10 +4206,10 @@ L11:
 	goto L12
 L12:
 	;
-	v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v76 = v74 - int32(4)
 	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v76
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v76
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v77
 	F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EEE13emplace_frontIJRS4_EEEvDpOT_(m, l0, v21)
 	mBase = m.M
@@ -4259,7 +4259,7 @@ L19:
 	}
 L20:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v186 + v183<<(uint(int32(12))%32)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v186 + v183<<(uint(int32(12))%32)
 	if v183 == int32(0) {
 		goto L7
 	} else {
@@ -4282,7 +4282,7 @@ L23:
 	goto L20
 L24:
 	;
-	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v112 == v96 {
 		goto L26
 	} else {
@@ -4321,7 +4321,7 @@ L29:
 	}
 L30:
 	;
-	v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v142 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v183 = v95
 	v186 = v142
 	goto L20
@@ -4361,9 +4361,9 @@ L34:
 	}
 L35:
 	;
-	v149 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	v152 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v149 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+	v152 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+	v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if v152-v153 == int32(4) {
 		goto L36
 	} else {
@@ -4380,7 +4380,7 @@ L37:
 L38:
 	;
 	v158 = v149 + v157
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v158
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v158
 	v160 = int32(1)
 	v163 = v101 - v160
 	if v163 != 0 {
@@ -4400,10 +4400,10 @@ L40:
 	goto L41
 L41:
 	;
-	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v224 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v226 = v224 - int32(4)
 	v227 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v226)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v226
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v226
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v227
 	F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EEE13emplace_frontIJRS4_EEEvDpOT_(m, l0, v21)
 	mBase = m.M
@@ -4466,10 +4466,10 @@ L50:
 	goto L51
 L51:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v247
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v247
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4))) = v247
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4))) = v247 + v239<<(uint(int32(2))%32)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v247
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = v247
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v247
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = v247 + v239<<(uint(int32(2))%32)
 	v260 = v247
 	v265 = v84
 	goto L54
@@ -4493,9 +4493,9 @@ L54:
 L56:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v673)), 0, 4))) = v310
-	v688 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4)))
+	v688 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8))
 	v690 = v688 + int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v690
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v690
 	v260 = v690
 	v265 = v265 - int32(1)
 	goto L54
@@ -4530,7 +4530,7 @@ L60:
 	}
 L61:
 	;
-	v435 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v435 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v438 = v435
 	goto L112
 L62:
@@ -4552,7 +4552,7 @@ L65:
 	}
 L67:
 	;
-	v298 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v298 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEENS_9allocatorIS4_EEE12emplace_backIJS4_EEEvDpOT_(m, v21, v298-int32(4))
 	mBase = m.M
 	v302 = m.ExcPending
@@ -4563,8 +4563,8 @@ L67:
 	}
 L68:
 	;
-	v303 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v303 - int32(4)
+	v303 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v303 - int32(4)
 	v284 = v284 - int32(1)
 	goto L65
 L69:
@@ -4589,7 +4589,7 @@ L71:
 	}
 L72:
 	;
-	v312 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4)))
+	v312 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12))
 	if v312 != v260 {
 		goto L73
 	} else {
@@ -4604,8 +4604,8 @@ L74:
 	goto L75
 L75:
 	;
-	v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4)))
-	v315 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
+	v314 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4))
+	v315 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))))
 	if base.Ui32(v315) < base.Ui32(v314) {
 		goto L76
 	} else {
@@ -4635,9 +4635,9 @@ L78:
 	}
 L79:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4))) = v327
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v327
 	v333 = v327 + v317
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v333
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v333
 	v673 = v333
 	goto L56
 L80:
@@ -4746,7 +4746,7 @@ L97:
 L98:
 	;
 	v398 = v366 + int32(4)
-	v399 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4)))
+	v399 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8))
 	if v398 != v399 {
 		v366 = v398
 		goto L96
@@ -4840,7 +4840,7 @@ L111:
 	}
 L112:
 	;
-	v454 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v454 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v454 == v438 {
 		goto L114
 	} else {
@@ -4848,17 +4848,17 @@ L112:
 	}
 L114:
 	;
-	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-	v457 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v458 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
+	v457 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v458 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v459 = int32(0)
 	base.Simd_p_fx0(m, v21, l0)
-	v463 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v33<<(uint(int32(12))%32) - v25 + v463
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v454
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4))) = v458
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v457
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4))) = v456
+	v463 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v33<<(uint(int32(12))%32) - v25 + v463
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v454
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v458
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = v457
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = v456
 	if v438 != v458 {
 		goto L117
 	} else {
@@ -4879,7 +4879,7 @@ L116:
 	}
 L117:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v454 + (v458-v438+int32(3))&int32(-4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v454 + (v458-v438+int32(3))&int32(-4)
 	goto L119
 L118:
 	;
@@ -4934,14 +4934,14 @@ L126:
 	goto L14
 L127:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v521 + (v520-v521+int32(3))&int32(-4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v521 + (v520-v521+int32(3))&int32(-4)
 	goto L129
 L128:
 	;
 	goto L129
 L129:
 	;
-	v530 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
+	v530 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))))
 	if v530 != 0 {
 		goto L130
 	} else {
@@ -4961,10 +4961,10 @@ L132:
 	goto L126
 L133:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4))) = v346 + v347
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4))) = v637
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4))) = v537
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v347
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = v346 + v347
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v637
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v537
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = v347
 	if v315 == int32(0) {
 		v673 = v637
 		goto L56
@@ -5239,9 +5239,9 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 	var v229 int32
 	_ = v229
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if base.Ui32(l3) <= base.Ui32((v11-v12)>>(uint(int32(3))%32)) {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v18 = v17 - v12
 		if base.Ui32(v18>>(uint(int32(3))%32)) < base.Ui32(l3) {
 			v22 = l1 + v18
@@ -5252,7 +5252,7 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 					base.MemoryCopy(m, v12, l1, v18)
 				} else {
 				}
-				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v26 = v25
 			}
 			if l2 == v22 {
@@ -5354,7 +5354,7 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 					}
 				}
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v26 + (v229 - v26)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v26 + (v229 - v26)
 			return
 		} else {
 			v70 = l2 - l1
@@ -5365,12 +5365,12 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 					base.MemoryCopy(m, v12, l1, v70)
 				}
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v70 + v12
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v70 + v12
 			return
 		}
 	} else {
 		if v12 != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v12
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v12
 			if v12 == int32(0) {
 			} else {
 				v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -5384,8 +5384,8 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 			F_dlfree(m, v12)
 			mBase = m.M
 			v90 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v90
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v90
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 			v95 = v90
 		} else {
 			v95 = v11
@@ -5431,11 +5431,11 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 				if v109 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v108
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v108
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v108 + v105<<(uint(int32(3))%32)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v108
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v108
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v108 + v105<<(uint(int32(3))%32)
 					if l1 == l2 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v108
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v108
 						return
 					} else {
 						v120 = l2 - l1 - int32(8)
@@ -5532,7 +5532,7 @@ func F__ZNSt3__26vectorIy12ut_allocatorIyLb1EEE18__assign_with_sizeB8ne200100IPy
 								}
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v191
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v191
 						return
 					}
 				}
@@ -5715,14 +5715,14 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 4))) = int32(0)
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8))
 			v21 = F__ZNSt13exception_ptrD2Ev(m, v8+int32(28))
 			mBase = m.M
 			v24 = m.ExcPending
 			if v24 != 0 {
 				return int32(0)
 			} else {
-				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				if v18 != 0 {
 					v197 = v25
 					v200 = base.AtomicRmwAdd32(m, v197, int32(4), int32(-1))
@@ -5770,7 +5770,7 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 						v38 = base.AtomicLoad32_8u(m, int32(18892880), int32(0))
 						if v38&int32(1) != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 12, 4))) = int32(18128880)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 4))) = int32(4)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+8)) = int32(4)
 							F__ZNKSt3__215error_condition7messageEv(m, v34+int32(20), v34+int32(8))
 							mBase = m.M
 							v58 = m.ExcPending
@@ -5798,8 +5798,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 									m.G0 = v34
 									v67 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 									if v67 < int32(0) {
-										v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-										v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+										v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+										v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 										if v71 == int32(0) {
 										} else {
 											v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -5834,8 +5834,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 								} else {
 									v85 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 									if v85 < int32(0) {
-										v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-										v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+										v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+										v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 										if v89 == int32(0) {
 										} else {
 											v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -5850,9 +5850,9 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 										mBase = m.M
 									} else {
 									}
-									v102 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 8)))
+									v102 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v34))+8))
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8))) = v102
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8965444)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8965444)
 									m.G0 = v34 + int32(32)
 									v110 = F___cxa_allocate_exception(m, int32(16))
 									mBase = m.M
@@ -5882,11 +5882,11 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(80))), 0, 4))) = int32(8965456)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(68))), 0, 4))) = v127
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8963400)
-										v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+										v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 4, 4))) = v147
 										v153 = base.AtomicRmwAdd32(m, v147-int32(4), int32(0), int32(1))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8965444)
-										v156 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8)))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v110)))) = int32(8965444)
+										v156 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v61))+8))
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 8, 8))) = v156
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8+int32(24))), 0, 4))) = v110
 										F___cxa_increment_exception_refcount(m, v110)
@@ -5915,15 +5915,15 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 												return int32(0)
 											} else {
 												v178 = int32(0)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8963400)
-												v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8963400)
+												v181 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 												v186 = base.AtomicRmwAdd32(m, v181-int32(4), v178, int32(-1))
 												if v186-int32(1) < v178 {
 													F___wrap_free(m, v181-int32(12))
 													mBase = m.M
 												} else {
 												}
-												v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v194 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v197 = v194
 												v200 = base.AtomicRmwAdd32(m, v197, int32(4), int32(-1))
 												if v200 != 0 {
@@ -5967,7 +5967,7 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 							} else {
 								if v42 == int32(0) {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 12, 4))) = int32(18128880)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 4))) = int32(4)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+8)) = int32(4)
 									F__ZNKSt3__215error_condition7messageEv(m, v34+int32(20), v34+int32(8))
 									mBase = m.M
 									v58 = m.ExcPending
@@ -5995,8 +5995,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 											m.G0 = v34
 											v67 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 											if v67 < int32(0) {
-												v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-												v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+												v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+												v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 												if v71 == int32(0) {
 												} else {
 													v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -6031,8 +6031,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 										} else {
 											v85 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 											if v85 < int32(0) {
-												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-												v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+												v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+												v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 												if v89 == int32(0) {
 												} else {
 													v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -6047,9 +6047,9 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 												mBase = m.M
 											} else {
 											}
-											v102 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 8)))
+											v102 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v34))+8))
 											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8))) = v102
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8965444)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8965444)
 											m.G0 = v34 + int32(32)
 											v110 = F___cxa_allocate_exception(m, int32(16))
 											mBase = m.M
@@ -6079,11 +6079,11 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(80))), 0, 4))) = int32(8965456)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(68))), 0, 4))) = v127
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8963400)
-												v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+												v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 4, 4))) = v147
 												v153 = base.AtomicRmwAdd32(m, v147-int32(4), int32(0), int32(1))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8965444)
-												v156 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8)))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v110)))) = int32(8965444)
+												v156 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v61))+8))
 												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 8, 8))) = v156
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8+int32(24))), 0, 4))) = v110
 												F___cxa_increment_exception_refcount(m, v110)
@@ -6112,15 +6112,15 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 														return int32(0)
 													} else {
 														v178 = int32(0)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8963400)
-														v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8963400)
+														v181 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 														v186 = base.AtomicRmwAdd32(m, v181-int32(4), v178, int32(-1))
 														if v186-int32(1) < v178 {
 															F___wrap_free(m, v181-int32(12))
 															mBase = m.M
 														} else {
 														}
-														v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+														v194 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 														v197 = v194
 														v200 = base.AtomicRmwAdd32(m, v197, int32(4), int32(-1))
 														if v200 != 0 {
@@ -6163,7 +6163,7 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 										}
 									} else {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 12, 4))) = int32(18128880)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 4))) = int32(4)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+8)) = int32(4)
 										F__ZNKSt3__215error_condition7messageEv(m, v34+int32(20), v34+int32(8))
 										mBase = m.M
 										v58 = m.ExcPending
@@ -6191,8 +6191,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 												m.G0 = v34
 												v67 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 												if v67 < int32(0) {
-													v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-													v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+													v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+													v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 													if v71 == int32(0) {
 													} else {
 														v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -6227,8 +6227,8 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 											} else {
 												v85 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 31, 1))))
 												if v85 < int32(0) {
-													v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 28, 4)))
-													v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 20, 4)))
+													v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+28))
+													v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+20))
 													if v89 == int32(0) {
 													} else {
 														v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -6243,9 +6243,9 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 													mBase = m.M
 												} else {
 												}
-												v102 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 8, 8)))
+												v102 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v34))+8))
 												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8))) = v102
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8965444)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8965444)
 												m.G0 = v34 + int32(32)
 												v110 = F___cxa_allocate_exception(m, int32(16))
 												mBase = m.M
@@ -6275,11 +6275,11 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(80))), 0, 4))) = int32(8965456)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110-int32(68))), 0, 4))) = v127
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8963400)
-													v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+													v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 4, 4))) = v147
 													v153 = base.AtomicRmwAdd32(m, v147-int32(4), int32(0), int32(1))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4))) = int32(8965444)
-													v156 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 8, 8)))
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v110)))) = int32(8965444)
+													v156 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v61))+8))
 													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 8, 8))) = v156
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8+int32(24))), 0, 4))) = v110
 													F___cxa_increment_exception_refcount(m, v110)
@@ -6308,15 +6308,15 @@ func F__ZNSt3__27promiseIvED2Ev(m *base.Module, l0 int32) int32 {
 															return int32(0)
 														} else {
 															v178 = int32(0)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = int32(8963400)
-															v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 4, 4)))
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v61)))) = int32(8963400)
+															v181 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v61))+4))
 															v186 = base.AtomicRmwAdd32(m, v181-int32(4), v178, int32(-1))
 															if v186-int32(1) < v178 {
 																F___wrap_free(m, v181-int32(12))
 																mBase = m.M
 															} else {
 															}
-															v194 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+															v194 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 															v197 = v194
 															v200 = base.AtomicRmwAdd32(m, v197, int32(4), int32(-1))
 															if v200 != 0 {
@@ -6357,9 +6357,9 @@ func F__ZNSt3__28numpunctIcEC1Em(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v5
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 8))) = int64(0)
 	v5 = int32(11310)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 2))) = uint16(v5)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16503504)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l1 - int32(1)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v5)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16503504)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l1 - int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(20))), 0, 4))) = int32(0)
 	return l0
 }
@@ -6736,8 +6736,8 @@ func F__ZNSt3__29to_stringEj(m *base.Module, l0 int32, l1 int32) {
 				return
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v295 - int32(2147483647)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v298
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v288
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v298
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v288
 				v305 = v298
 				if v285 == v9+int32(5) {
 				} else {
@@ -7920,8 +7920,8 @@ func F__ZNSt3__29to_stringEx(m *base.Module, l0 int32, l1 int64) {
 				return
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v668 - int32(2147483647)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v671
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v661
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v671
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v661
 				v678 = v671
 				if v657 == v11 {
 				} else {

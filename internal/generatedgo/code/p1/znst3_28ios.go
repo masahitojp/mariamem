@@ -23,7 +23,7 @@ func F__ZNSt3__28ios_base7failureC2EPKcRKNS_10error_codeE(m *base.Module, l0 int
 	m.G0 = v8
 	v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = v10
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 8))) = v10
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8)))) = v10
 	v13 = F__ZNSt3__212system_errorC2ENS_10error_codeEPKc(m, l0, v8, l1)
 	mBase = m.M
 	v16 = m.ExcPending

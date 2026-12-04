@@ -34,7 +34,7 @@ func F_my_well_formed_char_length_cp932(m *base.Module, l0 int32, l1 int32, l2 i
 L1:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v75
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = v75
 	return l3 - v70
 L2:
 	;
@@ -190,7 +190,7 @@ func F_my_well_formed_char_length_euckr(m *base.Module, l0 int32, l1 int32, l2 i
 L1:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v66
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = v66
 	return l3 - v61
 L2:
 	;

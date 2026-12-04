@@ -47,13 +47,13 @@ func F_trnman_can_read_from(m *base.Module, l0 int32, l1 int64) int32 {
 		m.G0 = v8 + int32(16)
 		return v36
 	} else {
-		v14 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 8)))
+		v14 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 		if base.Ui64(v14) <= base.Ui64(l1) {
 			v36 = base.B2i32(l1 == v14)
 			m.G0 = v8 + int32(16)
 			return v36
 		} else {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v19 = int32(8)
 			v22 = F_lf_hash_search(m, int32(19001088), v18, v8+v19, v19)
 			mBase = m.M
@@ -67,10 +67,10 @@ func F_trnman_can_read_from(m *base.Module, l0 int32, l1 int64) int32 {
 				case 1:
 					v36 = int32(-1)
 				default:
-					v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 8)))
+					v27 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 					v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 					v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 72, 8)))
-					v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v31 = int32(0)
 					atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, v30, int32(8), 4))), uint32(v31))
 					v36 = base.B2i32(base.Ui64(v29) < base.Ui64(v27))
@@ -146,7 +146,7 @@ L6:
 L7:
 	;
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 44, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001076, 0, 4))) = v8
+	*(*int32)(unsafe.Add(mBase, _consts[149])) = v8
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(8))), 0, 4)))
 	goto L10
 L8:
@@ -173,7 +173,7 @@ L13:
 	return
 L14:
 	;
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001076, 0, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, _consts[149]))
 	if v21 != 0 {
 		v6 = v21
 		goto L7
@@ -189,7 +189,7 @@ L16:
 	goto L18
 L17:
 	;
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000612, 0, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, _consts[148]))
 	F_my_free(m, v34+int32(4))
 	mBase = m.M
 	v38 = m.ExcPending
@@ -206,6 +206,6 @@ L20:
 	goto L17
 L21:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000612, 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, _consts[148])) = int32(0)
 	goto L3
 }

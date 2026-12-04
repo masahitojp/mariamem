@@ -17,7 +17,7 @@ func F_thd_inc_error_row(m *base.Module, l0 int32) {
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16248, 4)))
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 688, 4)))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 64, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 64, 4))) = v4 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+64)) = v4 + int32(1)
 	return
 }
 func F_thd_rnd(m *base.Module, l0 int32) float64 {
@@ -39,12 +39,12 @@ func F_thd_rnd(m *base.Module, l0 int32) float64 {
 	_ = v21
 	v3 = l0 + int32(1776)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 4, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3))))
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 8, 4)))
 	v13 = base.I32_rem_u_s(v7+v8*int32(3), v12)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4))) = v13
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3)))) = v13
 	v18 = base.I32_rem_u_s(v13+v7+int32(33), v12)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 4, 4))) = v18
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+4)) = v18
 	v21 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 16, 8)))
 	return base.F64_div(base.F64_convert_i32_u(v13), v21)
 }

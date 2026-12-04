@@ -44,11 +44,11 @@ func F__ZN13rw_trx_hash_t23rw_trx_hash_constructorEPh(m *base.Module, l0 int32) 
 	v29 = v23 + int32(24)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 8))) = v26
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 8))) = v26
-	v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 8)))
+	v34 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v23))+8))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+int32(12))), 0, 8))) = v34
-	v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 8)))
+	v38 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v25))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+int32(20))), 0, 8))) = v38
-	v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 8)))
+	v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v29))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+int32(28))), 0, 8))) = v42
 	return
 }

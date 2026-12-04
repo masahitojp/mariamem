@@ -26,14 +26,14 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 	_ = v24
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2432, 4)))
 	if v3 != 0 {
-		v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2428, 4)))
+		v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2428))
 		F__Z18plugin_unlock_listP3THDPP13st_plugin_intm(m, v4, v3)
 		mBase = m.M
 		v6 = m.ExcPending
 		if v6 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2432, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2432)) = int32(0)
 			v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4396, 4)))
 			F__ZN7sp_head7destroyEPS_(m, v9)
 			mBase = m.M
@@ -41,8 +41,8 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 			if v11 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4396, 4))) = int32(0)
-				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[924]))) = int32(0)
+				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				F__ZN15LEX_MASTER_INFO5resetEb(m, l0+int32(3576), base.B2i32(v16 == int32(60)))
 				mBase = m.M
 				v20 = m.ExcPending
@@ -61,7 +61,7 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2432, 4))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2432)) = int32(0)
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4396, 4)))
 		F__ZN7sp_head7destroyEPS_(m, v9)
 		mBase = m.M
@@ -69,8 +69,8 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 		if v11 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4396, 4))) = int32(0)
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[924]))) = int32(0)
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			F__ZN15LEX_MASTER_INFO5resetEb(m, l0+int32(3576), base.B2i32(v16 == int32(60)))
 			mBase = m.M
 			v20 = m.ExcPending

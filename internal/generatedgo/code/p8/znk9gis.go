@@ -36,7 +36,7 @@ func F__ZNK9Gis_point16get_data_as_jsonEP6StringjPPKc(m *base.Module, l0 int32, 
 		return int32(0)
 	} else {
 		if v12 == int32(0) {
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			v22 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+v9+int32(72))), 0, 1))) = uint8(v22)
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
@@ -48,7 +48,7 @@ func F__ZNK9Gis_point16get_data_as_jsonEP6StringjPPKc(m *base.Module, l0 int32, 
 			if v30 != 0 {
 				return int32(0)
 			} else {
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v31 + int32(16)
 				return v12
 			}
@@ -67,7 +67,7 @@ func F__ZNK9Gis_point8is_validEPi(m *base.Module, l0 int32, l1 int32) int32 {
 	var v13 int32
 	_ = v13
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if base.Ui32(v6+int32(16)) <= base.Ui32(v5) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(1)
 		v13 = int32(0)

@@ -203,9 +203,9 @@ func F_opendir(m *base.Module, l0 int32) int32 {
 									v101 = int32(0)
 								} else {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 32, 8))) = int64(4294967296)
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 20, 8))) = int64(17592186044416)
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 8, 8))) = int64(0)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = v30
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v38))+20)) = int64(17592186044416)
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v38))+8)) = int64(0)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v38)))) = v30
 									v101 = v38
 								}
 							}

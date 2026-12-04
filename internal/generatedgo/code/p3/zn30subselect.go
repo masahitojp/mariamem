@@ -33,12 +33,12 @@ func F__ZN30subselect_single_select_engine13change_resultEP14Item_subselectP25se
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = l1
 	if l3 != 0 {
 		v7 = l0 + int32(8)
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 9964, 4)))
 		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
 		if v10 != int32(3) {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20))
 			F__ZN16Item_change_list33nocheck_register_item_tree_changeEPP4ItemS1_P11st_mem_root(m, v8+int32(184), v7, v15, v16)
 			mBase = m.M
 			v20 = m.ExcPending
@@ -71,7 +71,7 @@ func F__ZN30subselect_single_select_engine13change_resultEP14Item_subselectP25se
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l2
 		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 144, 4)))
 		v28 = F__ZN4JOIN13change_resultEP13select_resultS1_(m, v26, l2, int32(0))
@@ -135,7 +135,7 @@ func F__ZN30subselect_single_select_engine25upper_select_const_tablesEv(m *base.
 				if v19 != int32(1) {
 					v24 = v15
 				} else {
-					v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 440, 8)))
+					v22 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+440))
 					v24 = v22 | v15
 				}
 			}

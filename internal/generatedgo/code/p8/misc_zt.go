@@ -103,7 +103,7 @@ func F__ZThn144_N27Item_func_assoc_array_countD1Ev(m *base.Module, l0 int32) int
 	if v11 == int32(1) {
 		v14 = m.G0
 		v15 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))) = uint8(v15)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10)))) = uint8(v15)
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(112))), 0, 4)))
 		F_my_free(m, v19)
 		mBase = m.M
@@ -138,7 +138,7 @@ func F__ZThn36_N13sp_instr_jump15set_destinationEjj(m *base.Module, l0 int32, l1
 	_ = v4
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if l1 == v4 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l2
 	} else {
 	}
 	return

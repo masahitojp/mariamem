@@ -131,10 +131,10 @@ L10:
 	goto L1
 L11:
 	;
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 	v55 = base.I64_div_u_s(v43, base.I64_extend_i32_u(v53))
-	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v59 = base.I32_rem_u_s(l1+base.I32_wrap_i64(v55), v58)
 	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+v59<<(uint(int32(2))%32))), 0, 4)))
 	if base.Ui32(v46) < base.Ui32(v53) {

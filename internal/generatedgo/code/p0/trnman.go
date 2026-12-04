@@ -97,7 +97,7 @@ func F_trnman_init(m *base.Module, l0 int64) int32 {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396296, 0, 8))) = int64(-9223372036854775807 - 1)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396264, 0, 8))) = v19
 			v46 = int32(4)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000612, 0, 4))) = v6 - v46
+			*(*int32)(unsafe.Add(mBase, _consts[218])) = v6 - v46
 			v50 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000664, 0, 4))) = v50
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000772, 0, 4))) = v50
@@ -116,24 +116,24 @@ func F_trnman_init(m *base.Module, l0 int64) int32 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 32, 4))) = v50
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 36, 4))) = v50
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 40, 4))) = v50
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 28, 4))) = v46
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 20, 4))) = int32(1175)
+			*(*int32)(unsafe.Add(mBase, _consts[242])) = v46
+			*(*int32)(unsafe.Add(mBase, _consts[243])) = int32(1175)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 52, 8))) = v16
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 44, 4))) = int32(20)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 48, 4))) = v50
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001108, 24, 4))) = v87
+			*(*int32)(unsafe.Add(mBase, _consts[245])) = int32(20)
+			*(*int32)(unsafe.Add(mBase, _consts[246])) = v50
+			*(*int32)(unsafe.Add(mBase, _consts[247])) = v87
 			F_lf_dynarray_init(m, v77, v46)
 			mBase = m.M
 			v108 = int32(1)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 112, 4))) = v108
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 108, 4))) = v108
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 104, 4))) = v46
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 100, 4))) = v50
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 96, 4))) = v50
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 92, 4))) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 88, 4))) = int32(1176)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 84, 4))) = int32(1177)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 80, 4))) = int32(1185)
+			*(*int32)(unsafe.Add(mBase, _consts[249])) = v108
+			*(*int32)(unsafe.Add(mBase, _consts[250])) = v46
+			*(*int32)(unsafe.Add(mBase, _consts[251])) = v50
+			*(*int32)(unsafe.Add(mBase, _consts[252])) = v50
+			*(*int32)(unsafe.Add(mBase, _consts[253])) = int32(18521900)
+			*(*int32)(unsafe.Add(mBase, _consts[254])) = int32(1176)
+			*(*int32)(unsafe.Add(mBase, _consts[255])) = int32(1177)
+			*(*int32)(unsafe.Add(mBase, _consts[256])) = int32(1185)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001088, 116, 4))) = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001232, 0, 4))) = int32(0)
 			v134 = m.G0
@@ -144,11 +144,11 @@ func F_trnman_init(m *base.Module, l0 int64) int32 {
 			v142 = v136 + int32(24)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 0, 8))) = v139
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 8, 8))) = v139
-			v147 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 8, 8)))
+			v147 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v136))+8))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001208, 0, 8))) = v147
-			v151 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v138)), 0, 8)))
+			v151 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v138))))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001216, 0, 8))) = v151
-			v155 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 0, 8)))
+			v155 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v142))))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001224, 0, 8))) = v155
 			return int32(0)
 		}

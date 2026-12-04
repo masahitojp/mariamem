@@ -78,7 +78,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l1 + int32(296)
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403184, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(-1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(-1)
 	v21 = int32(2)
 	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v21, int32(8573909), int32(8464903), int32(1), v21, int32(8702545), int32(1096))
 	mBase = m.M
@@ -97,7 +97,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 			}
 		}
 	} else {
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v33 = base.F64_convert_i32_u(v14)
 		v34 = F__ZN11MDL_context12acquire_lockEP11MDL_requestd(m, v30, v8+int32(8), v33)
 		mBase = m.M
@@ -121,7 +121,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 				m.G0 = v8 + int32(432)
 				return v99
 			} else {
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+24))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v36
 				v40 = int32(2)
 				F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(8), v40, int32(8573909), int32(8464825), int32(1), v40, int32(8702545), int32(1101))
@@ -141,7 +141,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 					}
 				} else {
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v52 = F__ZN11MDL_context12acquire_lockEP11MDL_requestd(m, v49, v8+int32(8), v33)
 					mBase = m.M
 					v53 = m.ExcPending
@@ -162,7 +162,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 						if v52 != 0 {
 							v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 							if v77 != 0 {
-								v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v78, v77)
 								mBase = m.M
 								v80 = m.ExcPending
@@ -180,8 +180,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 										}
 									}
 								} else {
-									v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+									v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 									F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 									mBase = m.M
 									v84 = m.ExcPending
@@ -205,8 +205,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 									}
 								}
 							} else {
-								v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-								v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+								v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+								v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 								F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 								mBase = m.M
 								v84 = m.ExcPending
@@ -230,7 +230,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 								}
 							}
 						} else {
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4)))
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+24))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v54
 							v57 = int32(0)
 							v59 = F__Z23dict_table_open_on_namePKcb17dict_err_ignore_t(m, int32(8464872), v57, v57)
@@ -254,7 +254,7 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 								if v59 == int32(0) {
 									v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 									if v77 != 0 {
-										v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v78, v77)
 										mBase = m.M
 										v80 = m.ExcPending
@@ -272,8 +272,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 												}
 											}
 										} else {
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 											F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 											mBase = m.M
 											v84 = m.ExcPending
@@ -297,8 +297,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 											}
 										}
 									} else {
-										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+										v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 										F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 										mBase = m.M
 										v84 = m.ExcPending
@@ -346,11 +346,11 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 											m.G0 = v8 + int32(432)
 											return v99
 										} else {
-											v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+											v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 											v74 = base.AtomicRmwSub32(m, v71, int32(352), int32(1))
 											v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 											if v77 != 0 {
-												v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v78, v77)
 												mBase = m.M
 												v80 = m.ExcPending
@@ -368,8 +368,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 														}
 													}
 												} else {
-													v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+													v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 													F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 													mBase = m.M
 													v84 = m.ExcPending
@@ -393,8 +393,8 @@ func F__ZN10dict_stats4openEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 													}
 												}
 											} else {
-												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+												v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 												F__ZN11MDL_context12release_lockEP10MDL_ticket(m, v81, v82)
 												mBase = m.M
 												v84 = m.ExcPending

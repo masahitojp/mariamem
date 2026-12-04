@@ -65,7 +65,7 @@ func F__ZN14Arg_comparator14compare_stringEv(m *base.Module, l0 int32) int32 {
 		if v10 == int32(0) {
 			v41 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 			if v41 == int32(1) {
-				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v45 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 74, 1))) = uint8(v45)
 			} else {
@@ -85,7 +85,7 @@ func F__ZN14Arg_comparator14compare_stringEv(m *base.Module, l0 int32) int32 {
 				if v22 == int32(0) {
 					v41 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v41 == int32(1) {
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v45 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 74, 1))) = uint8(v45)
 					} else {
@@ -94,13 +94,13 @@ func F__ZN14Arg_comparator14compare_stringEv(m *base.Module, l0 int32) int32 {
 				} else {
 					v26 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v26 == int32(1) {
-						v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v30 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 74, 1))) = uint8(v30)
 					} else {
 					}
 					v32 = int32(4)
-					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					v37 = F__Z7sortcmpPK13Binary_stringS1_PK15charset_info_st(m, v10+v32, v22+v32, v36)
 					mBase = m.M
 					v38 = m.ExcPending

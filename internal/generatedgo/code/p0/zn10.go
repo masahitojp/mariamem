@@ -85,7 +85,7 @@ L4:
 	}
 L5:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v22 = v18
 	v23 = v20
 	goto L3
@@ -95,7 +95,7 @@ L6:
 L7:
 	;
 	v17 = v10 + int32(208)
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v17 != v18 {
 		v10 = v17
 		goto L4
@@ -114,7 +114,7 @@ L10:
 	goto L11
 L11:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v23
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v23
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	if v44 == int32(0) {
 		goto L17
@@ -149,8 +149,8 @@ L15:
 	goto L13
 L16:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(-1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(0)
 	return
 L17:
 	;
@@ -244,7 +244,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -253,14 +253,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -269,11 +269,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -291,7 +291,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -300,11 +300,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -332,7 +332,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -341,14 +341,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -357,11 +357,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -379,7 +379,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -388,11 +388,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -404,7 +404,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -413,14 +413,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -429,11 +429,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -451,7 +451,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -460,11 +460,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -477,7 +477,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -486,14 +486,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -502,11 +502,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -524,7 +524,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -533,11 +533,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -550,7 +550,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -559,14 +559,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -575,11 +575,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -597,7 +597,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -606,11 +606,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -660,7 +660,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -669,14 +669,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -685,11 +685,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -707,7 +707,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -716,11 +716,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -732,7 +732,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -741,14 +741,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -757,11 +757,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -779,7 +779,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -788,11 +788,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -805,7 +805,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -814,14 +814,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -830,11 +830,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -852,7 +852,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -861,11 +861,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}
@@ -878,7 +878,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 			case 0:
 				v120 = v89
 				if v120 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				} else {
 					if base.I32_extend8_s(l1) < int32(0) {
@@ -887,14 +887,14 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 					} else {
 						v130 = v120
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return v130
 				}
 			case 1:
 				if v89 != 0 {
 					v120 = v89 + v14
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -903,11 +903,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			default:
@@ -925,7 +925,7 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 				if v89 != 0 {
 					v120 = l2 + v89
 					if v120 == int32(0) {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return int32(0)
 					} else {
 						if base.I32_extend8_s(l1) < int32(0) {
@@ -934,11 +934,11 @@ func F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m *base.Module, l0 int32, l1 
 						} else {
 							v130 = v120
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 						return v130
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v91
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
 					return int32(0)
 				}
 			}

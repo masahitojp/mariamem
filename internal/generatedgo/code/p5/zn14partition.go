@@ -232,7 +232,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 										}
 									}
 								} else {
-									v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 52, 4)))
+									v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+52))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = v48
 									F_my_error(m, int32(1659), int32(0), v10+int32(32))
 									mBase = m.M

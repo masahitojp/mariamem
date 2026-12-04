@@ -122,10 +122,10 @@ func F__ZN14Protocol_local15remove_last_rowEv(m *base.Module, l0 int32) {
 		}
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 0, 4))) = int32(0)
-	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4)))
+	v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4))) = v54
-	v63 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 48, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 48, 8))) = v63 - int64(1)
+	v63 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+48))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+48)) = v63 - int64(1)
 	return
 }
 func F__ZN14Protocol_local5writeEv(m *base.Module, l0 int32) int32 {

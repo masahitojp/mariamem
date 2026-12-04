@@ -177,7 +177,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 				base.Simd_p_v128_store(m, l2, int32(32), v22, v22__h)
 				base.Simd_p_v128_store(m, l2, int32(16), v8, v8__h)
 				base.Simd_p_v128_store(m, l2, int32(0), v8, v8__h)
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 				v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v29)), 0, 1))))
 				if base.Ui32(int32(250)) < base.Ui32((v31-int32(53))&int32(255)) {
 					v96 = int32(2000)
@@ -186,7 +186,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v96
 				v98 = int32(0)
-				v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+				v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 				v100 = l0 + v99
 				v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 1))))
 				if base.Ui32((v101-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -198,13 +198,13 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 						v334 = v98
 					} else {
 						v121 = v101*int32(10) + v96 - int32(480)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v121
-						v123 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 0, 1))))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v121 + v123 - int32(48)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v99 + int32(2)
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v131 - int32(1900)
-						v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v121
+						v123 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v109)))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v121 + v123 - int32(48)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v99 + int32(2)
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v131 - int32(1900)
+						v135 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 						v136 = l0 + v135
 						v137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 0, 1))))
 						if base.Ui32((v137-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -215,15 +215,15 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 							if base.Ui32((v146-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 								v334 = v98
 							} else {
-								v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
+								v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
 								v158 = v153 + v137*int32(10) - int32(480)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v158
-								v160 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v145)), 0, 1))))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v158 + v160 - int32(48)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v135 + int32(2)
-								v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v168 - int32(1)
-								v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v158
+								v160 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v145)))))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v158 + v160 - int32(48)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v135 + int32(2)
+								v168 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v168 - int32(1)
+								v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 								v173 = l0 + v172
 								v174 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 0, 1))))
 								if base.Ui32((v174-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -234,15 +234,15 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 									if base.Ui32((v183-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 										v334 = v98
 									} else {
-										v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
+										v190 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12))
 										v195 = v190 + v174*int32(10) - int32(480)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = v195
-										v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 0, 1))))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = v195 + v197 - int32(48)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v172 + int32(2)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12)) = v195
+										v197 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v182)))))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12)) = v195 + v197 - int32(48)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v172 + int32(2)
 										v206 = l2 + int32(8)
 										v210 = int32(-140)
-										v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+										v211 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 										v212 = l0 + v211
 										v213 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v212)), 0, 1))))
 										if base.Ui32((v213-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -255,10 +255,10 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 											} else {
 												v229 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4)))
 												v234 = v229 + v213*int32(10) - int32(480)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4))) = v234
-												v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 1))))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4))) = v234 + v236 - int32(48)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v211 + int32(2)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v206)))) = v234
+												v236 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v221)))))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v206)))) = v234 + v236 - int32(48)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v211 + int32(2)
 												v246 = int32(0)
 											}
 										}
@@ -267,7 +267,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 										} else {
 											v248 = l2 + int32(4)
 											v252 = int32(-140)
-											v253 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+											v253 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 											v254 = l0 + v253
 											v255 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v254)), 0, 1))))
 											if base.Ui32((v255-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -280,10 +280,10 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 												} else {
 													v271 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4)))
 													v276 = v271 + v255*int32(10) - int32(480)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = v276
-													v278 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 0, 1))))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = v276 + v278 - int32(48)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v253 + int32(2)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v248)))) = v276
+													v278 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263)))))
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v248)))) = v276 + v278 - int32(48)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v253 + int32(2)
 													v288 = int32(0)
 												}
 											}
@@ -291,7 +291,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 												v334 = v98
 											} else {
 												v292 = int32(-140)
-												v293 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+												v293 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 												v294 = l0 + v293
 												v295 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v294)), 0, 1))))
 												if base.Ui32((v295-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -302,12 +302,12 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 													if base.Ui32((v304-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 														v328 = v292
 													} else {
-														v311 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+														v311 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 														v316 = v311 + v295*int32(10) - int32(480)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v316
-														v318 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v303)), 0, 1))))
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v316 + v318 - int32(48)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v293 + int32(2)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v316
+														v318 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v303)))))
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v316 + v318 - int32(48)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v293 + int32(2)
 														v328 = int32(0)
 													}
 												}
@@ -337,7 +337,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 					base.Simd_p_v128_store(m, l2, int32(32), v50, v50__h)
 					base.Simd_p_v128_store(m, l2, int32(16), v8, v8__h)
 					base.Simd_p_v128_store(m, l2, int32(0), v8, v8__h)
-					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+					v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 					v58 = l0 + v57
 					v59 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 0, 1))))
 					if base.Ui32((v59-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -350,14 +350,14 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 						} else {
 							v76 = v59 * int32(10)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v76 - int32(480)
-							v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 1))))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v76 + v80 - int32(528)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v57 + int32(2)
-							v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
+							v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v67)))))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v76 + v80 - int32(528)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v57 + int32(2)
+							v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20))
 							v96 = v88 * int32(100)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v96
 							v98 = int32(0)
-							v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+							v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 							v100 = l0 + v99
 							v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 1))))
 							if base.Ui32((v101-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -369,13 +369,13 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 									v334 = v98
 								} else {
 									v121 = v101*int32(10) + v96 - int32(480)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v121
-									v123 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 0, 1))))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v121 + v123 - int32(48)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v99 + int32(2)
-									v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = v131 - int32(1900)
-									v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v121
+									v123 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v109)))))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v121 + v123 - int32(48)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v99 + int32(2)
+									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+20)) = v131 - int32(1900)
+									v135 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 									v136 = l0 + v135
 									v137 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 0, 1))))
 									if base.Ui32((v137-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -386,15 +386,15 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 										if base.Ui32((v146-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 											v334 = v98
 										} else {
-											v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
+											v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
 											v158 = v153 + v137*int32(10) - int32(480)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v158
-											v160 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v145)), 0, 1))))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v158 + v160 - int32(48)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v135 + int32(2)
-											v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4))) = v168 - int32(1)
-											v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v158
+											v160 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v145)))))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v158 + v160 - int32(48)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v135 + int32(2)
+											v168 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v168 - int32(1)
+											v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 											v173 = l0 + v172
 											v174 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v173)), 0, 1))))
 											if base.Ui32((v174-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -405,15 +405,15 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 												if base.Ui32((v183-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 													v334 = v98
 												} else {
-													v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
+													v190 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12))
 													v195 = v190 + v174*int32(10) - int32(480)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = v195
-													v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 0, 1))))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4))) = v195 + v197 - int32(48)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v172 + int32(2)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12)) = v195
+													v197 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v182)))))
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+12)) = v195 + v197 - int32(48)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v172 + int32(2)
 													v206 = l2 + int32(8)
 													v210 = int32(-140)
-													v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+													v211 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 													v212 = l0 + v211
 													v213 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v212)), 0, 1))))
 													if base.Ui32((v213-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -426,10 +426,10 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 														} else {
 															v229 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4)))
 															v234 = v229 + v213*int32(10) - int32(480)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4))) = v234
-															v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 1))))
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 0, 4))) = v234 + v236 - int32(48)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v211 + int32(2)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v206)))) = v234
+															v236 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v221)))))
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v206)))) = v234 + v236 - int32(48)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v211 + int32(2)
 															v246 = int32(0)
 														}
 													}
@@ -438,7 +438,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 													} else {
 														v248 = l2 + int32(4)
 														v252 = int32(-140)
-														v253 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+														v253 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 														v254 = l0 + v253
 														v255 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v254)), 0, 1))))
 														if base.Ui32((v255-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -451,10 +451,10 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 															} else {
 																v271 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4)))
 																v276 = v271 + v255*int32(10) - int32(480)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = v276
-																v278 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 0, 1))))
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v248)), 0, 4))) = v276 + v278 - int32(48)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v253 + int32(2)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v248)))) = v276
+																v278 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263)))))
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v248)))) = v276 + v278 - int32(48)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v253 + int32(2)
 																v288 = int32(0)
 															}
 														}
@@ -462,7 +462,7 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 															v334 = v98
 														} else {
 															v292 = int32(-140)
-															v293 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+															v293 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 															v294 = l0 + v293
 															v295 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v294)), 0, 1))))
 															if base.Ui32((v295-int32(58))&int32(255)) < base.Ui32(int32(246)) {
@@ -473,12 +473,12 @@ func F_ExtractDate(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 in
 																if base.Ui32((v304-int32(58))&int32(255)) < base.Ui32(int32(246)) {
 																	v328 = v292
 																} else {
-																	v311 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+																	v311 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 																	v316 = v311 + v295*int32(10) - int32(480)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v316
-																	v318 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v303)), 0, 1))))
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v316 + v318 - int32(48)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v293 + int32(2)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v316
+																	v318 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v303)))))
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v316 + v318 - int32(48)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v293 + int32(2)
 																	v328 = int32(0)
 																}
 															}
@@ -517,7 +517,7 @@ func F__Exit(m *base.Module, l0 int32) {
 	v9 = v3 + v6*int32(-156)
 	v11 = v9 + int32(172)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v11
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v11
 	{
 		m.ExcTag = uint32(int32(0))
 		m.ExcVals[0] = uint64(uint32(v9 + int32(180)))
@@ -795,7 +795,7 @@ L40:
 	goto L1
 L41:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v70
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v70
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69+int32(18537440))), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v80
 	return
@@ -992,7 +992,7 @@ L3:
 L4:
 	;
 	v237 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 1))) = uint8(v237)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4)))) = uint8(v237)
 	v244 = v26
 	goto L1
 L5:
@@ -1308,7 +1308,7 @@ L48:
 	;
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 1, 1))) = uint8(v213)
 	v218 = int32(92)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v218)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26)))) = uint8(v218)
 	v222 = v23
 	v225 = v215
 	goto L6
@@ -1439,13 +1439,13 @@ L5:
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
 	v31 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = l3 + v31
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v30
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v30
 	v35 = int32(0)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 2))) = uint16(v35)
 	v37 = int32(65283)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 20, 2))) = uint16(v37)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 8, 4))) = v31
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 8))) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v30))+8)) = v31
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v30)))) = l2
 	if l3 == v35 {
 		goto L8
 	} else {
@@ -1539,7 +1539,7 @@ L18:
 	;
 	v129 = F___pthread_mutex_lock(m, v51)
 	mBase = m.M
-	v130 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 8)))
+	v130 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v75))))
 	v131 = F__ma_bitmap_set_full_page_bits(m, l0, v53, v130, v88)
 	mBase = m.M
 	v132 = m.ExcPending
@@ -1560,7 +1560,7 @@ L20:
 	goto L21
 L21:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v66
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v66
 	v156 = v73 + int32(24)
 	goto L11
 L22:

@@ -96,7 +96,7 @@ func F__ZL27innodb_get_binlog_file_listP11st_mem_root(m *base.Module, l0 int32) 
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 8))) = v26
 	v29 = F___pthread_mutex_unlock(m, v23)
 	mBase = m.M
-	v31 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 8)))
+	v31 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))))
 	if v31 == int64(-1) {
 		v37 = int32(1)
 		goto L2
@@ -117,13 +117,13 @@ L2:
 	}
 L3:
 	;
-	v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 8)))
+	v34 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v15))))
 	v37 = base.B2i32(v34 == int64(-1))
 	goto L2
 L4:
 	;
 	v40 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4040, 8)))
-	v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4032, 8)))
+	v41 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+4032))
 	if base.Ui64(v40) <= base.Ui64(v41) {
 		goto L5
 	} else {
@@ -141,7 +141,7 @@ L6:
 L7:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 4))) = int32(0)
-	v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4028, 4)))
+	v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4028))
 	v104 = v97
 	goto L1
 L8:
@@ -171,9 +171,9 @@ L11:
 	}
 L12:
 	;
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 8))) = v49
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v49
 	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614412, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v61
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v61
 	v67 = F_snprintf(m, v10+int32(16), int32(4000), int32(8708725), v10)
 	mBase = m.M
 	v68 = m.ExcPending
@@ -210,10 +210,10 @@ L15:
 	goto L16
 L16:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 4, 4))) = v75
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v53))+4)) = v75
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4))) = v53
 	v85 = v49 + int64(1)
-	v86 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4032, 8)))
+	v86 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+4032))
 	if base.Ui64(v85) <= base.Ui64(v86) {
 		v48 = v53
 		v49 = v85
@@ -229,6 +229,6 @@ func F__ZL27innodb_sys_tablespaces_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12615)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(18754192)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18754192)
 	return int32(0)
 }

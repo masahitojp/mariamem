@@ -26,7 +26,7 @@ func F__ZN18Json_writer_object3addEPKcy(m *base.Module, l0 int32, l1 int32, l2 i
 		if v9 != 0 {
 			return int32(0)
 		} else {
-			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			F__ZN11Json_writer7add_ullEy(m, v10, l2)
 			mBase = m.M
 			v12 = m.ExcPending

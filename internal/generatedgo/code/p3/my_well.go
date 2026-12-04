@@ -36,7 +36,7 @@ func F_my_well_formed_char_length_gbk(m *base.Module, l0 int32, l1 int32, l2 int
 L1:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v60
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = v60
 	return l3 - v55
 L2:
 	;
@@ -165,7 +165,7 @@ func F_my_well_formed_char_length_ucs2(m *base.Module, l0 int32, l1 int32, l2 in
 	v9 = l2 - l1
 	if base.Ui32(v8) <= base.Ui32(v9) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = l1 + v8
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = l1 + v8
 		return l3
 	} else {
 		v16 = int32(1)

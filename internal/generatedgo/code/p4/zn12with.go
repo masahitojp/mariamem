@@ -53,7 +53,7 @@ func F__ZN12With_element26check_dependencies_in_unitEP18st_select_lex_unitP17st_
 	v9 = v7 - int32(16)
 	m.G0 = v9
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = l2
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1408, 4)))
 	v16 = l3 | base.B2i32(v13 != v6)
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1416, 4)))
@@ -64,7 +64,7 @@ func F__ZN12With_element26check_dependencies_in_unitEP18st_select_lex_unitP17st_
 	}
 L1:
 	;
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 	if v44 != 0 {
 		goto L10
 	} else {
@@ -85,7 +85,7 @@ L3:
 	return
 L4:
 	;
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1416, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1416))
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4)))
 	if v23 == int32(0) {
 		goto L1
@@ -112,7 +112,7 @@ L7:
 	goto L1
 L8:
 	;
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 4, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+4))
 	if v37 != 0 {
 		v28 = v37
 		goto L6

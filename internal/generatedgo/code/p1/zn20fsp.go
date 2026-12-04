@@ -160,9 +160,9 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 				return
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4))) = l0
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 0, 4))) = v14
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v36
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v36)))) = v14
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v36
 				v47 = F___wrap_pthread_create(m, v7+int32(4), int32(0), int32(12468), v36)
 				mBase = m.M
 				v48 = m.ExcPending
@@ -200,11 +200,11 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 					return
 				} else {
 					if v47 == int32(0) {
-						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4)))
+						v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+76))
 						if v74 == int32(0) {
-							v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4))) = v77
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(0)
+							v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+76)) = v77
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(0)
 							v83 = F__ZNSt3__26threadD2Ev(m, v7+int32(4))
 							mBase = m.M
 							v84 = m.ExcPending
@@ -213,12 +213,12 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 							} else {
 								v85 = F___pthread_mutex_lock(m, l0)
 								mBase = m.M
-								v86 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 157, 1))))
+								v86 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+157)))
 								if v86 == int32(0) {
 									for {
 										v96 = F___pthread_cond_timedwait(m, l0+int32(28), l0, int32(0))
 										mBase = m.M
-										v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 157, 1))))
+										v97 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+157)))
 										if v97 != int32(1) {
 											continue
 										} else {

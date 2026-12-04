@@ -58,7 +58,7 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 		if v11 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = l1
 			v17 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v17
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v17
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 1))) = uint8(v17)
 			v23 = int32(8953159)
 			v26 = F_fn_format(m, v7+int32(16), l1, v23, v23, int32(4))
@@ -73,7 +73,7 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 				if v33 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v32
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v32
 					if int32(0) <= v32 {
 						v58 = v4
 						m.G0 = v7 + int32(528)
@@ -82,9 +82,9 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 						v37 = m.G1
 						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37+int32(368))), 0, 4)))
 						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v41
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v41
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v41
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v7 + int32(16)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v7 + int32(16)
 						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18494016, 0, 4)))
 						v52 = F_my_snprintf(m, v11+int32(12), int32(511), v51, v7)
 						mBase = m.M
@@ -151,7 +151,7 @@ func F_default_local_infile_read(m *base.Module, l0 int32, l1 int32, l2 int32) i
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23+int32(368))), 0, 4)))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v27
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v22
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v22
 			v33 = F_my_snprintf(m, l0+int32(12), int32(511), v21, v8)
 			mBase = m.M
 			v34 = m.ExcPending

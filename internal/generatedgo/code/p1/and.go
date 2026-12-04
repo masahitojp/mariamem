@@ -29,9 +29,9 @@ func F_walk_and_copy_3(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	}
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v10
 	v12 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 8)))
-	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 8))) = base.F64_add(v10, v12)
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v15 + int32(16)
+	*(*float64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = base.F64_add(v10, v12)
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v15 + int32(16)
 	v19 = int32(0)
 	base.Simd_p_fx0(m, l0, v15)
 	return v19

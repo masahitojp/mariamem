@@ -38,7 +38,7 @@ func F__ZNK16Time_zone_offset24get_timezone_informationEP5my_tzPK13st_mysql_time
 	_ = v33
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v4
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
 	v10 = m.T0[v9].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -190,10 +190,10 @@ func F__ZNK16Time_zone_system24get_timezone_informationEP5my_tzPK13st_mysql_time
 			v45 = m.G1
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4))) = int32(61)
 		}
-		v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 44, 4)))
+		v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+44))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v48
-		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 48, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4))) = v50
+		v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+48))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = v50
 		v56 = F_snprintf(m, l1+int32(4), int32(64), int32(8519084), v19)
 		mBase = m.M
 		v57 = m.ExcPending

@@ -32,7 +32,7 @@ func F__ZNSt3__215basic_streambufIcNS_11char_traitsIcEEE5uflowEv(m *base.Module,
 	} else {
 		if v6 != int32(-1) {
 			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v12 + int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v12 + int32(1)
 			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))))
 			v18 = v16
 		} else {
@@ -45,7 +45,7 @@ func F__ZNSt3__215basic_streambufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7s
 	mBase := m.M
 	_ = mBase
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = int64(-1)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 	return
 }
 func F__ZNSt3__215basic_streambufIwNS_11char_traitsIwEEED2Ev(m *base.Module, l0 int32) int32 {

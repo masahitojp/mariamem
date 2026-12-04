@@ -112,23 +112,23 @@ func F_get_partitioned_key_cache_statistics(m *base.Module, l0 int32, l1 int32, 
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 24, 8))) = v27
 		v29 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 160, 4))))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 8))) = v29
-		v31 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 64, 4))))
+		v31 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v20))+64)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 40, 8))) = v31
 		v33 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 184, 8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 48, 8))) = v33
 		v35 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 192, 8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 56, 8))) = v35
-		v37 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 168, 8)))
+		v37 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v20))+168))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 64, 8))) = v37
-		v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 176, 8)))
+		v39 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v20))+176))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 72, 8))) = v39
 		return
 	} else {
 		v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 		base.MemoryFill(m, l2, int32(0), int32(80))
-		v45 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))))
+		v45 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8))) = v45
-		v47 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))))
+		v47 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+12)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 8))) = v47
 		if v41 != 0 {
 			v52 = v41
@@ -142,7 +142,7 @@ func F_get_partitioned_key_cache_statistics(m *base.Module, l0 int32, l1 int32, 
 			v60 = v6
 			v61 = v6
 			for {
-				v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62+v53)), 0, 4)))
 				v65 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 52, 4))))
 				v66 = v61 + v65
@@ -153,7 +153,7 @@ func F_get_partitioned_key_cache_statistics(m *base.Module, l0 int32, l1 int32, 
 				v71 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 160, 4))))
 				v72 = v59 + v71
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 8))) = v72
-				v74 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 64, 4))))
+				v74 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v64))+64)))
 				v75 = v58 + v74
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 40, 8))) = v75
 				v77 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 184, 8)))
@@ -162,10 +162,10 @@ func F_get_partitioned_key_cache_statistics(m *base.Module, l0 int32, l1 int32, 
 				v80 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 192, 8)))
 				v81 = v56 + v80
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 56, 8))) = v81
-				v83 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 168, 8)))
+				v83 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v64))+168))
 				v84 = v55 + v83
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 64, 8))) = v84
-				v86 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 176, 8)))
+				v86 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v64))+176))
 				v87 = v54 + v86
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 72, 8))) = v87
 				v92 = v52 - int32(1)

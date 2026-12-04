@@ -115,10 +115,10 @@ func F_HmacKeyHashUpdate(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					} else {
 						v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 						v33 = v32 + v7
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v33
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v33
 						if base.Ui32(v33) < base.Ui32(v32) {
 							v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v36 + int32(1)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v36 + int32(1)
 						} else {
 						}
 						v41 = l1 + int32(12)
@@ -133,15 +133,15 @@ func F_HmacKeyHashUpdate(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v49 = int32(0)
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = v49
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
-							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
+							v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+12))
+							v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+12))
 							v57 = v51&v47 | v7&(v53^int32(-1))
 							if v57 != 0 {
 								base.MemoryCopy(m, v41+v25, l2, v57)
 							} else {
 							}
 							v60 = v57 + v25
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v60
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v60
 							v62 = v7 - v57
 							v63 = l2 + v57
 							if v60 != int32(64) {
@@ -150,7 +150,7 @@ func F_HmacKeyHashUpdate(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								F_Transform_1(m, l1, v41)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = int32(0)
 								v69 = v63
 								v70 = v62
 							}
@@ -191,7 +191,7 @@ func F_HmacKeyHashUpdate(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								base.MemoryCopy(m, v41, v107, v108)
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v108
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v108
 							v125 = v28
 						}
 					}

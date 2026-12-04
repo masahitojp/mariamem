@@ -45,7 +45,7 @@ func F__ZNK27Type_handler_decimal_result11sort_lengthEP3THDPK19Type_std_attribut
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25*v16+v6<<(uint(v18)%32)+v21)), 0, 4)))
 	v38 = v23 + (v15+v25)<<(uint(v18)%32) + v37
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4))) = v38
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v38
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v38
 	return
 }
 func F__ZNK27Type_handler_decimal_result18Item_save_in_valueEP3THDP4ItemP8st_value(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
@@ -125,13 +125,13 @@ func F__ZNK27Type_handler_decimal_result18Item_save_in_valueEP3THDP4ItemP8st_val
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 48, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 120, 4))) = v35
 				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 52, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 88, 4))) = l3 + int32(92)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+88)) = l3 + int32(92)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 124, 4))) = v37
 			}
 		}
 		v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))))
 		if v43 == int32(1) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(0)
 		} else {
 		}
 		return
@@ -163,11 +163,11 @@ func F__ZNK27Type_handler_decimal_result32Item_func_mod_fix_length_and_decEP13It
 		v9 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 2))))
 		if v9 != int32(39) {
 		} else {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			if base.Ui32(int32(39)) < base.Ui32(v12) {
 			} else {
 				v16 = v12 - int32(1)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 2))) = uint16(v16)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = uint16(v16)
 			}
 		}
 		return int32(0)
@@ -222,7 +222,7 @@ func F__ZNK27Type_handler_decimal_result36Item_func_hybrid_field_type_val_realEP
 	if v20 != 0 {
 		return float64(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = v17
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+12)) = v17
 		if v17 != 0 {
 			v24 = F_decimal2double(m, v17, v6+int32(72))
 			mBase = m.M

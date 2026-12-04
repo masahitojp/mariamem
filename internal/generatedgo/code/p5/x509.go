@@ -55,13 +55,13 @@ func F_X509NameHash(m *base.Module, l0 int32) int32 {
 				return int32(0)
 			} else {
 				if int32(0) < v17 {
-					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 76, 4)))
+					v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+76))
 					if v23 != 0 {
 						v30 = F_wc_Hash_ex(m, int32(4), v23, v17, v6, int32(64), int32(0), int32(-2))
 						mBase = m.M
 						if v30 != int32(-232) {
 							if v30 == int32(0) {
-								v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
+								v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 								v37 = v35
 							} else {
 								v37 = int32(0)
@@ -195,9 +195,9 @@ func F_X509StoreLoadFile(m *base.Module, l0 int32, l1 int32) int32 {
 	v8 = v6 - int32(1056)
 	m.G0 = v8
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = int64(1024)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v8 + int32(16)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v8 + int32(16)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 1048, 4))) = v3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 1044, 4))) = v3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+1044)) = v3
 	v23 = F_wolfssl_read_file_static(m, l1, v8+int32(4), v8+int32(1052))
 	mBase = m.M
 	v26 = m.ExcPending
@@ -208,7 +208,7 @@ func F_X509StoreLoadFile(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 L1:
 	;
-	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+	v183 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 	if v183 == int32(0) {
 		goto L96
 	} else {
@@ -226,7 +226,7 @@ L3:
 	}
 L4:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4))
 	v180 = v27
 	v181 = v3
 	goto L1
@@ -271,7 +271,7 @@ L6:
 	}
 L7:
 	;
-	v132 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
+	v132 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4))
 	if v131 == int32(0) {
 		goto L77
 	} else {
@@ -667,7 +667,7 @@ L76:
 	}
 L77:
 	;
-	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 1048, 4)))
+	v135 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+1048))
 	v138 = F_strlen(m, v135)
 	mBase = m.M
 	if v138 == int32(0) {
@@ -896,7 +896,7 @@ L2:
 L3:
 	;
 	v13 = int32(-173)
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
 	if v15 == int32(0) {
 		v82 = v13
@@ -945,7 +945,7 @@ L8:
 	return int32(0)
 L9:
 	;
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if base.B2i32(v26 != int32(1))&base.B2i32(base.Ui32(int32(2)) <= base.Ui32(v26+int32(151))) != 0 {
 		v82 = v26
 		goto L4
@@ -962,7 +962,7 @@ L10:
 	}
 L11:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v41 == int32(0) {
 		v82 = v26
 		goto L4
@@ -1011,7 +1011,7 @@ L18:
 	}
 L19:
 	;
-	v56 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 8, 8)))
+	v56 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v47))+8))
 	if v56 == int64(0) {
 		v82 = v26
 		goto L4
@@ -1021,7 +1021,7 @@ L19:
 L20:
 	;
 	v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 100, 1))))
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 96, 4)))
+	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v30))+96))
 	v64 = F_wc_ValidateDateWithTime(m, v30-int32(-64), v61, int32(1), v56, v63)
 	mBase = m.M
 	v65 = m.ExcPending
@@ -1046,9 +1046,9 @@ L23:
 	goto L24
 L24:
 	;
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v74 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 60, 1))))
-	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 56, 4)))
+	v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v73))+56))
 	v77 = F_wc_ValidateDateWithTime(m, v30+int32(24), v74, int32(0), v56, v76)
 	mBase = m.M
 	v78 = m.ExcPending

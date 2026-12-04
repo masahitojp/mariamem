@@ -35,9 +35,9 @@ func F__ZN13select_exportD0Ev(m *base.Module, l0 int32) {
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10080, 8))) = v7
 	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10088, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10088, 8))) = v7 + v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16782168)
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+uint64(_consts[769]))) = v7 + v9
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16782168)
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	if int32(0) <= v14 {
 		v17 = m.G0
 		v20 = F_end_io_cache(m, l0+int32(40))
@@ -57,7 +57,7 @@ func F__ZN13select_exportD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+			v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 			v24 = F_my_close(m, v22, int32(16))
 			mBase = m.M
 			v25 = m.ExcPending
@@ -116,30 +116,30 @@ func F__ZN13select_insertD0Ev(m *base.Module, l0 int32) {
 	v2 = int32(0)
 	v4 = m.G0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16786248)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16786248)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
 	if v9 == v2 {
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v31 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 10364, 4))) = v31
-		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 10460, 1))) = uint8(v31)
 		return
 	} else {
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 528, 1))))
 		if v12 != int32(1) {
-			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v31 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 10364, 4))) = v31
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 10460, 1))) = uint8(v31)
 			return
 		} else {
 			v15 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 128, 4))) = v15
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+128)) = v15
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 524, 1))) = uint8(v15)
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 4, 4)))
 			v22 = F__ZN7handler8ha_resetEv(m, v21)
 			mBase = m.M
@@ -158,10 +158,10 @@ func F__ZN13select_insertD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v31 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 10364, 4))) = v31
-				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 10460, 1))) = uint8(v31)
 				return
 			}

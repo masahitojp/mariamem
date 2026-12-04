@@ -46,7 +46,7 @@ func F_wolfSSL_ERR_get_error_line(m *base.Module, l0 int32, l1 int32) int32 {
 			} else {
 			}
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998088, 0, 4))) = v22
+			*(*int32)(unsafe.Add(mBase, _consts[194])) = v22
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 172, 4)))
 			v26 = v24
 		} else {
@@ -123,7 +123,7 @@ func F_wolfSSL_ERR_get_error_line_data(m *base.Module, l0 int32, l1 int32, l2 in
 			} else {
 			}
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18998088, 0, 4))) = v24
+			*(*int32)(unsafe.Add(mBase, _consts[194])) = v24
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 172, 4)))
 			v28 = v26
 		} else {

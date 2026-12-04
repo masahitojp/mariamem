@@ -53,9 +53,9 @@ func F__ZN7btr_sea9partition26cleanup_after_erase_finishEv(m *base.Module, l0 in
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
 	v10 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10, 2))))
 	v12 = v10 - int32(12)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10, 2))) = uint16(v12)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+10)) = uint16(v12)
 	if v12&int32(65535) == v2 {
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64))
 		if v18 == int32(0) {
 			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
 			mBase = m.M
@@ -83,12 +83,12 @@ func F__ZN7btr_sea9partition26cleanup_after_erase_finishEv(m *base.Module, l0 in
 			v37 = v9 + v36
 			v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
 			if v38 != 0 {
-				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
+				v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v36)), 0, 4))) = v40
 				v44 = v40
 			} else {
-				v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v42
+				v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = v42
 				v44 = v42
 			}
 			if v44 != 0 {
@@ -96,11 +96,11 @@ func F__ZN7btr_sea9partition26cleanup_after_erase_finishEv(m *base.Module, l0 in
 			} else {
 				v46 = l0 - int32(-64)
 			}
-			v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
+			v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+4))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 4, 4))) = v47
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8))) = int64(0)
-			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = v51 - int32(1)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v37)))) = int64(0)
+			v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = v51 - int32(1)
 			v56 = base.AtomicRmwXchg32(m, l0, int32(80), v9)
 			v57 = v56
 			v63 = F___pthread_mutex_unlock(m, l0+int32(40))

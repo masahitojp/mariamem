@@ -399,7 +399,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 							} else {
 								v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 								v42 = int32(64)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v42
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v42
 								if base.Ui32(v41) < base.Ui32(v42) {
 									v655 = int32(-132)
 								} else {
@@ -536,12 +536,12 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 													base.Simd_p_v128_store(m, v198, int32(200), v224, v224__h)
 													v228 = v208
 												}
-												v229 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 1))))
+												v229 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14)))))
 												v231 = v229 & int32(248)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 1))) = uint8(v231)
-												v233 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 31, 1))))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14)))) = uint8(v231)
+												v233 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+31)))
 												v237 = v233&int32(63) | int32(64)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 31, 1))) = uint8(v237)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+31)) = uint8(v237)
 												if v228 != 0 {
 													v277 = v228
 													v279 = v14 + int32(368)
@@ -645,7 +645,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																	if v257 != 0 {
 																		v264 = v257
 																	} else {
-																		v262 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																		v262 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																		v263 = F_wc_Sha512Update(m, v14+int32(368), l6, v262)
 																		mBase = m.M
 																		v264 = v263
@@ -800,7 +800,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																				mBase = m.M
 																				v428 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))))
 																				v429 = v425<<(uint(int32(7))%32) ^ v428
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))) = uint8(v429)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+31)) = uint8(v429)
 																				m.G0 = v405 + v404
 																				v435 = v14 + int32(368)
 																				v438 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(100))), 0, 4)))
@@ -852,7 +852,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																					}
 																					v633 = v507
 																				} else {
-																					v466 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 367, 1))))
+																					v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																					if base.Ui32(v466) <= base.Ui32(int32(1)) {
 																						v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
 																						mBase = m.M
@@ -926,7 +926,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																									if v485 != 0 {
 																										v492 = v485
 																									} else {
-																										v490 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																										v490 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																										v491 = F_wc_Sha512Update(m, v14+int32(368), l6, v490)
 																										mBase = m.M
 																										v492 = v491
@@ -1453,7 +1453,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																	mBase = m.M
 																	v428 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))))
 																	v429 = v425<<(uint(int32(7))%32) ^ v428
-																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))) = uint8(v429)
+																	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+31)) = uint8(v429)
 																	m.G0 = v405 + v404
 																	v435 = v14 + int32(368)
 																	v438 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(100))), 0, 4)))
@@ -1505,7 +1505,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																		}
 																		v633 = v507
 																	} else {
-																		v466 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 367, 1))))
+																		v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																		if base.Ui32(v466) <= base.Ui32(int32(1)) {
 																			v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
 																			mBase = m.M
@@ -1579,7 +1579,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																						if v485 != 0 {
 																							v492 = v485
 																						} else {
-																							v490 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																							v490 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																							v491 = F_wc_Sha512Update(m, v14+int32(368), l6, v490)
 																							mBase = m.M
 																							v492 = v491
@@ -2012,7 +2012,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 								} else {
 									v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 									v42 = int32(64)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = v42
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v42
 									if base.Ui32(v41) < base.Ui32(v42) {
 										v655 = int32(-132)
 									} else {
@@ -2149,12 +2149,12 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 														base.Simd_p_v128_store(m, v198, int32(200), v224, v224__h)
 														v228 = v208
 													}
-													v229 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 1))))
+													v229 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14)))))
 													v231 = v229 & int32(248)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 1))) = uint8(v231)
-													v233 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 31, 1))))
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14)))) = uint8(v231)
+													v233 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+31)))
 													v237 = v233&int32(63) | int32(64)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 31, 1))) = uint8(v237)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+31)) = uint8(v237)
 													if v228 != 0 {
 														v277 = v228
 														v279 = v14 + int32(368)
@@ -2258,7 +2258,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																		if v257 != 0 {
 																			v264 = v257
 																		} else {
-																			v262 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																			v262 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																			v263 = F_wc_Sha512Update(m, v14+int32(368), l6, v262)
 																			mBase = m.M
 																			v264 = v263
@@ -2413,7 +2413,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																					mBase = m.M
 																					v428 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))))
 																					v429 = v425<<(uint(int32(7))%32) ^ v428
-																					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))) = uint8(v429)
+																					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+31)) = uint8(v429)
 																					m.G0 = v405 + v404
 																					v435 = v14 + int32(368)
 																					v438 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(100))), 0, 4)))
@@ -2465,7 +2465,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																						}
 																						v633 = v507
 																					} else {
-																						v466 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 367, 1))))
+																						v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																						if base.Ui32(v466) <= base.Ui32(int32(1)) {
 																							v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
 																							mBase = m.M
@@ -2539,7 +2539,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																										if v485 != 0 {
 																											v492 = v485
 																										} else {
-																											v490 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																											v490 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																											v491 = F_wc_Sha512Update(m, v14+int32(368), l6, v490)
 																											mBase = m.M
 																											v492 = v491
@@ -3066,7 +3066,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																		mBase = m.M
 																		v428 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))))
 																		v429 = v425<<(uint(int32(7))%32) ^ v428
-																		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 31, 1))) = uint8(v429)
+																		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+31)) = uint8(v429)
 																		m.G0 = v405 + v404
 																		v435 = v14 + int32(368)
 																		v438 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(100))), 0, 4)))
@@ -3118,7 +3118,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																			}
 																			v633 = v507
 																		} else {
-																			v466 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 367, 1))))
+																			v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																			if base.Ui32(v466) <= base.Ui32(int32(1)) {
 																				v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
 																				mBase = m.M
@@ -3192,7 +3192,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																							if v485 != 0 {
 																								v492 = v485
 																							} else {
-																								v490 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 366, 1))))
+																								v490 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+366)))
 																								v491 = F_wc_Sha512Update(m, v14+int32(368), l6, v490)
 																								mBase = m.M
 																								v492 = v491

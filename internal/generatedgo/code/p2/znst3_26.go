@@ -145,8 +145,8 @@ func F__ZNSt3__26__treeINS_12__value_typeIKjN3_x24_04itemEEENS_19__map_value_com
 			mBase = m.M
 			v7 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 31, 1))))
 			if v7 < int32(0) {
-				v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 28, 4)))
-				v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 20, 4)))
+				v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2))+28))
+				v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2))+20))
 				F___wrap_free(m, v11)
 				mBase = m.M
 			} else {
@@ -165,8 +165,8 @@ func F__ZNSt3__26__treeINS_12__value_typeIKjN3_x24_04itemEEENS_19__map_value_com
 			mBase = m.M
 			v19 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 31, 1))))
 			if v19 < int32(0) {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 28, 4)))
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 20, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+28))
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+20))
 				F___wrap_free(m, v23)
 				mBase = m.M
 			} else {
@@ -177,8 +177,8 @@ func F__ZNSt3__26__treeINS_12__value_typeIKjN3_x24_04itemEEENS_19__map_value_com
 		}
 		v26 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 31, 1))))
 		if v26 < int32(0) {
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+			v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 			if v30 == int32(0) {
 			} else {
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))

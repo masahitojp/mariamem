@@ -54,15 +54,15 @@ func F__ZN6ha_seq10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v41
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1296, 4)))
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 136, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1288, 8))) = v7
-	v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 128, 8)))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+1288)) = v7
+	v10 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+128))
 	if v10 != v7 {
 		v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 144, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1288, 8))) = v7 - v12
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+1288)) = v7 - v12
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 116, 4)))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 36, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+36))
 		v19 = l1 - v18
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 384, 4)))
@@ -72,8 +72,8 @@ func F__ZN6ha_seq10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 		if v25 != 0 {
 			return int32(0)
 		} else {
-			v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1288, 8)))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
+			v26 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+1288))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 72, 4)))
 			v30 = m.T0[v29].(func(*base.Module, int32, int64, int32) int32)(m, v17, v26, int32(1))
 			mBase = m.M
@@ -82,7 +82,7 @@ func F__ZN6ha_seq10index_lastEPh(m *base.Module, l0 int32, l1 int32) int32 {
 				return int32(0)
 			} else {
 				v32 = int32(0)
-				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
+				v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
 				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 384, 4)))
 				m.T0[v36].(func(*base.Module, int32, int32))(m, v17, v32-v19)
 				mBase = m.M

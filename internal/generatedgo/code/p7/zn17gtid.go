@@ -167,7 +167,7 @@ L6:
 	goto L7
 L7:
 	;
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 636, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+636))
 	if int32(0) < v19 {
 		goto L9
 	} else {
@@ -193,7 +193,7 @@ L10:
 	goto L11
 L11:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 616, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+616))
 	if v25 == int32(0) {
 		goto L1
 	} else {
@@ -208,7 +208,7 @@ L13:
 	goto L14
 L14:
 	;
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 616, 4)))
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+616))
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+v33<<(uint(int32(2))%32))), 0, 4)))
 	if v38 != 0 {
 		goto L16
@@ -217,7 +217,7 @@ L14:
 	}
 L15:
 	;
-	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 616, 4)))
+	v109 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+616))
 	F_my_free(m, v109)
 	mBase = m.M
 	v111 = m.ExcPending
@@ -240,7 +240,7 @@ L17:
 L18:
 	;
 	v106 = v33 + int32(1)
-	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 632, 4)))
+	v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+632))
 	if base.Ui32(v106) <= base.Ui32(v107) {
 		v33 = v106
 		goto L14
@@ -314,7 +314,7 @@ L29:
 	goto L23
 L30:
 	;
-	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4)))
+	v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v38))))
 	if v65 != 0 {
 		goto L31
 	} else {
@@ -420,8 +420,8 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16950876)
-	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16950876)
+	v138 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v138 != 0 {
 		goto L51
 	} else {
@@ -438,7 +438,7 @@ L53:
 	return l0
 L54:
 	;
-	v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v139 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	F_my_free(m, v139)
 	mBase = m.M
 	v141 = m.ExcPending

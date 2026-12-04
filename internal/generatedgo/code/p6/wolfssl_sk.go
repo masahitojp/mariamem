@@ -122,7 +122,7 @@ func F_wolfSSL_sk_new_node(m *base.Module, l0 int32) int32 {
 			v8, v8__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v4, int32(0), v8, v8__h)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 16, 8))) = int64(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 12, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+12)) = l0
 		} else {
 		}
 		return v4

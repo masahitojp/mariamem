@@ -18,9 +18,9 @@ func F__ZN14JOIN_CACHE_BNL28get_next_candidate_for_matchEv(m *base.Module, l0 in
 	if v3 == int32(0) {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4))) = v3 - int32(1)
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180)) = v3 - int32(1)
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116))
+		v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+76))
 		return v11 + v12
 	}
 }

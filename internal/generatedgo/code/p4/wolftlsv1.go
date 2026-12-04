@@ -40,9 +40,9 @@ func F_wolfTLSv1_3_server_method_ex(m *base.Module, l0 int32) int32 {
 			v18 = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 2))) = uint16(v18)
 			v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(12))), 0, 2))))
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v20)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint16(v20)
 			v22 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 1))) = uint8(v22)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+2)) = uint8(v22)
 		} else {
 		}
 		m.G0 = v5 + int32(16)

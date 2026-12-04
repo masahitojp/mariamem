@@ -47,10 +47,10 @@ func F___cxx_global_array_dtor_x2e15_4(m *base.Module, l0 int32) {
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 72, 4)))
 		F__ZNSt3__26__treeI7range_t13range_compareNS_9allocatorIS1_EEE7destroyEPNS_11__tree_nodeIS1_PvEE(m, v4+int32(68), v11)
 		mBase = m.M
-		v13 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 35, 1))))
+		v13 = int32(*(*int8)(unsafe.Add(mBase, uint64(uint32(v4))+35)))
 		if v13 < int32(0) {
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 32, 4)))
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 24, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+32))
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+24))
 			F___wrap_free(m, v17)
 			mBase = m.M
 		} else {
@@ -1003,7 +1003,7 @@ func F___cxx_global_array_dtor_x2e88(m *base.Module, l0 int32) {
 	if v3 == int32(1) {
 		v6 = m.G0
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27473616, 0, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, _consts[1863])) = uint8(v8)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473600, 0, 4)))
 		F_my_free(m, v11)
 		mBase = m.M

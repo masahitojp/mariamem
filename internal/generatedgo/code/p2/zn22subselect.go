@@ -29,7 +29,7 @@ func F__ZN22subselect_union_engine4execEv(m *base.Module, l0 int32) int32 {
 	if v10 != 0 {
 		return int32(0)
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 7180, 4))) = v5
 		return v7
 	}
