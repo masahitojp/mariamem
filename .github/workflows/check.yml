@@ -57,12 +57,14 @@ jobs:
         timeout-minutes: 2
         shell: bash
         env:
-          # Official v1.8.0 release asset 819078360.
-          TLC_SHA256: 71c10e61d3ffe3b55549a9915142f5e2da106449d83119ee5418524ac719aae7
+          # Pin the asset ID because the v1.8.0 tag can serve a replacement jar.
+          TLC_ASSET_ID: "828719873"
+          TLC_SHA256: 05d7411488abe0abaa2a9f6c8cbb2a1cfa5003e25775b3b8e4c80999bb32f63e
         run: |
           jar="$RUNNER_TEMP/tla2tools.jar"
           curl --fail --silent --show-error --location --max-time 45 \
-            -o "$jar" https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar
+            -H 'Accept: application/octet-stream' \
+            -o "$jar" "https://api.github.com/repos/tlaplus/tlaplus/releases/assets/$TLC_ASSET_ID"
           printf '%s  %s\n' "$TLC_SHA256" "$jar" | sha256sum --check
           sh tests/formal/snapshot/check.sh "$jar"
       - name: Check current release notes heading
