@@ -158,7 +158,7 @@
     "transient_children_per_live": 2
   },
   "wire": {
-    "current_inventory": "docs/prepared-output-wire-inventory.md",
+    "current_inventory": "tests/fixtures/fixture-entry/p1-wire-baseline.md",
     "historical_inventory": "docs/reviews/wire-gap-inventory.md",
     "supported_commands": [
       1,
@@ -238,7 +238,8 @@
     "notice_paths": [
       "docs/python.md",
       "docs/release-notes/unreleased.md"
-    ]
+    ],
+    "historical_staging_sha256": "6775e0426253b21989bf114eacc5ee895afc239a49471d3c5788f07c7f1e8005"
   },
   "delivery_scope": {
     "decision_record": "docs/decisions/p1-fixed-exit-v060.md",

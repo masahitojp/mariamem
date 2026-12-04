@@ -459,14 +459,13 @@ consumer smoke or require another release/runtime verification. See the
 
 ## Release notes and usage reconciliation
 
-Use [unreleased staging](release-notes/unreleased.md) for changes merged after
-the latest published version. Before submitting a human-selected release,
-transfer applicable entries to its tracked `release/NOTES-vX.Y.Z.md` (or
-prerelease equivalent). Check them against adopted code and name compatibility
-changes and accepted limitations. `scripts/release_prepare.py` accepts that
-versioned path; it does not consume or generate notes from staging automatically.
-After publication, clear transferred staging entries; keep versioned notes and
-source-bound receipts as history.
+Before submitting a human-selected release, compare its candidate with the
+last published tag and read the relevant merged PRs and decisions. Summarize
+the adopted changes, compatibility changes and accepted limitations in the
+tracked `release/NOTES-vX.Y.Z.md` (or prerelease equivalent). The versioned file
+is the input to `scripts/release_prepare.py`; there is no separate unreleased
+staging file. Keep the versioned notes and original source-bound receipts as
+history.
 
 Reconcile README and all current Python/Go/Live/Django/preparation/dump/Node
 guides, including example READMEs. Update package installation examples to the
