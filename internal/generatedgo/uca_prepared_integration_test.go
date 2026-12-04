@@ -62,10 +62,11 @@ func TestPreparedUCATablesActualGuest(t *testing.T) {
 			}()
 
 			before := base.MemoryMappingStats()
+			var testEnv []string
+			if tc.verify {
+				testEnv = []string{"MARIAMEM_UCA_VERIFY_INTERNAL=1"}
+			}
 			construct := func(h *host) (*base.Module, func() error, error) {
-				if tc.verify {
-					h.SetEnv(append(wireGuestEnvironment(false, tc.timing), "MARIAMEM_CONTROL_EPOCH=1", "MARIAMEM_UCA_VERIFY_INTERNAL=1"))
-				}
 				m, release, err := newMemoryModule(h)
 				if err == nil && tc.corrupt {
 					// Mutate one numeric cell after normal initialization, before execution.
@@ -109,7 +110,7 @@ func TestPreparedUCATablesActualGuest(t *testing.T) {
 				}
 				return m, release, err
 			}
-			done := startWireInstance(childIn, childOut, &diagnostic, "", nil, tc.timing, nil, construct, 1, &WireLifecycle{Capture: &prepared.Capture{}, Approval: make(chan error, 1)})
+			done := startWireInstance(childIn, childOut, &diagnostic, "", nil, tc.timing, nil, construct, 1, &WireLifecycle{Capture: &prepared.Capture{}, Approval: make(chan error, 1)}, testEnv...)
 			select {
 			case err = <-done:
 			case <-time.After(30 * time.Second):

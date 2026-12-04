@@ -59,32 +59,34 @@ func TestUCACopyActualGuest(t *testing.T) {
 			}()
 
 			before := base.MemoryMappingStats()
+			var testEnv []string
+			if tc.verify {
+				testEnv = []string{"MARIAMEM_UCA_COPY_VERIFY_INTERNAL=1"}
+			}
+			didCorrupt := false
 			construct := func(h *host) (*base.Module, func() error, error) {
-				if tc.verify {
-					h.SetEnv(append(wireGuestEnvironment(false, tc.timing), "MARIAMEM_CONTROL_EPOCH=1", "MARIAMEM_UCA_COPY_VERIFY_INTERNAL=1"))
-				}
 				m, release, err := newMemoryModule(h)
 				if err == nil && tc.corrupt {
 					// Exact canonical flag table in this guest, not an inferred match.
-					const address = 10148368
+					const address = 10150496
 					const size = 12288
 					if fmt.Sprintf("%x", sha256.Sum256(m.Memory[address:address+size])) != "ef290f39feb57991e9871bbc5d58d78f8e42e6db73c477f25920493cebba6a0f" {
 						release()
 						return nil, nil, fmt.Errorf("canonical flags input mismatch")
 					}
 					m.Memory[address+37] ^= 1
-
+					didCorrupt = true
 				}
 				return m, release, err
 			}
-			done := startWireInstance(childIn, childOut, &diagnostic, "", nil, tc.timing, nil, construct, 1, &WireLifecycle{Capture: &prepared.Capture{}, Approval: make(chan error, 1)})
+			done := startWireInstance(childIn, childOut, &diagnostic, "", nil, tc.timing, nil, construct, 1, &WireLifecycle{Capture: &prepared.Capture{}, Approval: make(chan error, 1)}, testEnv...)
 			select {
 			case err = <-done:
 			case <-time.After(30 * time.Second):
 				t.Fatal("guest did not terminate")
 			}
 			if tc.reject {
-				if err == nil {
+				if !didCorrupt || err == nil {
 					t.Fatalf("corruption did not reach actual verifier: %v %s", err, diagnostic.String())
 				}
 			} else {

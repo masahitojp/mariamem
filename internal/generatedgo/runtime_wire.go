@@ -37,8 +37,11 @@ func StartWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 	return startWireInstance(in, out, stderr, transfer, restore, guestTiming, onFailure, newMemoryModule, epoch, life)
 }
 
-func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, restore []prepared.Entry, guestTiming bool, onFailure func(error), construct func(*host) (*base.Module, func() error, error), epoch uint64, life *WireLifecycle) <-chan error {
+func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, restore []prepared.Entry, guestTiming bool, onFailure func(error), construct func(*host) (*base.Module, func() error, error), epoch uint64, life *WireLifecycle, testEnv ...string) <-chan error {
 	wireLibraryMode.Do(func() { diagnostic = false })
+	// Tests can explicitly add guest diagnostics without reading host environment.
+	env := append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10))
+	env = append(env, testEnv...)
 	done := make(chan error, 1)
 	go func() {
 		var err error
@@ -116,7 +119,7 @@ func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 		w := base.NewWASI(base.WASIConfig{
 			FS:         entropyFS{fs},
 			Args:       []string{"mariamem"},
-			Env:        append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10)),
+			Env:        env,
 			Stdin:      in,
 			Stdout:     base.WrapNativeErrorWriter(out),
 			TakeSignal: base.IgnoreSIGPIPE,
