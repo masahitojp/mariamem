@@ -114,16 +114,27 @@ func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 			return
 		}
 		w := base.NewWASI(base.WASIConfig{
-			FS:     entropyFS{fs},
-			Args:   []string{"mariamem"},
-			Env:    append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10)),
-			Stdin:  in,
-			Stdout: base.WrapNativeErrorWriter(out),
+			FS:         entropyFS{fs},
+			Args:       []string{"mariamem"},
+			Env:        append(wireGuestEnvironment(restore != nil, guestTiming), "MARIAMEM_CONTROL_EPOCH="+strconv.FormatUint(epoch, 10)),
+			Stdin:      in,
+			Stdout:     base.WrapNativeErrorWriter(out),
 			TakeSignal: base.IgnoreSIGPIPE,
-			Stderr: base.WrapNativeErrorWriter(stderr),
+			Stderr:     base.WrapNativeErrorWriter(stderr),
 		})
 		var maps *base.PreparedFiles
-		defer func() { err = errors.Join(err, w.CloseDescriptors(), maps.Close()) }()
+		var m *base.Module
+		var release func() error
+		defer func() {
+			defer func() { err = errors.Join(err, maps.Close()) }()
+			if p := recover(); p != nil {
+				err = errors.Join(err, wireGuestFailure(p))
+			}
+			releaseWASIInstance(m, release, w.CloseAll, func() { notifyStopped(err) }, &err)
+			if m != nil {
+				life.observe("memory_released")
+			}
+		}()
 		if restore != nil {
 			maps, err = base.MapPreparedHandles(fs, restore, "mariadb")
 			if err != nil {
@@ -131,16 +142,12 @@ func startWireInstance(in io.Reader, out, stderr io.Writer, transfer string, res
 			}
 		}
 		h := &host{WasiStubs: w, fdFlags: map[int32]uint16{0: 0, 1: 0, 2: 0, 3: 0}}
-		m, release, allocErr := construct(h)
+		created, ownedRelease, allocErr := construct(h)
 		if allocErr != nil {
 			err = allocErr
 			return
 		}
-		defer func() {
-			notifyStopped(err)
-			releaseMemoryModule(m, release, &err)
-			life.observe("memory_released")
-		}()
+		m, release = created, ownedRelease
 		m.Threads.NotifyWorkerFailure(func(cause any) {
 			if onFailure != nil {
 				onFailure(wireGuestFailure(cause))
