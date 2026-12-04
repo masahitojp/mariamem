@@ -155,7 +155,7 @@ L13:
 	return int32(0)
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4))) = l4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8)) = l4
 	v78 = int32(0)
 	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 0, 4)))
 	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v82)), 16, 4)))

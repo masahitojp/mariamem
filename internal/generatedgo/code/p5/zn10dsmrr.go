@@ -72,17 +72,17 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 		if v9 != 0 {
 			return
 		} else {
-			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+			v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 404, 4)))
 			switch v11 - int32(1) {
 			case 0:
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 388, 4))) = int32(64)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+388)) = int32(64)
 				v16 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 404, 4))) = v16
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 352, 4))) = v16
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 332, 4))) = v16
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+404)) = v16
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+352)) = v16
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+332)) = v16
 				v28 = int32(636)
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v28)), 0, 4)))
 				v32 = m.T0[v31].(func(*base.Module, int32) int32)(m, v10)
 				mBase = m.M
@@ -90,7 +90,7 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 				if v33 != 0 {
 					return
 				} else {
-					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					v35 = v34
 					v37 = m.G1
 					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37+int32(372))), 0, 4)))
@@ -100,14 +100,14 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 					if v43 != 0 {
 						return
 					} else {
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 						v45 = F__ZN7handler8ha_closeEv(m, v44)
 						mBase = m.M
 						v46 = m.ExcPending
 						if v46 != 0 {
 							return
 						} else {
-							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+							v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 							if v47 != 0 {
 								v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4)))
 								v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 16, 4)))
@@ -117,11 +117,11 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 								if v51 != 0 {
 									return
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 									return
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 								return
 							}
 						}
@@ -129,10 +129,10 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 				}
 			case 1:
 				v23 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 352, 4))) = v23
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 404, 4))) = v23
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+352)) = v23
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+404)) = v23
 				v28 = int32(644)
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v28)), 0, 4)))
 				v32 = m.T0[v31].(func(*base.Module, int32) int32)(m, v10)
 				mBase = m.M
@@ -140,7 +140,7 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 				if v33 != 0 {
 					return
 				} else {
-					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					v35 = v34
 					v37 = m.G1
 					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37+int32(372))), 0, 4)))
@@ -150,14 +150,14 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 					if v43 != 0 {
 						return
 					} else {
-						v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+						v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 						v45 = F__ZN7handler8ha_closeEv(m, v44)
 						mBase = m.M
 						v46 = m.ExcPending
 						if v46 != 0 {
 							return
 						} else {
-							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+							v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 							if v47 != 0 {
 								v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4)))
 								v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 16, 4)))
@@ -167,11 +167,11 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 								if v51 != 0 {
 									return
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 									return
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 								return
 							}
 						}
@@ -187,14 +187,14 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 				if v43 != 0 {
 					return
 				} else {
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+					v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					v45 = F__ZN7handler8ha_closeEv(m, v44)
 					mBase = m.M
 					v46 = m.ExcPending
 					if v46 != 0 {
 						return
 					} else {
-						v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+						v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 						if v47 != 0 {
 							v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4)))
 							v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 16, 4)))
@@ -204,11 +204,11 @@ func F__ZN10DsMrr_impl20close_second_handlerEv(m *base.Module, l0 int32) {
 							if v51 != 0 {
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 								return
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 							return
 						}
 					}

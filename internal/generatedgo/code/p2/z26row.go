@@ -58,10 +58,10 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 	} else {
 		if v10 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = int32(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 8))) = int64(16)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = v10
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v10
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = int64(16)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v10
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v10
 		} else {
 		}
 		v22 = int32(1)
@@ -80,13 +80,13 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 			} else {
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27+int32(4))), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 76, 4))) = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 44, 4))) = int32(1)
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 56, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+44)) = int32(1)
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+56))
 				if v36 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 44, 4))) = int32(1)
-					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4)))
+					v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+4))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 52, 4))) = v39
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 48, 4))) = v36
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v36))+48)) = v36
 				} else {
 				}
 				if v36 == v27 {
@@ -99,7 +99,7 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1496, 4)))
 						if v45 != 0 {
 							v46 = int32(0)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1496, 4))) = v46
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1496)) = v46
 							v49 = F__ZN5trx_t8rollbackEPKy(m, l1, v46)
 							mBase = m.M
 							v50 = m.ExcPending
@@ -119,7 +119,7 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 									if v57 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953159)
 										return v45
 									}
 								}
@@ -132,7 +132,7 @@ func F__Z26row_create_table_for_mysqlP12dict_table_tP5trx_t(m *base.Module, l0 i
 							if v57 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953159)
 								return v45
 							}
 						}

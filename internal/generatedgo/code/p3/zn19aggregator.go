@@ -40,7 +40,7 @@ func F__ZN19Aggregator_distinct15arg_val_decimalEP10my_decimal(m *base.Module, l
 	_ = v22
 	v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 33, 1))))
 	if v3 == int32(1) {
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 116, 4)))
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
@@ -54,7 +54,7 @@ func F__ZN19Aggregator_distinct15arg_val_decimalEP10my_decimal(m *base.Module, l
 			return v11
 		}
 	} else {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 84, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4)))

@@ -249,7 +249,7 @@ func F_wc_PKCS12_create_cert_bag(m *base.Module, l0 int32, l1 int32, l2 int32, l
 			v86 = int32(15988518)
 			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 15988518, 7, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83+int32(14))), 0, 4))) = v87
-			v91 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15988518, 0, 8)))
+			v91 = *(*int64)(unsafe.Add(mBase, _consts[183]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83+int32(7))), 0, 8))) = v91
 			v95 = int32(6)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83+int32(30))), 0, 1))) = uint8(v95)
@@ -268,7 +268,7 @@ func F_wc_PKCS12_create_cert_bag(m *base.Module, l0 int32, l1 int32, l2 int32, l
 			v165 = int32(15988529)
 			v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15988529, 8, 2))))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162+int32(39))), 0, 2))) = uint16(v167)
-			v171 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15988529, 0, 8)))
+			v171 = *(*int64)(unsafe.Add(mBase, _consts[185]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162+int32(31))), 0, 8))) = v171
 			v175 = int32(4)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162+int32(47))), 0, 1))) = uint8(v175)
@@ -604,7 +604,7 @@ func F_wc_PKCS12_create_cert_bag(m *base.Module, l0 int32, l1 int32, l2 int32, l
 				}
 			} else {
 				v460 = int32(48)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))) = uint8(v460)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))) = uint8(v460)
 				v462 = int32(1)
 				v464 = l0 + v462
 				if base.Ui32(int32(127)) < base.Ui32(v451) {
@@ -1052,10 +1052,10 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 						m.G0 = v18 + int32(880)
 						return v378
 					} else {
-						v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
+						v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4))
 						v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 4)))
 						v193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 20, 4)))
-						v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v196 = F_wc_PKCS12_PBKDF_ex(m, v18, v18-int32(-64), v130+int32(2), v191, v192, v193, v178, v158, int32(3), v195)
 						mBase = m.M
 						v199 = m.ExcPending
@@ -1070,7 +1070,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 								v378 = v196
 							} else {
 								v210 = v18 + int32(328)
-								v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v211 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								if v210 == int32(0) {
 									v221 = int32(-173)
 								} else {
@@ -1109,7 +1109,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 												} else {
 													v239 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 549, 1))))
 													if v239 == int32(0) {
-														v242 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 548, 1))))
+														v242 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v227))+548)))
 														v245 = F_HmacKeyHashUpdate(m, v242, v227, v18+int32(552))
 														mBase = m.M
 														if v245 != 0 {
@@ -1117,8 +1117,8 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 															v261 = v259
 														} else {
 															v246 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 549, 1))) = uint8(v246)
-															v250 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 548, 1))))
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v227))+549)) = uint8(v246)
+															v250 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v227))+548)))
 															switch v250 - int32(3) {
 															case 0:
 																v253 = F_wc_Md5Update(m, v227, l1, l2)
@@ -1151,7 +1151,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 															}
 														}
 													} else {
-														v250 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 548, 1))))
+														v250 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v227))+548)))
 														switch v250 - int32(3) {
 														case 0:
 															v253 = F_wc_Md5Update(m, v227, l1, l2)
@@ -1199,15 +1199,15 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 												} else {
 													v271 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))))
 													if v271 == int32(0) {
-														v274 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 548, 1))))
+														v274 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+548)))
 														v277 = F_HmacKeyHashUpdate(m, v274, v263, v18+int32(552))
 														mBase = m.M
 														if v277 != 0 {
 															v351 = v277
 														} else {
 															v278 = int32(1)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v278)
-															v282 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 548, 1))))
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v278)
+															v282 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+548)))
 															switch v282 - int32(3) {
 															case 0:
 																v286 = v18 + int32(808)
@@ -1233,7 +1233,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1263,7 +1263,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1293,7 +1293,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1323,7 +1323,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1353,7 +1353,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1383,7 +1383,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																				v351 = v347
 																			} else {
 																				v348 = int32(0)
-																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																				v351 = v348
 																			}
 																		}
@@ -1394,7 +1394,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 															}
 														}
 													} else {
-														v282 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 548, 1))))
+														v282 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+548)))
 														switch v282 - int32(3) {
 														case 0:
 															v286 = v18 + int32(808)
@@ -1420,7 +1420,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}
@@ -1450,7 +1450,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}
@@ -1480,7 +1480,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}
@@ -1510,7 +1510,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}
@@ -1540,7 +1540,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}
@@ -1570,7 +1570,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 																			v351 = v347
 																		} else {
 																			v348 = int32(0)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 549, 1))) = uint8(v348)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v263))+549)) = uint8(v348)
 																			v351 = v348
 																		}
 																	}

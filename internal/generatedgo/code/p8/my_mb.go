@@ -62,7 +62,7 @@ func F_my_mb_wc_cp932(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 								v78 = v44
 								return v78
 							} else {
-								v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+								v58 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 								if base.Ui32((v58+int32(-64))&int32(255)) < base.Ui32(int32(63)) {
 									return int32(-2)
 								} else {
@@ -80,7 +80,7 @@ func F_my_mb_wc_cp932(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 								}
 							}
 						} else {
-							v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+							v58 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 							if base.Ui32((v58+int32(-64))&int32(255)) < base.Ui32(int32(63)) {
 								return int32(-2)
 							} else {
@@ -252,7 +252,7 @@ func F_my_mb_wc_sjis(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 								v78 = v44
 								return v78
 							} else {
-								v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+								v58 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 								if base.Ui32((v58+int32(-64))&int32(255)) < base.Ui32(int32(63)) {
 									return int32(-2)
 								} else {
@@ -270,7 +270,7 @@ func F_my_mb_wc_sjis(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 								}
 							}
 						} else {
-							v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+							v58 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 							if base.Ui32((v58+int32(-64))&int32(255)) < base.Ui32(int32(63)) {
 								return int32(-2)
 							} else {
@@ -318,7 +318,7 @@ func F_my_mb_wc_tis620(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 		if v7 != 0 {
 			v18 = v8
 		} else {
-			v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
+			v15 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))))
 			if v15 != 0 {
 				v16 = int32(-1)
 			} else {

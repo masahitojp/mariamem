@@ -234,11 +234,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v212 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v212)
 				v214 = int32(5123)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v214)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571844)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v214)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571844)
 				v218 = int32(8)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v218)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v218)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -248,7 +248,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -256,11 +256,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v222 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v222)
 				v224 = int32(5123)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v224)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v224)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 				v228 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v228)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v228)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -270,7 +270,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -278,11 +278,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v232 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v232)
 				v234 = int32(5123)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v234)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v234)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 				v238 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v238)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v238)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -292,7 +292,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -302,11 +302,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v156 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v156)
 				v158 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v158)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571844)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v158)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571844)
 				v162 = int32(8)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v162)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v162)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -316,7 +316,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -324,11 +324,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v146 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v146)
 				v148 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v148)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v148)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 				v152 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v152)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v152)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -338,7 +338,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -346,11 +346,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v166 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v166)
 				v168 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v168)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v168)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 				v172 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v172)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v172)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -360,7 +360,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -368,11 +368,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v192 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v192)
 				v194 = int32(8195)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v194)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117702918)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v194)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117702918)
 				v198 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v198)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v198)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -382,7 +382,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -390,11 +390,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v202 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v202)
 				v204 = int32(12291)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v204)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768454)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v204)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768454)
 				v208 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v208)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v208)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -404,7 +404,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -412,11 +412,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v126 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v126)
 				v128 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v128)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117702918)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v128)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117702918)
 				v132 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v132)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v132)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -426,7 +426,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -434,11 +434,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v136 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v136)
 				v138 = int32(12289)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v138)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768454)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v138)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768454)
 				v142 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v142)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v142)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -448,7 +448,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -456,9 +456,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v242 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v242)
 				v244 = int32(8195)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v244)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703175)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v244)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703175)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -468,7 +468,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -476,9 +476,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v250 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v250)
 				v252 = int32(12291)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v252)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768711)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v252)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768711)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -488,7 +488,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -496,9 +496,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v176 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v176)
 				v178 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v178)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703175)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v178)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703175)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -508,7 +508,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -516,9 +516,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v184 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v184)
 				v186 = int32(12289)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v186)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768711)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v186)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768711)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -528,7 +528,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -541,11 +541,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v265 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v265)
 				v267 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v267)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908548)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v267)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908548)
 				v271 = int32(8)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v271)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v271)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -555,7 +555,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -565,11 +565,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v325 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v325)
 				v327 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v327)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685764)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v327)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685764)
 				v331 = int32(8)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v331)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v331)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -579,7 +579,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -587,11 +587,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v275 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v275)
 				v277 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v277)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v277)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 				v281 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v281)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v281)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -601,7 +601,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -609,11 +609,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v345 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v345)
 				v347 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v347)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v347)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 				v351 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v351)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v351)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -623,7 +623,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -631,11 +631,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v295 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v295)
 				v297 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v297)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v297)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 				v301 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v301)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v301)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -645,7 +645,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -653,11 +653,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v355 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v355)
 				v357 = int32(5121)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v357)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v357)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 				v361 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v361)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v361)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -667,7 +667,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -675,11 +675,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v285 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v285)
 				v287 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v287)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v287)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 				v291 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v291)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v291)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -689,7 +689,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -697,11 +697,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v305 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v305)
 				v307 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v307)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v307)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 				v311 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v311)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v311)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -711,7 +711,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -719,11 +719,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v315 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v315)
 				v317 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v317)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v317)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 				v321 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v321)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v321)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -733,7 +733,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -741,11 +741,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v335 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v335)
 				v337 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v337)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v337)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 				v341 = int32(16)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v341)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v341)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 				v432 = int32(0)
 				if l4 == v432 {
 					v440 = v432
@@ -755,7 +755,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -765,9 +765,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v365 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v365)
 					v367 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v367)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039879)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v367)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039879)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -777,7 +777,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -785,9 +785,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v373 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v373)
 					v375 = int32(12289)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v375)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17105415)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v375)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17105415)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -797,7 +797,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -805,9 +805,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v381 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v381)
 					v383 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v383)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817095)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v383)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817095)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -817,7 +817,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -825,9 +825,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v389 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v389)
 					v391 = int32(12289)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v391)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33882631)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v391)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33882631)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -837,7 +837,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -852,14 +852,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v27 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v27)
 				v29 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v29)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v29)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 				if l4 == int32(0) {
 					return int32(0)
 				} else {
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v39 | int32(32768)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v39 | int32(32768)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -869,7 +869,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -879,14 +879,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v43 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v43)
 				v45 = int32(8195)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v45)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v45)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 				if l4 == int32(0) {
 					return int32(0)
 				} else {
 					v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v55 | int32(32768)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v55 | int32(32768)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -896,7 +896,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -906,14 +906,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v59 = int32(40)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v59)
 				v61 = int32(8193)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v61)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817097)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v61)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817097)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 				if l4 == int32(0) {
 					return int32(0)
 				} else {
 					v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v71 | int32(32768)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v71 | int32(32768)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -923,7 +923,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -935,14 +935,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v75 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v75)
 					v77 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v77)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v77)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v87 & int32(-32769)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v87 & int32(-32769)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -952,7 +952,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -962,14 +962,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v91 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v91)
 					v93 = int32(8195)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v93)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v93)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v103 & int32(-32769)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v103 & int32(-32769)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -979,7 +979,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -989,14 +989,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v107 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v107)
 					v109 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v109)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817097)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v109)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817097)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v119 & int32(-32769)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v119 & int32(-32769)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1006,7 +1006,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1027,7 +1027,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v440 = v432
 				} else {
 					v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 					v440 = v432
 				}
 			}
@@ -1039,9 +1039,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v399 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v399)
 					v401 = int32(8210)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v401)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151257607)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633680)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151257607)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633680)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1051,7 +1051,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1060,9 +1060,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v407 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v407)
 					v409 = int32(12306)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v409)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151323143)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v409)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151323143)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1072,7 +1072,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1081,14 +1081,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v415 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v415)
 					v417 = int32(8210)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v417)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151257609)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v417)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151257609)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v427 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v427 & int32(-32769)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v427 & int32(-32769)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1098,7 +1098,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1114,7 +1114,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1127,11 +1127,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v265 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v265)
 					v267 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v267)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908548)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v267)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908548)
 					v271 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v271)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v271)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1141,7 +1141,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1151,11 +1151,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v325 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v325)
 					v327 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v327)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685764)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v327)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685764)
 					v331 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v331)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v331)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1165,7 +1165,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1173,11 +1173,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v275 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v275)
 					v277 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v277)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v277)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 					v281 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v281)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v281)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1187,7 +1187,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1195,11 +1195,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v345 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v345)
 					v347 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v347)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v347)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 					v351 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v351)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v351)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1209,7 +1209,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1217,11 +1217,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v295 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v295)
 					v297 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v297)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v297)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 					v301 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v301)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v301)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1231,7 +1231,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1239,11 +1239,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v355 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v355)
 					v357 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v357)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v357)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 					v361 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v361)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v361)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1253,7 +1253,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1261,11 +1261,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v285 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v285)
 					v287 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v287)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v287)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 					v291 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v291)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v291)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1275,7 +1275,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1283,11 +1283,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v305 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v305)
 					v307 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v307)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v307)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 					v311 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v311)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v311)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1297,7 +1297,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1305,11 +1305,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v315 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v315)
 					v317 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v317)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v317)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 					v321 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v321)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v321)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1319,7 +1319,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1327,11 +1327,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v335 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v335)
 					v337 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v337)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v337)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 					v341 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v341)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v341)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1341,7 +1341,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1351,9 +1351,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v365 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v365)
 						v367 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v367)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039879)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v367)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039879)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1363,7 +1363,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1371,9 +1371,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v373 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v373)
 						v375 = int32(12289)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v375)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17105415)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v375)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17105415)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1383,7 +1383,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1391,9 +1391,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v381 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v381)
 						v383 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v383)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817095)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v383)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817095)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1403,7 +1403,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1411,9 +1411,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v389 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v389)
 						v391 = int32(12289)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v391)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33882631)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v391)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33882631)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1423,7 +1423,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1447,11 +1447,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v212 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v212)
 					v214 = int32(5123)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v214)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571844)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v214)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571844)
 					v218 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v218)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v218)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1461,7 +1461,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1469,11 +1469,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v222 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v222)
 					v224 = int32(5123)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v224)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v224)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 					v228 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v228)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v228)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1483,7 +1483,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1491,11 +1491,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v232 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v232)
 					v234 = int32(5123)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v234)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v234)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 					v238 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v238)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v238)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1505,7 +1505,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1515,11 +1515,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v156 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v156)
 					v158 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v158)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571844)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v158)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571844)
 					v162 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v162)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v162)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1529,7 +1529,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1537,11 +1537,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v146 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v146)
 					v148 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v148)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v148)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 					v152 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v152)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v152)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1551,7 +1551,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1559,11 +1559,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v166 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v166)
 					v168 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v168)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117571846)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v168)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117571846)
 					v172 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v172)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1573,7 +1573,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1581,11 +1581,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v192 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v192)
 					v194 = int32(8195)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v194)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117702918)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v194)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117702918)
 					v198 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v198)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v198)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1595,7 +1595,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1603,11 +1603,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v202 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v202)
 					v204 = int32(12291)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v204)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768454)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v204)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768454)
 					v208 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v208)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v208)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1617,7 +1617,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1625,11 +1625,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v126 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v126)
 					v128 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v128)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117702918)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v128)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117702918)
 					v132 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v132)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v132)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1639,7 +1639,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1647,11 +1647,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v136 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v136)
 					v138 = int32(12289)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v138)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768454)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v138)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768454)
 					v142 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v142)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v142)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1661,7 +1661,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1669,9 +1669,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v242 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v242)
 					v244 = int32(8195)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v244)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703175)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v244)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703175)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1681,7 +1681,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1689,9 +1689,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v250 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v250)
 					v252 = int32(12291)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v252)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768711)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v252)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768711)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1701,7 +1701,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1709,9 +1709,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v176 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v176)
 					v178 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v178)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703175)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v178)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703175)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1721,7 +1721,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1729,9 +1729,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v184 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v184)
 					v186 = int32(12289)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v186)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117768711)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v186)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117768711)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1741,7 +1741,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1754,11 +1754,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v265 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v265)
 					v267 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v267)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908548)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v267)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908548)
 					v271 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v271)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v271)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1768,7 +1768,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1778,11 +1778,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v325 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v325)
 					v327 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v327)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685764)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v327)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685764)
 					v331 = int32(8)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v331)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v331)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1792,7 +1792,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1800,11 +1800,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v275 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v275)
 					v277 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v277)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v277)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 					v281 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v281)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v281)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1814,7 +1814,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1822,11 +1822,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v345 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v345)
 					v347 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v347)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v347)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 					v351 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v351)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v351)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1836,7 +1836,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1844,11 +1844,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v295 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v295)
 					v297 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v297)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v297)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 					v301 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v301)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v301)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1858,7 +1858,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1866,11 +1866,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v355 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v355)
 					v357 = int32(5121)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v357)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v357)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 					v361 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v361)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v361)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1880,7 +1880,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1888,11 +1888,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v285 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v285)
 					v287 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v287)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v287)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 					v291 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v291)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v291)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1902,7 +1902,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1910,11 +1910,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v305 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v305)
 					v307 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v307)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v307)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 					v311 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v311)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v311)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1924,7 +1924,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1932,11 +1932,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v315 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v315)
 					v317 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v317)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v317)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 					v321 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v321)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v321)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1946,7 +1946,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1954,11 +1954,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v335 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v335)
 					v337 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v337)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v337)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 					v341 = int32(16)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v341)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v341)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 					v432 = int32(0)
 					if l4 == v432 {
 						v440 = v432
@@ -1968,7 +1968,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v440 = v432
 						} else {
 							v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 							v440 = v432
 						}
 					}
@@ -1978,9 +1978,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v365 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v365)
 						v367 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v367)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039879)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v367)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039879)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -1990,7 +1990,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -1998,9 +1998,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v373 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v373)
 						v375 = int32(12289)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v375)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17105415)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v375)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17105415)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2010,7 +2010,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2018,9 +2018,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v381 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v381)
 						v383 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v383)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817095)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v383)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817095)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2030,7 +2030,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2038,9 +2038,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v389 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v389)
 						v391 = int32(12289)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v391)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33882631)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v391)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33882631)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2050,7 +2050,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2065,14 +2065,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v27 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v27)
 					v29 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v29)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v29)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v39 | int32(32768)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v39 | int32(32768)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2082,7 +2082,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2092,14 +2092,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v43 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v43)
 					v45 = int32(8195)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v45)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v45)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v55 | int32(32768)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v55 | int32(32768)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2109,7 +2109,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2119,14 +2119,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 					v59 = int32(40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v59)
 					v61 = int32(8193)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v61)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817097)
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v61)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817097)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 					if l4 == int32(0) {
 						return int32(0)
 					} else {
 						v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v71 | int32(32768)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v71 | int32(32768)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2136,7 +2136,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2148,14 +2148,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v75 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v75)
 						v77 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v77)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v77)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 						if l4 == int32(0) {
 							return int32(0)
 						} else {
 							v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v87 & int32(-32769)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v87 & int32(-32769)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2165,7 +2165,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2175,14 +2175,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v91 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v91)
 						v93 = int32(8195)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v93)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(117703177)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v93)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(117703177)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 						if l4 == int32(0) {
 							return int32(0)
 						} else {
 							v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v103 & int32(-32769)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v103 & int32(-32769)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2192,7 +2192,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2202,14 +2202,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v107 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v107)
 						v109 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v109)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817097)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v109)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817097)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 						if l4 == int32(0) {
 							return int32(0)
 						} else {
 							v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v119 & int32(-32769)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v119 & int32(-32769)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2219,7 +2219,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2240,7 +2240,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v440 = v432
 					} else {
 						v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 						v440 = v432
 					}
 				}
@@ -2252,9 +2252,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v399 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v399)
 						v401 = int32(8210)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v401)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151257607)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633680)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151257607)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633680)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2264,7 +2264,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2273,9 +2273,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v407 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v407)
 						v409 = int32(12306)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v409)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151323143)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v409)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151323143)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2285,7 +2285,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2294,14 +2294,14 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v415 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v415)
 						v417 = int32(8210)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v417)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(151257609)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347633696)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v417)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(151257609)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347633696)
 						if l4 == int32(0) {
 							return int32(0)
 						} else {
 							v427 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v427 & int32(-32769)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v427 & int32(-32769)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2311,7 +2311,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2327,7 +2327,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2340,11 +2340,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v265 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v265)
 						v267 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v267)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908548)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v267)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908548)
 						v271 = int32(8)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v271)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v271)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2354,7 +2354,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2364,11 +2364,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v325 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v325)
 						v327 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v327)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685764)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v327)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685764)
 						v331 = int32(8)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v331)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(524312)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v331)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(524312)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2378,7 +2378,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2386,11 +2386,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v275 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v275)
 						v277 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v277)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v277)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 						v281 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v281)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v281)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2400,7 +2400,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2408,11 +2408,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v345 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v345)
 						v347 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v347)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v347)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 						v351 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v351)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v351)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2422,7 +2422,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2430,11 +2430,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v295 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v295)
 						v297 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v297)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(16908550)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v297)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(16908550)
 						v301 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v301)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v301)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2444,7 +2444,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2452,11 +2452,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v355 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v355)
 						v357 = int32(5121)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v357)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33685766)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v357)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33685766)
 						v361 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v361)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v361)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2466,7 +2466,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2474,11 +2474,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v285 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v285)
 						v287 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v287)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v287)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 						v291 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v291)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v291)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2488,7 +2488,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2496,11 +2496,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v305 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v305)
 						v307 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v307)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039622)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v307)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039622)
 						v311 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v311)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v311)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2510,7 +2510,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2518,11 +2518,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v315 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v315)
 						v317 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v317)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v317)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 						v321 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v321)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048592)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v321)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048592)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2532,7 +2532,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2540,11 +2540,11 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 						v335 = int32(40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v335)
 						v337 = int32(8193)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v337)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33816838)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v337)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33816838)
 						v341 = int32(16)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 2))) = uint16(v341)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1048608)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+4)) = uint16(v341)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1048608)
 						v432 = int32(0)
 						if l4 == v432 {
 							v440 = v432
@@ -2554,7 +2554,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 								v440 = v432
 							} else {
 								v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 								v440 = v432
 							}
 						}
@@ -2564,9 +2564,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v365 = int32(40)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v365)
 							v367 = int32(8193)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v367)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17039879)
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v367)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17039879)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2576,7 +2576,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2584,9 +2584,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v373 = int32(40)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v373)
 							v375 = int32(12289)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v375)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(17105415)
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v375)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(17105415)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2596,7 +2596,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2604,9 +2604,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v381 = int32(40)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v381)
 							v383 = int32(8193)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v383)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33817095)
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109392)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v383)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33817095)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109392)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2616,7 +2616,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2624,9 +2624,9 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 							v389 = int32(40)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 14, 1))) = uint8(v389)
 							v391 = int32(12289)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 2))) = uint16(v391)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4))) = int32(33882631)
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8))) = int64(4503668347109408)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l3))+12)) = uint16(v391)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+8)) = int32(33882631)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l3)))) = int64(4503668347109408)
 							v432 = int32(0)
 							if l4 == v432 {
 								v440 = v432
@@ -2636,7 +2636,7 @@ func F_GetCipherSpec(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 									v440 = v432
 								} else {
 									v436 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 8, 4))) = v436 | int32(2097152)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+8)) = v436 | int32(2097152)
 									v440 = v432
 								}
 							}
@@ -2676,21 +2676,21 @@ func F_SetCipherSpecs(m *base.Module, l0 int32) int32 {
 	mBase = m.M
 	if v14 != 0 {
 	} else {
-		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 1))))
+		v15 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
 		if v15 != int32(3) {
 		} else {
-			v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 495, 1))))
+			v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+495)))
 			if v18 == int32(0) {
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4))) = int32(722)
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v23 | int32(524288)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = int32(722)
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v23 | int32(524288)
 				if v18 == int32(1) {
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v23 | int32(1572864)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v23 | int32(1572864)
 					if base.Ui32(v18) < base.Ui32(int32(4)) {
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4))) = v23 | int32(3670016)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+804)) = v23 | int32(3670016)
 					}
 				}
 			}
@@ -2717,8 +2717,8 @@ func F_cipherExtraData(m *base.Module, l0 int32) int32 {
 	_ = v16
 	v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 507, 1))))
 	if v3 == int32(2) {
-		v6 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 504, 2))))
-		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 506, 1))))
+		v6 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+504)))
+		v9 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+506)))
 		if v9 == int32(9) {
 			v12 = v6
 		} else {
@@ -2727,8 +2727,8 @@ func F_cipherExtraData(m *base.Module, l0 int32) int32 {
 		return v12
 	} else {
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 511, 1))))
-		v15 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 502, 2))))
-		v16 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 500, 2))))
+		v15 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+502)))
+		v16 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+500)))
 		return v14 + (v15 + v16)
 	}
 }

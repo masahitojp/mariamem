@@ -139,8 +139,8 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v8 = v6 - int32(32)
 	m.G0 = v8
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))) = uint16(v4)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 1))) = uint8(v4)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(0)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+24)) = uint8(v4)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(0)
 	if l0 == v4 {
 		v179 = v4
 	} else {
@@ -156,26 +156,26 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			v24 = int32(0)
 		}
 		if v24 == int32(0) {
-			v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 1))))
+			v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
 			if v27 != int32(254) {
 				v179 = v4
 			} else {
 				if l1 == int32(1) {
-					v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+					v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 					if v32 != 0 {
 						v35 = v32
 					} else {
-						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 116, 4)))
 						v35 = v34
 					}
 					v36 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 2, 2))))
 					if v36 == int32(0) {
 						v39 = int32(32)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 17, 1))) = uint8(v39)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+17)) = uint8(v39)
 					} else {
 					}
-					v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 1))))
+					v42 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
 					if v42 == int32(3) {
 						v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 495, 1))))
 						if base.Ui32(int32(2)) < base.Ui32(v46) {
@@ -188,40 +188,40 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					}
 					if v50 == int32(0) {
 						v53 = int32(8)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v53)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v53)
 						v56 = int32(136)
 					} else {
 						v56 = int32(128)
 					}
 					v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 14, 2))) = uint16(v57)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+14)) = uint16(v57)
 					v60 = v8 + int32(14)
 					v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 1))))
 					v62 = int32(3)
 					v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 1, 1))))
 					if base.B2i32(v61 == v62)&base.B2i32(base.Ui32(v62) < base.Ui32(v64)) == int32(0) {
 						v70 = int32(8)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 22, 1))) = uint8(v70)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+22)) = uint8(v70)
 					} else {
 					}
 					v74 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(494))), 0, 2))))
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 2))) = uint16(v74)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = uint16(v74)
 					v77 = v8 + int32(12)
 					v78 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 0, 1))))
 					v79 = int32(3)
 					v81 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 1, 1))))
 					if base.B2i32(v78 == v79)&base.B2i32(base.Ui32(v79) < base.Ui32(v81)) == int32(0) {
 						v116 = v56
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 					} else {
 						v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 						if v87 != 0 {
 						} else {
-							v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 68, 4)))
 							if v89 == int32(0) {
 								v116 = v56
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 							} else {
 							}
 						}
@@ -229,37 +229,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					if l1 != int32(13) {
 					} else {
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(-1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(-1)
 						v96 = int32(255)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 1))) = uint8(v96)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+24)) = uint8(v96)
 						v98 = int32(223)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 17, 1))) = uint8(v98)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+17)) = uint8(v98)
 						v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
 						if v100&int32(3) == int32(0) {
 							v105 = int32(127)
 							v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4528, 4)))
 							if v106 != 0 {
 								v116 = v105
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 							} else {
-								v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 64, 4)))
 								if v108 != 0 {
 									v116 = v105
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 								} else {
 									v110 = int32(127)
 									v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 									if v111 != 0 {
 										v116 = v110
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 									} else {
-										v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 4)))
 										if v113 == int32(0) {
 										} else {
 											v116 = v110
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 										}
 									}
 								}
@@ -269,14 +269,14 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 							if v111 != 0 {
 								v116 = v110
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 							} else {
-								v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 4)))
 								if v113 == int32(0) {
 								} else {
 									v116 = v110
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 								}
 							}
 						}
@@ -289,34 +289,34 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					if v124 != 0 {
 						v179 = v124
 					} else {
-						v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						if v126 == int32(0) {
 							if l1 != int32(1) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+								v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 								if v140&int32(64) == int32(0) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+									v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+									*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 									v148 = v8 + int32(10)
 									v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 									v150 = int32(3)
 									v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 									if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-										v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+										v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 										if v156&int32(64) == int32(0) {
-											v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v164
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								}
@@ -328,37 +328,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v173 = v166
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 							v179 = v166
 						} else {
 							v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 344, 4)))
 							if v129 == int32(0) {
 								if l1 != int32(1) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+									v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 									if v140&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-										*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+										v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+										*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 										v148 = v8 + int32(10)
 										v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 										v150 = int32(3)
 										v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 										if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-											v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+											v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 											if v156&int32(64) == int32(0) {
-												v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v164
 											} else {
-												v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v161 + int32(4)
 											}
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									}
@@ -370,7 +370,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								} else {
 									v173 = v166
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 								v179 = v166
 							} else {
 								v136 = F_TLSX_GetSize(m, v129, v8+int32(16), l1, v8+int32(30))
@@ -379,31 +379,31 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v179 = v136
 								} else {
 									if l1 != int32(1) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+										v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 										if v140&int32(64) == int32(0) {
-											v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v164
 										} else {
-											v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-											*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+											v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+											*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 											v148 = v8 + int32(10)
 											v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 											v150 = int32(3)
 											v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 											if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-												v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+												v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 												if v156&int32(64) == int32(0) {
-													v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+													v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 													v165 = v164
 												} else {
-													v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+													v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 													v165 = v161 + int32(4)
 												}
 											} else {
-												v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v161 + int32(4)
 											}
 										}
@@ -415,41 +415,41 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									} else {
 										v173 = v166
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 									v179 = v166
 								}
 							}
 						}
 					}
 				} else {
-					v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					if v126 == int32(0) {
 						if l1 != int32(1) {
-							v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+							v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 							v165 = v164
 						} else {
-							v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+							v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 							if v140&int32(64) == int32(0) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+								v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+								*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 								v148 = v8 + int32(10)
 								v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 								v150 = int32(3)
 								v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 								if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-									v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+									v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 									if v156&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								} else {
-									v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v161 + int32(4)
 								}
 							}
@@ -461,37 +461,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						} else {
 							v173 = v166
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 						v179 = v166
 					} else {
 						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 344, 4)))
 						if v129 == int32(0) {
 							if l1 != int32(1) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+								v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 								if v140&int32(64) == int32(0) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+									v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+									*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 									v148 = v8 + int32(10)
 									v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 									v150 = int32(3)
 									v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 									if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-										v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+										v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 										if v156&int32(64) == int32(0) {
-											v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v164
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								}
@@ -503,7 +503,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v173 = v166
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 							v179 = v166
 						} else {
 							v136 = F_TLSX_GetSize(m, v129, v8+int32(16), l1, v8+int32(30))
@@ -512,31 +512,31 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v179 = v136
 							} else {
 								if l1 != int32(1) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+									v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 									if v140&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-										*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+										v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+										*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 										v148 = v8 + int32(10)
 										v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 										v150 = int32(3)
 										v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 										if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-											v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+											v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 											if v156&int32(64) == int32(0) {
-												v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v164
 											} else {
-												v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v161 + int32(4)
 											}
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									}
@@ -548,7 +548,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								} else {
 									v173 = v166
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 								v179 = v166
 							}
 						}
@@ -557,21 +557,21 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			}
 		} else {
 			if l1 == int32(1) {
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				if v32 != 0 {
 					v35 = v32
 				} else {
-					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 116, 4)))
 					v35 = v34
 				}
 				v36 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 2, 2))))
 				if v36 == int32(0) {
 					v39 = int32(32)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 17, 1))) = uint8(v39)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+17)) = uint8(v39)
 				} else {
 				}
-				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 1))))
+				v42 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
 				if v42 == int32(3) {
 					v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 495, 1))))
 					if base.Ui32(int32(2)) < base.Ui32(v46) {
@@ -584,40 +584,40 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				}
 				if v50 == int32(0) {
 					v53 = int32(8)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v53)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v53)
 					v56 = int32(136)
 				} else {
 					v56 = int32(128)
 				}
 				v57 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 14, 2))) = uint16(v57)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+14)) = uint16(v57)
 				v60 = v8 + int32(14)
 				v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 1))))
 				v62 = int32(3)
 				v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 1, 1))))
 				if base.B2i32(v61 == v62)&base.B2i32(base.Ui32(v62) < base.Ui32(v64)) == int32(0) {
 					v70 = int32(8)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 22, 1))) = uint8(v70)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+22)) = uint8(v70)
 				} else {
 				}
 				v74 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(494))), 0, 2))))
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 2))) = uint16(v74)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = uint16(v74)
 				v77 = v8 + int32(12)
 				v78 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 0, 1))))
 				v79 = int32(3)
 				v81 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 1, 1))))
 				if base.B2i32(v78 == v79)&base.B2i32(base.Ui32(v79) < base.Ui32(v81)) == int32(0) {
 					v116 = v56
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 				} else {
 					v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 					if v87 != 0 {
 					} else {
-						v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 68, 4)))
 						if v89 == int32(0) {
 							v116 = v56
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 						} else {
 						}
 					}
@@ -625,37 +625,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				if l1 != int32(13) {
 				} else {
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 8))) = int64(-1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(-1)
 					v96 = int32(255)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 1))) = uint8(v96)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+24)) = uint8(v96)
 					v98 = int32(223)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 17, 1))) = uint8(v98)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+17)) = uint8(v98)
 					v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
 					if v100&int32(3) == int32(0) {
 						v105 = int32(127)
 						v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4528, 4)))
 						if v106 != 0 {
 							v116 = v105
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 						} else {
-							v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 64, 4)))
 							if v108 != 0 {
 								v116 = v105
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 							} else {
 								v110 = int32(127)
 								v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 								if v111 != 0 {
 									v116 = v110
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 								} else {
-									v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+									v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 									v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 4)))
 									if v113 == int32(0) {
 									} else {
 										v116 = v110
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 									}
 								}
 							}
@@ -665,14 +665,14 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4532, 4)))
 						if v111 != 0 {
 							v116 = v110
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 						} else {
-							v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v112 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112)), 68, 4)))
 							if v113 == int32(0) {
 							} else {
 								v116 = v110
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 21, 1))) = uint8(v116)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+21)) = uint8(v116)
 							}
 						}
 					}
@@ -685,34 +685,34 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v124 != 0 {
 					v179 = v124
 				} else {
-					v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					if v126 == int32(0) {
 						if l1 != int32(1) {
-							v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+							v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 							v165 = v164
 						} else {
-							v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+							v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 							if v140&int32(64) == int32(0) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+								v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+								*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 								v148 = v8 + int32(10)
 								v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 								v150 = int32(3)
 								v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 								if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-									v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+									v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 									if v156&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								} else {
-									v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v161 + int32(4)
 								}
 							}
@@ -724,37 +724,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						} else {
 							v173 = v166
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 						v179 = v166
 					} else {
 						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 344, 4)))
 						if v129 == int32(0) {
 							if l1 != int32(1) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+								v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 								if v140&int32(64) == int32(0) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+									v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+									*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 									v148 = v8 + int32(10)
 									v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 									v150 = int32(3)
 									v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 									if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-										v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+										v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 										if v156&int32(64) == int32(0) {
-											v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v164
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								}
@@ -766,7 +766,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v173 = v166
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 							v179 = v166
 						} else {
 							v136 = F_TLSX_GetSize(m, v129, v8+int32(16), l1, v8+int32(30))
@@ -775,31 +775,31 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v179 = v136
 							} else {
 								if l1 != int32(1) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+									v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 									if v140&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-										*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+										v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+										*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 										v148 = v8 + int32(10)
 										v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 										v150 = int32(3)
 										v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 										if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-											v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+											v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 											if v156&int32(64) == int32(0) {
-												v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v164
 											} else {
-												v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+												v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 												v165 = v161 + int32(4)
 											}
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									}
@@ -811,41 +811,41 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								} else {
 									v173 = v166
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 								v179 = v166
 							}
 						}
 					}
 				}
 			} else {
-				v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				if v126 == int32(0) {
 					if l1 != int32(1) {
-						v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+						v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 						v165 = v164
 					} else {
-						v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+						v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 						if v140&int32(64) == int32(0) {
-							v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+							v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 							v165 = v164
 						} else {
-							v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+							v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 							v148 = v8 + int32(10)
 							v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 							v150 = int32(3)
 							v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 							if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-								v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+								v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 								if v156&int32(64) == int32(0) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v161 + int32(4)
 								}
 							} else {
-								v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v161 + int32(4)
 							}
 						}
@@ -857,37 +857,37 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					} else {
 						v173 = v166
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 					v179 = v166
 				} else {
 					v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 344, 4)))
 					if v129 == int32(0) {
 						if l1 != int32(1) {
-							v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+							v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 							v165 = v164
 						} else {
-							v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+							v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 							if v140&int32(64) == int32(0) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-								*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+								v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+								*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 								v148 = v8 + int32(10)
 								v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 								v150 = int32(3)
 								v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 								if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-									v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+									v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 									if v156&int32(64) == int32(0) {
-										v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v164
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								} else {
-									v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v161 + int32(4)
 								}
 							}
@@ -899,7 +899,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						} else {
 							v173 = v166
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 						v179 = v166
 					} else {
 						v136 = F_TLSX_GetSize(m, v129, v8+int32(16), l1, v8+int32(30))
@@ -908,31 +908,31 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v179 = v136
 						} else {
 							if l1 != int32(1) {
-								v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+								v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 								v165 = v164
 							} else {
-								v140 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 809, 1))))
+								v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+809)))
 								if v140&int32(64) == int32(0) {
-									v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+									v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 									v165 = v164
 								} else {
-									v145 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 2))))
-									*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 10, 2))) = uint16(v145)
+									v145 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
+									*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+10)) = uint16(v145)
 									v148 = v8 + int32(10)
 									v149 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
 									v150 = int32(3)
 									v152 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 1, 1))))
 									if base.B2i32(v149 == v150)&base.B2i32(base.Ui32(v150) < base.Ui32(v152)) != 0 {
-										v156 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 805, 1))))
+										v156 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+805)))
 										if v156&int32(64) == int32(0) {
-											v164 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v164 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v164
 										} else {
-											v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+											v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 											v165 = v161 + int32(4)
 										}
 									} else {
-										v161 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 30, 2))))
+										v161 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+30)))
 										v165 = v161 + int32(4)
 									}
 								}
@@ -944,7 +944,7 @@ func F_TLSX_GetRequestSize(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								v173 = v166
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v167 + v173&int32(65535)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v167 + v173&int32(65535)
 							v179 = v166
 						}
 					}
@@ -980,7 +980,7 @@ func F_TLSX_SignatureAlgorithms_New(m *base.Module, l0 int32, l1 int32, l2 int32
 			} else {
 			}
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 2))) = uint16(v2)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = l0
 		} else {
 		}
 		return v7

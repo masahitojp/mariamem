@@ -25,9 +25,9 @@ func F__ZN19Field_iterator_view3setEP10TABLE_LIST(m *base.Module, l0 int32, l1 i
 	_ = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = l1
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 248, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v4
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 252, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v6
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v6
 	return
 }
 func F__ZN19Field_sys_refcursor7val_refEP3THD(m *base.Module, l0 int32, l1 int32, l2 int32) {
@@ -71,7 +71,7 @@ func F__ZN19Field_sys_refcursor7val_refEP3THD(m *base.Module, l0 int32, l1 int32
 		v23 = int32(1)
 		v24 = int64(0)
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 		v18 = int64(*(*int16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 2))))
 		v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 139, 1))))
 		if v21 != 0 {
@@ -83,6 +83,6 @@ func F__ZN19Field_sys_refcursor7val_refEP3THD(m *base.Module, l0 int32, l1 int32
 		v24 = v22
 	}
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v24
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 1))) = uint8(v23)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0)))) = uint8(v23)
 	return
 }

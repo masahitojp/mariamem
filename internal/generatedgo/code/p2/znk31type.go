@@ -86,28 +86,28 @@ func F__ZNK31Type_handler_temporal_with_date30make_const_item_for_comparisonEP3T
 				if v18 == int32(0) {
 					return int32(0)
 				} else {
-					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 52, 4)))
+					v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+52))
 					v52 = F__ZN4ItemC2EP3THD(m, v18, l1)
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 80, 4))) = int32(16281048)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4))) = int32(16280172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52)))) = int32(16280172)
 					v57 = int32(1)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 74, 1))) = uint8(v57)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v52))+74)) = uint8(v57)
 					if v51 != 0 {
 						v60 = v51
 					} else {
 						v60 = int32(8761110)
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 52, 4))) = v60
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 4, 4))) = int32(0)
-					v64 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 68, 2))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+52)) = v60
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+4)) = int32(0)
+					v64 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v52))+68)))
 					v66 = v64 | int32(1)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 68, 2))) = uint16(v66)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v52))+68)) = uint16(v66)
 					v68 = F_strlen(m, v60)
 					mBase = m.M
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 16, 8))) = int64(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 12, 4))) = int32(18521900)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 56, 4))) = v68
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v52))+16)) = int64(8)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+12)) = int32(18521900)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+56)) = v68
 					return v52
 				}
 			}

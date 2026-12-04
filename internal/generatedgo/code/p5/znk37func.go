@@ -51,7 +51,7 @@ func F__ZNK37Func_handler_bit_xor_int_to_ulonglong16to_longlong_nullEP17Item_han
 		return
 	} else {
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 74, 1))))
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 84, 4)))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+84))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 132, 4)))
@@ -69,7 +69,7 @@ func F__ZNK37Func_handler_bit_xor_int_to_ulonglong16to_longlong_nullEP17Item_han
 			} else {
 				v26 = v10 ^ v17
 			}
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v26
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v26
 			return
 		}
 	}

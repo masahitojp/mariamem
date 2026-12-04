@@ -108,8 +108,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 					v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 					if v77 == int32(1) {
 						v80 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-						v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+						v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 						F_my_free(m, v82)
 						mBase = m.M
 						v84 = m.ExcPending
@@ -143,8 +143,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 						return int32(0)
 					}
 				} else {
-					v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+					v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 					F_my_error(m, int32(4193), int32(0), v10)
 					mBase = m.M
 					v72 = m.ExcPending
@@ -156,8 +156,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 						v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 						if v77 == int32(1) {
 							v80 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-							v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+							v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 							F_my_free(m, v82)
 							mBase = m.M
 							v84 = m.ExcPending
@@ -192,15 +192,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 						}
 					} else {
 						v92 = int32(1)
-						v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+						v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 						if v93 != v92 {
 							v108 = v92
 							m.G0 = v10 + int32(32)
 							return v108
 						} else {
 							v96 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-							v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+							v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 							F_my_free(m, v98)
 							mBase = m.M
 							v100 = m.ExcPending
@@ -258,8 +258,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 						v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 						if v77 == int32(1) {
 							v80 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-							v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+							v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 							F_my_free(m, v82)
 							mBase = m.M
 							v84 = m.ExcPending
@@ -293,8 +293,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							return int32(0)
 						}
 					} else {
-						v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+						v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 						F_my_error(m, int32(4193), int32(0), v10)
 						mBase = m.M
 						v72 = m.ExcPending
@@ -306,8 +306,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 							if v77 == int32(1) {
 								v80 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-								v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+								v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 								F_my_free(m, v82)
 								mBase = m.M
 								v84 = m.ExcPending
@@ -342,15 +342,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							}
 						} else {
 							v92 = int32(1)
-							v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+							v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 							if v93 != v92 {
 								v108 = v92
 								m.G0 = v10 + int32(32)
 								return v108
 							} else {
 								v96 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-								v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+								v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 								F_my_free(m, v98)
 								mBase = m.M
 								v100 = m.ExcPending
@@ -408,8 +408,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 							v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 							if v77 == int32(1) {
 								v80 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-								v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+								v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 								F_my_free(m, v82)
 								mBase = m.M
 								v84 = m.ExcPending
@@ -443,8 +443,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 								return int32(0)
 							}
 						} else {
-							v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+							v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 							F_my_error(m, int32(4193), int32(0), v10)
 							mBase = m.M
 							v72 = m.ExcPending
@@ -456,8 +456,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 								v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 								if v77 == int32(1) {
 									v80 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+									v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 									F_my_free(m, v82)
 									mBase = m.M
 									v84 = m.ExcPending
@@ -492,15 +492,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 								}
 							} else {
 								v92 = int32(1)
-								v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+								v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 								if v93 != v92 {
 									v108 = v92
 									m.G0 = v10 + int32(32)
 									return v108
 								} else {
 									v96 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-									v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+									v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 									F_my_free(m, v98)
 									mBase = m.M
 									v100 = m.ExcPending
@@ -555,8 +555,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 									v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 									if v77 == int32(1) {
 										v80 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-										v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+										v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 										F_my_free(m, v82)
 										mBase = m.M
 										v84 = m.ExcPending
@@ -590,8 +590,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 										return int32(0)
 									}
 								} else {
-									v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+									v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 									F_my_error(m, int32(4193), int32(0), v10)
 									mBase = m.M
 									v72 = m.ExcPending
@@ -603,8 +603,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 										v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 										if v77 == int32(1) {
 											v80 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+											v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 											F_my_free(m, v82)
 											mBase = m.M
 											v84 = m.ExcPending
@@ -639,15 +639,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 										}
 									} else {
 										v92 = int32(1)
-										v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+										v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 										if v93 != v92 {
 											v108 = v92
 											m.G0 = v10 + int32(32)
 											return v108
 										} else {
 											v96 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-											v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+											v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 											F_my_free(m, v98)
 											mBase = m.M
 											v100 = m.ExcPending
@@ -705,8 +705,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 										v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 										if v77 == int32(1) {
 											v80 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+											v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 											F_my_free(m, v82)
 											mBase = m.M
 											v84 = m.ExcPending
@@ -740,8 +740,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 											return int32(0)
 										}
 									} else {
-										v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+										v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 										F_my_error(m, int32(4193), int32(0), v10)
 										mBase = m.M
 										v72 = m.ExcPending
@@ -753,8 +753,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 											v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 											if v77 == int32(1) {
 												v80 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-												v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+												v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 												F_my_free(m, v82)
 												mBase = m.M
 												v84 = m.ExcPending
@@ -789,15 +789,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 											}
 										} else {
 											v92 = int32(1)
-											v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+											v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 											if v93 != v92 {
 												v108 = v92
 												m.G0 = v10 + int32(32)
 												return v108
 											} else {
 												v96 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-												v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+												v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 												F_my_free(m, v98)
 												mBase = m.M
 												v100 = m.ExcPending
@@ -877,8 +877,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 														v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 														if v77 == int32(1) {
 															v80 = int32(0)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-															v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+															v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 															F_my_free(m, v82)
 															mBase = m.M
 															v84 = m.ExcPending
@@ -912,8 +912,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 															return int32(0)
 														}
 													} else {
-														v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+														v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 														F_my_error(m, int32(4193), int32(0), v10)
 														mBase = m.M
 														v72 = m.ExcPending
@@ -925,8 +925,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 															v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 															if v77 == int32(1) {
 																v80 = int32(0)
-																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-																v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+																v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 																F_my_free(m, v82)
 																mBase = m.M
 																v84 = m.ExcPending
@@ -961,15 +961,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 															}
 														} else {
 															v92 = int32(1)
-															v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+															v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 															if v93 != v92 {
 																v108 = v92
 																m.G0 = v10 + int32(32)
 																return v108
 															} else {
 																v96 = int32(0)
-																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-																v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+																v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 																F_my_free(m, v98)
 																mBase = m.M
 																v100 = m.ExcPending
@@ -1025,8 +1025,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 											v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 											if v77 == int32(1) {
 												v80 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-												v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+												v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 												F_my_free(m, v82)
 												mBase = m.M
 												v84 = m.ExcPending
@@ -1060,8 +1060,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 												return int32(0)
 											}
 										} else {
-											v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+											v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 											F_my_error(m, int32(4193), int32(0), v10)
 											mBase = m.M
 											v72 = m.ExcPending
@@ -1073,8 +1073,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 												v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 												if v77 == int32(1) {
 													v80 = int32(0)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-													v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+													v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 													F_my_free(m, v82)
 													mBase = m.M
 													v84 = m.ExcPending
@@ -1109,15 +1109,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 												}
 											} else {
 												v92 = int32(1)
-												v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+												v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 												if v93 != v92 {
 													v108 = v92
 													m.G0 = v10 + int32(32)
 													return v108
 												} else {
 													v96 = int32(0)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-													v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+													v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 													F_my_free(m, v98)
 													mBase = m.M
 													v100 = m.ExcPending
@@ -1181,8 +1181,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 								v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 								if v77 == int32(1) {
 									v80 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+									v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 									F_my_free(m, v82)
 									mBase = m.M
 									v84 = m.ExcPending
@@ -1216,8 +1216,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 									return int32(0)
 								}
 							} else {
-								v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v67
+								v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v67
 								F_my_error(m, int32(4193), int32(0), v10)
 								mBase = m.M
 								v72 = m.ExcPending
@@ -1229,8 +1229,8 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 									v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
 									if v77 == int32(1) {
 										v80 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v80)
-										v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v80)
+										v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 										F_my_free(m, v82)
 										mBase = m.M
 										v84 = m.ExcPending
@@ -1265,15 +1265,15 @@ func F__ZN22Json_schema_annotation14handle_keywordEP3THDP11st_mem_rootP16st_json
 									}
 								} else {
 									v92 = int32(1)
-									v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))))
+									v93 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)))
 									if v93 != v92 {
 										v108 = v92
 										m.G0 = v10 + int32(32)
 										return v108
 									} else {
 										v96 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v96)
-										v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+28)) = uint8(v96)
+										v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12))
 										F_my_free(m, v98)
 										mBase = m.M
 										v100 = m.ExcPending
@@ -1341,7 +1341,7 @@ func F__ZN22Json_schema_ex_maximum8validateEPK16st_json_engine_tP11st_mem_rootPK
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v10
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	if v13 == int32(4) {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 104, 4)))

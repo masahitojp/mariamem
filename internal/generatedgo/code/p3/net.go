@@ -25,25 +25,25 @@ func F_net_field_length(m *base.Module, l0 int32) int32 {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 1))))
 	if base.Ui32(v5) <= base.Ui32(int32(250)) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v4 + int32(1)
-		v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 1))))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v4 + int32(1)
+		v11 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v4)))))
 		return v11
 	} else {
 		switch v5 - int32(251) {
 		case 0:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v4 + int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v4 + int32(1)
 			return int32(-1)
 		case 1:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v4 + int32(3)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v4 + int32(3)
 			v23 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 1, 2))))
 			return v23
 		case 2:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v4 + int32(4)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v4 + int32(4)
 			v28 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 1, 2))))
 			v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4+int32(3))), 0, 1))))
 			return v28 | v31<<(uint(int32(16))%32)
 		default:
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v4 + int32(9)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v4 + int32(9)
 			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 1, 4)))
 			return v39
 		}
@@ -102,7 +102,7 @@ func F_net_realloc(m *base.Module, l0 int32, l1 int32) int32 {
 		}
 	} else {
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473144, 0, 4)))
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v35 = (l1 + int32(4095)) & int32(-4096)
 		v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 79, 1))))
 		if v40 != 0 {
@@ -122,10 +122,10 @@ func F_net_realloc(m *base.Module, l0 int32, l1 int32) int32 {
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 1))) = uint8(v48)
 				return v48
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v35
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v42
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v42
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v42 + v35
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = v35
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v42
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v42
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v42 + v35
 				return int32(0)
 			}
 		}

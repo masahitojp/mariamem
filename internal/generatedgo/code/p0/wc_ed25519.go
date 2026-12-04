@@ -193,7 +193,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 						mBase = m.M
 						v108 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 95, 1))))
 						v109 = v105<<(uint(int32(7))%32) ^ v108
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 95, 1))) = uint8(v109)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v54))+95)) = uint8(v109)
 						v123 = l2 + v47 - int32(16)
 						v124 = v54 - int32(-64)
 						v128 = int32(32)
@@ -215,7 +215,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 						m.G0 = v54 + int32(368)
 						v186 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 						v188 = v186 | int32(2)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v188)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v188)
 						v190 = int32(0)
 						if l3 != 0 {
 							v202 = v190
@@ -228,7 +228,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 								v196 = v191
 								v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 								v199 = v197 & int32(253)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 								v202 = v196
 							}
 						}
@@ -237,7 +237,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 							v196 = int32(-173)
 							v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 							v199 = v197 & int32(253)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 							v202 = v196
 						} else {
 							v33 = l0
@@ -246,7 +246,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 							v36, v36__h, v40, v40__h = base.Simd_p_fx51(m, v33, v35, l2, v39)
 							v186 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 							v188 = v186 | int32(2)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v188)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v188)
 							v190 = int32(0)
 							if l3 != 0 {
 								v202 = v190
@@ -259,7 +259,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 									v196 = v191
 									v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 									v199 = v197 & int32(253)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 									v202 = v196
 								}
 							}
@@ -301,7 +301,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 							mBase = m.M
 							v108 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 95, 1))))
 							v109 = v105<<(uint(int32(7))%32) ^ v108
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 95, 1))) = uint8(v109)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v54))+95)) = uint8(v109)
 							v123 = l2 + v47 - int32(16)
 							v124 = v54 - int32(-64)
 							v128 = int32(32)
@@ -323,7 +323,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 							m.G0 = v54 + int32(368)
 							v186 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 							v188 = v186 | int32(2)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v188)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v188)
 							v190 = int32(0)
 							if l3 != 0 {
 								v202 = v190
@@ -336,7 +336,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 									v196 = v191
 									v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 									v199 = v197 & int32(253)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 									v202 = v196
 								}
 							}
@@ -345,7 +345,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 								v196 = int32(-173)
 								v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 								v199 = v197 & int32(253)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 								v202 = v196
 							} else {
 								v33 = l0
@@ -354,7 +354,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 								v36, v36__h, v40, v40__h = base.Simd_p_fx51(m, v33, v35, l2, v39)
 								v186 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 								v188 = v186 | int32(2)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v188)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v188)
 								v190 = int32(0)
 								if l3 != 0 {
 									v202 = v190
@@ -367,7 +367,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 										v196 = v191
 										v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 										v199 = v197 & int32(253)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 										v202 = v196
 									}
 								}
@@ -380,7 +380,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 						v36, v36__h, v40, v40__h = base.Simd_p_fx51(m, v33, v35, l2, v39)
 						v186 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 						v188 = v186 | int32(2)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v188)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v188)
 						v190 = int32(0)
 						if l3 != 0 {
 							v202 = v190
@@ -393,7 +393,7 @@ func F_wc_ed25519_import_public_ex(m *base.Module, l0 int32, l1 int32, l2 int32,
 								v196 = v191
 								v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 								v199 = v197 & int32(253)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v199)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v199)
 								v202 = v196
 							}
 						}

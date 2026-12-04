@@ -58,7 +58,7 @@ func F__ZN11Field_fixer11visit_fieldEP10Item_field(m *base.Module, l0 int32, l1 
 		}
 	}
 	v30 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v30 | v26
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v30 | v26
 	return
 }
 func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, l1 int32) {
@@ -125,10 +125,10 @@ func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, 
 	var v121 int32
 	_ = v121
 	v5 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 	v22 = v5 + base.I64_extend_i32_s(v6|((v7+v8*int32(24))<<(uint(int32(12))%32)|v14<<(uint(int32(6))%32)))<<(uint(int64(24))%64)
 	v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 1))))
 	if v24 != 0 {
@@ -149,7 +149,7 @@ func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, 
 			v64 = base.I32_div_s(base.I32_wrap_i64(v61), int32(10000))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 3, 1))) = uint8(v64)
 			v70 = base.I32_wrap_i64(int64(base.Ui64(v25)>>(uint(int64(40))%64))) ^ int32(128)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v70)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26)))) = uint8(v70)
 		} else {
 			if v32&int32(24) != 0 {
 				v73 = int64(base.Ui64(v25) >> (uint(int64(32)) % 64))
@@ -160,9 +160,9 @@ func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, 
 				v82 = base.I32_div_s(base.I32_wrap_i64(v79), int32(100))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 4, 1))) = uint8(v82)
 				v88 = base.I32_wrap_i64(int64(base.Ui64(v25)>>(uint(int64(40))%64))) ^ int32(128)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v88)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26)))) = uint8(v88)
 				v91 = int32(base.Ui32(v82) >> (uint(int32(8)) % 32))
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 3, 1))) = uint8(v91)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26))+3)) = uint8(v91)
 			} else {
 				if int32(1)<<(uint(v27)%32)&int32(96) != 0 {
 					v93 = base.I32_wrap_i64(v25)
@@ -182,7 +182,7 @@ func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, 
 					v46 = int64(base.Ui64(v25) >> (uint(int64(24)) % 64))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 2, 1))) = uint8(v46)
 					v52 = base.I32_wrap_i64(int64(base.Ui64(v25)>>(uint(int64(40))%64))) ^ int32(128)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v52)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26)))) = uint8(v52)
 				}
 			}
 		}
@@ -192,7 +192,7 @@ func F__ZN11Field_timef10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32, 
 		v46 = int64(base.Ui64(v25) >> (uint(int64(24)) % 64))
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 2, 1))) = uint8(v46)
 		v52 = base.I32_wrap_i64(int64(base.Ui64(v25)>>(uint(int64(40))%64))) ^ int32(128)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 0, 1))) = uint8(v52)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26)))) = uint8(v52)
 	}
 	return
 }

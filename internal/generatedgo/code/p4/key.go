@@ -895,7 +895,7 @@ L64:
 	v192 = int32(64)
 	v193 = int32(8557050)
 	v194 = int32(0)
-	v197 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v197 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v197 == v194 {
 		v220 = v193
 		v222 = v194
@@ -989,7 +989,7 @@ L77:
 	;
 	v230 = int32(8447009)
 	v231 = int32(0)
-	v234 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v234 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v234 == v231 {
 		v257 = v230
 		v259 = v231
@@ -1083,7 +1083,7 @@ L90:
 	;
 	v267 = int32(8447027)
 	v268 = int32(0)
-	v271 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v271 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v271 == v268 {
 		v294 = v267
 		v296 = v268
@@ -1183,7 +1183,7 @@ L105:
 	;
 	v305 = int32(8447043)
 	v306 = int32(0)
-	v309 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v309 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v309 == v306 {
 		v332 = v305
 		v334 = v306
@@ -1283,7 +1283,7 @@ L120:
 	;
 	v343 = int32(8448614)
 	v344 = int32(0)
-	v347 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v347 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v347 == v344 {
 		v370 = v343
 		v372 = v344
@@ -1383,7 +1383,7 @@ L135:
 	;
 	v381 = int32(8567127)
 	v382 = int32(0)
-	v385 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v385 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v385 == v382 {
 		v408 = v381
 		v410 = v382
@@ -1483,7 +1483,7 @@ L150:
 	;
 	v419 = int32(8567139)
 	v420 = int32(0)
-	v423 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v423 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v423 == v420 {
 		v446 = v419
 		v448 = v420
@@ -1583,7 +1583,7 @@ L165:
 	;
 	v457 = int32(8414438)
 	v458 = int32(0)
-	v461 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v461 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v461 == v458 {
 		v484 = v457
 		v486 = v458
@@ -1683,7 +1683,7 @@ L180:
 	;
 	v495 = int32(8414451)
 	v496 = int32(0)
-	v499 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 1))))
+	v499 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148)))))
 	if v499 == v496 {
 		v522 = v495
 		v524 = v496
@@ -2057,7 +2057,7 @@ L5:
 L6:
 	;
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v15 = m.T0[v14].(func(*base.Module, int32, int32, int32, int32) int32)(m, v12, v6, v9, v13)
 	mBase = m.M
@@ -2084,7 +2084,7 @@ L8:
 	return int32(0)
 L9:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v15
 	if v15 <= int32(0) {
 		goto L10
 	} else {
@@ -2092,8 +2092,8 @@ L9:
 	}
 L10:
 	;
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if base.Ui32(v22) < base.Ui32(v23) {
 		goto L5
 	} else {
@@ -2115,17 +2115,17 @@ L13:
 	goto L2
 L14:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v28 + v15
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v28 + v15
 	goto L3
 L15:
 	;
 	goto L16
 L16:
 	;
-	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v32 = v31 + v15
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v32
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v32
 	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25<<(uint(int32(2))%32))), 15991632, 4)))
 	if v36 == int32(16) {
 		v9 = v32
@@ -2319,12 +2319,12 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 	}
 	v30 = l1 + int32(8)
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4)))
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 84, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+84))
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4)))
 	if v34 == int32(0) {
 		v37 = int32(1)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = v37
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = v37
 		v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 96, 4)))
 		if v40 == l1 {
 			F_mi_check_print_error(m, v33, int32(8479027), int32(0))
@@ -2339,11 +2339,11 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 			}
 		} else {
 			v48 = int32(2)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v31 + v48
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v31 + v48
 			v62 = v28 + v48
 			v63 = int32(0)
 			if v28 != 0 {
-				v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				F__mi_kpointer(m, v22, v65, l3)
 				mBase = m.M
 				v67 = m.ExcPending
@@ -2358,7 +2358,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 					if v73 != 0 {
 						return int32(0)
 					} else {
-						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+						v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 						v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 56, 4)))
 						m.T0[v76].(func(*base.Module, int32, int32, int32))(m, v32, v74+v28, v19)
 						mBase = m.M
@@ -2370,16 +2370,16 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 							v82 = int32(base.Ui32(v79+v69) >> (uint(int32(8)) % 32))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v82)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v79)
-							v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v72 + v85
-							v88 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+							v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v72 + v85
+							v88 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 							if base.Ui32(v79) <= base.Ui32(v88) {
-								v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 6, 1))))
+								v94 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v32))+6)))
 								if v94&int32(40) == int32(0) {
-									v99 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 14, 2))))
+									v99 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+14)))
 									v172 = v99
 								} else {
-									v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 32, 4)))
+									v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32))
 									v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 20, 1))))
 									if v101 == int32(0) {
 										v158 = v100
@@ -2398,7 +2398,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														v138 = int32(1)
 													} else {
 														v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-														v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+														v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 														v137 = v131 | v132<<(uint(int32(8))%32)
 														v138 = int32(3)
 													}
@@ -2421,7 +2421,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 															v138 = int32(1)
 														} else {
 															v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-															v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+															v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 															v137 = v131 | v132<<(uint(int32(8))%32)
 															v138 = int32(3)
 														}
@@ -2453,17 +2453,17 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 									base.MemoryCopy(m, v30, l2, v172)
 								} else {
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = v62
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044)) = v62
 								v219 = int32(0)
 								m.G0 = v19 + int32(48)
 								return v219
 							} else {
-								v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v177)
+								v177 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+1)) = uint8(v177)
 								v181 = int32(base.Ui32(v177+v69) >> (uint(int32(8)) % 32))
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v181)
-								v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
-								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31)))) = uint8(v181)
+								v183 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
+								v184 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
 								v185 = v183 - v184
 								if v185 != 0 {
 									base.MemoryFill(m, v184+v31, int32(0), v185)
@@ -2483,7 +2483,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 										m.G0 = v19 + int32(48)
 										return v219
 									} else {
-										v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4)))
+										v196 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4))
 										v197 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196)), 32, 8)))
 										if v197 == v190 {
 											v199 = F__mi_write_keypage(m, v22, v32, v192, v31)
@@ -2504,7 +2504,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 															m.G0 = v19 + int32(48)
 															return v219
 														} else {
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 															v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 															mBase = m.M
 															v216 = m.ExcPending
@@ -2524,9 +2524,9 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 												}
 											}
 										} else {
-											v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+											v203 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 											v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 592, 4)))
-											v205 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+											v205 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 											v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 100852, 4)))
 											v207 = F_my_pwrite(m, v204, v31, v205, v192, v206)
 											mBase = m.M
@@ -2550,7 +2550,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 															m.G0 = v19 + int32(48)
 															return v219
 														} else {
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 															v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 															mBase = m.M
 															v216 = m.ExcPending
@@ -2581,7 +2581,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 				if v73 != 0 {
 					return int32(0)
 				} else {
-					v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+					v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 56, 4)))
 					m.T0[v76].(func(*base.Module, int32, int32, int32))(m, v32, v74+v28, v19)
 					mBase = m.M
@@ -2593,16 +2593,16 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 						v82 = int32(base.Ui32(v79+v69) >> (uint(int32(8)) % 32))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v82)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v79)
-						v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v72 + v85
-						v88 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+						v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v72 + v85
+						v88 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 						if base.Ui32(v79) <= base.Ui32(v88) {
-							v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 6, 1))))
+							v94 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v32))+6)))
 							if v94&int32(40) == int32(0) {
-								v99 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 14, 2))))
+								v99 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+14)))
 								v172 = v99
 							} else {
-								v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 32, 4)))
+								v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32))
 								v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 20, 1))))
 								if v101 == int32(0) {
 									v158 = v100
@@ -2621,7 +2621,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 													v138 = int32(1)
 												} else {
 													v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-													v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+													v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 													v137 = v131 | v132<<(uint(int32(8))%32)
 													v138 = int32(3)
 												}
@@ -2644,7 +2644,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														v138 = int32(1)
 													} else {
 														v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-														v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+														v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 														v137 = v131 | v132<<(uint(int32(8))%32)
 														v138 = int32(3)
 													}
@@ -2676,17 +2676,17 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 								base.MemoryCopy(m, v30, l2, v172)
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = v62
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044)) = v62
 							v219 = int32(0)
 							m.G0 = v19 + int32(48)
 							return v219
 						} else {
-							v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v177)
+							v177 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+1)) = uint8(v177)
 							v181 = int32(base.Ui32(v177+v69) >> (uint(int32(8)) % 32))
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v181)
-							v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
-							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31)))) = uint8(v181)
+							v183 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
+							v184 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
 							v185 = v183 - v184
 							if v185 != 0 {
 								base.MemoryFill(m, v184+v31, int32(0), v185)
@@ -2706,7 +2706,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 									m.G0 = v19 + int32(48)
 									return v219
 								} else {
-									v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4)))
+									v196 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4))
 									v197 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196)), 32, 8)))
 									if v197 == v190 {
 										v199 = F__mi_write_keypage(m, v22, v32, v192, v31)
@@ -2727,7 +2727,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														m.G0 = v19 + int32(48)
 														return v219
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 														v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 														mBase = m.M
 														v216 = m.ExcPending
@@ -2747,9 +2747,9 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 											}
 										}
 									} else {
-										v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+										v203 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 										v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 592, 4)))
-										v205 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+										v205 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 										v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 100852, 4)))
 										v207 = F_my_pwrite(m, v204, v31, v205, v192, v206)
 										mBase = m.M
@@ -2773,7 +2773,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														m.G0 = v19 + int32(48)
 														return v219
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 														v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 														mBase = m.M
 														v216 = m.ExcPending
@@ -2798,11 +2798,11 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 		}
 	} else {
 		v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))))
-		v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
+		v55 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31)))))
 		v62 = v54 | v55<<(uint(int32(8))%32)&int32(32512)
 		v63 = v30
 		if v28 != 0 {
-			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			F__mi_kpointer(m, v22, v65, l3)
 			mBase = m.M
 			v67 = m.ExcPending
@@ -2817,7 +2817,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 				if v73 != 0 {
 					return int32(0)
 				} else {
-					v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+					v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 56, 4)))
 					m.T0[v76].(func(*base.Module, int32, int32, int32))(m, v32, v74+v28, v19)
 					mBase = m.M
@@ -2829,16 +2829,16 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 						v82 = int32(base.Ui32(v79+v69) >> (uint(int32(8)) % 32))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v82)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v79)
-						v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v72 + v85
-						v88 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+						v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v72 + v85
+						v88 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 						if base.Ui32(v79) <= base.Ui32(v88) {
-							v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 6, 1))))
+							v94 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v32))+6)))
 							if v94&int32(40) == int32(0) {
-								v99 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 14, 2))))
+								v99 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+14)))
 								v172 = v99
 							} else {
-								v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 32, 4)))
+								v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32))
 								v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 20, 1))))
 								if v101 == int32(0) {
 									v158 = v100
@@ -2857,7 +2857,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 													v138 = int32(1)
 												} else {
 													v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-													v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+													v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 													v137 = v131 | v132<<(uint(int32(8))%32)
 													v138 = int32(3)
 												}
@@ -2880,7 +2880,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														v138 = int32(1)
 													} else {
 														v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-														v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+														v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 														v137 = v131 | v132<<(uint(int32(8))%32)
 														v138 = int32(3)
 													}
@@ -2912,17 +2912,17 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 								base.MemoryCopy(m, v30, l2, v172)
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = v62
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044)) = v62
 							v219 = int32(0)
 							m.G0 = v19 + int32(48)
 							return v219
 						} else {
-							v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v177)
+							v177 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+1)) = uint8(v177)
 							v181 = int32(base.Ui32(v177+v69) >> (uint(int32(8)) % 32))
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v181)
-							v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
-							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31)))) = uint8(v181)
+							v183 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
+							v184 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
 							v185 = v183 - v184
 							if v185 != 0 {
 								base.MemoryFill(m, v184+v31, int32(0), v185)
@@ -2942,7 +2942,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 									m.G0 = v19 + int32(48)
 									return v219
 								} else {
-									v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4)))
+									v196 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4))
 									v197 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196)), 32, 8)))
 									if v197 == v190 {
 										v199 = F__mi_write_keypage(m, v22, v32, v192, v31)
@@ -2963,7 +2963,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														m.G0 = v19 + int32(48)
 														return v219
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 														v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 														mBase = m.M
 														v216 = m.ExcPending
@@ -2983,9 +2983,9 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 											}
 										}
 									} else {
-										v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+										v203 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 										v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 592, 4)))
-										v205 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+										v205 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 										v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 100852, 4)))
 										v207 = F_my_pwrite(m, v204, v31, v205, v192, v206)
 										mBase = m.M
@@ -3009,7 +3009,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 														m.G0 = v19 + int32(48)
 														return v219
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 														v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 														mBase = m.M
 														v216 = m.ExcPending
@@ -3040,7 +3040,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 			if v73 != 0 {
 				return int32(0)
 			} else {
-				v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 56, 4)))
 				m.T0[v76].(func(*base.Module, int32, int32, int32))(m, v32, v74+v28, v19)
 				mBase = m.M
@@ -3052,16 +3052,16 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 					v82 = int32(base.Ui32(v79+v69) >> (uint(int32(8)) % 32))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v82)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v79)
-					v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v72 + v85
-					v88 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+					v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v72 + v85
+					v88 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 					if base.Ui32(v79) <= base.Ui32(v88) {
-						v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 6, 1))))
+						v94 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v32))+6)))
 						if v94&int32(40) == int32(0) {
-							v99 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 14, 2))))
+							v99 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+14)))
 							v172 = v99
 						} else {
-							v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 32, 4)))
+							v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32))
 							v101 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 20, 1))))
 							if v101 == int32(0) {
 								v158 = v100
@@ -3080,7 +3080,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 												v138 = int32(1)
 											} else {
 												v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-												v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+												v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 												v137 = v131 | v132<<(uint(int32(8))%32)
 												v138 = int32(3)
 											}
@@ -3103,7 +3103,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 													v138 = int32(1)
 												} else {
 													v131 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 2, 1))))
-													v132 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 1, 1))))
+													v132 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v123))+1)))
 													v137 = v131 | v132<<(uint(int32(8))%32)
 													v138 = int32(3)
 												}
@@ -3135,17 +3135,17 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 							base.MemoryCopy(m, v30, l2, v172)
 						} else {
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = v62
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044)) = v62
 						v219 = int32(0)
 						m.G0 = v19 + int32(48)
 						return v219
 					} else {
-						v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 1, 1))) = uint8(v177)
+						v177 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31))+1)) = uint8(v177)
 						v181 = int32(base.Ui32(v177+v69) >> (uint(int32(8)) % 32))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))) = uint8(v181)
-						v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
-						v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v31)))) = uint8(v181)
+						v183 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
+						v184 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1044))
 						v185 = v183 - v184
 						if v185 != 0 {
 							base.MemoryFill(m, v184+v31, int32(0), v185)
@@ -3165,7 +3165,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 								m.G0 = v19 + int32(48)
 								return v219
 							} else {
-								v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4)))
+								v196 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4))
 								v197 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196)), 32, 8)))
 								if v197 == v190 {
 									v199 = F__mi_write_keypage(m, v22, v32, v192, v31)
@@ -3186,7 +3186,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 													m.G0 = v19 + int32(48)
 													return v219
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 													v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 													mBase = m.M
 													v216 = m.ExcPending
@@ -3206,9 +3206,9 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 										}
 									}
 								} else {
-									v203 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
+									v203 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))))
 									v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 592, 4)))
-									v205 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 10, 2))))
+									v205 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+10)))
 									v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 100852, 4)))
 									v207 = F_my_pwrite(m, v204, v31, v205, v192, v206)
 									mBase = m.M
@@ -3232,7 +3232,7 @@ func F_sort_insert_key_1(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64)
 													m.G0 = v19 + int32(48)
 													return v219
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1048, 4))) = int32(0)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1048)) = int32(0)
 													v215 = F_sort_insert_key_1(m, l0, l1, l2, l3)
 													mBase = m.M
 													v216 = m.ExcPending
@@ -3276,7 +3276,7 @@ func F_write_merge_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 	var v25 int32
 	_ = v25
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 44, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+40))
 	v9 = l3 * base.I32_wrap_i64(l4)
 	if base.Ui32(v7+v9) <= base.Ui32(v6) {
 		v12 = int32(0)
@@ -3288,8 +3288,8 @@ func F_write_merge_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 				base.MemoryCopy(m, v7, l2, v9)
 			} else {
 			}
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4))) = v16 + v9
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+40))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+40)) = v16 + v9
 			return int32(0)
 		}
 	} else {

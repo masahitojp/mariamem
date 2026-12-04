@@ -24,7 +24,7 @@ func F_my_casedn_str_8bit(m *base.Module, l0 int32) {
 		v11 = l0 + v9
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 1))))
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+v12)), 0, 1))))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 1))) = uint8(v14)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11)))) = uint8(v14)
 		if v14 != 0 {
 			v9 = v9 + int32(1)
 			continue
@@ -300,7 +300,7 @@ L29:
 	v115 = v101&int32(63) | int32(128)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1, 1))) = uint8(v115)
 	v120 = int32(base.Ui32(v101)>>(uint(int32(6))%32)) | int32(192)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 1))) = uint8(v120)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23)))) = uint8(v120)
 	v146 = int32(2)
 	goto L18
 L30:
@@ -318,9 +318,9 @@ L31:
 	v131 = v101&v128 | v130
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 2, 1))) = uint8(v131)
 	v136 = int32(base.Ui32(v101)>>(uint(int32(12))%32)) | int32(224)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 1))) = uint8(v136)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23)))) = uint8(v136)
 	v143 = int32(base.Ui32(v101)>>(uint(int32(6))%32))&v128 | v130
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1, 1))) = uint8(v143)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+1)) = uint8(v143)
 	v146 = int32(3)
 	goto L18
 L32:

@@ -14,8 +14,8 @@ from named_go_functions import function_body, resolve, restore_numeric_names
 # guest is not an alternate accepted identity. No fuzzy matching is permitted.
 GUEST_SHA256 = "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf"
 FUNCTIONS = {
-    "code/p3/p3_pure.go": ("Fn151", "f03105c90016291e796a16c25274ba2fc4324cbb0a4ac9a182e5c95aed576307"),
-    "code/p5/p5_pure.go": ("Fn521", "d209f70a2a58f8897dfbe5428463ae978b1a337dca4d2e243502ec30f2ee25db"),
+    "code/p3/p3_pure.go": ("Fn151", "50a4067f3646c041ada8b5daa9f0914a156daa47c73c320f7aa8e5f516057cb3"),
+    "code/p5/p5_pure.go": ("Fn521", "4de2487806073d04492b1e32a242f3259ef667872f0fffbf12670d56569ddb05"),
     "code/p8/p8_pure.go": ("Fn129", "8dde085a66cd7422bd9974506308d77fbdf3a6d4ebe386fb1b9b0649d203b707"),
 }
 

@@ -152,14 +152,14 @@ func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EE
 	var v203 int32
 	_ = v203
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v16 != v17 {
 		v184 = v16
 		v194 = int32(4)
 		v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v184-v194)), 0, 4))) = v196
-		v198 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v198 - v194
+		v198 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v198 - v194
 		return
 	} else {
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -175,19 +175,19 @@ func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EE
 					base.MemoryCopy(m, v33, v16, v32)
 				} else {
 				}
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				v37 = v36
 			} else {
 				v37 = v19
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v33
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v37 + v30
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v33
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v37 + v30
 			v184 = v33
 			v194 = int32(4)
 			v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v184-v194)), 0, 4))) = v196
-			v198 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v198 - v194
+			v198 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v198 - v194
 			return
 		} else {
 			v41 = int32(1)
@@ -313,10 +313,10 @@ func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EE
 							}
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v51 + v50
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v151
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v58
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v51
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v51 + v50
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v151
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v58
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v51
 					if v16 == int32(0) {
 						v184 = v58
 					} else {
@@ -332,14 +332,14 @@ func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEERNS_9allocatorIS4_EE
 						}
 						F_dlfree(m, v17)
 						mBase = m.M
-						v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v178 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v184 = v178
 					}
 					v194 = int32(4)
 					v196 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v184-v194)), 0, 4))) = v196
-					v198 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v198 - v194
+					v198 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v198 - v194
 					return
 				}
 			}

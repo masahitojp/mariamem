@@ -109,14 +109,14 @@ func F__ZNSt3__214__split_bufferIPPh12ut_allocatorIS2_Lb1EEE13emplace_frontIJRS2
 	var v187 int32
 	_ = v187
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v14 != v15 {
 		v174 = v14
 		v183 = int32(4)
 		v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174-v183)), 0, 4))) = v185
-		v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v187 - v183
+		v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v187 - v183
 		return
 	} else {
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
@@ -132,19 +132,19 @@ func F__ZNSt3__214__split_bufferIPPh12ut_allocatorIS2_Lb1EEE13emplace_frontIJRS2
 					base.MemoryCopy(m, v31, v14, v30)
 				} else {
 				}
-				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				v35 = v34
 			} else {
 				v35 = v17
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v31
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v35 + v28
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v31
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v35 + v28
 			v174 = v31
 			v183 = int32(4)
 			v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174-v183)), 0, 4))) = v185
-			v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v187 - v183
+			v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v187 - v183
 			return
 		} else {
 			v39 = int32(1)
@@ -161,8 +161,8 @@ func F__ZNSt3__214__split_bufferIPPh12ut_allocatorIS2_Lb1EEE13emplace_frontIJRS2
 			} else {
 				v51 = v44 + int32(3)
 				v54 = v45 + v51&int32(-4)
-				v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-				v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+				v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				if v55 == v56 {
 					v143 = v54
 				} else {
@@ -259,11 +259,11 @@ func F__ZNSt3__214__split_bufferIPPh12ut_allocatorIS2_Lb1EEE13emplace_frontIJRS2
 						}
 					}
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v45 + v44<<(uint(int32(2))%32)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v143
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v54
-				v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v45
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v45 + v44<<(uint(int32(2))%32)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v143
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v54
+				v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v45
 				if v153 == int32(0) {
 					v174 = v54
 				} else {
@@ -279,14 +279,14 @@ func F__ZNSt3__214__split_bufferIPPh12ut_allocatorIS2_Lb1EEE13emplace_frontIJRS2
 					}
 					F_dlfree(m, v153)
 					mBase = m.M
-					v169 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+					v169 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 					v174 = v169
 				}
 				v183 = int32(4)
 				v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174-v183)), 0, 4))) = v185
-				v187 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v187 - v183
+				v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v187 - v183
 				return
 			}
 		}

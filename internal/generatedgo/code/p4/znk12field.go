@@ -45,7 +45,7 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 			return v31
 		}
 	} else {
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 		if v6 == int32(0) {
 			v25 = F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m, l0)
 			mBase = m.M
@@ -80,7 +80,7 @@ func F__ZNK12Field_string12type_handlerEv(m *base.Module, l0 int32) int32 {
 					return v31
 				}
 			} else {
-				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+				v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 				if base.Ui32(v15) < base.Ui32(int32(4)) {
 					v25 = F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m, l0)
 					mBase = m.M

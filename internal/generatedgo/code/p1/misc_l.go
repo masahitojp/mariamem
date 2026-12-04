@@ -191,7 +191,7 @@ func F_longest_match(m *base.Module, l0 int32, l1 int32) int32 {
 	var v234 int32
 	_ = v234
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 124, 4)))
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
 	if base.Ui32(v23) < base.Ui32(v24) {
 		goto L1
@@ -208,8 +208,8 @@ L2:
 	goto L3
 L3:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 	v31 = v27 - v28 + int32(262)
 	if base.Ui32(v31) <= base.Ui32(v27) {
 		goto L4
@@ -227,7 +227,7 @@ L5:
 L6:
 	;
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116))
 	if base.Ui32(v35) < base.Ui32(v36) {
 		goto L7
 	} else {
@@ -243,13 +243,13 @@ L8:
 	goto L9
 L9:
 	;
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+	v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 	v40 = v39 + v27
 	v43 = v23 + v40
 	v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 0, 1))))
 	v47 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43-int32(1))), 0, 1))))
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+	v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64))
 	v51 = l1
 	v55 = v23
 	v60 = v26
@@ -459,7 +459,7 @@ L31:
 	goto L30
 L32:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v51
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112)) = v51
 	if v38 <= v177 {
 		goto L33
 	} else {

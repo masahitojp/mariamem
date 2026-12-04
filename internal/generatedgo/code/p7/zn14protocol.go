@@ -45,30 +45,30 @@ func F__ZN14Protocol_local14net_store_dataEPKhm(m *base.Module, l0 int32, l1 int
 	} else {
 		if v8 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = l2
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v8 + int32(4)
 			if l2 != 0 {
-				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4)))
+				v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420))
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
 				base.MemoryCopy(m, v18, l1, l2)
 			} else {
 			}
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420))
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 			v23 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21+l2)), 0, 1))) = uint8(v23)
-			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 424, 4)))
+			v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+424))
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 32, 4)))
 			if base.Ui32(v26) < base.Ui32(l2) {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 32, 4))) = l2
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 424, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+32)) = l2
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+424))
 				v30 = v29
 			} else {
 				v30 = v25
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 424, 4))) = v30 + int32(84)
-			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 420, 4))) = v34 + int32(4)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+424)) = v30 + int32(84)
+			v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+420)) = v34 + int32(4)
 		} else {
 		}
 		return base.B2i32(v8 == int32(0))

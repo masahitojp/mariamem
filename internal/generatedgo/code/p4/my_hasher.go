@@ -27,7 +27,7 @@ func F_my_hasher_base31_hash_str(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		for {
 			v11 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 1))))
 			v14 = v11 + v10*int64(31)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v14
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v14
 			v17 = v8 + int32(1)
 			if base.Ui32(v17) < base.Ui32(l1+l2) {
 				v8 = v17
@@ -59,11 +59,11 @@ func F_my_hasher_xxh3(m *base.Module, l0 int32) {
 	_ = v32
 	v2 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v2
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(11804)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = int32(11796)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(11805)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(11806)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int32(11796)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(11805)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(11806)
 	v18 = F___wrap_malloc(m, int32(640))
 	mBase = m.M
 	v19 = m.ExcPending
@@ -74,7 +74,7 @@ func F_my_hasher_xxh3(m *base.Module, l0 int32) {
 			v23 = int32(64) - v18&int32(63)
 			v24 = v18 + v23
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 560, 4))) = int32(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 544, 8))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+544)) = int64(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24-int32(1))), 0, 1))) = uint8(v23)
 			v32 = v24
 		} else {

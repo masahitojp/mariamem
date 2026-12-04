@@ -220,16 +220,16 @@ func F_bitmap_copy(m *base.Module, l0 int32, l1 int32) {
 		}
 	}
 	if base.Ui32(v25) <= base.Ui32(v20) {
-		v128 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
+		v128 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 		v129 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119)), 0, 8)))
 		v130 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 0, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 0, 8))) = v128&(v129^v130) ^ v129
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v116)))) = v128&(v129^v130) ^ v129
 	} else {
 	}
-	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v137 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 0, 8)))
-	v138 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 0, 8))) = v137 & (v138 ^ int64(-1))
+	v138 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v136)))) = v137 & (v138 ^ int64(-1))
 	return
 }
 func F_bitmap_union(m *base.Module, l0 int32, l1 int32) {
@@ -371,7 +371,7 @@ func F_bitmap_union(m *base.Module, l0 int32, l1 int32) {
 			for {
 				v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
 				v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8))) = v111 | v112
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v102)))) = v111 | v112
 				v115 = int32(8)
 				v116 = v101 + v115
 				v118 = v102 + v115
@@ -402,7 +402,7 @@ func F_bitmap_union(m *base.Module, l0 int32, l1 int32) {
 				for {
 					v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
 					v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8))) = v111 | v112
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v102)))) = v111 | v112
 					v115 = int32(8)
 					v116 = v101 + v115
 					v118 = v102 + v115
@@ -453,7 +453,7 @@ func F_bitmap_union(m *base.Module, l0 int32, l1 int32) {
 					for {
 						v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
 						v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 0, 8)))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8))) = v111 | v112
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v102)))) = v111 | v112
 						v115 = int32(8)
 						v116 = v101 + v115
 						v118 = v102 + v115
@@ -485,6 +485,6 @@ func F_bitmap_union(m *base.Module, l0 int32, l1 int32) {
 	} else {
 		v142 = v137
 	}
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 8))) = v130 | v131&v142
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v121)))) = v130 | v131&v142
 	return
 }

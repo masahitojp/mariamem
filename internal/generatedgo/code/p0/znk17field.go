@@ -42,12 +42,12 @@ func F__ZNK17Field_new_decimal8is_equalERK17Column_definition(m *base.Module, l0
 			if base.Ui32(v9&v14) < base.Ui32(v10&v14) {
 				v25 = v3
 			} else {
-				v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
-				v20 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))))
+				v19 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				v20 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+92)))
 				if v19 != v20 {
 					v25 = v3
 				} else {
-					v22 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 2))))
+					v22 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+32)))
 					v23 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
 					v25 = base.B2i32(v22 == v23)
 				}

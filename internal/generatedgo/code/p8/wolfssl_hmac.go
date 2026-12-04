@@ -79,13 +79,13 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 			base.MemoryCopy(m, l0+int32(556), l1+int32(224), v14)
 			base.MemoryCopy(m, l0+int32(684), l1+int32(352), v14)
 			v22 = int32(0)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 544, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+544))
 			v26 = F_wc_HmacInit(m, l0, v24, v22)
 			mBase = m.M
 			if v26 != 0 {
 				v71 = v22
 			} else {
-				v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
+				v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
 				switch v27 - int32(3) {
 				case 0:
 					v30 = F_wc_Md5Copy(m, l1, l0)
@@ -104,11 +104,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				case 1:
@@ -128,11 +128,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				case 2:
@@ -152,11 +152,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				case 3:
@@ -176,11 +176,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				case 4:
@@ -200,11 +200,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				case 5:
@@ -224,11 +224,11 @@ func F_wolfSSL_HMAC_CTX_copy(m *base.Module, l0 int32, l1 int32) int32 {
 						v57 = int32(496)
 						v61 = int32(480)
 						v50, v50__h, v54, v54__h, v58, v58__h, v62, v62__h = base.Simd_p_fx19(m, l1, v49, l0, v53, v57, v61)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 544, 4))) = v24
-						v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 548, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 548, 1))) = uint8(v66)
-						v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 549, 1))))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 549, 1))) = uint8(v68)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+544)) = v24
+						v66 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+548)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+548)) = uint8(v66)
+						v68 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+549)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+549)) = uint8(v68)
 						v71 = int32(1)
 					}
 				default:

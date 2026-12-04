@@ -331,17 +331,17 @@ L31:
 L32:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 20, 4))) = int32(0)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 12, 8))) = int64(16)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 0, 4))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 8, 4))) = v126
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 4, 4))) = v126
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v126))+12)) = int64(16)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v126)))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v126))+8)) = v126
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v126))+4)) = v126
 	goto L34
 L33:
 	;
 	goto L34
 L34:
 	;
-	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
+	v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12))
 	v138 = F__Z23ind_create_graph_createP12dict_index_tPKcP16mem_block_info_t16fil_encryption_tjPK16dict_add_v_col_t(m, l0, v136, v126, l3, l4, int32(0))
 	mBase = m.M
 	v139 = m.ExcPending
@@ -365,8 +365,8 @@ L36:
 	v144 = v141 + int32(4)
 	v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v144)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v145)), 76, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v145)), 44, 4))) = int32(1)
-	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v145)), 56, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v145))+44)) = int32(1)
+	v150 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v145))+56))
 	if v150 != 0 {
 		goto L38
 	} else {
@@ -382,9 +382,9 @@ L37:
 L38:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v150)), 44, 4))) = int32(1)
-	v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v150)), 4, 4)))
+	v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v150))+4))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v150)), 52, 4))) = v153
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v150)), 48, 4))) = v150
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v150))+48)) = v150
 	goto L40
 L39:
 	;
@@ -406,7 +406,7 @@ L42:
 	;
 	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v138)), 36, 4)))
 	v160 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1496, 4)))
-	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v144)), 0, 4)))
+	v161 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v144))))
 	F__Z14que_graph_freeP10que_fork_t(m, v161)
 	mBase = m.M
 	v163 = m.ExcPending
@@ -425,7 +425,7 @@ L43:
 	}
 L44:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953159)
 	v212 = v173
 	goto L2
 L45:
@@ -440,7 +440,7 @@ L45:
 	}
 L46:
 	;
-	v170 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 8)))
+	v170 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v19))))
 	v171 = F__Z23fts_create_index_tablesP5trx_tPK12dict_index_ty(m, l1, v159, v170)
 	mBase = m.M
 	v172 = m.ExcPending
@@ -475,7 +475,7 @@ L49:
 	}
 L50:
 	;
-	v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+	v188 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 	v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v188)), 32, 4)))
 	v197 = int32(base.Ui32(int32(base.Ui32(v189)>>(uint(int32(10))%32))&int32(1023)+int32(7)) >> (uint(int32(3)) % 32))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v188)), 36, 1))) = uint8(v197)
@@ -497,7 +497,7 @@ L51:
 	}
 L52:
 	;
-	v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+	v204 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 	F__Z28dict_index_remove_from_cacheP12dict_table_tP12dict_index_t(m, v19, v204)
 	mBase = m.M
 	v206 = m.ExcPending
@@ -596,7 +596,7 @@ func F__Z26row_vers_build_clust_v_colP8dtuple_tP12dict_index_tS2_P16mem_block_in
 	goto L1
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+24)) = int32(0)
 	v25, v25__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v16, int32(8), v25, v25__h)
 	goto L2
@@ -627,7 +627,7 @@ L4:
 	}
 L5:
 	;
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 	if v34 != 0 {
 		goto L6
 	} else {
@@ -688,7 +688,7 @@ L16:
 	goto L17
 L17:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+24))
 	if v84 == int32(0) {
 		goto L28
 	} else {
@@ -699,7 +699,7 @@ L18:
 	goto L19
 L19:
 	;
-	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 28, 4)))
+	v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+28))
 	v74 = int32(0)
 	v78 = F__Z27innobase_get_computed_valueP8dtuple_tPK12dict_v_col_tPK12dict_index_tPP16mem_block_info_tS8_PK12dict_field_tP3THDP5TABLEPhPK12dict_table_tPK5upd_tb(m, l0, v67, l1, v29, l3, v74, v73, v38, v74, v74, v74)
 	mBase = m.M
@@ -750,7 +750,7 @@ L28:
 	return v60
 L29:
 	;
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+	v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 	if v87 != 0 {
 		goto L30
 	} else {
@@ -780,7 +780,7 @@ L32:
 	}
 L33:
 	;
-	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4)))
+	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+24))
 	v93 = v92
 	goto L32
 L34:

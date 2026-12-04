@@ -28,15 +28,15 @@ func F__ZN9Field_bit17move_field_offsetEl(m *base.Module, l0 int32, l1 int32) {
 	var v10 int32
 	_ = v10
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v4 + l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v4 + l1
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	if v7 != 0 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = l1 + v7
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l1 + v7
 	} else {
 	}
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
 	if v10 != 0 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = l1 + v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136)) = l1 + v10
 	} else {
 	}
 	return
@@ -189,7 +189,7 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 	if base.Ui64(l1) <= base.Ui64(v21) {
 		v55 = l1
 		v57 = int32(0)
-		v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 		switch v60 - int32(1) {
 		case 0:
@@ -209,7 +209,7 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 		m.G0 = v10 + int32(16)
 		return v57
 	} else {
-		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 		if v23 != 0 {
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 32, 4)))
 			v29 = v24
@@ -223,7 +223,7 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 		if v31 < int32(2) {
 			v55 = v30
 			v57 = int32(1)
-			v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 			switch v60 - int32(1) {
 			case 0:
@@ -243,17 +243,17 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 			m.G0 = v10 + int32(16)
 			return v57
 		} else {
-			v35 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 10072, 8)))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 10072, 8))) = v35 + int64(1)
-			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 2516, 4)))
+			v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[621])))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[621]))) = v35 + int64(1)
+			v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+2516))
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4)))
 			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 1060, 4)))
-			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 16248, 4)))
 			v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 688, 4)))
 			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 64, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v45
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v42
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v42
 			v48 = int32(1)
 			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v29, v48, int32(1265), v41, v10)
 			mBase = m.M
@@ -263,7 +263,7 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 			} else {
 				v55 = v30
 				v57 = v48
-				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 				switch v60 - int32(1) {
 				case 0:

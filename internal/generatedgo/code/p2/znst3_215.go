@@ -56,11 +56,11 @@ func F__ZNSt3__215__time_get_tempIcED0Ev(m *base.Module, l0 int32) {
 		mBase = m.M
 	} else {
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16502260)
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16502260)
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v27 == int32(0) {
 	} else {
-		v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 1))))
+		v30 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+12)))
 		if v30&int32(1) == int32(0) {
 		} else {
 			if v27 == int32(0) {

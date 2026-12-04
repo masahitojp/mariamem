@@ -97,7 +97,7 @@ func F_logger_resize_buffer(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 688, 4)))
 	if v12 != 0 {
-		v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 680, 8)))
+		v13 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+680))
 		v14 = base.I64_extend_i32_u(v11)
 		if base.Ui64(v13) < base.Ui64(v14) {
 			v16 = v13
@@ -113,13 +113,13 @@ func F_logger_resize_buffer(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase = m.M
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4)))
 	if v24 == int32(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4))) = v18
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+696)) = v18
 		if v18 == int32(0) {
 			v41 = F___pthread_mutex_unlock(m, v22)
 			mBase = m.M
 			return int32(0)
 		} else {
-			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v48 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
 			v51 = F_init_io_cache_ext(m, l0+int32(8), v46, v18, int32(2), v48, int32(0), int32(20))
 			mBase = m.M
@@ -140,13 +140,13 @@ func F_logger_resize_buffer(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(0)
 		} else {
 			if v29 == int32(0) {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4))) = v18
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+696)) = v18
 				if v18 == int32(0) {
 					v41 = F___pthread_mutex_unlock(m, v22)
 					mBase = m.M
 					return int32(0)
 				} else {
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v48 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
 					v51 = F_init_io_cache_ext(m, l0+int32(8), v46, v18, int32(2), v48, int32(0), int32(20))
 					mBase = m.M
@@ -225,8 +225,8 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	if v9 == int32(0) {
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4)))
 		if v31 != 0 {
-			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
+			v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
 			if base.Ui32(v33+l2) <= base.Ui32(v32) {
 				if l2 == int32(0) {
 					v51 = l2
@@ -235,12 +235,12 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						base.MemoryCopy(m, v33, l1, l2)
 					} else {
 					}
-					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v39 + l2
+					v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v39 + l2
 					v51 = l2
 				}
 				v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 				v56 = F___pthread_mutex_unlock(m, v7)
 				mBase = m.M
 				return v51
@@ -257,14 +257,14 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v51 = l2
 					}
 					v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 					v56 = F___pthread_mutex_unlock(m, v7)
 					mBase = m.M
 					return v51
 				}
 			}
 		} else {
-			v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v49 = F_my_write(m, v47, l1, l2, int32(0))
 			mBase = m.M
 			v50 = m.ExcPending
@@ -273,7 +273,7 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				v51 = v49
 				v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 				v56 = F___pthread_mutex_unlock(m, v7)
 				mBase = m.M
 				return v51
@@ -281,12 +281,12 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		}
 	} else {
 		v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-		v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 680, 8)))
+		v13 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+680))
 		if base.Ui64(v12) < base.Ui64(v13) {
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4)))
 			if v31 != 0 {
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+				v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
 				if base.Ui32(v33+l2) <= base.Ui32(v32) {
 					if l2 == int32(0) {
 						v51 = l2
@@ -295,12 +295,12 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							base.MemoryCopy(m, v33, l1, l2)
 						} else {
 						}
-						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v39 + l2
+						v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v39 + l2
 						v51 = l2
 					}
 					v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 					v56 = F___pthread_mutex_unlock(m, v7)
 					mBase = m.M
 					return v51
@@ -317,14 +317,14 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v51 = l2
 						}
 						v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 						v56 = F___pthread_mutex_unlock(m, v7)
 						mBase = m.M
 						return v51
 					}
 				}
 			} else {
-				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v49 = F_my_write(m, v47, l1, l2, int32(0))
 				mBase = m.M
 				v50 = m.ExcPending
@@ -333,7 +333,7 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				} else {
 					v51 = v49
 					v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 					v56 = F___pthread_mutex_unlock(m, v7)
 					mBase = m.M
 					return v51
@@ -349,8 +349,8 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v15 == int32(0) {
 					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 696, 4)))
 					if v31 != 0 {
-						v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
+						v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+						v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
 						if base.Ui32(v33+l2) <= base.Ui32(v32) {
 							if l2 == int32(0) {
 								v51 = l2
@@ -359,12 +359,12 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									base.MemoryCopy(m, v33, l1, l2)
 								} else {
 								}
-								v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v39 + l2
+								v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v39 + l2
 								v51 = l2
 							}
 							v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 							v56 = F___pthread_mutex_unlock(m, v7)
 							mBase = m.M
 							return v51
@@ -381,14 +381,14 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v51 = l2
 								}
 								v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 								v56 = F___pthread_mutex_unlock(m, v7)
 								mBase = m.M
 								return v51
 							}
 						}
 					} else {
-						v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v49 = F_my_write(m, v47, l1, l2, int32(0))
 						mBase = m.M
 						v50 = m.ExcPending
@@ -397,7 +397,7 @@ func F_logger_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						} else {
 							v51 = v49
 							v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8)))
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 728, 8))) = v52 + base.I64_extend_i32_s(v51)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+728)) = v52 + base.I64_extend_i32_s(v51)
 							v56 = F___pthread_mutex_unlock(m, v7)
 							mBase = m.M
 							return v51

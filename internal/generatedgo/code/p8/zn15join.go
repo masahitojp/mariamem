@@ -55,13 +55,13 @@ func F__ZN15JOIN_CACHE_BNLH4initEb(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(1)
 		} else {
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4)))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = v28
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(16944516)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v27
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(16944516)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v27
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 648, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = v33
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 164, 4))) = v11
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12)) = v33
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+164)) = v11
 			v36 = F__ZN17JOIN_CACHE_HASHED4initEb(m, l0, l1)
 			mBase = m.M
 			v37 = m.ExcPending

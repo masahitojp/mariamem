@@ -154,7 +154,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 		m.G0 = v10 + int32(80)
 		return v147
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 92, 4)))
 		v19 = m.T0[v18].(func(*base.Module, int32) int32)(m, v15)
 		mBase = m.M
@@ -177,7 +177,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 					v36 = int32(0)
 				}
 				if v36 != 0 {
-					v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+					v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4)))
 					v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4)))
 					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 148, 4)))
@@ -187,12 +187,12 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 					if v55 != 0 {
 						return float64(0)
 					} else {
-						v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+						v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 						v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 0, 4)))
 						v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 74, 1))))
 						if v58 == int32(1) {
 							v61 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 74, 1))) = uint8(v61)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57))+74)) = uint8(v61)
 							v147 = v6
 							m.G0 = v10 + int32(80)
 							return v147
@@ -200,7 +200,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 							v64 = v54 + int32(4)
 							v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 8, 4)))
 							if v65 == int32(0) {
-								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 4, 4)))
+								v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+4))
 								if v68 != 0 {
 									v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 12, 4)))
 									if v69 != 0 {
@@ -208,7 +208,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 										v75 = int32(0)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 										v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 										m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 										mBase = m.M
@@ -219,7 +219,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 											v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 											F_my_error(m, int32(1411), int32(0), v10+int32(16))
 											mBase = m.M
 											v95 = m.ExcPending
@@ -246,7 +246,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 											}
 											v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 											m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 											mBase = m.M
@@ -257,7 +257,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 												F_my_error(m, int32(1411), int32(0), v10+int32(16))
 												mBase = m.M
 												v95 = m.ExcPending
@@ -286,7 +286,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 										}
 										v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-										v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 										m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 										mBase = m.M
@@ -297,7 +297,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 											v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 											F_my_error(m, int32(1411), int32(0), v10+int32(16))
 											mBase = m.M
 											v95 = m.ExcPending
@@ -314,12 +314,12 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 							} else {
 								v96 = int64(0)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 8))) = v96
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 8))) = v96
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v96
 								v104 = F__ZN28Item_func_latlongfromgeohash14decode_geohashEP6StringPdS2_(m, v54, v10-int32(-64), v10+int32(56))
 								mBase = m.M
 								if v104 != 0 {
-									v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 8, 4)))
-									v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 4, 4)))
+									v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+8))
+									v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+4))
 									if v106 != 0 {
 										v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 12, 4)))
 										if base.Ui32(v105) < base.Ui32(v107) {
@@ -327,7 +327,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											v116 = int32(0)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 											v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-											v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 											m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 											mBase = m.M
@@ -335,10 +335,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											if v125 != 0 {
 												return float64(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 												v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 												F_my_error(m, int32(1411), int32(0), v10+int32(32))
 												mBase = m.M
 												v136 = m.ExcPending
@@ -365,7 +365,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 												}
 												v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-												v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 												m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 												mBase = m.M
@@ -373,10 +373,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												if v125 != 0 {
 													return float64(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 													v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 													F_my_error(m, int32(1411), int32(0), v10+int32(32))
 													mBase = m.M
 													v136 = m.ExcPending
@@ -405,7 +405,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 											}
 											v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-											v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 											m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 											mBase = m.M
@@ -413,10 +413,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											if v125 != 0 {
 												return float64(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 												v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 												F_my_error(m, int32(1411), int32(0), v10+int32(32))
 												mBase = m.M
 												v136 = m.ExcPending
@@ -432,13 +432,13 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 									}
 								} else {
 									v137 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 74, 1))) = uint8(v137)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+74)) = uint8(v137)
 									v139 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 1))))
 									if v139 == int32(1) {
-										v142 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 8)))
+										v142 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+56))
 										v147 = v142
 									} else {
-										v143 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 8)))
+										v143 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+64))
 										v147 = v143
 									}
 									m.G0 = v10 + int32(80)
@@ -450,7 +450,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 				} else {
 					switch v25 - int32(6) {
 					case 0, 9:
-						v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+						v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4)))
 						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4)))
 						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 148, 4)))
@@ -460,12 +460,12 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 						if v55 != 0 {
 							return float64(0)
 						} else {
-							v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+							v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 							v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 0, 4)))
 							v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 74, 1))))
 							if v58 == int32(1) {
 								v61 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 74, 1))) = uint8(v61)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57))+74)) = uint8(v61)
 								v147 = v6
 								m.G0 = v10 + int32(80)
 								return v147
@@ -473,7 +473,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 								v64 = v54 + int32(4)
 								v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 8, 4)))
 								if v65 == int32(0) {
-									v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 4, 4)))
+									v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+4))
 									if v68 != 0 {
 										v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 12, 4)))
 										if v69 != 0 {
@@ -481,7 +481,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 											v75 = int32(0)
 											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 											v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 											m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 											mBase = m.M
@@ -492,7 +492,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 												F_my_error(m, int32(1411), int32(0), v10+int32(16))
 												mBase = m.M
 												v95 = m.ExcPending
@@ -519,7 +519,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 												}
 												v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 												m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 												mBase = m.M
@@ -530,7 +530,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 													v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 													F_my_error(m, int32(1411), int32(0), v10+int32(16))
 													mBase = m.M
 													v95 = m.ExcPending
@@ -559,7 +559,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 1))) = uint8(v75)
 											}
 											v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-											v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 860, 4)))
 											m.T0[v82].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 											mBase = m.M
@@ -570,7 +570,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8592095)
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 20, 4))) = v78
 												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4))) = v88
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v88
 												F_my_error(m, int32(1411), int32(0), v10+int32(16))
 												mBase = m.M
 												v95 = m.ExcPending
@@ -587,12 +587,12 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 								} else {
 									v96 = int64(0)
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 8))) = v96
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 8))) = v96
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v96
 									v104 = F__ZN28Item_func_latlongfromgeohash14decode_geohashEP6StringPdS2_(m, v54, v10-int32(-64), v10+int32(56))
 									mBase = m.M
 									if v104 != 0 {
-										v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 8, 4)))
-										v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 4, 4)))
+										v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+8))
+										v106 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+4))
 										if v106 != 0 {
 											v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 12, 4)))
 											if base.Ui32(v105) < base.Ui32(v107) {
@@ -600,7 +600,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												v116 = int32(0)
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 												v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-												v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 												m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 												mBase = m.M
@@ -608,10 +608,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												if v125 != 0 {
 													return float64(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 													v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 													F_my_error(m, int32(1411), int32(0), v10+int32(32))
 													mBase = m.M
 													v136 = m.ExcPending
@@ -638,7 +638,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 													}
 													v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-													v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+													v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 													v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 													m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 													mBase = m.M
@@ -646,10 +646,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 													if v125 != 0 {
 														return float64(0)
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 														v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 														F_my_error(m, int32(1411), int32(0), v10+int32(32))
 														mBase = m.M
 														v136 = m.ExcPending
@@ -678,7 +678,7 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105+v114)), 0, 1))) = uint8(v116)
 												}
 												v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 0, 4)))
-												v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 860, 4)))
 												m.T0[v123].(func(*base.Module, int32, int32))(m, v10+int32(72), l0)
 												mBase = m.M
@@ -686,10 +686,10 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 												if v125 != 0 {
 													return float64(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = int32(8592095)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 36, 4))) = v119
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8592095)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v119
 													v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 72, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 4))) = v129
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v129
 													F_my_error(m, int32(1411), int32(0), v10+int32(32))
 													mBase = m.M
 													v136 = m.ExcPending
@@ -705,13 +705,13 @@ func F__ZN28Item_func_latlongfromgeohash8val_realEv(m *base.Module, l0 int32) fl
 										}
 									} else {
 										v137 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 74, 1))) = uint8(v137)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+74)) = uint8(v137)
 										v139 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 1))))
 										if v139 == int32(1) {
-											v142 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 56, 8)))
+											v142 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+56))
 											v147 = v142
 										} else {
-											v143 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 64, 8)))
+											v143 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v10))+64))
 											v147 = v143
 										}
 										m.G0 = v10 + int32(80)

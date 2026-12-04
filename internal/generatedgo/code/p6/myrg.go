@@ -37,8 +37,8 @@ func F_myrg_reset(m *base.Module, l0 int32) int32 {
 	v2 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v2
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 1))) = uint8(v2)
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v9
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v9
 	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 69, 1))))
 	if v11 == v2 {
 		v31 = v2
@@ -51,7 +51,7 @@ L1:
 	return v31
 L2:
 	;
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v9 == v14 {
 		v31 = v2
 		goto L1
@@ -99,7 +99,7 @@ L9:
 L10:
 	;
 	v27 = v18 + int32(16)
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if v27 != v28 {
 		v17 = v25
 		v18 = v27

@@ -209,7 +209,10 @@ def main():
         from runtime_crc32c import apply as crc32c, reference_source
         if str(target.relative_to(out)) == crc_path:
             (out/'code/p4').mkdir(parents=True, exist_ok=True)
-            (out/'code/p4/crc32c_reference_test.go').write_text(reference_source(text, locations))
+            crc_pkg = Path(crc_path).parts[1]
+            consts_file = src/'generated'/crc_pkg/f'{crc_pkg}.go'
+            consts_src = consts_file.read_text() if consts_file.exists() else None
+            (out/'code/p4/crc32c_reference_test.go').write_text(reference_source(text, locations, consts_src))
         text = crc32c(str(target.relative_to(out)), text, locations)
         from runtime_entropy import apply as host_entropy
         text = host_entropy(target.relative_to(out).as_posix(), text)

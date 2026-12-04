@@ -279,7 +279,7 @@ L25:
 L26:
 	;
 	v112 = v107 + int32(4)
-	v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v113 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v114 = base.I32_rem_u_s(v112, v113)
 	if v114 != 0 {
 		goto L27

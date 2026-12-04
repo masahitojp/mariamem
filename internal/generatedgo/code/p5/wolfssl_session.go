@@ -184,7 +184,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 							if v28 != 0 {
 								v68 = v2
 							} else {
-								v29 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v29 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v30 = base.AtomicFence(m)
 								v37 = v20*int32(656) + int32(18973008) + v29*int32(216)
 								v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 108, 1))))
@@ -238,7 +238,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 				base.MemoryFill(m, v84, v90, int32(216))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84+int32(8))), 0, 4))) = int32(1)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 52, 4))) = v82
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 0, 8))) = int64(-4294967293)
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v84)))) = int64(-4294967293)
 				v104 = m.G0
 				v106 = v104 + int32(-64)
 				m.G0 = v106
@@ -256,11 +256,11 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 							if v115 != 0 {
 								v170 = v90
 							} else {
-								v116 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 2))))
+								v116 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v74)))))
 								if base.Ui32(int32(10)) < base.Ui32(v116) {
 									v164 = v90
 								} else {
-									v119 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 2, 2))))
+									v119 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v74))+2)))
 									if base.Ui32(int32(2)) < base.Ui32(v119) {
 										v164 = v90
 									} else {
@@ -270,7 +270,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 										if v124 != 0 {
 											v164 = v90
 										} else {
-											v125 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 2, 2))))
+											v125 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v74))+2)))
 											v126 = base.AtomicFence(m)
 											v133 = v116*int32(656) + int32(18973008) + v125*int32(216)
 											v134 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 108, 1))))
@@ -282,7 +282,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 												if v142 != 0 {
 													v159 = v90
 												} else {
-													v144 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 4, 4)))
+													v144 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v74))+4))
 													v145 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v106)), 0, 4)))
 													v151 = int32(8)
 													if v144 == int32(base.Ui32((v145^base.I32_rotr(v145, int32(16)))&int32(-16711936))>>(uint(v151)%32))^base.I32_rotr(v145, v151) {
@@ -325,11 +325,11 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 							if v191 != 0 {
 								v246 = v176
 							} else {
-								v192 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 0, 2))))
+								v192 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v84)))))
 								if base.Ui32(int32(10)) < base.Ui32(v192) {
 									v240 = v176
 								} else {
-									v195 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 2, 2))))
+									v195 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v84))+2)))
 									if base.Ui32(int32(2)) < base.Ui32(v195) {
 										v240 = v176
 									} else {
@@ -339,7 +339,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 										if v200 != 0 {
 											v240 = v176
 										} else {
-											v201 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 2, 2))))
+											v201 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v84))+2)))
 											v202 = base.AtomicFence(m)
 											v209 = v192*int32(656) + int32(18973008) + v201*int32(216)
 											v210 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209)), 108, 1))))
@@ -351,7 +351,7 @@ func F_wolfSSL_SESSION_dup(m *base.Module, l0 int32) int32 {
 												if v218 != 0 {
 													v235 = v176
 												} else {
-													v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 4, 4)))
+													v220 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+4))
 													v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 0, 4)))
 													v227 = int32(8)
 													if v220 == int32(base.Ui32((v221^base.I32_rotr(v221, int32(16)))&int32(-16711936))>>(uint(v227)%32))^base.I32_rotr(v221, v227) {
@@ -505,7 +505,7 @@ func F_wolfSSL_SESSION_get_id(m *base.Module, l0 int32, l1 int32) int32 {
 							if v28 != 0 {
 								v68 = v3
 							} else {
-								v29 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v29 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v30 = base.AtomicFence(m)
 								v37 = v20*int32(656) + int32(18973008) + v29*int32(216)
 								v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 108, 1))))

@@ -169,29 +169,29 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 			mBase = m.M
 			m.G0 = v73 + v72
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 12, 8))) = int64(20)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 4, 4))) = int32(20)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 0, 4))) = v37
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 8, 4))) = v43 + int32(32)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+4)) = int32(20)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v43)))) = v37
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+8)) = v43 + int32(32)
 			v97 = m.G0
 			v99 = v97 - int32(112)
 			m.G0 = v99
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v43
 			v104 = F_wc_InitSha(m, v99+int32(8))
 			mBase = m.M
-			v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v105 + int32(4)
+			v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v105 + int32(4)
 			v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 4)))
 			if v109 != 0 {
 				v111 = v105
 				v113 = v109
 				for {
 					v114 = int32(8)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v111 + v114
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v111 + v114
 					v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 					v120 = F_wc_ShaUpdate(m, v99+v114, v113, v119)
 					mBase = m.M
-					v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v121 + int32(4)
+					v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v121 + int32(4)
 					v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 4)))
 					if v125 != 0 {
 						v111 = v121
@@ -208,13 +208,13 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 			mBase = m.M
 			m.G0 = v99 + int32(112)
 			v138 = int32(0)
-			v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1015(m, v43, v9, v138)
+			v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1017(m, v43, v9, v138)
 			v145 = int32(16)
 			v146, v146__h = base.Simd_p_v128_load32_zero(m, v9, v145)
 			__sv1, __sv1__h = base.Simd_p_v128_xor(v144, v144__h, v146, v146__h)
 			base.Simd_p_v128_store32_lane(m, v9, v145, v138, __sv1, __sv1__h)
 			m.G0 = v43 + int32(96)
-			v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v155 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v156 = m.T0[v155].(func(*base.Module, int32, int32, int32) int32)(m, l0, v9, int32(20))
 			mBase = m.M
 			v157 = m.ExcPending
@@ -231,7 +231,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 			}
 		} else {
 			v161 = int32(0)
-			v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v165 = m.T0[v164].(func(*base.Module, int32, int32, int32) int32)(m, l0, v161, v161)
 			mBase = m.M
 			v166 = m.ExcPending
@@ -248,7 +248,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 			}
 		}
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v18 = m.T0[v17].(func(*base.Module, int32, int32) int32)(m, l0, v9+int32(28))
 		mBase = m.M
 		v21 = m.ExcPending
@@ -271,7 +271,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 					v30, v30__h = base.Simd_p_v128_load(m, v27, v29)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 922, 1))) = uint8(v29)
 					base.Simd_p_v128_store(m, l1, int32(902), v30, v30__h)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 918, 4))) = v28
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+918)) = v28
 					v37 = v27
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 632, 4)))
 					v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 1))))
@@ -306,29 +306,29 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 						mBase = m.M
 						m.G0 = v73 + v72
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 12, 8))) = int64(20)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 4, 4))) = int32(20)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 0, 4))) = v37
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 8, 4))) = v43 + int32(32)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+4)) = int32(20)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v43)))) = v37
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+8)) = v43 + int32(32)
 						v97 = m.G0
 						v99 = v97 - int32(112)
 						m.G0 = v99
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v43
 						v104 = F_wc_InitSha(m, v99+int32(8))
 						mBase = m.M
-						v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v105 + int32(4)
+						v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v105 + int32(4)
 						v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 0, 4)))
 						if v109 != 0 {
 							v111 = v105
 							v113 = v109
 							for {
 								v114 = int32(8)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v111 + v114
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v111 + v114
 								v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 								v120 = F_wc_ShaUpdate(m, v99+v114, v113, v119)
 								mBase = m.M
-								v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 108, 4))) = v121 + int32(4)
+								v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+108)) = v121 + int32(4)
 								v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 4)))
 								if v125 != 0 {
 									v111 = v121
@@ -345,13 +345,13 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 						mBase = m.M
 						m.G0 = v99 + int32(112)
 						v138 = int32(0)
-						v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1015(m, v43, v9, v138)
+						v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1017(m, v43, v9, v138)
 						v145 = int32(16)
 						v146, v146__h = base.Simd_p_v128_load32_zero(m, v9, v145)
 						__sv2, __sv2__h = base.Simd_p_v128_xor(v144, v144__h, v146, v146__h)
 						base.Simd_p_v128_store32_lane(m, v9, v145, v138, __sv2, __sv2__h)
 						m.G0 = v43 + int32(96)
-						v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v155 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v156 = m.T0[v155].(func(*base.Module, int32, int32, int32) int32)(m, l0, v9, int32(20))
 						mBase = m.M
 						v157 = m.ExcPending
@@ -368,7 +368,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 						}
 					} else {
 						v161 = int32(0)
-						v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v165 = m.T0[v164].(func(*base.Module, int32, int32, int32) int32)(m, l0, v161, v161)
 						mBase = m.M
 						v166 = m.ExcPending

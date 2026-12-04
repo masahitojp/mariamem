@@ -67,7 +67,7 @@ func F__ZNK12Field_string13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module
 	var v26 int32
 	_ = v26
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 88, 4)))
 	v10 = base.I32_div_u_s(l2, v9)
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 104, 4)))
@@ -83,7 +83,7 @@ func F__ZNK12Field_string13get_key_imageEPhjPKhN5Field9imagetypeE(m *base.Module
 		} else {
 		}
 		if base.Ui32(v13) < base.Ui32(l2) {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 100, 1))))
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 104, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 52, 4)))
@@ -120,7 +120,7 @@ func F__ZNK12Field_string3cmpEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int3
 	var v15 int32
 	_ = v15
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 88, 4)))
 	v8 = base.I32_div_u_s(v6, v7)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 108, 4)))

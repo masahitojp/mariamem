@@ -23,11 +23,11 @@ func F_vio_close(m *base.Module, l0 int32) int32 {
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4)))
 	if v3 != 0 {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 8))) = int64(12884901888)
-		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16019696, 0, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v8
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v8
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16019704, 0, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v11
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v11
 		v14 = F___wrap_close(m, v6)
 		mBase = m.M
 		if v14 != 0 {

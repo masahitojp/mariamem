@@ -57,10 +57,10 @@ func F__Z23dict_mem_foreign_createv(m *base.Module) int32 {
 			v25 = v16
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = int32(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 8))) = int64(16)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v9
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v9
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+12)) = int64(16)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v9
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v9
 			v25 = v9
 		}
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+int32(36))), 0, 4)))
@@ -85,7 +85,7 @@ func F__Z23dict_mem_foreign_createv(m *base.Module) int32 {
 				base.Simd_p_v128_store(m, v49, v46, v52, v52__h)
 				base.Simd_p_v128_store(m, v49, int32(20), v5, v5__h)
 				base.Simd_p_v128_store(m, v49, int32(4), v5, v5__h)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4))) = v9
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v49)))) = v9
 				return v49
 			}
 		} else {
@@ -100,7 +100,7 @@ func F__Z23dict_mem_foreign_createv(m *base.Module) int32 {
 			base.Simd_p_v128_store(m, v49, v46, v52, v52__h)
 			base.Simd_p_v128_store(m, v49, int32(20), v5, v5__h)
 			base.Simd_p_v128_store(m, v49, int32(4), v5, v5__h)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4))) = v9
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v49)))) = v9
 			return v49
 		}
 	}

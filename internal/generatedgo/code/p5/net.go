@@ -30,8 +30,8 @@ func F_net_flush(m *base.Module, l0 int32) int32 {
 		v18 = int32(0)
 		v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 1))))
 		if v19 != 0 {
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v20
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v20
 		} else {
 		}
 		return v18
@@ -42,13 +42,13 @@ func F_net_flush(m *base.Module, l0 int32) int32 {
 		if v12 != 0 {
 			return int32(0)
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v13
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v13
 			v18 = base.B2i32(v9 != int32(0))
 			v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 1))))
 			if v19 != 0 {
-				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v20
+				v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v20
 			} else {
 			}
 			return v18

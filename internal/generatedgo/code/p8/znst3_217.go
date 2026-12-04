@@ -78,7 +78,7 @@ func F__ZNSt3__217__assoc_sub_state4copyEv(m *base.Module, l0 int32) {
 	v9 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))) = uint8(v9)
 	v12 = l0 + int32(12)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v12
 	F__ZNSt3__25mutex4lockEv(m, v12)
 	mBase = m.M
 	v15 = m.ExcPending
@@ -100,7 +100,7 @@ L3:
 	}
 L4:
 	;
-	v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))))
+	v92 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+12)))
 	if v92 == int32(1) {
 		goto L31
 	} else {
@@ -127,8 +127,8 @@ L7:
 	}
 L8:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(0)
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(0)
+	v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v59 = F__ZNSt13exception_ptrD2Ev(m, v7+int32(4))
 	mBase = m.M
 	v60 = m.ExcPending
@@ -154,7 +154,7 @@ L11:
 	goto L12
 L12:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v16 & int32(-13)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v16 & int32(-13)
 	F__ZNSt3__25mutex6unlockEv(m, v12)
 	mBase = m.M
 	v42 = m.ExcPending
@@ -180,7 +180,7 @@ L14:
 	goto L8
 L15:
 	;
-	v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
+	v33 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+84)))
 	if v33&int32(4) == int32(0) {
 		goto L13
 	} else {
@@ -192,8 +192,8 @@ L16:
 L17:
 	;
 	v43 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 1))) = uint8(v43)
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = uint8(v43)
+	v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 12, 4)))
 	m.T0[v47].(func(*base.Module, int32))(m, l0)
 	mBase = m.M
@@ -220,7 +220,7 @@ L20:
 L21:
 	;
 	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(8))), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v65
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v65
 	F___cxa_increment_exception_refcount(m, v65)
 	mBase = m.M
 	goto L24
@@ -289,7 +289,7 @@ L30:
 	goto L29
 L31:
 	;
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
+	v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8))
 	F__ZNSt3__25mutex6unlockEv(m, v95)
 	mBase = m.M
 	v97 = m.ExcPending

@@ -53,7 +53,7 @@ func F_wc_ed25519_import_private_only(m *base.Module, l0 int32, l1 int32, l2 int
 				base.Simd_p_fx237(m, l0, l2)
 				v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 				v23 = v21 | int32(1)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v23)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v23)
 				if v21&int32(2) == v17 {
 					v48 = v17
 				} else {
@@ -62,9 +62,9 @@ func F_wc_ed25519_import_private_only(m *base.Module, l0 int32, l1 int32, l2 int
 					if v30 == int32(0) {
 						v48 = v17
 					} else {
-						v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
+						v33 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)))
 						v35 = v33 & int32(254)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v35)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v35)
 						v37 = base.AtomicFence(m)
 						v39 = l2 + int32(32)
 						v40, v40__h = 0x0, 0x0

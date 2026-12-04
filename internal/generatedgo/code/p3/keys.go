@@ -51,16 +51,16 @@ func F_StoreKeys(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		if v13 != int32(1) {
 			v20 = v9
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = int32(2)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = int32(2)
 			v20 = v10 + int32(56)
 		}
 	}
-	v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 507, 1))))
+	v21 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+507)))
 	if v21 == int32(2) {
 		v44 = l2 & int32(1)
 		v45 = int32(0)
 	} else {
-		v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 511, 1))))
+		v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+511)))
 		v30 = l2 & int32(1)
 		if v30 != 0 {
 			if v27 != 0 {
@@ -83,7 +83,7 @@ func F_StoreKeys(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			v45 = v32 + v27
 		}
 	}
-	v46 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 498, 2))))
+	v46 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+498)))
 	if v44 != 0 {
 		if v46 != 0 {
 			base.MemoryCopy(m, v20+int32(128), l1+v45, v46)
@@ -103,7 +103,7 @@ func F_StoreKeys(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	} else {
 		v60 = v52
 	}
-	v61 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 500, 2))))
+	v61 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+500)))
 	if v44 != 0 {
 		if v61 != 0 {
 			base.MemoryCopy(m, v20+int32(192), l1+v60, v61)
@@ -120,7 +120,7 @@ func F_StoreKeys(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			base.MemoryCopy(m, v20+int32(208), l1+v67, v61)
 		}
 	}
-	v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 507, 1))))
+	v76 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+507)))
 	if v76 == int32(2) {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 224, 8))) = int64(0)
 	} else {

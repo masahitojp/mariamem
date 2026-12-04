@@ -14,12 +14,12 @@ func F__ZN20sp_instr_jump_if_not15set_destinationEjj(m *base.Module, l0 int32, l
 	_ = v7
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
 	if l1 == v4 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = l2
 	} else {
 	}
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
 	if l1 == v7 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108)) = l2
 	} else {
 	}
 	return

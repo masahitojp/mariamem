@@ -32,7 +32,7 @@ func F__ZNSt3__210__function16__policy_invokerIF7dberr_tyN3st_4spanIKcEEEE11__ca
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 8))) = l1
 	v10 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 15, 1))) = uint8(v10)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v6))+15)) = uint8(v10)
 	v15 = v6 + int32(16)
 	F__ZNSt3__212__hash_tableINS_17__hash_value_typeIybEENS_22__unordered_map_hasherIyS2_NS_4hashIyEENS_8equal_toIyEELb1EEENS_21__unordered_map_equalIyS2_S7_S5_Lb1EEENS_9allocatorIS2_EEE25__emplace_unique_key_argsIyJRyRKbEEENS_4pairINS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEEbEERKT_DpOT0_(m, v6+int32(24), v8, v15, v15, v6+int32(15))
 	mBase = m.M
@@ -42,8 +42,8 @@ func F__ZNSt3__210__function16__policy_invokerIF7dberr_tyN3st_4spanIKcEEEE11__ca
 	} else {
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 1))))
 		if v24 == int32(0) {
-			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 8)))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
+			v27 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+16))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6)))) = v27
 			F__Z21sql_print_informationPKcz(m, int32(8426382), v6)
 			mBase = m.M
 			v31 = m.ExcPending

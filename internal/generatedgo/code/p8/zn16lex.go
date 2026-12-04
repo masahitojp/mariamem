@@ -45,24 +45,24 @@ func F__ZN16Lex_input_stream9get_tokenEjj(m *base.Module, l0 int32, l1 int32, l2
 	_ = v25
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
 	v6 = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v5 - v6
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v5 - v6
 	v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 1))))
 	if v9&v6 != 0 {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4))) = v12 - int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+48)) = v12 - int32(1)
 	} else {
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l3
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 20, 4)))
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 	v21 = F_strmake_root(m, v18, v19+l2, l3)
 	mBase = m.M
 	v22 = m.ExcPending
 	if v22 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v21
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v21
 		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 52, 4)))
 		v25 = v24 + l2
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 104, 4))) = v25

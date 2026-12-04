@@ -323,7 +323,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 				if v21 == int32(0) {
 					v171 = v2
 					v172 = int32(1)
-					v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+					v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 					if v12 != 0 {
 						v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 					} else {
@@ -347,25 +347,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 							return int32(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-							v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+							v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 							v206 = int32(27621132)
-							v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+							v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+							*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 							v211 = base.I32_div_u_s(v178, v205)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-							v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+							v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 							v217 = v199 + int32(12)
 							if v171 == int32(0) {
 								v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 							} else {
 							}
-							v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 							v460 = v223
 							v465 = v224
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 							v470 = v465
 							return v470
 						}
@@ -375,7 +375,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 					if v25 == int32(0) {
 						v171 = v2
 						v172 = int32(2)
-						v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+						v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 						if v12 != 0 {
 							v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 						} else {
@@ -399,25 +399,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 								return int32(0)
 							} else {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-								v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+								v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 								v206 = int32(27621132)
-								v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+								v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+								*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 								v211 = base.I32_div_u_s(v178, v205)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-								v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+								v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 								v217 = v199 + int32(12)
 								if v171 == int32(0) {
 									v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 								} else {
 								}
-								v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 								v460 = v223
 								v465 = v224
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 								v470 = v465
 								return v470
 							}
@@ -427,7 +427,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 						if v29 == int32(0) {
 							v171 = v2
 							v172 = int32(3)
-							v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+							v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 							if v12 != 0 {
 								v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 							} else {
@@ -451,25 +451,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 									return int32(0)
 								} else {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-									v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+									v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 									v206 = int32(27621132)
-									v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+									v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+									*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 									v211 = base.I32_div_u_s(v178, v205)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-									v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+									v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 									v217 = v199 + int32(12)
 									if v171 == int32(0) {
 										v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 									} else {
 									}
-									v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+									v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 									v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 									v460 = v223
 									v465 = v224
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 									v470 = v465
 									return v470
 								}
@@ -479,7 +479,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 							if v33 == int32(0) {
 								v171 = v2
 								v172 = int32(4)
-								v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+								v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 								if v12 != 0 {
 									v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 								} else {
@@ -503,25 +503,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 										return int32(0)
 									} else {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-										v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+										v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 										v206 = int32(27621132)
-										v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+										v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+										*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 										v211 = base.I32_div_u_s(v178, v205)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-										v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+										v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 										v217 = v199 + int32(12)
 										if v171 == int32(0) {
 											v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 										} else {
 										}
-										v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 										v460 = v223
 										v465 = v224
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 										v470 = v465
 										return v470
 									}
@@ -531,7 +531,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 								if v37 == int32(0) {
 									v171 = v2
 									v172 = int32(5)
-									v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+									v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 									if v12 != 0 {
 										v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 									} else {
@@ -555,25 +555,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 											return int32(0)
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-											v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+											v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 											v206 = int32(27621132)
-											v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+											v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+											*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 											v211 = base.I32_div_u_s(v178, v205)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-											v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+											v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 											v217 = v199 + int32(12)
 											if v171 == int32(0) {
 												v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 											} else {
 											}
-											v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 											v460 = v223
 											v465 = v224
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 											v470 = v465
 											return v470
 										}
@@ -583,7 +583,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 									if v41 == int32(0) {
 										v171 = v2
 										v172 = int32(6)
-										v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+										v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 										if v12 != 0 {
 											v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 										} else {
@@ -607,25 +607,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 												return int32(0)
 											} else {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-												v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+												v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 												v206 = int32(27621132)
-												v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+												v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+												*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 												v211 = base.I32_div_u_s(v178, v205)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-												v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+												v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 												v217 = v199 + int32(12)
 												if v171 == int32(0) {
 													v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 												} else {
 												}
-												v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 												v460 = v223
 												v465 = v224
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 												v470 = v465
 												return v470
 											}
@@ -635,7 +635,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 										if v45 == int32(0) {
 											v171 = v2
 											v172 = int32(7)
-											v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+											v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 											if v12 != 0 {
 												v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 											} else {
@@ -659,25 +659,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 													return int32(0)
 												} else {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-													v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+													v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 													v206 = int32(27621132)
-													v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+													v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+													*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 													v211 = base.I32_div_u_s(v178, v205)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-													v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+													v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 													v217 = v199 + int32(12)
 													if v171 == int32(0) {
 														v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 													} else {
 													}
-													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+													v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 													v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 													v460 = v223
 													v465 = v224
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 													v470 = v465
 													return v470
 												}
@@ -687,7 +687,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 											if v49 == int32(0) {
 												v171 = v2
 												v172 = int32(8)
-												v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+												v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 												if v12 != 0 {
 													v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 												} else {
@@ -711,25 +711,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 														return int32(0)
 													} else {
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-														v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+														v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 														v206 = int32(27621132)
-														v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+														v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+														*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 														v211 = base.I32_div_u_s(v178, v205)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-														v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+														v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 														v217 = v199 + int32(12)
 														if v171 == int32(0) {
 															v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 														} else {
 														}
-														v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+														v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 														v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 														v460 = v223
 														v465 = v224
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 														v470 = v465
 														return v470
 													}
@@ -739,7 +739,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 												if v53 == int32(0) {
 													v171 = v2
 													v172 = int32(9)
-													v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+													v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 													if v12 != 0 {
 														v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 													} else {
@@ -763,25 +763,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 															return int32(0)
 														} else {
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-															v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+															v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 															v206 = int32(27621132)
-															v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+															v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+															*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 															v211 = base.I32_div_u_s(v178, v205)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-															v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+															v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 															v217 = v199 + int32(12)
 															if v171 == int32(0) {
 																v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 															} else {
 															}
-															v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+															v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 															v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 															v460 = v223
 															v465 = v224
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 															v470 = v465
 															return v470
 														}
@@ -791,7 +791,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 													if v57 == int32(0) {
 														v171 = v2
 														v172 = int32(10)
-														v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+														v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 														if v12 != 0 {
 															v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 														} else {
@@ -815,25 +815,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																return int32(0)
 															} else {
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																v206 = int32(27621132)
-																v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																v211 = base.I32_div_u_s(v178, v205)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																v217 = v199 + int32(12)
 																if v171 == int32(0) {
 																	v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																} else {
 																}
-																v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																v460 = v223
 																v465 = v224
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																v470 = v465
 																return v470
 															}
@@ -843,7 +843,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 														if v61 == int32(0) {
 															v171 = v2
 															v172 = int32(11)
-															v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+															v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 															if v12 != 0 {
 																v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 															} else {
@@ -867,25 +867,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																	return int32(0)
 																} else {
 																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																	v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																	v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																	v206 = int32(27621132)
-																	v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																	v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																	*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																	v211 = base.I32_div_u_s(v178, v205)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																	v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																	v217 = v199 + int32(12)
 																	if v171 == int32(0) {
 																		v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																	} else {
 																	}
-																	v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																	v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																	v460 = v223
 																	v465 = v224
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																	v470 = v465
 																	return v470
 																}
@@ -895,7 +895,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 															if v65 == int32(0) {
 																v171 = v2
 																v172 = int32(12)
-																v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																if v12 != 0 {
 																	v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																} else {
@@ -919,25 +919,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																		return int32(0)
 																	} else {
 																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																		v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																		v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																		v206 = int32(27621132)
-																		v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																		v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																		*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																		v211 = base.I32_div_u_s(v178, v205)
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																		v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																		v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																		v217 = v199 + int32(12)
 																		if v171 == int32(0) {
 																			v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																		} else {
 																		}
-																		v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																		v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																		v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																		v460 = v223
 																		v465 = v224
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																		v470 = v465
 																		return v470
 																	}
@@ -947,7 +947,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																if v69 == int32(0) {
 																	v171 = v2
 																	v172 = int32(13)
-																	v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																	v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																	if v12 != 0 {
 																		v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																	} else {
@@ -971,25 +971,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																			return int32(0)
 																		} else {
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																			v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																			v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																			v206 = int32(27621132)
-																			v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																			v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																			*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																			v211 = base.I32_div_u_s(v178, v205)
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																			v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																			v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																			v217 = v199 + int32(12)
 																			if v171 == int32(0) {
 																				v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																			} else {
 																			}
-																			v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																			v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																			v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																			v460 = v223
 																			v465 = v224
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																			v470 = v465
 																			return v470
 																		}
@@ -999,7 +999,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																	if v73 == int32(0) {
 																		v171 = v2
 																		v172 = int32(14)
-																		v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																		v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																		if v12 != 0 {
 																			v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																		} else {
@@ -1023,25 +1023,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																				return int32(0)
 																			} else {
 																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																				v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																				v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																				v206 = int32(27621132)
-																				v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																				v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																				*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																				v211 = base.I32_div_u_s(v178, v205)
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																				v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																				v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																				v217 = v199 + int32(12)
 																				if v171 == int32(0) {
 																					v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																				} else {
 																				}
-																				v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																				v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																				v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																				v460 = v223
 																				v465 = v224
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																				v470 = v465
 																				return v470
 																			}
@@ -1051,7 +1051,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																		if v77 == int32(0) {
 																			v171 = v2
 																			v172 = int32(15)
-																			v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																			v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																			if v12 != 0 {
 																				v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																			} else {
@@ -1075,25 +1075,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																					return int32(0)
 																				} else {
 																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																					v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																					v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																					v206 = int32(27621132)
-																					v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																					v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																					*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																					v211 = base.I32_div_u_s(v178, v205)
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																					v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																					v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																					v217 = v199 + int32(12)
 																					if v171 == int32(0) {
 																						v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																					} else {
 																					}
-																					v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																					v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																					v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																					v460 = v223
 																					v465 = v224
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																					v470 = v465
 																					return v470
 																				}
@@ -1103,7 +1103,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																			if v81 == int32(0) {
 																				v171 = v2
 																				v172 = int32(16)
-																				v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																				v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																				if v12 != 0 {
 																					v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																				} else {
@@ -1127,25 +1127,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																						return int32(0)
 																					} else {
 																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																						v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																						v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																						v206 = int32(27621132)
-																						v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																						v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																						*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																						v211 = base.I32_div_u_s(v178, v205)
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																						v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																						v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																						v217 = v199 + int32(12)
 																						if v171 == int32(0) {
 																							v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																						} else {
 																						}
-																						v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																						v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																						v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																						v460 = v223
 																						v465 = v224
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																						v470 = v465
 																						return v470
 																					}
@@ -1155,7 +1155,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																				if v85 == int32(0) {
 																					v171 = v2
 																					v172 = int32(17)
-																					v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																					v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																					if v12 != 0 {
 																						v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																					} else {
@@ -1179,25 +1179,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																							return int32(0)
 																						} else {
 																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																							v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																							v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																							v206 = int32(27621132)
-																							v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																							v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																							*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																							v211 = base.I32_div_u_s(v178, v205)
-																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																							v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																							v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																							v217 = v199 + int32(12)
 																							if v171 == int32(0) {
 																								v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																							} else {
 																							}
-																							v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																							v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																							v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																							v460 = v223
 																							v465 = v224
-																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																							v470 = v465
 																							return v470
 																						}
@@ -1207,7 +1207,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																					if v89 == int32(0) {
 																						v171 = v2
 																						v172 = int32(18)
-																						v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																						v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																						if v12 != 0 {
 																							v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																						} else {
@@ -1231,25 +1231,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																								return int32(0)
 																							} else {
 																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																								v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																								v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																								v206 = int32(27621132)
-																								v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																								v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																								*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																								v211 = base.I32_div_u_s(v178, v205)
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																								v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																								v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																								v217 = v199 + int32(12)
 																								if v171 == int32(0) {
 																									v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																								} else {
 																								}
-																								v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																								v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																								v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																								v460 = v223
 																								v465 = v224
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																								v470 = v465
 																								return v470
 																							}
@@ -1259,7 +1259,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																						if v93 == int32(0) {
 																							v171 = v2
 																							v172 = int32(19)
-																							v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																							v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																							if v12 != 0 {
 																								v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																							} else {
@@ -1283,25 +1283,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																									return int32(0)
 																								} else {
 																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																									v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																									v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																									v206 = int32(27621132)
-																									v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																									v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																									*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																									v211 = base.I32_div_u_s(v178, v205)
-																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																									v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																									*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																									v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																									v217 = v199 + int32(12)
 																									if v171 == int32(0) {
 																										v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																									} else {
 																									}
-																									v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																									v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																									v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																									v460 = v223
 																									v465 = v224
-																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																									v470 = v465
 																									return v470
 																								}
@@ -1311,7 +1311,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																							if v97 == int32(0) {
 																								v171 = v2
 																								v172 = int32(20)
-																								v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																								v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																								if v12 != 0 {
 																									v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																								} else {
@@ -1335,25 +1335,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																										return int32(0)
 																									} else {
 																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																										v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																										v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																										v206 = int32(27621132)
-																										v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																										v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																										*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																										v211 = base.I32_div_u_s(v178, v205)
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																										v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																										v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																										v217 = v199 + int32(12)
 																										if v171 == int32(0) {
 																											v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																										} else {
 																										}
-																										v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																										v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																										v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																										v460 = v223
 																										v465 = v224
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																										v470 = v465
 																										return v470
 																									}
@@ -1363,7 +1363,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																								if v101 == int32(0) {
 																									v171 = v2
 																									v172 = int32(21)
-																									v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																									v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																									if v12 != 0 {
 																										v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																									} else {
@@ -1387,25 +1387,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																											return int32(0)
 																										} else {
 																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																											v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																											v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																											v206 = int32(27621132)
-																											v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																											v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																											*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																											v211 = base.I32_div_u_s(v178, v205)
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																											v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																											v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																											v217 = v199 + int32(12)
 																											if v171 == int32(0) {
 																												v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																											} else {
 																											}
-																											v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																											v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																											v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																											v460 = v223
 																											v465 = v224
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																											v470 = v465
 																											return v470
 																										}
@@ -1415,7 +1415,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																									if v105 == int32(0) {
 																										v171 = v2
 																										v172 = int32(22)
-																										v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																										v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																										if v12 != 0 {
 																											v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																										} else {
@@ -1439,25 +1439,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																												return int32(0)
 																											} else {
 																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																												v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																												v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																												v206 = int32(27621132)
-																												v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																												v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																												*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																												v211 = base.I32_div_u_s(v178, v205)
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																												v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																												v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																												v217 = v199 + int32(12)
 																												if v171 == int32(0) {
 																													v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																												} else {
 																												}
-																												v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																												v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																												v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																												v460 = v223
 																												v465 = v224
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																												v470 = v465
 																												return v470
 																											}
@@ -1467,7 +1467,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																										if v109 == int32(0) {
 																											v171 = v2
 																											v172 = int32(23)
-																											v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																											v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																											if v12 != 0 {
 																												v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																											} else {
@@ -1491,25 +1491,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																													return int32(0)
 																												} else {
 																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																													v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																													v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																													v206 = int32(27621132)
-																													v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																													v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																													*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																													v211 = base.I32_div_u_s(v178, v205)
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																													v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																													v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																													v217 = v199 + int32(12)
 																													if v171 == int32(0) {
 																														v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																													} else {
 																													}
-																													v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																													v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																													v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																													v460 = v223
 																													v465 = v224
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																													v470 = v465
 																													return v470
 																												}
@@ -1519,7 +1519,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																											if v113 == int32(0) {
 																												v171 = v2
 																												v172 = int32(24)
-																												v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																												v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																												if v12 != 0 {
 																													v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																												} else {
@@ -1543,25 +1543,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																														return int32(0)
 																													} else {
 																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																														v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																														v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																														v206 = int32(27621132)
-																														v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																														v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																														*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																														v211 = base.I32_div_u_s(v178, v205)
-																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																														v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																														*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																														v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																														v217 = v199 + int32(12)
 																														if v171 == int32(0) {
 																															v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																														} else {
 																														}
-																														v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																														v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																														v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																														v460 = v223
 																														v465 = v224
-																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																														v470 = v465
 																														return v470
 																													}
@@ -1571,7 +1571,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																												if v117 == int32(0) {
 																													v171 = v2
 																													v172 = int32(25)
-																													v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																													v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																													if v12 != 0 {
 																														v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																													} else {
@@ -1595,25 +1595,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																															return int32(0)
 																														} else {
 																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																															v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																															v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																															v206 = int32(27621132)
-																															v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																															v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																															*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																															v211 = base.I32_div_u_s(v178, v205)
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																															v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																															*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																															v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																															v217 = v199 + int32(12)
 																															if v171 == int32(0) {
 																																v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																															} else {
 																															}
-																															v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																															v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																															v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																															v460 = v223
 																															v465 = v224
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																															v470 = v465
 																															return v470
 																														}
@@ -1623,7 +1623,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																													if v121 == int32(0) {
 																														v171 = v2
 																														v172 = int32(26)
-																														v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																														v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																														if v12 != 0 {
 																															v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																														} else {
@@ -1647,25 +1647,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																return int32(0)
 																															} else {
 																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																v206 = int32(27621132)
-																																v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																v211 = base.I32_div_u_s(v178, v205)
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																v217 = v199 + int32(12)
 																																if v171 == int32(0) {
 																																	v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																} else {
 																																}
-																																v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																v460 = v223
 																																v465 = v224
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																v470 = v465
 																																return v470
 																															}
@@ -1675,7 +1675,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																														if v125 == int32(0) {
 																															v171 = v2
 																															v172 = int32(27)
-																															v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																															v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																															if v12 != 0 {
 																																v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																															} else {
@@ -1699,25 +1699,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																	return int32(0)
 																																} else {
 																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																	v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																	v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																	v206 = int32(27621132)
-																																	v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																	v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																	*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																	v211 = base.I32_div_u_s(v178, v205)
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																	v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																	v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																	v217 = v199 + int32(12)
 																																	if v171 == int32(0) {
 																																		v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																	} else {
 																																	}
-																																	v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																	v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																	v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																	v460 = v223
 																																	v465 = v224
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																	v470 = v465
 																																	return v470
 																																}
@@ -1727,7 +1727,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																															if v129 == int32(0) {
 																																v171 = v2
 																																v172 = int32(28)
-																																v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																if v12 != 0 {
 																																	v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																} else {
@@ -1751,25 +1751,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																		return int32(0)
 																																	} else {
 																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																		v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																		v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																		v206 = int32(27621132)
-																																		v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																		v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																		*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																		v211 = base.I32_div_u_s(v178, v205)
-																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																		v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																		*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																		v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																		v217 = v199 + int32(12)
 																																		if v171 == int32(0) {
 																																			v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																		} else {
 																																		}
-																																		v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																		v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																		v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																		v460 = v223
 																																		v465 = v224
-																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																		v470 = v465
 																																		return v470
 																																	}
@@ -1779,7 +1779,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																if v133 == int32(0) {
 																																	v171 = v2
 																																	v172 = int32(29)
-																																	v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																	v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																	if v12 != 0 {
 																																		v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																	} else {
@@ -1803,25 +1803,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																			return int32(0)
 																																		} else {
 																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																			v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																			v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																			v206 = int32(27621132)
-																																			v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																			v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																			*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																			v211 = base.I32_div_u_s(v178, v205)
-																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																			v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																			v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																			v217 = v199 + int32(12)
 																																			if v171 == int32(0) {
 																																				v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																			} else {
 																																			}
-																																			v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																			v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																			v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																			v460 = v223
 																																			v465 = v224
-																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																			v470 = v465
 																																			return v470
 																																		}
@@ -1831,7 +1831,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																	if v137 == int32(0) {
 																																		v171 = v2
 																																		v172 = int32(30)
-																																		v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																		v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																		if v12 != 0 {
 																																			v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																		} else {
@@ -1855,25 +1855,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																				return int32(0)
 																																			} else {
 																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																				v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																				v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																				v206 = int32(27621132)
-																																				v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																				v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																				*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																				v211 = base.I32_div_u_s(v178, v205)
-																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																				v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																				*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																				v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																				v217 = v199 + int32(12)
 																																				if v171 == int32(0) {
 																																					v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																				} else {
 																																				}
-																																				v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																				v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																				v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																				v460 = v223
 																																				v465 = v224
-																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																				v470 = v465
 																																				return v470
 																																			}
@@ -1883,7 +1883,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																		if v141 == int32(0) {
 																																			v171 = v2
 																																			v172 = int32(31)
-																																			v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																			v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																			if v12 != 0 {
 																																				v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																			} else {
@@ -1907,25 +1907,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																					return int32(0)
 																																				} else {
 																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																					v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																					v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																					v206 = int32(27621132)
-																																					v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																					v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																					*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																					v211 = base.I32_div_u_s(v178, v205)
-																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																					v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																					v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																					v217 = v199 + int32(12)
 																																					if v171 == int32(0) {
 																																						v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																					} else {
 																																					}
-																																					v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																					v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																					v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																					v460 = v223
 																																					v465 = v224
-																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																					v470 = v465
 																																					return v470
 																																				}
@@ -1935,7 +1935,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																			if v145 == int32(0) {
 																																				v171 = v2
 																																				v172 = int32(32)
-																																				v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																				v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																				if v12 != 0 {
 																																					v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																				} else {
@@ -1959,25 +1959,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																						return int32(0)
 																																					} else {
 																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																						v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																						v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																						v206 = int32(27621132)
-																																						v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																						v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																						*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																						v211 = base.I32_div_u_s(v178, v205)
-																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																						v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																						*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																						v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																						v217 = v199 + int32(12)
 																																						if v171 == int32(0) {
 																																							v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																						} else {
 																																						}
-																																						v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																						v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																						v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																						v460 = v223
 																																						v465 = v224
-																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																						v470 = v465
 																																						return v470
 																																					}
@@ -1987,7 +1987,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																				if v149 == int32(0) {
 																																					v171 = v2
 																																					v172 = int32(33)
-																																					v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																					v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																					if v12 != 0 {
 																																						v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																					} else {
@@ -2011,25 +2011,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																							return int32(0)
 																																						} else {
 																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																							v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																							v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																							v206 = int32(27621132)
-																																							v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																							v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																							*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																							v211 = base.I32_div_u_s(v178, v205)
-																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																							v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																							v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																							v217 = v199 + int32(12)
 																																							if v171 == int32(0) {
 																																								v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																							} else {
 																																							}
-																																							v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																							v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																							v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																							v460 = v223
 																																							v465 = v224
-																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																							v470 = v465
 																																							return v470
 																																						}
@@ -2039,7 +2039,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																					if v153 == int32(0) {
 																																						v171 = v2
 																																						v172 = int32(34)
-																																						v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																						v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																						if v12 != 0 {
 																																							v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																						} else {
@@ -2063,25 +2063,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																								return int32(0)
 																																							} else {
 																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																								v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																								v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																								v206 = int32(27621132)
-																																								v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																								v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																								*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																								v211 = base.I32_div_u_s(v178, v205)
-																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																								v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																								v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																								v217 = v199 + int32(12)
 																																								if v171 == int32(0) {
 																																									v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																								} else {
 																																								}
-																																								v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																								v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																								v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																								v460 = v223
 																																								v465 = v224
-																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																								v470 = v465
 																																								return v470
 																																							}
@@ -2091,7 +2091,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																						if v157 == int32(0) {
 																																							v171 = v2
 																																							v172 = int32(35)
-																																							v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																							v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																							if v12 != 0 {
 																																								v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																							} else {
@@ -2115,25 +2115,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																									return int32(0)
 																																								} else {
 																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																									v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																									v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																									v206 = int32(27621132)
-																																									v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																									v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																									*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																									v211 = base.I32_div_u_s(v178, v205)
-																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																									v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																									*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																									v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																									v217 = v199 + int32(12)
 																																									if v171 == int32(0) {
 																																										v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																									} else {
 																																									}
-																																									v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																									v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																									v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																									v460 = v223
 																																									v465 = v224
-																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																									v470 = v465
 																																									return v470
 																																								}
@@ -2143,7 +2143,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																							if v161 == int32(0) {
 																																								v171 = v2
 																																								v172 = int32(36)
-																																								v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																								v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																								if v12 != 0 {
 																																									v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																								} else {
@@ -2167,25 +2167,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																										return int32(0)
 																																									} else {
 																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																										v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																										v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																										v206 = int32(27621132)
-																																										v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																										v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																										*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																										v211 = base.I32_div_u_s(v178, v205)
-																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																										v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																										v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																										v217 = v199 + int32(12)
 																																										if v171 == int32(0) {
 																																											v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																										} else {
 																																										}
-																																										v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																										v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																										v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																										v460 = v223
 																																										v465 = v224
-																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																										v470 = v465
 																																										return v470
 																																									}
@@ -2195,7 +2195,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																								if v165 == int32(0) {
 																																									v171 = v2
 																																									v172 = int32(37)
-																																									v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																									v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																									if v12 != 0 {
 																																										v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																									} else {
@@ -2219,25 +2219,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																											return int32(0)
 																																										} else {
 																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																											v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																											v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																											v206 = int32(27621132)
-																																											v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																											v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																											*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																											v211 = base.I32_div_u_s(v178, v205)
-																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																											v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																											v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																											v217 = v199 + int32(12)
 																																											if v171 == int32(0) {
 																																												v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																											} else {
 																																											}
-																																											v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																											v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																											v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																											v460 = v223
 																																											v465 = v224
-																																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																											v470 = v465
 																																											return v470
 																																										}
@@ -2258,7 +2258,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																									} else {
 																																										v171 = int32(1)
 																																										v172 = int32(38)
-																																										v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																										v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																										if v12 != 0 {
 																																											v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 																																										} else {
@@ -2282,25 +2282,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																												return int32(0)
 																																											} else {
 																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-																																												v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																												v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																												v206 = int32(27621132)
-																																												v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+																																												v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+																																												*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 																																												v211 = base.I32_div_u_s(v178, v205)
-																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-																																												v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+																																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+																																												v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+																																												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 																																												v217 = v199 + int32(12)
 																																												if v171 == int32(0) {
 																																													v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 																																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 																																												} else {
 																																												}
-																																												v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																																												v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																																												v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 																																												v460 = v223
 																																												v465 = v224
-																																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																												v470 = v465
 																																												return v470
 																																											}
@@ -2346,7 +2346,7 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 			} else {
 				v171 = v2
 				v172 = int32(0)
-				v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				v173 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				if v12 != 0 {
 					v177 = int32(base.Ui32(v7) >> (uint(int32(1)) % 32))
 				} else {
@@ -2370,25 +2370,25 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 						return int32(0)
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 20, 4))) = v200
-						v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+						v205 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 						v206 = int32(27621132)
-						v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621132, 0, 4))) = v208 + v178
+						v208 = *(*int32)(unsafe.Add(mBase, _consts[14432]))
+						*(*int32)(unsafe.Add(mBase, _consts[14432])) = v208 + v178
 						v211 = base.I32_div_u_s(v178, v205)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 16, 4))) = v211
-						v213 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v213 + v211
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v199))+16)) = v211
+						v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v213 + v211
 						v217 = v199 + int32(12)
 						if v171 == int32(0) {
 							v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 12, 4))) = v220 + v211
 						} else {
 						}
-						v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v223 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v224 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 8, 4)))
 						v460 = v223
 						v465 = v224
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 						v470 = v465
 						return v470
 					}
@@ -2404,10 +2404,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 					v453 = v227
 					v454 = l0 + int32(24)
 					v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-					v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+					v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 					v460 = v7
 					v465 = v455 + v456*(v7-v453)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 					v470 = v465
 					return v470
 				} else {
@@ -2417,10 +2417,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 						v453 = v233
 						v454 = l0 + int32(36)
 						v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-						v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+						v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 						v460 = v7
 						v465 = v455 + v456*(v7-v453)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 						v470 = v465
 						return v470
 					} else {
@@ -2430,10 +2430,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 							v453 = v239
 							v454 = l0 + int32(48)
 							v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-							v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+							v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 							v460 = v7
 							v465 = v455 + v456*(v7-v453)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 							v470 = v465
 							return v470
 						} else {
@@ -2443,10 +2443,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 								v453 = v245
 								v454 = l0 + int32(60)
 								v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-								v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+								v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 								v460 = v7
 								v465 = v455 + v456*(v7-v453)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 								v470 = v465
 								return v470
 							} else {
@@ -2456,10 +2456,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 									v453 = v251
 									v454 = l0 + int32(72)
 									v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-									v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+									v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 									v460 = v7
 									v465 = v455 + v456*(v7-v453)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 									v470 = v465
 									return v470
 								} else {
@@ -2469,10 +2469,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 										v453 = v257
 										v454 = l0 + int32(84)
 										v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-										v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+										v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 										v460 = v7
 										v465 = v455 + v456*(v7-v453)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 										v470 = v465
 										return v470
 									} else {
@@ -2482,10 +2482,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 											v453 = v263
 											v454 = l0 + int32(96)
 											v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-											v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+											v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 											v460 = v7
 											v465 = v455 + v456*(v7-v453)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 											v470 = v465
 											return v470
 										} else {
@@ -2495,10 +2495,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 												v453 = v269
 												v454 = l0 + int32(108)
 												v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-												v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+												v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 												v460 = v7
 												v465 = v455 + v456*(v7-v453)
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 												v470 = v465
 												return v470
 											} else {
@@ -2508,10 +2508,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 													v453 = v275
 													v454 = l0 + int32(120)
 													v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-													v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+													v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 													v460 = v7
 													v465 = v455 + v456*(v7-v453)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 													v470 = v465
 													return v470
 												} else {
@@ -2521,10 +2521,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 														v453 = v281
 														v454 = l0 + int32(132)
 														v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-														v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+														v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 														v460 = v7
 														v465 = v455 + v456*(v7-v453)
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 														v470 = v465
 														return v470
 													} else {
@@ -2534,10 +2534,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 															v453 = v287
 															v454 = l0 + int32(144)
 															v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-															v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+															v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 															v460 = v7
 															v465 = v455 + v456*(v7-v453)
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 															v470 = v465
 															return v470
 														} else {
@@ -2547,10 +2547,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																v453 = v293
 																v454 = l0 + int32(156)
 																v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																v460 = v7
 																v465 = v455 + v456*(v7-v453)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																v470 = v465
 																return v470
 															} else {
@@ -2560,10 +2560,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																	v453 = v299
 																	v454 = l0 + int32(168)
 																	v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																	v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																	v460 = v7
 																	v465 = v455 + v456*(v7-v453)
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																	v470 = v465
 																	return v470
 																} else {
@@ -2573,10 +2573,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																		v453 = v305
 																		v454 = l0 + int32(180)
 																		v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																		v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																		v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																		v460 = v7
 																		v465 = v455 + v456*(v7-v453)
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																		v470 = v465
 																		return v470
 																	} else {
@@ -2586,10 +2586,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																			v453 = v311
 																			v454 = l0 + int32(192)
 																			v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																			v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																			v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																			v460 = v7
 																			v465 = v455 + v456*(v7-v453)
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																			v470 = v465
 																			return v470
 																		} else {
@@ -2599,10 +2599,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																				v453 = v317
 																				v454 = l0 + int32(204)
 																				v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																				v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																				v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																				v460 = v7
 																				v465 = v455 + v456*(v7-v453)
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																				v470 = v465
 																				return v470
 																			} else {
@@ -2612,10 +2612,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																					v453 = v323
 																					v454 = l0 + int32(216)
 																					v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																					v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																					v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																					v460 = v7
 																					v465 = v455 + v456*(v7-v453)
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																					v470 = v465
 																					return v470
 																				} else {
@@ -2625,10 +2625,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																						v453 = v329
 																						v454 = l0 + int32(228)
 																						v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																						v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																						v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																						v460 = v7
 																						v465 = v455 + v456*(v7-v453)
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																						v470 = v465
 																						return v470
 																					} else {
@@ -2638,10 +2638,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																							v453 = v335
 																							v454 = l0 + int32(240)
 																							v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																							v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																							v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																							v460 = v7
 																							v465 = v455 + v456*(v7-v453)
-																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																							v470 = v465
 																							return v470
 																						} else {
@@ -2651,10 +2651,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																								v453 = v341
 																								v454 = l0 + int32(252)
 																								v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																								v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																								v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																								v460 = v7
 																								v465 = v455 + v456*(v7-v453)
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																								v470 = v465
 																								return v470
 																							} else {
@@ -2664,10 +2664,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																									v453 = v347
 																									v454 = l0 + int32(264)
 																									v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																									v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																									v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																									v460 = v7
 																									v465 = v455 + v456*(v7-v453)
-																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																									v470 = v465
 																									return v470
 																								} else {
@@ -2677,10 +2677,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																										v453 = v353
 																										v454 = l0 + int32(276)
 																										v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																										v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																										v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																										v460 = v7
 																										v465 = v455 + v456*(v7-v453)
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																										v470 = v465
 																										return v470
 																									} else {
@@ -2690,10 +2690,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																											v453 = v359
 																											v454 = l0 + int32(288)
 																											v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																											v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																											v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																											v460 = v7
 																											v465 = v455 + v456*(v7-v453)
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																											v470 = v465
 																											return v470
 																										} else {
@@ -2703,10 +2703,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																												v453 = v365
 																												v454 = l0 + int32(300)
 																												v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																												v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																												v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																												v460 = v7
 																												v465 = v455 + v456*(v7-v453)
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																												v470 = v465
 																												return v470
 																											} else {
@@ -2716,10 +2716,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																													v453 = v371
 																													v454 = l0 + int32(312)
 																													v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																													v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																													v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																													v460 = v7
 																													v465 = v455 + v456*(v7-v453)
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																													v470 = v465
 																													return v470
 																												} else {
@@ -2729,10 +2729,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																														v453 = v377
 																														v454 = l0 + int32(324)
 																														v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																														v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																														v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																														v460 = v7
 																														v465 = v455 + v456*(v7-v453)
-																														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																														v470 = v465
 																														return v470
 																													} else {
@@ -2742,10 +2742,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																															v453 = v383
 																															v454 = l0 + int32(336)
 																															v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																															v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																															v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																															v460 = v7
 																															v465 = v455 + v456*(v7-v453)
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																															*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																															v470 = v465
 																															return v470
 																														} else {
@@ -2755,10 +2755,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																v453 = v389
 																																v454 = l0 + int32(348)
 																																v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																v460 = v7
 																																v465 = v455 + v456*(v7-v453)
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																v470 = v465
 																																return v470
 																															} else {
@@ -2768,10 +2768,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																	v453 = v395
 																																	v454 = l0 + int32(360)
 																																	v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																	v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																	v460 = v7
 																																	v465 = v455 + v456*(v7-v453)
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																	v470 = v465
 																																	return v470
 																																} else {
@@ -2781,10 +2781,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																		v453 = v401
 																																		v454 = l0 + int32(372)
 																																		v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																		v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																		v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																		v460 = v7
 																																		v465 = v455 + v456*(v7-v453)
-																																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																		v470 = v465
 																																		return v470
 																																	} else {
@@ -2794,10 +2794,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																			v453 = v407
 																																			v454 = l0 + int32(384)
 																																			v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																			v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																			v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																			v460 = v7
 																																			v465 = v455 + v456*(v7-v453)
-																																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																			v470 = v465
 																																			return v470
 																																		} else {
@@ -2807,10 +2807,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																				v453 = v413
 																																				v454 = l0 + int32(396)
 																																				v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																				v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																				v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																				v460 = v7
 																																				v465 = v455 + v456*(v7-v453)
-																																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																				v470 = v465
 																																				return v470
 																																			} else {
@@ -2820,10 +2820,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																					v453 = v419
 																																					v454 = l0 + int32(408)
 																																					v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																					v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																					v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																					v460 = v7
 																																					v465 = v455 + v456*(v7-v453)
-																																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																					v470 = v465
 																																					return v470
 																																				} else {
@@ -2833,10 +2833,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																						v453 = v425
 																																						v454 = l0 + int32(420)
 																																						v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																						v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																						v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																						v460 = v7
 																																						v465 = v455 + v456*(v7-v453)
-																																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																						v470 = v465
 																																						return v470
 																																					} else {
@@ -2846,10 +2846,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																							v453 = v431
 																																							v454 = l0 + int32(432)
 																																							v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																							v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																							v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																							v460 = v7
 																																							v465 = v455 + v456*(v7-v453)
-																																							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																							v470 = v465
 																																							return v470
 																																						} else {
@@ -2859,10 +2859,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																								v453 = v437
 																																								v454 = l0 + int32(444)
 																																								v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																								v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																								v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																								v460 = v7
 																																								v465 = v455 + v456*(v7-v453)
-																																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																								v470 = v465
 																																								return v470
 																																							} else {
@@ -2872,10 +2872,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																									v453 = v443
 																																									v454 = l0 + int32(456)
 																																									v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																									v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																									v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																									v460 = v7
 																																									v465 = v455 + v456*(v7-v453)
-																																									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																									v470 = v465
 																																									return v470
 																																								} else {
@@ -2896,10 +2896,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 																																										v453 = v447
 																																										v454 = l0 + int32(468)
 																																										v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-																																										v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+																																										v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 																																										v460 = v7
 																																										v465 = v455 + v456*(v7-v453)
-																																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+																																										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 																																										v470 = v465
 																																										return v470
 																																									}
@@ -2944,10 +2944,10 @@ func F__ZL28table_cache_create_empty_rowP17i_s_table_cache_tP15trx_i_s_cache_t(m
 				v453 = v14
 				v454 = l0 + int32(12)
 				v455 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v454)), 8, 4)))
-				v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+				v456 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				v460 = v7
 				v465 = v455 + v456*(v7-v453)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v460 + int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v460 + int32(1)
 				v470 = v465
 				return v470
 			}

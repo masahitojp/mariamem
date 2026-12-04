@@ -65,7 +65,7 @@ func F___cxa_guard_abort(m *base.Module, l0 int32) {
 	if v9 == int32(0) {
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))))
 		v13 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1, 1))) = uint8(v13)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+1)) = uint8(v13)
 		v16 = F___pthread_mutex_unlock(m, int32(18890900))
 		mBase = m.M
 		if v16 == int32(0) {

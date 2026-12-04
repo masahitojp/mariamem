@@ -44,7 +44,7 @@ func F__ZN27Gcalc_operation_transporter10start_lineEv(m *base.Module, l0 int32) 
 	_ = v47
 	v4 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v4
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v10 = int32(4)
 	v14 = F__ZN13Binary_string7reserveEmm(m, v9+v10, v10, int32(512))
@@ -70,17 +70,17 @@ func F__ZN27Gcalc_operation_transporter10start_lineEv(m *base.Module, l0 int32) 
 					v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
 					v27 = int32(1)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24+v25)), 0, 4))) = v27
-					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
+					v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8))
 					v30 = int32(4)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v29 + v30
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v29 + v30
 					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 60, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 60, 4))) = v33 + v27
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+60)) = v33 + v27
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v33
-					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
-					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4)))
+					v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
+					v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v39)), 0, 4))) = v33
-					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4))) = v42 + v30
+					v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32)) = v42 + v30
 					v47 = int32(0)
 				}
 				return v47
@@ -117,12 +117,12 @@ func F__ZN27Gcalc_operation_transporter11empty_shapeEv(m *base.Module, l0 int32)
 		if v9 != 0 {
 			v25 = int32(1)
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+v15)), 0, 4))) = int32(134217728)
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = v19 + int32(4)
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = v19 + int32(4)
 			v25 = int32(0)
 		}
 		return v25

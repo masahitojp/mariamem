@@ -3421,7 +3421,7 @@ L8:
 L9:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4, 4))) = v63
-	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4)))
+	v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v33))))
 	v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 92, 4)))
 	v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, v33)
 	mBase = m.M
@@ -3445,21 +3445,21 @@ L10:
 	}
 L11:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4))) = v72
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = v72
 	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 20, 4)))
 	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 24, 4)))
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 12, 4)))
-	v78 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 16, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+12))
+	v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+16))
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 28, 4)))
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4)))
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 60, 4)))
 	v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 64, 4)))
-	v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 52, 4)))
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 56, 4)))
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 44, 4)))
-	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 48, 4)))
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 36, 4)))
-	v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 40, 4)))
+	v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+52))
+	v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+56))
+	v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+44))
+	v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+48))
+	v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+36))
+	v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+40))
 	v94 = base.I64_extend_i32_u(v36 ^ int32(-1))
 	v95 = v87 + v88
 	v99 = (v87 + int32(15)) & int32(-16)

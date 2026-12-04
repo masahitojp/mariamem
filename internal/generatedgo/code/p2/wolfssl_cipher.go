@@ -76,9 +76,9 @@ func F_wolfSSL_get_cipher(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		v7 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 817, 1))))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 1))) = uint8(v7)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+180)) = uint8(v7)
 		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 818, 1))))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 181, 1))) = uint8(v9)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+181)) = uint8(v9)
 		v11 = int32(0)
 		switch v7 {
 		case 0:

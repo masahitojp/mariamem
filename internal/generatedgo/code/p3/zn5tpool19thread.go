@@ -64,7 +64,7 @@ L2:
 L3:
 	;
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 164, 4)))
-	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4)))
+	v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+160))
 	m.T0[v16].(func(*base.Module, int32))(m, v15)
 	mBase = m.M
 	v18 = m.ExcPending
@@ -75,7 +75,7 @@ L3:
 	}
 L4:
 	;
-	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+	v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 	if v24 == int32(0) {
 		goto L1
 	} else {
@@ -169,7 +169,7 @@ L16:
 	}
 L17:
 	;
-	v41 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4))))
+	v41 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168)))
 	F_thr_timer_settime(m, v38, v41*int64(1000))
 	mBase = m.M
 	v45 = m.ExcPending
@@ -252,11 +252,11 @@ func F__ZN5tpool19thread_pool_generic13timer_generic8set_timeEii(m *base.Module,
 				}
 				return
 			} else {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 				if v19 == int32(0) {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 8))) = base.I64_extend_i32_s(l2) * int64(1000)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 168, 4))) = l2
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168)) = l2
 				}
 				F_thr_timer_settime(m, v16, base.I64_extend_i32_s(l1)*int64(1000))
 				mBase = m.M

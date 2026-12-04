@@ -33,7 +33,7 @@ func F_DecodeToKey(m *base.Module, l0 int32, l1 int32) int32 {
 	if v18 != 0 {
 		return int32(0)
 	} else {
-		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4)))
+		v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+12))
 		m.G0 = v6 + int32(16)
 		if v15 != 0 {
 			v23 = v15

@@ -45,7 +45,7 @@ func F__Z47opt_trace_disable_if_no_stored_proc_func_accessP3THDP7sp_head(m *base
 			m.G0 = v7 + int32(16)
 			return
 		} else {
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10300, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721])))
 			if v15 == int32(0) {
 				m.G0 = v7 + int32(16)
 				return
@@ -55,20 +55,20 @@ func F__Z47opt_trace_disable_if_no_stored_proc_func_accessP3THDP7sp_head(m *base
 					m.G0 = v7 + int32(16)
 					return
 				} else {
-					v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7160, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7160, 4))) = l0 + int32(5440)
+					v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[54])))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[54]))) = l0 + int32(5440)
 					v25 = F__Z25check_show_routine_accessP3THDP7sp_headPb(m, l0, l1, v7+int32(15))
 					mBase = m.M
 					v26 = m.ExcPending
 					if v26 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7160, 4))) = v19
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[54]))) = v19
 						if v25 == int32(0) {
 							v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 15, 1))))
 							if v30&int32(1) != 0 {
 							} else {
-								v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10300, 4)))
+								v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721])))
 								if v33 == int32(0) {
 								} else {
 									v36 = int32(1)
@@ -76,7 +76,7 @@ func F__Z47opt_trace_disable_if_no_stored_proc_func_accessP3THDP7sp_head(m *base
 								}
 							}
 						} else {
-							v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10300, 4)))
+							v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721])))
 							if v33 == int32(0) {
 							} else {
 								v36 = int32(1)

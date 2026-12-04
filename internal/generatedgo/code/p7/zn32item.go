@@ -207,8 +207,8 @@ func F__ZN32Item_splocal_assoc_array_element5printEP6String15enum_query_type(m *
 		if v18 != 0 {
 			return
 		} else {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 			v21 = F__ZN6String6appendEPKcm(m, l1, v19, v20)
 			mBase = m.M
 			v22 = m.ExcPending

@@ -90,9 +90,9 @@ func F_wolfSSL_DH_2048_prime(m *base.Module, l0 int32) int32 {
 					v21 = int32(0)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 2))) = uint16(v21)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 8, 4))) = v21
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4, 1))) = uint8(v21)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+4)) = uint8(v21)
 					v27 = int32(513)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 2, 2))) = uint16(v27)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v17))+2)) = uint16(v27)
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v17
 				v32 = v7
@@ -208,9 +208,9 @@ func F_wolfSSL_DH_LoadDer(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								base.MemoryFill(m, v27, int32(0), int32(112))
 								v39 = int32(8)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))) = uint8(v39)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 52, 1))) = uint8(v39)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 36, 4))) = v18
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 64, 4))) = v18 + int32(2060)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v27))+52)) = uint8(v39)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+36)) = v18
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+64)) = v18 + int32(2060)
 								v50 = F_GetASN_Items(m, int32(15940704), v27, int32(4), int32(1), l1, v22, l2)
 								mBase = m.M
 								v51 = v50

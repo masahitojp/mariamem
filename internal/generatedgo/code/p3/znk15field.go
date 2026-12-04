@@ -185,7 +185,7 @@ func F__ZNK15Field_varstring11sort_lengthEv(m *base.Module, l0 int32) int32 {
 	var v8 int32
 	_ = v8
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 180, 4)))
 	v5 = m.T0[v4].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -215,7 +215,7 @@ func F__ZNK15Field_varstring27update_data_type_statisticsEP20Data_type_statistic
 	var v11 int32
 	_ = v11
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = v3 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v3 + int32(1)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 152, 4)))
 	v9 = m.T0[v8].(func(*base.Module, int32) int32)(m, l0)
@@ -224,8 +224,8 @@ func F__ZNK15Field_varstring27update_data_type_statisticsEP20Data_type_statistic
 	if v10 != 0 {
 		return
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v9 + v11
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v9 + v11
 		return
 	}
 }

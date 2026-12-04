@@ -85,18 +85,18 @@ func F__ZN13ha_json_table8rnd_initEb(m *base.Module, l0 int32, l1 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 20, 4))) = v18
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 104, 4)))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 20, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4, 4))) = v19 + v20
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = v19
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+4)) = v19 + v20
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = v19
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 24, 4))) = v28
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 68, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = int32(6)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 100, 4))) = int32(15991112)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 32, 4))) = v24
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 96, 4))) = v24
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+32)) = v24
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+96)) = v24
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(212))), 60, 4))) = int32(-1)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 88, 8))) = int64(0)
 			v45 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 80, 1))) = uint8(v45)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v5))+80)) = uint8(v45)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 284, 4))) = v45
 		} else {
 		}
@@ -145,8 +145,8 @@ func F__ZN13ha_json_tableD2Ev(m *base.Module, l0 int32) int32 {
 	if v5 == int32(1) {
 		v8 = m.G0
 		v9 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1268, 1))) = uint8(v9)
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1252, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+1268)) = uint8(v9)
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1252))
 		F_my_free(m, v11)
 		mBase = m.M
 		v13 = m.ExcPending

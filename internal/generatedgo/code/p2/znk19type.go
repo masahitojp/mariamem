@@ -134,7 +134,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 									return v59
 								}
 							} else {
-								v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+								v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 								v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 28, 4)))
 								v64 = m.T0[v63].(func(*base.Module, int32) int32)(m, l1)
 								mBase = m.M
@@ -142,7 +142,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 								if v65 != 0 {
 									return int32(0)
 								} else {
-									v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+									v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 									v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 28, 4)))
 									v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, l2)
 									mBase = m.M
@@ -216,7 +216,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 										return v59
 									}
 								} else {
-									v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+									v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 									v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 28, 4)))
 									v64 = m.T0[v63].(func(*base.Module, int32) int32)(m, l1)
 									mBase = m.M
@@ -224,7 +224,7 @@ func F__ZNK19Type_collection_std24aggregate_for_comparisonEPK12Type_handlerS2_(m
 									if v65 != 0 {
 										return int32(0)
 									} else {
-										v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+										v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 										v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 28, 4)))
 										v68 = m.T0[v67].(func(*base.Module, int32) int32)(m, l2)
 										mBase = m.M

@@ -21,7 +21,7 @@ func F__ZN16Field_time_hires11sort_stringEPhj(m *base.Module, l0 int32, l1 int32
 	}
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
 	v8 = v6 ^ int32(128)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v8)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))) = uint8(v8)
 	return
 }
 func F__ZN16Field_timestampf10val_nativeEP6Native(m *base.Module, l0 int32, l1 int32) int32 {
@@ -82,7 +82,7 @@ func F__ZN16Field_timestampf10val_nativeEP6Native(m *base.Module, l0 int32, l1 i
 	m.G0 = v6
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8))) = int64(0)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 152, 4)))
 	v15 = m.T0[v14].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
@@ -170,8 +170,8 @@ L14:
 	goto L15
 L15:
 	;
-	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 152, 4)))
 	v54 = m.T0[v53].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M

@@ -41,8 +41,8 @@ func F__ZN24Mrr_ordered_index_reader4initEP7handlerP15st_range_seq_ifPvjjP14Key_
 	var v47, v47__h uint64
 	_, _ = v47, v47__h
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = l8
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = l7
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = l7
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l1
 	v14 = int32(0)
 	base.Simd_p_fx685(m, l6, l0)
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
@@ -71,10 +71,10 @@ func F__ZN24Mrr_ordered_index_reader4initEP7handlerP15st_range_seq_ifPvjjP14Key_
 		v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
 		v47, v47__h = base.Simd_p_v128_load(m, l2, v41)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 1))) = uint8(v41)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 1))) = uint8(v41)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 1))) = uint8(v41)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+92)) = uint8(v41)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = uint8(v41)
 		base.Simd_p_v128_store(m, l0, int32(68), v47, v47__h)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v45
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v45
 		return v41
 	}
 }
@@ -108,15 +108,15 @@ func F__ZN24Mrr_ordered_index_reader8positionEv(m *base.Module, l0 int32) {
 		if v8 == int32(0) {
 			return
 		} else {
-			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 124, 4)))
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
+			v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+124))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96))
 			base.MemoryCopy(m, v11, v12, v8)
 			return
 		}
 	} else {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 8, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 36, 4)))
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 316, 4)))
 		m.T0[v17].(func(*base.Module, int32, int32))(m, v4, v15)
 		mBase = m.M

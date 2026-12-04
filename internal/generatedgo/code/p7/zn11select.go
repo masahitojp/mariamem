@@ -52,19 +52,19 @@ func F__ZN11select_unit19create_result_tableEP3THDP4ListI4ItemEbyPK25st_mysql_co
 	v11 = int32(0)
 	v14 = l0 + int32(48)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 72, 4))) = v11
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 64, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+64)) = int64(0)
 	v19, v19__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v14, int32(80), v19, v19__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 104, 4))) = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 96, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+96)) = int32(1)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 113, 2))) = uint16(v11)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 109, 2))) = uint16(v11)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 28, 4))) = int32(8642672)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v14))+109)) = uint16(v11)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+28)) = int32(8642672)
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 161, 1))) = uint8(v7)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = v32
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v32
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = l9
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = v32
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112)) = v32
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+128)) = l9
 	v38 = int32(1)
 	v42 = F__Z16create_tmp_tableP3THDP15TMP_TABLE_PARAMR4ListI4ItemEP8st_orderbbyyPK25st_mysql_const_lex_stringbb(m, l1, v14, l2, int32(0), l3, v38, l4, int64(-1), l5, l7^v38, l8)
 	mBase = m.M
@@ -80,7 +80,7 @@ func F__ZN11select_unit19create_result_tableEP3THDP4ListI4ItemEbyPK25st_mysql_co
 			if l7 == int32(0) {
 				return base.B2i32(v42 == int32(0))
 			} else {
-				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 176, 4)))
+				v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+176))
 				v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 4, 4)))
 				v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 0, 4)))
 				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 340, 4)))
@@ -90,7 +90,7 @@ func F__ZN11select_unit19create_result_tableEP3THDP4ListI4ItemEbyPK25st_mysql_co
 				if v59 != 0 {
 					return int32(0)
 				} else {
-					v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 176, 4)))
+					v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+176))
 					v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 4)))
 					v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4)))
 					v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 340, 4)))
@@ -140,7 +140,7 @@ func F__ZN11select_unit27reset_for_next_ps_executionEv(m *base.Module, l0 int32)
 	if v9 != 0 {
 		return
 	} else {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 176, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+176))
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
 		v12 = F__ZN7handler18ha_delete_all_rowsEv(m, v11)
 		mBase = m.M
@@ -218,7 +218,7 @@ L5:
 L6:
 	;
 	v32 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))) = uint8(v32)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v28)))) = uint8(v32)
 	goto L9
 L7:
 	;

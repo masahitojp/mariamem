@@ -63,7 +63,7 @@ func F__ZN22QUICK_ROR_UNION_SELECT4initEv(m *base.Module, l0 int32) int32 {
 			return int32(1)
 		} else {
 			v26 = int32(1)
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 4, 4)))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 396, 4)))
 			v34 = F_alloc_root(m, l0+int32(100), v31<<(uint(v26)%32))
@@ -74,7 +74,7 @@ func F__ZN22QUICK_ROR_UNION_SELECT4initEv(m *base.Module, l0 int32) int32 {
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4))) = v34
 				if v34 != 0 {
-					v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+					v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 396, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4))) = v34 + v39

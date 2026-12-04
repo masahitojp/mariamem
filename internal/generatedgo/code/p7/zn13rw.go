@@ -13,7 +13,7 @@ func F__ZN13rw_trx_hash_t23rw_trx_hash_initializerEP10st_lf_hashPvPKv(m *base.Mo
 	_ = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = l2
 	v5 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 72, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8))) = v5
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1)))) = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1768, 4))) = l1
 	return
 }
@@ -131,7 +131,7 @@ func F__ZN13rw_trx_hash_t4findEP5trx_tyb(m *base.Module, l0 int32, l1 int32, l2 
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1772, 4))) = v16
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1772)) = v16
 				if v16 != 0 {
 					v32 = v16
 					v33 = int32(8)
@@ -320,7 +320,7 @@ func F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m *base.Module, l0 int32, 
 			if v12 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1772, 4))) = v9
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1772)) = v9
 				if v9 != 0 {
 					v28 = v9
 					v29 = F_lf_hash_iterate(m, l0, v28, l2, l3)

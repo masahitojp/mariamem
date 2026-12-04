@@ -104,7 +104,7 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 		return v143
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 688, 4))) = l2
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 680, 8))) = l1
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+680)) = l1
 		v17 = v10 + int32(168)
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18129028, 0, 4)))
 		v22 = F_fn_format(m, v17, l0, v19, int32(8953159), int32(4))
@@ -144,7 +144,7 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 				if v52 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v51
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v51
 					if v51 < int32(0) {
 						v56 = m.G1
 						v57 = m.G1
@@ -163,7 +163,7 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 						} else {
 							if v65 == int32(0) {
 								v69 = int32(0)
-								v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+								v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 								v72 = F_my_close(m, v70, v69)
 								mBase = m.M
 								v73 = m.ExcPending
@@ -185,11 +185,11 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 								v92 = v86 + int32(24)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 0, 8))) = v89
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = v89
-								v97 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8)))
+								v97 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65+int32(700))), 0, 8))) = v97
-								v101 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 0, 8)))
+								v101 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v88))))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65+int32(708))), 0, 8))) = v101
-								v105 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 0, 8)))
+								v105 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v92))))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65+int32(716))), 0, 8))) = v105
 								if base.Ui32(l3-int32(1)) < base.Ui32(int32(1023)) {
 									v116 = int32(1024)
@@ -206,8 +206,8 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 								} else {
 									v120 = v116
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 696, 4))) = v120
-								v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v65))+696)) = v120
+								v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 								v126 = F_my_seek(m, v122, int64(0), int32(2), int32(0))
 								mBase = m.M
 								v127 = m.ExcPending
@@ -215,13 +215,13 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 									return int32(0)
 								} else {
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 728, 8))) = v126
-									v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 696, 4)))
+									v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v65))+696))
 									if v129 == int32(0) {
 										v143 = v65
 										m.G0 = v10 + int32(736)
 										return v143
 									} else {
-										v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
+										v134 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))))
 										v138 = F_init_io_cache_ext(m, v65+int32(8), v134, v129, int32(2), v126, int32(0), int32(20))
 										mBase = m.M
 										v139 = m.ExcPending

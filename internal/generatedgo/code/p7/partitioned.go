@@ -73,11 +73,11 @@ func F_partitioned_key_cache_write(m *base.Module, l0 int32, l1 int32, l2 int32,
 	v17 = base.I64_div_u_s(l3, v16)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 	v21 = base.I32_rem_u_s(l1+base.I32_wrap_i64(v17), v20)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8))) = v14 | int64(1)<<(uint(base.I64_extend_i32_u(v21))%64)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l2)))) = v14 | int64(1)<<(uint(base.I64_extend_i32_u(v21))%64)
 	v26 = int32(1)
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27+v21<<(uint(int32(2))%32))), 0, 4)))
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 	v36 = v32 - base.I32_wrap_i64(l3-v16*v17)
 	if base.Ui32(l6) < base.Ui32(v36) {
 		goto L2
@@ -139,15 +139,15 @@ L10:
 	goto L1
 L11:
 	;
-	v60 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
-	v62 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))))
+	v60 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l2))))
+	v62 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+12)))
 	v63 = base.I64_div_u_s(v50, v62)
-	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v67 = base.I32_rem_u_s(l1+base.I32_wrap_i64(v63), v66)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8))) = v60 | int64(1)<<(uint(base.I64_extend_i32_u(v67))%64)
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60 | int64(1)<<(uint(base.I64_extend_i32_u(v67))%64)
+	v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72+v67<<(uint(int32(2))%32))), 0, 4)))
-	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+	v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 	if base.Ui32(v53) < base.Ui32(v77) {
 		goto L13
 	} else {

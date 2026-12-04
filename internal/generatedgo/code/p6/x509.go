@@ -319,7 +319,7 @@ L44:
 	}
 L45:
 	;
-	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+	v109 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 	if v109 == int32(0) {
 		v122 = v102
 		goto L46
@@ -370,7 +370,7 @@ L51:
 	goto L52
 L52:
 	;
-	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+	v118 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 	v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 268, 4)))
 	v120 = F_X509PrintSignature_ex(m, l0, v103, v119, v98, l2, l3)
 	mBase = m.M

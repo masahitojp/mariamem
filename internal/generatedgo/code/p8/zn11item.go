@@ -68,13 +68,13 @@ func F__ZN11Item_string13save_in_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 				v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))))
 				v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 102, 1))))
 				v24 = v20 & (v21 ^ int32(-1))
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 1))) = uint8(v24)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v19)))) = uint8(v24)
 			} else {
 			}
 			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4)))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 48, 4)))
 			v31 = m.T0[v30].(func(*base.Module, int32, int32, int32, int32) int32)(m, l1, v26, v27, v28)
 			mBase = m.M
@@ -141,7 +141,7 @@ func F__ZN11Item_sum_sp8val_realEv(m *base.Module, l0 int32) float64 {
 	v6 = m.G1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(372))), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4))) = v10 | int32(128)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[845]))) = v10 | int32(128)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	v20 = F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m, l0+int32(172), v9, l0+int32(74), v18, v19)
@@ -150,7 +150,7 @@ func F__ZN11Item_sum_sp8val_realEv(m *base.Module, l0 int32) float64 {
 	if v23 != 0 {
 		return float64(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[845]))) = v10
 		if v20 != 0 {
 			v31 = float64(0)
 			return v31

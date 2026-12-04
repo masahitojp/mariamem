@@ -91,7 +91,7 @@ L6:
 	goto L7
 L7:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 	if v28 == int32(0) {
 		goto L1
 	} else {
@@ -100,7 +100,7 @@ L7:
 L9:
 	;
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 12, 4)))
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 8, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+8))
 	if v32 != 0 {
 		goto L10
 	} else {
@@ -150,7 +150,7 @@ L16:
 	goto L15
 L17:
 	;
-	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
+	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))))
 	F__Z17tdc_release_shareP11TABLE_SHARE(m, v40)
 	mBase = m.M
 	v42 = m.ExcPending

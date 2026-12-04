@@ -63,7 +63,7 @@ func F__ZN17Json_schema_items8validateEPK16st_json_engine_tP11st_mem_rootPKhS6_(
 	m.G0 = v11
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
 	base.MemoryCopy(m, v11+int32(8), l1, int32(104))
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+36))
 	if v19 != int32(2) {
 		v86 = int32(0)
 		goto L1
@@ -129,7 +129,7 @@ L9:
 	}
 L10:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 28, 4)))
 	v55 = m.T0[v54].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, v11+int32(8), l2, l0+int32(32))
 	mBase = m.M
@@ -149,7 +149,7 @@ L11:
 	}
 L12:
 	;
-	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 44, 4)))
+	v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+44))
 	if v57 <= int32(2) {
 		goto L13
 	} else {
@@ -157,7 +157,7 @@ L12:
 	}
 L13:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 104, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+104))
 	v63 = F_json_skip_to_level(m, v11+int32(8), v62)
 	mBase = m.M
 	v64 = m.ExcPending
@@ -199,7 +199,7 @@ L18:
 	}
 L19:
 	;
-	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 104, 4)))
+	v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+104))
 	if v13 <= v69 {
 		goto L7
 	} else {

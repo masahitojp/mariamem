@@ -8910,7 +8910,7 @@
     "symbol": "_ZN3fmt3v126detail14do_write_floatIcNS1_14digit_groupingIcEENS0_14basic_appenderIcEENS1_14big_decimal_fpEEET1_S8_RKT2_RKNS0_12format_specsENS0_4signEiNS0_10locale_refE"
   },
   "11337": {
-    "file": "p4/misc_zn3fmt3v126detail13format_dragonens1_8basic_fpioeejirns1_6buffericeeri.go",
+    "file": "p4/misc_zn3.go",
     "go_name": "F__ZN3fmt3v126detail13format_dragonENS1_8basic_fpIoEEjiRNS1_6bufferIcEERi",
     "package": "p4",
     "symbol": "_ZN3fmt3v126detail13format_dragonENS1_8basic_fpIoEEjiRNS1_6bufferIcEERi"
@@ -23904,7 +23904,7 @@
     "symbol": "_ZL25check_lock_and_start_stmtP3THDP17Query_tables_listP10TABLE_LIST"
   },
   "13589": {
-    "file": "p2/misc_z11open_tablesp3thdrk14ddl_options_stpp10table_listpjjp19prelo_5d094be023d7.go",
+    "file": "p2/misc_z11.go",
     "go_name": "F__Z11open_tablesP3THDRK14DDL_options_stPP10TABLE_LISTPjjP19Prelocking_strategy",
     "package": "p2",
     "symbol": "_Z11open_tablesP3THDRK14DDL_options_stPP10TABLE_LISTPjjP19Prelocking_strategy"
@@ -25248,7 +25248,7 @@
     "symbol": "_my_thread_var"
   },
   "13790": {
-    "file": "p0/zn17item_zn17item_in_subselect24create_in_to_exists_condep4join.go",
+    "file": "p0/zn17item.go",
     "go_name": "F__ZN17Item_in_subselect24create_in_to_exists_condEP4JOIN",
     "package": "p0",
     "symbol": "_ZN17Item_in_subselect24create_in_to_exists_condEP4JOIN"
@@ -27882,7 +27882,7 @@
     "symbol": "_ZN14Sql_cmd_delete13prepare_innerEP3THD"
   },
   "14186": {
-    "file": "p5/zn14sql_zn14sql_cmd_delete13execute_innerep3thd.go",
+    "file": "p5/zn14sql.go",
     "go_name": "F__ZN14Sql_cmd_delete13execute_innerEP3THD",
     "package": "p5",
     "symbol": "_ZN14Sql_cmd_delete13execute_innerEP3THD"
@@ -36720,7 +36720,7 @@
     "symbol": "_Z7sortcmpPK13Binary_stringS1_PK15charset_info_st"
   },
   "15512": {
-    "file": "p1/misc_z19copy_if_not_allocedp6strings0_m.go",
+    "file": "p1/misc_z19.go",
     "go_name": "F__Z19copy_if_not_allocedP6StringS0_m",
     "package": "p1",
     "symbol": "_Z19copy_if_not_allocedP6StringS0_m"
@@ -37266,7 +37266,7 @@
     "symbol": "_Z21ddl_log_execute_entryP3THDj"
   },
   "15595": {
-    "file": "p1/misc_zl29ddl_log_execute_entry_no_lockp3thdj.go",
+    "file": "p1/misc_zl29.go",
     "go_name": "F__ZL29ddl_log_execute_entry_no_lockP3THDj",
     "package": "p1",
     "symbol": "_ZL29ddl_log_execute_entry_no_lockP3THDj"
@@ -42372,7 +42372,7 @@
     "symbol": "_Z12mhnsw_insertP5TABLEP6st_key"
   },
   "16361": {
-    "file": "p6/misc_zl12search_layerp11mhnsw_parampk7fvectorfjp12neighborhoodb.go",
+    "file": "p6/misc_zl12.go",
     "go_name": "F__ZL12search_layerP11MHNSW_paramPK7FVectorfjP12Neighborhoodb",
     "package": "p6",
     "symbol": "_ZL12search_layerP11MHNSW_paramPK7FVectorfjP12Neighborhoodb"
@@ -48438,7 +48438,7 @@
     "symbol": "_ZL29innobase_update_foreign_cacheP23ha_innobase_inplace_ctxP3THD"
   },
   "17272": {
-    "file": "p2/misc_z22commit_cache_norebuildp18alter_inplace_infop23ha_innobase_i_e0c29446f217.go",
+    "file": "p2/misc_z22.go",
     "go_name": "F__Z22commit_cache_norebuildP18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES5_P5trx_t",
     "package": "p2",
     "symbol": "_Z22commit_cache_norebuildP18Alter_inplace_infoP23ha_innobase_inplace_ctxPK5TABLES5_P5trx_t"
@@ -48510,7 +48510,7 @@
     "symbol": "_ZL25innobase_create_index_defPK5TABLEPK6st_keymbbP11index_def_tP16mem_block_info_t"
   },
   "17283": {
-    "file": "p5/znst3_znst3__211__introsortins_17_classicalgpolicyerzn12dict_table_335dd26b022c.go",
+    "file": "p5/znst3_211.go",
     "go_name": "F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyERZN12dict_table_t15prepare_instantERKS2_PKmRjEUlRK12dict_field_tSA_E_PS8_Lb0EEEvT1_SE_T0_NS_15iterator_traitsISE_E15difference_typeEb",
     "package": "p5",
     "symbol": "_ZNSt3__211__introsortINS_17_ClassicAlgPolicyERZN12dict_table_t15prepare_instantERKS2_PKmRjEUlRK12dict_field_tSA_E_PS8_Lb0EEEvT1_SE_T0_NS_15iterator_traitsISE_E15difference_typeEb"
@@ -48564,7 +48564,7 @@
     "symbol": "_ZN12dict_index_t19clear_instant_alterEv"
   },
   "17291": {
-    "file": "p0/znst3_znst3__211__introsortins_17_classicalgpolicyerzn12dict_index_b05099083e53.go",
+    "file": "p0/znst3_211.go",
     "go_name": "F__ZNSt3__211__introsortINS_17_ClassicAlgPolicyERZN12dict_index_t19clear_instant_alterEvEUlRK12dict_field_tS5_E_PS3_Lb0EEEvT1_S9_T0_NS_15iterator_traitsIS9_E15difference_typeEb",
     "package": "p0",
     "symbol": "_ZNSt3__211__introsortINS_17_ClassicAlgPolicyERZN12dict_index_t19clear_instant_alterEvEUlRK12dict_field_tS5_E_PS3_Lb0EEEvT1_S9_T0_NS_15iterator_traitsIS9_E15difference_typeEb"
@@ -76986,7 +76986,7 @@
     "symbol": "_Z25is_index_hint_conflictingP15Opt_hints_tableP13Opt_hints_key14opt_hints_enum"
   },
   "21559": {
-    "file": "p8/misc_zn3lex23resolve_optimizer_hintsev.go",
+    "file": "p8/misc_zn3.go",
     "go_name": "F__ZN3LEX23resolve_optimizer_hintsEv",
     "package": "p8",
     "symbol": "_ZN3LEX23resolve_optimizer_hintsEv"
@@ -92664,7 +92664,7 @@
     "symbol": "sp_3072_cond_add_56"
   },
   "4314": {
-    "file": "p0/sp_sp_3072_mod_56.go",
+    "file": "p0/sp.go",
     "go_name": "F_sp_3072_mod_56",
     "package": "p0",
     "symbol": "sp_3072_mod_56"
@@ -92688,7 +92688,7 @@
     "symbol": "sp_3072_add_28"
   },
   "4318": {
-    "file": "p4/sp_sp_3072_mul_28.go",
+    "file": "p4/sp.go",
     "go_name": "F_sp_3072_mul_28",
     "package": "p4",
     "symbol": "sp_3072_mul_28"
@@ -92844,7 +92844,7 @@
     "symbol": "sp_4096_mul_add_162"
   },
   "4341": {
-    "file": "p0/sp_sp_rsaprivate_4096.go",
+    "file": "p0/sp.go",
     "go_name": "F_sp_RsaPrivate_4096",
     "package": "p0",
     "symbol": "sp_RsaPrivate_4096"
@@ -92874,7 +92874,7 @@
     "symbol": "sp_4096_cond_add_81"
   },
   "4346": {
-    "file": "p2/sp_sp_4096_mod_81.go",
+    "file": "p2/sp.go",
     "go_name": "F_sp_4096_mod_81",
     "package": "p2",
     "symbol": "sp_4096_mod_81"
@@ -99744,7 +99744,7 @@
     "symbol": "translog_soft_sync_end"
   },
   "5387": {
-    "file": "p1/maria_maria_create.go",
+    "file": "p1/maria.go",
     "go_name": "F_maria_create",
     "package": "p1",
     "symbol": "maria_create"
@@ -110874,7 +110874,7 @@
     "symbol": "_Z19filesort_use_addonsP5TABLEjPjS1_S1_S1_"
   },
   "7066": {
-    "file": "p4/misc_z8filesortp3thdp5tablep8filesortp16filesort_trackerp4joiny.go",
+    "file": "p4/misc_z8.go",
     "go_name": "F__Z8filesortP3THDP5TABLEP8FilesortP16Filesort_trackerP4JOINy",
     "package": "p4",
     "symbol": "_Z8filesortP3THDP5TABLEP8FilesortP16Filesort_trackerP4JOINy"

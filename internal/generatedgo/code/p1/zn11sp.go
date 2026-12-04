@@ -115,7 +115,7 @@ L13:
 L14:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8953159)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8772771)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8772771)
 	F_my_error(m, int32(1308), int32(0), v7)
 	mBase = m.M
 	v48 = m.ExcPending
@@ -204,7 +204,7 @@ func F__ZN11sp_expr_lex26sp_continue_when_statementEP3THDPK25st_mysql_const_lex_
 			} else {
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v18
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8772771)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772771)
 				F_my_error(m, int32(1308), int32(0), v8)
 				mBase = m.M
 				v25 = m.ExcPending
@@ -219,7 +219,7 @@ func F__ZN11sp_expr_lex26sp_continue_when_statementEP3THDPK25st_mysql_const_lex_
 		} else {
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v18
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8772771)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772771)
 			F_my_error(m, int32(1308), int32(0), v8)
 			mBase = m.M
 			v25 = m.ExcPending
@@ -349,7 +349,7 @@ L6:
 	goto L7
 L7:
 	;
-	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 116, 4)))
+	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+116))
 	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51+v46)), 0, 4)))
 	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 0, 8)))
 	v56 = int64(32)
@@ -400,7 +400,7 @@ L14:
 	goto L5
 L15:
 	;
-	v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 36, 4)))
+	v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+36))
 	if v91 != 0 {
 		v23 = v91
 		v29 = int32(0)
@@ -478,7 +478,7 @@ L26:
 	;
 	v126 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 8, 4))) = l3
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 0, 8))) = v126
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v118)))) = v126
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 12, 4))) = v118
 	v134 = F_insert_dynamic(m, l0+int32(116), v114+int32(12))
 	mBase = m.M

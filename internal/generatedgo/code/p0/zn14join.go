@@ -16,8 +16,8 @@ func F__ZN14JOIN_CACHE_BKA16setup_aux_bufferER17st_handler_buffer(m *base.Module
 	_ = v6
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v3
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v5 + v6
 	return int32(0)
 }

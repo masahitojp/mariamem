@@ -391,7 +391,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 						if v31 == v29 {
 							v34 = int32(0)
 							v42 = int32(128)
-							v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+							v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 							v46 = F_wc_RNG_HealthTest_ex_internal(m, v13, int32(1), v34, v34, int32(15988640), int32(48), int32(15988688), int32(32), v13+v42, v42, v45)
 							mBase = m.M
 							if v46 == v34 {
@@ -423,7 +423,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 									if v107 != 0 {
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v104
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v104
 										if v104 == int32(-1) {
 											v114 = F___wrap_open(m, int32(8571394), int32(67108864), int32(0))
 											mBase = m.M
@@ -431,7 +431,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 											if v115 != 0 {
 												return int32(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v114
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v114
 												if v114 == int32(-1) {
 													v639 = base.AtomicFence(m)
 													v640 = int32(0)
@@ -442,7 +442,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 													v647 = base.AtomicFence(m)
 													v666 = v29
 													v669 = int32(-199)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 													v674 = v669
 												} else {
 													v119 = v114
@@ -468,7 +468,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 													v147 = v145 - int32(16)
 													m.G0 = v147
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 12, 4))) = int32(36)
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 8, 4))) = v13
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+8)) = v13
 													v156 = F___wasi_fd_read(m, v119, v147+int32(8), int32(1), v147+int32(4))
 													mBase = m.M
 													if v156 != 0 {
@@ -481,14 +481,14 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157)), 0, 4))) = v161
 														v165 = int32(-1)
 													} else {
-														v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 4, 4)))
+														v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+4))
 														v165 = v164
 													}
 													m.G0 = v147 + int32(16)
 													v169 = m.G1
 													if v165 < int32(0) {
 													} else {
-														v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
+														v173 = *(*int32)(unsafe.Add(mBase, _consts[21]))
 														if v173 == int32(0) {
 														} else {
 															v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169+int32(344))), 0, 4)))
@@ -499,7 +499,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																v182 = F___clock_gettime(m, int32(1), v129)
 																mBase = m.M
 																v183 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 8, 4))))
-																v184 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 8)))
+																v184 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v129))))
 																v186 = F___pthread_mutex_lock(m, int32(18774108))
 																mBase = m.M
 																if base.Ui32(int32(4095)) < base.Ui32(v119) {
@@ -509,26 +509,26 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																	} else {
 																		v195 = v191 * int32(440)
 																		v196 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831936, 8)))
-																		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831936, 8))) = v196 + base.I64_extend_i32_u(v165)
+																		*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[248]))) = v196 + base.I64_extend_i32_u(v165)
 																		v200 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831952, 8)))
-																		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831952, 8))) = v200 + int64(1)
+																		*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[249]))) = v200 + int64(1)
 																		v204 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831968, 8)))
 																		if v182 != 0 {
 																			v209 = int64(0)
 																		} else {
 																			v209 = v184*int64(1000000000) + v183
 																		}
-																		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831968, 8))) = v204 + (v209 + v144)
+																		*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[33]))) = v204 + (v209 + v144)
 																	}
 																}
 																v215 = F___pthread_mutex_unlock(m, int32(18774108))
 																mBase = m.M
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179)), 0, 4))) = v180
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v179)))) = v180
 															}
 														}
 													}
 													m.G0 = v129 + int32(16)
-													v226 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+													v226 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 													v227 = F___wrap_close(m, v226)
 													mBase = m.M
 													if v165 != int32(36) {
@@ -541,7 +541,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 														v647 = base.AtomicFence(m)
 														v666 = v29
 														v669 = int32(-199)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 														v674 = v669
 													} else {
 														v230 = int32(36)
@@ -591,8 +591,8 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 															}
 															v300 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295-int32(1))), 0, 1))))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4))) = base.I32_wrap_i64(int64(base.Ui64(base.I64_extend_i32_u(v230)-int64(512))>>(uint(int64(63))%64))) - int32(1)
-															v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4)))
-															v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4)))
+															v316 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v243))))
+															v317 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v243))))
 															v318 = int32(0)
 															v320 = int32(512)
 															base.MemoryFill(m, v243, v318, v320)
@@ -610,22 +610,22 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																		v351 = v243 + v348<<(uint(v349)%32)
 																		v352 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v351)), 0, 2))))
 																		v354 = v352 + v349
-																		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v351)), 0, 2))) = uint16(v354)
+																		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v351)))) = uint16(v354)
 																		v358 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+v349)), 0, 1))))
 																		v361 = v243 + v358<<(uint(v349)%32)
 																		v362 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v361)), 0, 2))))
 																		v364 = v362 + v349
-																		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v361)), 0, 2))) = uint16(v364)
+																		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v361)))) = uint16(v364)
 																		v368 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+int32(2))), 0, 1))))
 																		v371 = v243 + v368<<(uint(v349)%32)
 																		v372 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v371)), 0, 2))))
 																		v374 = v372 + v349
-																		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v371)), 0, 2))) = uint16(v374)
+																		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v371)))) = uint16(v374)
 																		v378 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+int32(3))), 0, 1))))
 																		v381 = v243 + v378<<(uint(v349)%32)
 																		v382 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v381)), 0, 2))))
 																		v384 = v382 + v349
-																		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v381)), 0, 2))) = uint16(v384)
+																		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v381)))) = uint16(v384)
 																		v387 = v341 + int32(4)
 																		if v327-v331 != v387 {
 																			v341 = v387
@@ -646,7 +646,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																			v419 = v243 + v416<<(uint(v417)%32)
 																			v420 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))))
 																			v422 = v420 + v417
-																			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))) = uint16(v422)
+																			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v419)))) = uint16(v422)
 																			v427 = v406 - v417
 																			if v427 != 0 {
 																				v406 = v427
@@ -668,7 +668,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																		v419 = v243 + v416<<(uint(v417)%32)
 																		v420 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))))
 																		v422 = v420 + v417
-																		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))) = uint16(v422)
+																		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v419)))) = uint16(v422)
 																		v427 = v406 - v417
 																		if v427 != 0 {
 																			v406 = v427
@@ -716,12 +716,12 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																	v514 = v243 + v511<<(uint(v512)%32)
 																	v515 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v514)), 0, 2))))
 																	v517 = v515 - v512
-																	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v514)), 0, 2))) = uint16(v517)
+																	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v514)))) = uint16(v517)
 																	v520 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v499+v327)), 0, 1))))
 																	v523 = v243 + v520<<(uint(v512)%32)
 																	v524 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v523)), 0, 2))))
 																	v526 = v524 + v512
-																	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v523)), 0, 2))) = uint16(v526)
+																	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v523)))) = uint16(v526)
 																	v534 = v502 | base.B2i32(base.Ui32(int32(324)) < base.Ui32(v526&int32(65535)))
 																	v536 = v500 - v512
 																	if v327 != v536 {
@@ -760,10 +760,10 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 															v647 = base.AtomicFence(m)
 															v666 = v29
 															v669 = int32(-199)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 															v674 = v669
 														} else {
-															v569 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+															v569 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 															if v569 == int32(0) {
 																v639 = base.AtomicFence(m)
 																v640 = int32(0)
@@ -774,7 +774,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																v647 = base.AtomicFence(m)
 																v666 = v29
 																v669 = int32(-199)
-																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																v674 = v669
 															} else {
 																*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 175, 8))) = int64(0)
@@ -796,10 +796,10 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																	v647 = base.AtomicFence(m)
 																	v666 = v29
 																	v669 = int32(-199)
-																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																	v674 = v669
 																} else {
-																	v591 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 175, 8)))
+																	v591 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+175))
 																	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v585)), 47, 8))) = v591
 																	v603 = int32(0)
 																	v594, v594__h, v598, v598__h, v602, v602__h = base.Simd_p_fx383(m, v13, v585, v603)
@@ -816,24 +816,24 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																		v647 = base.AtomicFence(m)
 																		v666 = v29
 																		v669 = int32(-199)
-																		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																		v674 = v669
 																	} else {
 																		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 0, 8))) = int64(1)
 																		v615 = base.AtomicFence(m)
 																		v616 = int32(0)
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = v616
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = v616
 																		base.Simd_p_v128_store(m, v13, int32(16), v574, v574__h)
 																		base.Simd_p_v128_store(m, v13, v616, v574, v574__h)
 																		v622 = base.AtomicFence(m)
-																		v623 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+																		v623 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 																		v624 = F_Hash_DRBG_Generate(m, v623, l1, l2)
 																		mBase = m.M
 																		v630 = v624
 																		if v630 != 0 {
 																			v666 = v29
 																			v669 = int32(-199)
-																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																			v674 = v669
 																		} else {
 																			v674 = int32(0)
@@ -871,7 +871,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 											v147 = v145 - int32(16)
 											m.G0 = v147
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 12, 4))) = int32(36)
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 8, 4))) = v13
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+8)) = v13
 											v156 = F___wasi_fd_read(m, v119, v147+int32(8), int32(1), v147+int32(4))
 											mBase = m.M
 											if v156 != 0 {
@@ -884,14 +884,14 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157)), 0, 4))) = v161
 												v165 = int32(-1)
 											} else {
-												v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 4, 4)))
+												v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v147))+4))
 												v165 = v164
 											}
 											m.G0 = v147 + int32(16)
 											v169 = m.G1
 											if v165 < int32(0) {
 											} else {
-												v173 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
+												v173 = *(*int32)(unsafe.Add(mBase, _consts[21]))
 												if v173 == int32(0) {
 												} else {
 													v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169+int32(344))), 0, 4)))
@@ -902,7 +902,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 														v182 = F___clock_gettime(m, int32(1), v129)
 														mBase = m.M
 														v183 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 8, 4))))
-														v184 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 8)))
+														v184 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v129))))
 														v186 = F___pthread_mutex_lock(m, int32(18774108))
 														mBase = m.M
 														if base.Ui32(int32(4095)) < base.Ui32(v119) {
@@ -912,26 +912,26 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 															} else {
 																v195 = v191 * int32(440)
 																v196 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831936, 8)))
-																*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831936, 8))) = v196 + base.I64_extend_i32_u(v165)
+																*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[248]))) = v196 + base.I64_extend_i32_u(v165)
 																v200 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831952, 8)))
-																*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831952, 8))) = v200 + int64(1)
+																*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[249]))) = v200 + int64(1)
 																v204 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831968, 8)))
 																if v182 != 0 {
 																	v209 = int64(0)
 																} else {
 																	v209 = v184*int64(1000000000) + v183
 																}
-																*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v195)), 18831968, 8))) = v204 + (v209 + v144)
+																*(*int64)(unsafe.Add(mBase, uint64(uint32(v195))+uint64(_consts[33]))) = v204 + (v209 + v144)
 															}
 														}
 														v215 = F___pthread_mutex_unlock(m, int32(18774108))
 														mBase = m.M
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179)), 0, 4))) = v180
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v179)))) = v180
 													}
 												}
 											}
 											m.G0 = v129 + int32(16)
-											v226 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v226 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v227 = F___wrap_close(m, v226)
 											mBase = m.M
 											if v165 != int32(36) {
@@ -944,7 +944,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 												v647 = base.AtomicFence(m)
 												v666 = v29
 												v669 = int32(-199)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 												v674 = v669
 											} else {
 												v230 = int32(36)
@@ -994,8 +994,8 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 													}
 													v300 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295-int32(1))), 0, 1))))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4))) = base.I32_wrap_i64(int64(base.Ui64(base.I64_extend_i32_u(v230)-int64(512))>>(uint(int64(63))%64))) - int32(1)
-													v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4)))
-													v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243)), 0, 4)))
+													v316 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v243))))
+													v317 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v243))))
 													v318 = int32(0)
 													v320 = int32(512)
 													base.MemoryFill(m, v243, v318, v320)
@@ -1013,22 +1013,22 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																v351 = v243 + v348<<(uint(v349)%32)
 																v352 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v351)), 0, 2))))
 																v354 = v352 + v349
-																*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v351)), 0, 2))) = uint16(v354)
+																*(*uint16)(unsafe.Add(mBase, uint64(uint32(v351)))) = uint16(v354)
 																v358 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+v349)), 0, 1))))
 																v361 = v243 + v358<<(uint(v349)%32)
 																v362 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v361)), 0, 2))))
 																v364 = v362 + v349
-																*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v361)), 0, 2))) = uint16(v364)
+																*(*uint16)(unsafe.Add(mBase, uint64(uint32(v361)))) = uint16(v364)
 																v368 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+int32(2))), 0, 1))))
 																v371 = v243 + v368<<(uint(v349)%32)
 																v372 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v371)), 0, 2))))
 																v374 = v372 + v349
-																*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v371)), 0, 2))) = uint16(v374)
+																*(*uint16)(unsafe.Add(mBase, uint64(uint32(v371)))) = uint16(v374)
 																v378 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v347+int32(3))), 0, 1))))
 																v381 = v243 + v378<<(uint(v349)%32)
 																v382 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v381)), 0, 2))))
 																v384 = v382 + v349
-																*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v381)), 0, 2))) = uint16(v384)
+																*(*uint16)(unsafe.Add(mBase, uint64(uint32(v381)))) = uint16(v384)
 																v387 = v341 + int32(4)
 																if v327-v331 != v387 {
 																	v341 = v387
@@ -1049,7 +1049,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																	v419 = v243 + v416<<(uint(v417)%32)
 																	v420 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))))
 																	v422 = v420 + v417
-																	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))) = uint16(v422)
+																	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v419)))) = uint16(v422)
 																	v427 = v406 - v417
 																	if v427 != 0 {
 																		v406 = v427
@@ -1071,7 +1071,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																v419 = v243 + v416<<(uint(v417)%32)
 																v420 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))))
 																v422 = v420 + v417
-																*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v419)), 0, 2))) = uint16(v422)
+																*(*uint16)(unsafe.Add(mBase, uint64(uint32(v419)))) = uint16(v422)
 																v427 = v406 - v417
 																if v427 != 0 {
 																	v406 = v427
@@ -1119,12 +1119,12 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 															v514 = v243 + v511<<(uint(v512)%32)
 															v515 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v514)), 0, 2))))
 															v517 = v515 - v512
-															*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v514)), 0, 2))) = uint16(v517)
+															*(*uint16)(unsafe.Add(mBase, uint64(uint32(v514)))) = uint16(v517)
 															v520 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v499+v327)), 0, 1))))
 															v523 = v243 + v520<<(uint(v512)%32)
 															v524 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v523)), 0, 2))))
 															v526 = v524 + v512
-															*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v523)), 0, 2))) = uint16(v526)
+															*(*uint16)(unsafe.Add(mBase, uint64(uint32(v523)))) = uint16(v526)
 															v534 = v502 | base.B2i32(base.Ui32(int32(324)) < base.Ui32(v526&int32(65535)))
 															v536 = v500 - v512
 															if v327 != v536 {
@@ -1163,10 +1163,10 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 													v647 = base.AtomicFence(m)
 													v666 = v29
 													v669 = int32(-199)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 													v674 = v669
 												} else {
-													v569 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+													v569 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 													if v569 == int32(0) {
 														v639 = base.AtomicFence(m)
 														v640 = int32(0)
@@ -1177,7 +1177,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 														v647 = base.AtomicFence(m)
 														v666 = v29
 														v669 = int32(-199)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 														v674 = v669
 													} else {
 														*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 175, 8))) = int64(0)
@@ -1199,10 +1199,10 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 															v647 = base.AtomicFence(m)
 															v666 = v29
 															v669 = int32(-199)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 															v674 = v669
 														} else {
-															v591 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 175, 8)))
+															v591 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+175))
 															*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v585)), 47, 8))) = v591
 															v603 = int32(0)
 															v594, v594__h, v598, v598__h, v602, v602__h = base.Simd_p_fx383(m, v13, v585, v603)
@@ -1219,24 +1219,24 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 																v647 = base.AtomicFence(m)
 																v666 = v29
 																v669 = int32(-199)
-																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																v674 = v669
 															} else {
 																*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v569)), 0, 8))) = int64(1)
 																v615 = base.AtomicFence(m)
 																v616 = int32(0)
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = v616
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = v616
 																base.Simd_p_v128_store(m, v13, int32(16), v574, v574__h)
 																base.Simd_p_v128_store(m, v13, v616, v574, v574__h)
 																v622 = base.AtomicFence(m)
-																v623 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+																v623 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 																v624 = F_Hash_DRBG_Generate(m, v623, l1, l2)
 																mBase = m.M
 																v630 = v624
 																if v630 != 0 {
 																	v666 = v29
 																	v669 = int32(-199)
-																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+																	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 																	v674 = v669
 																} else {
 																	v674 = int32(0)
@@ -1253,7 +1253,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 								} else {
 									v666 = int32(3)
 									v669 = int32(-209)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 									v674 = v669
 									m.G0 = v13 + int32(256)
 									return v674
@@ -1261,7 +1261,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 							} else {
 								v666 = int32(3)
 								v669 = int32(-209)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 								v674 = v669
 								m.G0 = v13 + int32(256)
 								return v674
@@ -1271,7 +1271,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 							if v630 != 0 {
 								v666 = v29
 								v669 = int32(-199)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v666)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v666)
 								v674 = v669
 							} else {
 								v674 = int32(0)

@@ -40,7 +40,7 @@ func F__ZN21rpl_binlog_state_base12count_nolockEv(m *base.Module, l0 int32) int3
 		v10 = v2
 		v11 = v2
 		for {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 			if base.Ui32(v11) < base.Ui32(v13) {
 				v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+v11*int32(12))), 8, 4)))
@@ -51,7 +51,7 @@ func F__ZN21rpl_binlog_state_base12count_nolockEv(m *base.Module, l0 int32) int3
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 16, 4)))
 			v22 = v21 + v10
 			v24 = v11 + int32(1)
-			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+			v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 			if base.Ui32(v24) < base.Ui32(v25) {
 				v10 = v22
 				v11 = v24

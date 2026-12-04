@@ -31,6 +31,7 @@ def test_ordered_upstream_identity():
         'pure-memory32.patch', 'controlled-thread-traps.patch', 'host-logical-memory.patch',
         'linear-memory-owner.patch', 'helper-bridge.patch', 'export-collision.patch',
         'zero-bulk-bounds.patch', 'wait-timeout-range.patch', 'thread-id-range.patch',
+        'memory32-bounds-subsumption.patch',
     ]
     for name, digest in translation['patches_sha256'].items():
         assert hashlib.sha256((ROOT/(BENCHMARKS / 'spikes/wasm2go')/name).read_bytes()).hexdigest() == digest

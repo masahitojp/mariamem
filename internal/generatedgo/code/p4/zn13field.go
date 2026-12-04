@@ -68,8 +68,8 @@ func F__ZN13Field_newdate10store_TIMEEPK13st_mysql_time(m *base.Module, l0 int32
 	_ = v15
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v12 = v4 + (v5<<(uint(int32(5))%32) + v8<<(uint(int32(9))%32))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 2))) = uint16(v12)
 	v15 = int32(base.Ui32(v12) >> (uint(int32(16)) % 32))
@@ -94,10 +94,10 @@ func F__ZN13Field_newdate11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 2, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v5)
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 1, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1, 1))) = uint8(v8)
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2, 1))) = uint8(v11)
 	return

@@ -79,9 +79,9 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 32, 4)))
 			if v28 == int32(2) {
 				v37 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 136, 1))))
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 84, 4)))
+				v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+84))
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 4, 4)))
-				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 132, 4)))
+				v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+132))
 				v42 = F__Z18get_interval_valueP3THDP4Item13interval_typeP8INTERVAL(m, l1, v40, v41, v10)
 				mBase = m.M
 				v43 = m.ExcPending
@@ -90,14 +90,14 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 				} else {
 					if v42 != 0 {
 						v53 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 						m.G0 = v10 + int32(48)
 						return v53
 					} else {
 						if v37&int32(1) != 0 {
 							v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 1))))
 							v48 = v46 ^ int32(1)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 1))) = uint8(v48)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = uint8(v48)
 						} else {
 						}
 						v51 = F__Z17date_add_intervalP3THDP13st_mysql_time13interval_typeRK8INTERVALb(m, l1, l3, v41, v10, int32(1))
@@ -107,7 +107,7 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 							return int32(0)
 						} else {
 							v53 = v51
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 							m.G0 = v10 + int32(48)
 							return v53
 						}
@@ -122,9 +122,9 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 				} else {
 					if v32 == int32(0) {
 						v37 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 136, 1))))
-						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 84, 4)))
+						v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+84))
 						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 4, 4)))
-						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 132, 4)))
+						v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+132))
 						v42 = F__Z18get_interval_valueP3THDP4Item13interval_typeP8INTERVAL(m, l1, v40, v41, v10)
 						mBase = m.M
 						v43 = m.ExcPending
@@ -133,14 +133,14 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 						} else {
 							if v42 != 0 {
 								v53 = int32(1)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 								m.G0 = v10 + int32(48)
 								return v53
 							} else {
 								if v37&int32(1) != 0 {
 									v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 1))))
 									v48 = v46 ^ int32(1)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 40, 1))) = uint8(v48)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = uint8(v48)
 								} else {
 								}
 								v51 = F__Z17date_add_intervalP3THDP13st_mysql_time13interval_typeRK8INTERVALb(m, l1, l3, v41, v10, int32(1))
@@ -150,7 +150,7 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 									return int32(0)
 								} else {
 									v53 = v51
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 									m.G0 = v10 + int32(48)
 									return v53
 								}
@@ -158,7 +158,7 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 						}
 					} else {
 						v53 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 						m.G0 = v10 + int32(48)
 						return v53
 					}
@@ -166,7 +166,7 @@ func F__ZNK37Func_handler_date_add_interval_string8get_dateEP3THDP17Item_handled
 			}
 		} else {
 			v53 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))) = uint8(v53)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+74)) = uint8(v53)
 			m.G0 = v10 + int32(48)
 			return v53
 		}

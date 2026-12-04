@@ -93,7 +93,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 1156, 4)))
 	if v19 != int32(8) {
 		if v17 == int32(0) {
-			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+			v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 			v46 = F_maria_delete_all_rows(m, v45)
 			mBase = m.M
 			v47 = m.ExcPending
@@ -107,7 +107,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 		} else {
 			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 232, 4)))
 			if v35 == int32(0) {
-				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+				v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 				v46 = F_maria_delete_all_rows(m, v45)
 				mBase = m.M
 				v47 = m.ExcPending
@@ -121,7 +121,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 			} else {
 				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 104, 4)))
 				if v38 == int32(0) {
-					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+					v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 					v46 = F_maria_delete_all_rows(m, v45)
 					mBase = m.M
 					v47 = m.ExcPending
@@ -144,7 +144,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 							m.G0 = v9 + int32(16)
 							return v48
 						} else {
-							v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+							v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 							v46 = F_maria_delete_all_rows(m, v45)
 							mBase = m.M
 							v47 = m.ExcPending
@@ -161,11 +161,11 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
+		v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 752, 4)))
 		if v23 != 0 {
 			if v17 == int32(0) {
-				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+				v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 				v46 = F_maria_delete_all_rows(m, v45)
 				mBase = m.M
 				v47 = m.ExcPending
@@ -179,7 +179,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 			} else {
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 232, 4)))
 				if v35 == int32(0) {
-					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+					v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 					v46 = F_maria_delete_all_rows(m, v45)
 					mBase = m.M
 					v47 = m.ExcPending
@@ -193,7 +193,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 				} else {
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 104, 4)))
 					if v38 == int32(0) {
-						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+						v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 						v46 = F_maria_delete_all_rows(m, v45)
 						mBase = m.M
 						v47 = m.ExcPending
@@ -216,7 +216,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 								m.G0 = v9 + int32(16)
 								return v48
 							} else {
-								v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+								v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 								v46 = F_maria_delete_all_rows(m, v45)
 								mBase = m.M
 								v47 = m.ExcPending
@@ -291,7 +291,7 @@ func F__ZN8ha_maria20indexes_are_disabledEv(m *base.Module, l0 int32) int32 {
 	if v7 == v2 {
 		v26 = v2
 	} else {
-		v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 288, 8)))
+		v10 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+288))
 		v11 = int64(-1)
 		if base.Ui32(int32(64)) <= base.Ui32(v7) {
 			v19 = v11
@@ -390,12 +390,12 @@ func F__ZN8ha_maria26check_if_incompatible_dataEP14HA_CREATE_INFOj(m *base.Modul
 	if v23 != v24 {
 		v72 = v22
 	} else {
-		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
+		v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+60))
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1264, 4)))
 		if v26 != v27 {
 			v72 = v22
 		} else {
-			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
+			v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+64))
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1268, 4)))
 			if v29 != v30 {
 				v72 = v22
@@ -404,13 +404,13 @@ func F__ZN8ha_maria26check_if_incompatible_dataEP14HA_CREATE_INFOj(m *base.Modul
 				if v32 != v21 {
 					v72 = v22
 				} else {
-					v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 556, 4)))
+					v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+148))
+					v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+556))
 					if v34 != v35 {
 						v72 = v22
 					} else {
 						if v34 != int32(2) {
-							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 144, 4)))
+							v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+144))
 							if v42 == int32(2) {
 								v45 = int32(1)
 							} else {
@@ -431,12 +431,12 @@ func F__ZN8ha_maria26check_if_incompatible_dataEP14HA_CREATE_INFOj(m *base.Modul
 							if l2 == int32(0) {
 								v72 = v22
 							} else {
-								v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 144, 4)))
+								v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+144))
 								if v57 == int32(0) {
 									if l2&int32(2) != 0 {
 										v72 = v22
 									} else {
-										v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+										v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 										v72 = base.B2i32((v64^v52)&int32(96) != int32(0))
 									}
 								} else {
@@ -450,7 +450,7 @@ func F__ZN8ha_maria26check_if_incompatible_dataEP14HA_CREATE_INFOj(m *base.Modul
 								if l2&int32(2) != 0 {
 									v72 = v22
 								} else {
-									v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4)))
+									v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96))
 									v72 = base.B2i32((v64^v52)&int32(96) != int32(0))
 								}
 							}

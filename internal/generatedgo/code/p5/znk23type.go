@@ -39,7 +39,7 @@ func F__ZNK23Type_handler_int_result13make_cmp_itemEP3THDPK15charset_info_st(m *
 	} else {
 		if v7 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(16255548)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16255548)
 		} else {
 		}
 		return v7
@@ -165,8 +165,8 @@ func F__ZNK23Type_handler_linestring21make_constructor_itemEP3THDP4ListI4ItemE(m
 				} else {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 128, 8))) = int64(4294967298)
 					v27 = int32(39)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 2))) = uint16(v27)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(17003412)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v23))+8)) = uint16(v27)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(17003412)
 					v31 = v23
 					return v31
 				}
@@ -233,8 +233,8 @@ func F__ZNK23Type_handler_multipoint21make_constructor_itemEP3THDP4ListI4ItemE(m
 				} else {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 128, 8))) = int64(4294967300)
 					v27 = int32(39)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 8, 2))) = uint16(v27)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = int32(17005264)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v23))+8)) = uint16(v27)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(17005264)
 					v31 = v23
 					return v31
 				}
@@ -251,6 +251,6 @@ func F__ZNK23Type_handler_var_string32Column_definition_prepare_stage2EP17Column
 	_ = v10
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 68, 4)))
 	v10 = int32(4)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 4))) = int32(base.Ui32(v5)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v5)>>(uint(v10)%32))&v10 ^ int32(3) | int32(2032)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28)) = int32(base.Ui32(v5)>>(uint(int32(5))%32))&int32(1) | int32(base.Ui32(v5)>>(uint(v10)%32))&v10 ^ int32(3) | int32(2032)
 	return int32(0)
 }

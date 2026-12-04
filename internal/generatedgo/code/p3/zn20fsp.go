@@ -100,7 +100,7 @@ L6:
 	}
 L7:
 	;
-	v83 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 8)))
+	v83 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+80))
 	if base.Ui64(l1) < base.Ui64(v83) {
 		goto L1
 	} else {
@@ -115,7 +115,7 @@ L9:
 L10:
 	;
 	v42 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 1))) = uint8(v42)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+156)) = uint8(v42)
 	v44 = F___pthread_mutex_unlock(m, l0)
 	mBase = m.M
 	v46 = F_my_sync(m, v27, int32(16))
@@ -133,7 +133,7 @@ L11:
 	goto L13
 L13:
 	;
-	v41 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 1))))
+	v41 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+156)))
 	if v41 != 0 {
 		goto L11
 	} else {
@@ -157,7 +157,7 @@ L17:
 	v50 = F___pthread_mutex_lock(m, l0)
 	mBase = m.M
 	v51 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 1))) = uint8(v51)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+156)) = uint8(v51)
 	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 	if v54 == v51 {
 		goto L21
@@ -282,7 +282,7 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 	if v5 == int32(0) {
 		v8 = F___pthread_mutex_lock(m, l0)
 		mBase = m.M
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		if v9 == int32(0) {
 			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
 			mBase = m.M
@@ -296,7 +296,7 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 			}
 		} else {
 			v13 = v9 - int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v13
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v13
 			if v13 != 0 {
 			} else {
 				v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 5, 1))))
@@ -376,7 +376,7 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 					if v56 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 712, 4))) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+712)) = l1
 						return
 					}
 				}
@@ -387,12 +387,12 @@ func F__ZN20fsp_binlog_page_fifo16release_page_mtrEP21fsp_binlog_page_entryP5mtr
 				if v56 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 712, 4))) = l1
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+712)) = l1
 					return
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 712, 4))) = l1
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+712)) = l1
 			return
 		}
 	}

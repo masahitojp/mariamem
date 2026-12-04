@@ -47,7 +47,7 @@ func F_default_reporter(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		if v18 != 0 {
 			return
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 			v25 = F_vfprintf(m, v11, l1, v24)
 			mBase = m.M
 			v26 = m.ExcPending
@@ -79,7 +79,7 @@ func F_default_reporter(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		if v23 != 0 {
 			return
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 			v25 = F_vfprintf(m, v11, l1, v24)
 			mBase = m.M
 			v26 = m.ExcPending
@@ -105,7 +105,7 @@ func F_default_reporter(m *base.Module, l0 int32, l1 int32, l2 int32) {
 			}
 		}
 	default:
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 		v25 = F_vfprintf(m, v11, l1, v24)
 		mBase = m.M
 		v26 = m.ExcPending

@@ -91,7 +91,7 @@ func F__ZNK32Type_handler_general_purpose_int12is_supertypeERK19Type_std_attribu
 				if v22 != 0 {
 					return int32(0)
 				} else {
-					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 16, 4)))
 					v25 = m.T0[v24].(func(*base.Module, int32) int32)(m, l0)
 					mBase = m.M

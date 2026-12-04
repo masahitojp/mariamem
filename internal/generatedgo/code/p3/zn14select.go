@@ -45,7 +45,7 @@ func F__ZN14select_to_fileD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 			v15 = F_my_close(m, v13, int32(16))
 			mBase = m.M
 			v16 = m.ExcPending

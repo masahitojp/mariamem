@@ -41,7 +41,7 @@ func F__ZN22Json_schema_ex_minimum8validateEPK16st_json_engine_tP11st_mem_rootPK
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v10
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	if v13 == int32(4) {
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 40, 4)))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 104, 4)))
@@ -175,7 +175,7 @@ L5:
 	}
 L6:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 104, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+104))
 	if v28 < v21 {
 		goto L2
 	} else {
@@ -186,7 +186,7 @@ L7:
 	goto L8
 L8:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 40, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+40))
 	if v41 != int32(1) {
 		goto L10
 	} else {
@@ -207,11 +207,11 @@ L10:
 	}
 L11:
 	;
-	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	goto L12
 L12:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	v57 = F_json_read_keyname_chr(m, v12+int32(8))
 	mBase = m.M
 	v58 = m.ExcPending
@@ -261,7 +261,7 @@ L17:
 	}
 L18:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 44, 4)))
+	v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+44))
 	if int32(2) < v84 {
 		goto L10
 	} else {
@@ -326,7 +326,7 @@ L26:
 	goto L18
 L27:
 	;
-	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 104, 4)))
+	v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+104))
 	v90 = F_json_skip_to_level(m, v12+int32(8), v89)
 	mBase = m.M
 	v91 = m.ExcPending
@@ -355,7 +355,7 @@ L30:
 	}
 L31:
 	;
-	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 104, 4)))
+	v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+104))
 	if v21 <= v105 {
 		goto L8
 	} else {

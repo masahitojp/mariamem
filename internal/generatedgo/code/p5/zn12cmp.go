@@ -28,7 +28,7 @@ func F__ZN12cmp_item_int11store_valueEP4Item(m *base.Module, l0 int32, l1 int32)
 	} else {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = v5
 		v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 74, 1))))
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v8)
 		return
 	}
 }
@@ -81,7 +81,7 @@ func F__ZN12cmp_item_int9make_sameEP3THD(m *base.Module, l0 int32, l1 int32) int
 			v16, v16__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v6, int32(8), v16, v16__h)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16255548)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16255548)
 		} else {
 		}
 		return v6

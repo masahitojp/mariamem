@@ -40,7 +40,7 @@ func F__Unwind_GetLanguageSpecificData(m *base.Module, l0 int32) int32 {
 	} else {
 		if v9 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v8
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = l0
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 			v18 = F_fprintf(m, v16, int32(8931226), v6)
 			mBase = m.M
@@ -155,8 +155,8 @@ func F__Unwind_SetGR(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	} else {
 		if v10 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = l1
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = l1
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = l0
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 			v18 = F_fprintf(m, v16, int32(8951070), v8)
 			mBase = m.M

@@ -55,7 +55,7 @@ func F_reset_partitioned_key_cache_counters(m *base.Module, l0 int32, l1 int32) 
 			v18 = int32(4)
 			v22 = v3
 			for {
-				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+v18-int32(4))), 0, 4)))
 				v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 1))))
 				if v30 != 0 {
@@ -65,7 +65,7 @@ func F_reset_partitioned_key_cache_counters(m *base.Module, l0 int32, l1 int32) 
 					base.Simd_p_v128_store(m, v29, int32(184), v4, v4__h)
 				} else {
 				}
-				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v18)), 0, 4)))
 				v41 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 1))))
 				if v41 != 0 {
@@ -88,7 +88,7 @@ func F_reset_partitioned_key_cache_counters(m *base.Module, l0 int32, l1 int32) 
 			if v8&int32(1) == int32(0) {
 			} else {
 				v60 = v52
-				v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+				v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 				v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63+v60<<(uint(int32(2))%32))), 0, 4)))
 				v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 1))))
 				if v68 == int32(0) {
@@ -101,7 +101,7 @@ func F_reset_partitioned_key_cache_counters(m *base.Module, l0 int32, l1 int32) 
 			}
 		} else {
 			v60 = v3
-			v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63+v60<<(uint(int32(2))%32))), 0, 4)))
 			v68 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 0, 1))))
 			if v68 == int32(0) {

@@ -374,7 +374,7 @@ L42:
 L43:
 	;
 	v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167+v158&int32(255)<<(uint(int32(3))%32))), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = v175
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = v175
 	v177 = v175
 	goto L41
 L44:

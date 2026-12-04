@@ -91,7 +91,7 @@ func F__ZNK14Field_datetime18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_inf
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4))) = int32(0)
 					v32 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 2))))
-					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 160, 4)))
 					v37 = m.T0[v36].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, l0, v24, l2, v32, v11+int32(12))
 					mBase = m.M
@@ -102,7 +102,7 @@ func F__ZNK14Field_datetime18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_inf
 						if v37 == int32(0) {
 							v64 = int32(4)
 						} else {
-							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+							v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 							if v43 < int32(0) {
 								v46 = int32(2)
 							} else {
@@ -120,7 +120,7 @@ func F__ZNK14Field_datetime18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_inf
 					}
 				}
 			} else {
-				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 304, 4)))
 				v51 = m.T0[v50].(func(*base.Module, int32) int32)(m, l0)
 				mBase = m.M
@@ -128,7 +128,7 @@ func F__ZNK14Field_datetime18rpl_conv_type_fromERK11Conv_sourcePK14Relay_log_inf
 				if v52 != 0 {
 					return int32(0)
 				} else {
-					v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+					v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 					if v24 != v51 {
 						if v53 == int32(18769992) {
 							v62 = int32(2)

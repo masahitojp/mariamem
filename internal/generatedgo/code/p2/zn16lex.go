@@ -80,18 +80,18 @@ func F__ZN16Lex_ident_sys_st8copy_sysEPK3THDPK25st_mysql_const_lex_string(m *bas
 			base.MemoryFill(m, v31, int32(0), v33)
 			v35 = int32(18521900)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v35
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 536, 4))) = v11
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 532, 4))) = v10
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 4))) = int32(16060348)
-			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+536)) = v11
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+532)) = v10
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(16060348)
+			v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
 			v44 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v31, v33, v10, v11, v35)
 			mBase = m.M
 			v45 = m.ExcPending
 			if v45 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 4, 4))) = v31
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4))) = v41
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = v31
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v41
 				F_my_error(m, int32(1300), int32(0), v16)
 				mBase = m.M
 				v51 = m.ExcPending
@@ -104,8 +104,8 @@ func F__ZN16Lex_ident_sys_st8copy_sysEPK3THDPK25st_mysql_const_lex_string(m *bas
 						return v72
 					} else {
 						v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-						v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
-						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+						v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
+						v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 						v62 = F_strmake_root(m, v59, v60, v61)
 						mBase = m.M
 						v63 = m.ExcPending
@@ -132,8 +132,8 @@ func F__ZN16Lex_ident_sys_st8copy_sysEPK3THDPK25st_mysql_const_lex_string(m *bas
 				return v72
 			} else {
 				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
-				v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
+				v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
+				v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 				v62 = F_strmake_root(m, v59, v60, v61)
 				mBase = m.M
 				v63 = m.ExcPending

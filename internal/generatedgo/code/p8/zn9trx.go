@@ -47,7 +47,7 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v2
 	v14 = F___pthread_mutex_lock(m, int32(18640064))
 	mBase = m.M
 	v15 = int32(18640128)
@@ -67,17 +67,17 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 				if v29 != int64(0) {
 					v34 = v24
 					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = v35 + int32(1)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = v35 + int32(1)
 				} else {
 				}
 			case 1, 2:
 				v34 = v7 + int32(8)
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = v35 + int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = v35 + int32(1)
 			case 3:
 				v34 = v24
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = v35 + int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = v35 + int32(1)
 			default:
 			}
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
@@ -94,11 +94,11 @@ func F__ZN9trx_sys_t23any_active_transactionsEPm(m *base.Module, l0 int32) int32
 	v48 = F___pthread_mutex_unlock(m, int32(18640064))
 	mBase = m.M
 	if l0 != 0 {
-		v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
+		v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v49
 	} else {
 	}
-	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
+	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
 	m.G0 = v7 + int32(16)
 	return v51
 }

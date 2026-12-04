@@ -43,7 +43,7 @@ func F__ZN24Json_schema_min_contains14handle_keywordEP3THDP11st_mem_rootP16st_js
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4))) = v13
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v16 != int32(4) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = int32(8477460)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8477460)
 		F_my_error(m, int32(4193), int32(0), v11+int32(16))
 		mBase = m.M
 		v28 = m.ExcPending
@@ -55,7 +55,7 @@ func F__ZN24Json_schema_min_contains14handle_keywordEP3THDP11st_mem_rootP16st_js
 			return v55
 		}
 	} else {
-		v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 20, 4)))
+		v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+20))
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 40, 4)))
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 60, 4)))
 		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 104, 4)))
@@ -72,7 +72,7 @@ func F__ZN24Json_schema_min_contains14handle_keywordEP3THDP11st_mem_rootP16st_js
 				m.G0 = v11 + int32(32)
 				return v55
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(8477460)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8477460)
 				F_my_error(m, int32(4193), int32(0), v11)
 				mBase = m.M
 				v50 = m.ExcPending
@@ -175,7 +175,7 @@ func F__ZN24Json_writer_temp_disableD2Ev(m *base.Module, l0 int32) {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4)))
 		if v9 == int32(0) {
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 36, 4))) = v9 - int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+36)) = v9 - int32(1)
 		}
 	}
 	return

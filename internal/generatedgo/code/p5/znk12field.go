@@ -55,21 +55,21 @@ func F__ZNK12Field_string12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1 in
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
 	if v13 != int32(18521900) {
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 104, 4)))
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 40, 4)))
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v22
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v21
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v21
 		v26 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8506912), v11)
 		mBase = m.M
 		v27 = m.ExcPending
 		if v27 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v26
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v26
 			m.G0 = v11 + int32(16)
 			return
 		}
@@ -161,15 +161,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 				return v58
 			} else {
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+				v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+				v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 				v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 				v43 = base.I32_div_u_s(v40, v42)
 				if v39 != v43 {
 					v58 = v37
 					return v58
 				} else {
-					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+					v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 					if v41 != v45 {
 						v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 						v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -182,16 +182,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 							if v49 == int32(0) {
 								v58 = v37
 							} else {
-								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+								v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 								v54 = v53
-								v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+								v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 								v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 							}
 							return v58
 						}
 					} else {
 						v54 = v40
-						v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+						v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 						v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 						return v58
 					}
@@ -199,7 +199,7 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 			}
 		}
 	} else {
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 		if v11 == int32(0) {
 			v30 = F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m, l0)
 			mBase = m.M
@@ -219,15 +219,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 					return v58
 				} else {
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+					v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+					v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 					v43 = base.I32_div_u_s(v40, v42)
 					if v39 != v43 {
 						v58 = v37
 						return v58
 					} else {
-						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+						v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 						if v41 != v45 {
 							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 							v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -240,16 +240,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 								if v49 == int32(0) {
 									v58 = v37
 								} else {
-									v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+									v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 									v54 = v53
-									v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+									v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 									v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 								}
 								return v58
 							}
 						} else {
 							v54 = v40
-							v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+							v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 							v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 							return v58
 						}
@@ -278,15 +278,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 						return v58
 					} else {
 						v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-						v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-						v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+						v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+						v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 						v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 						v43 = base.I32_div_u_s(v40, v42)
 						if v39 != v43 {
 							v58 = v37
 							return v58
 						} else {
-							v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+							v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 							if v41 != v45 {
 								v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 								v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -299,16 +299,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 									if v49 == int32(0) {
 										v58 = v37
 									} else {
-										v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+										v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 										v54 = v53
-										v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+										v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 										v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 									}
 									return v58
 								}
 							} else {
 								v54 = v40
-								v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+								v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 								v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 								return v58
 							}
@@ -316,7 +316,7 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 					}
 				}
 			} else {
-				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+				v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 				if base.Ui32(v20) < base.Ui32(int32(4)) {
 					v30 = F__ZN24Type_handler_json_common25has_json_valid_constraintEPK5Field(m, l0)
 					mBase = m.M
@@ -336,15 +336,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 							return v58
 						} else {
 							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-							v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-							v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+							v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+							v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 							v43 = base.I32_div_u_s(v40, v42)
 							if v39 != v43 {
 								v58 = v37
 								return v58
 							} else {
-								v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+								v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 								if v41 != v45 {
 									v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 									v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -357,16 +357,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 										if v49 == int32(0) {
 											v58 = v37
 										} else {
-											v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+											v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 											v54 = v53
-											v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+											v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 											v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 										}
 										return v58
 									}
 								} else {
 									v54 = v40
-									v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+									v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 									v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 									return v58
 								}
@@ -383,15 +383,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 							return v58
 						} else {
 							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-							v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-							v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+							v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+							v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 							v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 							v43 = base.I32_div_u_s(v40, v42)
 							if v39 != v43 {
 								v58 = v37
 								return v58
 							} else {
-								v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+								v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 								if v41 != v45 {
 									v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 									v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -404,16 +404,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 										if v49 == int32(0) {
 											v58 = v37
 										} else {
-											v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+											v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 											v54 = v53
-											v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+											v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 											v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 										}
 										return v58
 									}
 								} else {
 									v54 = v40
-									v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+									v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 									v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 									return v58
 								}
@@ -438,15 +438,15 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 								return v58
 							} else {
 								v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
-								v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
-								v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+								v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
+								v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 88, 4)))
 								v43 = base.I32_div_u_s(v40, v42)
 								if v39 != v43 {
 									v58 = v37
 									return v58
 								} else {
-									v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+									v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 									if v41 != v45 {
 										v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 108, 4)))
 										v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 60, 4)))
@@ -459,16 +459,16 @@ func F__ZNK12Field_string8is_equalERK17Column_definition(m *base.Module, l0 int3
 											if v49 == int32(0) {
 												v58 = v37
 											} else {
-												v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+												v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 												v54 = v53
-												v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+												v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 												v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 											}
 											return v58
 										}
 									} else {
 										v54 = v40
-										v55 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
+										v55 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 										v58 = base.B2i32(v55 == base.I64_extend_i32_u(v54))
 										return v58
 									}

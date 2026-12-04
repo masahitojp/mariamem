@@ -43,7 +43,7 @@ func F__ZN16sp_instr_freturn9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int3
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
 			v21 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 36, 1))) = uint8(v21)
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 32, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+32))
 			v26 = F__ZN3THD12sp_eval_exprEP5FieldPP4Item(m, l1, v23, l0+int32(100))
 			mBase = m.M
 			v27 = m.ExcPending
@@ -58,7 +58,7 @@ func F__ZN16sp_instr_freturn9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int3
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
 		v21 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 36, 1))) = uint8(v21)
-		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 32, 4)))
+		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+32))
 		v26 = F__ZN3THD12sp_eval_exprEP5FieldPP4Item(m, l1, v23, l0+int32(100))
 		mBase = m.M
 		v27 = m.ExcPending

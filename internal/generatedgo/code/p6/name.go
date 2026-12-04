@@ -53,14 +53,14 @@ func F_GetNameHash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 48, 8))) = int64(0)
 	base.Simd_p_v128_store(m, v9, int32(32), v6, v6__h)
 	base.Simd_p_v128_store(m, v9, v5, v6, v6__h)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(21)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(21)
 	v25 = F_GetASN_Items(m, int32(15942288), v9, int32(2), v5, l0, l1, l3)
 	mBase = m.M
 	if v25 == v5 {
-		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4)))
+		v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
 		v29 = l0 + v28
-		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 36, 4)))
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4)))
+		v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+36))
+		v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32))
 		v34 = int32(0)
 		v36 = m.G0
 		v38 = v36 - int32(112)

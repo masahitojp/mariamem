@@ -59,7 +59,7 @@ L6:
 	return
 L7:
 	;
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))))
 	v4 = v11
 	goto L1
 }
@@ -71,7 +71,7 @@ func F__ZN17Frame_scan_cursor8next_rowEv(m *base.Module, l0 int32) {
 	var v7 int32
 	_ = v7
 	v2 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 8))) = v2 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = v2 + int64(1)
 	F__ZN17Frame_scan_cursor30compute_values_for_current_rowEv(m, l0)
 	mBase = m.M
 	v7 = m.ExcPending

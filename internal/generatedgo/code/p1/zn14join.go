@@ -36,7 +36,7 @@ func F__ZN14JOIN_CACHE_BNL24prepare_look_for_matchesEb(m *base.Module, l0 int32,
 	if v3 == int32(0) {
 		return int32(1)
 	} else {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 88, 4)))
 		m.T0[v10].(func(*base.Module, int32, int32))(m, l0, int32(0))
 		mBase = m.M
@@ -44,7 +44,7 @@ func F__ZN14JOIN_CACHE_BNL24prepare_look_for_matchesEb(m *base.Module, l0 int32,
 		if v14 != 0 {
 			return int32(0)
 		} else {
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108))
 			v16 = v15 - l1
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4))) = v16
 			return base.B2i32(v16 == int32(0))

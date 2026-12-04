@@ -78,7 +78,7 @@ func F__ZNK12Field_string4packEPhPKh(m *base.Module, l0 int32, l1 int32, l2 int3
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v9
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = v11
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v11
 	v15 = F__ZNK10StringPack4packEPhPKh(m, v7+int32(8), l1, l2)
 	mBase = m.M
 	v18 = m.ExcPending

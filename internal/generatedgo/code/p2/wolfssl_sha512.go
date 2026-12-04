@@ -58,8 +58,8 @@ func F_wolfSSL_SHA512_224_Final(m *base.Module, l0 int32, l1 int32) int32 {
 			} else {
 				v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v10
-				v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = v12
+				v12 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v12
 				v14 = int32(0)
 				v18, v18__h = 0x3f9d85a86a1d36c8, 0x1112e6ad91d692a1
 				v21, v21__h = 0xf6d2b697bd44da8, 0x77e36f7304c48942

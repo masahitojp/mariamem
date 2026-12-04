@@ -41,21 +41,21 @@ func F___cxa_begin_catch(m *base.Module, l0 int32) int32 {
 		v21 = l0 - int32(28)
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
 		v24 = v22 >> (uint(int32(31)) % 32)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4))) = v22 ^ v24 - v24 + int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = v22 ^ v24 - v24 + int32(1)
 		v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
 		if v30 != v15 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v15
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(32))), 0, 4))) = v30
 		} else {
 		}
 		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v36 - int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v36 - int32(1)
 		v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(8))), 0, 4)))
 		return v42
 	} else {
 		v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4)))
 		if v44 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v15
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v15
 			return l0 + int32(32)
 		} else {
 			F__ZSt9terminatev(m)
@@ -274,7 +274,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 					} else {
 						if v20&int64(-256) == int64(4849336966747728640) {
 							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4))) = v66 + int32(1)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12)) = v66 + int32(1)
 							v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 0, 1))))
 							v73 = F__ZN10__cxxabiv1L18readEncodedPointerEPPKhhm(m, v16+int32(12), v72, v51)
 							mBase = m.M
@@ -282,7 +282,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 							if v74 != 0 {
 								return
 							} else {
-								v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+								v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 								v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v75)), 0, 1))))
 								if v76 != int32(255) {
 									v83 = int32(0)
@@ -302,7 +302,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 										}
 										break
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4))) = v103
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12)) = v103
 									v107 = m.G1
 									v109 = v107 + int32(348)
 									v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 0, 4)))
@@ -322,7 +322,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 										v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 0, 8)))
 										v120 = v99 + v103
 										if base.B2i32(v115&int64(-256) == int64(4849336966747728640))&base.B2i32(v110 != v54) == int32(0) {
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8961992)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8961992)
 											v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
 											mBase = m.M
 											v157 = m.ExcPending
@@ -521,7 +521,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 											}
 										} else {
 											v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 4)))
-											v126 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 0, 8)))
+											v126 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v114))))
 											if v126 == int64(4849336966747728641) {
 												v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 44, 4)))
 												v132 = v129
@@ -562,7 +562,7 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 												}
 											} else {
 												if v133 != 0 {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = int32(8961992)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8961992)
 													v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
 													mBase = m.M
 													v157 = m.ExcPending
@@ -761,9 +761,9 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 													}
 												} else {
 													v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 20, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 20, 4))) = int32(0) - v136
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v110))+20)) = int32(0) - v136
 													v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 4, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 4, 4))) = v139 + int32(1)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v109))+4)) = v139 + int32(1)
 													F___cxa_end_catch(m)
 													mBase = m.M
 													v144 = m.ExcPending

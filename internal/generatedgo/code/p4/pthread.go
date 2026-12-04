@@ -128,7 +128,7 @@ L12:
 	goto L13
 L13:
 	;
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+12))
 	F___pthread_setcancelstate(m, v54, int32(0))
 	mBase = m.M
 	goto L9
@@ -141,7 +141,7 @@ L14:
 	}
 L15:
 	;
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+12))
 	F___pthread_setcancelstate(m, v47, int32(0))
 	mBase = m.M
 	if v39 == int32(28) {

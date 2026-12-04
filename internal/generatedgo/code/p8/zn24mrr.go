@@ -49,7 +49,7 @@ func F__ZN24Mrr_ordered_index_reader12compare_keysEPvPKvS2_(m *base.Module, l0 i
 		v18 = l2
 		v19 = l1
 	}
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48))
 	v21 = F__Z13key_tuple_cmpP16st_key_part_infoPKhS2_j(m, v12, v19, v18, v20)
 	mBase = m.M
 	v24 = m.ExcPending

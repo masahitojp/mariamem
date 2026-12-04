@@ -174,7 +174,7 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396532, 0, 4))) = v24
+	*(*int32)(unsafe.Add(mBase, _consts[279])) = v24
 	v30 = int32(27396528)
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 	v34 = F_my_realloc(m, v32, v24, int32(80))
@@ -195,19 +195,19 @@ L9:
 	goto L6
 L10:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4))) = v34
+	*(*int32)(unsafe.Add(mBase, _consts[280])) = v34
 	v39 = v34
 	goto L6
 L11:
 	;
 	v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396600, 0, 8)))
-	v60 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4)))
+	v60 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v62 = *(*int32)(unsafe.Add(mBase, _consts[280]))
+	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 336, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 336, 4))) = v64 | int32(385)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v63))+336)) = v64 | int32(385)
 	v68 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 2, 2))))
-	v69 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 0, 2))))
+	v69 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v62)))))
 	v71 = v63 + int32(1920)
 	v72 = F___pthread_mutex_lock(m, v71)
 	mBase = m.M
@@ -245,7 +245,7 @@ L14:
 	}
 L15:
 	;
-	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 0, 4)))
+	v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v43))))
 	if v45 == v47 {
 		goto L11
 	} else {
@@ -298,7 +298,7 @@ L23:
 	goto L22
 L24:
 	;
-	v93 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4))))
+	v93 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v80)))))
 	v96 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80+int32(4))), 0, 1))))
 	v100 = v92
 	v103 = v93 | v96<<(uint(int64(32))%64)
@@ -433,12 +433,12 @@ func F_exec_REDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32) int32 {
 	v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 8)))
 	if v10 == int64(0) {
 	} else {
-		v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = v13
-		v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 8)))
+		v13 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v13
+		v15 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+16))
 		if v15 != int64(0) {
 		} else {
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 8))) = v13
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = v13
 		}
 	}
 	v20 = F_get_MARIA_HA_from_UNDO_record(m, l0)
@@ -448,19 +448,19 @@ func F_exec_REDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		if v20 != 0 {
-			v24 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+			v24 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 516, 4)))
 			if v28 != 0 {
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 512, 4)))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+512))
 				v34 = v28 << (uint(int32(4)) % 32)
 				for {
-					v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
+					v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))))
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 1196, 4)))
 					v39 = v34 + v29
 					v40 = int32(16)
 					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39-v40)), 0, 4)))
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39-int32(12))), 0, 4)))
-					v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 4, 4)))
+					v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+4))
 					v48 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 80, 8)))
 					v51 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39-int32(4))), 0, 1))))
 					F_pagecache_unlock_by_link(m, v38, v42, v45, int32(3), v48, v24, v51)
@@ -476,7 +476,7 @@ func F_exec_REDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32) int32 {
 				}
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 516, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+516)) = int32(0)
 		} else {
 		}
 		return int32(0)

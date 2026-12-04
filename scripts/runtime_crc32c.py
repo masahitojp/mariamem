@@ -5,15 +5,19 @@ constant table must match before replacing its CRC calculation. All callers,
 stored-checksum comparisons, LSN checks and other validation branches survive.
 """
 import hashlib
+from pathlib import Path
 import re
 
+from layout import GENERATED_CODE
 from named_go_functions import function_body, resolve, restore_numeric_names
+
+ROOT = Path(__file__).resolve().parents[1]
 
 GUEST_SHA256 = '97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf'
 PATH = 'code/p4/p4_pure.go'
 FUNCTION = 'Fn18166'
-BODY_SHA256 = '384966db1644728c1dfbf60cc08360a9a45c9eb519a6aa5f5ef04008287479f0'
-BODY_NORMALIZED_SHA256 = 'e5af94e257e896c358029b1e44818a9b3313fc88608fb4fc17c1362bf1e0ff30'
+BODY_SHA256 = 'f6fcdea4d2070e994f29bb77cb060f2c42bc348d37f429786d2dcb88d0e1af3c'
+BODY_NORMALIZED_SHA256 = 'f52d4b61d6de2562162711ac5cb06144113f5969dfd9430a79e367cedbe1761b'
 SYMBOL = '_Z21buf_page_is_corruptedbPKhj'
 TABLE_SHA256 = 'aa14839f04e2220eb7b6543158c9e0bee0f787fdd2ee2f2ee83125aa5a373dad'
 TABLE_OFFSET = 7934464
@@ -78,10 +82,25 @@ def apply(name, text, locations=None):
     return text.replace(original, updated, 1)
 
 
-def reference_source(text, locations=None):
+def _resolve_consts(body, pkg, consts_source=None):
+    if '_consts[' not in body:
+        return body
+    if consts_source is None:
+        consts_source = (ROOT / GENERATED_CODE / pkg / f'{pkg}.go').read_text()
+    m = re.search(r'var _consts = \[\d+\]uintptr\{([^}]+)\}', consts_source)
+    if not m:
+        raise ValueError(f'CRC32C reference _consts table missing in {pkg}')
+    vals = [x.strip() for x in m.group(1).split(',')]
+    return re.sub(r'_consts\[(\d+)\]', lambda match: f'uintptr({vals[int(match[1])]})', body)
+
+
+def reference_source(text, locations=None, consts_source=None):
     """Keep the exact original validator in test-only Go for differential tests."""
     body = function(text, locations)
-    body = body.replace('func ' + binding(locations)[1] + '(', 'func originalCRCValidator(', 1)
+    path, name = binding(locations)
+    body = body.replace('func ' + name + '(', 'func originalCRCValidator(', 1)
+    pkg = Path(path).parts[1]
+    body = _resolve_consts(body, pkg, consts_source)
     if locations is not None:
         packages = set()
         owner = {entry['go_name']: entry['package'] for entry in locations.values()}

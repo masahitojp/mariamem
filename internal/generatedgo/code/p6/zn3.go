@@ -57,7 +57,7 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2744, 4)))
+			v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2744))
 			if v11 != 0 {
 				if v11 == int32(0) {
 				} else {
@@ -73,7 +73,7 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 				mBase = m.M
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2744, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2744)) = int32(0)
 			F_my_hash_free(m, l0+int32(20))
 			mBase = m.M
 			v30 = m.ExcPending
@@ -91,8 +91,8 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2428, 4)))
-				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2432, 4)))
+				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2428))
+				v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2432))
 				F__Z18plugin_unlock_listP3THDPP13st_plugin_intm(m, v31, v32)
 				mBase = m.M
 				v34 = m.ExcPending
@@ -157,8 +157,8 @@ func F__ZN3LEXD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2428, 4)))
-			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2432, 4)))
+			v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2428))
+			v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2432))
 			F__Z18plugin_unlock_listP3THDPP13st_plugin_intm(m, v31, v32)
 			mBase = m.M
 			v34 = m.ExcPending

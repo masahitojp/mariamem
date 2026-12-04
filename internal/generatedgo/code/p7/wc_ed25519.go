@@ -103,18 +103,18 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 							v31, v31__h, v35, v35__h = base.Simd_p_fx238(m, l0, l4)
 							v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
 							v40 = v38 | int32(1)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v40)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v40)
 							v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 							if v29 != int32(33) {
 								if base.B2i32(v42&int32(255) == int32(4))&base.B2i32(base.Ui32(int32(65)) <= base.Ui32(v29)) != 0 {
 									v76 = F_ge_compress_key(m, l4, v28+int32(1), v28+int32(33), int32(32))
 									mBase = m.M
-									v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+									v77 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 									if v76 != 0 {
 										v88 = v77
 										v90 = v76
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -125,7 +125,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									} else {
 										v78 = v77
 										v82 = v78 | int32(2)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 										v84 = F_wc_ed25519_check_key(m, l4)
 										mBase = m.M
 										if v84 == int32(0) {
@@ -134,11 +134,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v116 = v108
 											v122 = v116
 										} else {
-											v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+											v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 											v88 = v87
 											v90 = v84
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -153,7 +153,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v88 = v40
 										v90 = int32(-173)
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -168,7 +168,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 										v78 = v40
 										v82 = v78 | int32(2)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 										v84 = F_wc_ed25519_check_key(m, l4)
 										mBase = m.M
 										if v84 == int32(0) {
@@ -177,11 +177,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v116 = v108
 											v122 = v116
 										} else {
-											v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+											v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 											v88 = v87
 											v90 = v84
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -197,12 +197,12 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									if base.B2i32(v42&int32(255) == int32(4))&base.B2i32(base.Ui32(int32(65)) <= base.Ui32(v29)) != 0 {
 										v76 = F_ge_compress_key(m, l4, v28+int32(1), v28+int32(33), int32(32))
 										mBase = m.M
-										v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+										v77 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 										if v76 != 0 {
 											v88 = v77
 											v90 = v76
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -213,7 +213,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										} else {
 											v78 = v77
 											v82 = v78 | int32(2)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 											v84 = F_wc_ed25519_check_key(m, l4)
 											mBase = m.M
 											if v84 == int32(0) {
@@ -222,11 +222,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 												v116 = v108
 												v122 = v116
 											} else {
-												v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+												v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 												v88 = v87
 												v90 = v84
 												v92 = v88 & int32(252)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 												v94 = base.AtomicFence(m)
 												v96 = l4 + int32(32)
 												v97, v97__h = 0x0, 0x0
@@ -241,7 +241,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v88 = v40
 											v90 = int32(-173)
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -256,7 +256,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 											v78 = v40
 											v82 = v78 | int32(2)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 											v84 = F_wc_ed25519_check_key(m, l4)
 											mBase = m.M
 											if v84 == int32(0) {
@@ -265,11 +265,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 												v116 = v108
 												v122 = v116
 											} else {
-												v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+												v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 												v88 = v87
 												v90 = v84
 												v92 = v88 & int32(252)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 												v94 = base.AtomicFence(m)
 												v96 = l4 + int32(32)
 												v97, v97__h = 0x0, 0x0
@@ -287,7 +287,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 									v78 = v40
 									v82 = v78 | int32(2)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 									v84 = F_wc_ed25519_check_key(m, l4)
 									mBase = m.M
 									if v84 == int32(0) {
@@ -296,11 +296,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v116 = v108
 										v122 = v116
 									} else {
-										v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+										v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 										v88 = v87
 										v90 = v84
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -323,18 +323,18 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 						v31, v31__h, v35, v35__h = base.Simd_p_fx238(m, l0, l4)
 						v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
 						v40 = v38 | int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v40)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v40)
 						v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 						if v29 != int32(33) {
 							if base.B2i32(v42&int32(255) == int32(4))&base.B2i32(base.Ui32(int32(65)) <= base.Ui32(v29)) != 0 {
 								v76 = F_ge_compress_key(m, l4, v28+int32(1), v28+int32(33), int32(32))
 								mBase = m.M
-								v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+								v77 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 								if v76 != 0 {
 									v88 = v77
 									v90 = v76
 									v92 = v88 & int32(252)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 									v94 = base.AtomicFence(m)
 									v96 = l4 + int32(32)
 									v97, v97__h = 0x0, 0x0
@@ -345,7 +345,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 								} else {
 									v78 = v77
 									v82 = v78 | int32(2)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 									v84 = F_wc_ed25519_check_key(m, l4)
 									mBase = m.M
 									if v84 == int32(0) {
@@ -354,11 +354,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v116 = v108
 										v122 = v116
 									} else {
-										v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+										v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 										v88 = v87
 										v90 = v84
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -373,7 +373,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									v88 = v40
 									v90 = int32(-173)
 									v92 = v88 & int32(252)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 									v94 = base.AtomicFence(m)
 									v96 = l4 + int32(32)
 									v97, v97__h = 0x0, 0x0
@@ -388,7 +388,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 									v78 = v40
 									v82 = v78 | int32(2)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 									v84 = F_wc_ed25519_check_key(m, l4)
 									mBase = m.M
 									if v84 == int32(0) {
@@ -397,11 +397,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v116 = v108
 										v122 = v116
 									} else {
-										v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+										v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 										v88 = v87
 										v90 = v84
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -417,12 +417,12 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 								if base.B2i32(v42&int32(255) == int32(4))&base.B2i32(base.Ui32(int32(65)) <= base.Ui32(v29)) != 0 {
 									v76 = F_ge_compress_key(m, l4, v28+int32(1), v28+int32(33), int32(32))
 									mBase = m.M
-									v77 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+									v77 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 									if v76 != 0 {
 										v88 = v77
 										v90 = v76
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -433,7 +433,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									} else {
 										v78 = v77
 										v82 = v78 | int32(2)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 										v84 = F_wc_ed25519_check_key(m, l4)
 										mBase = m.M
 										if v84 == int32(0) {
@@ -442,11 +442,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v116 = v108
 											v122 = v116
 										} else {
-											v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+											v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 											v88 = v87
 											v90 = v84
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -461,7 +461,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v88 = v40
 										v90 = int32(-173)
 										v92 = v88 & int32(252)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 										v94 = base.AtomicFence(m)
 										v96 = l4 + int32(32)
 										v97, v97__h = 0x0, 0x0
@@ -476,7 +476,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 										v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 										v78 = v40
 										v82 = v78 | int32(2)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 										v84 = F_wc_ed25519_check_key(m, l4)
 										mBase = m.M
 										if v84 == int32(0) {
@@ -485,11 +485,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 											v116 = v108
 											v122 = v116
 										} else {
-											v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+											v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 											v88 = v87
 											v90 = v84
 											v92 = v88 & int32(252)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 											v94 = base.AtomicFence(m)
 											v96 = l4 + int32(32)
 											v97, v97__h = 0x0, 0x0
@@ -507,7 +507,7 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 								v64, v64__h, v68, v68__h = base.Simd_p_fx51(m, v61, v63, l4, v67)
 								v78 = v40
 								v82 = v78 | int32(2)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v82)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v82)
 								v84 = F_wc_ed25519_check_key(m, l4)
 								mBase = m.M
 								if v84 == int32(0) {
@@ -516,11 +516,11 @@ func F_wc_ed25519_import_private_key(m *base.Module, l0 int32, l1 int32, l2 int3
 									v116 = v108
 									v122 = v116
 								} else {
-									v87 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))))
+									v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)))
 									v88 = v87
 									v90 = v84
 									v92 = v88 & int32(252)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 96, 1))) = uint8(v92)
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+96)) = uint8(v92)
 									v94 = base.AtomicFence(m)
 									v96 = l4 + int32(32)
 									v97, v97__h = 0x0, 0x0
@@ -645,7 +645,7 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			} else {
 				v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
 				v15 = v13 & int32(252)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v15)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v15)
 				v17 = int32(32)
 				v18 = l2 + v17
 				v20 = F_wc_RNG_GenerateBlock(m, l0, v18, v17)
@@ -658,9 +658,9 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v117 = v20
 						return v117
 					} else {
-						v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
+						v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)))
 						v26 = v24 | int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v26)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v26)
 						v31 = m.G0
 						v33 = v31 - int32(288)
 						m.G0 = v33
@@ -671,7 +671,7 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if l2 == int32(0) {
 								v91 = v35
 							} else {
-								v43 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
+								v43 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)))
 								if v43&int32(1) == int32(0) {
 									v91 = int32(-216)
 								} else {
@@ -699,18 +699,18 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											} else {
 												v70 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 1))))
 												v72 = v70 & int32(248)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 1))) = uint8(v72)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v33)))) = uint8(v72)
 												v74 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 31, 1))))
 												v78 = v74&int32(63) | int32(64)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 31, 1))) = uint8(v78)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v33))+31)) = uint8(v78)
 												v81 = v33 - int32(-64)
 												F_ge_scalarmult_base(m, v81, v33)
 												mBase = m.M
 												F_ge_tobytes(m, l2, v81)
 												mBase = m.M
-												v86 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
+												v86 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)))
 												v88 = v86 | int32(2)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v88)
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v88)
 												v91 = int32(0)
 											}
 										}
@@ -720,9 +720,9 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						}
 						m.G0 = v33 + int32(288)
 						if v91 != 0 {
-							v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))))
+							v95 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)))
 							v97 = v95 & int32(254)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 96, 1))) = uint8(v97)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = uint8(v97)
 							v99 = base.AtomicFence(m)
 							v100, v100__h = 0x0, 0x0
 							base.Simd_p_v128_store(m, v18, int32(16), v100, v100__h)
@@ -731,7 +731,7 @@ func F_wc_ed25519_make_key(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							return v91
 						} else {
 							v111 = int32(0)
-							base.Simd_p_fx879(m, l2)
+							base.Simd_p_fx880(m, l2)
 							v117 = v111
 							return v117
 						}

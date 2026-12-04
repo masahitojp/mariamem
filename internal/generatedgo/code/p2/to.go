@@ -123,18 +123,18 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 						v140 = v33
 					} else {
 						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 24, 4))) = v38
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+24)) = v38
 						v41 = v29 + int32(32)
 						v42 = int32(0)
 						base.MemoryFill(m, v41, v42, int32(252))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 160, 4))) = int32(3)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 132, 4))) = int32(2)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+132)) = int32(2)
 						v49 = int32(1)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 84, 1))) = uint8(v49)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 68, 4))) = v29 + int32(31)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+84)) = uint8(v49)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+68)) = v29 + int32(31)
 						v61 = F_GetASN_Items(m, int32(15940496), v41, int32(9), v49, l0, v29+int32(24), v11)
 						mBase = m.M
-						v64 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 31, 1))))
+						v64 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+31)))
 						if base.Ui32(v49) < base.Ui32(v64) {
 							v67 = int32(-140)
 						} else {
@@ -148,7 +148,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 						if v68 != 0 {
 							v140 = v68
 						} else {
-							v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 136, 4)))
+							v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+136))
 							if v61 != 0 {
 								v71 = int32(9)
 							} else {
@@ -162,11 +162,11 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 									if v86 == int32(0) {
 										v140 = v85
 									} else {
-										v89 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 169, 1))))
+										v89 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+169)))
 										if v89 == int32(0) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 											v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 											v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 											v140 = v137
 										} else {
@@ -176,13 +176,13 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 								case 1, 2, 3, 4:
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 									v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 									v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 									v140 = v137
 								case 5:
 									v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 225, 1))))
 									if v93 == int32(0) {
-										v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 197, 1))))
+										v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+197)))
 										if v98 != 0 {
 											v99 = int32(-140)
 										} else {
@@ -191,17 +191,17 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 										if v99 == int32(0) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 											v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 											v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 											v140 = v137
 										} else {
 											v140 = v99
 										}
 									} else {
-										v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 200, 4)))
+										v102 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+200))
 										v103 = l0 + v102
-										v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 208, 4)))
-										v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 204, 4)))
+										v104 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+208))
+										v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+204))
 										v114 = F_DecodeRsaPssParams(m, v103, v104+(v105-v103), v29+int32(20), v29+int32(16), v29+int32(12))
 										mBase = m.M
 										if v114 != 0 {
@@ -209,7 +209,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 											v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 											v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 											v140 = v137
 										}
@@ -218,7 +218,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 									if v71 != int32(826901527) {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 										v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 										v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 										v140 = v137
 									} else {
@@ -231,7 +231,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 										if v120 == int32(0) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 											v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 											v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 											v140 = v137
 										} else {
@@ -242,11 +242,11 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 							} else {
 								if v71 == int32(2058777635) {
 									v125 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 197, 1))))
-									v126 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 169, 1))))
+									v126 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+169)))
 									if v125|v126 == int32(0) {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 										v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 										v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 										v140 = v137
 									} else {
@@ -256,16 +256,16 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 									if v71 != int32(2140104148) {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 										v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 										v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 										v140 = v137
 									} else {
 										v80 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 197, 1))))
-										v81 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 169, 1))))
+										v81 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+169)))
 										if v80|v81 == int32(0) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v71
 											v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 236, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v134 - l0
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v134 - l0
 											v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 240, 4)))
 											v140 = v137
 										} else {
@@ -281,7 +281,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 				if v140 < int32(0) {
 					v155 = v140
 				} else {
-					v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+					v146 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 					if base.Ui32(v11) < base.Ui32(v146+v140) {
 						v155 = int32(-132)
 					} else {

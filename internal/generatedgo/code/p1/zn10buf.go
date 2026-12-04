@@ -73,7 +73,7 @@ func F__ZN10buf_page_t9read_waitEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 				v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1468, 4)))
 				if v12 != 0 {
 					v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8))) = v13 + int64(1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v13 + int64(1)
 				} else {
 				}
 				F__ZN14ssux_lock_implILb1EE14rd_lock_nospinEv(m, l0+int32(32))
@@ -110,7 +110,7 @@ func F__ZN10buf_page_t9read_waitEP5trx_t(m *base.Module, l0 int32, l1 int32) {
 							}
 						}
 					} else {
-						v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1464, 4)))
+						v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1464))
 						F_thd_wait_end(m, v23)
 						mBase = m.M
 						v25 = m.ExcPending
@@ -248,12 +248,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 				}
 			}
 		} else {
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 			v47 = l1 - int32(3)
 			v49 = base.AtomicRmwSub32(m, l0, int32(180), v47)
 			v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4)))
 			v52 = v50 - int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4))) = v52
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = v52
 			v55 = l0 + int32(32)
 			if v52 != 0 {
 				v72 = v49 - v47
@@ -337,7 +337,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 					}
 				} else {
 					if v100 != 0 {
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 						F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 						mBase = m.M
 						v105 = m.ExcPending
@@ -453,7 +453,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 						}
 					} else {
 						if v100 != 0 {
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 							F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 							mBase = m.M
 							v105 = m.ExcPending
@@ -580,7 +580,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 							}
 						} else {
 							if v100 != 0 {
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 								F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 								mBase = m.M
 								v105 = m.ExcPending
@@ -613,12 +613,12 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 			}
 		}
 	} else {
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 		v47 = l1 - int32(3)
 		v49 = base.AtomicRmwSub32(m, l0, int32(180), v47)
 		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4)))
 		v52 = v50 - int32(1)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4))) = v52
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = v52
 		v55 = l0 + int32(32)
 		if v52 != 0 {
 			v72 = v49 - v47
@@ -702,7 +702,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 				}
 			} else {
 				if v100 != 0 {
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 					F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 					mBase = m.M
 					v105 = m.ExcPending
@@ -818,7 +818,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 					}
 				} else {
 					if v100 != 0 {
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 						F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 						mBase = m.M
 						v105 = m.ExcPending
@@ -945,7 +945,7 @@ func F__ZN10buf_pool_t15corrupted_evictEP10buf_page_tj(m *base.Module, l0 int32,
 						}
 					} else {
 						if v100 != 0 {
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(-1)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(-1)
 							F__Z32buf_LRU_block_free_non_file_pageP11buf_block_t(m, l0)
 							mBase = m.M
 							v105 = m.ExcPending
@@ -1293,7 +1293,7 @@ L32:
 	}
 L33:
 	;
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742988, 0, 4)))
+	v72 = *(*int32)(unsafe.Add(mBase, _consts[1385]))
 	if v72 != 0 {
 		goto L34
 	} else {

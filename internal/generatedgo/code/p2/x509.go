@@ -232,7 +232,7 @@ L3:
 	return
 L4:
 	;
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v6 != 0 {
 		goto L7
 	} else {
@@ -264,7 +264,7 @@ L8:
 	goto L9
 L9:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 	goto L6
 L10:
 	;
@@ -1110,8 +1110,8 @@ func F_InitX509Name(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		v6 = int32(0)
 		base.MemoryFill(m, l0+int32(8), v6, int32(1280))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1288, 4))) = l2
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l0 + int32(12)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v6
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = l0 + int32(12)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v6
 	} else {
 	}
 	return

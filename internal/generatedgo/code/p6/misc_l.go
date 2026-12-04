@@ -206,7 +206,7 @@ L3:
 	v22 = int32(24)
 	v24 = int32(65280)
 	v26 = int32(8)
-	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
+	v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v20))))
 	v39 = base.B2i32(v37 == int32(-1794895138))
 	if v37 == int32(-1794895138) {
 		goto L6

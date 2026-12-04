@@ -23,7 +23,7 @@ func F__ZNSt3__214__locale_guardD2B8ne200100Ev(m *base.Module, l0 int32) {
 			} else {
 				v12 = v3
 			}
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v12
+			*(*int32)(unsafe.Add(mBase, _consts[656])) = v12
 		} else {
 		}
 	} else {

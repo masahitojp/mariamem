@@ -71,13 +71,13 @@ func F__ZNK27Type_handler_decimal_result18Item_save_in_fieldEP4ItemP5Fieldb(m *b
 				v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
 				v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 102, 1))))
 				v26 = v22 & (v23 ^ int32(-1))
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))) = uint8(v26)
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21)))) = uint8(v26)
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 				v29 = v28
 			} else {
 				v29 = v16
 			}
-			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+			v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 76, 4)))
 			v32 = m.T0[v31].(func(*base.Module, int32, int32) int32)(m, l2, v29)
 			mBase = m.M

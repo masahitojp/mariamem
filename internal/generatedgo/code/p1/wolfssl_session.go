@@ -86,7 +86,7 @@ func F_wolfSSL_SESSION_set_time(m *base.Module, l0 int32, l1 int32) int32 {
 							if v28 != 0 {
 								v68 = v3
 							} else {
-								v29 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v29 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v30 = base.AtomicFence(m)
 								v37 = v20*int32(656) + int32(18973008) + v29*int32(216)
 								v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 108, 1))))

@@ -29,20 +29,20 @@ func F__ZN11select_unit13change_selectEv(m *base.Module, l0 int32) {
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 2320, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 588, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = v7
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 48, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+48))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 2320, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v11
 	switch v11 - int32(2) {
 	case 0:
-		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v15
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v7
+		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v15
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v7
 		return
 	case 1:
 		return
 	default:
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = int32(1)
 		return
 	}
 }
@@ -82,7 +82,7 @@ func F__ZN11select_unit5flushEv(m *base.Module, l0 int32) int32 {
 		return int32(0)
 	} else {
 		if v8 != 0 {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 176, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+176))
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4)))
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 40, 4)))

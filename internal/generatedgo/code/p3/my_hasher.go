@@ -44,17 +44,17 @@ func F_my_hasher_hash_num(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v8 == int32(0) {
 		if l2 != 0 {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v15 = l1
 			v16 = v13
 			v17 = v12
 			for {
 				v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 1))))
 				v23 = v17 + int32(3)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v23
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v23
 				v32 = v21*(v17+v16&int32(63)) + v16<<(uint(int32(8))%32) ^ v16
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v32
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v32
 				v35 = v15 + int32(1)
 				if base.Ui32(v35) < base.Ui32(l1+l2) {
 					v15 = v35

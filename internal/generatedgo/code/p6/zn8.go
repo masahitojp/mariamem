@@ -58,8 +58,8 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		} else {
 			if v10 != 0 {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(-1)
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(-1)
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				if v27 != 0 {
 					if v27 == int32(0) {
 					} else {
@@ -73,7 +73,7 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 					}
 					F_dlfree(m, v27)
 					mBase = m.M
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 				} else {
 				}
 				v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
@@ -115,7 +115,7 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		if v27 != 0 {
 			if v27 == int32(0) {
 			} else {
@@ -129,7 +129,7 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 			}
 			F_dlfree(m, v27)
 			mBase = m.M
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 		} else {
 		}
 		v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
@@ -177,11 +177,11 @@ func F__ZN8Protocol5writeEv(m *base.Module, l0 int32) int32 {
 			return v7
 		}
 	} else {
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 528, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+528))
 		if v12 == int32(0) {
 			return int32(0)
 		} else {
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 			v18 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = v18
 			return v18

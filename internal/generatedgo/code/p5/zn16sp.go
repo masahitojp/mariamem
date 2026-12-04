@@ -74,15 +74,15 @@ func F__ZN16sp_instr_hreturn7executeEP3THDPj(m *base.Module, l0 int32, l1 int32,
 	var v82 int32
 	_ = v82
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16248, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[11440])))
 	v8 = v6 + int32(68)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
 	if v10 == int32(0) {
 		v22 = int32(0)
 	} else {
 		v15 = v10 - int32(1)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v15
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v15
+		v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4)))
 		v22 = v17 + v18*v15
 	}
@@ -95,25 +95,25 @@ func F__ZN16sp_instr_hreturn7executeEP3THDPj(m *base.Module, l0 int32, l1 int32,
 		v37 = v30
 		for {
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 292, 4)))
-			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 288, 4)))
+			v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+288))
 			if v41 != 0 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 292, 4))) = v40
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 40, 4))) = v40
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+40)) = v40
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 0, 4))) = v41
-			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 36, 4)))
+			v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+36))
 			v46 = int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 36, 4))) = v45 - v46
-			v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 12, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+36)) = v45 - v46
+			v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+12))
 			v52 = v24 + int32(48) + v49<<(uint(int32(2))%32)
 			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 0, 4))) = v53 - v46
-			v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 60, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 60, 4))) = v57 - v46
-			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 80, 4)))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v52)))) = v53 - v46
+			v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+60))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+60)) = v57 - v46
+			v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+80))
 			if v61 == v35 {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 80, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+80)) = int32(0)
 			} else {
 			}
 			v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
@@ -130,7 +130,7 @@ func F__ZN16sp_instr_hreturn7executeEP3THDPj(m *base.Module, l0 int32, l1 int32,
 	} else {
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 100, 4))) = v24 + int32(96)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 96, 4))) = int32(18586424)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+96)) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 104, 4))) = int32(0)
 	v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))

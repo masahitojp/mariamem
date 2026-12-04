@@ -37,7 +37,7 @@ func F_wolfSSL_GENERAL_NAME_new(m *base.Module) int32 {
 				return int32(0)
 			} else {
 				if v15 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+4)) = int32(0)
 					F_wolfSSL_GENERAL_NAME_type_free(m, v4)
 					mBase = m.M
 					v22 = m.ExcPending
@@ -55,8 +55,8 @@ func F_wolfSSL_GENERAL_NAME_new(m *base.Module) int32 {
 					}
 				} else {
 					base.MemoryFill(m, v15, int32(0), int32(88))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4))) = int32(9)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v15
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v4)))) = int32(9)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+4)) = v15
 					return v4
 				}
 			}

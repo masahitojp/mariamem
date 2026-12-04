@@ -57,8 +57,8 @@ func F__ZNSt11logic_errorC2ERKNSt3__212basic_stringIcNS0_11char_traitsIcEENS0_9a
 		return int32(0)
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 8, 4))) = int32(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 4, 4))) = v14
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = v14
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+4)) = v14
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = v14
 		v31 = v17 + int32(12)
 		v33 = v14 + int32(1)
 		if v33 != 0 {
@@ -108,8 +108,8 @@ func F__ZNSt13runtime_errorC2EPKc(m *base.Module, l0 int32, l1 int32) int32 {
 		return int32(0)
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = int32(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = v8
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v8
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v8
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v8
 		v25 = v11 + int32(12)
 		v27 = v8 + int32(1)
 		if v27 != 0 {

@@ -307,12 +307,12 @@ func F__Transform_Sha512(m *base.Module, l0 int32) {
 	v2 = int64(0)
 	v40 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8)))
 	v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 8)))
-	v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8)))
+	v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 	v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 8)))
-	v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8)))
-	v45 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-	v46 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8)))
-	v47 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
+	v44 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+24))
+	v45 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
+	v46 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8))
+	v47 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v49 = v44
 	v50 = v45
 	v51 = v46
@@ -534,14 +534,14 @@ func F__Transform_Sha512(m *base.Module, l0 int32) {
 		}
 		break
 	}
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 8))) = v787 + v43
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 8))) = v841 + v41
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8))) = v895 + v42
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8))) = v951 + v40
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8))) = v786 + v44
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = v840 + v47
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v894 + v46
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v948 + v45
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+56)) = v787 + v43
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v841 + v41
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = v895 + v42
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v951 + v40
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v786 + v44
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v840 + v47
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v894 + v46
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v948 + v45
 	v972 = base.AtomicFence(m)
 	return
 }

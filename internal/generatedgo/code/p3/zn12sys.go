@@ -118,7 +118,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 		if v29 == int32(0) {
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4)))
 			if v32 != 0 {
-				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 4)))
+				v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))))
 				F_my_free(m, v33)
 				mBase = m.M
 				v35 = m.ExcPending
@@ -126,9 +126,9 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 					return int32(0)
 				} else {
 					v36 = int32(0)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = v36
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+128)) = v36
 					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = v39
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+128)) = v39
 					if v39 == v36 {
 						m.G0 = v11 + int32(16)
 						return base.B2i32(v13 != int32(0))
@@ -145,7 +145,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 						if v63 != 0 {
 							return int32(0)
 						} else {
-							v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
+							v65 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
 							if v65 == int32(0) {
 							} else {
 								v70 = v28
@@ -159,7 +159,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v62 + (v77 - v46)
 									v87 = int32(8)
 									v92 = v72 + int32(1)
-									v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
+									v94 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
 									if base.Ui32(v92) < base.Ui32(v94) {
 										v70 = v70 + v87
 										v71 = v71 + v87
@@ -178,9 +178,9 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 				}
 			} else {
 				v36 = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = v36
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+128)) = v36
 				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = v39
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+128)) = v39
 				if v39 == v36 {
 					m.G0 = v11 + int32(16)
 					return base.B2i32(v13 != int32(0))
@@ -197,7 +197,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 					if v63 != 0 {
 						return int32(0)
 					} else {
-						v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
+						v65 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
 						if v65 == int32(0) {
 						} else {
 							v70 = v28
@@ -211,7 +211,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v62 + (v77 - v46)
 								v87 = int32(8)
 								v92 = v72 + int32(1)
-								v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403832, 0, 4)))
+								v94 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
 								if base.Ui32(v92) < base.Ui32(v94) {
 									v70 = v70 + v87
 									v71 = v71 + v87
@@ -241,7 +241,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 				mBase = m.M
 				v109 = int32(18561400)
 				v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561400, 0, 4))) = v111 + int32(1)
+				*(*int32)(unsafe.Add(mBase, _consts[731])) = v111 + int32(1)
 				v116 = F___pthread_mutex_unlock(m, v107)
 				mBase = m.M
 				m.G0 = v11 + int32(16)

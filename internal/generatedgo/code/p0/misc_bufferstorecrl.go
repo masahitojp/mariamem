@@ -551,12 +551,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 					v51 = int32(0)
 				} else {
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 280, 4)))
-					v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 272, 4)))
-					v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 268, 4)))
-					v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 4, 4)))
-					v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 264, 4)))
-					v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
-					v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 276, 4)))
+					v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+272))
+					v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+268))
+					v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+4))
+					v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+264))
+					v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))))
+					v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+276))
 					v45 = v42
 					v46 = v40
 					v47 = v39
@@ -914,12 +914,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		if v1144 < v1142 {
 																			v1151 = int32(-1)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																			v1151 = int32(1)
 																		}
 																	}
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																	v1151 = int32(1)
 																}
 															}
@@ -1060,12 +1060,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			if v1144 < v1142 {
 																				v1151 = int32(-1)
 																			} else {
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																				v1151 = int32(1)
 																			}
 																		}
 																	} else {
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																		v1151 = int32(1)
 																	}
 																}
@@ -1073,7 +1073,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																v832 = F_OidFromId(m, v47, int32(1), v19+int32(4))
 																mBase = m.M
 																if v832 != 0 {
-																	v833 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																	v833 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																	if base.Ui32(v833) < base.Ui32(int32(128)) {
 																		v892 = int32(1)
 																	} else {
@@ -1093,7 +1093,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		}
 																		v892 = v864 + int32(1)
 																	}
-																	v898 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																	v898 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																	v899 = v892 + int32(1) + v51 + v898
 																	v900 = v750 + v823
 																	v901 = int32(0)
@@ -1196,7 +1196,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			v958 = v911
 																		}
 																	}
-																	v963 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																	v963 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																	v964 = v958 + int32(1) + v823
 																	v965 = v750 + v964
 																	v966 = int32(0)
@@ -1300,7 +1300,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		}
 																	}
 																	v1028 = v1023 + int32(1) + v964
-																	v1029 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																	v1029 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																	if v1029 != 0 {
 																		base.MemoryCopy(m, v750+v1028, v832, v1029)
 																	} else {
@@ -1442,12 +1442,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				if v1144 < v1142 {
 																					v1151 = int32(-1)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																					v1151 = int32(1)
 																				}
 																			}
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																			v1151 = int32(1)
 																		}
 																	}
@@ -1473,7 +1473,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 												}
 											case 1:
 												if l1 == int32(0) {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 													v1162 = int32(1)
 												} else {
 													if v26 < v365 {
@@ -1707,7 +1707,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 															} else {
 																base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 															}
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 															v1162 = int32(1)
 														} else {
 															if v51 == int32(0) {
@@ -1830,7 +1830,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																} else {
 																	base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																}
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																v1162 = int32(1)
 															} else {
 																v447 = F_OidFromId(m, v47, int32(1), v19+int32(8))
@@ -1838,7 +1838,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																if v447 == int32(0) {
 																	v1162 = int32(-1)
 																} else {
-																	v451 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																	v451 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																	if base.Ui32(v451) < base.Ui32(int32(128)) {
 																		v510 = int32(1)
 																	} else {
@@ -1858,7 +1858,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		}
 																		v510 = v482 + int32(1)
 																	}
-																	v516 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																	v516 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																	v517 = v510 + int32(1) + v51 + v516
 																	v518 = l1 + v438
 																	v519 = int32(0)
@@ -1961,7 +1961,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			v576 = v529
 																		}
 																	}
-																	v581 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																	v581 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																	v582 = v576 + int32(1) + v438
 																	v583 = l1 + v582
 																	v584 = int32(0)
@@ -2065,7 +2065,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		}
 																	}
 																	v646 = v641 + int32(1) + v582
-																	v647 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																	v647 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																	if v647 != 0 {
 																		base.MemoryCopy(m, l1+v646, v447, v647)
 																	} else {
@@ -2191,7 +2191,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	} else {
 																		base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																	}
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																	v1162 = int32(1)
 																}
 															}
@@ -2528,12 +2528,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			if v1144 < v1142 {
 																				v1151 = int32(-1)
 																			} else {
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																				v1151 = int32(1)
 																			}
 																		}
 																	} else {
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																		v1151 = int32(1)
 																	}
 																}
@@ -2674,12 +2674,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				if v1144 < v1142 {
 																					v1151 = int32(-1)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																					v1151 = int32(1)
 																				}
 																			}
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																			v1151 = int32(1)
 																		}
 																	}
@@ -2687,7 +2687,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	v832 = F_OidFromId(m, v47, int32(1), v19+int32(4))
 																	mBase = m.M
 																	if v832 != 0 {
-																		v833 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v833 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		if base.Ui32(v833) < base.Ui32(int32(128)) {
 																			v892 = int32(1)
 																		} else {
@@ -2707,7 +2707,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																			v892 = v864 + int32(1)
 																		}
-																		v898 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v898 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		v899 = v892 + int32(1) + v51 + v898
 																		v900 = v750 + v823
 																		v901 = int32(0)
@@ -2810,7 +2810,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				v958 = v911
 																			}
 																		}
-																		v963 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v963 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		v964 = v958 + int32(1) + v823
 																		v965 = v750 + v964
 																		v966 = int32(0)
@@ -2914,7 +2914,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																		}
 																		v1028 = v1023 + int32(1) + v964
-																		v1029 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v1029 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		if v1029 != 0 {
 																			base.MemoryCopy(m, v750+v1028, v832, v1029)
 																		} else {
@@ -3056,12 +3056,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																					if v1144 < v1142 {
 																						v1151 = int32(-1)
 																					} else {
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																						v1151 = int32(1)
 																					}
 																				}
 																			} else {
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																				v1151 = int32(1)
 																			}
 																		}
@@ -3087,7 +3087,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 													}
 												case 1:
 													if l1 == int32(0) {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 														v1162 = int32(1)
 													} else {
 														if v26 < v365 {
@@ -3321,7 +3321,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																} else {
 																	base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																}
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																v1162 = int32(1)
 															} else {
 																if v51 == int32(0) {
@@ -3444,7 +3444,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	} else {
 																		base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																	}
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																	v1162 = int32(1)
 																} else {
 																	v447 = F_OidFromId(m, v47, int32(1), v19+int32(8))
@@ -3452,7 +3452,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	if v447 == int32(0) {
 																		v1162 = int32(-1)
 																	} else {
-																		v451 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v451 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		if base.Ui32(v451) < base.Ui32(int32(128)) {
 																			v510 = int32(1)
 																		} else {
@@ -3472,7 +3472,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																			v510 = v482 + int32(1)
 																		}
-																		v516 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v516 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		v517 = v510 + int32(1) + v51 + v516
 																		v518 = l1 + v438
 																		v519 = int32(0)
@@ -3575,7 +3575,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				v576 = v529
 																			}
 																		}
-																		v581 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v581 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		v582 = v576 + int32(1) + v438
 																		v583 = l1 + v582
 																		v584 = int32(0)
@@ -3679,7 +3679,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																		}
 																		v646 = v641 + int32(1) + v582
-																		v647 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v647 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		if v647 != 0 {
 																			base.MemoryCopy(m, l1+v646, v447, v647)
 																		} else {
@@ -3805,7 +3805,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		} else {
 																			base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																		}
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																		v1162 = int32(1)
 																	}
 																}
@@ -3846,7 +3846,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 												m.G0 = v19 + int32(16)
 												return v1171
 											} else {
-												v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
+												v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12))
 												if base.Ui32(v75) < base.Ui32(int32(128)) {
 													v134 = int32(1)
 												} else {
@@ -3867,7 +3867,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 													v134 = v106 + int32(1)
 												}
 												v139 = v134 + int32(1) + v51
-												v140 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
+												v140 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12))
 												v141 = v139 + v140
 												if base.Ui32(v141) < base.Ui32(int32(128)) {
 													v200 = int32(1)
@@ -3888,7 +3888,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 													}
 													v200 = v172 + int32(1)
 												}
-												v206 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
+												v206 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12))
 												v215 = v200 + int32(1) + v139 + v206
 												v223 = int32(1)
 												v225 = v46 + v223
@@ -4192,12 +4192,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			if v1144 < v1142 {
 																				v1151 = int32(-1)
 																			} else {
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																				v1151 = int32(1)
 																			}
 																		}
 																	} else {
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																		v1151 = int32(1)
 																	}
 																}
@@ -4338,12 +4338,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				if v1144 < v1142 {
 																					v1151 = int32(-1)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																					v1151 = int32(1)
 																				}
 																			}
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																			v1151 = int32(1)
 																		}
 																	}
@@ -4351,7 +4351,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	v832 = F_OidFromId(m, v47, int32(1), v19+int32(4))
 																	mBase = m.M
 																	if v832 != 0 {
-																		v833 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v833 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		if base.Ui32(v833) < base.Ui32(int32(128)) {
 																			v892 = int32(1)
 																		} else {
@@ -4371,7 +4371,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																			v892 = v864 + int32(1)
 																		}
-																		v898 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v898 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		v899 = v892 + int32(1) + v51 + v898
 																		v900 = v750 + v823
 																		v901 = int32(0)
@@ -4474,7 +4474,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				v958 = v911
 																			}
 																		}
-																		v963 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v963 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		v964 = v958 + int32(1) + v823
 																		v965 = v750 + v964
 																		v966 = int32(0)
@@ -4578,7 +4578,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																		}
 																		v1028 = v1023 + int32(1) + v964
-																		v1029 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
+																		v1029 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4))
 																		if v1029 != 0 {
 																			base.MemoryCopy(m, v750+v1028, v832, v1029)
 																		} else {
@@ -4720,12 +4720,12 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																					if v1144 < v1142 {
 																						v1151 = int32(-1)
 																					} else {
-																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																						v1151 = int32(1)
 																					}
 																				}
 																			} else {
-																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v1136
+																				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v1136
 																				v1151 = int32(1)
 																			}
 																		}
@@ -4751,7 +4751,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 													}
 												case 1:
 													if l1 == int32(0) {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 														v1162 = int32(1)
 													} else {
 														if v26 < v365 {
@@ -4985,7 +4985,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																} else {
 																	base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																}
-																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																v1162 = int32(1)
 															} else {
 																if v51 == int32(0) {
@@ -5108,7 +5108,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	} else {
 																		base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																	}
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																	v1162 = int32(1)
 																} else {
 																	v447 = F_OidFromId(m, v47, int32(1), v19+int32(8))
@@ -5116,7 +5116,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																	if v447 == int32(0) {
 																		v1162 = int32(-1)
 																	} else {
-																		v451 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v451 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		if base.Ui32(v451) < base.Ui32(int32(128)) {
 																			v510 = int32(1)
 																		} else {
@@ -5136,7 +5136,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																			v510 = v482 + int32(1)
 																		}
-																		v516 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v516 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		v517 = v510 + int32(1) + v51 + v516
 																		v518 = l1 + v438
 																		v519 = int32(0)
@@ -5239,7 +5239,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																				v576 = v529
 																			}
 																		}
-																		v581 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v581 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		v582 = v576 + int32(1) + v438
 																		v583 = l1 + v582
 																		v584 = int32(0)
@@ -5343,7 +5343,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																			}
 																		}
 																		v646 = v641 + int32(1) + v582
-																		v647 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8, 4)))
+																		v647 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 																		if v647 != 0 {
 																			base.MemoryCopy(m, l1+v646, v447, v647)
 																		} else {
@@ -5469,7 +5469,7 @@ func F_BufferStoreCRL(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) in
 																		} else {
 																			base.MemoryCopy(m, v741+int32(2)+v664, v49, v46)
 																		}
-																		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v365
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v365
 																		v1162 = int32(1)
 																	}
 																}

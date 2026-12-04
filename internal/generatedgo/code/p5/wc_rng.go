@@ -176,7 +176,7 @@ func F_wc_RNG_HealthTest_ex_internal(m *base.Module, l0 int32, l1 int32, l2 int3
 						if v43 != 0 {
 							v92 = v26
 						} else {
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(1)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(1)
 							if l1 != 0 {
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 47, 8))) = int64(0)
 								v48, v48__h = 0x0, 0x0
@@ -187,7 +187,7 @@ func F_wc_RNG_HealthTest_ex_internal(m *base.Module, l0 int32, l1 int32, l2 int3
 								v57 = F_Hash_df(m, l0, v17, int32(1), v34, int32(55), l6, l7)
 								mBase = m.M
 								if v57 == v53 {
-									v60 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 47, 8)))
+									v60 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+47))
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 47, 8))) = v60
 									v62 = int32(32)
 									v66 = int32(16)
@@ -197,7 +197,7 @@ func F_wc_RNG_HealthTest_ex_internal(m *base.Module, l0 int32, l1 int32, l2 int3
 									v79 = F_Hash_df(m, l0, v38, v70, v34, int32(55), v70, v70)
 									mBase = m.M
 									if v79 == v70 {
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(1)
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(1)
 										v85 = F_Hash_DRBG_Generate(m, l0, l8, int32(128))
 										mBase = m.M
 										if v85 != 0 {
@@ -364,7 +364,7 @@ func F_wc_rng_free(m *base.Module, l0 int32) {
 				}
 			}
 			v30 = base.AtomicFence(m)
-			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+			v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 			if v31 != 0 {
 				F_wolfSSL_Free(m, v31)
 				mBase = m.M
@@ -372,9 +372,9 @@ func F_wc_rng_free(m *base.Module, l0 int32) {
 				if v33 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 					v39 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v39)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v39)
 					v41 = base.AtomicFence(m)
 					v42, v42__h = 0x0, 0x0
 					base.Simd_p_v128_store(m, l0, v39, v42, v42__h)
@@ -389,9 +389,9 @@ func F_wc_rng_free(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(0)
 				v39 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v39)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v39)
 				v41 = base.AtomicFence(m)
 				v42, v42__h = 0x0, 0x0
 				base.Simd_p_v128_store(m, l0, v39, v42, v42__h)
@@ -407,7 +407,7 @@ func F_wc_rng_free(m *base.Module, l0 int32) {
 			}
 		} else {
 			v39 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v39)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v39)
 			v41 = base.AtomicFence(m)
 			v42, v42__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, l0, v39, v42, v42__h)

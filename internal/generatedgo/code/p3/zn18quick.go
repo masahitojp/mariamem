@@ -86,7 +86,7 @@ L2:
 	goto L3
 L3:
 	;
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 124, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+124))
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
 	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+v42*v36)), 0, 4)))
 	v46 = F__ZN18QUICK_RANGE_SELECT8cmp_nextEP11QUICK_RANGE(m, l0, v45)
@@ -99,7 +99,7 @@ L3:
 	}
 L4:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 124, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+124))
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20+v21*v13)), 0, 4)))
 	v25 = F__ZN18QUICK_RANGE_SELECT8cmp_nextEP11QUICK_RANGE(m, l0, v24)
@@ -185,8 +185,8 @@ L17:
 L18:
 	;
 	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 164, 4)))
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4)))
-	v54 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 8, 2))))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))))
+	v54 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v45))+8)))
 	v55 = F__Z7key_cmpP16st_key_part_infoPKhj(m, v52, v53, v54)
 	mBase = m.M
 	v56 = m.ExcPending
@@ -212,7 +212,7 @@ L20:
 	}
 L21:
 	;
-	v61 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 12, 1))))
+	v61 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v45))+12)))
 	if v61&int32(4) == int32(0) {
 		v68 = v48
 		goto L15
@@ -295,8 +295,8 @@ func F__ZN18QUICK_RANGE_SELECT5cloneEPb(m *base.Module, l0 int32, l1 int32) int3
 		return int32(0)
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
-		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 1))))
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
 		v14 = F__ZN18QUICK_RANGE_SELECTC2EP3THDP5TABLEjbP11st_mem_rootPb(m, v7, v9, v10, v11, v12, v13, l1)

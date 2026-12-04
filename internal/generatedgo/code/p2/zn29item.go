@@ -22,7 +22,7 @@ func F__ZN29Item_func_oracle_sql_rowcount7val_intEv(m *base.Module, l0 int32) in
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3+int32(372))), 0, 4)))
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10064, 8)))
 	if v7 == int64(-1) {
-		v10 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10056, 8)))
+		v10 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+uint64(_consts[1574])))
 		v11 = v10
 	} else {
 		v11 = v7

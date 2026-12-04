@@ -88,7 +88,7 @@ func F__ZN11Field_time08get_dateEP13st_mysql_time11date_mode_t(m *base.Module, l
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 688, 4)))
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 64, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v27
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v24
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v24
 		F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v20, int32(1), int32(1264), v23, v8)
 		mBase = m.M
 		v35 = m.ExcPending
@@ -108,23 +108,23 @@ func F__ZN11Field_time08get_dateEP13st_mysql_time11date_mode_t(m *base.Module, l
 		v49 = (v39<<(uint(int32(24))%32) | v40<<(uint(v45)%32)) >> (uint(v45) % 32)
 		if v49 < v41 {
 			v52 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 1))) = uint8(v52)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+28)) = uint8(v52)
 			v56 = int32(0) - v49
 		} else {
 			v56 = v49
 		}
 		v57 = int32(0)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v57
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v57
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4))) = int32(2)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v57
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8))) = int64(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24)) = v57
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l1)))) = int64(0)
 		v66 = base.I32_div_u_s(v56, int32(10000))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v66
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v66
 		v70 = v66*int32(-10000) + v56
 		v71 = int32(100)
 		v72 = base.I32_div_s(v70, v71)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = v72
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = v70 - v72*v71
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v72
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = v70 - v72*v71
 		m.G0 = v8 + int32(16)
 		return base.B2i32(v11 == int32(8388608))
 	}

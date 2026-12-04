@@ -50,7 +50,7 @@ func F__ZN22subselect_union_engine13change_resultEP14Item_subselectP25select_res
 	_ = v73
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = l1
 	v11 = l0 + int32(8)
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4)))
 	if v14 != 0 {
@@ -93,7 +93,7 @@ L6:
 	goto L4
 L7:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 0, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))))
 	if v33 != 0 {
 		v19 = v33
 		goto L5
@@ -158,7 +158,7 @@ L17:
 	return v60
 L18:
 	;
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 9964, 4)))
 	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 12, 4)))
 	if v65 == int32(3) {
@@ -169,7 +169,7 @@ L18:
 L19:
 	;
 	v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4)))
-	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 20, 4)))
+	v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v63))+20))
 	F__ZN16Item_change_list33nocheck_register_item_tree_changeEPP4ItemS1_P11st_mem_root(m, v63+int32(184), v11, v70, v71)
 	mBase = m.M
 	v73 = m.ExcPending

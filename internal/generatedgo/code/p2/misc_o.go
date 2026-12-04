@@ -27,15 +27,15 @@ func F_open_cached_file(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 	if l2 != 0 {
 		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 2, 1))) = uint8(v9)
-		v11 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 2))))
-		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 2))) = uint16(v11)
+		v11 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l2)))))
+		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8)))) = uint16(v11)
 	} else {
 		v13 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 1))) = uint8(v13)
 	}
 	v15 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v15
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112)) = v15
 	v25 = F_init_io_cache_ext(m, l0, int32(-1), l3, int32(2), int64(0), v15, l4|int32(1048580))
 	mBase = m.M
 	v28 = m.ExcPending

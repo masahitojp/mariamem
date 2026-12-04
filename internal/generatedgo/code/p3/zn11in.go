@@ -39,7 +39,7 @@ func F__ZN11in_datetime3setEjP4Item(m *base.Module, l0 int32, l1 int32, l2 int32
 	} else {
 		v18 = v5 + l1<<(uint(int32(4))%32)
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 8))) = int64(1)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 8))) = v12
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v18)))) = v12
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 74, 1))))
 		return v22
 	}

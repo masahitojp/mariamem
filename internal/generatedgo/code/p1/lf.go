@@ -96,7 +96,7 @@ L2:
 	}
 L3:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 	v54 = int32(24)
 	v56 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(l2)>>(uint(v54)%32)))), 16003232, 1))))
 	v57 = int32(255)
@@ -259,27 +259,27 @@ func F_lf_pinbox_free(m *base.Module, l0 int32, l1 int32) {
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4)))
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+v12)), 0, 4))) = v14
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = l1
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v19 = v17 + int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v19
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v19
 	v22 = base.I32_rem_u_s(v19, int32(100))
 	if v22 != 0 {
 		m.G0 = v9 + int32(16)
 		return
 	} else {
-		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 8))) = int64(0)
+		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int64(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = l1
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v23
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = l0
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v23
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = l0
 		F_lf_dynarray_iterate(m, v23, v9+int32(4))
 		mBase = m.M
 		v32 = m.ExcPending
 		if v32 != 0 {
 			return
 		} else {
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 			if v33 == int32(0) {
 				m.G0 = v9 + int32(16)
 				return
@@ -296,8 +296,8 @@ func F_lf_pinbox_free(m *base.Module, l0 int32, l1 int32) {
 					}
 					break
 				}
-				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 24, 4)))
-				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 20, 4)))
+				v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+24))
+				v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+20))
 				m.T0[v46].(func(*base.Module, int32, int32, int32))(m, v33, v37, v45)
 				mBase = m.M
 				v48 = m.ExcPending

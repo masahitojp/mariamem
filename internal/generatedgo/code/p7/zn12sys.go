@@ -47,8 +47,8 @@ func F__ZN12Sys_var_enum13check_maximumEP3THDP7set_varPKcx(m *base.Module, l0 in
 			v32 = v6
 			return v32
 		} else {
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 8))) = v16
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = v16
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			if l3 != 0 {
 				v21 = F__Z20throw_bounds_warningP3THDPKcS2_(m, l1, v20, l3)
 				mBase = m.M
@@ -59,7 +59,7 @@ func F__ZN12Sys_var_enum13check_maximumEP3THDP7set_varPKcx(m *base.Module, l0 in
 					return v21
 				}
 			} else {
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 				v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 10, 1))))
 				v29 = F__Z20throw_bounds_warningP3THDPKcbbx(m, l1, v20, int32(1), v28, l4)
 				mBase = m.M

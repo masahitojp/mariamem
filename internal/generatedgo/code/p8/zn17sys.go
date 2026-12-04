@@ -117,7 +117,7 @@ func F__ZN17sys_var_pluginvar13global_updateEP3THDP7set_var(m *base.Module, l0 i
 			}
 		}
 	}
-	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4)))
+	v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+16))
 	m.T0[v60].(func(*base.Module, int32, int32, int32, int32))(m, l1, v6, v15, v58)
 	mBase = m.M
 	v64 = m.ExcPending

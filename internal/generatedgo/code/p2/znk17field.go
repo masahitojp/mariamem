@@ -24,7 +24,7 @@ func F__ZNK17Field_new_decimal21compatible_field_sizeEjPK14Relay_log_infotPi(m *
 		v23 = base.B2i32(base.Ui32(v10) < base.Ui32(v9)) - base.B2i32(base.Ui32(v9) < base.Ui32(v10))
 	} else {
 		v16 = l1 & int32(255)
-		v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
+		v17 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+136)))
 		v23 = base.B2i32(base.Ui32(v17) < base.Ui32(v16)) - base.B2i32(base.Ui32(v16) < base.Ui32(v17))
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v23
@@ -74,8 +74,8 @@ func F__ZNK17Field_new_decimal37information_schema_numeric_attributesEv(m *base.
 	_ = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(3)
 	v5 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 136, 2))))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 2))) = uint16(v5)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = uint16(v5)
 	v7 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 140, 2))))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v7
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v7
 	return
 }

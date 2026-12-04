@@ -32,7 +32,7 @@ func F__ZThn80_N12Item_decimalD1Ev(m *base.Module, l0 int32) int32 {
 	if v13 == int32(1) {
 		v16 = m.G0
 		v17 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 1))) = uint8(v17)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12)))) = uint8(v17)
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(48))), 0, 4)))
 		F_my_free(m, v21)
 		mBase = m.M

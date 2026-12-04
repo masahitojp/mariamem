@@ -109,16 +109,16 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 							v48 = int32(512)
 							base.MemoryFill(m, v46, v42, v48)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 540, 4))) = v44
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 536, 4))) = v41
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 532, 4))) = v40
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+536)) = v41
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+532)) = v40
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060348)
 							v56 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v46, v48, v40, v41, v44)
 							mBase = m.M
 							v57 = m.ExcPending
 							if v57 != 0 {
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v46
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v46
 								F_my_error(m, int32(4161), int32(0), v9)
 								mBase = m.M
 								v62 = m.ExcPending
@@ -161,16 +161,16 @@ func F__ZN12Type_handler24handler_by_name_or_errorEP3THDRK25st_mysql_const_lex_s
 					v48 = int32(512)
 					base.MemoryFill(m, v46, v42, v48)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 540, 4))) = v44
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 536, 4))) = v41
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 532, 4))) = v40
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(16060348)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+536)) = v41
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+532)) = v40
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060348)
 					v56 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v46, v48, v40, v41, v44)
 					mBase = m.M
 					v57 = m.ExcPending
 					if v57 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v46
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v46
 						F_my_error(m, int32(4161), int32(0), v9)
 						mBase = m.M
 						v62 = m.ExcPending

@@ -56,7 +56,7 @@ func F__ZlsRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEERK15rec_index_print(m 
 	m.G0 = v9
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = v3
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 	v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14&(v3-v17))), 64, 2))))
 	if v20 == v3 {
@@ -88,7 +88,7 @@ L4:
 	return
 L5:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v38 = int32(*(*int16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 4, 2))))
 	if int32(0) <= v38 {
 		goto L6
@@ -116,7 +116,7 @@ L8:
 	}
 L9:
 	;
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+	v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 8, 4)))
 	if v49 != 0 {
 		goto L10

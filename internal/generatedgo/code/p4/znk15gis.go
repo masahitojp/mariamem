@@ -71,9 +71,9 @@ func F__ZNK15Gis_line_string7get_mbrEP3MBRPPKc(m *base.Module, l0 int32, l1 int3
 				v66 = v16
 			} else {
 				v26 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 8)))
-				v27 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
-				v28 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
-				v29 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8)))
+				v27 = *(*float64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
+				v28 = *(*float64)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				v29 = *(*float64)(unsafe.Add(mBase, uint64(uint32(l1))))
 				v30 = v19
 				v33 = v16
 				v37 = v26
@@ -84,25 +84,25 @@ func F__ZNK15Gis_line_string7get_mbrEP3MBRPPKc(m *base.Module, l0 int32, l1 int3
 					v45 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33+int32(8))), 0, 8)))
 					v46 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 8)))
 					if base.F64_gt(v40, v46) != 0 {
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8))) = v46
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(l1)))) = v46
 						v49 = v46
 					} else {
 						v49 = v40
 					}
 					if base.F64_gt(v46, v39) != 0 {
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8))) = v46
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v46
 						v52 = v46
 					} else {
 						v52 = v39
 					}
 					if base.F64_lt(v45, v38) != 0 {
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8))) = v45
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v45
 						v55 = v45
 					} else {
 						v55 = v38
 					}
 					if base.F64_gt(v45, v37) != 0 {
-						*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 8))) = v45
+						*(*float64)(unsafe.Add(mBase, uint64(uint32(l1))+24)) = v45
 						v58 = v45
 					} else {
 						v58 = v37

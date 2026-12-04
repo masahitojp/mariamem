@@ -628,7 +628,7 @@ L35:
 	;
 	v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4)))
 	v114 = v112 - int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4))) = v114
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = v114
 	if v114 != 0 {
 		goto L38
 	} else {
@@ -777,7 +777,7 @@ L55:
 L56:
 	;
 	v210 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 160, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 160, 4))) = v210 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+160)) = v210 + int32(1)
 	goto L54
 L57:
 	;
@@ -855,7 +855,7 @@ L68:
 	v241 = base.AtomicRmwSub32(m, v17, int32(0), int32(-2147483648))
 	v242 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4)))
 	v244 = v242 - int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 4))) = v244
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = v244
 	v247 = l0 + int32(32)
 	if v244 != 0 {
 		goto L69

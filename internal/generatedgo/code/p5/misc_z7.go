@@ -59,7 +59,7 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = l4
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = l4
 			v18 = F_vasprintf(m, v9+int32(12), l3, l4)
 			mBase = m.M
 			v19 = m.ExcPending
@@ -73,23 +73,23 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 					if v24 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = v23
-						v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12)) = v23
+						v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8))
 						v28 = F_vsnprintf(m, v23, int32(1024), l3, v27)
 						mBase = m.M
 						v29 = m.ExcPending
 						if v29 != 0 {
 							return
 						} else {
-							v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v31
+							v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v31
 							F__Z11ib_senderrfP3THD14ib_log_level_tjz(m, l0, l1, l2, v9)
 							mBase = m.M
 							v34 = m.ExcPending
 							if v34 != 0 {
 								return
 							} else {
-								v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+								v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 								if v35 == int32(0) {
 								} else {
 									v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))
@@ -108,15 +108,15 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 						}
 					}
 				} else {
-					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v31
+					v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v31
 					F__Z11ib_senderrfP3THD14ib_log_level_tjz(m, l0, l1, l2, v9)
 					mBase = m.M
 					v34 = m.ExcPending
 					if v34 != 0 {
 						return
 					} else {
-						v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+						v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 						if v35 == int32(0) {
 						} else {
 							v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))

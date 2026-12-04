@@ -103,13 +103,13 @@ L2:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 1))) = uint8(v15)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 8, 4)))
 	v20 = v11 + int32(13)
-	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 	goto L5
 L3:
 	;
 	v49 = v11 + int32(12)
 	v52 = v44 + (v49 ^ int32(-1))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 6, 2))) = uint16(v52)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+6)) = uint16(v52)
 	goto L14
 L4:
 	;
@@ -159,7 +159,7 @@ L12:
 	;
 	v86 = int32(1)
 	v87 = v81 - v49 + v86
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 2))) = uint16(v87)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = uint16(v87)
 	v94 = F_my_hash_sort(m, int32(18521900), v20, v87&int32(65535)-v86)
 	mBase = m.M
 	v95 = m.ExcPending
@@ -214,7 +214,7 @@ L20:
 	goto L18
 L21:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v94
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v94
 	v100 = F__Z19sp_add_used_routineP17Query_tables_listP11Query_arenaPK7MDL_keyPK10Sp_handlerP10TABLE_LIST(m, l1, l2, v11+int32(4), l0, int32(0))
 	mBase = m.M
 	v101 = m.ExcPending
@@ -227,7 +227,7 @@ L22:
 	;
 	v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 92, 4))) = v102
-	v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 80, 4)))
+	v104 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+80))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 96, 4))) = v104
 	m.G0 = v11 + int32(400)
 	return

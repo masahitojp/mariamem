@@ -79,13 +79,13 @@ func F__ZNSt3__215__thread_struct27__make_ready_at_thread_exitEPNS_17__assoc_sub
 	if base.Ui32(v17) < base.Ui32(v18) {
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = v20
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v17 + int32(4)
-		v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v17 + int32(4)
+		v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 		v84 = base.AtomicRmwAdd32(m, v81, int32(4), int32(1))
 		m.G0 = v11 + int32(16)
 		return
 	} else {
-		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+		v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 		v26 = v17 - v25
 		v30 = v26>>(uint(int32(2))%32) + int32(1)
 		if base.Ui32(v30) < base.Ui32(int32(1073741824)) {
@@ -111,18 +111,18 @@ func F__ZNSt3__215__thread_struct27__make_ready_at_thread_exitEPNS_17__assoc_sub
 				v46 = v26 + v44
 				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 0, 4))) = v47
-				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4)))
-				v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
+				v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4))
+				v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))))
 				v51 = v49 - v50
 				v52 = v46 - v51
 				if v51 != 0 {
 					base.MemoryCopy(m, v52, v50, v51)
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = v43 + v44
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = v43 + v44
 				v57 = v46 + int32(4)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v57
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v52
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v57
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = v52
 				if v50 != 0 {
 					if v50 == int32(0) {
 					} else {
@@ -138,8 +138,8 @@ func F__ZNSt3__215__thread_struct27__make_ready_at_thread_exitEPNS_17__assoc_sub
 					mBase = m.M
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v57
-				v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 4)))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v57
+				v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+12))
 				v84 = base.AtomicRmwAdd32(m, v81, int32(4), int32(1))
 				m.G0 = v11 + int32(16)
 				return

@@ -45,11 +45,11 @@ func F__ZN5tpool19thread_pool_generic8wait_endEv(m *base.Module, l0 int32) {
 			if v18 != 0 {
 				return
 			} else {
-				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
+				v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 64, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 64, 4))) = v20 & int32(-5)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+64)) = v20 & int32(-5)
 				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 372, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 372, 4))) = v24 - int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+372)) = v24 - int32(1)
 				F__ZNSt3__25mutex6unlockEv(m, v16)
 				mBase = m.M
 				v29 = m.ExcPending

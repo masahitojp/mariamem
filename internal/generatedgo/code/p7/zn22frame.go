@@ -40,7 +40,7 @@ func F__ZN22Frame_n_rows_followingD0Ev(m *base.Module, l0 int32) {
 	_ = v52
 	v5 = m.G0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(17025392)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17025736)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(17025736)
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
 	if v10 != int32(18586424) {
 		goto L1
@@ -56,14 +56,14 @@ L2:
 	goto L3
 L3:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = int32(18586424)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+88)) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(17025544)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(17025544)
 	goto L13
 L4:
 	;
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4)))
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+	v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 	if v17 != 0 {
 		goto L6
 	} else {
@@ -109,7 +109,7 @@ L12:
 	return
 L13:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 	if v35 != 0 {
 		goto L16
 	} else {
@@ -145,7 +145,7 @@ L17:
 	goto L18
 L18:
 	;
-	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+	v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 	if v38 == int32(0) {
 		goto L12
 	} else {
@@ -166,7 +166,7 @@ L20:
 	}
 L21:
 	;
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 	F_my_free(m, v43)
 	mBase = m.M
 	v45 = m.ExcPending
@@ -217,15 +217,15 @@ func F__ZN22Frame_n_rows_preceding4initEP11READ_RECORD(m *base.Module, l0 int32,
 	_ = v38
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = v5
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 	if v7 == int32(9902) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = int32(0)
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = v12
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 76, 4))) = v12
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+76)) = v12
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v15
-		v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v36
 		v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 36, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v38
@@ -238,7 +238,7 @@ func F__ZN22Frame_n_rows_preceding4initEP11READ_RECORD(m *base.Module, l0 int32,
 		if v22 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v21
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v21
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 76, 4)))
 			F_init_slave_io_cache(m, v24, v21)
 			mBase = m.M
@@ -246,7 +246,7 @@ func F__ZN22Frame_n_rows_preceding4initEP11READ_RECORD(m *base.Module, l0 int32,
 			if v26 != 0 {
 				return
 			} else {
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 				v29 = F_my_malloc(m, v27, int32(0))
 				mBase = m.M
 				v30 = m.ExcPending
@@ -255,8 +255,8 @@ func F__ZN22Frame_n_rows_preceding4initEP11READ_RECORD(m *base.Module, l0 int32,
 				} else {
 					v31 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v31)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = v29
-					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v29
+					v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4))) = v36
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 36, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v38

@@ -142,7 +142,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 		v48 = base.I32_div_s(v42*v43+v43, int32(-4))
 		v52 = v39 + v37 + v48
 	}
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if v53|int32(1) == int32(0) {
 		v95 = int32(0)
 	} else {
@@ -153,14 +153,14 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 		v91 = base.I32_div_s(v85*v86+v86, int32(-4))
 		v95 = v82 + (v53*int32(365) + int32(32) - int32(31)) + v91
 	}
-	v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v96 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v96
 	v98 = int32(1)
 	v104 = base.I32_rem_s(v95-l1&v98+int32(6), int32(7))
 	v106 = l1 & int32(4)
 	v108 = l1 & int32(2)
 	v110 = int32(base.Ui32(v108) >> (uint(v98) % 32))
-	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	if v111 != v98 {
 		v153 = v110
 		v154 = v104
@@ -187,7 +187,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 				v210 = v203 + int32(1)
 				return v210
 			} else {
-				v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+				v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 				if v170&int32(3) != 0 {
 					v184 = int32(365)
 				} else {
@@ -220,15 +220,15 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 					v210 = v203 + int32(1)
 					return v210
 				} else {
-					v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+					v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 					v196 = int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v195 + v196
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v195 + v196
 					return v196
 				}
 			}
 		}
 	} else {
-		v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+		v114 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		if base.Ui32(int32(7)-v104) < base.Ui32(v114) {
 			v153 = v110
 			v154 = v104
@@ -255,7 +255,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 					v210 = v203 + int32(1)
 					return v210
 				} else {
-					v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+					v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 					if v170&int32(3) != 0 {
 						v184 = int32(365)
 					} else {
@@ -288,9 +288,9 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 						v210 = v203 + int32(1)
 						return v210
 					} else {
-						v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+						v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 						v196 = int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v195 + v196
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v195 + v196
 						return v196
 					}
 				}
@@ -308,7 +308,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 					return v210
 				} else {
 					v129 = v96 - int32(1)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v129
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v129
 					if v129&int32(3) != 0 {
 						v144 = int32(365)
 					} else {
@@ -356,7 +356,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 							v210 = v203 + int32(1)
 							return v210
 						} else {
-							v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+							v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 							if v170&int32(3) != 0 {
 								v184 = int32(365)
 							} else {
@@ -389,9 +389,9 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 								v210 = v203 + int32(1)
 								return v210
 							} else {
-								v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+								v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 								v196 = int32(1)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v195 + v196
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v195 + v196
 								return v196
 							}
 						}
@@ -399,7 +399,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 				}
 			} else {
 				v129 = v96 - int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v129
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v129
 				if v129&int32(3) != 0 {
 					v144 = int32(365)
 				} else {
@@ -447,7 +447,7 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 						v210 = v203 + int32(1)
 						return v210
 					} else {
-						v170 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+						v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 						if v170&int32(3) != 0 {
 							v184 = int32(365)
 						} else {
@@ -480,9 +480,9 @@ func F__Z9calc_weekPK13st_mysql_timejPj(m *base.Module, l0 int32, l1 int32, l2 i
 							v210 = v203 + int32(1)
 							return v210
 						} else {
-							v195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+							v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 							v196 = int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v195 + v196
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v195 + v196
 							return v196
 						}
 					}

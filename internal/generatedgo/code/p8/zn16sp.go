@@ -60,30 +60,30 @@ func F__ZN16sp_instr_hreturn5printEP6String(m *base.Module, l0 int32, l1 int32) 
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
 			v17 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(25))), 0, 1))) = uint8(v17)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 			base.MemoryCopy(m, v24+v25, int32(8920994), int32(9))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v28 + int32(8)
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v28 + int32(8)
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 			if v31 != 0 {
-				v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
-				v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
+				v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
+				v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 				base.MemoryCopy(m, v39+v40, int32(8929883), int32(3))
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v43 + int32(2)
+				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v43 + int32(2)
 				v48 = l0 + int32(40)
 			} else {
 				v48 = l0 + int32(56)
 			}
 			v49 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 0, 4))))
-			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
-			v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
+			v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
+			v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 			v53 = v51 + v52
 			v55 = F_longlong10_to_str(m, v49, v53, int32(10))
 			mBase = m.M
-			v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v55 - v53 + v57
+			v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v55 - v53 + v57
 		} else {
 		}
 		return

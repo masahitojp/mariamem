@@ -44,7 +44,7 @@ func F__ZNK24Item_func_get_system_var12type_handlerEv(m *base.Module, l0 int32) 
 	v10 = int32(1)
 	v11 = v9 - v10
 	if base.B2i32(base.Ui32(v11) <= base.Ui32(int32(21)))&(int32(base.Ui32(int32(2297663))>>(uint(v11)%32))&v10) == int32(0) {
-		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
+		v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = v21
 		F_my_error(m, int32(1233), int32(0), v6)
 		mBase = m.M

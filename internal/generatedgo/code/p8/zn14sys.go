@@ -46,7 +46,7 @@ func F__ZN14Sys_var_plugin14session_updateEP3THDP7set_var(m *base.Module, l0 int
 				return int32(0)
 			} else {
 				v19 = v15
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v19
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v19
 				F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v10)
 				mBase = m.M
 				v23 = m.ExcPending
@@ -58,7 +58,7 @@ func F__ZN14Sys_var_plugin14session_updateEP3THDP7set_var(m *base.Module, l0 int
 			}
 		} else {
 			v19 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v19
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v19
 			F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v10)
 			mBase = m.M
 			v23 = m.ExcPending

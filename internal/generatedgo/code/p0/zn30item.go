@@ -30,11 +30,11 @@ func F__ZN30Item_func_json_object_to_array18fix_length_and_decEP3THD(m *base.Mod
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 0, 4)))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-	v7 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 2))))
+	v7 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+68)))
 	v8 = int32(1)
 	v9 = v7 | v8
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 2))) = uint16(v9)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v6 + int32(base.Ui32(v6)>>(uint(v8)%32))
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+68)) = uint16(v9)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v6 + int32(base.Ui32(v6)>>(uint(v8)%32))
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 	F_mem_root_dynamic_array_init(m, v15, v3, l0+int32(216), int32(4), v3)
 	mBase = m.M

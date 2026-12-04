@@ -368,8 +368,8 @@ func F__ZNSt3__210__time_getC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allo
 					m.G0 = v7
 					v39 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 15, 1))))
 					if v39 < int32(0) {
-						v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4)))
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
+						v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4))
 						if v43 == int32(0) {
 						} else {
 							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18774104, 0, 4)))

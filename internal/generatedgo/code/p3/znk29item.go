@@ -32,6 +32,6 @@ func F__ZNK29Item_func_spatial_precise_rel17func_name_cstringEv(m *base.Module, 
 		v16 = v14
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v15
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v15
 	return
 }

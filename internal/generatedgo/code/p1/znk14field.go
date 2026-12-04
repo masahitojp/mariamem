@@ -41,7 +41,7 @@ func F__ZNK14Field_temporal8is_equalERK17Column_definition(m *base.Module, l0 in
 	} else {
 		if v4 == v7 {
 			v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 8)))
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 480, 4)))
 			v15 = m.T0[v14].(func(*base.Module, int32) int32)(m, l0)
 			mBase = m.M

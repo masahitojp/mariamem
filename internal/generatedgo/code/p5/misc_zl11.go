@@ -295,7 +295,7 @@ L37:
 	goto L4
 L38:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = int32(1)
 	v140 = F_strlen(m, l2)
 	mBase = m.M
 	v143 = v140 + v31
@@ -349,13 +349,13 @@ func F__ZL11do_copy_vecPK10Copy_field(m *base.Module, l0 int32) {
 	var v52 int32
 	_ = v52
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 148, 4)))
 	v13 = v10 - v12
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 148, 4)))
 	v17 = v14 - v16
 	if v12 == int32(1) {
@@ -412,7 +412,7 @@ L10:
 	goto L11
 L11:
 	;
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
+	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 12, 4)))
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 32, 4)))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 10364, 4)))
@@ -435,7 +435,7 @@ L13:
 	}
 L14:
 	;
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 	F__ZNK5Field11set_warningEN21Sql_state_errno_level18enum_warning_levelEjim(m, v46, int32(1265), int32(0))
 	mBase = m.M
 	v50 = m.ExcPending
@@ -586,12 +586,12 @@ func F__ZL11release_thdP5trx_tPv(m *base.Module, l0 int32, l1 int32) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = v33
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 8, 4))) = v6
 				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745900, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4))) = v38
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v31)))) = v38
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 4, 4))) = v31
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745900, 0, 4))) = v31
+				*(*int32)(unsafe.Add(mBase, _consts[10383])) = v31
 				v43 = int32(27745908)
 				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4))) = v45 + int32(1)
+				*(*int32)(unsafe.Add(mBase, _consts[10384])) = v45 + int32(1)
 				F__ZNSt3__25mutex6unlockEv(m, int32(27745912))
 				mBase = m.M
 				v51 = m.ExcPending

@@ -47,20 +47,20 @@ func F__ZN11MDL_context12release_lockEP10MDL_ticket(m *base.Module, l0 int32, l1
 		mBase = m.M
 		v11 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, l1, int32(32), 4)))))
 		if v11 != 0 {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
+			v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v13
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = v12
 			v16 = F___pthread_mutex_unlock(m, v8)
 			mBase = m.M
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 			if v24 != 0 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 16, 4))) = v23
 			} else {
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v24
-			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 			m.T0[v28].(func(*base.Module, int32))(m, l1)
 			mBase = m.M
@@ -79,14 +79,14 @@ func F__ZN11MDL_context12release_lockEP10MDL_ticket(m *base.Module, l0 int32, l1
 			if v20 != 0 {
 				return
 			} else {
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 				if v24 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 16, 4))) = v23
 				} else {
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v24
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 				m.T0[v28].(func(*base.Module, int32))(m, l1)
 				mBase = m.M
@@ -105,14 +105,14 @@ func F__ZN11MDL_context12release_lockEP10MDL_ticket(m *base.Module, l0 int32, l1
 		if v20 != 0 {
 			return
 		} else {
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 			if v24 != 0 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 16, 4))) = v23
 			} else {
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v24
-			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
 			m.T0[v28].(func(*base.Module, int32))(m, l1)
 			mBase = m.M
@@ -196,7 +196,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 		if v13 != 0 {
 			return int32(0)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 196, 4))) = v10
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+196)) = v10
 			v15 = v10
 			v19 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 2))))
 			v20 = F_lf_hash_search(m, int32(27751228), v15, l1+int32(8), v19)
@@ -212,7 +212,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 					v28 = F___pthread_mutex_lock(m, v27)
 					mBase = m.M
 					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v29 + int32(1)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v29 + int32(1)
 					v33 = F___pthread_mutex_unlock(m, v27)
 					mBase = m.M
 					v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 484, 4)))
@@ -232,8 +232,8 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 							v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))))
 							if v49 != 0 {
 								v50 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))) = uint8(v50)
-								v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v27))+80)) = uint8(v50)
+								v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 								if v52 != 0 {
 									v64 = F_pthread_cond_signal(m, v20+int32(420))
 									mBase = m.M
@@ -242,12 +242,12 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 							} else {
 								v53 = F___pthread_mutex_lock(m, v27)
 								mBase = m.M
-								v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
+								v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72))
 								v56 = v54 - int32(1)
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v56
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v56
 								if v56 != 0 {
 								} else {
-									v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+									v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 									if v58 == int32(0) {
 									} else {
 										v64 = F_pthread_cond_signal(m, v20+int32(420))
@@ -266,8 +266,8 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 						v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))))
 						if v49 != 0 {
 							v50 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))) = uint8(v50)
-							v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v27))+80)) = uint8(v50)
+							v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 							if v52 != 0 {
 								v64 = F_pthread_cond_signal(m, v20+int32(420))
 								mBase = m.M
@@ -276,12 +276,12 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 						} else {
 							v53 = F___pthread_mutex_lock(m, v27)
 							mBase = m.M
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72))
 							v56 = v54 - int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v56
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v56
 							if v56 != 0 {
 							} else {
-								v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+								v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 								if v58 == int32(0) {
 								} else {
 									v64 = F_pthread_cond_signal(m, v20+int32(420))
@@ -314,7 +314,7 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 				v28 = F___pthread_mutex_lock(m, v27)
 				mBase = m.M
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v29 + int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v29 + int32(1)
 				v33 = F___pthread_mutex_unlock(m, v27)
 				mBase = m.M
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 484, 4)))
@@ -334,8 +334,8 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 						v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))))
 						if v49 != 0 {
 							v50 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))) = uint8(v50)
-							v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v27))+80)) = uint8(v50)
+							v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 							if v52 != 0 {
 								v64 = F_pthread_cond_signal(m, v20+int32(420))
 								mBase = m.M
@@ -344,12 +344,12 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 						} else {
 							v53 = F___pthread_mutex_lock(m, v27)
 							mBase = m.M
-							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72))
 							v56 = v54 - int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v56
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v56
 							if v56 != 0 {
 							} else {
-								v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+								v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 								if v58 == int32(0) {
 								} else {
 									v64 = F_pthread_cond_signal(m, v20+int32(420))
@@ -368,8 +368,8 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 					v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))))
 					if v49 != 0 {
 						v50 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 80, 1))) = uint8(v50)
-						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v27))+80)) = uint8(v50)
+						v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 						if v52 != 0 {
 							v64 = F_pthread_cond_signal(m, v20+int32(420))
 							mBase = m.M
@@ -378,12 +378,12 @@ func F__ZN11MDL_context14get_lock_ownerEP7MDL_key(m *base.Module, l0 int32, l1 i
 					} else {
 						v53 = F___pthread_mutex_lock(m, v27)
 						mBase = m.M
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4)))
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72))
 						v56 = v54 - int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 72, 4))) = v56
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+72)) = v56
 						if v56 != 0 {
 						} else {
-							v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 76, 4)))
+							v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+76))
 							if v58 == int32(0) {
 							} else {
 								v64 = F_pthread_cond_signal(m, v20+int32(420))

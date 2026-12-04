@@ -488,8 +488,8 @@ L43:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464324, 0, 4))) = v154
 	v158 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27464352, 0, 1))) = uint8(v158)
-	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464304, 0, 4)))
+	*(*uint8)(unsafe.Add(mBase, _consts[589])) = uint8(v158)
+	v162 = *(*int32)(unsafe.Add(mBase, _consts[590]))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464328, 0, 4))) = v162
 	goto L37
 L44:
@@ -626,7 +626,7 @@ L66:
 	goto L67
 L67:
 	;
-	v238 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 8)))
+	v238 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+8))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v233)), 0, 8))) = v238
 	v240 = int32(16)
 	v244 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7+int32(24))), 0, 8)))
@@ -647,7 +647,7 @@ L70:
 	goto L71
 L71:
 	;
-	v262 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919124, 0, 4)))
+	v262 = *(*int32)(unsafe.Add(mBase, _consts[588]))
 	v266 = base.AtomicRmwCmpxchg32(m, v255, int32(0), v262, v262+int32(2147483647))
 	if v262 != v266 {
 		goto L71
@@ -718,7 +718,7 @@ func F_native_password_auth_hash(m *base.Module, l0 int32, l1 int32, l2 int32) i
 	m.G0 = v8
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	if base.Ui32(int32(20)) <= base.Ui32(v11) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(20)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(20)
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 632, 4)))
 		v17 = F_strlen(m, v16)
 		mBase = m.M

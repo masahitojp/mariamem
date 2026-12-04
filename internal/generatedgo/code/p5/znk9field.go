@@ -79,12 +79,12 @@ L1:
 	return v90
 L2:
 	;
-	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v12 = l2 - v11
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 	v15 = v13 + (l1 - v11)
 	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 1))))
-	v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 1))))
+	v17 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+140)))
 	if base.Ui32(v10+v17) <= base.Ui32(int32(8)) {
 		goto L6
 	} else {
@@ -298,7 +298,7 @@ func F__ZNK9Field_str38test_if_equality_guarantees_uniquenessEPK4Item(m *base.Mo
 						m.G0 = v8 + int32(16)
 						return v47
 					} else {
-						v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 452, 4)))
 						v31 = m.T0[v30].(func(*base.Module, int32) int32)(m, l0)
 						mBase = m.M
@@ -308,8 +308,8 @@ func F__ZNK9Field_str38test_if_equality_guarantees_uniquenessEPK4Item(m *base.Mo
 						} else {
 							v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 8, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v33
-							v35 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 8)))
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 8))) = v35
+							v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v31))))
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(v8)))) = v35
 							v37 = int32(0)
 							v42 = F__ZN11DTCollation9aggregateERKS_j17enum_repertoire_t(m, v8, l1+int32(12), v37, int32(255))
 							mBase = m.M
@@ -320,8 +320,8 @@ func F__ZNK9Field_str38test_if_equality_guarantees_uniquenessEPK4Item(m *base.Mo
 								if v42 != 0 {
 									v47 = v37
 								} else {
-									v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
-									v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
+									v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
+									v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+136))
 									v47 = base.B2i32(v44 == v45)
 								}
 								m.G0 = v8 + int32(16)

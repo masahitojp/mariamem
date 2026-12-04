@@ -19,7 +19,7 @@ func F_my_well_formed_char_length_8bit(m *base.Module, l0 int32, l1 int32, l2 in
 	} else {
 		v10 = l3
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = l1 + v10
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = l1 + v10
 	return v10
 }
 func F_my_well_formed_char_length_utf16(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {

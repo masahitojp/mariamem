@@ -21,14 +21,14 @@ func F_json_get_path_start(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int3
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = l1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 104, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = l3
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = l2
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = l2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v10
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(15991112)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v6
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = v6
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v6
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 60, 4))) = int32(-1)
 	return
 }
@@ -280,13 +280,13 @@ L16:
 	return v25
 L17:
 	;
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v36 = v35 + v29
 	v37 = int32(8)
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36-v37)), 0, 4)))
 	v40 = int32(4)
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36-v40)), 0, 4)))
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v44 = v43 + v29
 	v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44-v37)), 0, 4)))
 	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44-v40)), 0, 4)))
@@ -336,7 +336,7 @@ L22:
 L23:
 	;
 	v65 = v32 + int32(1)
-	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if base.Ui32(v65) < base.Ui32(v66) {
 		v29 = v29 + int32(40)
 		v32 = v65
@@ -387,8 +387,8 @@ L32:
 	return v78
 L33:
 	;
-	v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v91 = F_json_norm_value_comp(m, v87+v82, v89+v82)
 	mBase = m.M
 	v92 = m.ExcPending
@@ -412,7 +412,7 @@ L35:
 L36:
 	;
 	v97 = v84 + int32(1)
-	v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+	v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 	if base.Ui32(v97) < base.Ui32(v98) {
 		v82 = v82 + int32(32)
 		v84 = v97
@@ -435,8 +435,8 @@ L39:
 	goto L40
 L40:
 	;
-	v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v109 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v110 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486876, 0, 4)))
 	v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v113)), 4, 4)))
 	v115 = m.T0[v114].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18486768), v109, v100, v110, v100, int32(0))
@@ -473,8 +473,8 @@ L46:
 	goto L47
 L47:
 	;
-	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	v126 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v127 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 	if v118 == int32(0) {
 		goto L52
 	} else {

@@ -87,7 +87,7 @@ func F__ZNK24Item_func_null_predicate15check_argumentsEv(m *base.Module, l0 int3
 			return int32(0)
 		} else {
 			if v19 == int32(0) {
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 92, 4)))
@@ -98,7 +98,7 @@ func F__ZNK24Item_func_null_predicate15check_argumentsEv(m *base.Module, l0 int3
 					return int32(0)
 				} else {
 					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
-					v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 860, 4)))
 					m.T0[v33].(func(*base.Module, int32, int32))(m, v7+int32(8), l0)
 					mBase = m.M
@@ -108,7 +108,7 @@ func F__ZNK24Item_func_null_predicate15check_argumentsEv(m *base.Module, l0 int3
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v29
 						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v37
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = v37
 						F_my_error(m, int32(4079), int32(0), v7)
 						mBase = m.M
 						v42 = m.ExcPending
@@ -175,7 +175,7 @@ func F__ZNK24Item_func_unix_timestamp21get_monotonicity_infoEv(m *base.Module, l
 		return int32(0)
 	} else {
 		if v7 == int32(0) {
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
 			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 92, 4)))
@@ -211,6 +211,6 @@ func F__ZNK24Item_func_xpath_position17func_name_cstringEv(m *base.Module, l0 in
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(14)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8548653)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8548653)
 	return
 }

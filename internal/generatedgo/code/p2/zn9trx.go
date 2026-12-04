@@ -140,7 +140,7 @@ L13:
 	v37 = base.AtomicRmwAdd64(m, v34, v36, v35)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 8))) = v37
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639872, 0, 4)))
-	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
+	v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+68))
 	atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, v40+v41<<(uint(int32(4))%32), int32(0), 8))), uint64(v37))
 	v50 = base.AtomicRmwAdd64(m, v34, int32(64), v35)
 	goto L16
@@ -168,7 +168,7 @@ L19:
 L20:
 	;
 	v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 0, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, _consts[1897]))
 	v63 = int32(1)
 	v67 = v62 & int32(2147483647)
 	if v67 != v63 {
@@ -279,7 +279,7 @@ L36:
 	}
 L37:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1772, 4))) = v91
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1772)) = v91
 	if v91 == int32(0) {
 		goto L33
 	} else {

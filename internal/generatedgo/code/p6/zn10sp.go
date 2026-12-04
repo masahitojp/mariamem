@@ -111,7 +111,7 @@ L8:
 	}
 L9:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4396, 4)))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[694])))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 28, 4)))
 	v33 = F_strlen(m, v29)
 	mBase = m.M

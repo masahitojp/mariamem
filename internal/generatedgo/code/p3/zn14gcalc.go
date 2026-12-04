@@ -44,13 +44,13 @@ func F__ZN14Gcalc_dyn_list13alloc_new_blkEv(m *base.Module, l0 int32) int32 {
 		if v8 != 0 {
 			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v8
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v8
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v8
 			v16 = v8 + int32(8)
-			v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+			v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v24 = v16
 			for {
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v29 = v24 + v28
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = v29
 				if base.Ui32(v29) < base.Ui32(v16+v17*(v18-int32(1))) {
@@ -63,9 +63,9 @@ func F__ZN14Gcalc_dyn_list13alloc_new_blkEv(m *base.Module, l0 int32) int32 {
 			}
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 0, 4))) = v32
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v16
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v16
 			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v35
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v35
 			v39 = v16
 		} else {
 			v39 = int32(0)

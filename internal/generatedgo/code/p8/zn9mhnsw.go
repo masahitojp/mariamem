@@ -28,7 +28,7 @@ func F__ZN9MHNSW_Trx5resetEP11TABLE_SHARE(m *base.Module, l0 int32, l1 int32) {
 		} else {
 			v12 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 496, 1))) = uint8(v12)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 468, 4))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+468)) = int32(0)
 			return
 		}
 	}

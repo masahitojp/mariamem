@@ -24,8 +24,8 @@ func F__ZN6StringD2Ev(m *base.Module, l0 int32) {
 	if v3 == int32(1) {
 		v6 = m.G0
 		v7 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 1))) = uint8(v7)
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = uint8(v7)
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 		F_my_free(m, v9)
 		mBase = m.M
 		v11 = m.ExcPending

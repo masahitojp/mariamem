@@ -134,7 +134,7 @@ func F__ZN9ha_myisam7rnd_posEPhS0_(m *base.Module, l0 int32, l1 int32, l2 int32)
 	var v160 int32
 	_ = v160
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
-	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 396, 4)))
+	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+396))
 	switch v5 - int32(1) {
 	case 0:
 		v152 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
@@ -142,18 +142,18 @@ func F__ZN9ha_myisam7rnd_posEPhS0_(m *base.Module, l0 int32, l1 int32, l2 int32)
 		v156 = v153
 	case 1:
 		v147 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
-		v148 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
+		v148 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))))
 		v156 = v147 | v148<<(uint(int64(8))%64)
 	case 2:
 		v138 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
-		v139 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
-		v143 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
+		v139 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
+		v143 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))))
 		v156 = v138 | v139<<(uint(int64(8))%64) | v143<<(uint(int64(16))%64)
 	case 3:
 		v125 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 3, 1))))
-		v126 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
-		v130 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
-		v134 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
+		v126 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+2)))
+		v130 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
+		v134 = int64(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))))
 		v156 = v125 | v126<<(uint(int64(8))%64) | v130<<(uint(int64(16))%64) | v134<<(uint(int64(24))%64)
 	case 4:
 		v107 = int64(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
@@ -229,7 +229,7 @@ func F__ZN9ha_myisam9write_rowEPKh(m *base.Module, l0 int32, l1 int32) int32 {
 			return v18
 		}
 	} else {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 36, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+36))
 		if l1 != v8 {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
 			v16 = F_mi_write(m, v15, l1)

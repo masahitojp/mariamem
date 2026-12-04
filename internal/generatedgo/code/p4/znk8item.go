@@ -115,7 +115,7 @@ func F__ZNK8Item_ref4colsEv(m *base.Module, l0 int32) int32 {
 		v27 = v4
 		return v27
 	} else {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 92, 4)))
 		v10 = m.T0[v9].(func(*base.Module, int32) int32)(m, l0)
 		mBase = m.M
@@ -135,7 +135,7 @@ func F__ZNK8Item_ref4colsEv(m *base.Module, l0 int32) int32 {
 					v27 = v4
 					return v27
 				} else {
-					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
+					v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152))
 					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 4)))
 					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 684, 4)))

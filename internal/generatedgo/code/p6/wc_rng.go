@@ -73,7 +73,7 @@ func F_wc_RNG_DRBG_Reseed(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				if v35 != 0 {
 					v63 = v30
 				} else {
-					v36 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 47, 8)))
+					v36 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+47))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 47, 8))) = v36
 					v38 = int32(32)
 					v42 = int32(16)

@@ -44,8 +44,8 @@ func F__ZNK21Field_timestamp_hires8sql_typeER6String(m *base.Module, l0 int32, l
 	v16 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18769948, 0, 8)))
 	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 2))))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 104, 4)))
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 40, 4)))
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16951992, 0, 4)))
@@ -64,15 +64,15 @@ func F__ZNK21Field_timestamp_hires8sql_typeER6String(m *base.Module, l0 int32, l
 		v41 = int32(8953159)
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = v41
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = v17
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 8))) = base.I64_rotl(v16, int64(32))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = v17
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v13)))) = base.I64_rotl(v16, int64(32))
 	v48 = m.T0[v22].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v20, v19, v18, int32(8505579), v13)
 	mBase = m.M
 	v49 = m.ExcPending
 	if v49 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v48
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v48
 		m.G0 = v13 + int32(32)
 		return
 	}

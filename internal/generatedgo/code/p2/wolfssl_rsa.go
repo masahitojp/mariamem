@@ -527,7 +527,7 @@ L42:
 L43:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 172, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 168, 4))) = v87
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+168)) = v87
 	v90 = int32(0)
 	v97 = F_SizeASN_Items(m, int32(15940752), v52+int32(80), int32(5), v52+int32(76))
 	mBase = m.M
@@ -551,7 +551,7 @@ L47:
 	;
 	v104 = F_SetASN_Items(m, int32(15940752), v52+int32(80), int32(5), l3)
 	mBase = m.M
-	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 76, 4)))
+	v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+76))
 	v106 = v105
 	goto L49
 L48:

@@ -27,10 +27,10 @@ func F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t(m *base.Modu
 	v4 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v4
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = v4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = v4
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = v4
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 92, 4)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 8))) = int64(1)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 8))) = int64(4294967299)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+44)) = int64(1)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+80)) = int64(4294967299)
 	v15 = int32(1)
 	v17 = F__ZN9btr_cur_t9open_leafEbP12dict_index_t14btr_latch_modeP5mtr_t(m, l0, v15, v10, v15, l1)
 	mBase = m.M

@@ -85,9 +85,9 @@ func F_wolfSSL_use_certificate_chain_file(m *base.Module, l0 int32, l1 int32) in
 		return v53
 	} else {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 804, 4)))
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 8))) = int64(1024)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v8 + int32(16)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v8 + int32(16)
 		v22 = F_wolfssl_read_file_static(m, l1, v8+int32(4), v8)
 		mBase = m.M
 		v25 = m.ExcPending
@@ -95,10 +95,10 @@ func F_wolfSSL_use_certificate_chain_file(m *base.Module, l0 int32, l1 int32) in
 			return int32(0)
 		} else {
 			if v22 != 0 {
-				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
+				v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4))
 				v44 = v26
 				v45 = int32(0)
-				v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+				v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 				if v46 == int32(0) {
 					v53 = v45
 					m.G0 = v8 + int32(1040)
@@ -122,8 +122,8 @@ func F_wolfSSL_use_certificate_chain_file(m *base.Module, l0 int32, l1 int32) in
 					}
 				}
 			} else {
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 				v30 = int32(1)
 				v31 = int32(0)
 				v40 = F_ProcessBuffer(m, v14, v28, v29, v30, v31, l0, v31, v30, int32(base.Ui32(v13^int32(-1))>>(uint(int32(11))%32))&v30, v8)
@@ -134,7 +134,7 @@ func F_wolfSSL_use_certificate_chain_file(m *base.Module, l0 int32, l1 int32) in
 				} else {
 					v44 = v28
 					v45 = base.B2i32(v40 == int32(1))
-					v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
+					v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
 					if v46 == int32(0) {
 						v53 = v45
 						m.G0 = v8 + int32(1040)

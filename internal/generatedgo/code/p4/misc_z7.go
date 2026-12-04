@@ -52,7 +52,7 @@ func F__Z7pars_opiPvS_(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			}
 			break
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = l2
 	} else {
 	}
 	if l0 == int32(328) {

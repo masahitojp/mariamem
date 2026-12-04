@@ -55,13 +55,13 @@ func F__ZN12sp_instr_set21on_after_expr_parsingEP3THD(m *base.Module, l0 int32, 
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 360, 4)))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4))) = v6
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
 	v13 = v8
 	goto L2
 L1:
 	;
-	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4)))
+	v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+108))
 	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 16, 4)))
 	if v58 != 0 {
 		goto L15
@@ -82,7 +82,7 @@ L3:
 	goto L1
 L4:
 	;
-	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 36, 4)))
+	v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+36))
 	if v49 != 0 {
 		v13 = v49
 		goto L2
@@ -99,7 +99,7 @@ L5:
 	}
 L6:
 	;
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 60, 4)))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+60))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23+v20<<(uint(int32(2))%32)-int32(4))), 0, 4)))
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 12, 4)))
 	if base.Ui32(v30) < base.Ui32(v9) {
@@ -149,7 +149,7 @@ L14:
 	goto L3
 L15:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 16, 4))) = v57
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+16)) = v57
 	goto L17
 L16:
 	;

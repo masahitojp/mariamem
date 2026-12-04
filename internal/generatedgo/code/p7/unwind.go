@@ -43,7 +43,7 @@ func F__Unwind_GetIP(m *base.Module, l0 int32) int32 {
 	} else {
 		if v11 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v10
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = l0
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
 			v20 = F_fprintf(m, v18, int32(8932572), v6)
 			mBase = m.M

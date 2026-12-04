@@ -63,8 +63,8 @@ func F__ZN16Field_time_hires5resetEv(m *base.Module, l0 int32) int32 {
 	var v166 int32
 	_ = v166
 	v2 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 8)))
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v4 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 2))))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v4 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+140)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4<<(uint(int32(2))%32))), 18770256, 4)))
 	switch v7 - int32(1) {
 	case 0:
@@ -183,7 +183,7 @@ func F__ZN16Field_timestamp04sendEP8Protocol(m *base.Module, l0 int32, l1 int32)
 	v7 = v5 - int32(48)
 	m.G0 = v7
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 204, 4)))
 	v14 = m.T0[v13].(func(*base.Module, int32, int32, int32) int32)(m, l0, v9, v7+int32(44))
 	mBase = m.M

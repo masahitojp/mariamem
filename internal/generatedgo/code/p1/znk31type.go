@@ -72,8 +72,8 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 	v12 = v10 - int32(608)
 	m.G0 = v12
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 604, 4))) = v7
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 8))) = v9
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 84, 1))) = uint8(v7)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+596)) = v9
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = uint8(v7)
 	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 8)))
 	if v26&int64(17179869184) == v9 {
 		v31 = int32(32)
@@ -94,7 +94,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 32, 4))) = int32(-2)
 		} else {
 		}
-		v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+		v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 		if v50 != 0 {
 			v55 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v12+int32(84), int32(512), l2, l3, int32(18521900))
 			mBase = m.M
@@ -102,9 +102,9 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 			if v56 != 0 {
 				return int32(0)
 			} else {
-				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+				v57 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 				v58 = v57
-				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 80, 4)))
+				v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80))
 				if v59 != int32(1) {
 					v90 = v58
 					v91 = v7
@@ -131,10 +131,10 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 							return v91
 						}
 					} else {
-						v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 80, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 40, 4))) = v64
+						v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+40)) = v64
 						v67, v67__h, v71, v71__h = base.Simd_p_fx346(m, v12)
-						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+						v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 						v76 = F_alloc_root(m, v74, int32(120))
 						mBase = m.M
 						v77 = m.ExcPending
@@ -153,14 +153,14 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 							}
 						} else {
 							if v76 != 0 {
-								v86 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 600, 2))))
+								v86 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v12))+600)))
 								F__ZN21Item_datetime_literalC2EP3THDPK8Datetimet(m, v76, l1, v12+int32(8), v86)
 								mBase = m.M
 								v88 = m.ExcPending
 								if v88 != 0 {
 									return int32(0)
 								} else {
-									v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+									v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 									v90 = v89
 									v91 = v76
 									F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
@@ -174,7 +174,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 									}
 								}
 							} else {
-								v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 								v90 = v89
 								v91 = v76
 								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
@@ -193,7 +193,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 			}
 		} else {
 			v58 = v7
-			v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 80, 4)))
+			v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80))
 			if v59 != int32(1) {
 				v90 = v58
 				v91 = v7
@@ -220,10 +220,10 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 						return v91
 					}
 				} else {
-					v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 80, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 40, 4))) = v64
+					v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+40)) = v64
 					v67, v67__h, v71, v71__h = base.Simd_p_fx346(m, v12)
-					v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+					v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 					v76 = F_alloc_root(m, v74, int32(120))
 					mBase = m.M
 					v77 = m.ExcPending
@@ -242,14 +242,14 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 						}
 					} else {
 						if v76 != 0 {
-							v86 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 600, 2))))
+							v86 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v12))+600)))
 							F__ZN21Item_datetime_literalC2EP3THDPK8Datetimet(m, v76, l1, v12+int32(8), v86)
 							mBase = m.M
 							v88 = m.ExcPending
 							if v88 != 0 {
 								return int32(0)
 							} else {
-								v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 								v90 = v89
 								v91 = v76
 								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
@@ -263,7 +263,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 								}
 							}
 						} else {
-							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 596, 4)))
+							v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 							v90 = v89
 							v91 = v76
 							F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)

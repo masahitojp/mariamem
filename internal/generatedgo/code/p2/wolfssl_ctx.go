@@ -37,7 +37,7 @@ func F_wolfSSL_CTX_SetMinEccKey_Sz(m *base.Module, l0 int32, l1 int32) int32 {
 		} else {
 			v14 = int32(base.Ui32((l1+int32(7))&int32(65528)) >> (uint(int32(3)) % 32))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 138, 2))) = uint16(v14)
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 120, 2))) = uint16(v14)
 			v19 = int32(1)
 		}
@@ -108,7 +108,7 @@ func F_wolfSSL_CTX_get_min_proto_version(m *base.Module, l0 int32) int32 {
 		if v6&int32(64) != 0 {
 			return int32(0)
 		} else {
-			v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 1))))
+			v11 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+128)))
 			v15 = (v11 - int32(1)) & int32(255)
 			if base.Ui32(v15) < base.Ui32(int32(4)) {
 				v21 = v15 + int32(769)
@@ -140,7 +140,7 @@ func F_wolfSSL_CTX_mutual_auth(m *base.Module, l0 int32, l1 int32) int32 {
 		} else {
 			v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 129, 1))))
 			v18 = v11&int32(247) | l1<<(uint(int32(3))%32)&int32(8)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 129, 1))) = uint8(v18)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+129)) = uint8(v18)
 			return int32(0)
 		}
 	}
@@ -191,7 +191,7 @@ func F_wolfSSL_CTX_no_ticket_TLSv13(m *base.Module, l0 int32) int32 {
 		if base.B2i32(v16 == v17)&base.B2i32(base.Ui32(v17) < base.Ui32(v19)) == int32(0) {
 			v32 = v8
 		} else {
-			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v28 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 2, 1))))
 			if v28 == int32(1) {
 				v31 = int32(-344)
@@ -216,7 +216,7 @@ func F_wolfSSL_CTX_set_group_messages(m *base.Module, l0 int32) int32 {
 	} else {
 		v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 127, 1))))
 		v8 = v6 | int32(16)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 127, 1))) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+127)) = uint8(v8)
 		return int32(1)
 	}
 }
@@ -386,7 +386,7 @@ L11:
 	;
 	v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 16, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 0, 4))) = v69
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 16, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v63))+16)) = int32(0)
 	F_TLSX_FreeAll(m, v63, l1)
 	mBase = m.M
 	v76 = m.ExcPending
@@ -437,7 +437,7 @@ L19:
 	goto L20
 L20:
 	;
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 264, 1))) = uint8(v3)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+264)) = uint8(v3)
 	v163 = int32(1)
 	goto L1
 L21:
@@ -507,7 +507,7 @@ L30:
 	;
 	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 16, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v132)), 0, 4))) = v133
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 16, 4))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v125))+16)) = int32(0)
 	F_TLSX_FreeAll(m, v125, v125)
 	mBase = m.M
 	v138 = m.ExcPending

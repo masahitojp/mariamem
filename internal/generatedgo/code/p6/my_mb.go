@@ -175,7 +175,7 @@ func F_my_mb_wc_euc_jp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 						v100 = v22
 						return v100
 					} else {
-						v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+						v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 						if base.Ui32(int32(162)) <= base.Ui32((v38+int32(1))&int32(255)) {
 							v45 = int32(-2)
 						} else {
@@ -213,11 +213,11 @@ func F_my_mb_wc_euc_jp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 							v100 = v67
 							return v100
 						} else {
-							v82 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
+							v82 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+1)))
 							if base.Ui32((v82+int32(1))&int32(255)) < base.Ui32(int32(162)) {
 								return int32(0)
 							} else {
-								v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
+								v92 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+2)))
 								if base.Ui32(v92) < base.Ui32(int32(161)) {
 									v100 = int32(0)
 								} else {

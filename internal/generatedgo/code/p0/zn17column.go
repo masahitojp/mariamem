@@ -114,13 +114,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 			m.G0 = v9 + int32(544)
 			return v125
 		} else {
-			v63 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
+			v63 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 			if v63 == int64(0) {
 				v125 = v57
 				m.G0 = v9 + int32(544)
 				return v125
 			} else {
-				v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 0, 4)))
 				v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 32, 4)))
 				v69 = m.T0[v68].(func(*base.Module, int32) int32)(m, v66)
@@ -130,7 +130,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 					return int32(0)
 				} else {
 					if v69 == int32(252) {
-						v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+						v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 						if base.Ui32(v88) < base.Ui32(int32(256)) {
 							v100 = int32(18770100)
 						} else {
@@ -145,7 +145,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 								v100 = v99
 							}
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 						v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 						v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 						v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -155,13 +155,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 							return int32(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 							v125 = v57
 							m.G0 = v9 + int32(544)
 							return v125
 						}
 					} else {
-						v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+						v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 0, 4)))
 						v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 32, 4)))
 						v76 = m.T0[v75].(func(*base.Module, int32) int32)(m, v73)
@@ -171,7 +171,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 							return int32(0)
 						} else {
 							if v76 == int32(249) {
-								v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+								v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 								if base.Ui32(v88) < base.Ui32(int32(256)) {
 									v100 = int32(18770100)
 								} else {
@@ -186,7 +186,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 										v100 = v99
 									}
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 								v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 								v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 								v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -196,13 +196,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 									return int32(0)
 								} else {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 									v125 = v57
 									m.G0 = v9 + int32(544)
 									return v125
 								}
 							} else {
-								v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4)))
 								v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 32, 4)))
 								v83 = m.T0[v82].(func(*base.Module, int32) int32)(m, v80)
@@ -212,12 +212,12 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 									return int32(0)
 								} else {
 									if v83 != int32(250) {
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 										v125 = v57
 										m.G0 = v9 + int32(544)
 										return v125
 									} else {
-										v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+										v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 										if base.Ui32(v88) < base.Ui32(int32(256)) {
 											v100 = int32(18770100)
 										} else {
@@ -232,7 +232,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 												v100 = v99
 											}
 										}
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 										v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 										v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 										v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -242,7 +242,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 											return int32(0)
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 											v125 = v57
 											m.G0 = v9 + int32(544)
 											return v125
@@ -265,13 +265,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 				m.G0 = v9 + int32(544)
 				return v125
 			} else {
-				v63 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
+				v63 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 				if v63 == int64(0) {
 					v125 = v57
 					m.G0 = v9 + int32(544)
 					return v125
 				} else {
-					v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+					v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 					v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 0, 4)))
 					v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 32, 4)))
 					v69 = m.T0[v68].(func(*base.Module, int32) int32)(m, v66)
@@ -281,7 +281,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 						return int32(0)
 					} else {
 						if v69 == int32(252) {
-							v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+							v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 							if base.Ui32(v88) < base.Ui32(int32(256)) {
 								v100 = int32(18770100)
 							} else {
@@ -296,7 +296,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 									v100 = v99
 								}
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 							v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 							v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 							v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -306,13 +306,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 								return int32(0)
 							} else {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 								v125 = v57
 								m.G0 = v9 + int32(544)
 								return v125
 							}
 						} else {
-							v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+							v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 							v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 0, 4)))
 							v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 32, 4)))
 							v76 = m.T0[v75].(func(*base.Module, int32) int32)(m, v73)
@@ -322,7 +322,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 								return int32(0)
 							} else {
 								if v76 == int32(249) {
-									v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+									v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 									if base.Ui32(v88) < base.Ui32(int32(256)) {
 										v100 = int32(18770100)
 									} else {
@@ -337,7 +337,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 											v100 = v99
 										}
 									}
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 									v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 									v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 									v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -347,13 +347,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 										return int32(0)
 									} else {
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 										v125 = v57
 										m.G0 = v9 + int32(544)
 										return v125
 									}
 								} else {
-									v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+									v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 									v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4)))
 									v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 32, 4)))
 									v83 = m.T0[v82].(func(*base.Module, int32) int32)(m, v80)
@@ -363,12 +363,12 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 										return int32(0)
 									} else {
 										if v83 != int32(250) {
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 											v125 = v57
 											m.G0 = v9 + int32(544)
 											return v125
 										} else {
-											v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+											v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 											if base.Ui32(v88) < base.Ui32(int32(256)) {
 												v100 = int32(18770100)
 											} else {
@@ -383,7 +383,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 													v100 = v99
 												}
 											}
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 											v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 											v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 											v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -393,7 +393,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 												return int32(0)
 											} else {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 												v125 = v57
 												m.G0 = v9 + int32(544)
 												return v125
@@ -409,9 +409,9 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 		} else {
 			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1882, 1))))
 			if v17&int32(96) != 0 {
-				v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 88, 4)))
-				v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+				v113 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = v113
 				v116 = base.I32_div_u_s(int32(65532), v112)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4))) = v116
@@ -426,13 +426,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 					return v125
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(18770136)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4))) = v14 | int32(16)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(18770136)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+68)) = v14 | int32(16)
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 2516, 4)))
 				v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 0, 4)))
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 984, 4)))
-				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
+				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v33 = base.B2i32(v31 == int32(18521900))
 				if v31 == int32(18521900) {
 					v34 = int32(8797075)
@@ -445,8 +445,8 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 				} else {
 					v38 = int32(8745384)
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v38
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v28
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v38
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v28
 				v44 = F_my_snprintf(m, v9+int32(32), int32(512), v27, v9)
 				mBase = m.M
 				v47 = m.ExcPending
@@ -466,13 +466,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 							m.G0 = v9 + int32(544)
 							return v125
 						} else {
-							v63 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8)))
+							v63 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 							if v63 == int64(0) {
 								v125 = v57
 								m.G0 = v9 + int32(544)
 								return v125
 							} else {
-								v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v67 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 0, 4)))
 								v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 32, 4)))
 								v69 = m.T0[v68].(func(*base.Module, int32) int32)(m, v66)
@@ -482,7 +482,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 									return int32(0)
 								} else {
 									if v69 == int32(252) {
-										v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+										v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 										if base.Ui32(v88) < base.Ui32(int32(256)) {
 											v100 = int32(18770100)
 										} else {
@@ -497,7 +497,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 												v100 = v99
 											}
 										}
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 										v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 										v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 										v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -507,13 +507,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 											return int32(0)
 										} else {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 											v125 = v57
 											m.G0 = v9 + int32(544)
 											return v125
 										}
 									} else {
-										v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+										v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 										v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 0, 4)))
 										v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 32, 4)))
 										v76 = m.T0[v75].(func(*base.Module, int32) int32)(m, v73)
@@ -523,7 +523,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 											return int32(0)
 										} else {
 											if v76 == int32(249) {
-												v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+												v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 												if base.Ui32(v88) < base.Ui32(int32(256)) {
 													v100 = int32(18770100)
 												} else {
@@ -538,7 +538,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 														v100 = v99
 													}
 												}
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 												v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 												v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 												v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -548,13 +548,13 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 													return int32(0)
 												} else {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+													*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 													v125 = v57
 													m.G0 = v9 + int32(544)
 													return v125
 												}
 											} else {
-												v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+												v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 												v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4)))
 												v82 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 32, 4)))
 												v83 = m.T0[v82].(func(*base.Module, int32) int32)(m, v80)
@@ -564,12 +564,12 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 													return int32(0)
 												} else {
 													if v83 != int32(250) {
-														*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+														*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 														v125 = v57
 														m.G0 = v9 + int32(544)
 														return v125
 													} else {
-														v88 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+														v88 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 														if base.Ui32(v88) < base.Ui32(int32(256)) {
 															v100 = int32(18770100)
 														} else {
@@ -584,7 +584,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 																v100 = v99
 															}
 														}
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v100
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v100
 														v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4)))
 														v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 440, 4)))
 														v105 = m.T0[v104].(func(*base.Module, int32, int32) int32)(m, v100, int32(0))
@@ -594,7 +594,7 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 															return int32(0)
 														} else {
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v105
-															*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = int64(0)
+															*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(0)
 															v125 = v57
 															m.G0 = v9 + int32(544)
 															return v125
@@ -676,7 +676,7 @@ func F__ZN17Column_definition23sp_prepare_create_fieldEP3THDP11st_mem_root(m *ba
 			m.G0 = v9 + int32(16)
 			return v51
 		} else {
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 344, 4)))
 			v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int64) int32)(m, v24, l0, int32(0), int64(16))
@@ -693,19 +693,19 @@ func F__ZN17Column_definition23sp_prepare_create_fieldEP3THDP11st_mem_root(m *ba
 						v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 						if v34 == int32(0) {
 						} else {
-							v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v37 | int32(32768)
+							v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v37 | int32(32768)
 						}
 					} else {
-						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v37 | int32(32768)
+						v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v37 | int32(32768)
 					}
 					v41 = int32(0)
 					if v31&int32(4096) == v41 {
 						v51 = v41
 					} else {
-						v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v46 | int32(16384)
+						v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v46 | int32(16384)
 						v51 = v41
 					}
 				}
@@ -735,7 +735,7 @@ func F__ZN17Column_definition33fix_attributes_temporal_with_timeEj(m *base.Modul
 	if base.Ui64(int64(7)) <= base.Ui64(v9) {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(6)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v12
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v12
 		F_my_error(m, int32(1426), int32(0), v7)
 		mBase = m.M
 		v21 = m.ExcPending
@@ -747,7 +747,7 @@ func F__ZN17Column_definition33fix_attributes_temporal_with_timeEj(m *base.Modul
 		}
 	} else {
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 2))) = uint16(v9)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 8))) = v9 + base.I64_extend_i32_u(l1+base.B2i32(v9 != int64(0)))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v9 + base.I64_extend_i32_u(l1+base.B2i32(v9 != int64(0)))
 		m.G0 = v7 + int32(16)
 		return base.B2i32(base.Ui64(int64(6)) < base.Ui64(v9))
 	}

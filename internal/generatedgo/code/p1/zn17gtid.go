@@ -31,7 +31,7 @@ func F__ZN17Gtid_index_writer10give_errorEPKc(m *base.Module, l0 int32, l1 int32
 			return int32(0)
 		} else {
 			v17 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 640, 1))) = uint8(v17)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+640)) = uint8(v17)
 			m.G0 = v6 + int32(16)
 			return int32(1)
 		}

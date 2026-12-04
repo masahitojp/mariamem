@@ -89,7 +89,7 @@ func F_wolfSSL_SSL_SESSION_set_timeout(m *base.Module, l0 int32, l1 int32) int32
 							if v29 != 0 {
 								v69 = v3
 							} else {
-								v30 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2, 2))))
+								v30 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+2)))
 								v31 = base.AtomicFence(m)
 								v38 = v21*int32(656) + int32(18973008) + v30*int32(216)
 								v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 108, 1))))

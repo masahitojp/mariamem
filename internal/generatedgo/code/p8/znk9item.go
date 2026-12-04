@@ -90,7 +90,7 @@ L5:
 	v18 = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 132, 4))) = v18
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 140, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 136, 4))) = v10 + int32(132)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136)) = v10 + int32(132)
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
 	if v25 != v18 {
 		goto L6
@@ -179,7 +179,7 @@ L19:
 	}
 L20:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 136, 4)))
+	v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136))
 	v56 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 0, 4))) = v56
 	return v56
@@ -190,15 +190,15 @@ L22:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 4, 4))) = v37
 	v61 = int32(18586424)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 0, 4))) = v61
-	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 136, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v45)))) = v61
+	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 0, 4))) = v45
-	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 136, 4)))
+	v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136))
 	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v65)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 136, 4))) = v66
-	v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 140, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 140, 4))) = v68 + int32(1)
-	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136)) = v66
+	v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+140))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+140)) = v68 + int32(1)
+	v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v31))))
 	if v72 != v61 {
 		v31 = v72
 		goto L9

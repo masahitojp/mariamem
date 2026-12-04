@@ -21,7 +21,7 @@ func F_vio_socket_shutdown(m *base.Module, l0 int32, l1 int32) int32 {
 	var v21 int32
 	_ = v21
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4))) = int32(2)
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if base.Ui32(l1-int32(4)) < base.Ui32(int32(-3)) {
 		v16 = int32(28)
 		v17 = m.G1

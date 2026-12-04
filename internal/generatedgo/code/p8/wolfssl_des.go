@@ -43,7 +43,7 @@ func F_wolfSSL_DES_check_key_parity(m *base.Module, l0 int32) int32 {
 	v19 = int32(5)
 	v22 = int32(6)
 	v25 = int32(7)
-	v57, v57__h = base.Simd_p_fx994(m, v5, v5__h)
+	v57, v57__h = base.Simd_p_fx996(m, v5, v5__h)
 	__sv1, __sv1__h = base.Simd_p_fx512(m, v57, v57__h)
 	return base.Simd_p_i32x4_extract_lane(__sv1, __sv1__h, v4) & v10
 }
@@ -142,7 +142,7 @@ func F_wolfSSL_DES_set_key_checked(m *base.Module, l0 int32, l1 int32) int32 {
 			v26 = int32(5)
 			v29 = int32(6)
 			v32 = int32(7)
-			v64, v64__h = base.Simd_p_fx994(m, v12, v12__h)
+			v64, v64__h = base.Simd_p_fx996(m, v12, v12__h)
 			__sv1, __sv1__h = base.Simd_p_fx512(m, v64, v64__h)
 			if base.Simd_p_i32x4_extract_lane(__sv1, __sv1__h, v11)&v17 == int32(0) {
 				return int32(-1)

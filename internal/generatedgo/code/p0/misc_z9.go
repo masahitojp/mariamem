@@ -50,7 +50,7 @@ func F__Z9get_fieldP11st_mem_rootP5Field(m *base.Module, l0 int32, l1 int32) int
 		v16 = v15
 	}
 	v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 1880, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 1880, 8))) = v17 & int64(-2147483649)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+1880)) = v17 & int64(-2147483649)
 	F__ZN5Field22val_lex_string_strmakeEP11st_mem_root(m, v8+int32(8), l1, l0)
 	mBase = m.M
 	v24 = m.ExcPending
@@ -69,7 +69,7 @@ func F__Z9get_fieldP11st_mem_rootP5Field(m *base.Module, l0 int32, l1 int32) int
 	} else {
 		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
 		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 1880, 8))) = v17
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+1880)) = v17
 		m.G0 = v8 + int32(16)
 		if v34 != 0 {
 			v40 = v33
@@ -83,11 +83,11 @@ func F__Z9heap_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(12962)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(12963)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = int32(6)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12963)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12964)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(12965)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(4)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12965)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(4)
 	return int32(0)
 }
 func F__Z9pars_funcPvS_(m *base.Module, l0 int32, l1 int32) int32 {
@@ -689,7 +689,7 @@ L42:
 L43:
 	;
 	v167 = l1 + v151
-	v168 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 0, 2))))
+	v168 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v139)))))
 	if v168&int32(49152) == int32(16384) {
 		goto L50
 	} else {
@@ -982,7 +982,7 @@ L5:
 L6:
 	;
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 484, 4)))
-	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 480, 4)))
+	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+480))
 	if v14 != 0 {
 		goto L9
 	} else {
@@ -994,7 +994,7 @@ L7:
 L8:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v14
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 480, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+480)) = int64(0)
 	v22 = v10 + int32(400)
 	v23 = F___pthread_mutex_lock(m, v22)
 	mBase = m.M
@@ -1019,7 +1019,7 @@ L12:
 	;
 	v33 = F___pthread_mutex_lock(m, int32(27751920))
 	mBase = m.M
-	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18770616, 0, 4)))
+	v35 = *(*int32)(unsafe.Add(mBase, _consts[1571]))
 	if v35 != 0 {
 		v10 = v35
 		goto L6
@@ -1082,7 +1082,7 @@ L23:
 L24:
 	;
 	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 484, 4)))
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 480, 4)))
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v48))+480))
 	if v52 != 0 {
 		goto L26
 	} else {
@@ -1091,7 +1091,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 0, 4))) = v52
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 480, 8))) = int64(0)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v48))+480)) = int64(0)
 	v60 = v48 + int32(400)
 	v61 = F___pthread_mutex_lock(m, v60)
 	mBase = m.M
@@ -1115,7 +1115,7 @@ L28:
 L29:
 	;
 	v72 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27752064), int32(0), 4)))))
-	v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751896, 0, 4)))
+	v74 = *(*int32)(unsafe.Add(mBase, _consts[1573]))
 	if base.Ui32(v74) < base.Ui32(v72) {
 		goto L22
 	} else {

@@ -50,7 +50,7 @@ func F__ZThn128_N12Item_func_spD1Ev(m *base.Module, l0 int32) int32 {
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 1))))
 			if v21 == int32(1) {
 				v24 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 1))) = uint8(v24)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v20)))) = uint8(v24)
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(96))), 0, 4)))
 				F_my_free(m, v28)
 				mBase = m.M
@@ -82,7 +82,7 @@ func F__ZThn128_N12Item_func_spD1Ev(m *base.Module, l0 int32) int32 {
 		v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 1))))
 		if v21 == int32(1) {
 			v24 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 1))) = uint8(v24)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v20)))) = uint8(v24)
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(96))), 0, 4)))
 			F_my_free(m, v28)
 			mBase = m.M
@@ -131,7 +131,7 @@ func F__ZThn128_N19Item_func_isnottrueD0Ev(m *base.Module, l0 int32) {
 	if v10 == int32(1) {
 		v13 = m.G0
 		v14 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))) = uint8(v14)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9)))) = uint8(v14)
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(96))), 0, 4)))
 		F_my_free(m, v18)
 		mBase = m.M

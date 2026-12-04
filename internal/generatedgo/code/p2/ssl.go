@@ -205,8 +205,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 					if v83 == int32(0) {
 						v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(4294967296)
-						v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v93
+						v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v93
 						if v90 == int32(0) {
 							v106 = F_poll(m, v86+int32(8), v90)
 							mBase = m.M
@@ -221,8 +221,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -240,8 +240,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -263,8 +263,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -293,8 +293,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -312,8 +312,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -335,8 +335,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -369,8 +369,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -388,8 +388,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -411,8 +411,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 												case 0:
 													v169 = v154
 												case 1:
-													v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+													v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 													v163 = int32(8)
 													v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 													mBase = m.M
@@ -431,11 +431,11 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 					} else {
 						v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 4)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(0)
-						v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v123
+						v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v123
 						if base.Ui32(v83) <= base.Ui32(int32(2)) {
 							v127 = int32(2)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 12, 2))) = uint16(v127)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v86))+12)) = uint16(v127)
 						} else {
 						}
 						if v120 == int32(0) {
@@ -452,8 +452,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -471,8 +471,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -494,8 +494,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -524,8 +524,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -543,8 +543,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -566,8 +566,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -600,8 +600,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -619,8 +619,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -642,8 +642,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 												case 0:
 													v169 = v154
 												case 1:
-													v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+													v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 													v163 = int32(8)
 													v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 													mBase = m.M
@@ -668,8 +668,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 					if v83 == int32(0) {
 						v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(4294967296)
-						v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v93
+						v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v93
 						if v90 == int32(0) {
 							v106 = F_poll(m, v86+int32(8), v90)
 							mBase = m.M
@@ -684,8 +684,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -703,8 +703,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -726,8 +726,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -756,8 +756,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -775,8 +775,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -798,8 +798,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -832,8 +832,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -851,8 +851,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -874,8 +874,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 												case 0:
 													v169 = v154
 												case 1:
-													v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+													v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 													v163 = int32(8)
 													v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 													mBase = m.M
@@ -894,11 +894,11 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 					} else {
 						v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 4)))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(0)
-						v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v123
+						v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v123
 						if base.Ui32(v83) <= base.Ui32(int32(2)) {
 							v127 = int32(2)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 12, 2))) = uint16(v127)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v86))+12)) = uint16(v127)
 						} else {
 						}
 						if v120 == int32(0) {
@@ -915,8 +915,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -934,8 +934,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -957,8 +957,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -987,8 +987,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1006,8 +1006,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1029,8 +1029,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -1063,8 +1063,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1082,8 +1082,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -1105,8 +1105,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 												case 0:
 													v169 = v154
 												case 1:
-													v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-													*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+													v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+													*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 													v163 = int32(8)
 													v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 													mBase = m.M
@@ -1217,8 +1217,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 				if v83 == int32(0) {
 					v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(4294967296)
-					v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v93
+					v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v93
 					if v90 == int32(0) {
 						v106 = F_poll(m, v86+int32(8), v90)
 						mBase = m.M
@@ -1233,8 +1233,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 							case 0:
 								v169 = v154
 							case 1:
-								v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+								v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 								v163 = int32(8)
 								v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 								mBase = m.M
@@ -1252,8 +1252,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1275,8 +1275,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1305,8 +1305,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1324,8 +1324,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1347,8 +1347,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1381,8 +1381,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1400,8 +1400,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1423,8 +1423,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -1443,11 +1443,11 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 				} else {
 					v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 4)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(0)
-					v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v123
+					v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v123
 					if base.Ui32(v83) <= base.Ui32(int32(2)) {
 						v127 = int32(2)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 12, 2))) = uint16(v127)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v86))+12)) = uint16(v127)
 					} else {
 					}
 					if v120 == int32(0) {
@@ -1464,8 +1464,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 							case 0:
 								v169 = v154
 							case 1:
-								v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+								v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 								v163 = int32(8)
 								v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 								mBase = m.M
@@ -1483,8 +1483,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1506,8 +1506,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1536,8 +1536,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1555,8 +1555,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1578,8 +1578,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1612,8 +1612,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1631,8 +1631,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1654,8 +1654,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -1680,8 +1680,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 				if v83 == int32(0) {
 					v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(4294967296)
-					v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v93
+					v93 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v93
 					if v90 == int32(0) {
 						v106 = F_poll(m, v86+int32(8), v90)
 						mBase = m.M
@@ -1696,8 +1696,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 							case 0:
 								v169 = v154
 							case 1:
-								v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+								v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 								v163 = int32(8)
 								v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 								mBase = m.M
@@ -1715,8 +1715,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1738,8 +1738,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1768,8 +1768,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1787,8 +1787,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1810,8 +1810,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1844,8 +1844,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1863,8 +1863,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -1886,8 +1886,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M
@@ -1906,11 +1906,11 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 				} else {
 					v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 4)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(0)
-					v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 4))) = v123
+					v123 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = v123
 					if base.Ui32(v83) <= base.Ui32(int32(2)) {
 						v127 = int32(2)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 12, 2))) = uint16(v127)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v86))+12)) = uint16(v127)
 					} else {
 					}
 					if v120 == int32(0) {
@@ -1927,8 +1927,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 							case 0:
 								v169 = v154
 							case 1:
-								v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+								v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+								*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 								v163 = int32(8)
 								v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 								mBase = m.M
@@ -1946,8 +1946,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -1969,8 +1969,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -1999,8 +1999,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 								case 0:
 									v169 = v154
 								case 1:
-									v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+									v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+									*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 									v163 = int32(8)
 									v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 									mBase = m.M
@@ -2018,8 +2018,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -2041,8 +2041,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -2075,8 +2075,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 									case 0:
 										v169 = v154
 									case 1:
-										v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+										v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+										*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 										v163 = int32(8)
 										v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 										mBase = m.M
@@ -2094,8 +2094,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 										case 0:
 											v169 = v154
 										case 1:
-											v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-											*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+											v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+											*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 											v163 = int32(8)
 											v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 											mBase = m.M
@@ -2117,8 +2117,8 @@ func F_handle_ssl_io_error(m *base.Module, l0 int32, l1 int32) int32 {
 											case 0:
 												v169 = v154
 											case 1:
-												v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
-												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 8, 8))) = int64(1)
+												v158 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
+												*(*int64)(unsafe.Add(mBase, uint64(uint32(v86))+8)) = int64(1)
 												v163 = int32(8)
 												v166 = F_setsockopt(m, v158, int32(2147483647), int32(13), v86+v163, v163)
 												mBase = m.M

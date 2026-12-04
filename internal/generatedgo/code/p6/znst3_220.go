@@ -51,9 +51,9 @@ func F__ZNSt3__220__throw_system_errorEiPKc(m *base.Module, l0 int32, l1 int32) 
 	v7 = v5 - v6
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = int32(18128732)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4))) = l0
-	v12 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 8))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = l0
+	v12 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+8))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7)))) = v12
 	v14 = m.G0
 	v16 = v14 - v6
 	m.G0 = v16
@@ -63,10 +63,10 @@ func F__ZNSt3__220__throw_system_errorEiPKc(m *base.Module, l0 int32, l1 int32) 
 	if v20 != 0 {
 		return
 	} else {
-		v21 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 8)))
+		v21 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v7))))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 8))) = v21
-		v23 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 0, 8))) = v23
+		v23 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+8))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v16)))) = v23
 		v25 = F__ZNSt3__212system_errorC2ENS_10error_codeEPKc(m, v19, v16, l1)
 		mBase = m.M
 		v26 = m.ExcPending

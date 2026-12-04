@@ -26,7 +26,7 @@ func F__ZN17Frame_scan_cursorD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v28
 	v4 = m.G0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = int32(17025544)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(17026524)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(17026524)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4)))
 	if v9 != 0 {
 		F_my_free(m, v9)
@@ -46,7 +46,7 @@ func F__ZN17Frame_scan_cursorD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+			v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 			if v12 == int32(0) {
 				return l0
 			} else {
@@ -67,7 +67,7 @@ func F__ZN17Frame_scan_cursorD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+					v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 					F_my_free(m, v17)
 					mBase = m.M
 					v19 = m.ExcPending
@@ -91,7 +91,7 @@ func F__ZN17Frame_scan_cursorD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 		if v12 == int32(0) {
 			return l0
 		} else {
@@ -112,7 +112,7 @@ func F__ZN17Frame_scan_cursorD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+				v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 				F_my_free(m, v17)
 				mBase = m.M
 				v19 = m.ExcPending

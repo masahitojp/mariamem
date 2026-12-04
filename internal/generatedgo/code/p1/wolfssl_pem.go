@@ -164,17 +164,17 @@ func F_wolfSSL_PEM_do_header(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 													v59, v59__h = 0x0, 0x0
 													base.Simd_p_v128_store(m, v37, int32(16), v59, v59__h)
 													base.Simd_p_v128_store(m, v37, int32(0), v33, v33__h)
-													v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+													v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 													v67 = F_wc_PBKDF1(m, v37, v10, v22, v51, int32(8), int32(1), v66, int32(3))
 													mBase = m.M
 													if v67 != 0 {
 														v94 = v67
 													} else {
-														v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+														v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 														if v69 == int32(8) {
 															v72 = F_wc_Des_CbcDecryptWithKey(m, l1, l1, v28, v37, v51)
 															mBase = m.M
-															v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+															v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 															v74 = v73
 															v75 = v72
 														} else {
@@ -184,7 +184,7 @@ func F_wolfSSL_PEM_do_header(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 														if v74 == int32(7) {
 															v78 = F_wc_Des3_CbcDecryptWithKey(m, l1, l1, v28, v37, v51)
 															mBase = m.M
-															v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+															v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 															v80 = v78
 															v81 = v79
 														} else {
@@ -192,7 +192,7 @@ func F_wolfSSL_PEM_do_header(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 															v81 = v74
 														}
 														if v81 == int32(2) {
-															v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+															v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 															v85 = F_wc_AesCbcDecryptWithKey(m, l1, l1, v28, v37, v84, v51)
 															mBase = m.M
 															v86 = v85
@@ -413,7 +413,7 @@ func F_wolfssl_pem_write_rsa_public_key(m *base.Module, l0 int32, l1 int32, l2 i
 			return int32(0)
 		} else {
 			if int32(0) <= v18 {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 				if v24 == int32(0) {
 					v37 = v4
 					v40 = v37
@@ -442,7 +442,7 @@ func F_wolfssl_pem_write_rsa_public_key(m *base.Module, l0 int32, l1 int32, l2 i
 					}
 				}
 			} else {
-				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+				v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 				if v29 == int32(0) {
 					v37 = v4
 					v40 = v37

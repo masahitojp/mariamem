@@ -123,8 +123,8 @@ func F__ZN27sp_instr_cursor_copy_struct5printEP6String(m *base.Module, l0 int32,
 	goto L2
 L1:
 	;
-	v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4)))
+	v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+	v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+100))
 	v62 = v59
 	goto L16
 L2:
@@ -141,7 +141,7 @@ L3:
 	goto L1
 L4:
 	;
-	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 36, 4)))
+	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+36))
 	if v51 != 0 {
 		v15 = v51
 		goto L2
@@ -158,7 +158,7 @@ L5:
 	}
 L6:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 60, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+60))
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+v22<<(uint(int32(2))%32)-int32(4))), 0, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 12, 4)))
 	if base.Ui32(v32) < base.Ui32(v11) {
@@ -230,7 +230,7 @@ L17:
 	goto L15
 L18:
 	;
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 36, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v62))+36))
 	if v75 != 0 {
 		v62 = v75
 		goto L16
@@ -247,7 +247,7 @@ L19:
 	}
 L20:
 	;
-	v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 144, 4)))
+	v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v62))+144))
 	v78 = v70 + (v60-v65)<<(uint(int32(4))%32)
 	goto L15
 L21:
@@ -306,7 +306,7 @@ L26:
 	}
 L27:
 	;
-	v107 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))))
+	v107 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+104)))
 	v108 = F__ZN13Binary_string16append_ulonglongEy(m, l1+int32(4), v107)
 	mBase = m.M
 	v109 = m.ExcPending

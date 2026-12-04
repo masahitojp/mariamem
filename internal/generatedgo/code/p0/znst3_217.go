@@ -55,7 +55,7 @@ func F__ZNSt3__217__assoc_sub_state13set_exceptionESt13exception_ptr(m *base.Mod
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
 		if v14&int32(1) == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = int32(0)
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v24 = F__ZNSt13exception_ptrD2Ev(m, v8+int32(12))
 			mBase = m.M
 			v25 = m.ExcPending
@@ -70,7 +70,7 @@ func F__ZNSt3__217__assoc_sub_state13set_exceptionESt13exception_ptr(m *base.Mod
 						return
 					} else {
 						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v43 | int32(4)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v43 | int32(4)
 						F__ZNSt3__218condition_variable10notify_allEv(m, l0+int32(36))
 						mBase = m.M
 						v50 = m.ExcPending
@@ -211,7 +211,7 @@ func F__ZNSt3__217__assoc_sub_state9set_valueEv(m *base.Module, l0 int32) {
 		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
 		if v13&int32(1) == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = int32(0)
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v23 = F__ZNSt13exception_ptrD2Ev(m, v7+int32(12))
 			mBase = m.M
 			v24 = m.ExcPending
@@ -220,7 +220,7 @@ func F__ZNSt3__217__assoc_sub_state9set_valueEv(m *base.Module, l0 int32) {
 			} else {
 				if v20 == int32(0) {
 					v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v38 | int32(5)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v38 | int32(5)
 					F__ZNSt3__218condition_variable10notify_allEv(m, l0+int32(36))
 					mBase = m.M
 					v45 = m.ExcPending

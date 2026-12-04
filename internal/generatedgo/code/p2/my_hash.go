@@ -34,13 +34,13 @@ func F_my_hash_reset(m *base.Module, l0 int32) {
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(0)
 	return
 L2:
 	;
 	v7 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v7
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v7
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
 	if v9 == v7 {
 		goto L1
@@ -49,13 +49,13 @@ L2:
 	}
 L3:
 	;
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 	v18 = v12
 	goto L4
 L4:
 	;
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+int32(8))), 0, 4)))
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 	m.T0[v22].(func(*base.Module, int32))(m, v21)
 	mBase = m.M
 	v24 = m.ExcPending
@@ -325,8 +325,8 @@ L30:
 	}
 L31:
 	;
-	v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
-	v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v90 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
+	v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v94 = l2
 	v95 = v91
 	v96 = v90
@@ -341,9 +341,9 @@ L34:
 	;
 	v99 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 0, 1))))
 	v101 = v96 + int32(3)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v101
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v101
 	v110 = v99*(v96+v95&int32(63)) + v95<<(uint(int32(8))%32) ^ v95
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v110
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v110
 	v113 = v94 + int32(1)
 	if base.Ui32(v113) < base.Ui32(v80) {
 		v94 = v113

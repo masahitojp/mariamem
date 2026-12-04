@@ -221,7 +221,7 @@ L10:
 	goto L1
 L11:
 	;
-	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4)))
+	v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+4))
 	m.T0[v22].(func(*base.Module, int32))(m, v31)
 	mBase = m.M
 	v33 = m.ExcPending
@@ -664,7 +664,7 @@ func F_wolfssl_sk_new_type_ex(m *base.Module, l0 int32, l1 int32) int32 {
 			base.Simd_p_v128_store(m, v5, v10, v9, v9__h)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 16, 4))) = v10
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 20, 4))) = l0
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 12, 4))) = l1
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+12)) = l1
 		} else {
 		}
 		return v5

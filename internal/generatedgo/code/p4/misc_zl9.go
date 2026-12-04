@@ -68,8 +68,8 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 	if v10 == int32(5) {
 		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
 		if v13 == int32(5) {
-			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-			v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+			v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+			v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 			v64 = v61 - v62
 		} else {
 			v16 = int32(1)
@@ -91,8 +91,8 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 						if v58 != 0 {
 							v64 = v58
 						} else {
-							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+							v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+							v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 							v64 = v61 - v62
 						}
 					}
@@ -108,9 +108,9 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 						if v34 != 0 {
 							v64 = v34
 						} else {
-							v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 56, 4)))
+							v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+56))
 							v36 = int32(8718406)
-							v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+							v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 							v41 = base.B2i32(v35 == v36) - base.B2i32(v38 == v36)
 							if v41 != 0 {
 								v64 = v41
@@ -131,8 +131,8 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 										if v58 != 0 {
 											v64 = v58
 										} else {
-											v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-											v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+											v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+											v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 											v64 = v61 - v62
 										}
 									}
@@ -163,8 +163,8 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 					if v58 != 0 {
 						v64 = v58
 					} else {
-						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+						v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+						v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 						v64 = v61 - v62
 					}
 				}
@@ -180,9 +180,9 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 					if v34 != 0 {
 						v64 = v34
 					} else {
-						v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 56, 4)))
+						v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+56))
 						v36 = int32(8718406)
-						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+						v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 						v41 = base.B2i32(v35 == v36) - base.B2i32(v38 == v36)
 						if v41 != 0 {
 							v64 = v41
@@ -203,8 +203,8 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 									if v58 != 0 {
 										v64 = v58
 									} else {
-										v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-										v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+										v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+										v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 										v64 = v61 - v62
 									}
 								}

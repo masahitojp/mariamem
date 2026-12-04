@@ -73,7 +73,7 @@ L7:
 	if __spinGuard&16383 == 0 {
 		base.SpinRelax()
 	}
-	v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+	v19 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if base.Ui64(v19+int64(1)) < base.Ui64(v16) {
 		goto L9
 	} else {
@@ -81,8 +81,8 @@ L7:
 	}
 L8:
 	;
-	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
-	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
+	v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739264, 0, 4)))
 	v51 = base.B2i32(base.Ui64(base.I64_extend_i32_u(v38|v39<<(uint(v41)%32))) < base.Ui64(v33))
 	goto L6

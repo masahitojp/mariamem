@@ -204,7 +204,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 			if l6 < int32(0) {
 				v43 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 16, 4))) = v43
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4))) = v43
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = v43
 				v53 = F_wc_GetKeyOID(m, l4, l5, v21+int32(16), v21+int32(12), v21+int32(8), v40)
 				mBase = m.M
 				v56 = m.ExcPending
@@ -215,15 +215,15 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 						v301 = v53
 					} else {
 						v60 = v21 + int32(44)
-						v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 4)))
-						v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 16, 4)))
-						v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 12, 4)))
+						v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8))
+						v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+16))
+						v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12))
 						v64 = int32(0)
 						v68 = m.G0
 						v70 = v68 - int32(176)
 						m.G0 = v70
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4))) = v64
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 8, 4))) = v64
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = v64
 						if v60 != 0 {
 							v78 = v39
 						} else {
@@ -264,21 +264,21 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 							base.MemoryFill(m, v70+int32(16), v98, int32(160))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v98
 							v103 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 52, 1))) = uint8(v103)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+52)) = uint8(v103)
 							v105 = int32(9)
 							if v61 <= int32(2058777634) {
 								switch v61 - int32(2025223203) {
 								case 0:
 									v124 = v105
 									v125 = int32(15940108)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v124
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								case 1, 2, 3, 4:
 									v129 = v64
 								case 5:
 									v124 = v105
 									v125 = int32(15940117)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v124
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								default:
 									if v61 != int32(826901527) {
@@ -286,7 +286,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 									} else {
 										v124 = int32(7)
 										v125 = int32(15940126)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v124
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 										v129 = v125
 									}
 								}
@@ -294,7 +294,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 								if v61 == int32(2058777635) {
 									v124 = v105
 									v125 = int32(15940136)
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v124
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								} else {
 									if v61 != int32(2140104148) {
@@ -302,12 +302,12 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 									} else {
 										v124 = int32(3)
 										v125 = int32(15940133)
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 88, 4))) = v124
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 										v129 = v125
 									}
 								}
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 84, 4))) = v129
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+84)) = v129
 							if v62 == int32(0) {
 								v137 = int32(1)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 113, 1))) = uint8(v137)
@@ -317,27 +317,27 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 113, 1))) = uint8(v137)
 								} else {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 108, 4))) = v63
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 104, 4))) = v62
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+104)) = v62
 								}
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 168, 4))) = l5
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 164, 4))) = l4
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+164)) = l4
 							v141 = int32(1)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 153, 1))) = uint8(v141)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 133, 1))) = uint8(base.B2i32(v61 != int32(2025223203)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+153)) = uint8(v141)
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+133)) = uint8(base.B2i32(v61 != int32(2025223203)))
 							v152 = F_SizeASN_Items(m, int32(15940496), v70+int32(16), int32(8), v70+int32(12))
 							mBase = m.M
 							if v152 != 0 {
 								v164 = v152
 							} else {
-								v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4)))
+								v153 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+12))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 0, 4))) = v153
 								if v39 == int32(0) {
 									v164 = int32(-202)
 								} else {
 									v162 = F_SetASN_Items(m, int32(15940496), v70+int32(16), int32(8), v39)
 									mBase = m.M
-									v163 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4)))
+									v163 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+12))
 									v164 = v163
 								}
 							}
@@ -782,9 +782,9 @@ func F_wc_PKCS12_verify_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if v31 < int32(0) {
 								v149 = v31
 							} else {
-								v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 12, 4)))
+								v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+12))
 								if int32(0) < v37 {
-									v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
+									v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))))
 									v41 = int32(0)
 									if base.Ui32(int32(4)) <= base.Ui32(v37) {
 										v46 = v37 & int32(2147483644)

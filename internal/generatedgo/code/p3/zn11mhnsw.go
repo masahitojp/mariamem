@@ -58,7 +58,7 @@ func F__ZN11MHNSW_Share7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int
 		v5 = l0 + int32(424)
 		for {
 			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v17 = int32(1)
 			v21 = v16 & int32(2147483647)
 			if v21 != v17 {
@@ -93,10 +93,10 @@ func F__ZN11MHNSW_Share7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int
 	v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27549872, 0, 8)))
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 280, 4)))
 	v42 = int32(base.Ui32(v40) >> (uint(int32(2)) % 32))
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276))
 	v45 = int32(1)
 	if base.Ui64(v39) < base.Ui64(base.I64_extend_i32_u(v42*v43*(v42+v45)<<(uint(v45)%32))) {
-		v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 8, 4)))
 		m.T0[v53].(func(*base.Module, int32, int32))(m, l0, l2)
 		mBase = m.M
@@ -107,7 +107,7 @@ func F__ZN11MHNSW_Share7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int
 			v56 = int32(1)
 			v58 = base.AtomicRmwSub32(m, l0, int32(256), v56)
 			if v58 == v56 {
-				v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4)))
 				v63 = m.T0[v62].(func(*base.Module, int32) int32)(m, l0)
 				mBase = m.M
@@ -125,7 +125,7 @@ func F__ZN11MHNSW_Share7releaseEbP11TABLE_SHARE(m *base.Module, l0 int32, l1 int
 		v56 = int32(1)
 		v58 = base.AtomicRmwSub32(m, l0, int32(256), v56)
 		if v58 == v56 {
-			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+			v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 			v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 4)))
 			v63 = m.T0[v62].(func(*base.Module, int32) int32)(m, l0)
 			mBase = m.M

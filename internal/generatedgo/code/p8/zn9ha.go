@@ -156,9 +156,9 @@ func F__ZN9ha_myisam16remember_rnd_posEv(m *base.Module, l0 int32) int32 {
 		base.Simd_p_v128_store64_lane(m, v2, v42, v42, __sv17, __sv17__h)
 	default:
 	}
-	v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+	v168 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 	v169 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168)), 308, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168)), 308, 4))) = v169 | int32(2)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v168))+308)) = v169 | int32(2)
 	return int32(0)
 }
 func F__ZN9ha_myisam5cloneEPKcP11st_mem_root(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
@@ -188,7 +188,7 @@ func F__ZN9ha_myisam5cloneEPKcP11st_mem_root(m *base.Module, l0 int32, l1 int32,
 	} else {
 		if v6 != 0 {
 			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 1240, 4)))
-			v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
+			v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v12
 		} else {
@@ -215,9 +215,9 @@ func F__ZN9ha_myisam8rnd_nextEPh(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v15
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1240, 4)))
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 308, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 308, 4))) = v4 & int32(1025)
-	v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 232, 8)))
-	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 0, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+308)) = v4 & int32(1025)
+	v8 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v3))+232))
+	v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3))))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 512, 4)))
 	v12 = m.T0[v11].(func(*base.Module, int32, int32, int64, int32) int32)(m, v3, l1, v8, int32(1))
 	mBase = m.M

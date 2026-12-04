@@ -64,7 +64,7 @@ L5:
 	goto L6
 L6:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v4 & int32(-13)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v4 & int32(-13)
 	v26 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 1))))
 	if v26 == int32(0) {
 		goto L1
@@ -89,7 +89,7 @@ L9:
 	return
 L10:
 	;
-	v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
+	v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+84)))
 	if v18&int32(4) == int32(0) {
 		goto L7
 	} else {
@@ -100,7 +100,7 @@ L11:
 	goto L8
 L12:
 	;
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	F__ZNSt3__25mutex6unlockEv(m, v29)
 	mBase = m.M
 	v31 = m.ExcPending
@@ -112,8 +112,8 @@ L12:
 L13:
 	;
 	v32 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 1))) = uint8(v32)
-	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = uint8(v32)
+	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 12, 4)))
 	m.T0[v35].(func(*base.Module, int32))(m, l0)
 	mBase = m.M

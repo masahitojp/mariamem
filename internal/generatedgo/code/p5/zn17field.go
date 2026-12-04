@@ -31,7 +31,7 @@ func F__ZN17Field_assoc_array19delete_all_elementsEv(m *base.Module, l0 int32) i
 			v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))))
 			v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 102, 1))))
 			v13 = v11 | v12
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))) = uint8(v13)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10)))) = uint8(v13)
 		} else {
 		}
 		return int32(0)

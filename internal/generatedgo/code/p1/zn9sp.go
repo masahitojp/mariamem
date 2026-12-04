@@ -45,12 +45,12 @@ func F__ZN9sp_cursor5closeEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 		}
 	} else {
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 264, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 264, 4))) = v17 - int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+264)) = v17 - int32(1)
 		v21 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 1))) = uint8(v21)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = uint8(v21)
 		v23, v23__h = 0x0, 0x0
 		base.Simd_p_v128_store(m, l0, int32(8), v23, v23__h)
-		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
+		v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72))
 		F__Z8cdestroyP18Server_side_cursor(m, v26)
 		mBase = m.M
 		v28 = m.ExcPending
@@ -58,7 +58,7 @@ func F__ZN9sp_cursor5closeEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(0)
 		} else {
 			v29 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4))) = v29
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = v29
 			return v29
 		}
 	}

@@ -83,7 +83,7 @@ func F__ZN22Json_table_nested_path8set_pathEP3THDRK25st_mysql_const_lex_string(m
 		if v19 != 0 {
 			return int32(0)
 		} else {
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 			if v18 != 0 {
 				F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v20, l0, int32(8781017), int32(1), int32(2))
 				mBase = m.M

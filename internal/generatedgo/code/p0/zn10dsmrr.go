@@ -46,7 +46,7 @@ func F__ZN10DsMrr_impl16dsmrr_info_constEjP15st_range_seq_ifPvjPjS3_yP13Cost_est
 			m.G0 = v12 + int32(16)
 			return v21
 		} else {
-			v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 1))))
+			v27 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l5)))))
 			if v27&int32(64) == int32(0) {
 				v32 = F__ZN10DsMrr_impl15choose_mrr_implEjyPjS0_P13Cost_estimate(m, l0, l1, v21, l5, l4, l7)
 				mBase = m.M
@@ -56,18 +56,18 @@ func F__ZN10DsMrr_impl16dsmrr_info_constEjP15st_range_seq_ifPvjPjS3_yP13Cost_est
 				} else {
 					if v32 == int32(0) {
 					} else {
-						v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 4))) = v36
-						v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+						v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l5)))) = v36
+						v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v38
 					}
 					m.G0 = v12 + int32(16)
 					return v21
 				}
 			} else {
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 12, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 4))) = v36
-				v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l5)))) = v36
+				v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v38
 				m.G0 = v12 + int32(16)
 				return v21

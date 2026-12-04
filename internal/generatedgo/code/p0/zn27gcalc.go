@@ -44,7 +44,7 @@ func F__ZN27Gcalc_operation_transporter16start_collectionEi(m *base.Module, l0 i
 			v35 = v4
 			return v35
 		} else {
-			v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+			v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			v20 = F__ZN13Binary_string7reserveEmm(m, v15+int32(28), int32(4), int32(512))
 			mBase = m.M
 			v21 = m.ExcPending
@@ -54,12 +54,12 @@ func F__ZN27Gcalc_operation_transporter16start_collectionEi(m *base.Module, l0 i
 				if v20 != 0 {
 					v35 = v4
 				} else {
-					v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+					v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 					v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 28, 4)))
 					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23+v24)), 0, 4))) = l1 + int32(268435456)
-					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4))) = v29 + int32(4)
+					v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = v29 + int32(4)
 					v35 = int32(0)
 				}
 				return v35

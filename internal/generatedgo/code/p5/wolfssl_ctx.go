@@ -52,7 +52,7 @@ func F_wolfSSL_CTX_SetMinRsaKey_Sz(m *base.Module, l0 int32, l1 int32) int32 {
 		} else {
 			v12 = int32(base.Ui32(l1&int32(65528)) >> (uint(int32(3)) % 32))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 134, 2))) = uint16(v12)
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
+			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 118, 2))) = uint16(v12)
 			v17 = int32(1)
 		}
@@ -203,7 +203,7 @@ L3:
 	return
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 4))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = l1
 	goto L3
 L5:
 	;
@@ -243,7 +243,7 @@ L10:
 	goto L4
 L11:
 	;
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 4, 4)))
+	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+4))
 	m.T0[v22].(func(*base.Module, int32))(m, v32)
 	mBase = m.M
 	v34 = m.ExcPending
@@ -518,7 +518,7 @@ func F_wolfSSL_CTX_set_quiet_shutdown(m *base.Module, l0 int32, l1 int32) {
 	if l1 != 0 {
 		v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 127, 1))))
 		v5 = v3 | int32(8)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 127, 1))) = uint8(v5)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+127)) = uint8(v5)
 	} else {
 	}
 	return

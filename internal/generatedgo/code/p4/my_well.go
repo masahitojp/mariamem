@@ -34,7 +34,7 @@ func F_my_well_formed_char_length_gb2312(m *base.Module, l0 int32, l1 int32, l2 
 L1:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 4, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v56
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4)))) = v56
 	return l3 - v51
 L2:
 	;

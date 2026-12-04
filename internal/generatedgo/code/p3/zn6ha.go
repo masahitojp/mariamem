@@ -15,7 +15,7 @@ func F__ZN6ha_seq10store_lockEP3THDPP16st_thr_lock_data13thr_lock_type(m *base.M
 		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1272, 4)))
 		if v7 != 0 {
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1272, 4))) = int32(7)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1272)) = int32(7)
 		}
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = l0 + int32(1240)

@@ -53,9 +53,9 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 		v13 = base.AtomicLoad32_8u(m, int32(18892880), int32(0))
 		if v13&int32(1) != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
-			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = l0
+			v27 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+8))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6)))) = v27
 			v29 = F__ZNSt3__212future_errorC2ENS_10error_codeE(m, v9, v6)
 			mBase = m.M
 			v30 = m.ExcPending
@@ -97,9 +97,9 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 			} else {
 				if v17 == int32(0) {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
-					v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = l0
+					v27 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+8))
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v6)))) = v27
 					v29 = F__ZNSt3__212future_errorC2ENS_10error_codeE(m, v9, v6)
 					mBase = m.M
 					v30 = m.ExcPending
@@ -140,9 +140,9 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 						return
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(18128880)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = l0
-						v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8)))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 8))) = v27
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = l0
+						v27 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+8))
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v6)))) = v27
 						v29 = F__ZNSt3__212future_errorC2ENS_10error_codeE(m, v9, v6)
 						mBase = m.M
 						v30 = m.ExcPending

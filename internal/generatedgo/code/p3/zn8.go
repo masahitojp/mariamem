@@ -28,7 +28,7 @@ func F__ZN8Filesort7cleanupEv(m *base.Module, l0 int32) {
 			if v12 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(0)
 				return
 			}
 		}

@@ -65,7 +65,7 @@ func F__ZNSt3__217__assoc_sub_state24set_value_at_thread_exitEv(m *base.Module, 
 		v13 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 1))))
 		if v13&int32(1) == int32(0) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = int32(0)
-			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
+			v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 			v23 = F__ZNSt13exception_ptrD2Ev(m, v7+int32(12))
 			mBase = m.M
 			v24 = m.ExcPending
@@ -89,7 +89,7 @@ func F__ZNSt3__217__assoc_sub_state24set_value_at_thread_exitEv(m *base.Module, 
 			} else {
 				if v20 == int32(0) {
 					v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4))) = v31 | int32(1)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = v31 | int32(1)
 					v35 = F__ZNSt3__219__thread_local_dataEv(m)
 					mBase = m.M
 					v36 = m.ExcPending

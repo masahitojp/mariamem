@@ -41,7 +41,7 @@ func F__ZN7btr_sea6unlockEv(m *base.Module) {
 		for {
 			for {
 				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
-				v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+				v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 				v22 = int32(1)
 				v26 = v21 & int32(2147483647)
 				if v26 != v22 {
@@ -72,7 +72,7 @@ func F__ZN7btr_sea6unlockEv(m *base.Module) {
 				}
 			}
 			v49 = v10 + int32(1)
-			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18673672, 0, 4)))
+			v51 = *(*int32)(unsafe.Add(mBase, _consts[1568]))
 			if base.Ui32(v49) < base.Ui32(v51) {
 				v8 = v8 + int32(128)
 				v10 = v49

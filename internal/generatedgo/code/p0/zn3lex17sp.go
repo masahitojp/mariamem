@@ -86,8 +86,8 @@ func F__ZN3LEX17sp_block_finalizeEP3THD14Lex_spblock_stPK25st_mysql_const_lex_st
 						m.G0 = v9 + int32(32)
 						return v56
 					} else {
-						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v49
+						v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v49
 						F_my_error(m, int32(1310), int32(0), v9)
 						mBase = m.M
 						v54 = m.ExcPending

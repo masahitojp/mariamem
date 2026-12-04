@@ -23,7 +23,7 @@ func F__ZNSt3__214basic_ifstreamIcNS_11char_traitsIcEEED0Ev(m *base.Module, l0 i
 	var v24 int64
 	_ = v24
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4))) = int32(16857768)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16857748)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16857748)
 	v8 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, l0+int32(8))
 	mBase = m.M
 	v9 = m.ExcPending
@@ -64,7 +64,7 @@ func F__ZNSt3__214basic_ifstreamIcNS_11char_traitsIcEEED1Ev(m *base.Module, l0 i
 	var v15 int32
 	_ = v15
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 108, 4))) = int32(16857768)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16857748)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16857748)
 	v8 = F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEED2Ev(m, l0+int32(8))
 	mBase = m.M
 	v11 = m.ExcPending

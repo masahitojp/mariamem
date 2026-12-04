@@ -199,26 +199,26 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 		if v13 != 0 {
 			v23 = m.G0
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 8))) = int64(0)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 8))) = l3
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 4, 4))) = l1
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+16)) = l3
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = l2
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = l1
 			v29, v29__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v13, int32(32), v29, v29__h)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 192, 4))) = int32(18521900)
 			v34 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 96, 4))) = v34
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96)) = v34
 			v36 = int32(1)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 94, 1))) = uint8(v36)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 92, 2))) = uint16(v36)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 88, 4))) = v34
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 48, 4))) = l0
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(17031140)
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+94)) = uint8(v36)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+92)) = uint16(v36)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+88)) = v34
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+48)) = l0
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(17031140)
 			base.Simd_p_v128_store(m, v13, int32(196), v29, v29__h)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 212, 2))) = uint16(v34)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 216, 8))) = int64(4294967295)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 180, 4))) = v13 + int32(100)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+180)) = v13 + int32(100)
 			v56 = v13 + int32(88)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 188, 4))) = v56
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+188)) = v56
 			v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 			v64 = base.F64_add(base.F64_div(base.F64_convert_i64_u(l3), base.F64_convert_i32_u(v60)), float64(0.5))
 			v68 = base.I64_reinterpret_f64(v64)
@@ -257,13 +257,13 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 			} else {
 				v113 = v110
 			}
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 56, 8))) = v113
-			v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+56)) = v113
+			v115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			v116 = int32(0)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 80, 4))) = v116
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 64, 4))) = v116
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))) = v115
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 72, 8))) = int64(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+80)) = v116
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+64)) = v116
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+52)) = v115
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+72)) = int64(0)
 			v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 			v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123)), 240, 4)))
 			v125 = m.T0[v124].(func(*base.Module, int32) int32)(m, l1)
@@ -278,8 +278,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 				if v272 == int32(1) {
 					v275 = m.G0
 					v276 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-					v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+					v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 					F_my_free(m, v278)
 					mBase = m.M
 					v280 = m.ExcPending
@@ -313,7 +313,7 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 					return int32(0)
 				}
 			} else {
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 68, 1))) = uint8(base.B2i32(v125 == int32(16)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+68)) = uint8(base.B2i32(v125 == int32(16)))
 				F__ZN11Json_writer12start_objectEv(m, v56)
 				mBase = m.M
 				v131 = m.ExcPending
@@ -326,8 +326,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 					if v272 == int32(1) {
 						v275 = m.G0
 						v276 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-						v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+						v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 						F_my_free(m, v278)
 						mBase = m.M
 						v280 = m.ExcPending
@@ -368,7 +368,7 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 					v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136+int32(372))), 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 16, 4))) = int32(0)
 					v142 = int64(*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 7416, 4))))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 8, 8))) = v142
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v134))+8)) = v142
 					v148 = F__ZN8DatetimeC2EP3THDRK10my_timeval(m, v134+int32(28), v139, v134+int32(8))
 					mBase = m.M
 					v149 = m.ExcPending
@@ -381,8 +381,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 						if v272 == int32(1) {
 							v275 = m.G0
 							v276 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-							v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+							v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 							F_my_free(m, v278)
 							mBase = m.M
 							v280 = m.ExcPending
@@ -419,37 +419,37 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 						v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 32, 4)))
 						if v150 == int32(1) {
 							v154 = v134 - int32(-64)
-							v158 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 0, 2))))
+							v158 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v148)))))
 							v159 = int32(45)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 4, 1))) = uint8(v159)
 							v161 = int32(100)
 							v162 = base.I32_div_u_s(v158, v161)
 							v165 = int32(1)
 							v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162&int32(255)<<(uint(v165)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 0, 2))) = uint16(v167)
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154)))) = uint16(v167)
 							v176 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v158-v162*v161)&int32(65535)<<(uint(v165)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 2, 2))) = uint16(v176)
-							v178 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 4, 1))))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+2)) = uint16(v176)
+							v178 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+4)))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 7, 1))) = uint8(v159)
 							v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v178<<(uint(v165)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 5, 2))) = uint16(v183)
-							v185 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 8, 1))))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+5)) = uint16(v183)
+							v185 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+8)))
 							v186 = int32(32)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 10, 1))) = uint8(v186)
 							v190 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185<<(uint(v165)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 8, 2))) = uint16(v190)
-							v192 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 12, 1))))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+8)) = uint16(v190)
+							v192 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+12)))
 							v193 = int32(58)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 13, 1))) = uint8(v193)
 							v197 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v192<<(uint(v165)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 11, 2))) = uint16(v197)
-							v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 16, 1))))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+11)) = uint16(v197)
+							v206 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+16)))
 							v207 = int32(58)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 16, 1))) = uint8(v207)
 							v209 = int32(1)
 							v211 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206<<(uint(v209)%32))), 16019760, 2))))
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 14, 2))) = uint16(v211)
-							v213 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148)), 20, 1))))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+14)) = uint16(v211)
+							v213 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+20)))
 							v216 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213<<(uint(v209)%32))), 16019760, 2))))
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 17, 2))) = uint16(v216)
 							v234 = int32(0)
@@ -469,8 +469,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 							if v272 == int32(1) {
 								v275 = m.G0
 								v276 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-								v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+								v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 								F_my_free(m, v278)
 								mBase = m.M
 								v280 = m.ExcPending
@@ -504,7 +504,7 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 								return int32(0)
 							}
 						} else {
-							v242 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))))
+							v242 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v13))+52)))
 							F__ZN11Json_writer7add_ullEy(m, v240, v242)
 							mBase = m.M
 							v244 = m.ExcPending
@@ -517,8 +517,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 								if v272 == int32(1) {
 									v275 = m.G0
 									v276 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-									v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+									v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 									F_my_free(m, v278)
 									mBase = m.M
 									v280 = m.ExcPending
@@ -564,8 +564,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 									if v272 == int32(1) {
 										v275 = m.G0
 										v276 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-										v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+										v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 										F_my_free(m, v278)
 										mBase = m.M
 										v280 = m.ExcPending
@@ -611,8 +611,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 										if v272 == int32(1) {
 											v275 = m.G0
 											v276 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-											v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+											v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 											F_my_free(m, v278)
 											mBase = m.M
 											v280 = m.ExcPending
@@ -658,8 +658,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 											if v272 == int32(1) {
 												v275 = m.G0
 												v276 = int32(0)
-												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-												v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+												v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 												F_my_free(m, v278)
 												mBase = m.M
 												v280 = m.ExcPending
@@ -705,8 +705,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 												if v272 == int32(1) {
 													v275 = m.G0
 													v276 = int32(0)
-													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-													v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+													v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 													F_my_free(m, v278)
 													mBase = m.M
 													v280 = m.ExcPending
@@ -753,8 +753,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 													if v272 == int32(1) {
 														v275 = m.G0
 														v276 = int32(0)
-														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-														v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+														v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 														F_my_free(m, v278)
 														mBase = m.M
 														v280 = m.ExcPending
@@ -800,8 +800,8 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 														if v272 == int32(1) {
 															v275 = m.G0
 															v276 = int32(0)
-															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 124, 1))) = uint8(v276)
-															v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 108, 4)))
+															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v56))+124)) = uint8(v276)
+															v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+108))
 															F_my_free(m, v278)
 															mBase = m.M
 															v280 = m.ExcPending
@@ -1154,7 +1154,7 @@ L24:
 	}
 L25:
 	;
-	v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+	v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 	v66 = v63
 	v67 = v65
 	goto L9
@@ -1177,7 +1177,7 @@ L29:
 	v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4)))
 	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 	v97 = base.B2i32(v95 != int32(0))
-	v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
+	v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 	v99 = v97 + v98
 	v102 = F__ZN17Histogram_json_hb11find_bucketEPK5FieldPKhPi(m, l0, l1, v99, v16+int32(8))
 	mBase = m.M
@@ -1321,7 +1321,7 @@ L46:
 	}
 L47:
 	;
-	v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4)))
+	v148 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 	v160 = v148
 	v161 = v132
 	v162 = v146

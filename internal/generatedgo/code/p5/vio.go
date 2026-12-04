@@ -42,18 +42,18 @@ func F_vio_fastsend(m *base.Module, l0 int32) int32 {
 	} else {
 		v11 = int32(8)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4))) = v11
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v19 = F_setsockopt(m, v13, int32(0), int32(1), v6+v11, int32(4))
 		mBase = m.M
 		if v19 != 0 {
 			v38 = int32(-1)
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4))) = int32(1)
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4)))
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+128))
 			if v23&int32(-2) == int32(2) {
 				v38 = v2
 			} else {
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v36 = F_setsockopt(m, v30, int32(6), int32(1), v6+int32(12), int32(4))
 				mBase = m.M
 				if v36 != 0 {

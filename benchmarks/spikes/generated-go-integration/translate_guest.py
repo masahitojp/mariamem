@@ -21,7 +21,7 @@ from generate_review_go import (FORK_PATCHES, GROUP_FILENAME_CAP_PATCH, LAYOUT_P
 from named_go_functions import write_locations
 CONVERTER_SHA = '0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192'
 
-PATCHES = ['imported-memory.patch','relaxed-madd.patch','pure-memory32.patch','controlled-thread-traps.patch','host-logical-memory.patch','linear-memory-owner.patch','helper-bridge.patch','export-collision.patch','zero-bulk-bounds.patch','wait-timeout-range.patch','thread-id-range.patch']
+PATCHES = ['imported-memory.patch','relaxed-madd.patch','pure-memory32.patch','controlled-thread-traps.patch','host-logical-memory.patch','linear-memory-owner.patch','helper-bridge.patch','export-collision.patch','zero-bulk-bounds.patch','wait-timeout-range.patch','thread-id-range.patch','memory32-bounds-subsumption.patch']
 
 def sha(path):
     h = hashlib.sha256()

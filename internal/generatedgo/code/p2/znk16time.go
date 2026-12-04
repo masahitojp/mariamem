@@ -72,21 +72,21 @@ func F__ZNK16Time_zone_system15gmt_sec_to_TIMEEP13st_mysql_timel(m *base.Module,
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 1))) = uint8(v38)
 	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 20, 4)))
 	v46 = base.I32_rem_s(v42+int32(1900), int32(10000))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v46
-	v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v48 + int32(1)
-	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 12, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v52
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 8, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v54
-	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4))) = v56
-	v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = v58
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v46
+	v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+16))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v48 + int32(1)
+	v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+12))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v52
+	v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+8))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v54
+	v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+4))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = v56
+	v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v37))))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = v58
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4))) = int32(1)
-	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+	v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 	if v62&int32(-2) == int32(60) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4))) = int32(59)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20)) = int32(59)
 	} else {
 	}
 	m.G0 = v6 - int32(-64)

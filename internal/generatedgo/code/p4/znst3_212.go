@@ -87,7 +87,7 @@ L2:
 	v34 = ((int32(base.Ui32(v14)>>(uint(v15)%32))^v14)*v13^int32(-561034072))*v13 ^ (int32(base.Ui32(v28)>>(uint(v15)%32))^v28)*v13
 	v39 = (int32(base.Ui32(v34)>>(uint(int32(13))%32)) ^ v34) * v13
 	v42 = int32(base.Ui32(v39)>>(uint(int32(15))%32)) ^ v39
-	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v44 = int32(1)
 	v47 = base.I32_popcnt(v8)
 	if base.Ui32(v47) <= base.Ui32(v44) {
@@ -163,7 +163,7 @@ L13:
 	goto L1
 L14:
 	;
-	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 0, 4)))
+	v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v66))))
 	if v79 != 0 {
 		v66 = v79
 		goto L12
@@ -213,7 +213,7 @@ L22:
 	goto L1
 L23:
 	;
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 0, 4)))
+	v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v80))))
 	if v95 != 0 {
 		v80 = v95
 		goto L21

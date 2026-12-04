@@ -17,7 +17,7 @@ func F__ZN22subselect_union_engine17force_reexecutionEv(m *base.Module, l0 int32
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 1472, 1))))
 	v5 = v3 & int32(247)
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 1472, 1))) = uint8(v5)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v2))+1472)) = uint8(v5)
 	return
 }
 func F__ZN22subselect_union_engine7no_rowsEv(m *base.Module, l0 int32) int32 {
@@ -46,7 +46,7 @@ func F__ZN22subselect_union_engine7no_rowsEv(m *base.Module, l0 int32) int32 {
 			return base.B2i32(v10 == int64(0))
 		}
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 1352, 4)))
+		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+1352))
 		v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 216, 8)))
 		return base.B2i32(v15 == int64(0))
 	}

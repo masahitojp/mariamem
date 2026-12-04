@@ -35,7 +35,7 @@ func F_bitmap_subtract(m *base.Module, l0 int32, l1 int32) {
 		for {
 			v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 8)))
 			v14 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8)))
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 8))) = v13 & (v14 ^ int64(-1))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v11)))) = v13 & (v14 ^ int64(-1))
 			v19 = int32(8)
 			v22 = v11 + v19
 			if base.Ui32(v22) <= base.Ui32(v6) {

@@ -151,11 +151,11 @@ L1:
 	v292 = int64(base.Ui64(v288)>>(uint(v278)%64)) + v285*v272
 	v299 = v271*v279 + v292&v284
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = v272 + v272*l1 + v279*v272 + int64(base.Ui64(v292)>>(uint(v278)%64)) + int64(base.Ui64(v299)>>(uint(v278)%64))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8))) = v288&v284 | v299<<(uint(v278)%64)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v9)))) = v288&v284 | v299<<(uint(v278)%64)
 	goto L52
 L2:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(1)
 	goto L1
 L3:
 	;
@@ -201,8 +201,8 @@ L11:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 8, 8))) = v133
 	v251 = int32(16)
 	m.G0 = v41 + v251
-	v254 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 8, 8)))
-	v255 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 8)))
+	v254 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v37))+8))
+	v255 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v37))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 8))) = v255
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 8))) = v254
 	m.G0 = v37 + v251
@@ -337,10 +337,10 @@ L51:
 	goto L1
 L52:
 	;
-	v310 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8)))
+	v310 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+8))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8))) = v310
-	v312 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v312
+	v312 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v9))))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v312
 	m.G0 = v9 + int32(48)
 	return
 }
@@ -418,7 +418,7 @@ func F_mariadb_sleep_for_space(m *base.Module, l0 int32) {
 		v20 = v18 - v19
 		m.G0 = v20
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 8, 8))) = int64(0)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 8))) = base.I64_extend_i32_u(l0)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v20)))) = base.I64_extend_i32_u(l0)
 		v26 = F_clock_nanosleep(m, v20)
 		mBase = m.M
 		m.G0 = v20 + v19
@@ -459,7 +459,7 @@ func F_mariadb_sleep_for_space(m *base.Module, l0 int32) {
 				mBase = m.M
 			} else {
 			}
-			v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
+			v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 20, 4)))
 			m.T0[v87].(func(*base.Module, int32, int32, int32, int32, int32))(m, v14, v9+int32(20), int32(8800898), int32(8702806), int32(8904))
 			mBase = m.M
@@ -489,8 +489,8 @@ func F_myisam_update_optimizer_costs(m *base.Module, l0 int32) {
 	_ = mBase
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 64, 8))) = int64(4562322844880790397)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 8))) = int64(4544316775076257693)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 8))) = int64(4546312417637127887)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 8))) = int64(4558213387610670816)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8))) = int64(4535250620027457125)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = int64(4546312417637127887)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int64(4558213387610670816)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int64(4535250620027457125)
 	return
 }

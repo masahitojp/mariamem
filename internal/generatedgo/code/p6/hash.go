@@ -193,7 +193,7 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	} else {
 		v15 = F_wc_ShaUpdate(m, v9+int32(360), l1, l2)
 		mBase = m.M
-		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 		v18 = v16 + int32(460)
 		v24 = m.G0
 		v26 = v24 - int32(16)
@@ -214,10 +214,10 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					} else {
 						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4)))
 						v44 = v43 + l2
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4, 4))) = v44
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+4)) = v44
 						if base.Ui32(v44) < base.Ui32(v43) {
 							v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 8, 4))) = v47 + int32(1)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+8)) = v47 + int32(1)
 						} else {
 						}
 						v52 = v16 + int32(472)
@@ -232,15 +232,15 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v60 = int32(0)
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 12, 4))) = v60
-							v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 12, 4)))
-							v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 12, 4)))
+							v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+12))
+							v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+12))
 							v68 = v62&v58 | l2&(v64^int32(-1))
 							if v68 != 0 {
 								base.MemoryCopy(m, v52+v36, l1, v68)
 							} else {
 							}
 							v71 = v68 + v36
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = v71
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = v71
 							v73 = l2 - v68
 							v74 = l1 + v68
 							if v71 != int32(64) {
@@ -249,7 +249,7 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							} else {
 								F_Transform_1(m, v18, v52)
 								mBase = m.M
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(0)
 								v80 = v74
 								v81 = v73
 							}
@@ -289,7 +289,7 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								base.MemoryCopy(m, v52, v118, v119)
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = v119
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = v119
 						}
 					}
 				}
@@ -304,21 +304,21 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			if base.Ui32(v143) < base.Ui32(int32(3)) {
 				return int32(0)
 			} else {
-				v146 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+				v146 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 				v149 = F_wc_Sha256Update(m, v146+int32(556), l1, l2)
 				mBase = m.M
 				if v149 != 0 {
 					v291 = v149
 					return v291
 				} else {
-					v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+					v150 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 					v153 = F_wc_Sha512Update(m, v150+int32(672), l1, l2)
 					mBase = m.M
 					if v153 != 0 {
 						v291 = v153
 						return v291
 					} else {
-						v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+						v154 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 						v157 = F_wc_Sha512Update(m, v154+int32(896), l1, l2)
 						mBase = m.M
 						if v157 != 0 {
@@ -329,7 +329,7 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							if v158&int32(128) == int32(0) {
 								return int32(0)
 							} else {
-								v163 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+								v163 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 								v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v163)), 1124, 4)))
 								v166 = F_wolfSSL_Malloc(m, v164+l2)
 								mBase = m.M
@@ -340,23 +340,23 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									if v166 == int32(0) {
 										return int32(-125)
 									} else {
-										v174 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+										v174 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 										v175 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 1120, 4)))
 										if v175 == int32(0) {
 											v266 = v174
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v266)), 1120, 4))) = v166
 											if l2 != 0 {
-												v271 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+												v271 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 												v272 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v271)), 1124, 4)))
 												base.MemoryCopy(m, v166+v272, l1, l2)
 											} else {
 											}
-											v275 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+											v275 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 											v276 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1124, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1128, 4))) = v276
-											v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+											v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 											v279 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4)))
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4))) = v279 + l2
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v278))+1124)) = v279 + l2
 											return int32(0)
 										} else {
 											v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v174)), 1124, 4)))
@@ -364,7 +364,7 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												base.MemoryCopy(m, v166, v175, v178)
 											} else {
 											}
-											v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+											v180 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 											v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v180)), 1120, 4)))
 											v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v180)), 1124, 4)))
 											v183 = base.AtomicFence(m)
@@ -520,23 +520,23 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													}
 												}
 											}
-											v259 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+											v259 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 											v260 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 1120, 4)))
 											if v260 == int32(0) {
 												v266 = v259
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v266)), 1120, 4))) = v166
 												if l2 != 0 {
-													v271 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+													v271 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 													v272 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v271)), 1124, 4)))
 													base.MemoryCopy(m, v166+v272, l1, l2)
 												} else {
 												}
-												v275 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+												v275 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 												v276 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1124, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1128, 4))) = v276
-												v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+												v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 												v279 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4)))
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4))) = v279 + l2
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v278))+1124)) = v279 + l2
 												return int32(0)
 											} else {
 												F_wolfSSL_Free(m, v260)
@@ -545,21 +545,21 @@ func F_HashRaw(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												if v264 != 0 {
 													return int32(0)
 												} else {
-													v265 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+													v265 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 													v266 = v265
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v266)), 1120, 4))) = v166
 													if l2 != 0 {
-														v271 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+														v271 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 														v272 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v271)), 1124, 4)))
 														base.MemoryCopy(m, v166+v272, l1, l2)
 													} else {
 													}
-													v275 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+													v275 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 													v276 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1124, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v275)), 1128, 4))) = v276
-													v278 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4)))
+													v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 													v279 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4)))
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v278)), 1124, 4))) = v279 + l2
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v278))+1124)) = v279 + l2
 													return int32(0)
 												}
 											}

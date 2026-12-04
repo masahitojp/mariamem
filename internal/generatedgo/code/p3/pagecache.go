@@ -32,28 +32,28 @@ func F_end_pagecache(m *base.Module, l0 int32, l1 int32) {
 	if v4 == int32(0) {
 		return
 	} else {
-		v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
+		v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40))
 		if int32(0) < v7 {
-			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
+			v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96))
 			if v10 != 0 {
-				v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				F_my_large_free(m, v10, v11)
 				mBase = m.M
 				v13 = m.ExcPending
 				if v13 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4))) = int32(0)
-					v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = int32(0)
+					v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92))
 					F_my_free(m, v16)
 					mBase = m.M
 					v18 = m.ExcPending
 					if v18 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = int32(-1)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+92)) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = int32(-1)
 						if l1 == int32(0) {
 							return
 						} else {
@@ -65,7 +65,7 @@ func F_end_pagecache(m *base.Module, l0 int32, l1 int32) {
 							} else {
 								v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(108))), 0, 4)))
 								v40 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 236, 1))) = uint8(v40)
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+236)) = uint8(v40)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 238, 1))) = uint8(v40)
 								return
 							}
@@ -73,8 +73,8 @@ func F_end_pagecache(m *base.Module, l0 int32, l1 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = int32(0)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = int32(-1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = int32(-1)
 				if l1 == int32(0) {
 					return
 				} else {
@@ -86,7 +86,7 @@ func F_end_pagecache(m *base.Module, l0 int32, l1 int32) {
 					} else {
 						v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(108))), 0, 4)))
 						v40 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 236, 1))) = uint8(v40)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+236)) = uint8(v40)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 238, 1))) = uint8(v40)
 						return
 					}
@@ -104,7 +104,7 @@ func F_end_pagecache(m *base.Module, l0 int32, l1 int32) {
 				} else {
 					v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(108))), 0, 4)))
 					v40 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 236, 1))) = uint8(v40)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+236)) = uint8(v40)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 238, 1))) = uint8(v40)
 					return
 				}
@@ -293,7 +293,7 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 	mBase = m.M
 	if l2 != int32(5) {
 		v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v80 + int32(1)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = v80 + int32(1)
 		if l6 == int32(0) {
 			v86 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 			v164 = v86
@@ -303,7 +303,7 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 				v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
 				if v89 != int64(72057594037927935) {
 				} else {
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8))) = l4
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88)) = l4
 				}
 			}
 			if v6 == int64(0) {
@@ -316,17 +316,17 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 				if v6 <= v98<<(uint(int64(48))%64)|v101<<(uint(int64(32))%64)|v105 {
 				} else {
 					v109 = int64(base.Ui64(v6) >> (uint(int64(48)) % 64))
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 1))) = uint8(v109)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v97)))) = uint8(v109)
 					v112 = int64(base.Ui64(v6) >> (uint(int64(32)) % 64))
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95)), 0, 2))) = uint16(v112)
-					v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v95)))) = uint16(v112)
+					v114 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 					*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 3, 4))) = uint32(v6)
 					v116 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 1))))
 					if v116&int32(32) != 0 {
 					} else {
 						v120 = l1 + int32(8)
-						v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-						v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+						v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+						v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 						if v122 != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 12, 4))) = v121
 							v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 0, 4)))
@@ -336,32 +336,32 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 						}
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 4))) = v126
 						v128 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
-						v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+						v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 						v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 20, 4)))
-						v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 						v137 = v128 + v130&(v131-int32(1))<<(uint(int32(2))%32)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v137
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v137
 						v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v139
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v139
 						if v139 != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 12, 4))) = v120
 						} else {
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137)), 0, 4))) = l1
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v137)))) = l1
 						v143 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 						v145 = v143 | int32(32)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v145)
-						v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v145)
+						v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 						v148 = int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = v147 + v148
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v147 + v148
 						v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4))) = v151 + v148
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = v151 + v148
 					}
 				}
 			}
 			v158 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 			v162 = v158&int32(-4) | int32(2)
-			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v162)
+			*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v162)
 			v164 = v162
 		}
 		if l2&int32(-2) != int32(6) {
@@ -375,8 +375,8 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 						v217 = v164
 					} else {
 						v180 = l1 + int32(8)
-						v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-						v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+						v181 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+						v182 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 						if v182 != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 12, 4))) = v181
 							v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v180)), 0, 4)))
@@ -386,32 +386,32 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 						}
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 0, 4))) = v186
 						v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
-						v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+						v189 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 						v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v189)), 20, 4)))
-						v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+						v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 						v197 = v188 + v190&(v191-int32(1))<<(uint(int32(2))%32)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v197
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v197
 						v199 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v199
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v199
 						if v199 != 0 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 12, 4))) = v180
 						} else {
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4))) = l1
-						v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v197)))) = l1
+						v203 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)))
 						v205 = v203 | int32(32)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v205)
-						v207 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v205)
+						v207 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 						v208 = int32(1)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = v207 + v208
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v207 + v208
 						v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4)))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4))) = v211 + v208
-						v215 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = v211 + v208
+						v215 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)))
 						v217 = v215
 					}
 				}
 				v220 = v217 & int32(65471)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v220)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v220)
 			}
 		}
 		v225 = F_make_lock_and_pin(m, l0, l1, l2, l3)
@@ -421,9 +421,9 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 			mBase = m.M
 		} else {
 		}
-		v228 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
+		v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60))
 		v230 = v228 - int32(1)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v230
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = v230
 		if v230 != 0 {
 		} else {
 			v232 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
@@ -462,7 +462,7 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 	} else {
 		if l3 != int32(1) {
 			v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v80 + int32(1)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = v80 + int32(1)
 			if l6 == int32(0) {
 				v86 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 				v164 = v86
@@ -472,7 +472,7 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 					v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8)))
 					if v89 != int64(72057594037927935) {
 					} else {
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 88, 8))) = l4
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+88)) = l4
 					}
 				}
 				if v6 == int64(0) {
@@ -485,17 +485,17 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 					if v6 <= v98<<(uint(int64(48))%64)|v101<<(uint(int64(32))%64)|v105 {
 					} else {
 						v109 = int64(base.Ui64(v6) >> (uint(int64(48)) % 64))
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 1))) = uint8(v109)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v97)))) = uint8(v109)
 						v112 = int64(base.Ui64(v6) >> (uint(int64(32)) % 64))
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95)), 0, 2))) = uint16(v112)
-						v114 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v95)))) = uint16(v112)
+						v114 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24))
 						*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 3, 4))) = uint32(v6)
 						v116 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 1))))
 						if v116&int32(32) != 0 {
 						} else {
 							v120 = l1 + int32(8)
-							v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-							v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+							v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+							v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 							if v122 != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 12, 4))) = v121
 								v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 0, 4)))
@@ -505,32 +505,32 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121)), 0, 4))) = v126
 							v128 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
-							v129 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+							v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 							v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 20, 4)))
-							v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 							v137 = v128 + v130&(v131-int32(1))<<(uint(int32(2))%32)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v137
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v137
 							v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137)), 0, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v139
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v139
 							if v139 != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v139)), 12, 4))) = v120
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v137)), 0, 4))) = l1
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v137)))) = l1
 							v143 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 							v145 = v143 | int32(32)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v145)
-							v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v145)
+							v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 							v148 = int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = v147 + v148
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v147 + v148
 							v151 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4))) = v151 + v148
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = v151 + v148
 						}
 					}
 				}
 				v158 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
 				v162 = v158&int32(-4) | int32(2)
-				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v162)
+				*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v162)
 				v164 = v162
 			}
 			if l2&int32(-2) != int32(6) {
@@ -544,8 +544,8 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 							v217 = v164
 						} else {
 							v180 = l1 + int32(8)
-							v181 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-							v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+							v181 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+							v182 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 							if v182 != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 12, 4))) = v181
 								v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v180)), 0, 4)))
@@ -555,32 +555,32 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 0, 4))) = v186
 							v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
-							v189 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+							v189 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 							v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v189)), 20, 4)))
-							v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
+							v191 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
 							v197 = v188 + v190&(v191-int32(1))<<(uint(int32(2))%32)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4))) = v197
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = v197
 							v199 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v199
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v199
 							if v199 != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 12, 4))) = v180
 							} else {
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 0, 4))) = l1
-							v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v197)))) = l1
+							v203 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)))
 							v205 = v203 | int32(32)
-							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v205)
-							v207 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))
+							*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v205)
+							v207 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 							v208 = int32(1)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = v207 + v208
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v207 + v208
 							v211 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 188, 4))) = v211 + v208
-							v215 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = v211 + v208
+							v215 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)))
 							v217 = v215
 						}
 					}
 					v220 = v217 & int32(65471)
-					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 2))) = uint16(v220)
+					*(*uint16)(unsafe.Add(mBase, uint64(uint32(l1))+72)) = uint16(v220)
 				}
 			}
 			v225 = F_make_lock_and_pin(m, l0, l1, l2, l3)
@@ -590,9 +590,9 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 				mBase = m.M
 			} else {
 			}
-			v228 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4)))
+			v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60))
 			v230 = v228 - int32(1)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 60, 4))) = v230
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60)) = v230
 			if v230 != 0 {
 			} else {
 				v232 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
@@ -632,20 +632,20 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 60, 4)))
 			if v19 != 0 {
 				v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 68, 4)))
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 68, 4))) = v20 - int32(1)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+68)) = v20 - int32(1)
 				v24 = F___pthread_mutex_unlock(m, v13)
 				mBase = m.M
 				return
 			} else {
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4)))
 				v27 = v25 - int32(1)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 4))) = v27
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+64)) = v27
 				if v27 != 0 {
 					v269 = F___pthread_mutex_unlock(m, v13)
 					mBase = m.M
 					return
 				} else {
-					v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4)))
+					v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+48))
 					if v29 == int32(0) {
 						v269 = F___pthread_mutex_unlock(m, v13)
 						mBase = m.M
@@ -664,17 +664,17 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 								if v49 == int32(1) {
 									if v46 != 0 {
 										v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 84, 4)))
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 84, 4))) = v52
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 84, 4))) = v45
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+84)) = v52
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+84)) = v45
 										v61 = v45
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 84, 4))) = v45
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+84)) = v45
 										v61 = v45
 									}
 								} else {
 									v58 = F_pthread_cond_signal(m, v45+int32(4))
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 84, 4))) = int32(0)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+84)) = int32(0)
 									v61 = v46
 								}
 								if v45 != v38 {
@@ -686,17 +686,17 @@ func F_pagecache_unlock_by_link(m *base.Module, l0 int32, l1 int32, l2 int32, l3
 								}
 								break
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = v61
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v33)))) = v61
 						} else {
 							v66 = F_pthread_cond_signal(m, v39+int32(4))
 							mBase = m.M
 							if v39 == v38 {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(0)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v33)))) = int32(0)
 							} else {
-								v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 84, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 84, 4))) = v70
+								v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v39))+84))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+84)) = v70
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 84, 4))) = int32(0)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v39))+84)) = int32(0)
 						}
 						v79 = F___pthread_mutex_unlock(m, v13)
 						mBase = m.M

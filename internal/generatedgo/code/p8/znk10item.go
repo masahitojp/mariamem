@@ -27,11 +27,11 @@ func F__ZNK10Item_field11used_tablesEv(m *base.Module, l0 int32) int64 {
 	if v5 != 0 {
 		return int64(0)
 	} else {
-		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 140, 4)))
+		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+140))
 		if v8 != 0 {
 			return int64(4611686018427387904)
 		} else {
-			v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 440, 8)))
+			v11 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v4))+440))
 			return v11
 		}
 	}

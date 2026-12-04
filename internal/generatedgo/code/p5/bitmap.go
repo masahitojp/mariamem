@@ -17,7 +17,7 @@ func F_bitmap_export(m *base.Module, l0 int32, l1 int32) {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
 	v8 = int32(base.Ui32(v4+int32(7)) >> (uint(int32(3)) % 32))
 	if v8 != 0 {
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		base.MemoryCopy(m, l0, v9, v8)
 	} else {
 	}
@@ -135,7 +135,7 @@ func F_bitmap_intersect(m *base.Module, l0 int32, l1 int32) {
 	if v25 == int32(0) {
 		v120 = v13
 	} else {
-		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+		v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 		v35 = v13 + int32(8)
 		if base.Ui32(v35) < base.Ui32(v28) {
 			v37 = v28
@@ -151,7 +151,7 @@ func F_bitmap_intersect(m *base.Module, l0 int32, l1 int32) {
 			for {
 				v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8)))
 				v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8))) = v111 & v112
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v99)))) = v111 & v112
 				v115 = int32(8)
 				v118 = v99 + v115
 				if base.Ui32(v118) < base.Ui32(v28) {
@@ -174,7 +174,7 @@ func F_bitmap_intersect(m *base.Module, l0 int32, l1 int32) {
 				for {
 					v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8)))
 					v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
-					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8))) = v111 & v112
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v99)))) = v111 & v112
 					v115 = int32(8)
 					v118 = v99 + v115
 					if base.Ui32(v118) < base.Ui32(v28) {
@@ -221,7 +221,7 @@ func F_bitmap_intersect(m *base.Module, l0 int32, l1 int32) {
 					for {
 						v111 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8)))
 						v112 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 0, 8)))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 8))) = v111 & v112
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v99)))) = v111 & v112
 						v115 = int32(8)
 						v118 = v99 + v115
 						if base.Ui32(v118) < base.Ui32(v28) {
@@ -242,8 +242,8 @@ func F_bitmap_intersect(m *base.Module, l0 int32, l1 int32) {
 	} else {
 		v133 = v120 - int32(8)
 		v134 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 0, 8)))
-		v135 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 8)))
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 0, 8))) = v134 & (v135 ^ int64(-1))
+		v135 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+8))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v133)))) = v134 & (v135 ^ int64(-1))
 		if base.Ui32(v28+(v18-v23)<<(uint(int32(3))%32)) <= base.Ui32(v120) {
 		} else {
 			v147 = int32(3)

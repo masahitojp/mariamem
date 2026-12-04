@@ -22,12 +22,12 @@ func F__ZNK21Field_blob_compressed16binlog_type_infoEv(m *base.Module, l0 int32,
 	v3 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 1))) = uint8(v3)
 	v5 = int32(35841)
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 18, 2))) = uint16(v5)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = int32(2)
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(0)
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+18)) = uint16(v5)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(2)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int64(0)
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 2))) = uint16(v11)
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 136, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v13
+	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = uint16(v11)
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+136))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v13
 	return
 }

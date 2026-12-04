@@ -283,7 +283,7 @@ L20:
 L21:
 	;
 	v49 = base.AtomicFence(m)
-	v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
+	v50 = *(*int32)(unsafe.Add(mBase, _consts[1545]))
 	if v50 == int32(0) {
 		goto L19
 	} else {
@@ -291,7 +291,7 @@ L21:
 	}
 L22:
 	;
-	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v53 = *(*int32)(unsafe.Add(mBase, _consts[1559]))
 	if v53 != 0 {
 		goto L19
 	} else {
@@ -315,7 +315,7 @@ L25:
 	goto L26
 L26:
 	;
-	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
+	v64 = *(*int32)(unsafe.Add(mBase, _consts[1545]))
 	if v64 == int32(0) {
 		goto L28
 	} else {
@@ -358,7 +358,7 @@ L32:
 	goto L31
 L33:
 	;
-	v85 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v85 = *(*int32)(unsafe.Add(mBase, _consts[1559]))
 	v89 = base.AtomicRmwCmpxchg32(m, v35, int32(4), v85, v85-int32(1))
 	if v85 != v89 {
 		goto L33
@@ -498,7 +498,7 @@ L51:
 	}
 L52:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 156, 4))) = int32(8593807)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+156)) = int32(8593807)
 	v159 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v153, v8+int32(156))
 	mBase = m.M
 	v160 = m.ExcPending
@@ -572,7 +572,7 @@ L66:
 L67:
 	;
 	v187 = base.AtomicFence(m)
-	v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
+	v188 = *(*int32)(unsafe.Add(mBase, _consts[1545]))
 	if v188 == int32(0) {
 		goto L65
 	} else {
@@ -580,7 +580,7 @@ L67:
 	}
 L68:
 	;
-	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v191 = *(*int32)(unsafe.Add(mBase, _consts[1559]))
 	if v191 != 0 {
 		goto L65
 	} else {
@@ -604,7 +604,7 @@ L71:
 	goto L72
 L72:
 	;
-	v202 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 0, 4)))
+	v202 = *(*int32)(unsafe.Add(mBase, _consts[1545]))
 	if v202 == int32(0) {
 		goto L74
 	} else {
@@ -647,7 +647,7 @@ L78:
 	goto L77
 L79:
 	;
-	v223 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
+	v223 = *(*int32)(unsafe.Add(mBase, _consts[1559]))
 	v227 = base.AtomicRmwCmpxchg32(m, v173, int32(4), v223, v223-int32(1))
 	if v223 != v227 {
 		goto L79

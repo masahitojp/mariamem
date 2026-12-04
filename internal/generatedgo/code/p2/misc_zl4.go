@@ -216,7 +216,7 @@ func F__ZL4authP13st_plugin_vioP25st_mysql_server_auth_info(m *base.Module, l0 i
 				m.G0 = v7 + int32(80)
 				return v114
 			} else {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v25 = m.T0[v24].(func(*base.Module, int32, int32) int32)(m, l0, v7+int32(12))
 				mBase = m.M
 				v26 = m.ExcPending
@@ -229,7 +229,7 @@ func F__ZL4authP13st_plugin_vioP25st_mysql_server_auth_info(m *base.Module, l0 i
 						return v114
 					} else {
 						v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
-						v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+						v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 						v30 = m.T0[v29].(func(*base.Module, int32, int32, int32) int32)(m, l0, v27, int32(20))
 						mBase = m.M
 						v31 = m.ExcPending
@@ -241,7 +241,7 @@ func F__ZL4authP13st_plugin_vioP25st_mysql_server_auth_info(m *base.Module, l0 i
 								m.G0 = v7 + int32(80)
 								return v114
 							} else {
-								v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+								v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 								v35 = m.T0[v34].(func(*base.Module, int32, int32) int32)(m, l0, v7+int32(8))
 								mBase = m.M
 								v36 = m.ExcPending
@@ -286,7 +286,7 @@ func F__ZL4authP13st_plugin_vioP25st_mysql_server_auth_info(m *base.Module, l0 i
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 4, 4))) = v87
 																v94 = F_wc_ed25519_verify_msg(m, v60, int32(64), v54, v49, v66+int32(4), v66+int32(8))
 																mBase = m.M
-																v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 4, 4)))
+																v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v66))+4))
 																v101 = base.B2i32(v94 == v87) & base.B2i32(v97 != v87)
 															} else {
 																v101 = v43
@@ -326,18 +326,18 @@ func F__ZL4initPv(m *base.Module, l0 int32) int32 {
 	var v16 int32
 	_ = v16
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = int32(12847)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 276, 4))) = int32(12848)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 4))) = int32(12849)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(12850)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276)) = int32(12848)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12849)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12850)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749832, 0, 4))) = l0
 	v12 = int32(12851)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))) = v12
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v12
 	v16 = int32(12852)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 260, 4))) = int32(12853)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12854)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v16
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v16
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+260)) = int32(12853)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v16
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152)) = int32(12854)
 	return int32(0)
 }

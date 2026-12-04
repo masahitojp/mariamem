@@ -50,7 +50,7 @@ func F__ZN12Field_string6unpackEPhPKhS2_j(m *base.Module, l0 int32, l1 int32, l2
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = v11
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v13
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v13
 	v17 = F__ZNK10StringPack6unpackEPhPKhS2_j(m, v9+int32(8), l1, l2, l3, l4)
 	mBase = m.M
 	v20 = m.ExcPending

@@ -43,7 +43,7 @@ func F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz(m *base.Module, 
 		} else {
 			v19 = l2
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v19
+		*(*int32)(unsafe.Add(mBase, _consts[6])) = v19
 	} else {
 	}
 	v21 = int32(-1)
@@ -57,7 +57,7 @@ func F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz(m *base.Module, 
 	} else {
 		v26 = v23
 	}
-	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4)))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
 	v28 = F_vsnprintf(m, l0, l1, l3, v27)
 	mBase = m.M
 	v31 = m.ExcPending
@@ -65,14 +65,14 @@ func F__ZNSt3__219__libcpp_snprintf_lEPcmP15__locale_structPKcz(m *base.Module, 
 		return int32(0)
 	} else {
 		if v26 != 0 {
-			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4)))
+			v34 = *(*int32)(unsafe.Add(mBase, _consts[6]))
 			if v26 != 0 {
 				if v26 == int32(-1) {
 					v39 = int32(18772168)
 				} else {
 					v39 = v26
 				}
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772192, 0, 4))) = v39
+				*(*int32)(unsafe.Add(mBase, _consts[6])) = v39
 			} else {
 			}
 		} else {

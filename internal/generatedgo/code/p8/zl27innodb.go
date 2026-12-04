@@ -72,10 +72,10 @@ func F__ZL27innodb_cmp_per_index_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 			mBase = m.M
 			v33 = F___pthread_mutex_lock(m, int32(27406416))
 			mBase = m.M
-			v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 1))))
+			v34 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l3)))))
 			v36 = v34
 		}
 	}
-	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744909, 0, 1))) = uint8(base.B2i32(v36 != int32(0)))
+	*(*uint8)(unsafe.Add(mBase, _consts[1574])) = uint8(base.B2i32(v36 != int32(0)))
 	return
 }

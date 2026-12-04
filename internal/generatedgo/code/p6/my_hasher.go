@@ -11,7 +11,7 @@ func F_my_hasher_base31_hash_byte(m *base.Module, l0 int32, l1 int32) {
 	var v4 int64
 	_ = v4
 	v4 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = base.I64_extend_i32_u(l1) + v4*int64(31)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = base.I64_extend_i32_u(l1) + v4*int64(31)
 	return
 }
 func F_my_hasher_mysql5x(m *base.Module, l0 int32) {
@@ -153,13 +153,13 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 	var v191 int64
 	_ = v191
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))))
+	v9 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)))
 	if v9 != 0 {
 		v11 = v8 + int32(24)
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4)))
 		if v12 != 0 {
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4)))
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4)))
+			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8))
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4)))
 			v31 = base.I32_rotl(v13, int32(7)) + base.I32_rotl(v16, int32(1)) + base.I32_rotl(v20, int32(12)) + base.I32_rotl(v24, int32(18))
@@ -167,7 +167,7 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4)))
 			v31 = v28 + int32(374761393)
 		}
-		v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4)))
+		v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))))
 		v33 = v31 + v32
 		v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 40, 4)))
 		v36 = v34 & int32(15)
@@ -179,7 +179,7 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 			v39 = int32(4)
 			v40 = v36 - v39
 			if v40&v39 == int32(0) {
-				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4)))
+				v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+24))
 				v55 = v40
 				v56 = base.I32_rotl(v47*int32(-1028477379)+v33, int32(17)) * int32(668265263)
 				v57 = v8 + int32(28)
@@ -265,7 +265,7 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 		}
 		v161 = (int32(base.Ui32(v154)>>(uint(int32(15))%32)) ^ v154) * int32(-2048144777)
 		v166 = (int32(base.Ui32(v161)>>(uint(int32(13))%32)) ^ v161) * int32(-1028477379)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = base.I64_extend_i32_u(int32(base.Ui32(v166)>>(uint(int32(16))%32)) ^ v166)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = base.I64_extend_i32_u(int32(base.Ui32(v166)>>(uint(int32(16))%32)) ^ v166)
 	} else {
 	}
 	if v8 == int32(0) {
@@ -280,6 +280,6 @@ func F_my_hasher_xxh32_finalize(m *base.Module, l0 int32) int64 {
 	}
 	F_dlfree(m, v8)
 	mBase = m.M
-	v191 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8)))
+	v191 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
 	return v191
 }

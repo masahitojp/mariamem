@@ -62,7 +62,7 @@ func F___cxa_throw(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v5 = m.G1
 	v7 = v5 + int32(348)
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v8 + int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = v8 + int32(1)
 	v12 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(36))), 0, 4))) = v12
 	v21 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18128728), int32(0), 4)))))
@@ -87,7 +87,7 @@ func F___cxa_throw(m *base.Module, l0 int32, l1 int32, l2 int32) {
 		if v52 != 0 {
 			return
 		} else {
-			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 12, 4)))
+			v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+12))
 			F__ZSt11__terminatePFvvE(m, v53)
 			mBase = m.M
 			v55 = m.ExcPending

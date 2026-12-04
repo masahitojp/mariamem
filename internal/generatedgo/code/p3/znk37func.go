@@ -63,7 +63,7 @@ func F__ZNK37Func_handler_bit_and_dec_to_ulonglong16to_longlong_nullEP17Item_han
 		if v16 == int32(0) {
 			v19 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v19)
-			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
 			m.G0 = v8 + int32(128)
 			return
 		} else {
@@ -74,7 +74,7 @@ func F__ZNK37Func_handler_bit_and_dec_to_ulonglong16to_longlong_nullEP17Item_han
 			if v27 != 0 {
 				return
 			} else {
-				v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 84, 4)))
+				v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+84))
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 4, 4)))
 				v32 = F__ZN4VDecC2EP4Item(m, v8+int32(8), v31)
 				mBase = m.M

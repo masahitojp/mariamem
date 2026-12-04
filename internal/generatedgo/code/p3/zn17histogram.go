@@ -55,7 +55,7 @@ func F__ZN17Histogram_json_hb17point_selectivityEP5FieldP12st_key_ranged(m *base
 			if v30 != 0 {
 				v40 = float64(0)
 			} else {
-				v31 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 16, 8)))
+				v31 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v25))+16))
 				if v18 != 0 {
 					v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25-int32(16))), 0, 8)))
 					v36 = v34
@@ -65,7 +65,7 @@ func F__ZN17Histogram_json_hb17point_selectivityEP5FieldP12st_key_ranged(m *base
 				v40 = base.F64_div(base.F64_sub(v31, v36), base.F64_convert_i64_s(v26))
 			}
 		} else {
-			v31 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 16, 8)))
+			v31 = *(*float64)(unsafe.Add(mBase, uint64(uint32(v25))+16))
 			if v18 != 0 {
 				v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25-int32(16))), 0, 8)))
 				v36 = v34
@@ -109,7 +109,7 @@ func F__ZN17Histogram_json_hb9serializeEP5Field(m *base.Module, l0 int32, l1 int
 	} else {
 		v11 = l0 + int32(8)
 	}
-	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
+	v12 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 	if v8 < int32(0) {
 		v13 = v12
 	} else {

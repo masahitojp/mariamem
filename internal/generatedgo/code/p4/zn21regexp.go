@@ -34,12 +34,12 @@ func F__ZN21Regexp_processor_pcre4execEPKcmm(m *base.Module, l0 int32, l1 int32,
 			if v16 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = v7
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44)) = v7
 				return int32(0)
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = v6 - int32(-64)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 44, 4))) = v7
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44)) = v7
 			return int32(0)
 		}
 	}
@@ -100,7 +100,7 @@ func F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti(m *base.Module, l0 i
 		} else {
 			v27 = int32(8)
 		}
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v10 | v21 | v27
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v10 | v21 | v27
 		if l1 == v13 {
 			v37 = int32(0)
 		} else {
@@ -108,7 +108,7 @@ func F__ZN21Regexp_processor_pcre4initEPK15charset_info_sti(m *base.Module, l0 i
 			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18486672, 0, 4)))
 			v37 = base.B2i32(v33 != v35)
 		}
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 1))) = uint8(v37)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint8(v37)
 		return
 	}
 }
@@ -161,8 +161,8 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 	v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 1))))
 	if v4 == int32(1) {
 		v7 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 1))) = uint8(v7)
-		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+120)) = uint8(v7)
+		v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
 		F_my_free(m, v9)
 		mBase = m.M
 		v11 = m.ExcPending
@@ -180,11 +180,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
+			v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)))
 			if v18 == int32(1) {
 				v21 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))) = uint8(v21)
-				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = uint8(v21)
+				v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+80))
 				F_my_free(m, v23)
 				mBase = m.M
 				v25 = m.ExcPending
@@ -202,11 +202,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))))
+					v32 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)))
 					if v32 == int32(1) {
 						v35 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v35)
-						v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = uint8(v35)
+						v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 						F_my_free(m, v37)
 						mBase = m.M
 						v39 = m.ExcPending
@@ -224,11 +224,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 								}
 							}
 						} else {
-							v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+							v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 							if v46 == int32(1) {
 								v49 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-								v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+								v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 								F_my_free(m, v51)
 								mBase = m.M
 								v53 = m.ExcPending
@@ -253,11 +253,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 							}
 						}
 					} else {
-						v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+						v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 						if v46 == int32(1) {
 							v49 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+							v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 							F_my_free(m, v51)
 							mBase = m.M
 							v53 = m.ExcPending
@@ -283,11 +283,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))))
+				v32 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)))
 				if v32 == int32(1) {
 					v35 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v35)
-					v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = uint8(v35)
+					v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 					F_my_free(m, v37)
 					mBase = m.M
 					v39 = m.ExcPending
@@ -305,11 +305,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 							}
 						}
 					} else {
-						v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+						v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 						if v46 == int32(1) {
 							v49 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+							v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 							F_my_free(m, v51)
 							mBase = m.M
 							v53 = m.ExcPending
@@ -334,11 +334,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+					v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 					if v46 == int32(1) {
 						v49 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+						v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						F_my_free(m, v51)
 						mBase = m.M
 						v53 = m.ExcPending
@@ -365,11 +365,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))))
+		v18 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)))
 		if v18 == int32(1) {
 			v21 = int32(0)
-			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 1))) = uint8(v21)
-			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
+			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = uint8(v21)
+			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+80))
 			F_my_free(m, v23)
 			mBase = m.M
 			v25 = m.ExcPending
@@ -387,11 +387,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))))
+				v32 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)))
 				if v32 == int32(1) {
 					v35 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v35)
-					v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = uint8(v35)
+					v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 					F_my_free(m, v37)
 					mBase = m.M
 					v39 = m.ExcPending
@@ -409,11 +409,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 							}
 						}
 					} else {
-						v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+						v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 						if v46 == int32(1) {
 							v49 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+							v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 							F_my_free(m, v51)
 							mBase = m.M
 							v53 = m.ExcPending
@@ -438,11 +438,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+					v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 					if v46 == int32(1) {
 						v49 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+						v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						F_my_free(m, v51)
 						mBase = m.M
 						v53 = m.ExcPending
@@ -468,11 +468,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))))
+			v32 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)))
 			if v32 == int32(1) {
 				v35 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 1))) = uint8(v35)
-				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 56, 4)))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+72)) = uint8(v35)
+				v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 				F_my_free(m, v37)
 				mBase = m.M
 				v39 = m.ExcPending
@@ -490,11 +490,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+					v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 					if v46 == int32(1) {
 						v49 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+						v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						F_my_free(m, v51)
 						mBase = m.M
 						v53 = m.ExcPending
@@ -519,11 +519,11 @@ func F__ZN21Regexp_processor_pcreD2Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))))
+				v46 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)))
 				if v46 == int32(1) {
 					v49 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 1))) = uint8(v49)
-					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = uint8(v49)
+					v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 					F_my_free(m, v51)
 					mBase = m.M
 					v53 = m.ExcPending

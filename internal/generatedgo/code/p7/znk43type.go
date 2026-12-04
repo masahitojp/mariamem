@@ -85,8 +85,8 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 8))) = v16
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4)))
 		v19 = int64(0)
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8))) = v19
-		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 8))) = v19
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v19
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v19
 		v29 = F__ZN3LEX23create_item_ident_fieldEP3THDRK16Lex_ident_sys_stS4_S4_(m, v18, l1, v12+int32(16), v12+int32(8), v12+int32(24))
 		mBase = m.M
 		v32 = m.ExcPending
@@ -96,7 +96,7 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 			if v29 == int32(0) {
 				v100 = v4
 				m.G0 = v12 + int32(32)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 104, 4))) = v100
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+104)) = v100
 				if v100 != 0 {
 					v114 = F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition(m, l0, l1, l2)
 					mBase = m.M
@@ -110,7 +110,7 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 					return int32(1)
 				}
 			} else {
-				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
+				v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 				v37 = F_alloc_root(m, v35, int32(264))
 				mBase = m.M
 				v38 = m.ExcPending
@@ -131,7 +131,7 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 					if v37 == int32(0) {
 						v100 = v4
 						m.G0 = v12 + int32(32)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 104, 4))) = v100
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+104)) = v100
 						if v100 != 0 {
 							v114 = F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition(m, l0, l1, l2)
 							mBase = m.M
@@ -150,36 +150,36 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 						v48 = int32(1)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 96, 4))) = v48
 						v50 = int32(0)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 80, 4))) = v50
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+80)) = v50
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 112, 1))) = uint8(v48)
 						v54 = int64(0)
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 104, 8))) = v54
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 88, 4))) = v29
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v47))+104)) = v54
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+88)) = v29
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 120, 8))) = v54
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(16362360)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 84, 4))) = v47 + int32(88)
-						v64 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 68, 2))))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(16362360)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+84)) = v47 + int32(88)
+						v64 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v47))+68)))
 						v66 = v64 & int32(65531)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 68, 2))) = uint16(v66)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v47))+68)) = uint16(v66)
 						v68 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 70, 2))))
-						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 16, 8))) = int64(957777707015)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 12, 4))) = int32(18522012)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(16363304)
-						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 70, 2))) = uint16(v68)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v47))+16)) = int64(957777707015)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+12)) = int32(18522012)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(16363304)
+						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v47))+70)) = uint16(v68)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 132, 4))) = int32(18521900)
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 128, 4))) = int32(16717148)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+128)) = int32(16717148)
 						v80, v80__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v47, int32(136), v80, v80__h)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 152, 2))) = uint16(v50)
 						v86 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(16716248)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(16716248)
 						v91 = v86 * int64(21)
 						if base.I32_wrap_i64(int64(base.Ui64(v91)>>(uint(int64(32))%64))) != 0 {
 							v96 = int32(-1)
 						} else {
 							v96 = base.I32_wrap_i64(v91)
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = v96
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+4)) = v96
 						v98 = F__Z22add_virtual_expressionP3THDP4Item(m, l1, v47)
 						mBase = m.M
 						v99 = m.ExcPending
@@ -188,7 +188,7 @@ func F__ZNK43Type_handler_general_purpose_string_to_jsonI19Type_handler_stringL_
 						} else {
 							v100 = v98
 							m.G0 = v12 + int32(32)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 104, 4))) = v100
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+104)) = v100
 							if v100 != 0 {
 								v114 = F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17Column_definition(m, l0, l1, l2)
 								mBase = m.M

@@ -72,13 +72,13 @@ func F__ZN14Arg_comparator16compare_datetimeEv(m *base.Module, l0 int32) int32 {
 	if v17 != 0 {
 		return int32(0)
 	} else {
-		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4)))
 		v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 74, 1))))
 		if v20 != 0 {
 			v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 			if v42 == int32(1) {
-				v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v46 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 74, 1))) = uint8(v46)
 			} else {
@@ -95,13 +95,13 @@ func F__ZN14Arg_comparator16compare_datetimeEv(m *base.Module, l0 int32) int32 {
 			if v26 != 0 {
 				return int32(0)
 			} else {
-				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 0, 4)))
 				v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 74, 1))))
 				if v29 != 0 {
 					v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v42 == int32(1) {
-						v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v46 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 74, 1))) = uint8(v46)
 					} else {
@@ -110,7 +110,7 @@ func F__ZN14Arg_comparator16compare_datetimeEv(m *base.Module, l0 int32) int32 {
 				} else {
 					v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v30 == int32(1) {
-						v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v34 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 74, 1))) = uint8(v34)
 					} else {
@@ -216,7 +216,7 @@ func F__ZN14Arg_comparator27compare_int_signed_unsignedEv(m *base.Module, l0 int
 	if v12 != 0 {
 		return int32(0)
 	} else {
-		v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 74, 1))))
 		if v15 != 0 {
@@ -225,7 +225,7 @@ func F__ZN14Arg_comparator27compare_int_signed_unsignedEv(m *base.Module, l0 int
 			if v40 != int32(1) {
 				v46 = v39
 			} else {
-				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v44 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 74, 1))) = uint8(v44)
 				v46 = v39
@@ -242,7 +242,7 @@ func F__ZN14Arg_comparator27compare_int_signed_unsignedEv(m *base.Module, l0 int
 			if v21 != 0 {
 				return int32(0)
 			} else {
-				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+				v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 				v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 74, 1))))
 				if v24 != 0 {
@@ -251,7 +251,7 @@ func F__ZN14Arg_comparator27compare_int_signed_unsignedEv(m *base.Module, l0 int
 					if v40 != int32(1) {
 						v46 = v39
 					} else {
-						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v44 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 74, 1))) = uint8(v44)
 						v46 = v39
@@ -260,7 +260,7 @@ func F__ZN14Arg_comparator27compare_int_signed_unsignedEv(m *base.Module, l0 int
 				} else {
 					v25 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 1))))
 					if v25 == int32(1) {
-						v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
+						v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						v29 = int32(0)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 74, 1))) = uint8(v29)
 					} else {

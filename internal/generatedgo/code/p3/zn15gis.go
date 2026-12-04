@@ -31,7 +31,7 @@ func F__ZN15Gis_read_stream13set_error_msgEPKc(m *base.Module, l0 int32, l1 int3
 	if v15 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4))) = v14
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v14
 		if v12 != 0 {
 			base.MemoryCopy(m, v14, l1, v12)
 		} else {

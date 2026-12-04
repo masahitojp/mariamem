@@ -50,19 +50,19 @@ func F__ZN13sp_instr_cpop5printEP6String(m *base.Module, l0 int32, l1 int32) {
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
 			v17 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(13))), 0, 1))) = uint8(v17)
-			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
+			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
 			base.MemoryCopy(m, v24+v25, int32(8920833), int32(6))
-			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v28 + int32(5)
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v28 + int32(5)
 			v31 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))))
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
-			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
+			v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 			v35 = v33 + v34
 			v37 = F_longlong10_to_str(m, v31, v35, int32(10))
 			mBase = m.M
-			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4))) = v37 - v35 + v39
+			v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v37 - v35 + v39
 		} else {
 		}
 		return
@@ -75,7 +75,7 @@ func F__ZN13sp_instr_jump15set_destinationEjj(m *base.Module, l0 int32, l1 int32
 	_ = v4
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4)))
 	if l1 == v4 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = l2
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+40)) = l2
 	} else {
 	}
 	return

@@ -218,8 +218,8 @@ L1:
 	return v293
 L2:
 	;
-	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+	v17 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
+	v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	if (v17^v18)&int32(272401) != 0 {
 		v293 = v13
 		goto L1
@@ -228,8 +228,8 @@ L2:
 	}
 L3:
 	;
-	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
+	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 	if v22 != v23 {
 		v293 = v13
 		goto L1
@@ -238,8 +238,8 @@ L3:
 	}
 L4:
 	;
-	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4)))
-	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 4)))
+	v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28))
+	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28))
 	if v25 != v26 {
 		v293 = v13
 		goto L1
@@ -381,7 +381,7 @@ L24:
 	goto L15
 L25:
 	;
-	v90 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
+	v90 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 	if v90 == int32(0) {
 		goto L27
 	} else {
@@ -389,8 +389,8 @@ L25:
 	}
 L26:
 	;
-	v238 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4)))
-	v239 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 104, 4)))
+	v238 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104))
+	v239 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+104))
 	if v238 != v239 {
 		goto L61
 	} else {
@@ -405,9 +405,9 @@ L28:
 	goto L29
 L29:
 	;
-	v94 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
+	v94 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+72))
 	v99 = l2 - int32(-64)
-	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 72, 4)))
+	v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+72))
 	v104 = v100
 	v108 = int32(0)
 	v110 = v94
@@ -639,8 +639,8 @@ L64:
 	goto L65
 L65:
 	;
-	v244 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4)))
-	v245 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 100, 4)))
+	v244 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+100))
+	v245 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+100))
 	v246 = int32(0)
 	if v238 == v246 {
 		v270 = v246
@@ -1234,7 +1234,7 @@ func F__Z21fseg_n_reserved_pagesRK11buf_block_tPKhPjP5mtr_t(m *base.Module, l0 i
 							return v402
 						} else {
 							v104 = int32(0)
-							v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 44, 4)))
+							v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+44))
 							v111 = int32(8)
 							v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621284, 0, 4)))
 							v122 = base.B2i32(base.Ui32(v118) < base.Ui32(int32(14)))
@@ -1243,7 +1243,7 @@ func F__Z21fseg_n_reserved_pagesRK11buf_block_tPKhPjP5mtr_t(m *base.Module, l0 i
 							} else {
 								v123 = int32(64)
 							}
-							v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 8, 4)))
+							v125 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+8))
 							v131 = int32(8)
 							v137 = int32(0)
 							if base.Ui32(v118) < base.Ui32(int32(14)) {
@@ -1323,7 +1323,7 @@ func F__Z21fseg_n_reserved_pagesRK11buf_block_tPKhPjP5mtr_t(m *base.Module, l0 i
 								}
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v231 + ((int32(base.Ui32((v105^base.I32_rotr(v105, int32(16)))&int32(-16711936))>>(uint(v111)%32))^base.I32_rotr(v105, v111))*v123 + (int32(base.Ui32((v125^base.I32_rotr(v125, int32(16)))&int32(-16711936))>>(uint(v131)%32)) ^ base.I32_rotr(v125, v131)))
-							v248 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621284, 0, 4)))
+							v248 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
 							if base.Ui32(int32(14)) <= base.Ui32(v248) {
 								v252 = int32(32)
 							} else {
@@ -1400,12 +1400,12 @@ func F__Z21fseg_n_reserved_pagesRK11buf_block_tPKhPjP5mtr_t(m *base.Module, l0 i
 									v341 = v336
 								}
 							}
-							v356 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 28, 4)))
+							v356 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+28))
 							v357 = int32(16)
 							v360 = int32(-16711936)
 							v362 = int32(8)
-							v367 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 12, 4)))
-							v379 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 44, 4)))
+							v367 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+12))
+							v379 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v84))+44))
 							return (int32(base.Ui32((v356^base.I32_rotr(v356, v357))&v360)>>(uint(v362)%32))^base.I32_rotr(v356, v362)+(int32(base.Ui32((v367^base.I32_rotr(v367, v357))&v360)>>(uint(v362)%32))^base.I32_rotr(v367, v362))+(int32(base.Ui32((v379^base.I32_rotr(v379, v357))&v360)>>(uint(v362)%32))^base.I32_rotr(v379, v362)))*v123 + v341
 						}
 					}
@@ -1554,18 +1554,18 @@ func F__Z21innodb_io_slots_statsN5tpool10aio_opcodeEP23innodb_async_io_stats_t(m
 	} else {
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 112, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v22
-		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 16, 4)))
-		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 20, 4)))
-		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4)))
+		v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+16))
+		v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+20))
+		v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
 		if base.Ui32(v24) < base.Ui32(v25) {
 			v30 = v27
 		} else {
 			v30 = int32(0)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = v24 - v25 + v30
-		v33 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 96, 8)))
+		v33 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+96))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 8))) = v33
-		v35 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 104, 8)))
+		v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+104))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 8))) = v35
 		F__ZNSt3__25mutex6unlockEv(m, v19)
 		mBase = m.M
@@ -1672,17 +1672,17 @@ func F__Z21trx_undo_try_truncateP5trx_t(m *base.Module, l0 int32) {
 	v7 = v5 - int32(720)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 688, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 160, 4))) = v2
-	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8))) = int64(68719476736)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l0
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+160)) = v2
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+24)) = int64(68719476736)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = l0
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 704, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 20, 4))) = v7 + int32(32)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+20)) = v7 + int32(32)
 	v23 = v7 + int32(164)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 176, 4))) = v23
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+176)) = v23
 	v26 = v7 + int32(172)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 168, 4))) = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 164, 4))) = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 172, 4))) = v23
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+168)) = v26
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+164)) = v26
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+172)) = v23
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1532, 4)))
 	if v30 != 0 {
 		v31 = F__ZL21trx_undo_truncate_endR10trx_undo_tR5mtr_t(m, v30, v7)

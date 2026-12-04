@@ -88,7 +88,7 @@ func F__ZN35Item_func_case_abbreviation2_switch7date_opEP3THDP13st_mysql_time11d
 					v41 = v27
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4))) = v41
-				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 74, 1))) = uint8(v32)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+74)) = uint8(v32)
 				m.G0 = v10 + int32(48)
 				return v32
 			}

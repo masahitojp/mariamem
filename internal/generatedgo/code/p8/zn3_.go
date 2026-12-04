@@ -49,7 +49,7 @@ func F__ZN3_x24_58__invokeEPcPjS0_jii(m *base.Module, l0 int32, l1 int32, l2 int
 				return int32(0)
 			} else {
 				v44 = int64(0)
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622872, 0, 8))) = v44
+				*(*int64)(unsafe.Add(mBase, _consts[1300])) = v44
 				m.G0 = v9 + int32(32)
 				return int32(-1)
 			}
@@ -68,9 +68,9 @@ func F__ZN3_x24_58__invokeEPcPjS0_jii(m *base.Module, l0 int32, l1 int32, l2 int
 			if v42 != 0 {
 				return int32(0)
 			} else {
-				v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 10192, 8)))
+				v43 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+uint64(_consts[692])))
 				v44 = v43
-				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18622872, 0, 8))) = v44
+				*(*int64)(unsafe.Add(mBase, _consts[1300])) = v44
 				m.G0 = v9 + int32(32)
 				return int32(-1)
 			}

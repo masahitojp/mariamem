@@ -9,6 +9,6 @@ func F__ZN17Json_schema_logic27set_alternate_schema_choiceEP19Json_schema_keywor
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = l1
 	return
 }

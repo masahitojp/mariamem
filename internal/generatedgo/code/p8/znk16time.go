@@ -97,7 +97,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 		if v13 != int32(1969) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+			v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			if v33 == int32(2038) {
 				v36 = int32(1)
 				if v32 == v36 {
@@ -115,9 +115,9 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 					v46 = v36
 				}
 				v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-				v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-				v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-				v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+				v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+				v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 				v67 = v50
 				v68 = v45
 				v69 = v46
@@ -127,9 +127,9 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 				v73 = v49
 			} else {
 				v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-				v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-				v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-				v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+				v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+				v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+				v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 				v55 = int32(1)
 				if v33&int32(3) != 0 {
 					v67 = v54
@@ -182,7 +182,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 			if base.Ui64(v123) <= base.Ui64(int64(2147483647)) {
 				return base.I32_wrap_i64(v123)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(1264)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(1264)
 				return int32(0)
 			}
 		} else {
@@ -195,7 +195,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 				if base.Ui32(int32(30)) < base.Ui32(v23) {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(0)
 					v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
+					v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 					if v33 == int32(2038) {
 						v36 = int32(1)
 						if v32 == v36 {
@@ -213,9 +213,9 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 							v46 = v36
 						}
 						v47 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-						v48 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-						v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-						v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+						v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+						v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+						v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 						v67 = v50
 						v68 = v45
 						v69 = v46
@@ -225,9 +225,9 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 						v73 = v49
 					} else {
 						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
-						v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
-						v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
-						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+						v52 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
+						v53 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 						v55 = int32(1)
 						if v33&int32(3) != 0 {
 							v67 = v54
@@ -280,7 +280,7 @@ func F__ZNK16Time_zone_offset15TIME_to_gmt_secEPK13st_mysql_timePj(m *base.Modul
 					if base.Ui64(v123) <= base.Ui64(int64(2147483647)) {
 						return base.I32_wrap_i64(v123)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = int32(1264)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = int32(1264)
 						return int32(0)
 					}
 				} else {
@@ -510,7 +510,7 @@ func F__ZNK16Time_zone_offset15gmt_sec_to_TIMEEP13st_mysql_timel(m *base.Module,
 		}
 		break
 	}
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v78
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v78
 	v136 = v96 * int32(48)
 	v137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v136)), 16845328, 4)))
 	if v80 < v137 {
@@ -541,10 +541,10 @@ func F__ZNK16Time_zone_offset15gmt_sec_to_TIMEEP13st_mysql_timel(m *base.Module,
 	}
 	v160 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 28, 1))) = uint8(v160)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v159
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v159
 	v163 = int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 32, 4))) = v163
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4))) = v160
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4))) = v158 + v163
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+24)) = v160
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v158 + v163
 	return
 }

@@ -321,7 +321,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 				m.G0 = v16 + int32(624)
 				return v522
 			} else {
-				v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+				v36 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				v37 = m.T0[v36].(func(*base.Module, int32, int32) int32)(m, l0, v16+int32(540))
 				mBase = m.M
 				v38 = m.ExcPending
@@ -345,11 +345,11 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 							m.G0 = v16 + int32(624)
 							return v522
 						case 1:
-							v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
+							v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
 							v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 1))))
 							if v42 != 0 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = int32(1)
-								v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+								v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 								v522 = base.B2i32(v49 == int32(0))
 							} else {
 								v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
@@ -365,7 +365,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 						default:
 							v52 = int32(1)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1044, 4))) = v52
-							v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 12, 4)))
+							v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
 							if v55 == int32(0) {
 								v522 = v52
 								m.G0 = v16 + int32(624)
@@ -376,7 +376,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 									m.G0 = v16 + int32(624)
 									return v522
 								} else {
-									v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+									v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 									v64 = m.T0[v63].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18522900), int32(1))
 									mBase = m.M
 									v65 = m.ExcPending
@@ -389,7 +389,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 											return v522
 										} else {
 											v67 = int32(0)
-											v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+											v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 											v71 = m.T0[v70].(func(*base.Module, int32, int32) int32)(m, l0, v16+int32(540))
 											mBase = m.M
 											v72 = m.ExcPending
@@ -408,7 +408,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 													if v79 != 0 {
 														return int32(0)
 													} else {
-														v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 528, 4)))
+														v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+528))
 														if v80 != int32(1) {
 															v452 = v71
 															if base.Ui32(int32(512)) < base.Ui32(v452) {
@@ -416,8 +416,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																m.G0 = v16 + int32(624)
 																return v522
 															} else {
-																v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																mBase = m.M
@@ -448,7 +448,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																}
 															}
 														} else {
-															v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 536, 4)))
+															v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+536))
 															if v83 != 0 {
 																v452 = v71
 																if base.Ui32(int32(512)) < base.Ui32(v452) {
@@ -456,8 +456,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																	m.G0 = v16 + int32(624)
 																	return v522
 																} else {
-																	v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																	v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																	v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																	v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																	v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																	F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																	mBase = m.M
@@ -494,7 +494,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																	if v87 != 0 {
 																		v96 = int32(1)
 																		if v71 == v96 {
-																			v99 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
+																			v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
 																			v100 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 0, 1))))
 																			if v100 != int32(2) {
 																				v123 = v85
@@ -513,7 +513,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																							m.G0 = v16 + int32(624)
 																							return v522
 																						} else {
-																							v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																							v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																							if v172 == int32(0) {
 																								v522 = v67
 																								m.G0 = v16 + int32(624)
@@ -596,7 +596,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											v410 = base.I32_div_u_s(v398, int32(20))
 																											v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																											v415 = v408 ^ v414
-																											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																											v417 = int32(1)
 																											v424 = v405 - v417
 																											if v424 != 0 {
@@ -622,7 +622,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										v410 = base.I32_div_u_s(v398, int32(20))
 																										v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																										v415 = v408 ^ v414
-																										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																										v417 = int32(1)
 																										v424 = v405 - v417
 																										if v424 != 0 {
@@ -637,7 +637,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										break
 																									}
 																								}
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																								v441 = int32(0)
 																								if v172 <= v441 {
 																									v522 = v441
@@ -656,8 +656,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											m.G0 = v16 + int32(624)
 																											return v522
 																										} else {
-																											v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																											v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																											v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																											v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																											v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																											F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																											mBase = m.M
@@ -724,7 +724,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																									m.G0 = v16 + int32(624)
 																									return v522
 																								} else {
-																									v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																									v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																									if v172 == int32(0) {
 																										v522 = v67
 																										m.G0 = v16 + int32(624)
@@ -807,7 +807,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													v410 = base.I32_div_u_s(v398, int32(20))
 																													v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																													v415 = v408 ^ v414
-																													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																													v417 = int32(1)
 																													v424 = v405 - v417
 																													if v424 != 0 {
@@ -833,7 +833,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																												v410 = base.I32_div_u_s(v398, int32(20))
 																												v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																												v415 = v408 ^ v414
-																												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																												v417 = int32(1)
 																												v424 = v405 - v417
 																												if v424 != 0 {
@@ -848,7 +848,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																												break
 																											}
 																										}
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																										v441 = int32(0)
 																										if v172 <= v441 {
 																											v522 = v441
@@ -867,8 +867,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													m.G0 = v16 + int32(624)
 																													return v522
 																												} else {
-																													v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																													v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																													v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																													v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																													v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																													F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																													mBase = m.M
@@ -924,7 +924,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										m.G0 = v16 + int32(624)
 																										return v522
 																									} else {
-																										v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																										v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																										if v172 == int32(0) {
 																											v522 = v67
 																											m.G0 = v16 + int32(624)
@@ -1007,7 +1007,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														v410 = base.I32_div_u_s(v398, int32(20))
 																														v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																														v415 = v408 ^ v414
-																														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																														v417 = int32(1)
 																														v424 = v405 - v417
 																														if v424 != 0 {
@@ -1033,7 +1033,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													v410 = base.I32_div_u_s(v398, int32(20))
 																													v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																													v415 = v408 ^ v414
-																													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																													v417 = int32(1)
 																													v424 = v405 - v417
 																													if v424 != 0 {
@@ -1048,7 +1048,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													break
 																												}
 																											}
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																											v441 = int32(0)
 																											if v172 <= v441 {
 																												v522 = v441
@@ -1067,8 +1067,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														m.G0 = v16 + int32(624)
 																														return v522
 																													} else {
-																														v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																														v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																														v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																														v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																														v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																														F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																														mBase = m.M
@@ -1123,7 +1123,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											m.G0 = v16 + int32(624)
 																											return v522
 																										} else {
-																											v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																											v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																											if v172 == int32(0) {
 																												v522 = v67
 																												m.G0 = v16 + int32(624)
@@ -1206,7 +1206,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															v410 = base.I32_div_u_s(v398, int32(20))
 																															v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																															v415 = v408 ^ v414
-																															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																															v417 = int32(1)
 																															v424 = v405 - v417
 																															if v424 != 0 {
@@ -1232,7 +1232,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														v410 = base.I32_div_u_s(v398, int32(20))
 																														v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																														v415 = v408 ^ v414
-																														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																														v417 = int32(1)
 																														v424 = v405 - v417
 																														if v424 != 0 {
@@ -1247,7 +1247,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														break
 																													}
 																												}
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																												v441 = int32(0)
 																												if v172 <= v441 {
 																													v522 = v441
@@ -1266,8 +1266,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															m.G0 = v16 + int32(624)
 																															return v522
 																														} else {
-																															v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																															v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																															v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																															v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																															v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																															F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																															mBase = m.M
@@ -1308,7 +1308,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																					}
 																				}
 																			} else {
-																				v104 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
+																				v104 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 																				v105 = m.T0[v104].(func(*base.Module, int32, int32, int32) int32)(m, l0, int32(18971680), v87)
 																				mBase = m.M
 																				v106 = m.ExcPending
@@ -1320,7 +1320,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																						m.G0 = v16 + int32(624)
 																						return v522
 																					} else {
-																						v109 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
+																						v109 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 																						v110 = m.T0[v109].(func(*base.Module, int32, int32) int32)(m, l0, v16+int32(540))
 																						mBase = m.M
 																						v111 = m.ExcPending
@@ -1338,8 +1338,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																									m.G0 = v16 + int32(624)
 																									return v522
 																								} else {
-																									v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
-																									v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
+																									v120 = *(*int32)(unsafe.Add(mBase, _consts[129]))
+																									v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
 																									v123 = v120
 																									v124 = v114
 																									v125 = v121
@@ -1356,7 +1356,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																												m.G0 = v16 + int32(624)
 																												return v522
 																											} else {
-																												v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																												v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																												if v172 == int32(0) {
 																													v522 = v67
 																													m.G0 = v16 + int32(624)
@@ -1439,7 +1439,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																v410 = base.I32_div_u_s(v398, int32(20))
 																																v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																v415 = v408 ^ v414
-																																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																v417 = int32(1)
 																																v424 = v405 - v417
 																																if v424 != 0 {
@@ -1465,7 +1465,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															v410 = base.I32_div_u_s(v398, int32(20))
 																															v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																															v415 = v408 ^ v414
-																															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																															v417 = int32(1)
 																															v424 = v405 - v417
 																															if v424 != 0 {
@@ -1480,7 +1480,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															break
 																														}
 																													}
-																													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																													v441 = int32(0)
 																													if v172 <= v441 {
 																														v522 = v441
@@ -1499,8 +1499,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																m.G0 = v16 + int32(624)
 																																return v522
 																															} else {
-																																v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																																v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																																v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																																v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																																v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																																F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																																mBase = m.M
@@ -1567,7 +1567,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														m.G0 = v16 + int32(624)
 																														return v522
 																													} else {
-																														v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																														v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																														if v172 == int32(0) {
 																															v522 = v67
 																															m.G0 = v16 + int32(624)
@@ -1650,7 +1650,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																		v410 = base.I32_div_u_s(v398, int32(20))
 																																		v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																		v415 = v408 ^ v414
-																																		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																		v417 = int32(1)
 																																		v424 = v405 - v417
 																																		if v424 != 0 {
@@ -1676,7 +1676,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																	v410 = base.I32_div_u_s(v398, int32(20))
 																																	v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																	v415 = v408 ^ v414
-																																	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																	v417 = int32(1)
 																																	v424 = v405 - v417
 																																	if v424 != 0 {
@@ -1691,7 +1691,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																	break
 																																}
 																															}
-																															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																															*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																															v441 = int32(0)
 																															if v172 <= v441 {
 																																v522 = v441
@@ -1710,8 +1710,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																		m.G0 = v16 + int32(624)
 																																		return v522
 																																	} else {
-																																		v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																																		v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																																		v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																																		v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																																		v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																																		F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																																		mBase = m.M
@@ -1767,7 +1767,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															m.G0 = v16 + int32(624)
 																															return v522
 																														} else {
-																															v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																															v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																															if v172 == int32(0) {
 																																v522 = v67
 																																m.G0 = v16 + int32(624)
@@ -1850,7 +1850,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																			v410 = base.I32_div_u_s(v398, int32(20))
 																																			v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																			v415 = v408 ^ v414
-																																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																			v417 = int32(1)
 																																			v424 = v405 - v417
 																																			if v424 != 0 {
@@ -1876,7 +1876,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																		v410 = base.I32_div_u_s(v398, int32(20))
 																																		v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																		v415 = v408 ^ v414
-																																		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																		v417 = int32(1)
 																																		v424 = v405 - v417
 																																		if v424 != 0 {
@@ -1891,7 +1891,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																		break
 																																	}
 																																}
-																																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																																*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																																v441 = int32(0)
 																																if v172 <= v441 {
 																																	v522 = v441
@@ -1910,8 +1910,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																			m.G0 = v16 + int32(624)
 																																			return v522
 																																		} else {
-																																			v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																																			v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																																			v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																																			v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																																			v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																																			F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																																			mBase = m.M
@@ -1966,7 +1966,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																m.G0 = v16 + int32(624)
 																																return v522
 																															} else {
-																																v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																																v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																																if v172 == int32(0) {
 																																	v522 = v67
 																																	m.G0 = v16 + int32(624)
@@ -2049,7 +2049,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																				v410 = base.I32_div_u_s(v398, int32(20))
 																																				v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																				v415 = v408 ^ v414
-																																				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																				v417 = int32(1)
 																																				v424 = v405 - v417
 																																				if v424 != 0 {
@@ -2075,7 +2075,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																			v410 = base.I32_div_u_s(v398, int32(20))
 																																			v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																																			v415 = v408 ^ v414
-																																			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																																			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																																			v417 = int32(1)
 																																			v424 = v405 - v417
 																																			if v424 != 0 {
@@ -2090,7 +2090,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																			break
 																																		}
 																																	}
-																																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																																	v441 = int32(0)
 																																	if v172 <= v441 {
 																																		v522 = v441
@@ -2109,8 +2109,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																																				m.G0 = v16 + int32(624)
 																																				return v522
 																																			} else {
-																																				v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																																				v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																																				v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																																				v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																																				v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																																				F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																																				mBase = m.M
@@ -2163,8 +2163,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																				m.G0 = v16 + int32(624)
 																				return v522
 																			} else {
-																				v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18972708, 0, 4)))
-																				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
+																				v120 = *(*int32)(unsafe.Add(mBase, _consts[129]))
+																				v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
 																				v123 = v120
 																				v124 = v114
 																				v125 = v121
@@ -2181,7 +2181,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																							m.G0 = v16 + int32(624)
 																							return v522
 																						} else {
-																							v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																							v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																							if v172 == int32(0) {
 																								v522 = v67
 																								m.G0 = v16 + int32(624)
@@ -2264,7 +2264,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											v410 = base.I32_div_u_s(v398, int32(20))
 																											v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																											v415 = v408 ^ v414
-																											*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																											v417 = int32(1)
 																											v424 = v405 - v417
 																											if v424 != 0 {
@@ -2290,7 +2290,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										v410 = base.I32_div_u_s(v398, int32(20))
 																										v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																										v415 = v408 ^ v414
-																										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																										*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																										v417 = int32(1)
 																										v424 = v405 - v417
 																										if v424 != 0 {
@@ -2305,7 +2305,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										break
 																									}
 																								}
-																								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																								v441 = int32(0)
 																								if v172 <= v441 {
 																									v522 = v441
@@ -2324,8 +2324,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											m.G0 = v16 + int32(624)
 																											return v522
 																										} else {
-																											v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																											v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																											v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																											v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																											v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																											F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																											mBase = m.M
@@ -2392,7 +2392,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																									m.G0 = v16 + int32(624)
 																									return v522
 																								} else {
-																									v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																									v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																									if v172 == int32(0) {
 																										v522 = v67
 																										m.G0 = v16 + int32(624)
@@ -2475,7 +2475,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													v410 = base.I32_div_u_s(v398, int32(20))
 																													v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																													v415 = v408 ^ v414
-																													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																													v417 = int32(1)
 																													v424 = v405 - v417
 																													if v424 != 0 {
@@ -2501,7 +2501,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																												v410 = base.I32_div_u_s(v398, int32(20))
 																												v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																												v415 = v408 ^ v414
-																												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																												v417 = int32(1)
 																												v424 = v405 - v417
 																												if v424 != 0 {
@@ -2516,7 +2516,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																												break
 																											}
 																										}
-																										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																										v441 = int32(0)
 																										if v172 <= v441 {
 																											v522 = v441
@@ -2535,8 +2535,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													m.G0 = v16 + int32(624)
 																													return v522
 																												} else {
-																													v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																													v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																													v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																													v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																													v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																													F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																													mBase = m.M
@@ -2592,7 +2592,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																										m.G0 = v16 + int32(624)
 																										return v522
 																									} else {
-																										v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																										v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																										if v172 == int32(0) {
 																											v522 = v67
 																											m.G0 = v16 + int32(624)
@@ -2675,7 +2675,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														v410 = base.I32_div_u_s(v398, int32(20))
 																														v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																														v415 = v408 ^ v414
-																														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																														v417 = int32(1)
 																														v424 = v405 - v417
 																														if v424 != 0 {
@@ -2701,7 +2701,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													v410 = base.I32_div_u_s(v398, int32(20))
 																													v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																													v415 = v408 ^ v414
-																													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																													v417 = int32(1)
 																													v424 = v405 - v417
 																													if v424 != 0 {
@@ -2716,7 +2716,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																													break
 																												}
 																											}
-																											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																											v441 = int32(0)
 																											if v172 <= v441 {
 																												v522 = v441
@@ -2735,8 +2735,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														m.G0 = v16 + int32(624)
 																														return v522
 																													} else {
-																														v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																														v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																														v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																														v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																														v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																														F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																														mBase = m.M
@@ -2791,7 +2791,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																											m.G0 = v16 + int32(624)
 																											return v522
 																										} else {
-																											v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4)))
+																											v172 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 																											if v172 == int32(0) {
 																												v522 = v67
 																												m.G0 = v16 + int32(624)
@@ -2874,7 +2874,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															v410 = base.I32_div_u_s(v398, int32(20))
 																															v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																															v415 = v408 ^ v414
-																															*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																															v417 = int32(1)
 																															v424 = v405 - v417
 																															if v424 != 0 {
@@ -2900,7 +2900,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														v410 = base.I32_div_u_s(v398, int32(20))
 																														v414 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400+v410*int32(-20))), 0, 1))))
 																														v415 = v408 ^ v414
-																														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 1))) = uint8(v415)
+																														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v395)))) = uint8(v415)
 																														v417 = int32(1)
 																														v424 = v405 - v417
 																														if v424 != 0 {
@@ -2915,7 +2915,7 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																														break
 																													}
 																												}
-																												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v16 + int32(16)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540)) = v16 + int32(16)
 																												v441 = int32(0)
 																												if v172 <= v441 {
 																													v522 = v441
@@ -2934,8 +2934,8 @@ func F_auth(m *base.Module, l0 int32, l1 int32) int32 {
 																															m.G0 = v16 + int32(624)
 																															return v522
 																														} else {
-																															v464 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4)))
-																															v467 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
+																															v464 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+540))
+																															v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 																															v472 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v467)), 0, 4)))
 																															F_sha256_crypt_r(m, v464, v452-int32(1), v467+int32(4), v16+int32(576), v472)
 																															mBase = m.M
