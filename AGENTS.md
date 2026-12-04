@@ -1,7 +1,16 @@
 # AGENTS.md
 
-For project history, architectural decisions, release philosophy, and roadmap
-context, read `docs/project-status.md` before planning substantial changes.
+Start with `docs/README.md` for current guides and `docs/development.md` for
+verification and handoff. Before planning substantial changes, read
+`docs/project-status.md` to distinguish the published release, current source,
+and ongoing decisions. Check commands and claims against the current files,
+workflow or tests before using them in a handoff.
+
+`docs/history/README.md`, old release notes, reviews and benchmark reports are
+historical evidence, not current instructions or acceptance. Do not present
+old commands, runtime options or pending items as current in a handoff. For a
+historical decision or an explicitly requested reproduction, retain the
+record's source commit or tag and its original scope.
 
 Development cycle:
 
