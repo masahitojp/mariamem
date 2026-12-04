@@ -200,7 +200,7 @@
       "sha256": "3a7ffe8899bdc4f45243e35347155221cd1373d6856fa9d6bcdf2be7e26df4af"
     },
     "guest/routine_bootstrap.inc": {
-      "file": "guest/routine_bootstrap.inc",
+      "file": "guest/versions/12.3.3/frozen/guest/routine_bootstrap.inc",
       "sha256": "faecba66b2bd271b370a373317fc9f33809d539c9818d0a92f69cf434ee0d18b"
     },
     "guest/prepared_api.inc": {
