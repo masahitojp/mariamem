@@ -13,6 +13,7 @@ state and open decisions, see [Project status](../project-status.md).
 | Wasmer-era ORM consumer observations | [v0.3 acceptance](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/v03-acceptance.md) links the archived SQLAlchemy and GORM runs. For current recipes use [Go](../go.md) and [Python routing](../connection-routing.md). |
 | v0.6.2 additional wheel publication | [Historical release record](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/project-status.md#additional-062-distribution-169) |
 | Startup and Fork measurements | [Original startup lifecycle measurements](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/internals/startup-lifecycle.md#2026-11-07の試作でfreshとforkを同じ状態まで測った結果) |
+| Tested performance approaches not adopted | [Go futex and memory-growth probes](../decisions/runtime-cost-probes.md) and [buffer-pool default](../decisions/buffer-pool-default.md) |
 | Retained performance comparisons and their scope | [Retention disposition](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/project-status.md#historical-benchmark-reports-retained-2026-11-14) and the [benchmark index](../../benchmarks/README.md) |
 
 To reproduce an old observation, start from its pinned source and the inputs
