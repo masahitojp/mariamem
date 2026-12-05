@@ -73,6 +73,8 @@ jobs:
       evidence_run: ${{ steps.plan.outputs.evidence_run }}
       preview_reuse: ${{ steps.plan.outputs.preview_reuse }}
       six_target: ${{ steps.source.outputs.six_target }}
+      fixed12_version: ${{ steps.go_pair.outputs.fixed12_version }}
+      root_version: ${{ steps.go_pair.outputs.root_version }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
@@ -122,6 +124,21 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.14'
+      - id: go_pair
+        name: Read any paired stable Go release from the exact candidate
+        working-directory: candidate-source
+        env:
+          SIX_TARGET: ${{ steps.source.outputs.six_target }}
+        run: |
+          test -d release/go-series || exit 0
+          version=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
+          if test -f "release/go-series/$version.json"; then
+            test "$SIX_TARGET" = true
+            fixed=$(python scripts/go_series_release.py pair-version --target default --version "$version")
+            test -n "$fixed"
+            echo "root_version=$version" >> "$GITHUB_OUTPUT"
+            echo "fixed12_version=$fixed" >> "$GITHUB_OUTPUT"
+          fi
       - id: plan
         name: Automatically select authenticated READY reuse or full qualification
         env:
@@ -981,6 +998,32 @@ jobs:
             version=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
             python scripts/go_series_release.py published --target default --version "$version"
           fi
+
+  paired_go12_ready:
+    needs: [resolve, go_distribution_public_smoke, six_target_public_smoke, pypi_smoke]
+    if: always() && !cancelled() && inputs.operation == 'release' && needs.resolve.outputs.fixed12_version != ''
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require successful publication checks (skipped is not success)
+        env:
+          GO: ${{ needs.go_distribution_public_smoke.result }}
+          WHEELS: ${{ needs.six_target_public_smoke.result }}
+          PYPI: ${{ needs.pypi_smoke.result }}
+        run: |
+          test "$GO" = success
+          test "$WHEELS" = success
+          test "$PYPI" = success
+  paired_go12:
+    needs: [resolve, paired_go12_ready]
+    if: always() && !cancelled() && inputs.operation == 'release' && needs.paired_go12_ready.result == 'success' && needs.resolve.outputs.fixed12_version != ''
+    uses: ./.github/workflows/go-series-release.yml
+    permissions:
+      contents: write
+    with:
+      operation: release
+      candidate_ref: ${{ needs.resolve.outputs.source_sha }}
+      version: ${{ needs.resolve.outputs.fixed12_version }}
+      paired_root: ${{ needs.resolve.outputs.root_version }}
 
   pypi_verify:
     if: ${{ !inputs.additional_v062 && (inputs.operation == 'verify' && inputs.published_tag != '') }}

@@ -504,12 +504,23 @@ version. It verifies the fixed module on the supported Go platforms.
 and `mariadb12/<version>`, then checks that an external Go consumer can fetch
 and run the published module. The usual release workflow owns the root tag.
 
-For the initial fixed-series publication, publish the guest-free root first.
-Before publishing the fixed-series tag, confirm that the public Go proxy serves
-the new root at `@latest` and that its ZIP contains no guest. This prevents
-package discovery from fetching the previous root's guest on a fresh
-unversioned install. Track the first public tag and the unversioned smoke in
-[#290](https://github.com/masahitojp/mariamem/issues/290).
+To include the initial Go 12 tag in **one normal release**, first review and
+commit `release/go-series/<default-tag>.json` in the candidate, containing
+`{"mariadb12": "<explicit-stable-fixed-tag>"}`. Choose both versions before
+submission. A missing file means default only; versions are never inferred.
+The normal `release` operation authorizes both targets in the reviewed pair.
+`verify`, a PR label, and backfill do not publish a pair.
+
+After the default release and its public smoke checks succeed, Release CI calls
+the fixed-series workflow with the same source commit. Before creating any
+fixed tag it checks the public Go proxy's `@latest`, the root tag commit, and
+the guest-free ZIP from a fresh proxy-only download. A stale proxy, mismatch,
+or failed check stops the fixed publication without undoing the root release.
+The five version-pinned consumer checks remain; the paired release also tests
+`mariadb12/mariamemtest@latest` from an empty cache on Linux x86_64. For a
+partial failure, diagnose it before retrying just the fixed workflow with the
+same pair and SHA; do not rerun default publication or move an existing tag.
+See [#290](https://github.com/masahitojp/mariamem/issues/290) for first-release status.
 
 The dependency versions are pinned in the modules' `go.mod` files. Advance a
 dependency's version when its module contents change. A retry reuses a tag
