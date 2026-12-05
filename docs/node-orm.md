@@ -103,8 +103,6 @@ passed26/27 with the default timezone; its separate UTC datetime control passed.
 A complete TypeORM27-case rerun with UTC was not performed. The configuration
 fragments above are adapted examples, not separately executed application tests.
 
-See [MySQL and MariaDB dialect differences](compatibility.md#mysql-and-mariadb-dialect-differences)
-for the observed JSON and schema differences and the limits of that comparison.
 ORM CLI/migration lifecycles, full upstream suites, other versions/platforms
 and performance remain unqualified. This guide does not require runtime changes
 or permanent CI jobs.

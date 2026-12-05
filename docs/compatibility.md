@@ -13,7 +13,7 @@ For example, [MariaDB's `JSON` type](https://mariadb.com/docs/server/reference/d
 is an alias for `LONGTEXT COLLATE utf8mb4_bin`, not MySQL's binary JSON type.
 If a test requires MySQL-specific behavior, run it against MySQL itself.
 
-The following are bounded mariamem observations, not another engine comparison:
+The Umami migration and a follow-up SQL probe showed the following:
 
 - **Umami v2.20.2:** The unmodified MySQL migration `05_add_visit_id` failed
   with SQL error 1305 (`BIN_TO_UUID` not found) on both the tested mariamem
@@ -26,16 +26,6 @@ The following are bounded mariamem observations, not another engine comparison:
   expectation was calculated in Python; native MySQL 8 was not tested.
   See [the Umami report and native probes](https://github.com/masahitojp/mariamem/tree/1dbe11b9d47630b6061500e47aaafd9df6ffbb66/benchmarks/spikes/umami-dogfood)
   and [the scope decision](https://github.com/masahitojp/mariamem/issues/107#issuecomment-6639211824).
-- **Node ORMs:** In the [bounded TypeORM and MikroORM trial](https://github.com/masahitojp/mariamem/issues/99),
-  TypeORM's MySQL dialect repeatedly proposed altering an unchanged nullable
-  column. MikroORM's MySQL driver returned JSON as text rather than an object
-  and proposed changes to column defaults and a JSON check constraint. Neither
-  ORM showed those discrepancies with its MariaDB profile. There was no
-  native-server control: the documented JSON type difference does not establish
-  the cause, and these results do not establish a mariamem wire defect. TypeORM's
-  default-timezone `DATETIME` shift occurred with both dialects; treat it as
-  configuration. Use the
-  [MariaDB configuration examples](node-orm.md) for tests targeting mariamem.
 
 These observations do not add a MySQL compatibility implementation or a release
 requirement. For a new discrepancy, report the exact SQL, client dialect and
