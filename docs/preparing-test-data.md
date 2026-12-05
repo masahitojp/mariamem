@@ -134,8 +134,9 @@ baseline, and its tests have independent mutable children. There is no shared
 baseline across workers or saved baseline across runs. For example, with two
 workers and `mariamem_max_forks` set to 2, each worker can have up to two
 children of its baseline, not two shared by the whole test run. See the
-[pytest fixture options](python-reference.md#pytest-fixture-options) to set the
-cap and the capacity-wait timeout. No group markers are needed for `shadow_maria`.
+[automatic sizing example](fork-capacity.md#how-automatic-sizing-works) if you
+have not set a cap, or the [pytest fixture options](python-reference.md#pytest-fixture-options)
+to override the cap and capacity-wait timeout. No group markers are needed for `shadow_maria`.
 
 If migration or seed raises, its original error is propagated and that
 preparation chain produces no Snapshot or child. MariaDB DDL can persist before

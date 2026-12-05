@@ -78,8 +78,9 @@ Call `t.Parallel()` **before** `fixture.DB(t)`. Repeated calls for the same
 another child database.
 
 `go test -parallel` controls test scheduling. `mariamemtest.Options.MaxForks`
-controls child databases **per fixture** (default: 2), including children
-starting up or still being cleaned up. Increasing `-parallel` does not add
+controls child databases **per fixture** (omitted or `0`: **2**, not automatic),
+including children starting up or still being cleaned up. Compare the
+[Fork defaults by API](fork-capacity.md) if you also use Snapshots directly. Increasing `-parallel` does not add
 slots. Separate fixtures and packages running under `go test -p` have separate
 budgets.
 

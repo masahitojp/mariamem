@@ -64,22 +64,11 @@ with mariamem.start() as setup_db:
                     assert cur.fetchone() == (1,)
 ```
 
-Omitted `max_forks` resolves once using one quarter of detected memory at
-256 MiB per slot, with a finite CPU fallback. This is a sizing heuristic, not
-an OOM guarantee or a CPU/latency optimum; use an explicit positive integer
-when tuning concurrency. The Go host validates Linux sysinfo units and proc
-MemTotal independently, retaining the smaller valid observation; readable
-cgroup/Go limits still apply when physical readings fail. CPU fallback is only
-for no valid memory observations. Values must be built-in integers in 1..2147483647;
-zero, bools and larger values reject before capture. Each worker and each
-Snapshot owns a separate budget; their totals are not a machine-wide limit.
+Omit `max_forks` or pass `None` for automatic sizing; read `baseline.max_forks`
+to see the resolved limit. Explicit limits must be built-in integers from 1 to
+2,147,483,647; zero and booleans are rejected before capture. See the
+[Fork sizing formula and two-worker example](fork-capacity.md#how-automatic-sizing-works).
 Close each child before synchronously requesting another when capacity is full.
-
-If the container memory limit is unreadable or invisible, auto sizing can use
-host RAM and admit more children than the container can afford (for example,
-64 GiB host RAM can resolve to64 despite a hidden512 MiB container limit).
-Set an explicit cap in that environment. Independent root `Start` / `start()`
-calls are outside Snapshot caps; finite Fork defaults are not a global DB limit.
 
 `baseline.fork(timeout=30)` bounds capacity waiting in positive finite seconds
 (at most 2147483647). The equivalent constructor is
@@ -187,7 +176,7 @@ current OpenSSL3 CI environment does not cover this OpenSSL4 combination. See
 | `mariamem_options` | session | Start options; default `{}` |
 | `mariamem_server` | session | Preparation DB; consumed by successful Snapshot |
 | `mariamem_prepare` | session | None, preparation callback or `PrepareCommand` |
-| `mariamem_max_forks` | session | Child databases per worker's Snapshot; default `None` selects a finite automatic cap |
+| `mariamem_max_forks` | session | Child databases per worker's Snapshot; `None` selects [automatic sizing](fork-capacity.md#how-automatic-sizing-works) |
 | `mariamem_fork_timeout` | session | Capacity wait for a child database, not a SQL timeout; default 30 seconds, positive and finite |
 | `mariamem_snapshot` | session | Fixed baseline captured after preparation |
 | `mariamem_fork` | function | Independent mutable DB for one test |

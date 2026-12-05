@@ -59,24 +59,10 @@ if err != nil { return err }
 defer child.Close()
 ```
 
-Zero selects a finite automatic limit once at capture; explicit values1 through
-2,147,483,647 override it. Invalid values reject before consuming the source.
-The automatic budget is one quarter of the minimum observed physical RAM,
-Linux cgroup limit and Go runtime memory limit, divided by256 MiB per child;
-it falls back to a finite CPU count if memory information is unavailable.
-On Linux, validated `sysinfo(2)` totalram/mem_unit and `/proc/meminfo` MemTotal
-observations both participate in the minimum; either source may fail without
-discarding the other. Cgroup/Go memory limits still apply when physical readings
-fail. CPU fallback is used only when all memory observations are unavailable.
-`MaxForks()` returns the resolved number. This is a memory heuristic, not a
-CPU/latency optimum or OOM guarantee. Use an explicit limit for a latency-sensitive
-suite, and budget multiple baselines/processes separately.
-
-If the container memory limit is unreadable or invisible, auto sizing can use
-host RAM and admit more children than the container can afford (for example,
-64 GiB host RAM can resolve to64 despite a hidden512 MiB container limit).
-Set an explicit cap in that environment. Independent root `Start` / `start()`
-calls are outside Snapshot caps; finite Fork defaults are not a global DB limit.
+Omit `SnapshotOptions.MaxForks` or set it to `0` for automatic sizing. Read
+`prepared.MaxForks()` to see the resolved limit. Invalid values are rejected
+before consuming the source. See [Fork defaults and the sizing formula](fork-capacity.md)
+for a container example and the separate default used by the prepared-test helper.
 
 A slot counts reservation/startup, a live child and unconfirmed cleanup. Full
 capacity waits before starting another MariaDB. Go's context covers waiting and
