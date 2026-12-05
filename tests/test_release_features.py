@@ -228,7 +228,12 @@ def test_common_units_have_one_feature_owner_and_preserve_python_boundaries():
     assert model['jobs']['core_darwin']['steps'] == model['jobs']['core_ubuntu']['steps']
     assert all(any('os' in job.get('strategy', {}).get('matrix', {}) for job in value['jobs'].values())
                for name, value in called_models.items() if name not in {
-                   'additional-v062-build.yml', 'macos-native-candidate.yml', 'windows-boundary.yml', 'linux-wheel.yml'})
+                   'additional-v062-build.yml', 'macos-native-candidate.yml', 'windows-boundary.yml',
+                   'linux-wheel.yml', 'go-series-release.yml'})
+    # The Go consumer uses a runner matrix rather than the feature suites' os axis.
+    for job in ('verify', 'public_smoke'):
+        assert set(called_models['go-series-release.yml']['jobs'][job]['strategy']['matrix']['runner']) == {
+            'ubuntu-24.04', 'ubuntu-24.04-arm', 'macos-15', 'windows-2025', 'windows-11-arm'}
     native = called_models['additional-v062-build.yml']['jobs']['native']
     assert {cell['runner'] for cell in native['strategy']['matrix']['include']} == {
         'ubuntu-24.04', 'ubuntu-24.04-arm', 'windows-2025', 'windows-11-arm'}

@@ -53,6 +53,80 @@ def test_discovery_zip_guest_leak_fails_even_outside_the_dependency_graph(tmp_pa
         release.verify_cache(tmp_path, GUEST_SHA)
 
 
+def test_pair_is_bound_to_reviewed_root_and_explicit_stable_fixed_version(tmp_path, monkeypatch):
+    plan = tmp_path/'release/go-series'/f'{VERSION}.json'
+    assert release.pair_version(tmp_path, VERSION) == ''
+    plan.parent.mkdir(parents=True)
+    monkeypatch.setattr(release, 'guest_version', lambda root: '12.3.4')
+    plan.write_text('{"mariadb12":"v0.9.0"}')
+    assert release.pair_version(tmp_path, VERSION) == 'v0.9.0'
+    assert release.pair_version(tmp_path, 'v0.7.3') == ''
+    monkeypatch.setattr(release, 'guest_version', lambda root: '13.3.0')
+    with pytest.raises(ValueError, match='invalid stable'):
+        release.pair_version(tmp_path, VERSION)
+    plan.write_text('{"mariadb12":"latest"}')
+    with pytest.raises(ValueError):
+        release.pair_version(tmp_path, VERSION)
+
+
+@pytest.mark.parametrize('problem', ['', 'stale', 'proxy-sha', 'tag-sha', 'guest', 'source', 'zip-version'])
+def test_public_latest_gate(tmp_path, monkeypatch, problem):
+    import io
+    sha = '1'*40
+    source = tmp_path/'go.mod'; source.write_text('expected')
+    monkeypatch.setattr(release, 'distribution_files', lambda *a: {Path('go.mod'):source})
+    monkeypatch.setattr(release.time, 'sleep', lambda seconds: None)
+    attempts = []
+    def fetch(url, timeout):
+        assert url == f'https://proxy.golang.org/{release.MODULE}/@latest'
+        attempts.append(url)
+        return io.BytesIO(json.dumps(dict(Version='v0.7.1' if problem=='stale' or len(attempts)==1 else VERSION,
+                            Origin={'Hash':'2'*40 if problem=='proxy-sha' else sha})).encode())
+    monkeypatch.setattr(release, 'urlopen', fetch)
+    def command(args, cwd, env=None):
+        if args[0]=='git': return sha
+        if args[1]=='list':
+            assert env['GOPROXY']=='direct'; return json.dumps({'Origin':{'Hash':'2'*40 if problem=='tag-sha' else sha}})
+        assert args[1:3]==['mod','download'] and env['GOPROXY']=='https://proxy.golang.org'
+        assert not Path(env['GOMODCACHE']).exists()
+        files={'go.mod':'wrong' if problem=='source' else 'expected'}
+        if problem=='guest': files['internal/generatedgo/image.go']='wrong'
+        v='v0.7.1' if problem=='zip-version' else VERSION
+        put_zip(tmp_path,release.MODULE,v,files)
+        return json.dumps(dict(Path=release.MODULE,Version=VERSION,Zip=str(tmp_path/'cache/download'/release.MODULE/'@v'/f'{v}.zip')))
+    monkeypatch.setattr(release,'command',command)
+    if problem:
+        with pytest.raises(ValueError): release.root_latest(tmp_path, VERSION)
+    else:
+        assert release.root_latest(tmp_path, VERSION)['source_commit']==sha and len(attempts)==2
+
+
+@pytest.mark.parametrize('selected', [VERSION, 'v0.7.1'])
+def test_unversioned_fixed_consumer_must_select_planned_tag(tmp_path, monkeypatch, selected):
+    sha = 'a'*40
+    calls = []
+    def command(args, cwd, env=None):
+        calls.append(args)
+        if args[0] == 'git': return sha if args[1] == 'rev-parse' else ''
+        if args[1] == 'get':
+            assert args[-1] == release.FIXED_MODULE+'/mariamemtest@latest'
+            assert env['GOPROXY'] == release.PUBLIC_PROXY and not Path(env['GOMODCACHE']).exists()
+        if args[1:] == ['list','-m','all']: return release.FIXED_MODULE+' '+selected
+        if args[1] == 'list':
+            assert args[-1] == release.FIXED_MODULE+'@'+VERSION
+            return json.dumps({'Origin':{'Hash':sha}})
+        return ''
+    monkeypatch.setattr(release,'command',command)
+    monkeypatch.setattr(release,'verify_cache',lambda *a, **k: 'zip')
+    monkeypatch.setattr(release.subprocess,'run',lambda argv,**k: calls.append(argv))
+    if selected != VERSION:
+        with pytest.raises(ValueError,match='requested distribution'): release.smoke(ROOT,'mariadb12',VERSION,'latest')
+        assert not any(c[:2]==['go','test'] for c in calls)
+    else:
+        assert release.smoke(ROOT,'mariadb12',VERSION,'latest')['source_commit'] == sha
+        assert any(c[:2]==['go','test'] for c in calls)
+
+
 def test_fixed_release_leaves_default_tags_outside_the_transaction():
     refs = release.tag_refs(ROOT, 'mariadb12', VERSION)
     assert list(refs)[-1] == 'mariadb12/' + VERSION

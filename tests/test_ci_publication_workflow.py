@@ -83,7 +83,24 @@ def test_publication_job_gate_and_handoff():
                                  "(needs.resolve.outputs.six_target != 'true' && needs.aggregate.result == 'success'))")
     assert publication['permissions']['contents'] == 'write'
     writers = {name for name, job in jobs.items() if job.get('permissions', {}).get('contents') == 'write'}
-    assert writers == {'publication', 'additional_publication'}
+    assert writers == {'publication', 'additional_publication', 'paired_go12'}
+    pair = jobs['paired_go12']
+    assert pair['uses'] == './.github/workflows/go-series-release.yml'
+    gate = jobs['paired_go12_ready']
+    assert needs(gate) == {'resolve', 'go_distribution_public_smoke', 'six_target_public_smoke', 'pypi_smoke'}
+    assert gate['if'] == "always() && !cancelled() && inputs.operation == 'release' && needs.resolve.outputs.fixed12_version != ''"
+    step, = gate['steps']
+    assert step['env'] == {'GO': '${{ needs.go_distribution_public_smoke.result }}',
+                           'WHEELS': '${{ needs.six_target_public_smoke.result }}', 'PYPI': '${{ needs.pypi_smoke.result }}'}
+    for bad in (None, 'GO', 'WHEELS', 'PYPI'):
+        env = {key: 'skipped' if key == bad else 'success' for key in step['env']}
+        assert (subprocess.run(['bash', '-ec', step['run']], env=env).returncode == 0) == (bad is None)
+    assert needs(pair) == {'resolve', 'paired_go12_ready'}
+    assert pair['if'] == ("always() && !cancelled() && inputs.operation == 'release' && needs.paired_go12_ready.result == 'success' "
+                          "&& needs.resolve.outputs.fixed12_version != ''")
+    assert pair['with'] == {'operation': 'release', 'candidate_ref': '${{ needs.resolve.outputs.source_sha }}',
+                            'version': '${{ needs.resolve.outputs.fixed12_version }}',
+                            'paired_root': '${{ needs.resolve.outputs.root_version }}'}
     additive = jobs['additional_publication']
     assert additive['if'] == "inputs.additional_v062 && inputs.operation == 'release'"
     assert additive['environment'] == 'pypi'
@@ -192,4 +209,7 @@ def test_go_fixed_series_release_verifies_before_publishing_and_smokes_same_matr
     for name in ('verify', 'public_smoke'):
         assert set(jobs[name]['strategy']['matrix']['runner']) == expected
     scripts = '\n'.join(step.get('run', '') for step in jobs['publish']['steps'])
-    assert 'tags --target mariadb12' in scripts
+    assert scripts.index('root-latest --target default') < scripts.index('tags --target mariadb12')
+    assert 'test "$FIXED_VERSION" = "$fixed" || exit 1' in scripts
+    assert events(model)['workflow_call']['inputs']['paired_root']['required'] is True
+    assert 'latest --target mariadb12' in commands(model)

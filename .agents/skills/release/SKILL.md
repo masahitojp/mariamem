@@ -16,6 +16,11 @@ intermediate. Do not prepare Wasmer AOT/native bundles for this default path.
 Legacy runtime fallback is retired; historical reference tooling is not a supported runtime. Verify mode is publication-free and available for
 an explicitly requested exact-SHA CI audit; it does not authorize release mode.
 
+For a [reviewed Go release pair](../../../docs/releasing.md#go-mariadb-12-module),
+identify both tag names and the exact source at handoff; one normal `release`
+submission covers both. Never invent the fixed version, dispatch a second
+workflow on success, or treat candidate preparation as publication approval.
+
 Require an explicit human version, e.g. `release v0.1.0-alpha.5`. Missing version
 means stop and request it; never infer, choose, or recommend a next version.
 The request authorizes preparation, commit, push, and release workflow dispatch

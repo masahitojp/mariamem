@@ -1,5 +1,11 @@
 name: Go MariaDB 12 release
 on:
+  workflow_call:
+    inputs:
+      operation: {type: string, required: true}
+      candidate_ref: {type: string, required: true}
+      version: {type: string, required: true}
+      paired_root: {type: string, required: true}
   pull_request:
     branches: [main]
     types: [labeled]
@@ -52,6 +58,7 @@ jobs:
         shell: bash
         env:
           SOURCE_COMMIT: ${{ inputs.candidate_ref || github.event.pull_request.head.sha }}
+          PAIRED_ROOT: ${{ inputs.paired_root }}
           VERSION: ${{ inputs.version || 'v0.0.0-alpha.0' }}
         run: |
           [[ "$SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ ]]
@@ -60,6 +67,16 @@ jobs:
           python scripts/verify_generated_runtime.py
           python scripts/generate_go_series.py --series 12 --check
           python scripts/go_series_release.py "$SMOKE_MODE" --target mariadb12 --version "$VERSION"
+          if [[ "$SMOKE_MODE" == published && "$RUNNER_OS" == Linux && "$RUNNER_ARCH" == X64 ]]; then
+            # Fresh cache, unversioned package discovery, exact selected version and SQL.
+            if test -n "$PAIRED_ROOT" || test -d release/go-series; then
+              root=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
+              fixed=$(python scripts/go_series_release.py pair-version --target default --version "$root")
+              if test "$fixed" = "$VERSION"; then
+                python scripts/go_series_release.py latest --target mariadb12 --version "$VERSION"
+              fi
+            fi
+          fi
   publish:
     needs: verify
     if: github.event_name == 'workflow_dispatch' && inputs.operation == 'release'
@@ -81,6 +98,20 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.14'
+      - name: Check paired root visibility before creating any tags
+        shell: bash
+        env:
+          PAIRED_ROOT: ${{ inputs.paired_root }}
+          FIXED_VERSION: ${{ inputs.version }}
+        run: |
+          if test -n "$PAIRED_ROOT" || test -d release/go-series; then
+            root=$(python -c 'import runpy; print(runpy.run_path("python/mariamem/_version.py")["GIT_TAG"])')
+            fixed=$(python scripts/go_series_release.py pair-version --target default --version "$root")
+            if test -n "$PAIRED_ROOT" || test -n "$fixed"; then
+              test "${PAIRED_ROOT:-$root}" = "$root" && test "$FIXED_VERSION" = "$fixed" || exit 1
+              python scripts/go_series_release.py root-latest --target default --version "$root"
+            fi
+          fi
       - name: Publish dependencies and the fixed module
         env:
           SOURCE_COMMIT: ${{ inputs.candidate_ref }}
