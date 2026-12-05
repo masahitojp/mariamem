@@ -23,10 +23,14 @@ and sessions holding `LOCK TABLES ... WRITE` on persistent tables.
 `timeout` bounds the wait for in-flight SQL, handshakes and session cleanup.
 Once capture is accepted, new SQL waits and capture and cleanup run to
 completion. Forks start with empty MEMORY tables and without temporary tables.
-The source retains both. If release of the capture lock and closure of the
-internal session are both unconfirmed, the source becomes unusable and the
-capture raises `HostError` with `code="unusable"` and `closed=True`. A host
-without this capability rejects the option and leaves the source open.
+The source retains both.
+
+If capture raises `HostError` with `code="unusable"` and `closed=True`, close
+the source with `db.close()` and use a new database. Do not reuse its connections.
+This can happen during cleanup: the host could confirm neither that the global
+read lock was released nor that the internal session was closed.
+
+A host without `keep_database` support rejects the option and leaves the source open.
 
 ## Snapshot ownership and host lifetime
 
@@ -227,7 +231,7 @@ raw comma-separated `sql_mode` string (`None` keeps MariaDB's default; `""`
 clears all flags). For pytest suites, return `{"sql_mode": "..."}` from the
 `mariamem_options` fixture.
 
-- MySQL 5.6 default: `"NO_ENGINE_SUBSTITUTION"` (or `""` to clear all flags).
+- To match the MySQL 5.6 default, use `"NO_ENGINE_SUBSTITUTION"`. Use `""` only if you want **no** modes enabled.
 - MySQL 5.7 default (7 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION"`.
 - MySQL 8.0 default (6 flags): `"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"`.
 

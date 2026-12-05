@@ -23,6 +23,8 @@ a country, the query does not say which name to return. Matching modes helps
 catch this difference, but does not guarantee MySQL compatibility. See
 [SQL mode limits](docs/compatibility.md#startup-sql_mode-limits).
 
+Use mariamem for disposable test data only: it does not authenticate connection credentials.
+
 ## Installation
 
 Release CI runs the Go backend on macOS (arm64), Linux (x86_64 and arm64),
@@ -140,13 +142,15 @@ Next: [prepare migrations and seed once](docs/go.md#prepare-once-fork-independen
 | Prepare from a MariaDB dump | [Dump reader](docs/importing-dump.md) |
 | Node ORMs | [Connection settings](docs/node-orm.md) |
 
-## Before using it
+<a id="before-using-it"></a>
 
-Use mariamem for disposable test data. It runs MariaDB 12.3.4 with a bounded
-MySQL protocol profile; it does not authenticate credentials or reproduce every
-MySQL feature. Read [SQL and driver compatibility](docs/compatibility.md) when
-choosing a client. Interrupted active SQL invalidates the database; close it and
-start another. Forced reclamation of hung execution is not guaranteed.
+## Runtime limits and recovery
+
+mariamem runs MariaDB 12.3.4 and supports a subset of the MySQL protocol. When
+choosing a client, check [SQL and driver compatibility](docs/compatibility.md).
+
+If active SQL is interrupted, close the invalidated database and start another.
+Forced reclamation of hung execution is not guaranteed.
 
 Prepared baselines are process-local. Fork capacity is finite; release children
 before acquiring more and choose worker counts for your memory budget. See

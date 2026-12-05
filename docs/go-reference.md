@@ -33,10 +33,12 @@ session cleanup. Once capture is accepted, new SQL waits and the capture and
 its cleanup run to completion even if the context expires.
 
 Temporary tables and MEMORY rows stay in the source. Forks have no temporary
-tables and start with empty MEMORY tables. If capture cannot confirm either
-release of its global read lock or closure of its internal session, it makes the
-source unusable. The capture returns `ErrUnusable` with `HostError.Closed=true`.
-Existing connections may be lost. Close the unusable source with `Database.Close`.
+tables and start with empty MEMORY tables.
+
+If capture returns `ErrUnusable` with `HostError.Closed=true`, close the source
+with `Database.Close` and use a new database. Do not reuse its connections.
+This can happen during cleanup: the host could confirm neither that the global
+read lock was released nor that the internal session was closed.
 
 Adding `KeepDatabase` changes the field count of `SnapshotOptions`. Use keyed
 struct literals in external Go code.
@@ -154,6 +156,8 @@ context; causes remain unwrap-able. Startup failures return no usable DB.
 internal mechanisms.
 
 ## Startup `sql_mode`
+
+This option is on `main`; the published v0.7.1 Go module has no `Options.SQLMode` field.
 
 `Options.SQLMode` (`*string`) configures `@@GLOBAL.sql_mode` before the database
 accepts client connections:
