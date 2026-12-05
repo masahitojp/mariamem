@@ -426,6 +426,22 @@ is the input to `scripts/release_prepare.py`; there is no separate unreleased
 staging file. Keep the versioned notes and original source-bound receipts as
 history.
 
+For new notes, start with `# mariamem <tag>`, then organize changes by their
+impact on the reader, not by subsystem:
+
+- **`## New features`** — what users can do that they could not do before.
+  For example, a startup `sql_mode` option belongs here, with a link to its usage.
+- **`## Fixes and compatibility`** — when relevant, describe observable fixes,
+  changed defaults, breaking changes and any action needed to upgrade. A leak
+  fixed across repeated Start/Close cycles is a fix, not a new feature.
+- **`## Internal changes`** — changes to implementation, tooling, CI or
+  maintenance that require no change from users. For example, improved symbol
+  names in generated Go belong here, not under new features.
+
+Omit empty sections. If an internal change also affects users, describe its
+observable effect once in the user-facing section. Keep installation or asset
+information separate when needed; do not reformat published notes retroactively.
+
 Reconcile README and all current Python/Go/Live/Django/preparation/dump/Node
 guides, including example READMEs. Update package installation examples to the
 selected version, distinguish newly shipped features from previous releases,
