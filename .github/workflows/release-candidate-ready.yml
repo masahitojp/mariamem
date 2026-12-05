@@ -914,7 +914,8 @@ jobs:
 
   six_target_public_smoke:
     needs: [resolve, publication]
-    if: needs.resolve.outputs.six_target == 'true' && inputs.operation == 'release' && needs.publication.result == 'success'
+    # The unused qualification path is skipped even after a successful publication.
+    if: always() && !cancelled() && needs.resolve.outputs.six_target == 'true' && inputs.operation == 'release' && needs.resolve.result == 'success' && needs.publication.result == 'success'
     strategy:
       fail-fast: false
       matrix:
@@ -977,7 +978,7 @@ jobs:
 
   go_distribution_public_smoke:
     needs: [resolve, publication]
-    if: inputs.operation == 'release' && needs.publication.result == 'success'
+    if: always() && !cancelled() && inputs.operation == 'release' && needs.resolve.result == 'success' && needs.publication.result == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:

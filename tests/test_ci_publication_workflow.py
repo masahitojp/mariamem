@@ -67,6 +67,33 @@ elif command in ('restore-guard', 'guard'):
     if fail: assert not (tmp_path/'candidate-source/build/release/ci-ready.json').exists()
 
 
+@pytest.mark.parametrize('job', ['six_target_public_smoke', 'go_distribution_public_smoke'])
+def test_public_smoke_selection_with_skipped_ancestor(job):
+    # Run 47562998804: preview-aggregate succeeded, aggregate was skipped.
+    # Without a status check, Actions implicitly ANDs the condition with success().
+    section = load(ROOT / '.github/workflows/release-candidate-ready.yml')['jobs'][job]
+    assert needs(section) == {'resolve', 'publication'}
+    terms = section['if'].split(' && ')
+
+    def selected(operation='release', six=True, resolve='success', publication='success', cancelled=False):
+        # Only the conjunctions used by these two jobs; unknown terms fail the test.
+        checks = {'always()': True, '!cancelled()': not cancelled,
+                  "inputs.operation == 'release'": operation == 'release',
+                  "needs.resolve.outputs.six_target == 'true'": six,
+                  "needs.resolve.result == 'success'": resolve == 'success',
+                  "needs.publication.result == 'success'": publication == 'success'}
+        explicit_status = any(term in ('always()', '!cancelled()') for term in terms)
+        return all(checks[term] for term in terms) and explicit_status  # implicit success() is false here
+
+    assert selected()
+    assert selected(six=False) == (job == 'go_distribution_public_smoke')
+    assert not selected(operation='verify')
+    assert not selected(cancelled=True)
+    for result in ('skipped', 'failure', 'cancelled'):
+        assert not selected(publication=result)
+        assert not selected(resolve=result)
+
+
 def test_publication_job_gate_and_handoff():
     model = load(ROOT / '.github/workflows/release-candidate-ready.yml')
     jobs = model['jobs']
@@ -92,9 +119,11 @@ def test_publication_job_gate_and_handoff():
     step, = gate['steps']
     assert step['env'] == {'GO': '${{ needs.go_distribution_public_smoke.result }}',
                            'WHEELS': '${{ needs.six_target_public_smoke.result }}', 'PYPI': '${{ needs.pypi_smoke.result }}'}
-    for bad in (None, 'GO', 'WHEELS', 'PYPI'):
-        env = {key: 'skipped' if key == bad else 'success' for key in step['env']}
-        assert (subprocess.run(['bash', '-ec', step['run']], env=env).returncode == 0) == (bad is None)
+    passed = dict.fromkeys(step['env'], 'success')
+    assert subprocess.run(['bash', '-ec', step['run']], env=passed).returncode == 0
+    for key in passed:
+        for result in ('skipped', 'failure', 'cancelled'):
+            assert subprocess.run(['bash', '-ec', step['run']], env={**passed, key: result}).returncode != 0
     assert needs(pair) == {'resolve', 'paired_go12_ready'}
     assert pair['if'] == ("always() && !cancelled() && inputs.operation == 'release' && needs.paired_go12_ready.result == 'success' "
                           "&& needs.resolve.outputs.fixed12_version != ''")
