@@ -4,6 +4,36 @@ This page describes the current SQL and wire profile. See
 [installation](../README.md#installation) for the published package and
 [Project status](project-status.md) for differences between it and `main`.
 
+## MySQL and MariaDB dialect differences
+
+mariamem runs MariaDB and speaks a bounded MySQL client protocol. A driver
+connecting successfully does not imply MySQL 8 SQL or migration parity. If a
+test requires MySQL-specific behavior, run that test against MySQL itself.
+
+- **Umami v2.20.2:** The unmodified MySQL migration `05_add_visit_id` failed
+  with SQL error 1305 (`BIN_TO_UUID` not found) on both the tested mariamem
+  build and native MariaDB 12.3.3. A test-only function used to diagnose an
+  empty database is not a supported workaround and did not validate upgrades
+  with existing rows.
+- **128-bit binary bit operations:** A separate native MariaDB 12.3.3 probe
+  for the migration's byte-string masking returned a different result from
+  the expected bytewise calculation, with a DECIMAL truncation warning. The
+  expectation was calculated in Python; native MySQL 8 was not tested.
+  See [the Umami report and native probes](https://github.com/masahitojp/mariamem/tree/1dbe11b9d47630b6061500e47aaafd9df6ffbb66/benchmarks/spikes/umami-dogfood)
+  and [the scope decision](https://github.com/masahitojp/mariamem/issues/107#issuecomment-6639211824).
+- **Node ORMs:** In the [bounded TypeORM and MikroORM trial](https://github.com/masahitojp/mariamem/issues/99),
+  the MySQL dialects showed JSON and schema-diff discrepancies that did not
+  occur with the tested MariaDB profiles. No native-server control was run
+  for those cases, so they are not confirmed server differences or mariamem
+  wire defects. The TypeORM default-timezone `DATETIME` shift occurred with
+  both dialects; treat it as configuration. Use the
+  [MariaDB configuration examples](node-orm.md) for tests targeting mariamem.
+
+These observations do not add a MySQL compatibility implementation or a release
+requirement. For a new discrepancy, report the exact SQL, client dialect and
+versions, and whether the same SQL fails on native MariaDB. [#108](https://github.com/masahitojp/mariamem/issues/108)
+records the original inventory.
+
 ## SQL and prepared statements
 
 Stored procedures

@@ -103,9 +103,8 @@ passed26/27 with the default timezone; its separate UTC datetime control passed.
 A complete TypeORM27-case rerun with UTC was not performed. The configuration
 fragments above are adapted examples, not separately executed application tests.
 
-MySQL dialects showed JSON/check/default/schema-diff differences. These are
-recorded in [#108](https://github.com/masahitojp/mariamem/issues/108); no native
-server comparison established them as mariamem wire defects, and MySQL8 SQL
-parity is outside this work. ORM CLI/migration lifecycles, full upstream suites,
-other versions/platforms and performance remain unqualified. No additional
-runtime changes or permanent CI jobs are required by this guide.
+See [MySQL and MariaDB dialect differences](compatibility.md#mysql-and-mariadb-dialect-differences)
+for the observed JSON and schema differences and the limits of that comparison.
+ORM CLI/migration lifecycles, full upstream suites, other versions/platforms
+and performance remain unqualified. This guide does not require runtime changes
+or permanent CI jobs.
