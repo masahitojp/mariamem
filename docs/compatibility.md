@@ -27,12 +27,14 @@ The following are bounded mariamem observations, not another engine comparison:
   See [the Umami report and native probes](https://github.com/masahitojp/mariamem/tree/1dbe11b9d47630b6061500e47aaafd9df6ffbb66/benchmarks/spikes/umami-dogfood)
   and [the scope decision](https://github.com/masahitojp/mariamem/issues/107#issuecomment-6639211824).
 - **Node ORMs:** In the [bounded TypeORM and MikroORM trial](https://github.com/masahitojp/mariamem/issues/99),
-  the MySQL dialects showed JSON and schema-diff discrepancies that did not
-  occur with the tested MariaDB profiles. The documented JSON type difference
-  does not establish the cause of those ORM results: no native-server control
-  was run, and the results do not establish mariamem wire defects. The TypeORM
-  default-timezone `DATETIME` shift occurred with
-  both dialects; treat it as configuration. Use the
+  TypeORM's MySQL dialect repeatedly proposed altering an unchanged nullable
+  column. MikroORM's MySQL driver returned JSON as text rather than an object
+  and proposed changes to column defaults and a JSON check constraint. Neither
+  ORM showed those discrepancies with its MariaDB profile. There was no
+  native-server control: the documented JSON type difference does not establish
+  the cause, and these results do not establish a mariamem wire defect. TypeORM's
+  default-timezone `DATETIME` shift occurred with both dialects; treat it as
+  configuration. Use the
   [MariaDB configuration examples](node-orm.md) for tests targeting mariamem.
 
 These observations do not add a MySQL compatibility implementation or a release
@@ -51,10 +53,18 @@ but accounts and privileges are not enforced. See the
 directive, not server SQL. Python's [bounded dump reader](importing-dump.md) is
 not a general SQL-script importer or a Go dump API.
 
-Since v0.7.1, the native-wire guest uses MariaDB's own prepared statement
-handlers instead of the old Go wire implementation. Go explicit and implicit
-prepare paths and Python prepared cursors remain covered by the selected
-[Go and Python consumer checks](../scripts/check_prepared_consumers.py).
+Since [v0.7.1](../release/NOTES-v0.7.1.md), MariaDB handles prepared statements
+on the wire. The old Go handler's rejection rules are no longer the reference
+for prepared input; the comparison is with native MariaDB of the same version.
+The endpoint's [input limits](mysql-protocol.md) still apply.
+
+With `go-sql-driver/mysql`, `PrepareContext` uses server-side prepare even
+with interpolation enabled. For an ordinary parameterized `QueryContext`, the
+low-level Go `Database.DSN()` defaults to client-side interpolation. Set
+`InterpolateParams=false` to exercise implicit server-side prepare; the
+[Go fixture pools](go.md#low-level-database-lifetimes) already do this. The
+[consumer checks](../scripts/check_prepared_consumers.py) also exercise Oracle
+Connector/Python's `cursor(prepared=True)`.
 A prepared cursor is not necessarily a server-side result cursor. The
 [native-wire experiment](https://github.com/masahitojp/mariamem/issues/238#issuecomment-7076414722)
 passed the tested `COM_STMT_FETCH` and bulk execute cases with MariaDB
@@ -64,17 +74,21 @@ or cross-platform release guarantee.
 ### Connector/Python exceptions
 
 Oracle `mysql-connector-python` 26.7.0 has two accepted exceptions. The
-[native-wire qualification](https://github.com/masahitojp/mariamem/actions/runs/45341245599)
-matched the recorded reference on macOS arm64 and Ubuntu x86_64; a match does
-not turn the observed functional failures into passes:
+[native-wire candidate checks](https://github.com/masahitojp/mariamem/actions/runs/45341245599)
+on macOS arm64 and Ubuntu x86_64 matched the **recorded native MariaDB 12.3.3**
+results. The [v0.7.1 release run](https://github.com/masahitojp/mariamem/actions/runs/45850395073/job/140018807057)
+ran the same check on Ubuntu, not macOS. A match means the known failures are
+still present; it is not a functional pass or a fresh native-server comparison.
 
-- For the tested prepared CALL emitting two result sets via nextset, advancing
-  after the first set can fail and leave that connection unusable. This affects
-  pure mode in the macOS and Ubuntu checks and C/default in the recorded macOS
-  profile. It is not a claim about every `CALL` or driver.
-- macOS C/default can shorten an untyped prepared character projection of
-  A-NUL-B to A without a useful error. Typed binary columns preserve all bytes;
-  pure mode preserves that projection. This is not evidence of file corruption.
+- For a prepared `CALL` returning two result sets, the client fetched the
+  first, but `nextset()` and a subsequent `SELECT` on that connection failed.
+  This was observed in pure mode on macOS and Ubuntu, and in C/default mode on
+  macOS. It is not a claim about every `CALL` or driver.
+- In macOS C/default mode, untyped `SELECT %s` with the bytes `41 00 42`
+  returned just `A` without an error. Pure mode preserved the projection. In a
+  separate test, inserting the same bytes into a `VARBINARY` column and reading
+  them back preserved all three. The projection is not evidence of data loss
+  in storage.
 
 Separately, in the native-matched macOS C-extension prepared syntax-error
 case, the client reports `2006/HY000` although raw wire returns `1064/42000`

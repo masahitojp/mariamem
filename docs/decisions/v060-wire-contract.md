@@ -1,5 +1,9 @@
 # v0.6.0 wire-contract completion basis
 
+**Historical scope:** This decision describes the v0.6 Go wire implementation.
+For v0.7.1 and later, use the [native-wire compatibility guide](../compatibility.md#wire-scope),
+not the command and capability list below.
+
 **Subsequent disposition (2026-11-05):** The adopted 0.6.0 scope below remains the baseline. Later releases add
 placeholder credentials (0.6.1), prepared-driver fixes and bounded pipelining
 (0.6.2); see [current protocol limits](../mysql-protocol.md) and

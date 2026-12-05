@@ -9,11 +9,10 @@ same initial database. Prepare with explicit settings, commit and close the
 preparation connections, then capture a Snapshot. Keep that Snapshot open until
 all resets finish. A Live owns one stable localhost endpoint over private Forks.
 
-Live Reset changes the backing database after caller work and physical SQL
-connections are retired; it does not implement COM_RESET_CONNECTION or preserve
-physical sessions. TLS/compression, LOCAL INFILE, administrative wire commands
-and binlog/replication streaming are outside the supported endpoint profile. See the
-[wire limits and bounded reopening rule](decisions/v060-wire-contract.md).
+Live Reset replaces the backing database after physical SQL connections have
+retired. It does not send `COM_RESET_CONNECTION` or preserve client sessions;
+reconnect to the stable endpoint after Reset. For TLS, compression and other
+protocol limits, see the [current wire profile](compatibility.md#wire-scope).
 
 ## Choose the owned entry
 
