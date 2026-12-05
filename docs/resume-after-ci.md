@@ -8,18 +8,35 @@ session available. The watcher reads `session_meta` for **your explicit UUID**
 in `${CODEX_HOME:-~/.codex}/sessions`; there is no `--last`, provider fallback
 or selection based on the PR branch. Archived/cloud sessions are not supported.
 
-For example, from the checkout containing this script, preview the completed
-[PR #307 run](https://github.com/masahitojp/mariamem/actions/runs/47490941033):
+## Choose the run before the PR is merged
+
+Set `PR` to the number of your open PR and `SESSION_ID` to the UUID of the
+local Codex session **you intend to resume**. From the checkout containing this
+script, list Development checks runs associated with both that PR and its head:
 
 ```sh
-python3 scripts/resume_after_ci.py --pr 307 --run 47490941033 \
-  --sha 21761aeae00672b48145260be8247bde9194ca26 --session "$SESSION_ID"
+REPO=masahitojp/mariamem
+SHA=$(gh pr view "$PR" -R "$REPO" --json state,headRefOid \
+  --jq 'select(.state == "OPEN") | .headRefOid')
+gh api -X GET "repos/$REPO/actions/workflows/check.yml/runs" \
+  -f event=pull_request -f head_sha="${SHA:?No open PR head found}" --paginate \
+  --jq ".workflow_runs[] | select(any(.pull_requests[]; .number == $PR)) | [.id, .status, .html_url] | @tsv"
 ```
 
-Set `SESSION_ID` to the UUID of the session **you intend to resume**. For a
-running PR substitute its PR number, exact Actions run ID and 40-character
-head SHA. An already-completed run returns immediately. Otherwise the watcher
-listens to the PR check-suite stream, reads the target again after every attach
+Use the numeric PR number (not a URL). If `SHA` is empty, stop: the PR is not
+open or the lookup failed. If no row appears for a newly opened PR, wait for
+Actions to register the run and repeat the lookup. Set `RUN_ID` to the ID from
+the row you intend to watch; do not substitute the latest run on the branch.
+
+```sh
+python3 scripts/resume_after_ci.py --pr "$PR" --run "$RUN_ID" \
+  --sha "$SHA" --session "$SESSION_ID"
+```
+
+This previews the report **when CI completes**. To deliver it instead, add
+`--execute` before starting the watcher. An eligible run that has already
+completed is reported immediately. Otherwise the watcher listens to the PR
+check-suite stream, reads the target again after every attach
 (including reconnect), and maps each suite through `actions/runs?check_suite_id=…`.
 Each subscription window lasts at most two minutes. If no notification resolves
 that run, the watcher rechecks **only the specified run** on timeout and opens a
@@ -27,8 +44,13 @@ new window if needed. This covers a silent stream without a human restart.
 Stderr identifies whether startup, attachment, an event or the timeout check
 found completion. Listener errors other than the timeout are not swallowed.
 The run must match the repository, PR association, run ID and head SHA; runs
-without that PR association are not eligible. Only `completed` is actionable.
-API/authentication errors exit visibly; restart with identical arguments.
+without that PR association are not eligible. After merge, the run API can
+return `pull_requests: []` even when the PR checks page still links to the run.
+The watcher then stops with `Specified run does not match the repository, PR
+and SHA`. This is an identity check, **not a CI failure**. Inspect the run in
+GitHub for its result; retrying the same empty association will not deliver it.
+Only `completed` is actionable. API/authentication errors exit visibly; fix the
+error and restart with identical arguments.
 
 The default only prints a shell-quoted preview with cwd, provider, attempt URL,
 SHA, conclusion and prompt. To **actually resume**, add `--execute` to the same
