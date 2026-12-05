@@ -132,6 +132,20 @@ connection, as described in [abandoned responses](mysql-protocol.md#abandoned-re
 A driver that reuses a connection after refusing the file itself must expect that
 connection to be gone; MariaDB 12.3.4 behaves the same way.
 
+MySQL Connector/Python chooses an implementation at connect time. Without
+`use_pure`, its C extension is preferred and the pure Python implementation is
+the fallback. The two differ in how a locally refused file ends the connection,
+so record which one a test actually used before comparing results:
+
+```python
+conn = mysql.connector.connect(host=..., port=..., user='root', database='test')
+print(type(conn).__name__)   # CMySQLConnection or MySQLConnection
+```
+
+Both implementations were compared against MariaDB 12.3.4 for the checks above.
+They are not promises for every driver setting, and the implementation a given
+application ends up with depends on its own installed wheel.
+
 <a id="wire-scope-for-current-source-builds"></a>
 
 ### Wire scope
