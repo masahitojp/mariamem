@@ -1,7 +1,6 @@
 # Go usage
 
-Use `v0.7.1` for the published package. See [installation](../README.md#go)
-for Go requirements. Options available only on `main` are marked below.
+This guide targets `v0.8.0`. See [installation](../README.md#go) for Go requirements.
 Start with the [README test](../README.md#go), then prepare schema and seed
 once with `mariamemtest` as shown below.
 
@@ -208,14 +207,14 @@ not SQL/wire work, and adds no compatibility or performance guarantee.
 Install the published module and optional release audit files with:
 
 ```sh
-go get github.com/masahitojp/mariamem@v0.7.1
-gh release download v0.7.1 --repo masahitojp/mariamem \
-  --pattern 'SHA256SUMS' --pattern 'mariamem-0.7.1-corresponding-source.tar.gz'
+go get github.com/masahitojp/mariamem@v0.8.0
+gh release download v0.8.0 --repo masahitojp/mariamem \
+  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.0-corresponding-source.tar.gz'
 ```
 
 Runtime details belong in [architecture](architecture.md).
 See [local verification](development.md#local-verification) for scoped
-development checks and [release notes](../release/NOTES-v0.7.1.md).
+development checks and [release notes](../release/NOTES-v0.8.0.md).
 The full generated guest is not
 Go race-detector clean; focused checks do not establish general race cleanliness.
 
@@ -286,7 +285,7 @@ separate interface; this API is currently Go-only.
 
 ## Startup `sql_mode`
 
-This option is on `main` and is not available in the published v0.7.1.
+This option requires v0.8.0 or later.
 
 Set `Options.SQLMode` with `mariamem.SQLMode(...)` when a suite needs stricter
 MySQL 8.0 rules or more permissive MySQL 5.6 rules than MariaDB's default:
@@ -307,7 +306,7 @@ inheritance and rejected modes.
 ## Fixed MariaDB series source
 
 The root Go package follows the latest supported MariaDB LTS and currently
-uses MariaDB 12.3.4. On `main`, the root ZIP is guest-free; its selected guest
+uses MariaDB 12.3.4. Starting with v0.8.0, the root ZIP is guest-free; its selected guest
 comes from a versioned dependency. The root import and `mariamemtest` path
 are unchanged.
 

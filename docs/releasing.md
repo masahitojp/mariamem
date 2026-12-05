@@ -1,10 +1,10 @@
 # Releasing mariamem
 
 Use this procedure for the next human-selected release candidate. Preparing a
-candidate neither qualifies it nor authorizes publication. For what is already
-published, see the [release notes](../release/NOTES-v0.7.1.md) for `v0.7.1`
-(Python `0.7.1`); see [release evidence by version](history/README.md#published-release-evidence)
-for exact-source acceptance records.
+candidate neither qualifies it nor authorizes publication. This tree targets
+`v0.8.0` (Python `0.8.0`); see its [release notes](../release/NOTES-v0.8.0.md).
+For what has actually shipped, see [Releases](https://github.com/masahitojp/mariamem/releases)
+and [release evidence by version](history/README.md#published-release-evidence).
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
 
