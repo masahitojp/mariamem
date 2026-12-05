@@ -5,6 +5,7 @@ Unknown inputs conservatively require source checks + representative smoke.
 This selector produces an execution plan, not reusable runtime or final-artifact qualification evidence.
 """
 import argparse
+from fnmatch import fnmatchcase
 from functools import lru_cache
 import json
 import os
@@ -18,6 +19,15 @@ from check_development_docs import current_release_notes_path
 ROOT = Path(__file__).resolve().parents[1]
 V047_ARCHIVE_COMMIT = '3831bd3c9cfa82931b0ae6956ac3dbdb9ffa9d3d'
 V047_EVIDENCE_PREFIX = 'benchmarks/v047-upstream-evidence/'
+# Original tree for retired development records. Only exact deletions of blobs
+# in these reviewed groups qualify; current consumer/acceptance receipts don't.
+REVIEW_ARCHIVE_COMMIT = '541db12ce0da1d19263c0744145910179b3afdea'
+REVIEW_PREFIX = 'docs/reviews/'
+RETIRED_REVIEW_GROUPS = (
+    'macos-platform-cache-evidence', 'snapshot-owned-root-productization-evidence',
+    'v06x-prepared-p[1-4]-*', 'v06x-prepared-call-*', 'v06x-prepared-long-data-*',
+    'v06x-prepared-param-*', 'v06x-prepared-execute-evidence',
+)
 V047_RETAINED_DOCS = {
     'benchmarks/v047-product-validation.md',
     'benchmarks/v047-upstream-evidence/README.md',
@@ -157,33 +167,41 @@ PURE_TESTS = {
 
 
 @lru_cache(maxsize=8)
-def v047_archive_blobs(root):
-    """Return path -> Git blob SHA for the immutable v0.4.7 evidence archive commit."""
+def archive_blobs(root, commit, prefix):
+    """Index only the named paths at an immutable source commit."""
     actual = subprocess.check_output(
-        ['git', '-C', str(root), 'rev-parse', '--verify', V047_ARCHIVE_COMMIT + '^{commit}'],
+        ['git', '-C', str(root), 'rev-parse', '--verify', commit + '^{commit}'],
         stderr=subprocess.PIPE,
     ).decode().strip()
-    if actual != V047_ARCHIVE_COMMIT:
-        raise ValueError('v0.4.7 archive commit identity mismatch')
+    if actual != commit:
+        raise ValueError('archive commit identity mismatch')
     out = subprocess.check_output(
-        ['git', '-C', str(root), 'ls-tree', '-rz', V047_ARCHIVE_COMMIT, '--', V047_EVIDENCE_PREFIX],
+        ['git', '-C', str(root), 'ls-tree', '-rz', commit, '--', prefix],
         stderr=subprocess.PIPE,
     )
     blobs = {}
     for row in out.split(b'\0'):
         if row:
-            meta, path = row.split(b'\t', 1)
-            blobs[path.decode()] = meta.split()[2].decode()
+            meta, raw = row.split(b'\t', 1)
+            path = raw.decode()
+            if prefix == REVIEW_PREFIX:
+                group, sep, _ = path.removeprefix(prefix).partition('/')
+                if not sep or not any(fnmatchcase(group, pattern) for pattern in RETIRED_REVIEW_GROUPS):
+                    continue
+            blobs[path] = meta.split()[2].decode()
     return blobs
 
 
-def verified_v047_deletions(root, base, candidate):
-    """Return deleted paths under benchmarks/v047-upstream-evidence/ matching the fixed archive blobs."""
+def verified_archive_deletions(root, base, candidate):
+    """Only reviewed, unmodified historical inputs may take the docs-only path."""
     root_str = str(Path(root).resolve())
-    try:
-        archive = v047_archive_blobs(root_str)
-    except (ValueError, subprocess.CalledProcessError):
-        return frozenset()
+    archive = {}
+    for commit, prefix in ((V047_ARCHIVE_COMMIT, V047_EVIDENCE_PREFIX),
+                           (REVIEW_ARCHIVE_COMMIT, REVIEW_PREFIX)):
+        try:
+            archive.update(archive_blobs(root_str, commit, prefix))
+        except (ValueError, subprocess.CalledProcessError):
+            continue  # No proof for this archive; leave its paths conservative.
     proc = subprocess.run(
         ['git', 'diff', '--raw', '--no-renames', '--no-abbrev', '-z', base, candidate, '--'],
         cwd=root, check=True, capture_output=True,
@@ -204,8 +222,8 @@ def verified_v047_deletions(root, base, candidate):
         if len(parts) < 5:
             continue
         old_sha, status = parts[2], parts[4]
-        if (status == 'D' and path.startswith(V047_EVIDENCE_PREFIX)
-                and not maintained(path) and archive.get(path) == old_sha):
+        if (status == 'D' and archive.get(path) == old_sha
+                and not (path.startswith(V047_EVIDENCE_PREFIX) and maintained(path))):
             verified.add(path)
     return frozenset(verified)
 
@@ -246,7 +264,7 @@ def boundary(path, *, root=ROOT, verified_deletions=frozenset()):
     # or benchmark programs by directory or suffix.
     if path in ('README.md', 'CONTRIBUTING.md', 'AGENTS.md',
                 'benchmarks/README.md', 'benchmarks/fast-tranche-baseline.md',
-                'release/NOTES-v0.4.6-draft.md',
+                'release/NOTES-v0.4.6-draft.md', 'release/NOTES-v0.5.3.md', 'release/NOTES-v0.6.0.md',
                 'docs/reviews/v044-runtime-validation-intent.json',
                 'docs/reviews/v045-p1-evidence.json') or (path.startswith('docs/') and p.suffix == '.md'):
         return 'docs'
@@ -266,7 +284,8 @@ def select(paths, *, fallback=None, root=ROOT, verified_deletions=frozenset()):
     check_release_notes = not full and current_notes is not None and any(path == current_notes for path in paths)
     check_python_readme = not full and any(path == PYTHON_README for path in paths)
     check_v047_evidence = not full and any(
-        path in V047_RETAINED_DOCS or path in verified_deletions for path in paths
+        path in V047_RETAINED_DOCS or (path.startswith(V047_EVIDENCE_PREFIX) and path in verified_deletions)
+        for path in paths
     )
     return {'version': 1, 'check_scope': 'full' if full else ('python' if 'python' in scopes else 'docs'),
             # Linux ABI/OS acceptance accompanies full runtime changes and direct
@@ -308,7 +327,7 @@ def plan(root, candidate, base):
             proc = subprocess.run(['git', 'diff', '--name-only', '--no-renames', '-z', base, candidate, '--'],
                                   cwd=root, check=True, capture_output=True)
             paths = proc.stdout.decode('utf-8').split('\0')[:-1]
-            deletions = verified_v047_deletions(root, base, candidate)
+            deletions = verified_archive_deletions(root, base, candidate)
             result = select(paths, root=root, verified_deletions=deletions)
         except (ValueError, subprocess.CalledProcessError, UnicodeError):
             result = select([], fallback='event diff unavailable; full verification', root=root)
