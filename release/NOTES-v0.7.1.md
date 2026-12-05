@@ -4,29 +4,35 @@
 
 - **Take a snapshot and keep using the source database.** In Go, set
   `SnapshotOptions{KeepDatabase: true}`; in Python, call
-  `db.snapshot(keep_database=True)`. The source and its idle sessions remain
-  usable after capture, and Forks can be written independently. Without the
-  option, capture still consumes the source. See the [capture requirements](https://github.com/masahitojp/mariamem/blob/v0.7.1/docs/go-reference.md#keepdatabase)
+  `db.snapshot(keep_database=True)`. After a successful capture, the source
+  and its idle sessions remain usable. Later writes to the source and its
+  Forks are independent. By default, a successful capture consumes the source. See the [capture requirements](https://github.com/masahitojp/mariamem/blob/v0.7.1/docs/go-reference.md#keepdatabase)
   (`#225`, `#226`).
-- **Route existing `mysqlclient` connections to a test database.** Python
-  routing now supports `MySQLdb` and SQLAlchemy's `mysql+mysqldb` dialect
-  (`#264`).
+- **Route new connections from existing `mysqlclient` application code.**
+  With `MySQLdb` routing enabled, new connections matching the bound profile
+  go to the test database. Already-open connections are not redirected. For
+  SQLAlchemy `mysql+mysqldb`, [register the test-owned default `QueuePool` engine](https://github.com/masahitojp/mariamem/blob/v0.7.1/docs/connection-routing.md#existing-sqlalchemy-engines)
+  before application use (`#264`).
 
 ## Fixes and compatibility
 
 - The embedded database is now MariaDB **12.3.4**, up from 12.3.3 (`#227`).
 - In Go, use keyed `SnapshotOptions` literals when upgrading: adding
   `KeepDatabase` changed the number of fields (`#225`).
-- A Go `Database.Snapshot` call waiting behind another capture now returns
-  when its context is canceled or its deadline expires (`#266`). A failed
-  capture now reports its error without waiting for guest disposal; the
-  parent's Fork slot is still held until disposal completes (`#268`). Busy
-  snapshot errors now explain why capture cannot proceed (`#267`).
+- A Go `Database.Snapshot` caller waiting behind another capture can now
+  cancel its own wait or let its deadline expire. This does not cancel the
+  capture already in progress (`#266`). Busy snapshot errors now explain why
+  capture cannot proceed (`#267`).
+- If a consuming snapshot fails while its source is shutting down, the caller
+  receives the error without waiting for guest disposal. When the source is a
+  Fork, returning the error does not free its slot in the parent pool (`#268`).
 - Python callers waiting to submit a request are now woken when the managed
   host exits (`#262`).
 - Optional Python driver and SQLAlchemy dependencies now accept compatible
   version ranges instead of exact pins (`#263`).
-- The MySQL handshake now advertises `CLIENT_FOUND_ROWS` (`#230`).
+- Clients can now negotiate `CLIENT_FOUND_ROWS` in the MySQL handshake. For
+  an `UPDATE` that matches one row but leaves it unchanged, the affected-row
+  count is 1 with the flag enabled and 0 without it (`#230`).
 
 ## Internal changes
 
