@@ -1,7 +1,7 @@
 # Go usage
 
 Use `v0.7.1` for the published package. See [installation](../README.md#go)
-for Go requirements and [Project status](project-status.md) for changes on `main`.
+for Go requirements. Options available only on `main` are marked below.
 Start with the [README test](../README.md#go), then prepare schema and seed
 once with `mariamemtest` as shown below.
 

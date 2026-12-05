@@ -2,8 +2,8 @@
 
 Status: Human-approved direction for #158, 2026-11-14.
 
-Keep continuing decisions in `docs/decisions/` (ADRs), current direction in
-`docs/project-status.md`, and actionable work in its existing Issue. Once a
+Keep approved product direction and continuing decisions in `docs/decisions/`
+(ADRs), and actionable work in its existing Issue. Once a
 review has informed a decision, transfer its rationale, rejected alternatives,
 material objections, limitations and reopening conditions to the relevant ADR.
 An investigation that failed or was rejected must not become an accepted claim.

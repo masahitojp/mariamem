@@ -1,8 +1,8 @@
 # SQL, drivers and protocol compatibility
 
 This page describes the current SQL and wire profile. See
-[installation](../README.md#installation) for the published package and
-[Project status](project-status.md) for differences between it and `main`.
+[installation](../README.md#installation) for the published package. Features
+available only on `main` are marked below.
 
 ## MySQL and MariaDB dialect differences
 

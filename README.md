@@ -2,9 +2,10 @@
 
 **A real MariaDB for each test, without Docker.**
 
-Connect with an ordinary MySQL driver, commit normally, and discard the database
-when the test ends. For expensive migrations or fixtures, prepare once and give
-each test an independent database from that initial state.
+You do not need a separate MariaDB server or a Wasm runtime to run your tests.
+Connect with an ordinary MySQL driver and commit normally. Prepare schema and
+seed data once, then give each test its own database: a commit in one test does
+not change the starting data for the next.
 
 Version documented here: Python `0.7.1` / Go `v0.7.1` ([release notes](release/NOTES-v0.7.1.md)).
 
@@ -22,6 +23,12 @@ can therefore pass in tests but fail in production: if several users can share
 a country, the query does not say which name to return. Matching modes helps
 catch this difference, but does not guarantee MySQL compatibility. See
 [SQL mode limits](docs/compatibility.md#startup-sql_mode-limits).
+
+**Point your application and migrations at the test database.** Pass them the
+connection settings returned by mariamem. Starting it does not change your
+application's connection URL or redirect already-open connections. For new
+connections from supported Python drivers, [scoped routing](docs/connection-routing.md)
+is an opt-in alternative.
 
 Use mariamem for disposable test data only: it does not authenticate connection credentials.
 
@@ -47,15 +54,6 @@ Install from PyPI (macOS, Linux, or Windows):
 python -m pip install 'mariamem[test]==0.7.1'
 ```
 
-On Ubuntu 24.04 x86_64, you can also download and install the Ubuntu-specific
-wheel from GitHub Release:
-
-```sh
-gh release download v0.7.1 --repo masahitojp/mariamem \
-  --pattern 'mariamem-0.7.1-py3-none-linux_x86_64.whl'
-python -m pip install './mariamem-0.7.1-py3-none-linux_x86_64.whl[test]'
-```
-
 For library use without pytest tools, omit the `[test]` extra.
 
 Save this as `test_database.py`:
@@ -73,7 +71,18 @@ def test_query(mariamem_connection_info):
 
 Run `python -m pytest test_database.py`. The fixture owns an independent database
 for the test; the `with` block closes its SQL connection before fixture cleanup.
-Next: [prepare migrations and seed once](docs/python.md#pytest-fixtures).
+See the [pytest fixture guide](docs/python.md#pytest-fixtures) for other fixtures.
+
+<details>
+<summary>Alternative to PyPI: Ubuntu 24.04 x86_64 wheel from GitHub Releases</summary>
+
+```sh
+gh release download v0.7.1 --repo masahitojp/mariamem \
+  --pattern 'mariamem-0.7.1-py3-none-linux_x86_64.whl'
+python -m pip install './mariamem-0.7.1-py3-none-linux_x86_64.whl[test]'
+```
+
+</details>
 
 ### Go
 
@@ -134,9 +143,9 @@ Next: [prepare migrations and seed once](docs/go.md#prepare-once-fork-independen
 
 | What you need | Guide |
 | --- | --- |
-| Python preparation and parallel tests | [Python](docs/python.md) |
-| Go preparation and parallel tests | [Go](docs/go.md) |
-| Existing Python application connections | [Opt-in routing](docs/connection-routing.md) |
+| pytest: run migrations and seed once per worker; give each test an independent database | [Preparation recipe](docs/preparing-test-data.md) |
+| Go: prepare once per `mariamemtest` fixture in each test package process; give each test its own pool and database | [Prepared Go tests](docs/go-prepared-fixture.md) |
+| Route new connections from existing Python application code | [Opt-in routing](docs/connection-routing.md) |
 | Django | [Ordinary runner](docs/django-testing.md) · [Prepared classes and xdist](docs/django-prepared.md) |
 | Browser / HTTP E2E | [Owned entries](docs/examples/e2e_owned/README.md) |
 | Prepare from a MariaDB dump | [Dump reader](docs/importing-dump.md) |
@@ -158,7 +167,7 @@ before acquiring more and choose worker counts for your memory budget. See
 including failure paths that require a fresh lineage.
 
 [Documentation](docs/README.md) · [Current architecture](docs/architecture.md) ·
-[Project status](docs/project-status.md) · [History](docs/history/README.md).
+[Issues](https://github.com/masahitojp/mariamem/issues) · [Milestones](https://github.com/masahitojp/mariamem/milestones) · [History](docs/history/README.md).
 
 <details>
 <summary>Release audit files</summary>

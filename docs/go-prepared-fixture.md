@@ -104,8 +104,8 @@ suite on failed setup, preserves a nonzero suite exit code and changes a zero
 exit to1 when final cleanup fails. It does not retry failed work.
 
 The bounded helper is adopted on main. Its [acceptance review](reviews/v06x-go-fixture-acceptance-review.md)
-and [project status](project-status.md) retain both-host runtime/installed-consumer
-proof and original source identities. Controlled backend failures do not prove
+records the runtime and installed-consumer checks on both hosts and the exact
+source tested. Controlled backend failures do not prove
 every engine-internal fault, and the documented budgets are not a throughput,
 peak-resource or cold-setup guarantee. The older
 [implementation record](reviews/v06x-go-fixture-implementation.md) preserves the

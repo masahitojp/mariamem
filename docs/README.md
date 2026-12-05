@@ -1,9 +1,13 @@
 # Documentation
 
 For installation, start with the [repository README](../README.md#installation).
-[Project status](project-status.md) separates the published release from
-changes on `main`. [Published release notes](https://github.com/masahitojp/mariamem/releases)
-are versioned; [History](history/README.md) indexes older records.
+Use [Releases](https://github.com/masahitojp/mariamem/releases) for what shipped,
+[Issues](https://github.com/masahitojp/mariamem/issues) for open work (including
+work without a milestone), and [Milestones](https://github.com/masahitojp/mariamem/milestones)
+for release planning. To see what landed but has not shipped, compare the
+last published tag with `main` rather than relying on Issue state.
+[Decisions](decisions/README.md) explain product policy;
+[History](history/README.md) indexes version-specific evidence.
 
 ## User guides
 

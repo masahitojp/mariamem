@@ -8,7 +8,8 @@ description: Prepare, budget, finalize and clean disposable mariamem experiment 
 > Preserve knowledge, not workspace state. Keep evidence, not build residue.
 > Experiment workspaces are disposable by default. Cache is disposable.
 
-Read `AGENTS.md`, `docs/project-status.md` and [the workspace workflow](../../../docs/experiment-workspace.md).
+Read `AGENTS.md` and [the workspace workflow](../../../docs/experiment-workspace.md).
+Use the owning Issue or approved task for the experiment scope.
 Architecture and product decisions remain human/model work. This skill performs
 storage mechanics within the task's authorized scope; it never starts a new
 experiment merely to clean storage.

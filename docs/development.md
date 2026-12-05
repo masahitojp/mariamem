@@ -23,8 +23,8 @@ replacing them with a demand for universal safety proof.
 
 Track actionable work in GitHub Issues, grouped by the intended release
 milestone (for example, [v0.6.0](https://github.com/masahitojp/mariamem/milestone/1)).
-Issues own checklists and acceptance evidence; [project status](project-status.md#current-work-tracking)
-retains approved scope and decisions. Keep reference-only accepted limitations
+Issues own checklists and acceptance evidence. Use [Milestones](https://github.com/masahitojp/mariamem/milestones)
+for release scope and [ADRs](decisions/README.md) for continuing decisions. Keep reference-only accepted limitations
 without a release milestone unless work on them is explicitly scheduled.
 
 ## Preparing a PR for review
@@ -189,8 +189,8 @@ together so the new route does not inherit unrelated unfinished campaigns.
 The parent issue opening owns the current actionable summary: outcome, decision,
 selected approach, confirmed results, remaining work/dependencies and exit
 conditions. Replace obsolete present-tense statements; link dated history and
-evidence below. Keep approved product direction in `docs/project-status.md` and
-decision documents, linking them instead of duplicating long narratives.
+evidence below. Record approved product direction in the relevant ADR and link
+it from the Issue rather than duplicating the decision or its progress.
 
 At completion, check whether value was assessed before implementation, whether
 unplanned experiments accumulated, and whether the issue opening alone explains
@@ -233,7 +233,7 @@ the report afterward. Keep these as author checks, not mandatory opening fields:
 
 Before submitting, check that the opening makes the approval/rejection clear,
 any objection helps that decision, and links lead to the evidence and its limits.
-Record approved product direction in current decision/status documents; preserve
+Record approved product direction in the relevant ADR; preserve
 historical reviews. Format examples do not supersede active technical decisions.
 
 ## Git source identity
@@ -909,7 +909,7 @@ second current runtime. See [benchmark notes](../benchmarks/README.md).
 Use independent experiment branches/worktrees and explicit disk/resource guards.
 Preserve needed compact JSON/CSV and checksums, and transfer final decisions to ADRs; dispose owned temp/build
 outputs after finalization. Confirm shared-cache inactivity, preserve unique evidence, then delete
-recreatable caches; regeneration cost is not a KEEP reason. See [workspace cleanup](experiment-workspace.md) and [project status](project-status.md).
+recreatable caches; regeneration cost is not a KEEP reason. See [workspace cleanup](experiment-workspace.md).
 
 ### Compact CI receipts
 

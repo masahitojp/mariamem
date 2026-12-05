@@ -1,9 +1,9 @@
 # AGENTS.md
 
 Start with `docs/README.md` for current guides and `docs/development.md` for
-verification and handoff. Before planning substantial changes, read
-`docs/project-status.md` to distinguish the published release, current source,
-and ongoing decisions. Check commands and claims against the current files,
+verification and handoff. Before planning substantial changes, read the owning
+Issue and relevant ADRs in `docs/decisions/`. Distinguish published releases
+from changes on `main` by comparing with the published tag. Check commands and claims against the current files,
 workflow or tests before using them in a handoff.
 
 `docs/history/README.md`, old release notes, reviews and benchmark reports are
@@ -69,8 +69,8 @@ conditions afterward. Keep candidate adoption separate from later release approv
 Use no fixed length: the opening must explain what to decide, why, and the main
 concern. Codex recommends; the Human decides and explores the evidence as PO.
 Use the scalable format in `docs/development.md#human-review-recommendations`.
-Keep approved product direction in `docs/project-status.md` and continuing
-decisions in `docs/decisions/`. After transferring decision-relevant facts, delete
+Keep approved product direction in `docs/decisions/` and track open work in
+Issues and Milestones. Do not maintain a second progress list in the docs. After transferring decision-relevant facts, delete
 obsolete reviews and raw evidence under `docs/decisions/evidence-retention.md`.
 Retained historical records keep their original evidence and decision context.
 Milestone/gate reviews follow the repository `review` skill

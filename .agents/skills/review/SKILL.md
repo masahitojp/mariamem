@@ -28,7 +28,7 @@ The Human provides:
 - candidate and base commit as full 40-character SHAs;
 - the branch / evidence location the artifact points at;
 - the one decision to make now, and what is explicitly *not* being decided;
-- the cross-check list: prior review sections, decision documents, status docs.
+- the cross-check list: prior review sections, relevant ADRs and the owning Issue.
 
 ## Fix the reviewed object first
 
@@ -104,5 +104,5 @@ Follow the Human Review format:
 - poll, wait for, or supervise CI the Human submitted; the Human reports results;
 - change code, tests, branches or evidence unless this task asked for it;
 - treat the review as integration, qualification or release approval;
-- edit historical reviews; keep new decisions in current status/decision docs;
+- edit historical reviews; keep continuing decisions in ADRs and track follow-up in Issues;
 - repeat the artifact's own rationale back as if it were evidence.

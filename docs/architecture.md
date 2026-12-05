@@ -1,8 +1,8 @@
 # Current mariamem architecture
 
-This page describes the current source tree. See [Project status](project-status.md)
-for the difference between the published release and `main`, and
-[History](history/README.md) for the original v0.4 migration and other past
+This page describes the current source tree, not necessarily the
+[published release](https://github.com/masahitojp/mariamem/releases).
+See [History](history/README.md) for the original v0.4 migration and other past
 runtime designs.
 
 ## Execution and distribution
