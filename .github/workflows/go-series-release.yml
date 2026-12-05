@@ -27,9 +27,99 @@ on:
 permissions:
   contents: read
 
+# One-off recovery only. All product and smoke code is from the published commit.
+env:
+  SOURCE: 9d84ec1148bdcac067e3a7cec44f65eae648952c
+  ORIGINAL_RUN: '47562998804'
+  RECEIPT_SHA256: 9d3f2b9c001ac6cc541ae7c5390402c7a12db2a6a342cedb87b9c5bad25d45da
+
 jobs:
+  publication_basis:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/recovery/v080-paired-smoke' && inputs.operation == 'release' && inputs.version == 'v0.8.0' && inputs.candidate_ref == '9d84ec1148bdcac067e3a7cec44f65eae648952c'
+    permissions: {actions: read, contents: read}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Authenticate original publication and PyPI smoke (attempt 1)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ORIGINAL_RUN" | jq -e --arg sha "$SOURCE" '.head_sha == $sha and .head_branch == "main" and .event == "workflow_dispatch" and .path == ".github/workflows/release-candidate-ready.yml" and .run_attempt == 1 and .status == "completed"'
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/runs/$ORIGINAL_RUN/attempts/1/jobs?per_page=100" | jq -e '[.[].jobs[] | select(.name == "publication" or .name == "pypi_publication" or .name == "pypi_smoke") | select(.conclusion == "success") | .name] | sort == ["publication", "pypi_publication", "pypi_smoke"]'
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15950587426" | jq -e --arg sha "$SOURCE" --argjson run "$ORIGINAL_RUN" '.workflow_run.id == $run and .workflow_run.head_sha == $sha and .expired == false and .name == ("release-publication-" + $sha) and .digest == "sha256:69eb0c27a19ae6a990e77322c6e8e3c23f6f9839cc685048b18e5c990d40f500"'
+
+  root_go:
+    needs: publication_basis
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ env.SOURCE }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+      - run: python scripts/go_series_release.py published --target default --version v0.8.0
+
+  root_wheels:
+    needs: publication_basis
+    permissions: {actions: read, contents: read}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {platform: darwin-arm64, runner: macos-15, python: arm64}
+          - {platform: ubuntu24.04-x86_64, runner: ubuntu-24.04, python: x64}
+          - {platform: linux-x86_64, runner: ubuntu-24.04, python: x64}
+          - {platform: linux-aarch64, runner: ubuntu-24.04-arm, python: arm64}
+          - {platform: windows-x86_64, runner: windows-2025, python: x64}
+          - {platform: windows-arm64, runner: windows-11-arm, python: arm64}
+    runs-on: ${{ matrix.runner }}
+    concurrency:
+      group: ${{ startsWith(matrix.platform, 'windows-') && 'release-candidate-windows' || (matrix.platform == 'darwin-arm64' && 'release-candidate-macos' || format('release-public-smoke-{0}-{1}', github.run_id, matrix.platform)) }}
+      queue: max
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ env.SOURCE }}
+          path: candidate-source
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        if: matrix.platform == 'ubuntu24.04-x86_64'
+        with:
+          go-version: 1.26.11
+          cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.14'
+          architecture: ${{ matrix.python }}
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          artifact-ids: '15950587426'
+          run-id: ${{ env.ORIGINAL_RUN }}
+          github-token: ${{ github.token }}
+          path: publication-input
+          merge-multiple: true
+      - name: Install and smoke the exact accepted public wheel
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ matrix.platform }}
+        run: |
+          python -c 'import hashlib,os,pathlib; assert hashlib.sha256(pathlib.Path("publication-input/ci-publication.json").read_bytes()).hexdigest() == os.environ["RECEIPT_SHA256"]'
+          args=(--publication publication-input/ci-publication.json --target "$TARGET" --source "$SOURCE" --repository "$GITHUB_REPOSITORY")
+          if [ "$TARGET" = ubuntu24.04-x86_64 ]; then args+=(--go-source "$PWD/candidate-source"); fi
+          python candidate-source/scripts/six_target_public_smoke.py "${args[@]}"
+
   verify:
-    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'verification'
+    needs: [root_go, root_wheels]
+    if: ${{ !cancelled() && needs.root_go.result == 'success' && needs.root_wheels.result == 'success' }}
     env:
       SMOKE_MODE: candidate
     strategy:
