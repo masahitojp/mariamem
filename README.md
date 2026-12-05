@@ -167,7 +167,7 @@ before acquiring more and choose worker counts for your memory budget. See
 including failure paths that require a fresh lineage.
 
 [Documentation](docs/README.md) · [Current architecture](docs/architecture.md) ·
-[Project status](docs/project-status.md) · [History](docs/history/README.md).
+[Issues](https://github.com/masahitojp/mariamem/issues) · [Milestones](https://github.com/masahitojp/mariamem/milestones) · [History](docs/history/README.md).
 
 <details>
 <summary>Release audit files</summary>

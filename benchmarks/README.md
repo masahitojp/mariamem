@@ -35,7 +35,7 @@ corresponding-source input is removed by the module boundary.
   observations, including small-workload increases; not a current-main comparison.
 - [Historical parallel application suite](parallel-modelcase.md) and
   [shared-read follow-up](shared-read-modelcase.md): separate same-host cohorts,
-  compact samples and pinned raw archives. [Current disposition](../docs/project-status.md#historical-benchmark-reports-retained-2026-11-14).
+  compact samples and pinned raw archives. [Historical retention decision](https://github.com/masahitojp/mariamem/blob/dc737171231875bf70d24cd3e0461c0233b4b2a6/docs/project-status.md#historical-benchmark-reports-retained-2026-11-14).
 
 - [Timer product candidate versus main](timer-product/README.md): single-Mac
   Go Pipe paired Fresh/Fork and P4/P8 shop70 results; startup improves,
@@ -472,8 +472,8 @@ separate Start observation; it must not replace prepared scaling.
 Normal acceptance and focused handwritten/runtime race tests precede measurement.
 The full generated guest is not Go race-detector clean; the documented v0.4 scope
 retains the diagnostic/evidence without suppression. The
-[current roadmap](../docs/project-status.md) owns the v0.4.2 memory-contract gate,
-v0.4.3 product comparison and v0.5 guest/toolchain race-census follow-up. The full
+v0.4.2 memory-contract gate, v0.4.3 product comparison and v0.5 guest/toolchain
+race census were follow-ups at the time; see the [shared-memory evidence limits](../docs/decisions/shared-memory-evidence-limits.md) for the retained decision. The full
 race diagnostic is not a v0.4 release gate; observed races are not called harmless.
 
 ## v0.4.3 closeout

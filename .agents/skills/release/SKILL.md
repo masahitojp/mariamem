@@ -5,8 +5,9 @@ description: Prepare and submit a mariamem release when the human explicitly req
 
 # Release mariamem
 
-Read `AGENTS.md`, `docs/project-status.md`, and `docs/releasing.md` from the
-repository root. They own release policy; this skill only prepares and hands off.
+Read `AGENTS.md` and `docs/releasing.md` from the repository root. They own
+release policy; this skill only prepares and hands off. Use the release Issue
+for candidate-specific scope, not as authorization to publish.
 
 The current normal contract is `generated-go-v1`: ordinary direct-linked Go
 source/module, macOS arm64 and Ubuntu24.04 x86_64 host-only wheels, common GPL

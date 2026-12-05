@@ -1,8 +1,15 @@
 # History
 
 This is the index for historical decisions and evidence, not an installation or
-release guide. For those, start at [Documentation](../README.md). For release
-state and open decisions, see [Project status](../project-status.md).
+release guide. For those, start at [Documentation](../README.md). Open work is
+tracked in [Issues](https://github.com/masahitojp/mariamem/issues).
+
+## Published release evidence
+
+- [v0.7.1 publication record](release-v0.7.1.md): source commit, tag object, Release CI and published wheels.
+- For other versions, start with the [published tag and assets](https://github.com/masahitojp/mariamem/releases).
+
+## Earlier records
 
 | Looking for | Historical record |
 | --- | --- |

@@ -3,7 +3,8 @@
 Use this procedure for the next human-selected release candidate. Preparing a
 candidate neither qualifies it nor authorizes publication. For what is already
 published, see the [release notes](../release/NOTES-v0.7.1.md) for `v0.7.1`
-(Python `0.7.1`) and [its acceptance record](project-status.md#current-published-release).
+(Python `0.7.1`); see [release evidence by version](history/README.md#published-release-evidence)
+for exact-source acceptance records.
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
 
@@ -47,8 +48,8 @@ Stable releases use `STAGE = ""`, `SERIAL = 0` and tracked
 Update current README/Go/Python/releasing examples with the derived version.
 `check_version.py` rejects stale examples/metadata; historical evidence is not
 rewritten. PyPI publication uses the Trusted Publisher for `masahitojp/mariamem`,
-`release-candidate-ready.yml`, environment `pypi`. The published version and its
-smoke results are in [Project status](project-status.md#current-published-release);
+`release-candidate-ready.yml`, environment `pypi`. See the
+[publication record for v0.7.1](history/release-v0.7.1.md) for its smoke result;
 the initial backfill history is not a prerequisite for normal releases.
 
 ## PyPI publication and existing-release backfill

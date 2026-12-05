@@ -8,8 +8,8 @@ Published Python wheels cover macOS 15+ arm64, Linux x86_64/aarch64 with
 glibc 2.28+ or musl 1.2+, and Windows build 22000+ x86_64/arm64.
 Python 3.11+ is the package minimum, not an exhaustive tested-version matrix.
 See [installation](../README.md#installation) for pip commands and
-[Project status](project-status.md#current-published-release) for the published
-version and its acceptance evidence. A CPU, OS/libc minimum or manifest mismatch
+[published release evidence](history/README.md#published-release-evidence) for
+version-specific acceptance records. A CPU, OS/libc minimum or manifest mismatch
 raises an artifact/platform error before host use; install the matching wheel
 rather than copying a host from another platform.
 
@@ -97,8 +97,8 @@ retry the responsible owner's cleanup. Normal late disposal alone does not
 automatically reopen admission. Supplied pytest/E2E/Django entries now forward
 their settings. Finite admission shipped in 0.6.1. See the
 [adoption decision](decisions/issue53-fork-limit-adoption.md) for accepted limits
-and [current release evidence](project-status.md#current-published-release) for
-exact-version qualification; older receipts retain their own SHAs.
+and [published release evidence](history/README.md#published-release-evidence) for
+version-specific records; older receipts retain their own SHAs.
 
 If capture fails and closing the newly owned Snapshot also fails, the shared
 host permanently retains `captureDebt`. That owned-Snapshot Close error is

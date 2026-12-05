@@ -1,7 +1,7 @@
 # Give each guest private copies of mutable default collation data
 
 This record explains the main-integration decision. Release and CI statements
-below refer to that candidate, not the current release; see [project status](../project-status.md).
+below refer to that candidate, not the current release; see [published releases](https://github.com/masahitojp/mariamem/releases).
 
 On2026-11-12 the Human accepted the bounded UCA default contraction/flags/hash
 private-copy optimization: 「変更を受け入れした上で、原因を追いましょう」.

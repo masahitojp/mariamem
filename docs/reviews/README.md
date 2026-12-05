@@ -7,7 +7,8 @@ workflow, a present-day limitation or permission to release another commit.
 
 For supported behavior use the [user guides](../README.md). For the reasons a
 choice was adopted or rejected use the [decision guide](../decisions/README.md).
-For what shipped or is still open see [project status](../project-status.md).
+Check [Releases](https://github.com/masahitojp/mariamem/releases) for what shipped
+and [Issues](https://github.com/masahitojp/mariamem/issues) for open work.
 
 Some receipts are referenced by generation, fixture or release records. Keep
 those identities intact. When a review has no remaining consumer, move the

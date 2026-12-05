@@ -2,8 +2,8 @@
 
 Use the [published platform wheel](../README.md#installation) with Django
 5.2, 6.0 or 6.1. Choose the [standard runner](django-testing.md) instead if
-Django should own ordinary rollback/flush isolation. See [release evidence](project-status.md#current-published-release)
-for the tested serial and local pytest-xdist profiles.
+Django should own ordinary rollback/flush isolation. See [verification placement](#verification-placement) for the tested
+serial and local pytest-xdist profiles.
 
 Use this entry when every test must start from the same migrated schema and
 seed, including after committed writes, DDL or an ordinary test failure. A run

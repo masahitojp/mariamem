@@ -105,5 +105,5 @@ It does not claim universal protocol completeness or capture all client sequence
 Unfinished entry adoption/integration, #24's detection-net repair, exact candidate
 qualification and publication keep their own scope and decisions. No new
 implementation, CI campaign, release version change or publication is authorized.
-The decision is canonical here; project-status links it, usage docs describe
-limits, and the reconciliation retains the evidence and CI blind spots.
+This record owns the decision; usage docs describe the limits, and the
+reconciliation retains the evidence and CI blind spots.

@@ -109,8 +109,8 @@ literals.
 
 Finite admission shipped in 0.6.1. See the
 [adoption decision](decisions/issue53-fork-limit-adoption.md) for its accepted
-limits and [current release evidence](project-status.md#current-published-release)
-for exact-version qualification. Historical candidate receipts retain their own SHAs.
+limits and [published release evidence](history/README.md#published-release-evidence)
+for version-specific records. Historical candidate receipts retain their own SHAs.
 
 
 ## Lifecycle, cancellation and errors
