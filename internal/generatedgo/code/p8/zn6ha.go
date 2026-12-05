@@ -118,7 +118,7 @@ func F__ZN6ha_seq4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v11 + int32(-4)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = v11 + int32(-32)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = v11 + int32(-8)
-		v59 = F_sscanf(m, v27, int32(8570535), v13)
+		v59 = F_sscanf(m, v27, int32(8570517), v13)
 		mBase = m.M
 		v62 = m.ExcPending
 		if v62 != 0 {
@@ -177,7 +177,7 @@ func F__ZN6ha_seq4openEPKcij(m *base.Module, l0 int32, l1 int32, l2 int32, l3 in
 				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 				v122 = F_list_add(m, v121, v96)
 				mBase = m.M
-				*(*int32)(unsafe.Add(mBase, _consts[1116])) = v122
+				*(*int32)(unsafe.Add(mBase, _consts[1115])) = v122
 				v125 = F___pthread_mutex_unlock(m, v116)
 				mBase = m.M
 				v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1216))

@@ -958,9 +958,9 @@ func F__ZN8ha_mariaC2EP10handlertonP11TABLE_SHARE(m *base.Module, l0 int32, l1 i
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+1208)) = uint16(v5)
 	base.MemoryFill(m, l0+int32(432), v5, int32(632))
 	base.Simd_p_v128_store(m, l0, int32(1224), v4, v4__h)
-	v88 = int32(16002992)
+	v88 = int32(16003008)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1568, 4))) = v88
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1528)) = int32(16003112)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1528)) = int32(16003128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1488)) = v88
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1456)) = int32(16945356)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1340)) = int32(16945500)
@@ -970,6 +970,6 @@ func F__ZN8ha_mariaC2EP10handlertonP11TABLE_SHARE(m *base.Module, l0 int32, l1 i
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+1276)) = uint16(v5)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+1248)) = int64(176665231764881)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240)) = v5
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16006048)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16006064)
 	return l0
 }

@@ -173,9 +173,9 @@ func F__ZN25Create_func_dyncol_exists12create_2_argEP3THDP4ItemS3_(m *base.Modul
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(16363304)
 			v49 = v42 | v41
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v19))+70)) = uint16(v49)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 128, 4))) = int32(16255364)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 128, 4))) = int32(16255380)
 			v54 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(16254464)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(16254480)
 			v59 = v54 * int64(21)
 			if base.I32_wrap_i64(int64(base.Ui64(v59)>>(uint(int64(32))%64))) != 0 {
 				v64 = int32(-1)

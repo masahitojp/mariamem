@@ -3153,7 +3153,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 			v7 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 1))))
 			switch v7 - int32(119) {
 			case 0, 28, 29, 30, 31, 32, 33:
-				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075232, 1))))
+				v42 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075248, 1))))
 				v5 = v5 + v42
 				continue
 			case 1:
@@ -3185,7 +3185,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 				break wl1
 			case 37, 39, 41, 43, 45:
-				v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075232, 1))))
+				v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16075248, 1))))
 				v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 1, 1))))
 				v5 = v10 + (v5 + v11)
 				continue
@@ -3204,7 +3204,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 			v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 0, 1))))
 			switch v46 - int32(4) {
 			case 0, 1, 115, 143, 144, 145, 146, 147, 148, 167, 168:
-				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075232, 1))))
+				v62 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075248, 1))))
 				v44 = v44 + v62
 				continue
 			default:
@@ -3230,7 +3230,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 					break
 				}
-				v60 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 16075232, 1))))
+				v60 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 16075248, 1))))
 				v44 = v56 + v60
 				continue
 			case 137, 142:
@@ -3254,7 +3254,7 @@ func F_first_significant_code(m *base.Module, l0 int32, l1 int32) int32 {
 				}
 				break wl2
 			case 152, 154, 156, 158, 160:
-				v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075232, 1))))
+				v92 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 16075248, 1))))
 				v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 1, 1))))
 				v44 = v92 + (v44 + v93)
 				continue

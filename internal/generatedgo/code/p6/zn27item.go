@@ -510,7 +510,7 @@ L14:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v420)), 24, 4))) = v429
 	v433 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v420)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v433)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v420)), 100, 4))) = int32(15991112)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v420)), 100, 4))) = int32(15991128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v420))+32)) = v425
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v420))+96)) = v425
 	goto L120
@@ -683,7 +683,7 @@ L35:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 24, 4))) = v158
 	v162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 100, 4))) = int32(15991112)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54)), 100, 4))) = int32(15991128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+32)) = v154
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v54))+96)) = v154
 	goto L36
@@ -1073,7 +1073,7 @@ L85:
 L86:
 	;
 	v309 = int32(1)
-	v312 = F__ZN6String6appendEPKcm(m, v57, int32(8931046), v309)
+	v312 = F__ZN6String6appendEPKcm(m, v57, int32(8931028), v309)
 	mBase = m.M
 	v313 = m.ExcPending
 	if v313 != 0 {
@@ -1117,7 +1117,7 @@ L91:
 L92:
 	;
 	v322 = int32(1)
-	v325 = F__ZN6String6appendEPKcm(m, v57, int32(8864757), v322)
+	v325 = F__ZN6String6appendEPKcm(m, v57, int32(8864739), v322)
 	mBase = m.M
 	v326 = m.ExcPending
 	if v326 != 0 {
@@ -1142,7 +1142,7 @@ L94:
 	}
 L95:
 	;
-	v331 = F__ZN6String6appendEPKcm(m, v57, int32(8931046), int32(1))
+	v331 = F__ZN6String6appendEPKcm(m, v57, int32(8931028), int32(1))
 	mBase = m.M
 	v332 = m.ExcPending
 	if v332 != 0 {
@@ -1206,7 +1206,7 @@ L103:
 L104:
 	;
 	v348 = int32(2)
-	v351 = F__ZN6String6appendEPKcm(m, v57, int32(8930938), v348)
+	v351 = F__ZN6String6appendEPKcm(m, v57, int32(8930920), v348)
 	mBase = m.M
 	v352 = m.ExcPending
 	if v352 != 0 {
@@ -1563,7 +1563,7 @@ func F__ZN27Item_func_json_schema_valid18fix_length_and_decEP3THD(m *base.Module
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = v66
 							v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 68, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = int32(6)
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 100, 4))) = int32(15991112)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 100, 4))) = int32(15991128)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+32)) = v62
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+96)) = v62
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+100)) = l1 + int32(10404)

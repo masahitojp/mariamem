@@ -245,7 +245,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, _consts[1265])) = v17 - int32(1)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v25
-					v34 = F__ZN6String6appendEPKcm(m, int32(27500608), int32(8827072), int32(32))
+					v34 = F__ZN6String6appendEPKcm(m, int32(27500608), int32(8827054), int32(32))
 					mBase = m.M
 					v37 = m.ExcPending
 					if v37 != 0 {
@@ -284,7 +284,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 								mBase = m.M
 								*(*int32)(unsafe.Add(mBase, _consts[1268])) = v67 - int32(1)
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v75
-								v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827072), int32(32))
+								v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827054), int32(32))
 								mBase = m.M
 								v85 = m.ExcPending
 								if v85 != 0 {
@@ -331,7 +331,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 						mBase = m.M
 						*(*int32)(unsafe.Add(mBase, _consts[1268])) = v67 - int32(1)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v75
-						v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827072), int32(32))
+						v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827054), int32(32))
 						mBase = m.M
 						v85 = m.ExcPending
 						if v85 != 0 {
@@ -375,7 +375,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 				mBase = m.M
 				*(*int32)(unsafe.Add(mBase, _consts[1265])) = v17 - int32(1)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v25
-				v34 = F__ZN6String6appendEPKcm(m, int32(27500608), int32(8827072), int32(32))
+				v34 = F__ZN6String6appendEPKcm(m, int32(27500608), int32(8827054), int32(32))
 				mBase = m.M
 				v37 = m.ExcPending
 				if v37 != 0 {
@@ -414,7 +414,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 							mBase = m.M
 							*(*int32)(unsafe.Add(mBase, _consts[1268])) = v67 - int32(1)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v75
-							v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827072), int32(32))
+							v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827054), int32(32))
 							mBase = m.M
 							v85 = m.ExcPending
 							if v85 != 0 {
@@ -461,7 +461,7 @@ func F__ZL26ddl_log_drop_to_binary_logP3THDP16st_ddl_log_entryP6String(m *base.M
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, _consts[1268])) = v67 - int32(1)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = v75
-					v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827072), int32(32))
+					v84 = F__ZN6String6appendEPKcm(m, int32(27500632), int32(8827054), int32(32))
 					mBase = m.M
 					v85 = m.ExcPending
 					if v85 != 0 {

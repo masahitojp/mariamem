@@ -515,7 +515,7 @@ func F__ZNK10Field_year8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 40, 4)))
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v17
-	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8883085), v10)
+	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8883067), v10)
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {

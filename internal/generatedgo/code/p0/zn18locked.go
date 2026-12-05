@@ -556,7 +556,7 @@ L61:
 	}
 L62:
 	;
-	v148 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[745])))
+	v148 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[739])))
 	if v148 != 0 {
 		goto L65
 	} else {
@@ -599,7 +599,7 @@ L69:
 L70:
 	;
 	v169 = v156 + int32(1)
-	v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[745])))
+	v170 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[739])))
 	if base.Ui32(v169) < base.Ui32(v170) {
 		v156 = v169
 		goto L68
@@ -624,7 +624,7 @@ L73:
 	goto L69
 L74:
 	;
-	v188 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[746])))
+	v188 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[740])))
 	if v188 != 0 {
 		goto L75
 	} else {
@@ -648,7 +648,7 @@ L78:
 	F__ZN11MDL_context17set_lock_durationEP10MDL_ticket17enum_mdl_duration(m, l1+int32(296), v200)
 	mBase = m.M
 	v203 = v196 + int32(1)
-	v204 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[746])))
+	v204 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[740])))
 	if base.Ui32(v203) < base.Ui32(v204) {
 		v196 = v203
 		goto L78

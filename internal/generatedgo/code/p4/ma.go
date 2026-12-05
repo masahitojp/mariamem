@@ -2488,7 +2488,7 @@ func F__ma_print_error(m *base.Module, l0 int32) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v52
 			v54 = int32(126)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v54
-			F_my_printf_error(m, v54, int32(8905763), int32(0), v7)
+			F_my_printf_error(m, v54, int32(8905745), int32(0), v7)
 			mBase = m.M
 			v60 = m.ExcPending
 			if v60 != 0 {
@@ -2544,7 +2544,7 @@ func F__ma_print_error(m *base.Module, l0 int32) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v52
 		v54 = int32(126)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v54
-		F_my_printf_error(m, v54, int32(8905763), int32(0), v7)
+		F_my_printf_error(m, v54, int32(8905745), int32(0), v7)
 		mBase = m.M
 		v60 = m.ExcPending
 		if v60 != 0 {

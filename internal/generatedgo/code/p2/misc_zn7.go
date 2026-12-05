@@ -130,7 +130,7 @@ func F__ZN7Item_spD0Ev(m *base.Module, l0 int32) {
 	_ = v17
 	var v20 int64
 	_ = v20
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16265748)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16265764)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4)))
 	if v5 != 0 {
 		v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4)))
@@ -337,7 +337,7 @@ L3:
 	}
 L4:
 	;
-	v20 = F_fn_format(m, v10, l1, int32(8953159), v15, int32(260))
+	v20 = F_fn_format(m, v10, l1, int32(8953178), v15, int32(260))
 	mBase = m.M
 	v23 = m.ExcPending
 	if v23 != 0 {
@@ -411,7 +411,7 @@ L15:
 	goto L16
 L16:
 	;
-	v50 = F_fn_format(m, v10, l1, int32(8953159), v44, int32(260))
+	v50 = F_fn_format(m, v10, l1, int32(8953178), v44, int32(260))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -4935,7 +4935,7 @@ L20:
 	;
 	v78 = v15 + int32(210)
 	v79 = v15 + int32(144)
-	v81 = int32(8800461)
+	v81 = int32(8800443)
 	goto L21
 L21:
 	;
@@ -5052,7 +5052,7 @@ L38:
 	;
 	v129 = v117 + int32(66)
 	v130 = v117
-	v132 = int32(8800461)
+	v132 = int32(8800443)
 	goto L39
 L39:
 	;
@@ -7621,7 +7621,7 @@ L61:
 L62:
 	;
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 8))) = v127
-	v130 = int32(8780385)
+	v130 = int32(8780367)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = v130
 	v132 = int32(257)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 46, 2))) = uint16(v132)

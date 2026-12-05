@@ -168,10 +168,10 @@ func F__Z19append_query_stringPK15charset_info_stP6StringPKcmb(m *base.Module, l
 						if l3&int32(1) != 0 {
 							v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 1))))
 							v49 = int32(4)
-							v51 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v48)>>(uint(v49)%32)))), 9692512, 1))))
+							v51 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v48)>>(uint(v49)%32)))), 9692528, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 1))) = uint8(v51)
 							v53 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2)))))
-							v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53&int32(15)+int32(9692512))), 0, 1))))
+							v58 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53&int32(15)+int32(9692528))), 0, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 1, 1))) = uint8(v58)
 							v64 = v37 + v49
 							v65 = l2 + int32(1)
@@ -187,18 +187,18 @@ func F__Z19append_query_stringPK15charset_info_stP6StringPKcmb(m *base.Module, l
 							for {
 								v73 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 0, 1))))
 								v74 = int32(4)
-								v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v73)>>(uint(v74)%32)))), 9692512, 1))))
+								v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v73)>>(uint(v74)%32)))), 9692528, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 0, 1))) = uint8(v76)
 								v78 = int32(1)
 								v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v72)))))
 								v81 = int32(15)
-								v83 = int32(9692512)
+								v83 = int32(9692528)
 								v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80&v81+v83)), 0, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69+v78)), 0, 1))) = uint8(v85)
 								v87 = int32(2)
 								v90 = v72 + v78
 								v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 0, 1))))
-								v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v91)>>(uint(v74)%32)))), 9692512, 1))))
+								v94 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v91)>>(uint(v74)%32)))), 9692528, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69+v87)), 0, 1))) = uint8(v94)
 								v98 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v90)))))
 								v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98&v81+v83)), 0, 1))))
@@ -223,9 +223,9 @@ func F__Z19append_query_stringPK15charset_info_stP6StringPKcmb(m *base.Module, l
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 0, 2))) = uint16(v116)
 					v129 = v110 + int32(1)
 				} else {
-					v121 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8913848, 0, 1))))
+					v121 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8913830, 0, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 2, 1))) = uint8(v121)
-					v124 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8913846, 0, 2))))
+					v124 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8913828, 0, 2))))
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v37)))) = uint16(v124)
 					v129 = v37 + int32(2)
 				}

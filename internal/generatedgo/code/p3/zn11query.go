@@ -1297,8 +1297,8 @@ func F__ZN11Query_cache8try_lockEP3THDNS_19Cache_try_lock_modeE(m *base.Module, 
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = l0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 32, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 4))) = int32(604)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+40)) = int32(8705257)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+36)) = int32(8800898)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+40)) = int32(8705239)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+36)) = int32(8800880)
 	v23 = v9 + int32(24)
 	if l0 != 0 {
 		goto L1

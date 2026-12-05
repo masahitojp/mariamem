@@ -105,14 +105,14 @@ func F__ZN7handler11ha_optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32
 				} else {
 					v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 7564, 1))))
 					v31 = v29 | int32(1)
-					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[434]))) = uint8(v31)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[435]))) = uint8(v31)
 					v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112))
 					v34 = v33
 				}
 			} else {
 				v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 7564, 1))))
 				v31 = v29 | int32(1)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[434]))) = uint8(v31)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[435]))) = uint8(v31)
 				v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112))
 				v34 = v33
 			}
@@ -121,7 +121,7 @@ func F__ZN7handler11ha_optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32
 			} else {
 				v40 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 7564, 1))))
 				v42 = v40 | int32(2)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[434]))) = uint8(v42)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[435]))) = uint8(v42)
 			}
 		}
 	} else {
@@ -1962,14 +1962,14 @@ func F__ZN7handler30ha_prepare_inplace_alter_tableEP5TABLEP18Alter_inplace_info(
 				} else {
 					v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 7564, 1))))
 					v29 = v27 | int32(1)
-					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[434]))) = uint8(v29)
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[435]))) = uint8(v29)
 					v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112))
 					v32 = v31
 				}
 			} else {
 				v27 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 7564, 1))))
 				v29 = v27 | int32(1)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[434]))) = uint8(v29)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[435]))) = uint8(v29)
 				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+112))
 				v32 = v31
 			}
@@ -1978,7 +1978,7 @@ func F__ZN7handler30ha_prepare_inplace_alter_tableEP5TABLEP18Alter_inplace_info(
 			} else {
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 7564, 1))))
 				v40 = v38 | int32(2)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[434]))) = uint8(v40)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v21))+uint64(_consts[435]))) = uint8(v40)
 			}
 		}
 	} else {

@@ -316,7 +316,7 @@ func F__Z40row_sel_field_store_in_mysql_format_funcPhPK17mysql_row_templ_tPKhm(m
 								return
 							}
 						} else {
-							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891127), int32(8704266), int32(2857))
+							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891109), int32(8704248), int32(2857))
 							mBase = m.M
 							v83 = m.ExcPending
 							if v83 != 0 {
@@ -346,7 +346,7 @@ func F__Z40row_sel_field_store_in_mysql_format_funcPhPK17mysql_row_templ_tPKhm(m
 		v105 = v101 - int32(8)
 		if base.B2i32(base.Ui32(v105) <= base.Ui32(int32(1)))&base.B2i32(base.Ui32(int32(256)) <= base.Ui32(l3)) == int32(0) {
 			if base.B2i32(base.Ui32(v105) <= base.Ui32(int32(2)))&base.B2i32(base.Ui32(int32(65536)) <= base.Ui32(l3)) != 0 {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812478), int32(8704083), int32(189))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812460), int32(8704065), int32(189))
 				mBase = m.M
 				v216 = m.ExcPending
 				if v216 != 0 {
@@ -358,7 +358,7 @@ func F__Z40row_sel_field_store_in_mysql_format_funcPhPK17mysql_row_templ_tPKhm(m
 				}
 			} else {
 				if base.B2i32(base.Ui32(v105) <= base.Ui32(int32(3)))&base.B2i32(base.Ui32(int32(16777216)) <= base.Ui32(l3)) != 0 {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812513), int32(8704083), int32(190))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812495), int32(8704065), int32(190))
 					mBase = m.M
 					v221 = m.ExcPending
 					if v221 != 0 {
@@ -427,7 +427,7 @@ func F__Z40row_sel_field_store_in_mysql_format_funcPhPK17mysql_row_templ_tPKhm(m
 				}
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812449), int32(8704083), int32(188))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812431), int32(8704065), int32(188))
 			mBase = m.M
 			v211 = m.ExcPending
 			if v211 != 0 {
@@ -2073,7 +2073,7 @@ L13:
 	;
 	v60 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 380, 1))) = uint8(v60)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+368)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+368)) = int32(16259496)
 	v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+376)) = v64
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+372)) = v64
@@ -2099,7 +2099,7 @@ L16:
 	v54 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 380, 1))) = uint8(v54)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v41))+372)) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+368)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+368)) = int32(16259496)
 	v72 = v50
 	goto L12
 L17:
@@ -2120,7 +2120,7 @@ L19:
 	}
 L20:
 	;
-	v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	v72 = v71
 	goto L12
 L21:
@@ -2138,7 +2138,7 @@ L24:
 	goto L10
 L25:
 	;
-	v99 = F__ZN11Json_writer10add_memberEPKc(m, v93, int32(8534450))
+	v99 = F__ZN11Json_writer10add_memberEPKc(m, v93, int32(8534432))
 	mBase = m.M
 	v100 = m.ExcPending
 	if v100 != 0 {
@@ -2424,7 +2424,7 @@ L59:
 	goto L52
 L60:
 	;
-	v328 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v328 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v328 != 0 {
 		goto L65
 	} else {
@@ -2446,7 +2446,7 @@ L62:
 	}
 L63:
 	;
-	v363 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v363 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v363 != 0 {
 		goto L78
 	} else {
@@ -2456,7 +2456,7 @@ L64:
 	;
 	v340 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+36)) = uint8(v340)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259496)
 	v345 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v328))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+32)) = v345
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+28)) = v345
@@ -2483,7 +2483,7 @@ L67:
 	v332 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 8, 1))) = uint8(v332)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v128)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259496)
 	v361 = v332
 	v362 = int32(1)
 	goto L63
@@ -2521,7 +2521,7 @@ L73:
 	goto L71
 L74:
 	;
-	F__ZN11Json_writer7add_strEPKc(m, v345, int32(8554553))
+	F__ZN11Json_writer7add_strEPKc(m, v345, int32(8554535))
 	mBase = m.M
 	v358 = m.ExcPending
 	if v358 != 0 {
@@ -2576,7 +2576,7 @@ L81:
 	goto L80
 L82:
 	;
-	v385 = F__ZN11Json_writer10add_memberEPKc(m, v378, int32(8534485))
+	v385 = F__ZN11Json_writer10add_memberEPKc(m, v378, int32(8534467))
 	mBase = m.M
 	v386 = m.ExcPending
 	if v386 != 0 {
@@ -2618,7 +2618,7 @@ L88:
 	goto L89
 L89:
 	;
-	v442 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v442 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v442 == int32(0) {
 		goto L96
 	} else {
@@ -2679,7 +2679,7 @@ L98:
 	;
 	v446 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+332)) = uint8(v446)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+320)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+320)) = int32(16259496)
 	v450 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v442))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+328)) = v450
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+324)) = v450
@@ -2730,7 +2730,7 @@ L103:
 	goto L104
 L104:
 	;
-	v463 = F__ZN11Json_writer10add_memberEPKc(m, v450, int32(8647212))
+	v463 = F__ZN11Json_writer10add_memberEPKc(m, v450, int32(8647194))
 	mBase = m.M
 	v464 = m.ExcPending
 	if v464 != 0 {
@@ -3157,7 +3157,7 @@ L164:
 	goto L165
 L165:
 	;
-	v994 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v994 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v994 != 0 {
 		goto L170
 	} else {
@@ -3179,7 +3179,7 @@ L167:
 	}
 L168:
 	;
-	v1029 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1029 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v1029 != 0 {
 		goto L183
 	} else {
@@ -3189,7 +3189,7 @@ L169:
 	;
 	v1006 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+348)) = uint8(v1006)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v1011 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v994))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+344)) = v1011
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+340)) = v1011
@@ -3216,7 +3216,7 @@ L172:
 	v998 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 8, 1))) = uint8(v998)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v126)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v1027 = v998
 	v1028 = int32(1)
 	goto L168
@@ -3254,7 +3254,7 @@ L178:
 	goto L176
 L179:
 	;
-	F__ZN11Json_writer7add_strEPKc(m, v1011, int32(8570485))
+	F__ZN11Json_writer7add_strEPKc(m, v1011, int32(8570467))
 	mBase = m.M
 	v1024 = m.ExcPending
 	if v1024 != 0 {
@@ -3312,7 +3312,7 @@ L186:
 	goto L185
 L187:
 	;
-	v1051 = F__ZN11Json_writer10add_memberEPKc(m, v1044, int32(8534485))
+	v1051 = F__ZN11Json_writer10add_memberEPKc(m, v1044, int32(8534467))
 	mBase = m.M
 	v1052 = m.ExcPending
 	if v1052 != 0 {
@@ -3348,7 +3348,7 @@ L192:
 	v1198 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1197)), 0, 4)))
 	v1199 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1198)), 0, 4)))
 	v1200 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1197)), 24, 8)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1203 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1199)), 440, 8)))
 	if v1144 != 0 {
 		goto L238
@@ -3387,7 +3387,7 @@ L198:
 	}
 L199:
 	;
-	v1099 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1099 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v1099 != 0 {
 		goto L205
 	} else {
@@ -3433,7 +3433,7 @@ L204:
 	;
 	v1110 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+20)) = uint8(v1110)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1099))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+16)) = v1115
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+12)) = v1115
@@ -3459,7 +3459,7 @@ L207:
 	v1103 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 8, 1))) = uint8(v1103)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v122)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1123 = v1099
 	v1126 = v1103
 	goto L203
@@ -3481,7 +3481,7 @@ L210:
 	}
 L211:
 	;
-	v1122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	v1123 = v1122
 	v1126 = v1115
 	goto L203
@@ -3518,7 +3518,7 @@ L218:
 	;
 	v1133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
 	v1137 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1133+v1061*int32(296))), 0, 4)))
-	v1139 = F__ZN11Json_writer10add_memberEPKc(m, v1126, int32(8647212))
+	v1139 = F__ZN11Json_writer10add_memberEPKc(m, v1126, int32(8647194))
 	mBase = m.M
 	v1140 = m.ExcPending
 	if v1140 != 0 {
@@ -3851,7 +3851,7 @@ L266:
 	goto L255
 L267:
 	;
-	v1518 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1518 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v1518 != 0 {
 		goto L272
 	} else {
@@ -3873,7 +3873,7 @@ L269:
 	}
 L270:
 	;
-	v1553 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1553 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v1553 != 0 {
 		goto L285
 	} else {
@@ -3883,7 +3883,7 @@ L271:
 	;
 	v1530 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+348)) = uint8(v1530)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v1535 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1518))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+344)) = v1535
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+340)) = v1535
@@ -3910,7 +3910,7 @@ L274:
 	v1522 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 8, 1))) = uint8(v1522)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v126)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v1551 = v1522
 	v1552 = int32(1)
 	goto L270
@@ -3948,7 +3948,7 @@ L280:
 	goto L278
 L281:
 	;
-	F__ZN11Json_writer7add_strEPKc(m, v1535, int32(8594166))
+	F__ZN11Json_writer7add_strEPKc(m, v1535, int32(8594148))
 	mBase = m.M
 	v1548 = m.ExcPending
 	if v1548 != 0 {
@@ -4006,7 +4006,7 @@ L288:
 	goto L287
 L289:
 	;
-	v1575 = F__ZN11Json_writer10add_memberEPKc(m, v1568, int32(8534485))
+	v1575 = F__ZN11Json_writer10add_memberEPKc(m, v1568, int32(8534467))
 	mBase = m.M
 	v1576 = m.ExcPending
 	if v1576 != 0 {
@@ -4041,7 +4041,7 @@ L294:
 	v1748 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1747)), 0, 4)))
 	v1749 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1748)), 0, 4)))
 	v1750 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1747)), 24, 8)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1753 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1748)), 668, 4)))
 	v1754 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1749)), 440, 8)))
 	if v1666 != 0 {
@@ -4092,7 +4092,7 @@ L301:
 	}
 L302:
 	;
-	v1621 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1621 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v1621 != 0 {
 		goto L308
 	} else {
@@ -4136,7 +4136,7 @@ L307:
 	;
 	v1632 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+20)) = uint8(v1632)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1637 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1621))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+16)) = v1637
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+12)) = v1637
@@ -4162,7 +4162,7 @@ L310:
 	v1625 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 8, 1))) = uint8(v1625)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v122)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v1645 = v1621
 	v1648 = v1625
 	goto L306
@@ -4184,7 +4184,7 @@ L313:
 	}
 L314:
 	;
-	v1644 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v1644 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	v1645 = v1644
 	v1648 = v1637
 	goto L306
@@ -4221,7 +4221,7 @@ L321:
 	;
 	v1655 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
 	v1659 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1655+v1583*int32(296))), 0, 4)))
-	v1661 = F__ZN11Json_writer10add_memberEPKc(m, v1648, int32(8647212))
+	v1661 = F__ZN11Json_writer10add_memberEPKc(m, v1648, int32(8647194))
 	mBase = m.M
 	v1662 = m.ExcPending
 	if v1662 != 0 {
@@ -4583,7 +4583,7 @@ L374:
 	goto L363
 L375:
 	;
-	v2017 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v2017 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v2017 != 0 {
 		goto L380
 	} else {
@@ -4605,7 +4605,7 @@ L377:
 	}
 L378:
 	;
-	v2052 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v2052 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v2052 != 0 {
 		goto L393
 	} else {
@@ -4615,7 +4615,7 @@ L379:
 	;
 	v2029 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+348)) = uint8(v2029)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v2034 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2017))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+344)) = v2034
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+340)) = v2034
@@ -4642,7 +4642,7 @@ L382:
 	v2021 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 8, 1))) = uint8(v2021)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v126)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+336)) = int32(16259496)
 	v2050 = v2021
 	v2051 = int32(1)
 	goto L378
@@ -4680,7 +4680,7 @@ L388:
 	goto L386
 L389:
 	;
-	F__ZN11Json_writer7add_strEPKc(m, v2034, int32(8570475))
+	F__ZN11Json_writer7add_strEPKc(m, v2034, int32(8570457))
 	mBase = m.M
 	v2047 = m.ExcPending
 	if v2047 != 0 {
@@ -4738,7 +4738,7 @@ L396:
 	goto L395
 L397:
 	;
-	v2074 = F__ZN11Json_writer10add_memberEPKc(m, v2067, int32(8534485))
+	v2074 = F__ZN11Json_writer10add_memberEPKc(m, v2067, int32(8534467))
 	mBase = m.M
 	v2075 = m.ExcPending
 	if v2075 != 0 {
@@ -4773,7 +4773,7 @@ L402:
 	v2294 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2293)), 0, 4)))
 	v2295 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2294)), 0, 4)))
 	v2296 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2293)), 24, 8)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v2299 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2295)), 440, 8)))
 	if v2165 != 0 {
 		goto L461
@@ -4826,7 +4826,7 @@ L409:
 	}
 L410:
 	;
-	v2120 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v2120 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v2120 != 0 {
 		goto L416
 	} else {
@@ -4870,7 +4870,7 @@ L415:
 	;
 	v2131 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+20)) = uint8(v2131)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v2136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2120))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+16)) = v2136
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+12)) = v2136
@@ -4896,7 +4896,7 @@ L418:
 	v2124 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v122)), 8, 1))) = uint8(v2124)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v122)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+8)) = int32(16259496)
 	v2144 = v2120
 	v2147 = v2124
 	goto L414
@@ -4918,7 +4918,7 @@ L421:
 	}
 L422:
 	;
-	v2143 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v2143 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	v2144 = v2143
 	v2147 = v2136
 	goto L414
@@ -4955,7 +4955,7 @@ L429:
 	;
 	v2154 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+232))
 	v2158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2154+v2082*int32(296))), 0, 4)))
-	v2160 = F__ZN11Json_writer10add_memberEPKc(m, v2147, int32(8647212))
+	v2160 = F__ZN11Json_writer10add_memberEPKc(m, v2147, int32(8647194))
 	mBase = m.M
 	v2161 = m.ExcPending
 	if v2161 != 0 {
@@ -5231,7 +5231,7 @@ L470:
 	;
 	v2401 = int32(0)
 	v2402 = int32(1)
-	v2403 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[449])))
+	v2403 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v49))+uint64(_consts[450])))
 	if v2403 == v2401 {
 		v2482 = v2402
 		v2484 = v2401
@@ -5253,7 +5253,7 @@ L472:
 	;
 	v2407 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v41))+36)) = uint8(v2407)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+24)) = int32(16259496)
 	v2411 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2403))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+32)) = v2411
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+28)) = v2411

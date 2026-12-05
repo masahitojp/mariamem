@@ -454,7 +454,7 @@ func F__ZNSt3__210__function16__policy_invokerIFvP16Master_info_fileEE11__call_i
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	v4 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 5688, 1))) = uint8(v4)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1850]))) = v3
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1849]))) = v3
 	return
 }
 func F__ZNSt3__210__stdinbufIcE9pbackfailEi(m *base.Module, l0 int32, l1 int32) int32 {
@@ -741,7 +741,7 @@ func F__ZNSt3__210__time_putC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allo
 	} else {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v14
 		if v14 == int32(0) {
-			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8919749), l1)
+			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8919731), l1)
 			mBase = m.M
 			v25 = m.ExcPending
 			if v25 != 0 {

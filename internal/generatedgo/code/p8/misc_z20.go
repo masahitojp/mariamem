@@ -41,7 +41,7 @@ func F__Z20ddl_log_create_tableP16st_ddl_log_stateP10handlertonPK25st_mysql_cons
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 120, 4))) = int32(12)
 	if l1 != 0 {
 		if l1 == int32(1) {
-			v27 = int32(8722237)
+			v27 = int32(8722219)
 		} else {
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(2))%32))), 27460256, 4)))
@@ -453,7 +453,7 @@ L35:
 	goto L37
 L36:
 	;
-	v152 = int32(8953159)
+	v152 = int32(8953178)
 	goto L37
 L37:
 	;
@@ -817,7 +817,7 @@ func F__Z20fsp_flags_try_adjustP11fil_space_tj(m *base.Module, l0 int32, l1 int3
 								}
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(8912177)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(8912159)
 								v132 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v126, v12+int32(8))
 								mBase = m.M
 								v133 = m.ExcPending
@@ -891,7 +891,7 @@ func F__Z20fsp_flags_try_adjustP11fil_space_tj(m *base.Module, l0 int32, l1 int3
 										}
 										return
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8922029)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8922011)
 										v143 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v137, v12+int32(8))
 										mBase = m.M
 										v144 = m.ExcPending
@@ -965,7 +965,7 @@ func F__Z20fsp_flags_try_adjustP11fil_space_tj(m *base.Module, l0 int32, l1 int3
 												}
 												return
 											} else {
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(8920984)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(8920966)
 												v153 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v149, v12)
 												mBase = m.M
 												v154 = m.ExcPending
@@ -1323,7 +1323,7 @@ func F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_leve
 			v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 0, 4)))
 			v75 = v59
 		} else {
-			v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+uint64(_consts[639])))
+			v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+uint64(_consts[638])))
 			switch v61 - int32(4) {
 			case 0, 1:
 				v75 = int32(1317)
@@ -1350,7 +1350,7 @@ func F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_leve
 			}
 		}
 		if v75 != 0 {
-			v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+uint64(_consts[638])))
+			v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+uint64(_consts[637])))
 			if v76 != 0 {
 				v94 = v76 + int32(4)
 			} else {
@@ -1984,7 +1984,7 @@ L14:
 	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v87)), 168, 4)))
 	v91 = v89 + int32(60)
 	v92 = int32(27744956)
-	v93 = *(*int32)(unsafe.Add(mBase, _consts[1455]))
+	v93 = *(*int32)(unsafe.Add(mBase, _consts[1454]))
 	if base.B2i32(base.Ui32(v91) < base.Ui32(int32(27744960)))&base.B2i32(base.Ui32(v92) < base.Ui32(v89+int32(1080))) != 0 {
 		goto L17
 	} else {
@@ -2053,10 +2053,10 @@ L23:
 	v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179+int32(60))), 0, 4)))
 	v183 = int32(-1)
 	v185 = v166 + base.B2i32(v182 != v183)
-	*(*int32)(unsafe.Add(mBase, _consts[1455])) = v185
+	*(*int32)(unsafe.Add(mBase, _consts[1454])) = v185
 	v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179+int32(68))), 0, 4)))
 	v193 = v185 + base.B2i32(v190 != v183)
-	*(*int32)(unsafe.Add(mBase, _consts[1455])) = v193
+	*(*int32)(unsafe.Add(mBase, _consts[1454])) = v193
 	v196 = v165 + int32(16)
 	if v196 != int32(1024) {
 		v165 = v196
@@ -2087,7 +2087,7 @@ L28:
 	goto L27
 L29:
 	;
-	v239 = *(*int32)(unsafe.Add(mBase, _consts[1455]))
+	v239 = *(*int32)(unsafe.Add(mBase, _consts[1454]))
 	if v239 != 0 {
 		goto L32
 	} else {
@@ -2125,7 +2125,7 @@ L33:
 	goto L34
 L34:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824150), int32(8702667), int32(311))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824132), int32(8702649), int32(311))
 	mBase = m.M
 	v562 = m.ExcPending
 	if v562 != 0 {
@@ -2522,7 +2522,7 @@ L87:
 	goto L27
 L88:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1457])) = v485 + int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[1456])) = v485 + int32(1)
 	goto L90
 L89:
 	;
@@ -2530,10 +2530,10 @@ L89:
 L90:
 	;
 	v496 = int32(27744956)
-	v498 = *(*int32)(unsafe.Add(mBase, _consts[1455]))
+	v498 = *(*int32)(unsafe.Add(mBase, _consts[1454]))
 	v499 = int32(1)
 	v500 = v498 + v499
-	*(*int32)(unsafe.Add(mBase, _consts[1455])) = v500
+	*(*int32)(unsafe.Add(mBase, _consts[1454])) = v500
 	if base.Ui32(v500) < base.Ui32(int32(128)) {
 		v252 = v252 + v499
 		goto L38
@@ -2598,7 +2598,7 @@ L99:
 	}
 L100:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 732, 4))) = int32(8921819)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 732, 4))) = int32(8921801)
 	v532 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v521, v16+int32(732))
 	mBase = m.M
 	v533 = m.ExcPending
@@ -2613,7 +2613,7 @@ L101:
 	goto L102
 L102:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 732, 4))) = int32(8846370)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 732, 4))) = int32(8846352)
 	v547 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v521, v16+int32(732))
 	mBase = m.M
 	v548 = m.ExcPending
@@ -2636,7 +2636,7 @@ L103:
 	}
 L104:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+732)) = int32(8846401)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+732)) = int32(8846383)
 	v541 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v535, v16+int32(732))
 	mBase = m.M
 	v542 = m.ExcPending

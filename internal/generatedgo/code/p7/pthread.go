@@ -388,7 +388,7 @@ L67:
 	goto L72
 L68:
 	;
-	v235 = *(*int32)(unsafe.Add(mBase, _consts[15]))
+	v235 = *(*int32)(unsafe.Add(mBase, _consts[13]))
 	if v235 == int32(0) {
 		goto L66
 	} else {
@@ -399,7 +399,7 @@ L69:
 	goto L68
 L70:
 	;
-	v206 = *(*int32)(unsafe.Add(mBase, _consts[14]))
+	v206 = *(*int32)(unsafe.Add(mBase, _consts[12]))
 	if v167 == v206 {
 		goto L89
 	} else {
@@ -424,7 +424,7 @@ L74:
 	}
 L76:
 	;
-	v179 = *(*int32)(unsafe.Add(mBase, _consts[14]))
+	v179 = *(*int32)(unsafe.Add(mBase, _consts[12]))
 	if v179 != v167 {
 		goto L69
 	} else {
@@ -439,7 +439,7 @@ L78:
 	goto L79
 L79:
 	;
-	v182 = *(*int32)(unsafe.Add(mBase, _consts[15]))
+	v182 = *(*int32)(unsafe.Add(mBase, _consts[13]))
 	if v182 != 0 {
 		goto L71
 	} else {
@@ -447,7 +447,7 @@ L79:
 	}
 L81:
 	;
-	v183 = *(*int32)(unsafe.Add(mBase, _consts[14]))
+	v183 = *(*int32)(unsafe.Add(mBase, _consts[12]))
 	if v183 != v167 {
 		goto L69
 	} else {
@@ -471,7 +471,7 @@ L84:
 	goto L73
 L86:
 	;
-	v194 = *(*int32)(unsafe.Add(mBase, _consts[15]))
+	v194 = *(*int32)(unsafe.Add(mBase, _consts[13]))
 	v198 = base.AtomicRmwCmpxchg32(m, v171, int32(0), v194, v194+int32(1))
 	if v194 != v198 {
 		goto L86
@@ -497,7 +497,7 @@ L92:
 	;
 	v213 = F___wasilibc_futex_wait_wasix(m, v170, v167, int64(-1))
 	mBase = m.M
-	v214 = *(*int32)(unsafe.Add(mBase, _consts[14]))
+	v214 = *(*int32)(unsafe.Add(mBase, _consts[12]))
 	if v214 == v167 {
 		goto L92
 	} else {
@@ -514,7 +514,7 @@ L95:
 	goto L96
 L96:
 	;
-	v224 = *(*int32)(unsafe.Add(mBase, _consts[15]))
+	v224 = *(*int32)(unsafe.Add(mBase, _consts[13]))
 	v228 = base.AtomicRmwCmpxchg32(m, v171, int32(0), v224, v224-int32(1))
 	if v224 != v228 {
 		goto L96

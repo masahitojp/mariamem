@@ -370,7 +370,7 @@ func F__Z12create_indexP5trx_tPK5TABLERK22ha_table_option_structP12dict_table_tj
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706166), int32(11293))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706148), int32(11293))
 	mBase = m.M
 	v409 = m.ExcPending
 	if v409 != 0 {
@@ -402,7 +402,7 @@ L5:
 	goto L6
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8885488), int32(8706166), int32(11215))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8885470), int32(8706148), int32(11215))
 	mBase = m.M
 	v404 = m.ExcPending
 	if v404 != 0 {
@@ -641,7 +641,7 @@ L34:
 	v274 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v273)), 24, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4))) = v274
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = v272
-	F__Z15sql_print_errorPKcz(m, int32(8838675), v23)
+	F__Z15sql_print_errorPKcz(m, int32(8838657), v23)
 	mBase = m.M
 	v279 = m.ExcPending
 	if v279 != 0 {
@@ -904,7 +904,7 @@ func F__Z12fts_eval_sqlP5trx_tP10que_fork_t(m *base.Module, l0 int32, l1 int32) 
 	} else {
 	}
 	if v8 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8877920), int32(8704130), int32(164))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8877902), int32(8704112), int32(164))
 		mBase = m.M
 		v22 = m.ExcPending
 		if v22 != 0 {
@@ -1242,7 +1242,7 @@ L15:
 	}
 L16:
 	;
-	v95 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[701])))
+	v95 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[702])))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 24, 8))) = v95
 	goto L15
 L17:
@@ -1596,7 +1596,7 @@ L68:
 L69:
 	;
 	v250 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 4528, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v22))+uint64(_consts[66]))) = v248 | v250
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v22))+uint64(_consts[67]))) = v248 | v250
 	v253 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+2320))
 	v254 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v253)), 612, 4)))
 	v255 = int32(1)

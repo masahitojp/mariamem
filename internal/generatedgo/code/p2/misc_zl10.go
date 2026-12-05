@@ -725,7 +725,7 @@ L5:
 	}
 L6:
 	;
-	v66 = F_open_cached_file(m, l4, v62, int32(8718604), int32(65536), int32(2097168))
+	v66 = F_open_cached_file(m, l4, v62, int32(8718586), int32(65536), int32(2097168))
 	mBase = m.M
 	v67 = m.ExcPending
 	if v67 != 0 {

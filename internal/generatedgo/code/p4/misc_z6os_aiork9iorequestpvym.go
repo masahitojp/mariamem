@@ -272,9 +272,9 @@ func F__Z6os_aioRK9IORequestPvym(m *base.Module, l0 int32, l1 int32, l2 int64, l
 									v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 									v115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 									if v115&int32(2) != 0 {
-										v118 = int32(8695232)
+										v118 = int32(8695214)
 									} else {
-										v118 = int32(8619609)
+										v118 = int32(8619591)
 									}
 									v119 = int32(0)
 									v121 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, v112, v118, v119, v119)
@@ -302,9 +302,9 @@ func F__Z6os_aioRK9IORequestPvym(m *base.Module, l0 int32, l1 int32, l2 int64, l
 										v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 										v115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 										if v115&int32(2) != 0 {
-											v118 = int32(8695232)
+											v118 = int32(8695214)
 										} else {
-											v118 = int32(8619609)
+											v118 = int32(8619591)
 										}
 										v119 = int32(0)
 										v121 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, v112, v118, v119, v119)
@@ -336,9 +336,9 @@ func F__Z6os_aioRK9IORequestPvym(m *base.Module, l0 int32, l1 int32, l2 int64, l
 											v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 											v115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 											if v115&int32(2) != 0 {
-												v118 = int32(8695232)
+												v118 = int32(8695214)
 											} else {
-												v118 = int32(8619609)
+												v118 = int32(8619591)
 											}
 											v119 = int32(0)
 											v121 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, v112, v118, v119, v119)
@@ -373,9 +373,9 @@ func F__Z6os_aioRK9IORequestPvym(m *base.Module, l0 int32, l1 int32, l2 int64, l
 									v112 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 4, 4)))
 									v115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 									if v115&int32(2) != 0 {
-										v118 = int32(8695232)
+										v118 = int32(8695214)
 									} else {
-										v118 = int32(8619609)
+										v118 = int32(8619591)
 									}
 									v119 = int32(0)
 									v121 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, v112, v118, v119, v119)

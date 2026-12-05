@@ -433,7 +433,7 @@ func F__ZN22Create_func_export_set13create_nativeEP3THDPK25st_mysql_const_lex_st
 					v294 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v293)), 96, 4))) = v294
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v293))+80)) = v294
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v293)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v293)))) = int32(16279188)
 					v300 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v293))+68)))
 					v302 = v300 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v293))+68)) = uint16(v302)
@@ -569,7 +569,7 @@ func F__ZN22Create_func_export_set13create_nativeEP3THDPK25st_mysql_const_lex_st
 					v240 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v239)), 96, 4))) = v240
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v239))+80)) = v240
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v239)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v239)))) = int32(16279188)
 					v246 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v239))+68)))
 					v248 = v246 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v239))+68)) = uint16(v248)
@@ -725,7 +725,7 @@ func F__ZN22Create_func_export_set13create_nativeEP3THDPK25st_mysql_const_lex_st
 					mBase = m.M
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v131)), 96, 4))) = int32(5)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v131))+80)) = int32(0)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v131)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v131)))) = int32(16279188)
 					v138 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v131))+68)))
 					v140 = v138 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v131))+68)) = uint16(v140)
@@ -1205,7 +1205,7 @@ func F__ZN22Create_func_xml_update12create_3_argEP3THDP4ItemS3_S3_(m *base.Modul
 			v23 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 96, 4))) = v23
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+80)) = v23
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16279172)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16279188)
 			v29 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v22))+68)))
 			v31 = v29 & int32(65531)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v22))+68)) = uint16(v31)

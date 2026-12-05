@@ -1106,7 +1106,7 @@ func F__ZN7Manager11captureStopERK5Frame(m *base.Module, l0 int32, l1 int32) int
 								*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+530)) = uint8(v82)
 								v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 140, 8))) = int64(0)
-								v90 = F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100ILi0EEEPKc(m, v9+int32(4), int32(8538909))
+								v90 = F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100ILi0EEEPKc(m, v9+int32(4), int32(8538891))
 								mBase = m.M
 								v91 = m.ExcPending
 								if v91 != 0 {

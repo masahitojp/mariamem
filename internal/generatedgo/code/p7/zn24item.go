@@ -85,7 +85,7 @@ func F__ZN24Item_func_get_system_var5printEP6String15enum_query_type(m *base.Mod
 			return
 		}
 	} else {
-		v15 = F__ZN6String6appendEPKcm(m, l1, int32(8800461), int32(2))
+		v15 = F__ZN6String6appendEPKcm(m, l1, int32(8800443), int32(2))
 		mBase = m.M
 		v16 = m.ExcPending
 		if v16 != 0 {
@@ -154,7 +154,7 @@ func F__ZN24Item_func_get_system_var5printEP6String15enum_query_type(m *base.Mod
 							return
 						}
 					} else {
-						v39 = F__ZN6String6appendEPKcm(m, l1, int32(8844215), int32(7))
+						v39 = F__ZN6String6appendEPKcm(m, l1, int32(8844197), int32(7))
 						mBase = m.M
 						v40 = m.ExcPending
 						if v40 != 0 {
@@ -1345,7 +1345,7 @@ func F__ZN24Item_func_regexp_replaceD2Ev(m *base.Module, l0 int32) int32 {
 	if v11 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v14 == int32(1) {
 			v17 = int32(0)
@@ -1415,7 +1415,7 @@ func F__ZN24Item_func_unix_timestamp25check_vcol_func_processorEPv(m *base.Modul
 			return int32(0)
 		} else {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
-			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8896016), l1, int32(8))
+			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8895998), l1, int32(8))
 			mBase = m.M
 			v24 = m.ExcPending
 			if v24 != 0 {

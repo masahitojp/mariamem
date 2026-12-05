@@ -1263,7 +1263,7 @@ L69:
 	goto L70
 L70:
 	;
-	v365 = F__my_b_write(m, l0, int32(8714309), int32(1))
+	v365 = F__my_b_write(m, l0, int32(8714291), int32(1))
 	mBase = m.M
 	v366 = m.ExcPending
 	if v366 != 0 {
@@ -1437,7 +1437,7 @@ L97:
 	goto L98
 L98:
 	;
-	v453 = F__my_b_write(m, l0, int32(8714280), int32(2))
+	v453 = F__my_b_write(m, l0, int32(8714262), int32(2))
 	mBase = m.M
 	v454 = m.ExcPending
 	if v454 != 0 {
@@ -1472,7 +1472,7 @@ L103:
 	goto L104
 L104:
 	;
-	v494 = F__my_b_write(m, l0, int32(8714309), int32(1))
+	v494 = F__my_b_write(m, l0, int32(8714291), int32(1))
 	mBase = m.M
 	v495 = m.ExcPending
 	if v495 != 0 {

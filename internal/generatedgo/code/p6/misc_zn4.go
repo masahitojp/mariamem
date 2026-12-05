@@ -466,7 +466,7 @@ func F__ZN4Item21val_decimal_from_realEP10my_decimal(m *base.Module, l0 int32, l
 				return int32(0)
 			} else {
 				if v12&int32(30) != 0 {
-					v18 = F__Z25decimal_operation_resultsiPKcS0_(m, v12, int32(8953159), int32(8763149))
+					v18 = F__Z25decimal_operation_resultsiPKcS0_(m, v12, int32(8953178), int32(8763131))
 					mBase = m.M
 					v19 = m.ExcPending
 					if v19 != 0 {
@@ -484,7 +484,7 @@ func F__ZN4Item21val_decimal_from_realEP10my_decimal(m *base.Module, l0 int32, l
 							v43 = base.I32_div_u_s(v26, v42)
 							v46 = v26 - v43*v42
 							if v46&int32(65535) != 0 {
-								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+								v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4))) = v53 - int32(1)
 								v59 = v37 + int32(4)
 							} else {
@@ -566,7 +566,7 @@ func F__ZN4Item21val_decimal_from_realEP10my_decimal(m *base.Module, l0 int32, l
 						v43 = base.I32_div_u_s(v26, v42)
 						v46 = v26 - v43*v42
 						if v46&int32(65535) != 0 {
-							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+							v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4))) = v53 - int32(1)
 							v59 = v37 + int32(4)
 						} else {

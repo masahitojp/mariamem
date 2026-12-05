@@ -67,7 +67,7 @@ func F__ZN30Item_func_json_object_to_arrayD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -97,7 +97,7 @@ func F__ZN30Item_func_json_object_to_arrayD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -331,7 +331,7 @@ func F__ZN30Item_splocal_row_field_by_name5printEP6String15enum_query_type(m *ba
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v94 - v92 + v96
 				v104 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 				v105 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
-				base.MemoryCopy(m, v104+v105, int32(8913757), int32(3))
+				base.MemoryCopy(m, v104+v105, int32(8913739), int32(3))
 				v108 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v108 + int32(2)
 				v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+128))
@@ -347,7 +347,7 @@ func F__ZN30Item_splocal_row_field_by_name5printEP6String15enum_query_type(m *ba
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v120 + v112
 				v128 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 				v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
-				base.MemoryCopy(m, v128+v129, int32(8717026), int32(3))
+				base.MemoryCopy(m, v128+v129, int32(8717008), int32(3))
 				v132 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v132 + int32(2)
 			} else {

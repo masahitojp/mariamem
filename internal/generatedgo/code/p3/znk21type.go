@@ -618,7 +618,7 @@ func F__ZNK21Type_handler_geometry32Column_definition_prepare_stage2EP17Column_d
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	if l3&int64(16) == int64(0) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8717857)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8717839)
 		F_my_error(m, int32(1178), int32(0), v7)
 		mBase = m.M
 		v20 = m.ExcPending

@@ -202,7 +202,7 @@ L7:
 	}
 L8:
 	;
-	v46 = F__ZN6String6appendEPKcm(m, l1, int32(8801378), int32(3))
+	v46 = F__ZN6String6appendEPKcm(m, l1, int32(8801360), int32(3))
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {
@@ -280,7 +280,7 @@ L15:
 	}
 L16:
 	;
-	v89 = F__ZN6String6appendEPKcm(m, l1, int32(8801378), int32(3))
+	v89 = F__ZN6String6appendEPKcm(m, l1, int32(8801360), int32(3))
 	mBase = m.M
 	v90 = m.ExcPending
 	if v90 != 0 {
@@ -396,7 +396,7 @@ func F__ZN16Item_basic_value19create_tmp_field_exEP11st_mem_rootP5TABLEP13Tmp_fi
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+4)) = v27
 				v33 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 2))))
 				if v33&int32(1) != 0 {
-					v36 = int32(8953159)
+					v36 = int32(8953178)
 				} else {
 					v36 = v27
 				}
@@ -1498,7 +1498,7 @@ func F__ZN16Item_func_insertC2EP3THDP4ItemS3_S3_S3_(m *base.Module, l0 int32, l1
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 96, 4))) = v7
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+80)) = v7
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16279172)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16279188)
 	v16 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+68)))
 	v18 = v16 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+68)) = uint16(v18)
@@ -1843,14 +1843,14 @@ func F__ZN16Item_func_nullifD0Ev(m *base.Module, l0 int32) {
 	var v25 int32
 	_ = v25
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16241324)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16241340)
 	v8 = F__ZN14Arg_comparatorD2Ev(m, l0+int32(144))
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v12 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v12 == int32(1) {
 			v15 = int32(0)

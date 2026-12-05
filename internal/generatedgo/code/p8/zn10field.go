@@ -342,7 +342,7 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 						v246 = v223
 					}
 					v247 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8)))
-					*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[628]))) = v247 + int64(1)
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[627]))) = v247 + int64(1)
 				}
 				v254 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)))
 				if v254 == int32(1) {
@@ -521,7 +521,7 @@ func F__ZN10Field_blob11sort_stringEPhj(m *base.Module, l0 int32, l1 int32, l2 i
 							v246 = v223
 						}
 						v247 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v246)), 16536, 8)))
-						*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[628]))) = v247 + int64(1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v246))+uint64(_consts[627]))) = v247 + int64(1)
 					}
 					v254 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+44)))
 					if v254 == int32(1) {

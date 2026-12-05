@@ -409,7 +409,7 @@ func F__ZL12ddl_log_dropP16st_ddl_log_state19ddl_log_action_codejP10handlertonPK
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 128, 4))) = l1
 	if l2 != 0 {
 		if l2 == int32(1) {
-			v26 = int32(8722237)
+			v26 = int32(8722219)
 		} else {
 			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21<<(uint(int32(2))%32))), 27460256, 4)))

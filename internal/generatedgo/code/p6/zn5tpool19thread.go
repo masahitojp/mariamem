@@ -913,8 +913,8 @@ L96:
 	v312 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = v309
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v311 + v312
-	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-	v319 = F_fprintf(m, v317, int32(8931572), v13)
+	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v319 = F_fprintf(m, v317, int32(8931554), v13)
 	mBase = m.M
 	v320 = m.ExcPending
 	if v320 != 0 {

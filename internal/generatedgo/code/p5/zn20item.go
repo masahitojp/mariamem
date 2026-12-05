@@ -4084,7 +4084,7 @@ L16:
 	goto L28
 L17:
 	;
-	v117 = F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m, v19+int32(16), int32(8864757), int32(1), int32(18521900), v65, v19+int32(88))
+	v117 = F__ZN6String4copyEPKcmPK15charset_info_stS4_Pj(m, v19+int32(16), int32(8864739), int32(1), int32(18521900), v65, v19+int32(88))
 	mBase = m.M
 	v118 = m.ExcPending
 	if v118 != 0 {
@@ -4888,7 +4888,7 @@ func F__ZN20Item_func_json_depthD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -4918,7 +4918,7 @@ func F__ZN20Item_func_json_depthD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -5516,7 +5516,7 @@ func F__ZN20Item_func_uncompressD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -5546,7 +5546,7 @@ func F__ZN20Item_func_uncompressD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)

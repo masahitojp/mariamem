@@ -109,7 +109,7 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 							v64 = v34
 						} else {
 							v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+56))
-							v36 = int32(8718406)
+							v36 = int32(8718388)
 							v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 							v41 = base.B2i32(v35 == v36) - base.B2i32(v38 == v36)
 							if v41 != 0 {
@@ -181,7 +181,7 @@ func F__ZL9sort_keysPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {
 						v64 = v34
 					} else {
 						v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+56))
-						v36 = int32(8718406)
+						v36 = int32(8718388)
 						v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
 						v41 = base.B2i32(v35 == v36) - base.B2i32(v38 == v36)
 						if v41 != 0 {

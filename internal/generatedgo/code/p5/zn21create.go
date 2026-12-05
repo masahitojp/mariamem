@@ -465,11 +465,11 @@ func F__ZN21Create_func_year_week13create_nativeEP3THDPK25st_mysql_const_lex_str
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 16, 8))) = int64(957777707015)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+12)) = int32(18522012)
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 88, 8))) = int64(0)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+80)) = int32(16267728)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127)))) = int32(16266852)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+80)) = int32(16267744)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127)))) = int32(16266868)
 					v138 = int32(1)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+56)) = v138
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+52)) = int32(8826259)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+52)) = int32(8826241)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v127))+4)) = v138
 				} else {
 				}

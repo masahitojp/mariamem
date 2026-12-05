@@ -83,7 +83,7 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 			v10 = m.G1
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(372))), 0, 4)))
 			v14 = int32(0)
-			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582716), v14)
+			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582698), v14)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {

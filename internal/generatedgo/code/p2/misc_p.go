@@ -371,7 +371,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+184)) = v19 + v86
 							v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536608, 28, 4)))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+204)) = v19 + v89
-							v98 = F_SizeASN_Items(m, int32(15942032), v45, int32(10), v32+int32(12))
+							v98 = F_SizeASN_Items(m, int32(15942048), v45, int32(10), v32+int32(12))
 							mBase = m.M
 							v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+12))
 							v100 = v98
@@ -429,13 +429,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v137))+52)) = uint8(v170)
 								switch int32(0) {
 								case 0:
-									v192 = int32(15940108)
+									v192 = int32(15940124)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v137))+88)) = int32(9)
 									v196 = v192
 								case 1, 2, 3, 4:
 									v196 = v124
 								case 5:
-									v192 = int32(15940117)
+									v192 = int32(15940133)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v137))+88)) = int32(9)
 									v196 = v192
 								default:
@@ -449,7 +449,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 								v208 = int32(1)
 								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v137))+153)) = uint8(v208)
 								*(*uint8)(unsafe.Add(mBase, uint64(uint32(v137))+133)) = uint8(int32(0))
-								v219 = F_SizeASN_Items(m, int32(15940496), v137+int32(16), int32(8), v137+int32(12))
+								v219 = F_SizeASN_Items(m, int32(15940512), v137+int32(16), int32(8), v137+int32(12))
 								mBase = m.M
 								if v219 != 0 {
 									v231 = v219
@@ -539,7 +539,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+184)) = v19 + v387
 													v390 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536608, 28, 4)))
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+204)) = v19 + v390
-													v399 = F_SizeASN_Items(m, int32(15942032), v346, int32(10), v333+int32(12))
+													v399 = F_SizeASN_Items(m, int32(15942048), v346, int32(10), v333+int32(12))
 													mBase = m.M
 													v400 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+12))
 													v401 = v399
@@ -565,7 +565,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 											} else {
 												if v408 != 0 {
 												} else {
-													v415 = F_SetASN_Items(m, int32(15942032), v333+int32(16), int32(10), v318)
+													v415 = F_SetASN_Items(m, int32(15942048), v333+int32(16), int32(10), v318)
 													mBase = m.M
 												}
 											}
@@ -669,13 +669,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+52)) = uint8(v476)
 																switch int32(0) {
 																case 0:
-																	v498 = int32(15940108)
+																	v498 = int32(15940124)
 																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+88)) = int32(9)
 																	v502 = v498
 																case 1, 2, 3, 4:
 																	v502 = v435
 																case 5:
-																	v498 = int32(15940117)
+																	v498 = int32(15940133)
 																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+88)) = int32(9)
 																	v502 = v498
 																default:
@@ -689,7 +689,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 																v514 = int32(1)
 																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+153)) = uint8(v514)
 																*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+133)) = uint8(int32(0))
-																v525 = F_SizeASN_Items(m, int32(15940496), v443+int32(16), int32(8), v443+int32(12))
+																v525 = F_SizeASN_Items(m, int32(15940512), v443+int32(16), int32(8), v443+int32(12))
 																mBase = m.M
 																if v525 != 0 {
 																	v537 = v525
@@ -699,7 +699,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 																	if v427 == int32(0) {
 																		v537 = int32(-202)
 																	} else {
-																		v535 = F_SetASN_Items(m, int32(15940496), v443+int32(16), int32(8), v427)
+																		v535 = F_SetASN_Items(m, int32(15940512), v443+int32(16), int32(8), v427)
 																		mBase = m.M
 																		v536 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+12))
 																		v537 = v536
@@ -754,13 +754,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 172, 1))) = uint8(v567)
 														v569 = int32(1)
 														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v551))+113)) = uint8(v569)
-														*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940108)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940124)
 														v573 = int32(9)
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+68)) = v573
 														*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 192, 1))) = uint8(v567)
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+164)) = v19
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+184)) = v19 + int32(2060)
-														v587 = F_SizeASN_Items(m, int32(15940656), v563, v573, v551+int32(12))
+														v587 = F_SizeASN_Items(m, int32(15940672), v563, v573, v551+int32(12))
 														mBase = m.M
 														v588 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+12))
 														v589 = v587
@@ -773,13 +773,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 172, 1))) = uint8(v567)
 													v569 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v551))+113)) = uint8(v569)
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940108)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940124)
 													v573 = int32(9)
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+68)) = v573
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 192, 1))) = uint8(v567)
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+164)) = v19
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+184)) = v19 + int32(2060)
-													v587 = F_SizeASN_Items(m, int32(15940656), v563, v573, v551+int32(12))
+													v587 = F_SizeASN_Items(m, int32(15940672), v563, v573, v551+int32(12))
 													mBase = m.M
 													v588 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+12))
 													v589 = v587
@@ -805,7 +805,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 											} else {
 												if v596 != 0 {
 												} else {
-													v603 = F_SetASN_Items(m, int32(15940656), v551+int32(16), int32(9), v318)
+													v603 = F_SetASN_Items(m, int32(15940672), v551+int32(16), int32(9), v318)
 													mBase = m.M
 												}
 											}
@@ -854,13 +854,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v247)), 172, 1))) = uint8(v263)
 						v265 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v247))+113)) = uint8(v265)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+64)) = int32(15940108)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+64)) = int32(15940124)
 						v269 = int32(9)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+68)) = v269
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v247)), 192, 1))) = uint8(v263)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+164)) = v19
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+184)) = v19 + int32(2060)
-						v283 = F_SizeASN_Items(m, int32(15940656), v259, v269, v247+int32(12))
+						v283 = F_SizeASN_Items(m, int32(15940672), v259, v269, v247+int32(12))
 						mBase = m.M
 						v284 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+12))
 						v285 = v283
@@ -951,7 +951,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+184)) = v19 + v387
 												v390 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18536608, 28, 4)))
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+204)) = v19 + v390
-												v399 = F_SizeASN_Items(m, int32(15942032), v346, int32(10), v333+int32(12))
+												v399 = F_SizeASN_Items(m, int32(15942048), v346, int32(10), v333+int32(12))
 												mBase = m.M
 												v400 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v333))+12))
 												v401 = v399
@@ -977,7 +977,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 										} else {
 											if v408 != 0 {
 											} else {
-												v415 = F_SetASN_Items(m, int32(15942032), v333+int32(16), int32(10), v318)
+												v415 = F_SetASN_Items(m, int32(15942048), v333+int32(16), int32(10), v318)
 												mBase = m.M
 											}
 										}
@@ -1081,13 +1081,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+52)) = uint8(v476)
 															switch int32(0) {
 															case 0:
-																v498 = int32(15940108)
+																v498 = int32(15940124)
 																*(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+88)) = int32(9)
 																v502 = v498
 															case 1, 2, 3, 4:
 																v502 = v435
 															case 5:
-																v498 = int32(15940117)
+																v498 = int32(15940133)
 																*(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+88)) = int32(9)
 																v502 = v498
 															default:
@@ -1101,7 +1101,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 															v514 = int32(1)
 															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+153)) = uint8(v514)
 															*(*uint8)(unsafe.Add(mBase, uint64(uint32(v443))+133)) = uint8(int32(0))
-															v525 = F_SizeASN_Items(m, int32(15940496), v443+int32(16), int32(8), v443+int32(12))
+															v525 = F_SizeASN_Items(m, int32(15940512), v443+int32(16), int32(8), v443+int32(12))
 															mBase = m.M
 															if v525 != 0 {
 																v537 = v525
@@ -1111,7 +1111,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 																if v427 == int32(0) {
 																	v537 = int32(-202)
 																} else {
-																	v535 = F_SetASN_Items(m, int32(15940496), v443+int32(16), int32(8), v427)
+																	v535 = F_SetASN_Items(m, int32(15940512), v443+int32(16), int32(8), v427)
 																	mBase = m.M
 																	v536 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v443))+12))
 																	v537 = v536
@@ -1166,13 +1166,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 172, 1))) = uint8(v567)
 													v569 = int32(1)
 													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v551))+113)) = uint8(v569)
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940108)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940124)
 													v573 = int32(9)
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+68)) = v573
 													*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 192, 1))) = uint8(v567)
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+164)) = v19
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+184)) = v19 + int32(2060)
-													v587 = F_SizeASN_Items(m, int32(15940656), v563, v573, v551+int32(12))
+													v587 = F_SizeASN_Items(m, int32(15940672), v563, v573, v551+int32(12))
 													mBase = m.M
 													v588 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+12))
 													v589 = v587
@@ -1185,13 +1185,13 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 172, 1))) = uint8(v567)
 												v569 = int32(1)
 												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v551))+113)) = uint8(v569)
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940108)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+64)) = int32(15940124)
 												v573 = int32(9)
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+68)) = v573
 												*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v551)), 192, 1))) = uint8(v567)
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+164)) = v19
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+184)) = v19 + int32(2060)
-												v587 = F_SizeASN_Items(m, int32(15940656), v563, v573, v551+int32(12))
+												v587 = F_SizeASN_Items(m, int32(15940672), v563, v573, v551+int32(12))
 												mBase = m.M
 												v588 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v551))+12))
 												v589 = v587
@@ -1217,7 +1217,7 @@ func F_PopulateRSAEvpPkeyDer(m *base.Module, l0 int32) int32 {
 										} else {
 											if v596 != 0 {
 											} else {
-												v603 = F_SetASN_Items(m, int32(15940656), v551+int32(16), int32(9), v318)
+												v603 = F_SetASN_Items(m, int32(15940672), v551+int32(16), int32(9), v318)
 												mBase = m.M
 											}
 										}
@@ -2317,7 +2317,7 @@ func F_passwd_from_file(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v6 = m.G0
 	v8 = v6 - int32(16)
 	m.G0 = v8
-	v11 = F_fopen(m, l2, int32(8537406))
+	v11 = F_fopen(m, l2, int32(8537388))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -2349,8 +2349,8 @@ func F_passwd_from_file(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v44
 			v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v47
-			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-			v53 = F_fprintf(m, v51, int32(8930984), v8)
+			v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+			v53 = F_fprintf(m, v51, int32(8930966), v8)
 			mBase = m.M
 			v54 = m.ExcPending
 			if v54 != 0 {

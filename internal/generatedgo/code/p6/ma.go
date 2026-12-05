@@ -5801,8 +5801,8 @@ L66:
 	v242 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1200))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 40, 8))) = v164
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = v242 + int32(1)
-	v248 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
-	F_my_fprintf(m, v248, int32(8933547), v22+int32(32))
+	v248 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
+	F_my_fprintf(m, v248, int32(8933529), v22+int32(32))
 	mBase = m.M
 	v253 = m.ExcPending
 	if v253 != 0 {
@@ -6725,7 +6725,7 @@ func F_ma_crypt_read(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 		} else {
 			v27 = int32(4160)
 		}
-		F_my_printf_error(m, int32(138), int32(8697842), v27, v10)
+		F_my_printf_error(m, int32(138), int32(8697824), v27, v10)
 		mBase = m.M
 		v31 = m.ExcPending
 		if v31 != 0 {

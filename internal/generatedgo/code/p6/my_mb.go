@@ -52,7 +52,7 @@ func F_my_mb_wc_big5(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 							v43 = v9<<(uint(int32(8))%32) | v28
 							if base.Ui32(v43-int32(41280)) < base.Ui32(int32(9917)) {
 								v56 = int32(-82560)
-								v57 = int32(13688000)
+								v57 = int32(13688016)
 								v62 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57+v43<<(uint(int32(1))%32)+v56)), 0, 2))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v62
 								if v62 == int32(0) {
@@ -68,7 +68,7 @@ func F_my_mb_wc_big5(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 									return v76
 								} else {
 									v56 = int32(-103040)
-									v57 = int32(13707840)
+									v57 = int32(13707856)
 									v62 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57+v43<<(uint(int32(1))%32)+v56)), 0, 2))))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v62
 									if v62 == int32(0) {
@@ -84,7 +84,7 @@ func F_my_mb_wc_big5(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 						v43 = v9<<(uint(int32(8))%32) | v28
 						if base.Ui32(v43-int32(41280)) < base.Ui32(int32(9917)) {
 							v56 = int32(-82560)
-							v57 = int32(13688000)
+							v57 = int32(13688016)
 							v62 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57+v43<<(uint(int32(1))%32)+v56)), 0, 2))))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v62
 							if v62 == int32(0) {
@@ -100,7 +100,7 @@ func F_my_mb_wc_big5(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 								return v76
 							} else {
 								v56 = int32(-103040)
-								v57 = int32(13707840)
+								v57 = int32(13707856)
 								v62 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57+v43<<(uint(int32(1))%32)+v56)), 0, 2))))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v62
 								if v62 == int32(0) {
@@ -169,7 +169,7 @@ func F_my_mb_wc_euc_jp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 					return int32(-102)
 				} else {
 					v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
-					v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(9))%32)|v30<<(uint(int32(1))%32))), 14082912, 2))))
+					v34 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9<<(uint(int32(9))%32)|v30<<(uint(int32(1))%32))), 14082928, 2))))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v34
 					if v34 != 0 {
 						v100 = v22
@@ -207,7 +207,7 @@ func F_my_mb_wc_euc_jp(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 					} else {
 						v73 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 1, 1))))
 						v76 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 2, 1))))
-						v80 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(9))%32)|v76<<(uint(int32(1))%32))), 14213984, 2))))
+						v80 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73<<(uint(int32(9))%32)|v76<<(uint(int32(1))%32))), 14214000, 2))))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v80
 						if v80 != 0 {
 							v100 = v67
@@ -296,7 +296,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 			v109 = v5
 			return v109
 		} else {
-			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 13663840, 1))))
+			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 13663856, 1))))
 			if v17 != 0 {
 				v96 = v13
 				v104 = int32(1)
@@ -324,16 +324,16 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 									return int32(-105)
 								} else {
 									v64 = int32(0)
-									v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+									v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 									if v65 < v64 {
 										v109 = v64
 									} else {
-										v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+										v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 										if v68 < int32(0) {
 											v109 = v64
 										} else {
 											v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-											v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+											v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 											if v71 != 0 {
 												v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 												v76 = v75
@@ -343,7 +343,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 											if base.I32_extend8_s(v72) < int32(0) {
 												v109 = v64
 											} else {
-												v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+												v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 												if v79 < int32(0) {
 													v109 = v64
 												} else {
@@ -365,16 +365,16 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 										return int32(-105)
 									} else {
 										v64 = int32(0)
-										v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+										v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 										if v65 < v64 {
 											v109 = v64
 										} else {
-											v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+											v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 											if v68 < int32(0) {
 												v109 = v64
 											} else {
 												v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-												v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+												v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 												if v71 != 0 {
 													v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 													v76 = v75
@@ -384,7 +384,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 												if base.I32_extend8_s(v72) < int32(0) {
 													v109 = v64
 												} else {
-													v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+													v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 													if v79 < int32(0) {
 														v109 = v64
 													} else {
@@ -407,16 +407,16 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 												return int32(-105)
 											} else {
 												v64 = int32(0)
-												v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+												v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 												if v65 < v64 {
 													v109 = v64
 												} else {
-													v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+													v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 													if v68 < int32(0) {
 														v109 = v64
 													} else {
 														v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-														v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+														v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 														if v71 != 0 {
 															v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 															v76 = v75
@@ -426,7 +426,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 														if base.I32_extend8_s(v72) < int32(0) {
 															v109 = v64
 														} else {
-															v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+															v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 															if v79 < int32(0) {
 																v109 = v64
 															} else {
@@ -447,16 +447,16 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 													return int32(-105)
 												} else {
 													v64 = int32(0)
-													v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+													v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 													if v65 < v64 {
 														v109 = v64
 													} else {
-														v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+														v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 														if v68 < int32(0) {
 															v109 = v64
 														} else {
 															v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-															v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+															v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 															if v71 != 0 {
 																v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 																v76 = v75
@@ -466,7 +466,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 															if base.I32_extend8_s(v72) < int32(0) {
 																v109 = v64
 															} else {
-																v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+																v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 																if v79 < int32(0) {
 																	v109 = v64
 																} else {
@@ -490,23 +490,23 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 											}
 										}
 									} else {
-										v46 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39<<(uint(int32(1))%32)+int32(13663872))), 0, 2))))
+										v46 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39<<(uint(int32(1))%32)+int32(13663888))), 0, 2))))
 										if v46 == int32(0) {
 											if v29 != int32(64) {
 												if base.Ui32(l3) < base.Ui32(l2+int32(5)) {
 													return int32(-105)
 												} else {
 													v64 = int32(0)
-													v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+													v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 													if v65 < v64 {
 														v109 = v64
 													} else {
-														v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+														v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 														if v68 < int32(0) {
 															v109 = v64
 														} else {
 															v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-															v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+															v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 															if v71 != 0 {
 																v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 																v76 = v75
@@ -516,7 +516,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 															if base.I32_extend8_s(v72) < int32(0) {
 																v109 = v64
 															} else {
-																v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+																v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 																if v79 < int32(0) {
 																	v109 = v64
 																} else {
@@ -537,16 +537,16 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 														return int32(-105)
 													} else {
 														v64 = int32(0)
-														v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675968, 1))))
+														v65 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 13675984, 1))))
 														if v65 < v64 {
 															v109 = v64
 														} else {
-															v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675968, 1))))
+															v68 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 13675984, 1))))
 															if v68 < int32(0) {
 																v109 = v64
 															} else {
 																v71 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 0, 1))))
-																v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675968, 1))))
+																v72 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 13675984, 1))))
 																if v71 != 0 {
 																	v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 1))))
 																	v76 = v75
@@ -556,7 +556,7 @@ func F_my_mb_wc_filename(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 																if base.I32_extend8_s(v72) < int32(0) {
 																	v109 = v64
 																} else {
-																	v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675968, 1))))
+																	v79 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 13675984, 1))))
 																	if v79 < int32(0) {
 																		v109 = v64
 																	} else {

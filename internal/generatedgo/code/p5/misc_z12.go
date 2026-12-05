@@ -6212,7 +6212,7 @@ func F__Z12ut_print_bufRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKvm(m *ba
 	}
 L1:
 	;
-	v83 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8897159), int32(1))
+	v83 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8897141), int32(1))
 	mBase = m.M
 	v84 = m.ExcPending
 	if v84 != 0 {

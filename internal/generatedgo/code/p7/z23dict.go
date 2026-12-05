@@ -395,7 +395,7 @@ L17:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(-1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = int32(0)
 	v95 = int32(2)
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v13+int32(16), v95, v13+int32(1072), v13+int32(656), int32(1), v95, int32(8702545), int32(660))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v13+int32(16), v95, v13+int32(1072), v13+int32(656), int32(1), v95, int32(8702527), int32(660))
 	mBase = m.M
 	v105 = m.ExcPending
 	if v105 != 0 {
@@ -1497,19 +1497,19 @@ func F__Z23dict_stats_rename_indexPKcS0_S0_S0_P5trx_t(m *base.Module, l0 int32, 
 					if v49 != 0 {
 						return int32(0)
 					} else {
-						F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8708632), l0)
+						F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8708614), l0)
 						mBase = m.M
 						v52 = m.ExcPending
 						if v52 != 0 {
 							return int32(0)
 						} else {
-							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8647212), l1)
+							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8647194), l1)
 							mBase = m.M
 							v55 = m.ExcPending
 							if v55 != 0 {
 								return int32(0)
 							} else {
-								F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8664699), l2)
+								F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8664681), l2)
 								mBase = m.M
 								v58 = m.ExcPending
 								if v58 != 0 {
@@ -1584,19 +1584,19 @@ func F__Z23dict_stats_rename_indexPKcS0_S0_S0_P5trx_t(m *base.Module, l0 int32, 
 				if v49 != 0 {
 					return int32(0)
 				} else {
-					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8708632), l0)
+					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8708614), l0)
 					mBase = m.M
 					v52 = m.ExcPending
 					if v52 != 0 {
 						return int32(0)
 					} else {
-						F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8647212), l1)
+						F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8647194), l1)
 						mBase = m.M
 						v55 = m.ExcPending
 						if v55 != 0 {
 							return int32(0)
 						} else {
-							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8664699), l2)
+							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v48, int32(8664681), l2)
 							mBase = m.M
 							v58 = m.ExcPending
 							if v58 != 0 {

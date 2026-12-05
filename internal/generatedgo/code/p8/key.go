@@ -1487,7 +1487,7 @@ func F_sort_key_read_1(m *base.Module, l0 int32, l1 int32) int32 {
 				v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+84))
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1184, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = v29 + v27
-				F_mi_check_print_error(m, v28, int32(8616550), v9)
+				F_mi_check_print_error(m, v28, int32(8616532), v9)
 				mBase = m.M
 				v35 = m.ExcPending
 				if v35 != 0 {

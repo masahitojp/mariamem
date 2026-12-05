@@ -319,7 +319,7 @@ func F__ZNK27Type_handler_decimal_result14make_in_vectorEP3THDPK12Item_func_inj(
 		}
 	} else {
 		if v8 != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258380)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258396)
 			v22 = F_thd_calloc(m, l1, l3*int32(56))
 			mBase = m.M
 			v23 = m.ExcPending
@@ -334,7 +334,7 @@ func F__ZNK27Type_handler_decimal_result14make_in_vectorEP3THDPK12Item_func_inj(
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v22
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 44, 4))) = v8 + int32(48)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+36)) = int32(9)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215884)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215900)
 				return v8
 			}
 		} else {
@@ -553,7 +553,7 @@ func F__ZNK27Type_handler_decimal_result20create_typecast_itemEP3THDP4ItemRK20Ty
 			v46 = base.I32_wrap_i64(v45)
 			v47 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+6)))
 			if base.Ui32(v46) < base.Ui32(v47) {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8953178)
 				v51 = int32(0)
 				F_my_error(m, int32(1427), v51, v11)
 				mBase = m.M

@@ -280,7 +280,7 @@ L12:
 	goto L10
 L13:
 	;
-	v57 = F__ZN11Json_writer10add_memberEPKc(m, v11+int32(8), int32(8553582))
+	v57 = F__ZN11Json_writer10add_memberEPKc(m, v11+int32(8), int32(8553564))
 	mBase = m.M
 	v58 = m.ExcPending
 	if v58 != 0 {

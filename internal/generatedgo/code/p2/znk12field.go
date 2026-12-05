@@ -359,12 +359,12 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 					if v34 == int32(18521900) {
 						v50 = int32(8412709)
 					} else {
-						v50 = int32(8536232)
+						v50 = int32(8536214)
 					}
 					if v34 == int32(18521900) {
 						v53 = int32(8412760)
 					} else {
-						v53 = int32(8536308)
+						v53 = int32(8536290)
 					}
 					if v31 == int32(253) {
 						v56 = v50
@@ -373,9 +373,9 @@ func F__ZNK12Field_string8sql_typeER6String(m *base.Module, l0 int32, l1 int32) 
 					}
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v56
 					if v42 == int32(253) {
-						v62 = int32(8827039)
+						v62 = int32(8827021)
 					} else {
-						v62 = int32(8953159)
+						v62 = int32(8953178)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4))) = v62
 					v65 = m.T0[v24].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v22, v21, v20, int32(8506351), v16)

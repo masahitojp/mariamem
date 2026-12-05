@@ -90,7 +90,7 @@ L6:
 	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))))
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = v24
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8748065)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8748047)
 	F_my_error(m, int32(1308), int32(0), v7)
 	mBase = m.M
 	v33 = m.ExcPending

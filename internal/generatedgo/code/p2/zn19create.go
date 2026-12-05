@@ -346,7 +346,7 @@ func F__ZN19Create_func_to_char13create_nativeEP3THDPK25st_mysql_const_lex_strin
 			} else {
 				if v30 != 0 {
 					v141 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406108, 0, 4)))
-					v142 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v30, l1, int32(8733674), int32(21), v141)
+					v142 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v30, l1, int32(8733656), int32(21), v141)
 					mBase = m.M
 					v143 = m.ExcPending
 					if v143 != 0 {
@@ -1689,7 +1689,7 @@ L64:
 	v292 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v291)), 4, 4)))
 	v293 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v292)), 0, 4)))
 	v294 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v293)), 2472, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 16, 4))) = int32(8717948)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 16, 4))) = int32(8717930)
 	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v288, int32(1), int32(1618), v294, v217+int32(16))
 	mBase = m.M
 	v302 = m.ExcPending
@@ -1701,7 +1701,7 @@ L64:
 L65:
 	;
 	v282 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v282, int32(1), int32(1478), int32(8836092))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v282, int32(1), int32(1478), int32(8836074))
 	mBase = m.M
 	v287 = m.ExcPending
 	if v287 != 0 {
@@ -1723,7 +1723,7 @@ L67:
 L68:
 	;
 	v270 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v270, int32(1), int32(1478), int32(8850176))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v270, int32(1), int32(1478), int32(8850158))
 	mBase = m.M
 	v275 = m.ExcPending
 	if v275 != 0 {
@@ -1839,7 +1839,7 @@ L87:
 	goto L88
 L88:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4))) = int32(8717932)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 0, 4))) = int32(8717914)
 	F_my_error(m, int32(1618), int32(1024), v217)
 	mBase = m.M
 	v357 = m.ExcPending

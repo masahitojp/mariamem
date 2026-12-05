@@ -1035,7 +1035,7 @@ func F__ZNK26Type_handler_string_result13Item_val_boolEP4Item(m *base.Module, l0
 				}
 			} else {
 				*(*float64)(unsafe.Add(mBase, uint64(uint32(v8))+32)) = v44
-				v47 = int32(8757419)
+				v47 = int32(8757401)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = v47
 				v49 = int32(257)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 158, 2))) = uint16(v49)
@@ -1143,7 +1143,7 @@ func F__ZNK26Type_handler_string_result22union_element_finalizeEP16Item_type_hol
 	m.G0 = v5
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 16, 4)))
 	if v7 == int32(1) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4))) = int32(8754623)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 0, 4))) = int32(8754605)
 		F_my_error(m, int32(1271), int32(0), v5)
 		mBase = m.M
 		v17 = m.ExcPending

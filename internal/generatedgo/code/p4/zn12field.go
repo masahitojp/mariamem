@@ -1443,7 +1443,7 @@ func F__ZN12Field_medium4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) int
 				return v45
 			}
 		} else {
-			v13 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
+			v13 = F___dynamic_cast(m, l1, int32(16009972), int32(16010128), int32(0))
 			mBase = m.M
 			v16 = m.ExcPending
 			if v16 != 0 {
@@ -1607,7 +1607,7 @@ func F__ZN12Field_vector13store_decimalEPK10my_decimal(m *base.Module, l0 int32,
 	m.G0 = v6
 	base.MemoryFill(m, v6+int32(12), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 524, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060688)
 	F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v6+int32(8))
 	mBase = m.M
 	v21 = m.ExcPending
@@ -1671,7 +1671,7 @@ func F__ZN12Field_vector5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 	m.G0 = v6
 	base.MemoryFill(m, v6, int32(0), int32(516))
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 520, 8))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16060452)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16060468)
 	F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v6)
 	mBase = m.M
 	v17 = m.ExcPending

@@ -365,7 +365,7 @@ func F___wasm_signal(m *base.Module, l0 int32) {
 				v52 = base.AtomicFence(m)
 				*(*int32)(unsafe.Add(mBase, _consts[2])) = int32(1)
 				v56 = base.AtomicFence(m)
-				F___wasi_callback_signal(m, int32(8688316))
+				F___wasi_callback_signal(m, int32(8688298))
 				mBase = m.M
 				v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18773540, 0, 4)))
 				m.T0[v60].(func(*base.Module, int32))(m, l0)
@@ -374,7 +374,7 @@ func F___wasm_signal(m *base.Module, l0 int32) {
 				if v62 != 0 {
 					return
 				} else {
-					F___wasi_callback_signal(m, int32(8578681))
+					F___wasi_callback_signal(m, int32(8578663))
 					mBase = m.M
 					m.G0 = v7 + int32(32)
 					return
@@ -7786,7 +7786,7 @@ func F_wt_resource_create(m *base.Module, l0 int32) {
 	_ = v162
 	var v163 int32
 	_ = v163
-	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
+	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003504, 0, 4)))
 	v4 = l0 + v3
 	base.MemoryFill(m, v4, int32(0), int32(184))
 	v8 = int32(24)

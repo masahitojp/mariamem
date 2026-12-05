@@ -44,7 +44,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 	_ = v36
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 500, 1))))
 	if v5 == int32(1) {
-		v9 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8580827))
+		v9 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8580809))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {
@@ -56,7 +56,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 			if v12 != 0 {
 				return
 			} else {
-				v14 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8666957))
+				v14 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8666939))
 				mBase = m.M
 				v15 = m.ExcPending
 				if v15 != 0 {
@@ -68,7 +68,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 					if v18 != 0 {
 						return
 					} else {
-						v20 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8647212))
+						v20 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8647194))
 						mBase = m.M
 						v21 = m.ExcPending
 						if v21 != 0 {
@@ -80,7 +80,7 @@ func F__ZN14Explain_delete18print_explain_jsonEP13Explain_queryP11Json_writerb(m
 							if v23 != 0 {
 								return
 							} else {
-								v25 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8653866))
+								v25 = F__ZN11Json_writer10add_memberEPKc(m, l2, int32(8653848))
 								mBase = m.M
 								v26 = m.ExcPending
 								if v26 != 0 {

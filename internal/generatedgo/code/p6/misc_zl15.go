@@ -268,9 +268,9 @@ func F__ZL15create_func_notP11my_xpath_stPP4Itemj(m *base.Module, l0 int32, l1 i
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+12)) = int32(18522012)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16363304)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v24))+70)) = uint16(v45)
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 128, 4))) = int32(16227604)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 128, 4))) = int32(16227620)
 				v56 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16226704)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16226720)
 				v61 = v56 * int64(21)
 				if base.I32_wrap_i64(int64(base.Ui64(v61)>>(uint(int64(32))%64))) != 0 {
 					v66 = int32(-1)
@@ -842,7 +842,7 @@ func F__ZL15create_log_fileby(m *base.Module, l0 int32, l1 int64) int32 {
 		v35 = v32 - v34
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27746432, 0, 8))) = v35
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27746424, 0, 8))) = v35 - int64(base.Ui64(v35)>>(uint(int64(3))%64))
-		F__Z17get_log_file_pathPKc(m, v10+int32(164), int32(8819868))
+		F__Z17get_log_file_pathPKc(m, v10+int32(164), int32(8819850))
 		mBase = m.M
 		v46 = m.ExcPending
 		if v46 != 0 {
@@ -1048,7 +1048,7 @@ func F__ZL15create_log_fileby(m *base.Module, l0 int32, l1 int64) int32 {
 								}
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8923476)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8923458)
 								v105 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v99, v10+int32(8))
 								mBase = m.M
 								v106 = m.ExcPending
@@ -1145,7 +1145,7 @@ func F__ZL15create_log_fileby(m *base.Module, l0 int32, l1 int64) int32 {
 										}
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8920970)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8920952)
 										v115 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v109, v10+int32(8))
 										mBase = m.M
 										v116 = m.ExcPending

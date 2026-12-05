@@ -141,7 +141,7 @@ func F__ZN11Item_sum_sp8val_realEv(m *base.Module, l0 int32) float64 {
 	v6 = m.G1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(372))), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[845]))) = v10 | int32(128)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[844]))) = v10 | int32(128)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	v20 = F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m, l0+int32(172), v9, l0+int32(74), v18, v19)
@@ -150,7 +150,7 @@ func F__ZN11Item_sum_sp8val_realEv(m *base.Module, l0 int32) float64 {
 	if v23 != 0 {
 		return float64(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[845]))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[844]))) = v10
 		if v20 != 0 {
 			v31 = float64(0)
 			return v31

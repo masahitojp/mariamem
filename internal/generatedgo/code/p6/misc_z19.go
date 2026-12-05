@@ -209,7 +209,7 @@ func F__Z19ddl_log_write_entryP16st_ddl_log_entryPP23st_ddl_log_memory_entry(m *
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v3
 	v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27500977, 0, 1))))
 	if v14 == v3 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(8668128)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(8668110)
 		F_my_error(m, int32(1815), int32(0), v9+int32(16))
 		mBase = m.M
 		v26 = m.ExcPending
@@ -1009,7 +1009,7 @@ L25:
 	v96 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 	v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485420, 0, 4)))
 	v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105)), 4, 4)))
-	v107 = m.T0[v106].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v96), base.I32_wrap_i64(int64(base.Ui64(v96)>>(uint(int64(32))%64))), int32(8665679), int32(6), int32(0))
+	v107 = m.T0[v106].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v96), base.I32_wrap_i64(int64(base.Ui64(v96)>>(uint(int64(32))%64))), int32(8665661), int32(6), int32(0))
 	mBase = m.M
 	v108 = m.ExcPending
 	if v108 != 0 {
@@ -2484,7 +2484,7 @@ L96:
 	}
 L97:
 	;
-	v364 = F__Z31ha_check_if_updates_are_ignoredP3THDP10handlertonPKc(m, l0, v362, int32(8779250))
+	v364 = F__Z31ha_check_if_updates_are_ignoredP3THDP10handlertonPKc(m, l0, v362, int32(8779232))
 	mBase = m.M
 	v365 = m.ExcPending
 	if v365 != 0 {
@@ -3395,7 +3395,7 @@ L221:
 	}
 L222:
 	;
-	v808 = F__ZN6String6appendEPKcm(m, v732+int32(8), int32(8927392), int32(4))
+	v808 = F__ZN6String6appendEPKcm(m, v732+int32(8), int32(8927374), int32(4))
 	mBase = m.M
 	v809 = m.ExcPending
 	if v809 != 0 {

@@ -243,7 +243,7 @@ func F__ZN17Json_schema_const14handle_keywordEP3THDP11st_mem_rootP16st_json_engi
 	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+40))
 	v16 = int64(0)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 24, 8))) = v16
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(8953178)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 30, 8))) = v16
 	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+20))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v22
@@ -362,7 +362,7 @@ L11:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 24, 4))) = v75
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 100, 4))) = int32(15991112)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 100, 4))) = int32(15991128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v66))+32)) = v71
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v66))+96)) = v71
 	goto L14

@@ -63,7 +63,7 @@ func F__ZN12Field_double4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) int
 				return v27
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009972), int32(16010128), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {
@@ -251,13 +251,13 @@ func F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m *base.Module, l0 int32
 		if v31 != 0 {
 			v52 = v31
 		} else {
-			v52 = int32(8953159)
+			v52 = int32(8953178)
 		}
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v52
 		if v30 != 0 {
 			v55 = v30
 		} else {
-			v55 = int32(8953159)
+			v55 = int32(8953178)
 		}
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = v55
 		v61 = m.T0[v34].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, int32(18522012), v12+int32(32), int32(512), v37, v12)
@@ -349,7 +349,7 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = l3
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+520)) = l2
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+516)) = l1
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060348)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060364)
 			F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 			mBase = m.M
 			v34 = m.ExcPending
@@ -367,7 +367,7 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18521900)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+520)) = l2
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+516)) = l1
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060348)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060364)
 				F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 				mBase = m.M
 				v50 = m.ExcPending
@@ -423,7 +423,7 @@ func F__ZN12Field_vector5storeEPKcmPK15charset_info_st(m *base.Module, l0 int32,
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 524, 4))) = int32(18521900)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+520)) = l2
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+516)) = l1
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060348)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = int32(16060364)
 						F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v12)
 						mBase = m.M
 						v88 = m.ExcPending

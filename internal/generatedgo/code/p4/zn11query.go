@@ -1352,8 +1352,8 @@ func F__ZN11Query_cache4lockEP3THD(m *base.Module, l0 int32) {
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = l0
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = int32(721)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+24)) = int32(8705257)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+20)) = int32(8800898)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+24)) = int32(8705239)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+20)) = int32(8800880)
 	v20 = v6 + int32(8)
 	if l0 != 0 {
 		v21 = int32(18550156)

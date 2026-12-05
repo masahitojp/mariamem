@@ -3226,16 +3226,30 @@ func F_fopen(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v8
 	var v9 int32
 	_ = v9
-	var v22 int32
-	_ = v22
-	var v31 int32
-	_ = v31
-	var v38 int32
-	_ = v38
-	var v47 int32
-	_ = v47
+	var v10 int32
+	_ = v10
 	var v85 int32
 	_ = v85
+	var v98 int32
+	_ = v98
+	var v99 int32
+	_ = v99
+	var v102 int32
+	_ = v102
+	var v103 int32
+	_ = v103
+	var v106 int32
+	_ = v106
+	var v110 int32
+	_ = v110
+	var v111 int32
+	_ = v111
+	var v113 int32
+	_ = v113
+	var v119 int32
+	_ = v119
+	var v120 int32
+	_ = v120
 	var v127 int32
 	_ = v127
 	var v128 int32
@@ -3304,9 +3318,10 @@ func F_fopen(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v228
 	var v239 int32
 	_ = v239
-	v8 = int32(8708906)
+	v8 = int32(8708888)
 	v9 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
-	goto L8
+	v10 = int32(4)
+	goto L7
 L1:
 	;
 	return v239
@@ -3333,64 +3348,70 @@ L5:
 L6:
 	;
 	goto L22
-L8:
+L7:
 	;
-	goto L9
-L9:
-	;
-	v22 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708906, 0, 1))))
-	if v22 == v9&int32(255) {
-		goto L10
-	} else {
-		goto L11
-	}
-L10:
-	;
-	v127 = v8
-	v128 = int32(4)
-	goto L5
-L11:
-	;
-	goto L12
-L12:
-	;
-	v31 = int32(8708907)
-	goto L13
-L13:
-	;
-	goto L14
-L14:
-	;
-	v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708907, 0, 1))))
-	if v38 == v9&int32(255) {
-		v127 = v31
-		v128 = int32(3)
-		goto L5
-	} else {
-		goto L15
-	}
-L15:
-	;
-	v47 = int32(8708908)
 	goto L6
 L22:
 	;
-	v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708908, 0, 1))))
+	v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708888, 0, 1))))
 	if v85 == v9&int32(255) {
+		v119 = v8
+		v120 = v10
 		goto L23
 	} else {
 		goto L24
 	}
 L23:
 	;
-	goto L30
+	if v120 == int32(0) {
+		goto L4
+	} else {
+		goto L30
+	}
 L24:
 	;
+	goto L25
+L25:
+	;
+	v98 = v8
+	v99 = v10
+	goto L26
+L26:
+	;
+	v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98)), 0, 4)))
+	v103 = v102 ^ v9&int32(255)*int32(16843009)
+	v106 = int32(-2139062144)
+	if (int32(16843008)-v103|v103)&v106 != v106 {
+		v127 = v98
+		v128 = v99
+		goto L5
+	} else {
+		goto L28
+	}
+L27:
+	;
+	v119 = v111
+	v120 = v113
 	goto L23
+L28:
+	;
+	v110 = int32(4)
+	v111 = v98 + v110
+	v113 = v99 - v110
+	if base.Ui32(int32(3)) < base.Ui32(v113) {
+		v98 = v111
+		v99 = v113
+		goto L26
+	} else {
+		goto L29
+	}
+L29:
+	;
+	goto L27
 L30:
 	;
-	v127 = v47
-	v128 = int32(2)
+	v127 = v119
+	v128 = v120
 	goto L5
 L31:
 	;

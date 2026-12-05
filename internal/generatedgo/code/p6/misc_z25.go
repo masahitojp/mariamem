@@ -1040,7 +1040,7 @@ L62:
 	}
 L63:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v475 = m.ExcPending
 	if v475 != 0 {
@@ -2905,7 +2905,7 @@ L17:
 	goto L18
 L18:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884700), int32(8706390), int32(1241))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884682), int32(8706372), int32(1241))
 	mBase = m.M
 	v898 = m.ExcPending
 	if v898 != 0 {

@@ -960,7 +960,7 @@ func F_InitSSL_Suites(m *base.Module, l0 int32) int32 {
 			if base.Ui32(int32(8)) < base.Ui32(v30) {
 				v39 = int32(0)
 			} else {
-				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(int32(2))%32)+int32(15921536))), 0, 4)))
+				v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(int32(2))%32)+int32(15921552))), 0, 4)))
 				v39 = v37
 			}
 		}

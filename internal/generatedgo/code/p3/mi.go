@@ -2497,9 +2497,9 @@ func F__mi_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int64) int32 {
 						v32 = v26
 					} else {
 						if v20 != 0 {
-							v29 = int32(15996044)
-						} else {
 							v29 = int32(15996060)
+						} else {
+							v29 = int32(15996076)
 						}
 						v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v21)), 0, 1))))
 						v32 = v31
@@ -2746,9 +2746,9 @@ func F__mi_get_block_info(m *base.Module, l0 int32, l1 int32, l2 int64) int32 {
 			v32 = v26
 		} else {
 			if v20 != 0 {
-				v29 = int32(15996044)
-			} else {
 				v29 = int32(15996060)
+			} else {
+				v29 = int32(15996076)
 			}
 			v31 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+v21)), 0, 1))))
 			v32 = v31
@@ -5857,7 +5857,7 @@ func F_mi_checksum(m *base.Module, l0 int32, l1 int32) int32 {
 					if v80 != 0 {
 						v82 = v80
 					} else {
-						v82 = int32(8953159)
+						v82 = int32(8953178)
 					}
 					v83 = F_crc32_z(m, v25, v82, v78)
 					mBase = m.M
@@ -5938,7 +5938,7 @@ func F_mi_checksum(m *base.Module, l0 int32, l1 int32) int32 {
 				if v144 != 0 {
 					v148 = v144
 				} else {
-					v148 = int32(8953159)
+					v148 = int32(8953178)
 				}
 				v149 = F_crc32_z(m, v100, v148, v142)
 				mBase = m.M
@@ -9136,7 +9136,7 @@ L333:
 	v1329 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1328)), 200, 1))))
 	v1331 = v1329 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v1328))+200)) = uint8(v1331)
-	F__mi_report_crashed(m, l0, int32(8707173), int32(227))
+	F__mi_report_crashed(m, l0, int32(8707155), int32(227))
 	mBase = m.M
 	v1336 = m.ExcPending
 	if v1336 != 0 {

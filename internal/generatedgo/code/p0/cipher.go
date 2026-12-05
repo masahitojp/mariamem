@@ -78,7 +78,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 			v91 = v45
 			if l0 != int32(204) {
 				if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-					return int32(8776696)
+					return int32(8776678)
 				} else {
 					v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 					return v122
@@ -108,7 +108,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 						return v130
 					default:
 						if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-							return int32(8776696)
+							return int32(8776678)
 						} else {
 							v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							return v122
@@ -154,7 +154,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 				v91 = v45
 				if l0 != int32(204) {
 					if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-						return int32(8776696)
+						return int32(8776678)
 					} else {
 						v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						return v122
@@ -184,7 +184,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 							return v130
 						default:
 							if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-								return int32(8776696)
+								return int32(8776678)
 							} else {
 								v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								return v122
@@ -201,7 +201,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 		v91 = v3
 		if l0 != int32(204) {
 			if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-				return int32(8776696)
+				return int32(8776678)
 			} else {
 				v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 				return v122
@@ -231,7 +231,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 					return v130
 				default:
 					if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-						return int32(8776696)
+						return int32(8776678)
 					} else {
 						v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						return v122
@@ -242,7 +242,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 	case 19:
 		v17 = (l1 - int32(1)) & int32(255)
 		if base.Ui32(int32(3)) <= base.Ui32(v17) {
-			return int32(8776696)
+			return int32(8776678)
 		} else {
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 			v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 4, 4)))
@@ -253,7 +253,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 			v91 = v3
 			if l0 != int32(204) {
 				if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-					return int32(8776696)
+					return int32(8776678)
 				} else {
 					v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 					return v122
@@ -283,7 +283,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 						return v130
 					default:
 						if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-							return int32(8776696)
+							return int32(8776678)
 						} else {
 							v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							return v122
@@ -298,7 +298,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 					v91 = v3
 					if l0 != int32(204) {
 						if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-							return int32(8776696)
+							return int32(8776678)
 						} else {
 							v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							return v122
@@ -328,7 +328,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 								return v130
 							default:
 								if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-									return int32(8776696)
+									return int32(8776678)
 								} else {
 									v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									return v122
@@ -346,7 +346,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 				v91 = v3
 				if l0 != int32(204) {
 					if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-						return int32(8776696)
+						return int32(8776678)
 					} else {
 						v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						return v122
@@ -376,7 +376,7 @@ func F_GetCipherNameIana(m *base.Module, l0 int32, l1 int32) int32 {
 							return v130
 						default:
 							if v91&base.B2i32(l1 == int32(22)) == int32(0) {
-								return int32(8776696)
+								return int32(8776678)
 							} else {
 								v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								return v122

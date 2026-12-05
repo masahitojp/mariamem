@@ -1130,7 +1130,7 @@ func F_wolfSSL_MakeTlsMasterSecret(m *base.Module, l0 int32, l1 int32, l2 int32,
 	m.G0 = v12
 	v14 = int32(16)
 	base.Simd_p_fx29(m, l4, v12, l5)
-	v30 = int32(15921710)
+	v30 = int32(15921726)
 	v31 = int32(13)
 	v32 = int32(64)
 	v34 = int32(-2)
@@ -3983,7 +3983,7 @@ L68:
 	goto L67
 L69:
 	;
-	v289 = int32(15943264)
+	v289 = int32(15943280)
 	v290 = int32(0)
 	v291, v291__h = base.Simd_p_v128_load(m, v283, v290)
 	v292 = int32(4)
@@ -4067,7 +4067,7 @@ L73:
 	;
 	v543 = v239 + v536
 	v544 = int32(1)
-	v546 = int32(15943264)
+	v546 = int32(15943280)
 	v547 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v533)), 0, 1))))
 	v551 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v546+v547&int32(15))), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v543+v544)), 0, 1))) = uint8(v551)
@@ -4413,7 +4413,7 @@ func F_wolfssl_read_file_static(m *base.Module, l0 int32, l1 int32, l2 int32) in
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v70
 		return v71
 	} else {
-		v12 = F_fopen(m, l0, int32(8707663))
+		v12 = F_fopen(m, l0, int32(8707645))
 		mBase = m.M
 		v15 = m.ExcPending
 		if v15 != 0 {

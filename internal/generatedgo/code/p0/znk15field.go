@@ -902,12 +902,12 @@ func F__ZNK15Field_varstring8sql_typeER6String(m *base.Module, l0 int32, l1 int3
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v27
 			if v23 != 0 {
-				v32 = int32(8536232)
+				v32 = int32(8536214)
 			} else {
 				v32 = int32(8412709)
 			}
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v32
-			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868707), v12)
+			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868689), v12)
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {

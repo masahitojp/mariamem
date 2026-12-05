@@ -270,14 +270,14 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 								switch v61 - int32(2025223203) {
 								case 0:
 									v124 = v105
-									v125 = int32(15940108)
+									v125 = int32(15940124)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								case 1, 2, 3, 4:
 									v129 = v64
 								case 5:
 									v124 = v105
-									v125 = int32(15940117)
+									v125 = int32(15940133)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								default:
@@ -285,7 +285,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 										v129 = v64
 									} else {
 										v124 = int32(7)
-										v125 = int32(15940126)
+										v125 = int32(15940142)
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 										v129 = v125
 									}
@@ -293,7 +293,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 							} else {
 								if v61 == int32(2058777635) {
 									v124 = v105
-									v125 = int32(15940136)
+									v125 = int32(15940152)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 									v129 = v125
 								} else {
@@ -301,7 +301,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 										v129 = v64
 									} else {
 										v124 = int32(3)
-										v125 = int32(15940133)
+										v125 = int32(15940149)
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+88)) = v124
 										v129 = v125
 									}
@@ -325,7 +325,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 							v141 = int32(1)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+153)) = uint8(v141)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v70))+133)) = uint8(base.B2i32(v61 != int32(2025223203)))
-							v152 = F_SizeASN_Items(m, int32(15940496), v70+int32(16), int32(8), v70+int32(12))
+							v152 = F_SizeASN_Items(m, int32(15940512), v70+int32(16), int32(8), v70+int32(12))
 							mBase = m.M
 							if v152 != 0 {
 								v164 = v152
@@ -335,7 +335,7 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 								if v39 == int32(0) {
 									v164 = int32(-202)
 								} else {
-									v162 = F_SetASN_Items(m, int32(15940496), v70+int32(16), int32(8), v39)
+									v162 = F_SetASN_Items(m, int32(15940512), v70+int32(16), int32(8), v39)
 									mBase = m.M
 									v163 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+12))
 									v164 = v163
@@ -484,9 +484,9 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 					return v301
 				} else {
 					v176 = v172 << (uint(int32(2)) % 32)
-					v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176+int32(15988588))), 0, 4)))
-					v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988568)+v176)), 0, 4)))
-					v188 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988624)+v172)), 0, 1))))
+					v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v176+int32(15988604))), 0, 4)))
+					v182 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988584)+v176)), 0, 4)))
+					v188 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988640)+v172)), 0, 1))))
 					v189 = F_wc_RNG_GenerateBlock(m, l1, v21+int32(16), v188)
 					mBase = m.M
 					v190 = m.ExcPending
@@ -498,8 +498,8 @@ func F_wc_PKCS12_shroud_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 							m.G0 = v21 + int32(48)
 							return v301
 						} else {
-							v198 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988616)+v172)), 0, 1))))
-							v202 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988608)+v172)), 0, 1))))
+							v198 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988632)+v172)), 0, 1))))
+							v202 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(15988624)+v172)), 0, 1))))
 							v205 = F_TraditionalEnc_ex(m, l4, l5, v39, v21+int32(44), l7, l8, v198, v202, v179, v21+int32(16), v188, l9, v182, l1, v40)
 							mBase = m.M
 							v206 = m.ExcPending

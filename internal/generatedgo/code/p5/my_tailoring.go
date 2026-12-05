@@ -24,28 +24,28 @@ func F_my_tailoring_tis620_thai_ci(m *base.Module, l0 int32, l1 int32, l2 int32)
 	_ = v32
 	var v33 int64
 	_ = v33
-	v6 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913664, 0, 8)))
+	v6 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913680, 0, 8)))
 	switch l2 {
 	case 0:
-		v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913576, 0, 8)))
+		v8 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913592, 0, 8)))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v8
 	case 1:
 		v33 = v6
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v33
 	default:
 		if l2&int32(-194) == int32(0) {
-			v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913672, 0, 8)))
+			v15 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913688, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v15
 		} else {
 			if base.Ui32(l2) < base.Ui32(int32(8)) {
-				v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913680, 0, 8)))
+				v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913696, 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v20
 			} else {
 				if base.Ui32(l2) < base.Ui32(int32(16)) {
-					v25 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913688, 0, 8)))
+					v25 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913704, 0, 8)))
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v25
 				} else {
-					v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913696, 0, 8)))
+					v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15913712, 0, 8)))
 					if l2&int32(-224) != 0 {
 						v32 = int64(0)
 					} else {

@@ -195,7 +195,7 @@ func F__ZL41btr_page_get_father_node_ptr_for_validatePtP16mem_block_info_tP9btr_
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884700), int32(8703279), int32(724))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884682), int32(8703261), int32(724))
 		mBase = m.M
 		v106 = m.ExcPending
 		if v106 != 0 {
@@ -541,7 +541,7 @@ L26:
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v57))+8)) = uint16(v76)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57))+4)) = v76
 	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 28, 4))) = v77
 	v93, v93__h = 0x0, 0x0
@@ -562,7 +562,7 @@ L27:
 	v157 = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57))+152)) = v157
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v57))+148)) = uint8(v157)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16272464)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16272480)
 	v163 = v57
 	goto L19
 L28:
@@ -592,7 +592,7 @@ L30:
 L31:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v57)), 80, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16261360)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v57)))) = int32(16261376)
 	v132 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v57))+68)))
 	v134 = v132 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v57))+68)) = uint16(v134)
@@ -848,7 +848,7 @@ L8:
 	goto L9
 L9:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8809505), int32(8706166), int32(3209))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8809487), int32(8706148), int32(3209))
 	mBase = m.M
 	v223 = m.ExcPending
 	if v223 != 0 {

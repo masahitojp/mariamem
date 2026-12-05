@@ -57,7 +57,7 @@ func F__ZN7btr_sea9partition26cleanup_after_erase_finishEv(m *base.Module, l0 in
 	if v12&int32(65535) == v2 {
 		v18 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64))
 		if v18 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 			mBase = m.M
 			v25 = m.ExcPending
 			if v25 != 0 {

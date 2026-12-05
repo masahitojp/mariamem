@@ -945,7 +945,7 @@ L94:
 	goto L95
 L95:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8830372), v15-int32(-64))
+	F__Z15sql_print_errorPKcz(m, int32(8830354), v15-int32(-64))
 	mBase = m.M
 	v606 = m.ExcPending
 	if v606 != 0 {
@@ -1399,7 +1399,7 @@ L158:
 	;
 	v1057 = F__Z14ut_fold_binaryPKhm(m, l1+int32(4), int32(22))
 	mBase = m.M
-	v1061 = *(*int32)(unsafe.Add(mBase, _consts[968]))
+	v1061 = *(*int32)(unsafe.Add(mBase, _consts[962]))
 	v1064 = F__Z14ut_fold_binaryPKhm(m, l1+int32(38), v1061-int32(46))
 	mBase = m.M
 	goto L159
@@ -1503,7 +1503,7 @@ L173:
 	goto L174
 L174:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8830372), v15+int32(16))
+	F__Z15sql_print_errorPKcz(m, int32(8830354), v15+int32(16))
 	mBase = m.M
 	v1181 = m.ExcPending
 	if v1181 != 0 {

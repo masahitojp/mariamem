@@ -295,7 +295,7 @@ func F__ZN21Field_blob_compressed14make_new_fieldEP11st_mem_rootP5TABLEb(m *base
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v22))+12)) = int64(0)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+8)) = v75
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4)) = v74
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16040584)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16040600)
 						v91 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 24, 8))) = v91
 						v93, v93__h = 0x0, 0x0
@@ -313,8 +313,8 @@ func F__ZN21Field_blob_compressed14make_new_fieldEP11st_mem_rootP5TABLEb(m *base
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v22))+104)) = int64(4607182418800017408)
 						*(*uint16)(unsafe.Add(mBase, uint64(uint32(v22))+100)) = uint16(v83)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+36)) = v83
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = int32(8953159)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16041176)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = int32(8953178)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16041192)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 136, 4))) = v76
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 140, 4))) = int32(2)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 144, 4))) = v82
@@ -330,7 +330,7 @@ func F__ZN21Field_blob_compressed14make_new_fieldEP11st_mem_rootP5TABLEb(m *base
 						v142 = int32(18521900)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 152, 4))) = v142
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+148)) = v72
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16041772)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16041788)
 						base.Simd_p_v128_store(m, v22, int32(156), v5, v5__h)
 						v149 = int32(0)
 						*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 172, 2))) = uint16(v149)
@@ -659,7 +659,7 @@ func F__ZN21Field_blob_compressed8val_realEv(m *base.Module, l0 int32) float64 {
 			}
 		} else {
 			*(*float64)(unsafe.Add(mBase, uint64(uint32(v11))+32)) = v64
-			v67 = int32(8780385)
+			v67 = int32(8780367)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+40)) = v67
 			v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16))
 			v71 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20))

@@ -2235,7 +2235,7 @@ func F_GetOneCertName(m *base.Module, l0 int32, l1 int32) int32 {
 		return v46
 	} else {
 		v5 = int32(3)
-		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1*v5+int32(15942080))), 2, 1))))
+		v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1*v5+int32(15942096))), 2, 1))))
 		switch v9 - v5 {
 		case 0:
 			return l0 + int32(455)
@@ -2932,7 +2932,7 @@ L4:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 24, 4))) = v28
 	base.Simd_p_v128_store(m, v41, v28, v30, v30__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+16)) = int32(21)
-	v54 = F_GetASN_Items(m, int32(15940482), v41, int32(1), v28, l1, v14+int32(24), l3)
+	v54 = F_GetASN_Items(m, int32(15940498), v41, int32(1), v28, l1, v14+int32(24), l3)
 	mBase = m.M
 	if v54 == v28 {
 		goto L7
@@ -4593,7 +4593,7 @@ L250:
 	v1221, v1221__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v1215, v1212, v1221, v1221__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1215))+16)) = int32(21)
-	v1228 = F_GetASN_Items(m, int32(15940482), v1215, int32(1), v1212, v710, v14+int32(24), v1211)
+	v1228 = F_GetASN_Items(m, int32(15940498), v1215, int32(1), v1212, v710, v14+int32(24), v1211)
 	mBase = m.M
 	if v1228 == v1212 {
 		goto L261
@@ -5351,7 +5351,7 @@ func F_GetShortInt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	v19 = int32(4)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = uint8(v19)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+24)) = v8 + int32(12)
-	v29 = F_GetASN_Items(m, int32(15939928), v8+int32(16), int32(1), v5, l0, l1, l3)
+	v29 = F_GetASN_Items(m, int32(15939944), v8+int32(16), int32(1), v5, l0, l1, l3)
 	mBase = m.M
 	if v29 == v5 {
 		v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12))
@@ -5422,7 +5422,7 @@ func F_getopt_double_limit_value(m *base.Module, l0 float64, l1 int32, l2 int32)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = v26
 			*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 8))) = l0
 			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18541956, 0, 4)))
-			m.T0[v35].(func(*base.Module, int32, int32, int32))(m, int32(1), int32(8608937), v11)
+			m.T0[v35].(func(*base.Module, int32, int32, int32))(m, int32(1), int32(8608919), v11)
 			mBase = m.M
 			v39 = m.ExcPending
 			if v39 != 0 {

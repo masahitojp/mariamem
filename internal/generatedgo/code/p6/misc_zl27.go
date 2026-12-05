@@ -65,7 +65,7 @@ func F__ZL27emb_read_change_user_resultP8st_mysql(m *base.Module, l0 int32) int3
 	_ = v10
 	var v11 int32
 	_ = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(8953178)
 	if l0 != 0 {
 		v9 = l0 + int32(88)
 	} else {
@@ -504,7 +504,7 @@ L42:
 	}
 L43:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891542), int32(8704221), int32(630))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8891524), int32(8704203), int32(630))
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {
@@ -525,7 +525,7 @@ L46:
 	goto L1
 L47:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8691509), int32(8704221), int32(637))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8691491), int32(8704203), int32(637))
 	mBase = m.M
 	v165 = m.ExcPending
 	if v165 != 0 {
@@ -552,7 +552,7 @@ L50:
 	goto L1
 L51:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612492), int32(8704221), int32(639))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612474), int32(8704203), int32(639))
 	mBase = m.M
 	v176 = m.ExcPending
 	if v176 != 0 {

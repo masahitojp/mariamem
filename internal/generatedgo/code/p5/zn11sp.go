@@ -214,7 +214,7 @@ func F__ZN11sp_expr_lex21case_stmt_action_whenEb(m *base.Module, l0 int32, l1 in
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = uint16(v52)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = v52
 				v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16260496)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16260512)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 4))) = int32(6)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 28, 4))) = v50
 				v66, v66__h = 0x0, 0x0
@@ -249,7 +249,7 @@ func F__ZN11sp_expr_lex21case_stmt_action_whenEb(m *base.Module, l0 int32, l1 in
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 80, 4))) = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 92, 4))) = v49
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16264020)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16264036)
 				v107 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18552160, 0, 8)))
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v16))+84)) = v107
 				v109 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v16))+68)))
@@ -339,8 +339,8 @@ func F__ZN11sp_expr_lex21case_stmt_action_whenEb(m *base.Module, l0 int32, l1 in
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 436, 2))) = uint16(v203)
 					base.Simd_p_v128_store(m, v130, int32(420), v211, v211__h)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 440, 4))) = int32(-1)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v130))+128)) = int32(16230468)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v130)))) = int32(16229556)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v130))+128)) = int32(16230484)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v130)))) = int32(16229572)
 				} else {
 				}
 				v232 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2420))

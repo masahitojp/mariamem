@@ -12,7 +12,7 @@ func F__ZN11in_longlongC2EP3THDj(m *base.Module, l0 int32, l1 int32, l2 int32) i
 	_ = v8
 	var v11 int32
 	_ = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258380)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16258396)
 	v8 = F_thd_calloc(m, l1, l2<<(uint(int32(4))%32))
 	mBase = m.M
 	v11 = m.ExcPending
@@ -25,7 +25,7 @@ func F__ZN11in_longlongC2EP3THDj(m *base.Module, l0 int32, l1 int32, l2 int32) i
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(3370)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(16)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v8
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16215776)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16215792)
 		return l0
 	}
 }

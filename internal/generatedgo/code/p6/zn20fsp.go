@@ -81,7 +81,7 @@ func F__ZN20fsp_binlog_page_fifo17create_tablespaceEyjjPh(m *base.Module, l0 int
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660084), int32(8704502), int32(613))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660066), int32(8704484), int32(613))
 	mBase = m.M
 	v144 = m.ExcPending
 	if v144 != 0 {
@@ -91,7 +91,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825047), int32(8704502), int32(594))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825029), int32(8704484), int32(594))
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -157,7 +157,7 @@ L9:
 	}
 L10:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8892071), int32(8704502), int32(583))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8892053), int32(8704484), int32(583))
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -615,7 +615,7 @@ func F__ZN20fsp_binlog_page_fifo9get_entryEyyjbb(m *base.Module, l0 int32, l1 in
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821179), int32(8704502), int32(128))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821161), int32(8704484), int32(128))
 		mBase = m.M
 		v129 = m.ExcPending
 		if v129 != 0 {

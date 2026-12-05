@@ -79,7 +79,7 @@ func F__ZL11acquire_thdPPv(m *base.Module, l0 int32) int32 {
 	} else {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745908, 0, 4)))
 		if v14 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894296), int32(8701718), int32(1499))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894278), int32(8701700), int32(1499))
 			mBase = m.M
 			v21 = m.ExcPending
 			if v21 != 0 {

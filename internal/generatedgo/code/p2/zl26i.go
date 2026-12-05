@@ -722,7 +722,7 @@ L2:
 	;
 	v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+36))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 16, 4))) = v34
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v26+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v26+int32(16))
 	mBase = m.M
 	v44 = m.ExcPending
 	if v44 != 0 {

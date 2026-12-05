@@ -202,7 +202,7 @@ func F_wolfSSL_d2i_ECDSA_SIG(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+52)) = v28
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v35))+68)) = uint8(v44)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+80)) = v30
-				v57 = F_GetASN_Items(m, int32(15942152), v40, int32(3), v31, v26, v35+int32(12), l2)
+				v57 = F_GetASN_Items(m, int32(15942168), v40, int32(3), v31, v26, v35+int32(12), l2)
 				mBase = m.M
 				if v57 == v31 {
 					v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+12))
@@ -807,7 +807,7 @@ func F_wolfSSL_d2i_ECDSA_SIG(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+52)) = v28
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v35))+68)) = uint8(v44)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+80)) = v30
-						v57 = F_GetASN_Items(m, int32(15942152), v40, int32(3), v31, v26, v35+int32(12), l2)
+						v57 = F_GetASN_Items(m, int32(15942168), v40, int32(3), v31, v26, v35+int32(12), l2)
 						mBase = m.M
 						if v57 == v31 {
 							v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+12))
@@ -1415,7 +1415,7 @@ func F_wolfSSL_d2i_ECDSA_SIG(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+52)) = v28
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v35))+68)) = uint8(v44)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+80)) = v30
-					v57 = F_GetASN_Items(m, int32(15942152), v40, int32(3), v31, v26, v35+int32(12), l2)
+					v57 = F_GetASN_Items(m, int32(15942168), v40, int32(3), v31, v26, v35+int32(12), l2)
 					mBase = m.M
 					if v57 == v31 {
 						v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+12))
@@ -2921,7 +2921,7 @@ L4:
 	m.G0 = v30
 	base.MemoryFill(m, v30, v27, int32(84))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 44, 4))) = int32(21)
-	v39 = F_GetASN_Items(m, int32(15942384), v30, int32(3), v27, v19, v9+int32(12), l2)
+	v39 = F_GetASN_Items(m, int32(15942400), v30, int32(3), v27, v19, v9+int32(12), l2)
 	mBase = m.M
 	if v39 == v27 {
 		goto L6

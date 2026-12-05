@@ -243,8 +243,8 @@ func F__ZN9Field_set5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) int3
 			m.G0 = v10 + int32(16)
 			return v57
 		} else {
-			v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[621])))
-			*(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[621]))) = v35 + int64(1)
+			v35 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[620])))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(v29))+uint64(_consts[620]))) = v35 + int64(1)
 			v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+2516))
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 0, 4)))
 			v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 1060, 4)))

@@ -89,7 +89,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 				v81 = v48
 				if v6 != int32(204) {
 					if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-						v121 = int32(8776696)
+						v121 = int32(8776678)
 					} else {
 						v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v121 = v108
@@ -119,7 +119,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 							v121 = v114
 						default:
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -165,7 +165,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 					v81 = v48
 					if v6 != int32(204) {
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -195,7 +195,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 								v121 = v114
 							default:
 								if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-									v121 = int32(8776696)
+									v121 = int32(8776678)
 								} else {
 									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v121 = v108
@@ -212,7 +212,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 			v81 = v8
 			if v6 != int32(204) {
 				if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-					v121 = int32(8776696)
+					v121 = int32(8776678)
 				} else {
 					v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 					v121 = v108
@@ -242,7 +242,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 						v121 = v114
 					default:
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -253,7 +253,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 		case 19:
 			v22 = (v7 - int32(1)) & int32(255)
 			if base.Ui32(int32(3)) <= base.Ui32(v22) {
-				v121 = int32(8776696)
+				v121 = int32(8776678)
 			} else {
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4)))
@@ -264,7 +264,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 				v81 = v8
 				if v6 != int32(204) {
 					if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-						v121 = int32(8776696)
+						v121 = int32(8776678)
 					} else {
 						v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v121 = v108
@@ -294,7 +294,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 							v121 = v114
 						default:
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -309,7 +309,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 						v81 = v8
 						if v6 != int32(204) {
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -339,7 +339,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 									v121 = v114
 								default:
 									if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-										v121 = int32(8776696)
+										v121 = int32(8776678)
 									} else {
 										v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 										v121 = v108
@@ -357,7 +357,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 					v81 = v8
 					if v6 != int32(204) {
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -387,7 +387,7 @@ func F_wolfSSL_CIPHER_get_name(m *base.Module, l0 int32) int32 {
 								v121 = v114
 							default:
 								if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-									v121 = int32(8776696)
+									v121 = int32(8776678)
 								} else {
 									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v121 = v108
@@ -428,11 +428,11 @@ func F_wolfSSL_CIPHER_get_version(m *base.Module, l0 int32) int32 {
 		} else {
 			v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 494, 1))))
 			if v8 != int32(3) {
-				return int32(8544668)
+				return int32(8544650)
 			} else {
 				v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 495, 1))))
 				if base.Ui32(int32(4)) < base.Ui32(v14) {
-					return int32(8544668)
+					return int32(8544650)
 				} else {
 					v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14<<(uint(int32(2))%32)+int32(18536404))), 0, 4)))
 					v26 = v24
@@ -526,7 +526,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 				v81 = v48
 				if v6 != int32(204) {
 					if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-						v121 = int32(8776696)
+						v121 = int32(8776678)
 					} else {
 						v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v121 = v108
@@ -556,7 +556,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 							v121 = v114
 						default:
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -602,7 +602,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 					v81 = v48
 					if v6 != int32(204) {
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -632,7 +632,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 								v121 = v114
 							default:
 								if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-									v121 = int32(8776696)
+									v121 = int32(8776678)
 								} else {
 									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v121 = v108
@@ -649,7 +649,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 			v81 = v8
 			if v6 != int32(204) {
 				if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-					v121 = int32(8776696)
+					v121 = int32(8776678)
 				} else {
 					v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 					v121 = v108
@@ -679,7 +679,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 						v121 = v114
 					default:
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -690,7 +690,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 		case 19:
 			v22 = (v7 - int32(1)) & int32(255)
 			if base.Ui32(int32(3)) <= base.Ui32(v22) {
-				v121 = int32(8776696)
+				v121 = int32(8776678)
 			} else {
 				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4)))
@@ -701,7 +701,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 				v81 = v8
 				if v6 != int32(204) {
 					if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-						v121 = int32(8776696)
+						v121 = int32(8776678)
 					} else {
 						v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 						v121 = v108
@@ -731,7 +731,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 							v121 = v114
 						default:
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -746,7 +746,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 						v81 = v8
 						if v6 != int32(204) {
 							if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-								v121 = int32(8776696)
+								v121 = int32(8776678)
 							} else {
 								v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 								v121 = v108
@@ -776,7 +776,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 									v121 = v114
 								default:
 									if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-										v121 = int32(8776696)
+										v121 = int32(8776678)
 									} else {
 										v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 										v121 = v108
@@ -794,7 +794,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 					v81 = v8
 					if v6 != int32(204) {
 						if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-							v121 = int32(8776696)
+							v121 = int32(8776678)
 						} else {
 							v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 							v121 = v108
@@ -824,7 +824,7 @@ func F_wolfSSL_get_cipher_name_iana(m *base.Module, l0 int32) int32 {
 								v121 = v114
 							default:
 								if v81&base.B2i32(v7 == int32(22)) == int32(0) {
-									v121 = int32(8776696)
+									v121 = int32(8776678)
 								} else {
 									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18523584, 4, 4)))
 									v121 = v108

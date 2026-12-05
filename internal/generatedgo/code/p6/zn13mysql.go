@@ -1027,7 +1027,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 						}
 					}
 				} else {
-					F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
+					F__Z15sql_print_errorPKcz(m, int32(8596853), int32(0))
 					mBase = m.M
 					v107 = m.ExcPending
 					if v107 != 0 {
@@ -1237,7 +1237,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 								}
 							}
 						} else {
-							F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
+							F__Z15sql_print_errorPKcz(m, int32(8596853), int32(0))
 							mBase = m.M
 							v107 = m.ExcPending
 							if v107 != 0 {
@@ -1428,7 +1428,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 									}
 								}
 							} else {
-								F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
+								F__Z15sql_print_errorPKcz(m, int32(8596853), int32(0))
 								mBase = m.M
 								v107 = m.ExcPending
 								if v107 != 0 {
@@ -1619,7 +1619,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 										}
 									}
 								} else {
-									F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
+									F__Z15sql_print_errorPKcz(m, int32(8596853), int32(0))
 									mBase = m.M
 									v107 = m.ExcPending
 									if v107 != 0 {
@@ -1829,7 +1829,7 @@ func F__ZN13MYSQL_BIN_LOG44write_binlog_checkpoint_event_already_lockedEPKcj(m *
 											}
 										}
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8596871), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8596853), int32(0))
 										mBase = m.M
 										v107 = m.ExcPending
 										if v107 != 0 {

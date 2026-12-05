@@ -896,7 +896,7 @@ func F__ZN9LockGuardD2Ev(m *base.Module, l0 int32) {
 	v43 = int32(27587584)
 	for {
 		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-		v54 = *(*int32)(unsafe.Add(mBase, _consts[1023]))
+		v54 = *(*int32)(unsafe.Add(mBase, _consts[1019]))
 		v55 = int32(1)
 		v59 = v54 & int32(2147483647)
 		if v59 != v55 {

@@ -1715,9 +1715,9 @@ L108:
 	;
 	v293 = v289 * int32(440)
 	v294 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v293)), 18831936, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[97]))) = v294 + base.I64_extend_i32_u(v263)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[98]))) = v294 + base.I64_extend_i32_u(v263)
 	v298 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v293)), 18831952, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[98]))) = v298 + int64(1)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[99]))) = v298 + int64(1)
 	v302 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v293)), 18831968, 8)))
 	if v280 != 0 {
 		goto L109
@@ -1734,7 +1734,7 @@ L110:
 	goto L111
 L111:
 	;
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[99]))) = v302 + (v307 + v242)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v293))+uint64(_consts[100]))) = v302 + (v307 + v242)
 	goto L106
 L112:
 	;
@@ -2083,7 +2083,7 @@ L160:
 	;
 	v423 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v387))+560))
 	if v423 != 0 {
-		v436 = int32(8796631)
+		v436 = int32(8796613)
 		goto L159
 	} else {
 		goto L161
@@ -2342,7 +2342,7 @@ L196:
 	;
 	v518 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v387)), 560, 4)))
 	if v518 != 0 {
-		v531 = int32(8796631)
+		v531 = int32(8796613)
 		goto L195
 	} else {
 		goto L197
@@ -2482,7 +2482,7 @@ func F_wolfSSL_BIO_read_filename(m *base.Module, l0 int32, l1 int32) int32 {
 	if l0 != 0 {
 		v4 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 1))))
 		if v4 != int32(6) {
-			v16 = F_fopen(m, l1, int32(8707663))
+			v16 = F_fopen(m, l1, int32(8707645))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {
@@ -2514,7 +2514,7 @@ func F_wolfSSL_BIO_read_filename(m *base.Module, l0 int32, l1 int32) int32 {
 		} else {
 			v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 			if v7 == int32(0) {
-				v16 = F_fopen(m, l1, int32(8707663))
+				v16 = F_fopen(m, l1, int32(8707645))
 				mBase = m.M
 				v17 = m.ExcPending
 				if v17 != 0 {
@@ -2550,7 +2550,7 @@ func F_wolfSSL_BIO_read_filename(m *base.Module, l0 int32, l1 int32) int32 {
 				if v13 != 0 {
 					return int32(0)
 				} else {
-					v16 = F_fopen(m, l1, int32(8707663))
+					v16 = F_fopen(m, l1, int32(8707645))
 					mBase = m.M
 					v17 = m.ExcPending
 					if v17 != 0 {
@@ -2583,7 +2583,7 @@ func F_wolfSSL_BIO_read_filename(m *base.Module, l0 int32, l1 int32) int32 {
 			}
 		}
 	} else {
-		v31 = F_fopen(m, l1, int32(8707663))
+		v31 = F_fopen(m, l1, int32(8707645))
 		mBase = m.M
 		v32 = m.ExcPending
 		if v32 != 0 {

@@ -359,7 +359,7 @@ func F__ZN14Sys_var_plugin8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1 
 							base.MemoryFill(m, v55, int32(0), v57)
 							v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+4))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+532)) = v59
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060364)
 							v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+8))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+536)) = v63
 							v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))))
@@ -612,7 +612,7 @@ func F__ZN14Sys_var_plugin8do_checkEP3THDP7set_var(m *base.Module, l0 int32, l1 
 							base.MemoryFill(m, v55, int32(0), v57)
 							v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+4))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+532)) = v59
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(16060364)
 							v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+8))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+536)) = v63
 							v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))))

@@ -77,7 +77,7 @@ func F_wolfSSL_FIPS_get_default_drbg(m *base.Module) int32 {
 		} else {
 			if v8 == int32(0) {
 				v14 = int32(0)
-				F_WOLFSSL_ERROR_LINE(m, v14, int32(8422918), int32(20439), int32(8706838), v14)
+				F_WOLFSSL_ERROR_LINE(m, v14, int32(8422918), int32(20439), int32(8706820), v14)
 				mBase = m.M
 				v20 = m.ExcPending
 				if v20 != 0 {

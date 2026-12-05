@@ -155,7 +155,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 			}
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, _consts[1397])) = int32(0)
+			*(*int32)(unsafe.Add(mBase, _consts[1396])) = int32(0)
 			v29 = F__ZNSt3__26chrono12system_clock3nowEv(m)
 			mBase = m.M
 			v30 = m.ExcPending
@@ -232,7 +232,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 					} else {
 						v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18634720, 0, 8)))
 						if v43 == int64(9223372036854775807) {
-							*(*int64)(unsafe.Add(mBase, _consts[1398])) = v29
+							*(*int64)(unsafe.Add(mBase, _consts[1397])) = v29
 							v98 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+328))
 							v99 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+336)))
 							*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 400, 8))) = v98 + v99
@@ -344,7 +344,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 										return
 									}
 								} else {
-									*(*int64)(unsafe.Add(mBase, _consts[1398])) = int64(9223372036854775807)
+									*(*int64)(unsafe.Add(mBase, _consts[1397])) = int64(9223372036854775807)
 									v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+352))
 									if v55 == int32(0) {
 										v98 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+328))
@@ -772,7 +772,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 			return
 		} else {
 			if v18 != 0 {
-				*(*int32)(unsafe.Add(mBase, _consts[1397])) = int32(0)
+				*(*int32)(unsafe.Add(mBase, _consts[1396])) = int32(0)
 				v29 = F__ZNSt3__26chrono12system_clock3nowEv(m)
 				mBase = m.M
 				v30 = m.ExcPending
@@ -849,7 +849,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 						} else {
 							v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18634720, 0, 8)))
 							if v43 == int64(9223372036854775807) {
-								*(*int64)(unsafe.Add(mBase, _consts[1398])) = v29
+								*(*int64)(unsafe.Add(mBase, _consts[1397])) = v29
 								v98 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+328))
 								v99 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+336)))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 400, 8))) = v98 + v99
@@ -961,7 +961,7 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 											return
 										}
 									} else {
-										*(*int64)(unsafe.Add(mBase, _consts[1398])) = int64(9223372036854775807)
+										*(*int64)(unsafe.Add(mBase, _consts[1397])) = int64(9223372036854775807)
 										v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+352))
 										if v55 == int32(0) {
 											v98 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+328))
@@ -1358,8 +1358,8 @@ func F__ZN5tpool19thread_pool_generic16maintenance_funcEPv(m *base.Module, l0 in
 				}
 			} else {
 				v20 = int32(27549884)
-				v22 = *(*int32)(unsafe.Add(mBase, _consts[1397]))
-				*(*int32)(unsafe.Add(mBase, _consts[1397])) = v22 + int32(1)
+				v22 = *(*int32)(unsafe.Add(mBase, _consts[1396]))
+				*(*int32)(unsafe.Add(mBase, _consts[1396])) = v22 + int32(1)
 				return
 			}
 		}

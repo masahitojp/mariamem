@@ -136,7 +136,7 @@ L5:
 	}
 L6:
 	;
-	v125 = *(*int32)(unsafe.Add(mBase, _consts[997]))
+	v125 = *(*int32)(unsafe.Add(mBase, _consts[998]))
 	v126 = int32(65535)
 	v128 = (v125 + v126) & v119
 	switch v128&v126 - int32(99) {
@@ -150,7 +150,7 @@ L7:
 	goto L6
 L8:
 	;
-	v107 = *(*int32)(unsafe.Add(mBase, _consts[997]))
+	v107 = *(*int32)(unsafe.Add(mBase, _consts[998]))
 	v108 = int32(65535)
 	v110 = (v107 + v108) & v101
 	switch v110&v108 - int32(99) {

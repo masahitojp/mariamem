@@ -954,7 +954,7 @@ L22:
 	v810 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v181)), 0, 4)))
 	v811 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v810)), 4, 4)))
 	v812 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v197)), 4, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4))) = int32(8754623)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4))) = int32(8754605)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4)) = v812
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = v811
 	F_my_error(m, int32(4078), int32(0), v22)
@@ -1559,7 +1559,7 @@ L109:
 	;
 	v725 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 24, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v708)), 84, 8))) = v725
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v708)))) = int32(16315288)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v708)))) = int32(16315304)
 	v729 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v677)), 52, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v708))+52)) = v729
 	v732 = v675 - int32(48)

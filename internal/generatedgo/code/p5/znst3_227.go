@@ -1164,7 +1164,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IjEET_PKcS3_Rji(m *base.M
 							return v101
 						}
 					} else {
-						v42 = F___newlocale(m, int32(8796641))
+						v42 = F___newlocale(m, int32(8796623))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {
@@ -1318,7 +1318,7 @@ func F__ZNSt3__227__num_get_unsigned_integralB8ne200100IjEET_PKcS3_Rji(m *base.M
 								return v101
 							}
 						} else {
-							v42 = F___newlocale(m, int32(8796641))
+							v42 = F___newlocale(m, int32(8796623))
 							mBase = m.M
 							v43 = m.ExcPending
 							if v43 != 0 {

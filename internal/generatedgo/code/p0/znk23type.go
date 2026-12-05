@@ -591,7 +591,7 @@ func F__ZNK23Type_handler_newdecimal16show_binlog_typeERK11Conv_sourceRK5FieldP6
 	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v17 & int32(255)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(base.Ui32(v17) >> (uint(int32(8)) % 32))
-	v25 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8883026), v10)
+	v25 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8883008), v10)
 	mBase = m.M
 	v26 = m.ExcPending
 	if v26 != 0 {
@@ -704,7 +704,7 @@ func F__ZNK23Type_handler_newdecimal25make_table_field_from_defEP11TABLE_SHAREP1
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v23
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v21
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(16040600)
 			v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 8))) = v50
 			v52, v52__h = 0x0, 0x0
@@ -734,7 +734,7 @@ func F__ZNK23Type_handler_newdecimal25make_table_field_from_defEP11TABLE_SHAREP1
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+100)) = uint16(v83)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+36)) = v83
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+32)) = int32(8953178)
 			if v37|v41 != 0 {
 				if v37 != 0 {
 					v96 = v74 | int32(64)

@@ -1833,9 +1833,9 @@ func F___fputwc_unlocked(m *base.Module, l0 int32, l1 int32) int32 {
 		if v31 == v29 {
 			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772168, 0, 4)))
 			if v37 != 0 {
-				v38 = int32(8962656)
+				v38 = int32(8962672)
 			} else {
-				v38 = int32(8962632)
+				v38 = int32(8962648)
 			}
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+128)) = v38
 		} else {

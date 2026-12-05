@@ -4381,7 +4381,7 @@ L178:
 L179:
 	;
 	v1301 = v23 + int32(600)
-	v1304 = int32(15988432)
+	v1304 = int32(15988448)
 	F_fe_mul(m, v1301, l2+int32(120), v1304)
 	mBase = m.M
 	v1307 = v23 + int32(320)
@@ -6319,11 +6319,11 @@ L301:
 L302:
 	;
 	v4551 = int32(base.Ui32(v4473&int32(254))>>(uint(int32(1))%32)) * int32(120)
-	F_fe_mul(m, v1365, v23+int32(320), v4551+int32(15956656))
+	F_fe_mul(m, v1365, v23+int32(320), v4551+int32(15956672))
 	mBase = m.M
-	F_fe_mul(m, v1363, v1363, v4551+int32(15956696))
+	F_fe_mul(m, v1363, v1363, v4551+int32(15956712))
 	mBase = m.M
-	F_fe_mul(m, v1358, v4551+int32(15956736), v1593)
+	F_fe_mul(m, v1358, v4551+int32(15956752), v1593)
 	mBase = m.M
 	v4562 = v23 + int32(3552)
 	v4567 = int32(0)
@@ -6450,11 +6450,11 @@ L310:
 	;
 	v4771 = int32(0)
 	v4778 = int32(base.Ui32((v4771-v4473)&int32(254))>>(uint(int32(1))%32)) * int32(120)
-	F_fe_mul(m, v1365, v23+int32(320), v4778+int32(15956696))
+	F_fe_mul(m, v1365, v23+int32(320), v4778+int32(15956712))
 	mBase = m.M
-	F_fe_mul(m, v1363, v1363, v4778+int32(15956656))
+	F_fe_mul(m, v1363, v1363, v4778+int32(15956672))
 	mBase = m.M
-	F_fe_mul(m, v1358, v4778+int32(15956736), v1593)
+	F_fe_mul(m, v1358, v4778+int32(15956752), v1593)
 	mBase = m.M
 	v4789 = v23 + int32(3552)
 	v4795, v4795__h = base.Simd_p_v128_load_rng(m, v1590, v4771, int32(0), int32(32))

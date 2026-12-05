@@ -14,7 +14,7 @@ func F__ZL17check_init_stringP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 16, 4)))
 	if v4 == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 20, 4))) = int32(0)
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = int32(8953159)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = int32(8953178)
 	} else {
 	}
 	return int32(0)
@@ -52,7 +52,7 @@ func F__ZL17check_sql_log_binP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
 	if v9 == int32(2) {
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8753880)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8753862)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v12
 		F_my_error(m, int32(1238), int32(0), v7)
 		mBase = m.M
@@ -1628,7 +1628,7 @@ L2:
 	}
 L3:
 	;
-	F__Z21make_default_log_namePPcPKcb(m, int32(27407260), int32(8596518), int32(0))
+	F__Z21make_default_log_namePPcPKcb(m, int32(27407260), int32(8596500), int32(0))
 	mBase = m.M
 	v18 = m.ExcPending
 	if v18 != 0 {
@@ -1825,7 +1825,7 @@ L34:
 L35:
 	;
 	v105 = *(*int32)(unsafe.Add(mBase, _consts[1733]))
-	v110 = F__ZN9MYSQL_LOG13generate_nameEPKcS1_bPc(m, v96, int32(8596518), int32(0), v6)
+	v110 = F__ZN9MYSQL_LOG13generate_nameEPKcS1_bPc(m, v96, int32(8596500), int32(0), v6)
 	mBase = m.M
 	v111 = m.ExcPending
 	if v111 != 0 {
@@ -3104,7 +3104,7 @@ func F__ZL17innobase_rollbackP3THDb(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 				} else {
 					if v25 != int32(2) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771866), int32(8706166), int32(4694))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771848), int32(8706148), int32(4694))
 						mBase = m.M
 						v125 = m.ExcPending
 						if v125 != 0 {

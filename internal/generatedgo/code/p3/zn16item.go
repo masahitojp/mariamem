@@ -1069,7 +1069,7 @@ func F__ZN16Item_func_locate5printEP6String15enum_query_type(m *base.Module, l0 
 	v6 = m.G0
 	v8 = v6 - int32(16)
 	m.G0 = v8
-	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897421), int32(7))
+	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897403), int32(7))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -1507,7 +1507,7 @@ func F__ZN16Item_func_repeatD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -1537,7 +1537,7 @@ func F__ZN16Item_func_repeatD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -4009,7 +4009,7 @@ L70:
 	}
 L71:
 	;
-	v177 = F__ZN6String6appendEPKcm(m, l1, int32(8757763), int32(2))
+	v177 = F__ZN6String6appendEPKcm(m, l1, int32(8757745), int32(2))
 	mBase = m.M
 	v178 = m.ExcPending
 	if v178 != 0 {
@@ -4022,7 +4022,7 @@ L72:
 	goto L73
 L73:
 	;
-	v183 = F__ZN6String6appendEPKcm(m, l1, int32(8758343), int32(2))
+	v183 = F__ZN6String6appendEPKcm(m, l1, int32(8758325), int32(2))
 	mBase = m.M
 	v184 = m.ExcPending
 	if v184 != 0 {
@@ -4040,7 +4040,7 @@ L75:
 	goto L33
 L76:
 	;
-	v192 = F__ZN6String6appendEPKcm(m, l1, int32(8858866), int32(4))
+	v192 = F__ZN6String6appendEPKcm(m, l1, int32(8858848), int32(4))
 	mBase = m.M
 	v193 = m.ExcPending
 	if v193 != 0 {
@@ -4053,7 +4053,7 @@ L77:
 	goto L78
 L78:
 	;
-	v198 = F__ZN6String6appendEPKcm(m, l1, int32(8858871), int32(4))
+	v198 = F__ZN6String6appendEPKcm(m, l1, int32(8858853), int32(4))
 	mBase = m.M
 	v199 = m.ExcPending
 	if v199 != 0 {
@@ -4071,7 +4071,7 @@ L80:
 	goto L33
 L81:
 	;
-	v205 = F__ZN6String6appendEPKcm(m, l1, int32(8795271), int32(2))
+	v205 = F__ZN6String6appendEPKcm(m, l1, int32(8795253), int32(2))
 	mBase = m.M
 	v206 = m.ExcPending
 	if v206 != 0 {
@@ -4084,7 +4084,7 @@ L82:
 	goto L83
 L83:
 	;
-	v211 = F__ZN6String6appendEPKcm(m, l1, int32(8796628), int32(2))
+	v211 = F__ZN6String6appendEPKcm(m, l1, int32(8796610), int32(2))
 	mBase = m.M
 	v212 = m.ExcPending
 	if v212 != 0 {
@@ -4102,7 +4102,7 @@ L85:
 	goto L33
 L86:
 	;
-	v218 = F__ZN6String6appendEPKcm(m, l1, int32(8860216), int32(4))
+	v218 = F__ZN6String6appendEPKcm(m, l1, int32(8860198), int32(4))
 	mBase = m.M
 	v219 = m.ExcPending
 	if v219 != 0 {
@@ -4115,7 +4115,7 @@ L87:
 	goto L88
 L88:
 	;
-	v224 = F__ZN6String6appendEPKcm(m, l1, int32(8860357), int32(4))
+	v224 = F__ZN6String6appendEPKcm(m, l1, int32(8860339), int32(4))
 	mBase = m.M
 	v225 = m.ExcPending
 	if v225 != 0 {
@@ -4969,7 +4969,7 @@ L210:
 	goto L35
 L211:
 	;
-	v740 = F__ZN6String6appendEPKcm(m, l1, int32(8822674), int32(2))
+	v740 = F__ZN6String6appendEPKcm(m, l1, int32(8822656), int32(2))
 	mBase = m.M
 	v741 = m.ExcPending
 	if v741 != 0 {
@@ -5006,7 +5006,7 @@ L215:
 	goto L33
 L216:
 	;
-	v764 = F__ZN6String6appendEPKcm(m, l1, int32(8822674), int32(2))
+	v764 = F__ZN6String6appendEPKcm(m, l1, int32(8822656), int32(2))
 	mBase = m.M
 	v765 = m.ExcPending
 	if v765 != 0 {
@@ -5042,7 +5042,7 @@ L220:
 	}
 L221:
 	;
-	v785 = int32(8913743)
+	v785 = int32(8913725)
 	v786 = int32(2)
 	goto L220
 L222:
@@ -5298,7 +5298,7 @@ L256:
 	goto L35
 L257:
 	;
-	v914 = F__ZN6String6appendEPKcm(m, l1, int32(8822674), int32(2))
+	v914 = F__ZN6String6appendEPKcm(m, l1, int32(8822656), int32(2))
 	mBase = m.M
 	v915 = m.ExcPending
 	if v915 != 0 {
@@ -5387,7 +5387,7 @@ L270:
 L271:
 	;
 	v985 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
-	v986 = F__ZN6String6appendEPKcmPK15charset_info_st(m, l1, int32(8822674), int32(2), v985)
+	v986 = F__ZN6String6appendEPKcmPK15charset_info_st(m, l1, int32(8822656), int32(2), v985)
 	mBase = m.M
 	v987 = m.ExcPending
 	if v987 != 0 {
@@ -5473,7 +5473,7 @@ L284:
 	}
 L285:
 	;
-	v1053 = int32(8913743)
+	v1053 = int32(8913725)
 	v1054 = int32(2)
 	goto L275
 L286:
@@ -7067,7 +7067,7 @@ L526:
 	}
 L527:
 	;
-	v2117 = int32(8953159)
+	v2117 = int32(8953178)
 	goto L526
 L528:
 	;

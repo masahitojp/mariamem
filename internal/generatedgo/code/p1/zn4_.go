@@ -41,7 +41,7 @@ func F__ZN4_x24_138__invokeEPKcmPcPm(m *base.Module, l0 int32, l1 int32, l2 int3
 			m.G0 = v7 + int32(32)
 			return int32(1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8559546)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8559528)
 			F_my_error(m, int32(4185), int32(2112), v7)
 			mBase = m.M
 			v27 = m.ExcPending
@@ -49,7 +49,7 @@ func F__ZN4_x24_138__invokeEPKcmPcPm(m *base.Module, l0 int32, l1 int32, l2 int3
 				return int32(0)
 			} else {
 				v42 = int64(0)
-				*(*int64)(unsafe.Add(mBase, _consts[891])) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[892])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(1)
 			}
@@ -61,16 +61,16 @@ func F__ZN4_x24_138__invokeEPKcmPcPm(m *base.Module, l0 int32, l1 int32, l2 int3
 			m.G0 = v7 + int32(32)
 			return int32(1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8559546)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8559528)
 			F_my_error(m, int32(4185), int32(2112), v7+int32(16))
 			mBase = m.M
 			v40 = m.ExcPending
 			if v40 != 0 {
 				return int32(0)
 			} else {
-				v41 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[701])))
+				v41 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[702])))
 				v42 = v41
-				*(*int64)(unsafe.Add(mBase, _consts[891])) = v42
+				*(*int64)(unsafe.Add(mBase, _consts[892])) = v42
 				m.G0 = v7 + int32(32)
 				return int32(1)
 			}

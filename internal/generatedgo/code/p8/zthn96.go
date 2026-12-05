@@ -22,7 +22,7 @@ func F__ZThn96_N12Item_splocalD0Ev(m *base.Module, l0 int32) {
 	_ = v20
 	var v26 int32
 	_ = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(96))), 0, 4))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(96))), 0, 4))) = int32(16260512)
 	v9 = l0 - int32(48)
 	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))))
 	if v10 == int32(1) {

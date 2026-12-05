@@ -912,7 +912,7 @@ func F__Z10fts_tlexerP7YYSTYPEPv(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 L1:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894888))
 	mBase = m.M
 	v1530 = m.ExcPending
 	if v1530 != 0 {
@@ -922,7 +922,7 @@ L1:
 	}
 L2:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894888))
 	mBase = m.M
 	v1527 = m.ExcPending
 	if v1527 != 0 {
@@ -966,7 +966,7 @@ L8:
 	}
 L9:
 	;
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680288, 0, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680304, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v30
 	goto L11
 L10:
@@ -982,7 +982,7 @@ L11:
 	}
 L12:
 	;
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v36
 	goto L14
 L13:
@@ -1265,7 +1265,7 @@ L52:
 	}
 L53:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894592))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894574))
 	mBase = m.M
 	v1494 = m.ExcPending
 	if v1494 != 0 {
@@ -1322,7 +1322,7 @@ L59:
 	goto L58
 L60:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8678094))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8678076))
 	mBase = m.M
 	v644 = m.ExcPending
 	if v644 != 0 {
@@ -1335,7 +1335,7 @@ L61:
 	return int32(0)
 L62:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8662967))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8662949))
 	mBase = m.M
 	v639 = m.ExcPending
 	if v639 != 0 {
@@ -2116,7 +2116,7 @@ L168:
 	goto L164
 L169:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8684089))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8684071))
 	mBase = m.M
 	v867 = m.ExcPending
 	if v867 != 0 {
@@ -2144,7 +2144,7 @@ L172:
 	}
 L173:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8684089))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8684071))
 	mBase = m.M
 	v969 = m.ExcPending
 	if v969 != 0 {
@@ -2325,7 +2325,7 @@ L200:
 	goto L195
 L201:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894888))
 	mBase = m.M
 	v1156 = m.ExcPending
 	if v1156 != 0 {
@@ -2335,7 +2335,7 @@ L201:
 	}
 L202:
 	;
-	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894888))
 	mBase = m.M
 	v1153 = m.ExcPending
 	if v1153 != 0 {
@@ -4703,7 +4703,7 @@ L67:
 L68:
 	;
 	v1592 = int32(0)
-	F__Z15sql_print_errorPKcz(m, int32(8632209), v1592)
+	F__Z15sql_print_errorPKcz(m, int32(8632191), v1592)
 	mBase = m.M
 	v1596 = m.ExcPending
 	if v1596 != 0 {
@@ -4900,7 +4900,7 @@ L86:
 L87:
 	;
 	*(*uint32)(unsafe.Add(mBase, uint64(uint32(v489)))) = uint32(v534)
-	F__Z15sql_print_errorPKcz(m, int32(8898280), v489)
+	F__Z15sql_print_errorPKcz(m, int32(8898262), v489)
 	mBase = m.M
 	v596 = m.ExcPending
 	if v596 != 0 {
@@ -5140,7 +5140,7 @@ L114:
 	}
 L115:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8645463), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8645445), int32(0))
 	mBase = m.M
 	v703 = m.ExcPending
 	if v703 != 0 {
@@ -5162,7 +5162,7 @@ L117:
 	}
 L118:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8667788), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8667770), int32(0))
 	mBase = m.M
 	v716 = m.ExcPending
 	if v716 != 0 {
@@ -5276,7 +5276,7 @@ L131:
 	}
 L132:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8672615), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8672597), int32(0))
 	mBase = m.M
 	v773 = m.ExcPending
 	if v773 != 0 {
@@ -5364,7 +5364,7 @@ L141:
 	goto L143
 L142:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8644495), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8644477), int32(0))
 	mBase = m.M
 	v1515 = m.ExcPending
 	if v1515 != 0 {
@@ -5473,7 +5473,7 @@ L154:
 	goto L70
 L155:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8667901), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8667883), int32(0))
 	mBase = m.M
 	v877 = m.ExcPending
 	if v877 != 0 {
@@ -5553,7 +5553,7 @@ L165:
 L166:
 	;
 	v923 = int32(0)
-	F__Z15sql_print_errorPKcz(m, int32(8547947), v923)
+	F__Z15sql_print_errorPKcz(m, int32(8547929), v923)
 	mBase = m.M
 	v927 = m.ExcPending
 	if v927 != 0 {
@@ -5661,7 +5661,7 @@ L179:
 L180:
 	;
 	v994 = int32(0)
-	F__Z15sql_print_errorPKcz(m, int32(8547947), v994)
+	F__Z15sql_print_errorPKcz(m, int32(8547929), v994)
 	mBase = m.M
 	v998 = m.ExcPending
 	if v998 != 0 {
@@ -6360,7 +6360,7 @@ L280:
 L281:
 	;
 	v1476 = int32(0)
-	F__Z15sql_print_errorPKcz(m, int32(8632140), v1476)
+	F__Z15sql_print_errorPKcz(m, int32(8632122), v1476)
 	mBase = m.M
 	v1480 = m.ExcPending
 	if v1480 != 0 {
@@ -6768,7 +6768,7 @@ L343:
 L344:
 	;
 	v1822 = int32(0)
-	F__Z15sql_print_errorPKcz(m, int32(8632059), v1822)
+	F__Z15sql_print_errorPKcz(m, int32(8632041), v1822)
 	mBase = m.M
 	v1826 = m.ExcPending
 	if v1826 != 0 {
@@ -6778,11 +6778,11 @@ L344:
 	}
 L345:
 	;
-	v1765 = int32(8865213)
+	v1765 = int32(8865195)
 	goto L347
 L346:
 	;
-	v1765 = int32(8864451)
+	v1765 = int32(8864433)
 	goto L347
 L347:
 	;
@@ -6814,7 +6814,7 @@ L348:
 L349:
 	;
 	v1787 = v229 + int32(8)
-	v1790 = F_my_snprintf(m, v1787, int32(23), int32(8695726), v31)
+	v1790 = F_my_snprintf(m, v1787, int32(23), int32(8695708), v31)
 	mBase = m.M
 	v1791 = m.ExcPending
 	if v1791 != 0 {

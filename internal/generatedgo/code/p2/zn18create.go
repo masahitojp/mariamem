@@ -225,7 +225,7 @@ func F__ZN18Create_func_ifnull12create_2_argEP3THDP4ItemS3_(m *base.Module, l0 i
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v19))+16)) = int64(957777707015)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12)) = int32(18522012)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 132, 8))) = int64(0)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(16239324)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(16239340)
 		} else {
 		}
 		return v9

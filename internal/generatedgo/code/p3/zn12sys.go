@@ -89,7 +89,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 	m.G0 = v11
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10476, 4)))
 	if v13 != 0 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(8765550)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 4))) = int32(8765532)
 		F_my_error(m, int32(1765), int32(0), v11)
 		mBase = m.M
 		v21 = m.ExcPending
@@ -145,7 +145,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 						if v63 != 0 {
 							return int32(0)
 						} else {
-							v65 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
+							v65 = *(*int32)(unsafe.Add(mBase, _consts[1009]))
 							if v65 == int32(0) {
 							} else {
 								v70 = v28
@@ -159,7 +159,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v62 + (v77 - v46)
 									v87 = int32(8)
 									v92 = v72 + int32(1)
-									v94 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
+									v94 = *(*int32)(unsafe.Add(mBase, _consts[1009]))
 									if base.Ui32(v92) < base.Ui32(v94) {
 										v70 = v70 + v87
 										v71 = v71 + v87
@@ -197,7 +197,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 					if v63 != 0 {
 						return int32(0)
 					} else {
-						v65 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
+						v65 = *(*int32)(unsafe.Add(mBase, _consts[1009]))
 						if v65 == int32(0) {
 						} else {
 							v70 = v28
@@ -211,7 +211,7 @@ func F__ZN12Sys_var_path14session_updateEP3THDP7set_var(m *base.Module, l0 int32
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v62 + (v77 - v46)
 								v87 = int32(8)
 								v92 = v72 + int32(1)
-								v94 = *(*int32)(unsafe.Add(mBase, _consts[1013]))
+								v94 = *(*int32)(unsafe.Add(mBase, _consts[1009]))
 								if base.Ui32(v92) < base.Ui32(v94) {
 									v70 = v70 + v87
 									v71 = v71 + v87

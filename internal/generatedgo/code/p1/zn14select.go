@@ -165,16 +165,16 @@ func F__ZN14select_to_file8send_eofEv(m *base.Module, l0 int32) int32 {
 			if v33 != 0 {
 			} else {
 				v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[766]))) = v34
-				v36 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767])))
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767]))) = v34
+				v36 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[768])))
 				v37 = int64(0)
 				if v37 < v34 {
 					v40 = v34
 				} else {
 					v40 = v37
 				}
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767]))) = v36 + v40
-				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[247])))
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[768]))) = v36 + v40
+				v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[248])))
 				if v43 != 0 {
 					v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 564, 1))))
 					if v44 != 0 {
@@ -277,16 +277,16 @@ func F__ZN14select_to_file8send_eofEv(m *base.Module, l0 int32) int32 {
 						if v33 != 0 {
 						} else {
 							v34 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
-							*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[766]))) = v34
-							v36 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767])))
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767]))) = v34
+							v36 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[768])))
 							v37 = int64(0)
 							if v37 < v34 {
 								v40 = v34
 							} else {
 								v40 = v37
 							}
-							*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[767]))) = v36 + v40
-							v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[247])))
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[768]))) = v36 + v40
+							v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+uint64(_consts[248])))
 							if v43 != 0 {
 								v44 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 564, 1))))
 								if v44 != 0 {

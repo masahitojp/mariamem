@@ -37,7 +37,7 @@ func F__ZNK29Type_handler_timestamp_common13Item_const_eqEPK10Item_constS2_b(m *
 		v41 = v5
 		return v41
 	} else {
-		v11 = F___dynamic_cast(m, l1, int32(16276924), int32(16287884), int32(80))
+		v11 = F___dynamic_cast(m, l1, int32(16276940), int32(16287900), int32(80))
 		mBase = m.M
 		v14 = m.ExcPending
 		if v14 != 0 {
@@ -51,7 +51,7 @@ func F__ZNK29Type_handler_timestamp_common13Item_const_eqEPK10Item_constS2_b(m *
 					v41 = v5
 					return v41
 				} else {
-					v22 = F___dynamic_cast(m, l2, int32(16276924), int32(16287884), int32(80))
+					v22 = F___dynamic_cast(m, l2, int32(16276940), int32(16287900), int32(80))
 					mBase = m.M
 					v23 = m.ExcPending
 					if v23 != 0 {

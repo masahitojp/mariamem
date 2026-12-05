@@ -913,7 +913,7 @@ func F__ZL21dict_foreign_eval_sqlP11pars_info_tPKcS2_S2_P5trx_t(m *base.Module, 
 					if v25 != 0 {
 						return int32(0)
 					} else {
-						v29 = F_fwrite(m, int32(8923907), int32(52), int32(1), v13)
+						v29 = F_fwrite(m, int32(8923889), int32(52), int32(1), v13)
 						mBase = m.M
 						v30 = m.ExcPending
 						if v30 != 0 {
@@ -925,7 +925,7 @@ func F__ZL21dict_foreign_eval_sqlP11pars_info_tPKcS2_S2_P5trx_t(m *base.Module, 
 							if v32 != 0 {
 								return int32(0)
 							} else {
-								v36 = F_fwrite(m, int32(8923369), int32(35), int32(1), v13)
+								v36 = F_fwrite(m, int32(8923351), int32(35), int32(1), v13)
 								mBase = m.M
 								v37 = m.ExcPending
 								if v37 != 0 {
@@ -937,7 +937,7 @@ func F__ZL21dict_foreign_eval_sqlP11pars_info_tPKcS2_S2_P5trx_t(m *base.Module, 
 									if v39 != 0 {
 										return int32(0)
 									} else {
-										v43 = F_fwrite(m, int32(8948369), int32(449), int32(1), v13)
+										v43 = F_fwrite(m, int32(8948388), int32(449), int32(1), v13)
 										mBase = m.M
 										v44 = m.ExcPending
 										if v44 != 0 {
@@ -976,7 +976,7 @@ func F__ZL21dict_foreign_eval_sqlP11pars_info_tPKcS2_S2_P5trx_t(m *base.Module, 
 						if v54 != 0 {
 							return int32(0)
 						} else {
-							v58 = F_fwrite(m, int32(8923845), int32(61), int32(1), v13)
+							v58 = F_fwrite(m, int32(8923827), int32(61), int32(1), v13)
 							mBase = m.M
 							v59 = m.ExcPending
 							if v59 != 0 {
@@ -988,7 +988,7 @@ func F__ZL21dict_foreign_eval_sqlP11pars_info_tPKcS2_S2_P5trx_t(m *base.Module, 
 								if v61 != 0 {
 									return int32(0)
 								} else {
-									v65 = F_fwrite(m, int32(8949281), int32(64), int32(1), v13)
+									v65 = F_fwrite(m, int32(8949300), int32(64), int32(1), v13)
 									mBase = m.M
 									v66 = m.ExcPending
 									if v66 != 0 {
@@ -1131,7 +1131,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 	m.G0 = v14
 	v18 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(4))), 0, 2))))
 	if v18&int32(65031) != int32(2560) {
-		v245 = int32(8661701)
+		v245 = int32(8661683)
 		m.G0 = v14 + int32(16)
 		return v245
 	} else {
@@ -1141,7 +1141,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 		if v30 != 0 {
 			return int32(0)
 		} else {
-			v31 = int32(8762604)
+			v31 = int32(8762586)
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 12, 4)))
 			if v32 != int32(8) {
 				v245 = v31
@@ -1218,7 +1218,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 														v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 														v225 = v223 & int32(32)
 														if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-															v228 = int32(8762643)
+															v228 = int32(8762625)
 														} else {
 															v228 = int32(0)
 														}
@@ -1240,7 +1240,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 															v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 															v225 = v223 & int32(32)
 															if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																v228 = int32(8762643)
+																v228 = int32(8762625)
 															} else {
 																v228 = int32(0)
 															}
@@ -1267,7 +1267,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 																v225 = v223 & int32(32)
 																if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																	v228 = int32(8762643)
+																	v228 = int32(8762625)
 																} else {
 																	v228 = int32(0)
 																}
@@ -1296,7 +1296,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																		v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 																		v225 = v223 & int32(32)
 																		if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																			v228 = int32(8762643)
+																			v228 = int32(8762625)
 																		} else {
 																			v228 = int32(0)
 																		}
@@ -1318,7 +1318,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v235 + v154*int32(20)
 																			v245 = int32(0)
 																		} else {
-																			v245 = int32(8662748)
+																			v245 = int32(8662730)
 																		}
 																	}
 																	m.G0 = v14 + int32(16)
@@ -1413,7 +1413,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 															v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 															v225 = v223 & int32(32)
 															if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																v228 = int32(8762643)
+																v228 = int32(8762625)
 															} else {
 																v228 = int32(0)
 															}
@@ -1435,7 +1435,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 																v225 = v223 & int32(32)
 																if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																	v228 = int32(8762643)
+																	v228 = int32(8762625)
 																} else {
 																	v228 = int32(0)
 																}
@@ -1462,7 +1462,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																	v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 																	v225 = v223 & int32(32)
 																	if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																		v228 = int32(8762643)
+																		v228 = int32(8762625)
 																	} else {
 																		v228 = int32(0)
 																	}
@@ -1491,7 +1491,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																			v223 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6-int32(6))), 0, 1))))
 																			v225 = v223 & int32(32)
 																			if int32(base.Ui32(v225)>>(uint(int32(5))%32)) != 0 {
-																				v228 = int32(8762643)
+																				v228 = int32(8762625)
 																			} else {
 																				v228 = int32(0)
 																			}
@@ -1513,7 +1513,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 																				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v235 + v154*int32(20)
 																				v245 = int32(0)
 																			} else {
-																				v245 = int32(8662748)
+																				v245 = int32(8662730)
 																			}
 																		}
 																		m.G0 = v14 + int32(16)
@@ -1539,7 +1539,7 @@ func F__ZL21dict_load_virtual_lowP12dict_table_tbPP10dict_col_tPyPmS5_PKh(m *bas
 							}
 						}
 					} else {
-						v245 = int32(8662748)
+						v245 = int32(8662730)
 						m.G0 = v14 + int32(16)
 						return v245
 					}
@@ -1825,8 +1825,8 @@ L27:
 	}
 L28:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 128, 4))) = int32(16253456)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v77)))) = int32(16252556)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 128, 4))) = int32(16253472)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v77)))) = int32(16252572)
 	goto L25
 L29:
 	;
@@ -2119,7 +2119,7 @@ func F__ZL21page_cur_tuple_insertP10page_cur_tPK8dtuple_tPPtPP16mem_block_info_t
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v189 = m.ExcPending
 	if v189 != 0 {
@@ -4259,7 +4259,7 @@ func F__ZL21row_sel_fetch_columnsP12dict_index_tPKhPKtP10sym_node_t(m *base.Modu
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8710707), int32(8704266), int32(605))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8710689), int32(8704248), int32(605))
 	mBase = m.M
 	v202 = m.ExcPending
 	if v202 != 0 {
@@ -4420,7 +4420,7 @@ L24:
 	}
 L25:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759360), int32(8704266), int32(606))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759342), int32(8704248), int32(606))
 	mBase = m.M
 	v86 = m.ExcPending
 	if v86 != 0 {
@@ -5061,15 +5061,15 @@ func F__ZL21show_default_keycacheP3THDP17st_mysql_show_varPvP17system_status_var
 	} else {
 		v18 = int32(4)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 88, 4))) = v18
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+80)) = int32(8688919)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+80)) = int32(8688901)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 100, 4))) = v18
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+92)) = int32(8675770)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+92)) = int32(8675752)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+84)) = l2 + int32(32)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 112, 4))) = v18
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+104)) = int32(8675912)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+104)) = int32(8675894)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+96)) = l2 + int32(24)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 124, 4))) = v18
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+116)) = int32(8571335)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+116)) = int32(8571317)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+108)) = l2 + int32(16)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 136, 4))) = v18
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+128)) = int32(8461244)

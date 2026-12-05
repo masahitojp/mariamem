@@ -816,7 +816,7 @@ L16:
 L17:
 	;
 	v65 = int32(27750472)
-	v67 = *(*int32)(unsafe.Add(mBase, _consts[1520]))
+	v67 = *(*int32)(unsafe.Add(mBase, _consts[1521]))
 	v69 = v58 + int32(320)
 	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 4, 4)))
 	v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v69))))
@@ -840,7 +840,7 @@ L19:
 	}
 L20:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1520])) = v76
+	*(*int32)(unsafe.Add(mBase, _consts[1521])) = v76
 	v82 = int32(18968632)
 	v83 = F___pthread_mutex_lock(m, v82)
 	mBase = m.M
@@ -848,7 +848,7 @@ L20:
 	v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 	v87 = F_list_delete(m, v86, v58+int32(200))
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, _consts[1521])) = v87
+	*(*int32)(unsafe.Add(mBase, _consts[1522])) = v87
 	v90 = F___pthread_mutex_unlock(m, v82)
 	mBase = m.M
 	v93 = F_pthread_mutex_destroy(m, v58+int32(212))
@@ -1704,7 +1704,7 @@ L151:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v387))+192)) = base.I64_extend32_s(v727)
 	v734 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+49)))
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v387))+317)) = uint8(v734)
-	v737 = *(*int32)(unsafe.Add(mBase, _consts[1522]))
+	v737 = *(*int32)(unsafe.Add(mBase, _consts[1523]))
 	v739 = F_my_strdup(m, l0, int32(0))
 	mBase = m.M
 	v740 = m.ExcPending
@@ -1765,7 +1765,7 @@ L159:
 	v808 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 	v809 = F_list_add(m, v808, v783)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, _consts[1521])) = v809
+	*(*int32)(unsafe.Add(mBase, _consts[1522])) = v809
 	v812 = F___pthread_mutex_unlock(m, v803)
 	mBase = m.M
 	goto L162
@@ -1791,7 +1791,7 @@ L162:
 	}
 L163:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1520])) = v818
+	*(*int32)(unsafe.Add(mBase, _consts[1521])) = v818
 	v841 = v387
 	goto L2
 L164:

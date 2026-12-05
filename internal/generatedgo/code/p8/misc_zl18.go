@@ -856,7 +856,7 @@ L54:
 	}
 L55:
 	;
-	v156 = *(*int32)(unsafe.Add(mBase, _consts[873]))
+	v156 = *(*int32)(unsafe.Add(mBase, _consts[872]))
 	v159 = base.B2i32(v156 == int32(0))
 	goto L53
 L56:
@@ -911,7 +911,7 @@ L61:
 	}
 L62:
 	;
-	v183 = *(*int32)(unsafe.Add(mBase, _consts[873]))
+	v183 = *(*int32)(unsafe.Add(mBase, _consts[872]))
 	if v183 != 0 {
 		goto L63
 	} else {
@@ -1076,9 +1076,9 @@ L87:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v251)))) = int32(16752116)
 	v265 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2352))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v251))+36)) = v265
-	v267 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[846])))
+	v267 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[845])))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v251))+20)) = v267
-	v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[879])))
+	v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[878])))
 	goto L91
 L88:
 	;
@@ -1152,7 +1152,7 @@ L101:
 L102:
 	;
 	v302 = v292
-	v303 = int32(8597199)
+	v303 = int32(8597181)
 	v304 = int32(31)
 	goto L105
 L104:
@@ -3227,7 +3227,7 @@ func F__ZL18create_func_substrP11my_xpath_stPP4Itemj(m *base.Module, l0 int32, l
 				v41 = int32(0)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 96, 4))) = v41
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v40))+80)) = v41
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v40)))) = int32(16279172)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v40)))) = int32(16279188)
 				v47 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v40))+68)))
 				v49 = v47 & int32(65531)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v40))+68)) = uint16(v49)
@@ -4764,7 +4764,7 @@ L40:
 	}
 L41:
 	;
-	v158 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v158 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	if base.Ui32(int32(14)) <= base.Ui32(v158) {
 		goto L44
 	} else {
@@ -4796,7 +4796,7 @@ L46:
 	v163 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v151)), 168, 4)))
 	v165 = int32(8)
 	v166 = v163 + v90 - v165
-	v169 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v169 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	v171 = v166 & (int32(0) - v169)
 	v183 = base.I32_div_u_s(v166-v171-int32(150), int32(base.Ui32(v162<<(uint(int32(1))%32)+int32(6))>>(uint(int32(3))%32))+int32(24))
 	v185 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v171)), 4, 4)))
@@ -4855,7 +4855,7 @@ L52:
 	}
 L53:
 	;
-	v221 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v221 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	v222 = int32(base.Ui32(int32(1048576)) >> (uint(v221) % 32))
 	v226 = base.B2i32(base.Ui32(v221) < base.Ui32(int32(14)))
 	if base.Ui32(v221) < base.Ui32(int32(14)) {
@@ -4940,7 +4940,7 @@ L64:
 	}
 L65:
 	;
-	v280 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v280 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	v281 = v280
 	goto L64
 L66:
@@ -5121,7 +5121,7 @@ L93:
 	}
 L94:
 	;
-	v402 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v402 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	if base.Ui32(int32(14)) <= base.Ui32(v402) {
 		goto L95
 	} else {
@@ -5433,7 +5433,7 @@ L137:
 	v949 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8))
 	v955 = int32(8)
 	v959 = int32(base.Ui32((v949^base.I32_rotr(v949, int32(16)))&int32(-16711936))>>(uint(v955)%32)) ^ base.I32_rotr(v949, v955)
-	v963 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v963 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	if base.Ui32(int32(14)) <= base.Ui32(v963) {
 		goto L138
 	} else {
@@ -5623,7 +5623,7 @@ L164:
 	}
 L165:
 	;
-	v1296 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+	v1296 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 	if base.Ui32(int32(14)) <= base.Ui32(v1296) {
 		goto L168
 	} else {
@@ -6183,12 +6183,12 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 1039, 1))) = uint8(v23)
 			v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2808))
 			if v25&int32(2097218) != 0 {
-				if l1 == int32(16002096) {
+				if l1 == int32(16002112) {
 					v36 = int32(2048)
 				} else {
 					v36 = int32(0)
 				}
-				if l1 == int32(16002088) {
+				if l1 == int32(16002104) {
 					v39 = int32(1024)
 				} else {
 					v39 = v36
@@ -6211,7 +6211,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 						} else {
 							v46 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 							v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
-							if l1 == int32(16002088) {
+							if l1 == int32(16002104) {
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+84)) = v46
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+80)) = v47
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+88)) = v11 + int32(528)
@@ -6225,7 +6225,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 									return
 								}
 							} else {
-								if l1 == int32(16002096) {
+								if l1 == int32(16002112) {
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+100)) = v46
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+96)) = v47
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+104)) = v11 + int32(528)
@@ -6261,7 +6261,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 				v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+72)) = int32(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+68)) = v83
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+64)) = int32(8863664)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+64)) = int32(8863646)
 				v90 = v11 + int32(128)
 				v95 = m.G0
 				v97 = v95 - int32(16)
@@ -6327,7 +6327,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 						v143 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
 						v144 = F_strlen(m, v143)
 						mBase = m.M
-						v146 = *(*int32)(unsafe.Add(mBase, _consts[261]))
+						v146 = *(*int32)(unsafe.Add(mBase, _consts[260]))
 						v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+32))
 						v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v147)), 2488, 4)))
 						v149 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
@@ -6340,7 +6340,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 						} else {
 							v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 							v154 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-							v156 = *(*int32)(unsafe.Add(mBase, _consts[261]))
+							v156 = *(*int32)(unsafe.Add(mBase, _consts[260]))
 							v157 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+32))
 							v158 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157)), 2488, 4)))
 							v159 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
@@ -6351,7 +6351,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 							if v162 != 0 {
 								return
 							} else {
-								v166 = *(*int32)(unsafe.Add(mBase, _consts[261]))
+								v166 = *(*int32)(unsafe.Add(mBase, _consts[260]))
 								v167 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+32))
 								v168 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 2488, 4)))
 								v169 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
@@ -6372,13 +6372,13 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 									} else {
 										if v175 != 0 {
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v11 + int32(528)
-											F__Z15sql_print_errorPKcz(m, int32(8936209), v11)
+											F__Z15sql_print_errorPKcz(m, int32(8936228), v11)
 											mBase = m.M
 											v182 = m.ExcPending
 											if v182 != 0 {
 												return
 											} else {
-												v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[260]))))
+												v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[259]))))
 												if v224 == int32(0) {
 												} else {
 													v229 = F___pthread_mutex_unlock(m, l0+int32(101596))
@@ -6390,7 +6390,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 										} else {
 											v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 2304, 4)))
 											if base.Ui32(v183) < base.Ui32(int32(3)) {
-												v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[260]))))
+												v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[259]))))
 												if v224 == int32(0) {
 												} else {
 													v229 = F___pthread_mutex_unlock(m, l0+int32(101596))
@@ -6399,7 +6399,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 												m.G0 = v11 + int32(1040)
 												return
 											} else {
-												if l1 == int32(16002088) {
+												if l1 == int32(16002104) {
 													v188 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 													*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = v188
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = v11 + int32(528)
@@ -6409,7 +6409,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 													if v197 != 0 {
 														return
 													} else {
-														v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[260]))))
+														v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[259]))))
 														if v224 == int32(0) {
 														} else {
 															v229 = F___pthread_mutex_unlock(m, l0+int32(101596))
@@ -6421,7 +6421,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 												} else {
 													v198 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
 													v199 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
-													if l1 == int32(16002096) {
+													if l1 == int32(16002112) {
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+36)) = v198
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+32)) = v199
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+40)) = v11 + int32(528)
@@ -6431,7 +6431,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 														if v211 != 0 {
 															return
 														} else {
-															v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[260]))))
+															v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[259]))))
 															if v224 == int32(0) {
 															} else {
 																v229 = F___pthread_mutex_unlock(m, l0+int32(101596))
@@ -6450,7 +6450,7 @@ func F__ZL18mi_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_st
 														if v221 != 0 {
 															return
 														} else {
-															v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[260]))))
+															v224 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[259]))))
 															if v224 == int32(0) {
 															} else {
 																v229 = F___pthread_mutex_unlock(m, l0+int32(101596))

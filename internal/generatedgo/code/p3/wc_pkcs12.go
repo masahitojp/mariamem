@@ -246,8 +246,8 @@ func F_wc_PKCS12_create_cert_bag(m *base.Module, l0 int32, l1 int32, l2 int32, l
 				v82 = int32(1)
 			}
 			v83 = l0 + v82
-			v86 = int32(15988518)
-			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 15988518, 7, 4)))
+			v86 = int32(15988534)
+			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 15988534, 7, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83+int32(14))), 0, 4))) = v87
 			v91 = *(*int64)(unsafe.Add(mBase, _consts[183]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83+int32(7))), 0, 8))) = v91
@@ -265,8 +265,8 @@ func F_wc_PKCS12_create_cert_bag(m *base.Module, l0 int32, l1 int32, l2 int32, l
 			}
 			v161 = v82 + v160
 			v162 = l0 + v161
-			v165 = int32(15988529)
-			v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15988529, 8, 2))))
+			v165 = int32(15988545)
+			v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 15988545, 8, 2))))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162+int32(39))), 0, 2))) = uint16(v167)
 			v171 = *(*int64)(unsafe.Add(mBase, _consts[185]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162+int32(31))), 0, 8))) = v171
@@ -1039,7 +1039,7 @@ func F_wc_PKCS12_create_mac(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int
 				} else {
 					v170 = v158 - int32(1)
 					if base.Ui32(v170) <= base.Ui32(int32(19)) {
-						v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170<<(uint(int32(2))%32)+int32(15990304))), 0, 4)))
+						v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170<<(uint(int32(2))%32)+int32(15990320))), 0, 4)))
 						v178 = v177
 					} else {
 						v178 = int32(-173)

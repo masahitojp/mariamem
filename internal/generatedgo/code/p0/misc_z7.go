@@ -877,7 +877,7 @@ L17:
 	goto L16
 L18:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8676013), int32(8574850), int32(130))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8675995), int32(8574832), int32(130))
 	mBase = m.M
 	v103 = m.ExcPending
 	if v103 != 0 {
@@ -1405,7 +1405,7 @@ L76:
 	goto L74
 L77:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8676013), int32(8574850), int32(130))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8675995), int32(8574832), int32(130))
 	mBase = m.M
 	v591 = m.ExcPending
 	if v591 != 0 {
@@ -1670,7 +1670,7 @@ L110:
 	goto L106
 L111:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 1132, 4))) = int32(8921081)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 1132, 4))) = int32(8921063)
 	goto L112
 L112:
 	;
@@ -2058,7 +2058,7 @@ L162:
 	goto L159
 L163:
 	;
-	v1077 = *(*int32)(unsafe.Add(mBase, _consts[1012]))
+	v1077 = *(*int32)(unsafe.Add(mBase, _consts[1008]))
 	v1078 = F___pthread_mutex_unlock(m, v1077)
 	mBase = m.M
 	goto L162
@@ -2099,7 +2099,7 @@ L167:
 	}
 L168:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8925270)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v970)), 140, 4))) = int32(8925252)
 	goto L169
 L169:
 	;
@@ -2138,7 +2138,7 @@ L172:
 	}
 L173:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v970))+140)) = int32(8845698)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v970))+140)) = int32(8845680)
 	v996 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v990, v970+int32(140))
 	mBase = m.M
 	v997 = m.ExcPending
@@ -2229,7 +2229,7 @@ L184:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1049)), 8, 4))) = v1011
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1049)))) = int32(3)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1049))+4)) = v598
-	v1055 = *(*int32)(unsafe.Add(mBase, _consts[1012]))
+	v1055 = *(*int32)(unsafe.Add(mBase, _consts[1008]))
 	F__Z13ib_wqueue_addP11ib_wqueue_tPvP16mem_block_info_tb(m, v1055, v1049, v1011, int32(1))
 	mBase = m.M
 	v1058 = m.ExcPending
@@ -2372,7 +2372,7 @@ L205:
 	goto L203
 L206:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8718829), int32(8702712), int32(2587))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8718811), int32(8702694), int32(2587))
 	mBase = m.M
 	v1206 = m.ExcPending
 	if v1206 != 0 {

@@ -330,9 +330,9 @@ func F__ZN15Field_timestamp12store_nativeERK6Native(m *base.Module, l0 int32, l1
 							base.MemoryFill(m, v7+int32(4), int32(0), int32(512))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 524, 4))) = v44
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+520)) = v42
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+516)) = int32(8822634)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16060348)
-							F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), v7, int32(8634795))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+516)) = int32(8822616)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16060364)
+							F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), v7, int32(8634777))
 							mBase = m.M
 							v60 = m.ExcPending
 							if v60 != 0 {
@@ -349,9 +349,9 @@ func F__ZN15Field_timestamp12store_nativeERK6Native(m *base.Module, l0 int32, l1
 						base.MemoryFill(m, v7+int32(4), int32(0), int32(512))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 524, 4))) = v44
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+520)) = v42
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+516)) = int32(8822634)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16060348)
-						F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), v7, int32(8634795))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+516)) = int32(8822616)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16060364)
+						F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), v7, int32(8634777))
 						mBase = m.M
 						v60 = m.ExcPending
 						if v60 != 0 {

@@ -1632,15 +1632,15 @@ func F__ZN10DsMrr_impl18dsmrr_explain_infoEjPcm(m *base.Module, l0 int32, l1 int
 	} else {
 		v8 = int32(1536)
 		if l0&v8 == v8 {
-			v20 = int32(8570444)
+			v20 = int32(8570426)
 		} else {
 			if l0&int32(512) != 0 {
-				v20 = int32(8570427)
+				v20 = int32(8570409)
 			} else {
 				if l0&int32(1024) != 0 {
-					v19 = int32(8570456)
+					v19 = int32(8570438)
 				} else {
-					v19 = int32(8953159)
+					v19 = int32(8953178)
 				}
 				v20 = v19
 			}

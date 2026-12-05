@@ -75,7 +75,7 @@ func F__ZN12Item_decimalC2EP3THDPKcPK10my_decimaljj(m *base.Module, l0 int32, l1
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v7)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v7
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v9
 	v25, v25__h = 0x0, 0x0
@@ -111,8 +111,8 @@ func F__ZN12Item_decimalC2EP3THDPKcPK10my_decimaljj(m *base.Module, l0 int32, l1
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int64(957777707015)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(18522012)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4))) = int32(9)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+80)) = int32(16269568)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16268692)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+80)) = int32(16269584)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16268708)
 	v71 = l0 + int32(104)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = v71
 	v74 = l0 + int32(84)
@@ -1555,15 +1555,15 @@ func F__ZN12Item_func_eqD0Ev(m *base.Module, l0 int32) {
 	var v27 int32
 	_ = v27
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = int32(16225656)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16224744)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = int32(16225672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16224760)
 	v10 = F__ZN14Arg_comparatorD2Ev(m, l0+int32(136))
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v14 == int32(1) {
 			v17 = int32(0)
@@ -2389,7 +2389,7 @@ func F__ZN12Item_func_spD0Ev(m *base.Module, l0 int32) {
 	var v27 int32
 	_ = v27
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = int32(16265748)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4))) = int32(16265764)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 256, 4)))
 	if v7 != 0 {
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
@@ -2400,7 +2400,7 @@ func F__ZN12Item_func_spD0Ev(m *base.Module, l0 int32) {
 		if v11 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v14 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v14 == int32(1) {
 				v17 = int32(0)
@@ -2430,7 +2430,7 @@ func F__ZN12Item_func_spD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v14 == int32(1) {
 			v17 = int32(0)
@@ -3929,7 +3929,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 							v46 = v45
 						}
 						if v46&int32(30) != 0 {
-							v51 = F__Z25decimal_operation_resultsiPKcS0_(m, v46, int32(8953159), int32(8763149))
+							v51 = F__Z25decimal_operation_resultsiPKcS0_(m, v46, int32(8953178), int32(8763131))
 							mBase = m.M
 							v52 = m.ExcPending
 							if v52 != 0 {
@@ -3947,7 +3947,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 									v76 = base.I32_div_u_s(v59, v75)
 									v79 = v59 - v76*v75
 									if v79&int32(65535) != 0 {
-										v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+										v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v86 - int32(1)
 										v92 = v70 + int32(4)
 									} else {
@@ -4033,7 +4033,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 								v76 = base.I32_div_u_s(v59, v75)
 								v79 = v59 - v76*v75
 								if v79&int32(65535) != 0 {
-									v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+									v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v79&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4))) = v86 - int32(1)
 									v92 = v70 + int32(4)
 								} else {
@@ -4157,7 +4157,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 											v298 = v297
 										}
 										if v298&int32(30) != 0 {
-											v303 = F__Z25decimal_operation_resultsiPKcS0_(m, v298, int32(8953159), int32(8763149))
+											v303 = F__Z25decimal_operation_resultsiPKcS0_(m, v298, int32(8953178), int32(8763131))
 											mBase = m.M
 											v304 = m.ExcPending
 											if v304 != 0 {
@@ -4175,7 +4175,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 													v328 = base.I32_div_u_s(v311, v327)
 													v331 = v311 - v328*v327
 													if v331&int32(65535) != 0 {
-														v338 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+														v338 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = v338 - int32(1)
 														v344 = v322 + int32(4)
 													} else {
@@ -4263,7 +4263,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 												v328 = base.I32_div_u_s(v311, v327)
 												v331 = v311 - v328*v327
 												if v331&int32(65535) != 0 {
-													v338 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+													v338 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v331&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v322)), 0, 4))) = v338 - int32(1)
 													v344 = v322 + int32(4)
 												} else {
@@ -4358,7 +4358,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 										v528 = v527
 									}
 									if v528&int32(30) != 0 {
-										v533 = F__Z25decimal_operation_resultsiPKcS0_(m, v528, int32(8953159), int32(8763149))
+										v533 = F__Z25decimal_operation_resultsiPKcS0_(m, v528, int32(8953178), int32(8763131))
 										mBase = m.M
 										v534 = m.ExcPending
 										if v534 != 0 {
@@ -4377,7 +4377,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 												v560 = base.I32_div_u_s(v543, v559)
 												v563 = v543 - v560*v559
 												if v563&int32(65535) != 0 {
-													v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v563&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+													v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v563&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v554)), 0, 4))) = v570 - int32(1)
 													v576 = v554 + int32(4)
 												} else {
@@ -4463,7 +4463,7 @@ func F__ZN12Item_sum_sum10add_helperEb(m *base.Module, l0 int32, l1 int32) {
 											v560 = base.I32_div_u_s(v543, v559)
 											v563 = v543 - v560*v559
 											if v563&int32(65535) != 0 {
-												v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v563&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+												v570 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v563&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v554)), 0, 4))) = v570 - int32(1)
 												v576 = v554 + int32(4)
 											} else {
@@ -4983,7 +4983,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 											v76 = v75
 										}
 										if v76&int32(30) != 0 {
-											v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953159), int32(8763149))
+											v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953178), int32(8763131))
 											mBase = m.M
 											v82 = m.ExcPending
 											if v82 != 0 {
@@ -5001,7 +5001,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 													v106 = base.I32_div_u_s(v89, v105)
 													v109 = v89 - v106*v105
 													if v109&int32(65535) != 0 {
-														v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+														v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 														v122 = v100 + int32(4)
 													} else {
@@ -5093,7 +5093,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 												v106 = base.I32_div_u_s(v89, v105)
 												v109 = v89 - v106*v105
 												if v109&int32(65535) != 0 {
-													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 													v122 = v100 + int32(4)
 												} else {
@@ -5238,7 +5238,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 										v76 = v75
 									}
 									if v76&int32(30) != 0 {
-										v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953159), int32(8763149))
+										v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953178), int32(8763131))
 										mBase = m.M
 										v82 = m.ExcPending
 										if v82 != 0 {
@@ -5256,7 +5256,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 												v106 = base.I32_div_u_s(v89, v105)
 												v109 = v89 - v106*v105
 												if v109&int32(65535) != 0 {
-													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+													v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 													v122 = v100 + int32(4)
 												} else {
@@ -5348,7 +5348,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 											v106 = base.I32_div_u_s(v89, v105)
 											v109 = v89 - v106*v105
 											if v109&int32(65535) != 0 {
-												v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+												v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 												v122 = v100 + int32(4)
 											} else {
@@ -5493,7 +5493,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 									v76 = v75
 								}
 								if v76&int32(30) != 0 {
-									v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953159), int32(8763149))
+									v81 = F__Z25decimal_operation_resultsiPKcS0_(m, v76, int32(8953178), int32(8763131))
 									mBase = m.M
 									v82 = m.ExcPending
 									if v82 != 0 {
@@ -5511,7 +5511,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 											v106 = base.I32_div_u_s(v89, v105)
 											v109 = v89 - v106*v105
 											if v109&int32(65535) != 0 {
-												v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+												v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 												v122 = v100 + int32(4)
 											} else {
@@ -5603,7 +5603,7 @@ func F__ZN12Item_sum_sum12update_fieldEv(m *base.Module, l0 int32) {
 										v106 = base.I32_div_u_s(v89, v105)
 										v109 = v89 - v106*v105
 										if v109&int32(65535) != 0 {
-											v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+											v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 0, 4))) = v116 - int32(1)
 											v122 = v100 + int32(4)
 										} else {

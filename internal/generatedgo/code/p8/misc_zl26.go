@@ -1196,7 +1196,7 @@ L5:
 	goto L301
 L6:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8735440)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8735422)
 	v246 = v21 + int32(8)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 4, 4))) = v246
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 8, 8))) = int64(0)
@@ -1207,7 +1207,7 @@ L6:
 	goto L61
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8738466)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1428, 4))) = int32(8738448)
 	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 92, 4)))
 	if v29 == int32(0) {
@@ -1393,7 +1393,7 @@ L35:
 L36:
 	;
 	v151 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v43))))
-	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v135, int32(8665671), v151)
+	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v135, int32(8665653), v151)
 	mBase = m.M
 	v153 = m.ExcPending
 	if v153 != 0 {
@@ -1414,7 +1414,7 @@ L38:
 	goto L3
 L39:
 	;
-	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v135, int32(8589648), v149)
+	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v135, int32(8589630), v149)
 	mBase = m.M
 	v156 = m.ExcPending
 	if v156 != 0 {
@@ -1434,7 +1434,7 @@ L40:
 	}
 L41:
 	;
-	v161 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v135, int32(8942193), l1)
+	v161 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v135, int32(8942212), l1)
 	mBase = m.M
 	v162 = m.ExcPending
 	if v162 != 0 {
@@ -1488,7 +1488,7 @@ L48:
 L49:
 	;
 	v177 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v43))))
-	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v174, int32(8665671), v177)
+	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v174, int32(8665653), v177)
 	mBase = m.M
 	v179 = m.ExcPending
 	if v179 != 0 {
@@ -1498,7 +1498,7 @@ L49:
 	}
 L50:
 	;
-	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v174, int32(8589648), v108)
+	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v174, int32(8589630), v108)
 	mBase = m.M
 	v182 = m.ExcPending
 	if v182 != 0 {
@@ -1518,7 +1518,7 @@ L51:
 	}
 L52:
 	;
-	v187 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v174, int32(8942193), l1)
+	v187 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v174, int32(8942212), l1)
 	mBase = m.M
 	v188 = m.ExcPending
 	if v188 != 0 {
@@ -1714,7 +1714,7 @@ L83:
 L84:
 	;
 	v361 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v273))+4))
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v358, int32(8668071), v361)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v358, int32(8668053), v361)
 	mBase = m.M
 	v363 = m.ExcPending
 	if v363 != 0 {
@@ -1724,7 +1724,7 @@ L84:
 	}
 L85:
 	;
-	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v358, int32(8589648), v285)
+	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v358, int32(8589630), v285)
 	mBase = m.M
 	v366 = m.ExcPending
 	if v366 != 0 {
@@ -1744,7 +1744,7 @@ L86:
 	}
 L87:
 	;
-	v371 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v358, int32(8941939), l1)
+	v371 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v358, int32(8941958), l1)
 	mBase = m.M
 	v372 = m.ExcPending
 	if v372 != 0 {
@@ -2349,7 +2349,7 @@ L185:
 L186:
 	;
 	v723 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v677))+4))
-	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v720, int32(8668071), v723)
+	F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v720, int32(8668053), v723)
 	mBase = m.M
 	v725 = m.ExcPending
 	if v725 != 0 {
@@ -2359,7 +2359,7 @@ L186:
 	}
 L187:
 	;
-	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v720, int32(8589648), v685)
+	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v720, int32(8589630), v685)
 	mBase = m.M
 	v728 = m.ExcPending
 	if v728 != 0 {
@@ -2379,7 +2379,7 @@ L188:
 	}
 L189:
 	;
-	v733 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v720, int32(8942066), l1)
+	v733 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v720, int32(8942085), l1)
 	mBase = m.M
 	v734 = m.ExcPending
 	if v734 != 0 {
@@ -2875,7 +2875,7 @@ L270:
 	goto L269
 L271:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953178)
 	v1114 = v21 + int32(4)
 	v1115 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8))
 	if v1115 != 0 {
@@ -3050,7 +3050,7 @@ L301:
 	}
 L302:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+1428)) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1496, 4))) = int32(0)
 	v1192 = int32(1)
 	goto L4
@@ -3264,7 +3264,7 @@ func F__ZL26store_schema_period_recordP3THDP10TABLE_LISTP5TABLEPK25st_mysql_cons
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 		v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 0, 4)))
 		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 48, 4)))
-		v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32) int32)(m, v22, int32(8609852), int32(3), v26)
+		v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32) int32)(m, v22, int32(8609834), int32(3), v26)
 		mBase = m.M
 		v32 = m.ExcPending
 		if v32 != 0 {
@@ -3536,7 +3536,7 @@ func F__ZL26tdc_delete_share_from_hashP11TDC_element(m *base.Module, l0 int32) {
 			if v82 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[988]))) = v81
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[987]))) = v81
 				v84 = v81
 				v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+388))
 				v87 = F_lf_hash_delete(m, int32(27751948), v84, l0, v86)

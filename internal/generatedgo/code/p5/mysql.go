@@ -2688,7 +2688,7 @@ L65:
 	goto L67
 L66:
 	;
-	v170 = int32(8953159)
+	v170 = int32(8953178)
 	goto L67
 L67:
 	;
@@ -2715,7 +2715,7 @@ L70:
 	}
 L71:
 	;
-	v178 = F_getenv(m, int32(8785426))
+	v178 = F_getenv(m, int32(8785408))
 	mBase = m.M
 	v179 = m.ExcPending
 	if v179 != 0 {
@@ -2744,7 +2744,7 @@ L75:
 	goto L77
 L76:
 	;
-	v182 = int32(8953159)
+	v182 = int32(8953178)
 	goto L77
 L77:
 	;
@@ -3245,7 +3245,7 @@ L156:
 L157:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v117))+160)) = v404
-	v412 = F_my_snprintf(m, v117+int32(224), int32(32), int32(8698127), v117+int32(160))
+	v412 = F_my_snprintf(m, v117+int32(224), int32(32), int32(8698109), v117+int32(160))
 	mBase = m.M
 	v413 = m.ExcPending
 	if v413 != 0 {
@@ -4363,7 +4363,7 @@ L332:
 L333:
 	;
 	v1108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1013)), 0, 4)))
-	v1109 = int32(8863690)
+	v1109 = int32(8863672)
 	goto L336
 L334:
 	;
@@ -4468,7 +4468,7 @@ L350:
 	v1227 = m.G0
 	v1229 = v1227 - int32(16)
 	m.G0 = v1229
-	v1233 = F_mysql_options(m, l0, int32(34), int32(8637091))
+	v1233 = F_mysql_options(m, l0, int32(34), int32(8637073))
 	mBase = m.M
 	v1234 = m.ExcPending
 	if v1234 != 0 {
@@ -4494,7 +4494,7 @@ L353:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+736)) = v1103 & int32(-32769)
 	v1221 = v877 + int32(5)
-	v1222 = int32(8660399)
+	v1222 = int32(8660381)
 	v1223 = int32(9)
 	goto L350
 L354:
@@ -4514,7 +4514,7 @@ L355:
 L356:
 	;
 	v1221 = v1170
-	v1222 = int32(8660377)
+	v1222 = int32(8660359)
 	v1223 = v880 - v1170
 	goto L350
 L357:
@@ -4572,7 +4572,7 @@ L368:
 	}
 L369:
 	;
-	v1241 = F_mysql_options(m, l0, int32(34), int32(8571257))
+	v1241 = F_mysql_options(m, l0, int32(34), int32(8571239))
 	mBase = m.M
 	v1242 = m.ExcPending
 	if v1242 != 0 {
@@ -4592,7 +4592,7 @@ L370:
 	}
 L371:
 	;
-	v1249 = F_mysql_options(m, l0, int32(34), int32(8665981))
+	v1249 = F_mysql_options(m, l0, int32(34), int32(8665963))
 	mBase = m.M
 	v1250 = m.ExcPending
 	if v1250 != 0 {
@@ -4602,7 +4602,7 @@ L371:
 	}
 L372:
 	;
-	v1253 = F_mysql_options(m, l0, int32(34), int32(8694284))
+	v1253 = F_mysql_options(m, l0, int32(34), int32(8694266))
 	mBase = m.M
 	v1254 = m.ExcPending
 	if v1254 != 0 {
@@ -4612,7 +4612,7 @@ L372:
 	}
 L373:
 	;
-	v1257 = F_mysql_options(m, l0, int32(34), int32(8560286))
+	v1257 = F_mysql_options(m, l0, int32(34), int32(8560268))
 	mBase = m.M
 	v1258 = m.ExcPending
 	if v1258 != 0 {
@@ -4622,7 +4622,7 @@ L373:
 	}
 L374:
 	;
-	F_mysql_options4(m, l0, int32(8637091), int32(8573867))
+	F_mysql_options4(m, l0, int32(8637073), int32(8573849))
 	mBase = m.M
 	v1262 = m.ExcPending
 	if v1262 != 0 {
@@ -4632,7 +4632,7 @@ L374:
 	}
 L375:
 	;
-	F_mysql_options4(m, l0, int32(8560286), int32(8815126))
+	F_mysql_options4(m, l0, int32(8560268), int32(8815108))
 	mBase = m.M
 	v1266 = m.ExcPending
 	if v1266 != 0 {
@@ -4642,7 +4642,7 @@ L375:
 	}
 L376:
 	;
-	F_mysql_options4(m, l0, int32(8470164), int32(8720382))
+	F_mysql_options4(m, l0, int32(8470164), int32(8720364))
 	mBase = m.M
 	v1270 = m.ExcPending
 	if v1270 != 0 {
@@ -4652,7 +4652,7 @@ L376:
 	}
 L377:
 	;
-	F_mysql_options4(m, l0, int32(8571257), int32(8817644))
+	F_mysql_options4(m, l0, int32(8571239), int32(8817626))
 	mBase = m.M
 	v1274 = m.ExcPending
 	if v1274 != 0 {
@@ -4686,7 +4686,7 @@ L379:
 	}
 L380:
 	;
-	F_mysql_options4(m, l0, int32(8665981), v1226)
+	F_mysql_options4(m, l0, int32(8665963), v1226)
 	mBase = m.M
 	v1287 = m.ExcPending
 	if v1287 != 0 {
@@ -5128,7 +5128,7 @@ L443:
 L444:
 	;
 	v1469 = l0 + int32(902)
-	v1470 = int32(8660399)
+	v1470 = int32(8660381)
 	v1471 = int32(21)
 	goto L443
 L445:
@@ -5342,7 +5342,7 @@ L478:
 	}
 L479:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1293))+64)) = int32(8556222)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1293))+64)) = int32(8556204)
 	v1573 = m.G1
 	v1574 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1573)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1293))+68)) = v1574
@@ -5651,7 +5651,7 @@ L520:
 	}
 L521:
 	;
-	v1763 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
+	v1763 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812321))
 	mBase = m.M
 	v1765 = v1293 + int32(1232)
 	v1767 = v1293 + int32(168)
@@ -5852,18 +5852,18 @@ L548:
 	;
 	v1926 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1925)), 0, 1))))
 	v1927 = int32(4)
-	v1929 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v1926)>>(uint(v1927)%32)))), 9692512, 1))))
+	v1929 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v1926)>>(uint(v1927)%32)))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1922)), 0, 1))) = uint8(v1929)
 	v1931 = int32(1)
 	v1933 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v1925)))))
 	v1934 = int32(15)
-	v1936 = int32(9692512)
+	v1936 = int32(9692528)
 	v1938 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1933&v1934+v1936)), 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1922+v1931)), 0, 1))) = uint8(v1938)
 	v1940 = int32(2)
 	v1943 = v1925 + v1931
 	v1944 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1943)), 0, 1))))
-	v1947 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v1944)>>(uint(v1927)%32)))), 9692512, 1))))
+	v1947 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v1944)>>(uint(v1927)%32)))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1922+v1940)), 0, 1))) = uint8(v1947)
 	v1951 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v1943)))))
 	v1956 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1951&v1934+v1936)), 0, 1))))
@@ -6010,7 +6010,7 @@ L569:
 	}
 L570:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v117))+32)) = int32(8626986)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v117))+32)) = int32(8626968)
 	v2049 = m.G1
 	v2050 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2049)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v117))+36)) = v2050
@@ -6523,7 +6523,7 @@ L649:
 	goto L651
 L650:
 	;
-	v2368 = int32(8953159)
+	v2368 = int32(8953178)
 	goto L651
 L651:
 	;
@@ -7780,7 +7780,7 @@ L34:
 	}
 L35:
 	;
-	v153 = int32(8693464)
+	v153 = int32(8693446)
 	goto L38
 L36:
 	;
@@ -7955,7 +7955,7 @@ L61:
 	goto L62
 L62:
 	;
-	v239 = F_test_if_hard_path(m, int32(8630498))
+	v239 = F_test_if_hard_path(m, int32(8630480))
 	mBase = m.M
 	if v239 == int32(0) {
 		goto L64
@@ -7965,17 +7965,17 @@ L62:
 L63:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v232+int32(16))), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v232)), 12, 4))) = int32(8826264)
-	v263 = int32(8827215)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v232)), 12, 4))) = int32(8826246)
+	v263 = int32(8827197)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+8)) = v263
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+4)) = int32(8630498)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+4)) = int32(8630480)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232)))) = v263
-	v270 = F_strxmov(m, v227, int32(8573876), v232)
+	v270 = F_strxmov(m, v227, int32(8573858), v232)
 	mBase = m.M
 	goto L59
 L64:
 	;
-	v244 = F_is_prefix(m, int32(8630498), int32(8573876))
+	v244 = F_is_prefix(m, int32(8630480), int32(8573858))
 	mBase = m.M
 	if v244 == int32(0) {
 		goto L63
@@ -7988,9 +7988,9 @@ L65:
 L66:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v232)), 40, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+36)) = int32(8826264)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+32)) = int32(8827215)
-	v256 = F_strxmov(m, v227, int32(8630498), v232+int32(32))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+36)) = int32(8826246)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v232))+32)) = int32(8827197)
+	v256 = F_strxmov(m, v227, int32(8630480), v232+int32(32))
 	mBase = m.M
 	goto L59
 L67:

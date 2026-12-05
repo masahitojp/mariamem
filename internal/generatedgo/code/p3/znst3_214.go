@@ -815,8 +815,8 @@ L9:
 L10:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 4))) = int32(8449711)
-	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-	v59 = F_fprintf(m, v57, int32(8935197), v47)
+	v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v59 = F_fprintf(m, v57, int32(8935216), v47)
 	mBase = m.M
 	v60 = m.ExcPending
 	if v60 != 0 {
@@ -847,7 +847,7 @@ L12:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v80)), 276, 1))) = uint8(v87)
 	v90 = v47 + int32(4)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+268)) = v90
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+152)) = int32(8618755)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+152)) = int32(8618737)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v80))+144)) = int64(4294967301)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+16)) = int32(-1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+188)) = int32(1586)
@@ -2316,8 +2316,8 @@ L213:
 	v862 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27479228), int32(0), 4)))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80))+4)) = v862
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v80)))) = v678
-	v866 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-	v868 = F_fprintf(m, v866, int32(8932371), v80)
+	v866 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v868 = F_fprintf(m, v866, int32(8932353), v80)
 	mBase = m.M
 	v869 = m.ExcPending
 	if v869 != 0 {

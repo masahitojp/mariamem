@@ -385,7 +385,7 @@ L25:
 	F_fe_sq(m, v233, v227)
 	mBase = m.M
 	v236 = v224 + int32(144)
-	F_fe_mul(m, v236, v233, int32(15957616))
+	F_fe_mul(m, v236, v233, int32(15957632))
 	mBase = m.M
 	F_fe_sub(m, v233, v233, v230)
 	mBase = m.M
@@ -712,7 +712,7 @@ L62:
 	}
 L63:
 	;
-	F_fe_mul(m, v7, v7, int32(15957664))
+	F_fe_mul(m, v7, v7, int32(15957680))
 	mBase = m.M
 	goto L62
 L64:
@@ -1683,7 +1683,7 @@ L22:
 	}
 L23:
 	;
-	v86 = F_wc_Sha512Update(m, v14, int32(15956608), int32(32))
+	v86 = F_wc_Sha512Update(m, v14, int32(15956624), int32(32))
 	mBase = m.M
 	if v86 != 0 {
 		v537 = v86
@@ -1804,7 +1804,7 @@ L36:
 	F_fe_sq(m, v224, v218)
 	mBase = m.M
 	v227 = v215 + int32(144)
-	F_fe_mul(m, v227, v224, int32(15957616))
+	F_fe_mul(m, v227, v224, int32(15957632))
 	mBase = m.M
 	F_fe_sub(m, v224, v224, v221)
 	mBase = m.M
@@ -2267,7 +2267,7 @@ L88:
 	}
 L89:
 	;
-	F_fe_mul(m, v209, v209, int32(15957664))
+	F_fe_mul(m, v209, v209, int32(15957680))
 	mBase = m.M
 	goto L88
 L90:

@@ -2023,10 +2023,10 @@ L154:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v671)), 16, 8))) = int64(957777707015)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+12)) = int32(18522012)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v671)), 88, 8))) = int64(1)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+80)) = int32(16267728)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671)))) = int32(16266852)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+80)) = int32(16267744)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671)))) = int32(16266868)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+56)) = int32(8)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+52)) = int32(8675826)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+52)) = int32(8675808)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v671))+4)) = int32(21)
 	goto L156
 L155:

@@ -84,7 +84,7 @@ func F__Z27initialize_data_type_pluginPv(m *base.Module, l0 int32) int32 {
 			} else {
 				v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v25
-				F__Z15sql_print_errorPKcz(m, int32(8839399), v7)
+				F__Z15sql_print_errorPKcz(m, int32(8839381), v7)
 				mBase = m.M
 				v29 = m.ExcPending
 				if v29 != 0 {
@@ -744,7 +744,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706121), int32(1336))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706103), int32(1336))
 	mBase = m.M
 	v159 = m.ExcPending
 	if v159 != 0 {

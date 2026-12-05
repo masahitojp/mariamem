@@ -1009,51 +1009,51 @@ func F__Z9thd_whereP3THD(m *base.Module, l0 int32) int32 {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7180, 4)))
 	switch v4 - int32(1) {
 	case 0, 1:
-		v48 = int32(8718569)
+		v48 = int32(8718551)
 		return v48
 	case 2:
-		return int32(8781017)
+		return int32(8780999)
 	case 3, 4:
-		return int32(8719786)
+		return int32(8719768)
 	case 5:
-		return int32(8757800)
+		return int32(8757782)
 	case 6:
-		return int32(8730592)
+		return int32(8730574)
 	case 7:
-		return int32(8754997)
+		return int32(8754979)
 	case 8:
-		return int32(8775945)
+		return int32(8775927)
 	case 9:
-		return int32(8729636)
+		return int32(8729618)
 	case 10:
-		return int32(8748103)
+		return int32(8748085)
 	case 11:
-		return int32(8736707)
+		return int32(8736689)
 	case 12:
-		return int32(8774536)
+		return int32(8774518)
 	case 13:
-		return int32(8767967)
+		return int32(8767949)
 	case 14:
-		return int32(8777529)
+		return int32(8777511)
 	case 15:
-		return int32(8719717)
+		return int32(8719699)
 	case 16:
-		return int32(8767337)
+		return int32(8767319)
 	case 17:
-		return int32(8719777)
+		return int32(8719759)
 	case 18:
-		return int32(8775622)
+		return int32(8775604)
 	case 19:
-		return int32(8750901)
+		return int32(8750883)
 	case 20:
-		return int32(8749520)
+		return int32(8749502)
 	case 21:
-		return int32(8795219)
+		return int32(8795201)
 	case 22:
 		v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[601])))
 		return v45
 	default:
-		v48 = int32(8749734)
+		v48 = int32(8749716)
 		return v48
 	}
 }

@@ -96,7 +96,7 @@ func F__ZN20Create_func_coalesce13create_nativeEP3THDPK25st_mysql_const_lex_stri
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 8))) = int64(957777707015)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+12)) = int32(18522012)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 132, 8))) = int64(0)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16238148)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16238164)
 						v56 = v34
 						m.G0 = v7 + int32(16)
 						return v56

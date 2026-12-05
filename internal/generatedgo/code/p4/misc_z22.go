@@ -62,7 +62,7 @@ func F__Z22create_default_definerP3THDb(m *base.Module, l0 int32, l1 int32) int3
 					m.G0 = v7 + int32(16)
 					return v33
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8776696)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8776678)
 					v28 = int32(0)
 					F_my_error(m, int32(1959), v28, v7)
 					mBase = m.M
@@ -98,7 +98,7 @@ func F__Z22eval_node_free_val_bufPv(m *base.Module, l0 int32) {
 	if v4 != 0 {
 		v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 		if v5 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8710707), int32(8704335), int32(113))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8710689), int32(8704317), int32(113))
 			mBase = m.M
 			v25 = m.ExcPending
 			if v25 != 0 {
@@ -312,7 +312,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920552)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920534)
 				v32 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v26, v7+int32(156))
 				mBase = m.M
 				v33 = m.ExcPending
@@ -347,7 +347,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841741)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841723)
 						v42 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v36, v7+int32(156))
 						mBase = m.M
 						v43 = m.ExcPending
@@ -403,7 +403,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828241)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828223)
 										v62 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v56, v7+int32(156))
 										mBase = m.M
 										v63 = m.ExcPending
@@ -513,7 +513,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 												}
 											}
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920583)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920565)
 											v105 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v99, v7+int32(156))
 											mBase = m.M
 											v106 = m.ExcPending
@@ -548,7 +548,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 														}
 													}
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911666)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911648)
 													v115 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v109, v7+int32(156))
 													mBase = m.M
 													v116 = m.ExcPending
@@ -604,7 +604,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 																}
 															}
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912782)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912764)
 															v153 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v147, v7+int32(156))
 															mBase = m.M
 															v154 = m.ExcPending
@@ -894,7 +894,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 							}
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920552)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920534)
 						v32 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v26, v7+int32(156))
 						mBase = m.M
 						v33 = m.ExcPending
@@ -929,7 +929,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841741)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841723)
 								v42 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v36, v7+int32(156))
 								mBase = m.M
 								v43 = m.ExcPending
@@ -985,7 +985,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 													}
 												}
 											} else {
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828241)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828223)
 												v62 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v56, v7+int32(156))
 												mBase = m.M
 												v63 = m.ExcPending
@@ -1095,7 +1095,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 														}
 													}
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920583)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920565)
 													v105 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v99, v7+int32(156))
 													mBase = m.M
 													v106 = m.ExcPending
@@ -1130,7 +1130,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 																}
 															}
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911666)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911648)
 															v115 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v109, v7+int32(156))
 															mBase = m.M
 															v116 = m.ExcPending
@@ -1186,7 +1186,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 																		}
 																	}
 																} else {
-																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912782)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912764)
 																	v153 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v147, v7+int32(156))
 																	mBase = m.M
 																	v154 = m.ExcPending
@@ -1442,7 +1442,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920552)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 156, 4))) = int32(8920534)
 							v32 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v26, v7+int32(156))
 							mBase = m.M
 							v33 = m.ExcPending
@@ -1477,7 +1477,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841741)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8841723)
 									v42 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v36, v7+int32(156))
 									mBase = m.M
 									v43 = m.ExcPending
@@ -1533,7 +1533,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 														}
 													}
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828241)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8828223)
 													v62 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v56, v7+int32(156))
 													mBase = m.M
 													v63 = m.ExcPending
@@ -1643,7 +1643,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 															}
 														}
 													} else {
-														*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920583)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8920565)
 														v105 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v99, v7+int32(156))
 														mBase = m.M
 														v106 = m.ExcPending
@@ -1678,7 +1678,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 																	}
 																}
 															} else {
-																*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911666)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8911648)
 																v115 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v109, v7+int32(156))
 																mBase = m.M
 																v116 = m.ExcPending
@@ -1734,7 +1734,7 @@ func F__Z22os_file_get_last_errorbb(m *base.Module, l0 int32, l1 int32) int32 {
 																			}
 																		}
 																	} else {
-																		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912782)
+																		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+156)) = int32(8912764)
 																		v153 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v147, v7+int32(156))
 																		mBase = m.M
 																		v154 = m.ExcPending

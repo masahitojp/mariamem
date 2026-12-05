@@ -1798,7 +1798,7 @@ func F__Z24fts_ast_create_node_listPvP14fts_ast_node_t(m *base.Module, l0 int32,
 		v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 		if v15 == int32(0) {
 			if v14 != 0 {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576593), int32(8702075), int32(67))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576575), int32(8702057), int32(67))
 				mBase = m.M
 				v28 = m.ExcPending
 				if v28 != 0 {
@@ -1968,7 +1968,7 @@ L13:
 	}
 L14:
 	;
-	v50 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v7+int32(16), int32(512), l1, int32(8953159), int32(8443746), int32(0))
+	v50 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v7+int32(16), int32(512), l1, int32(8953178), int32(8443746), int32(0))
 	mBase = m.M
 	v53 = m.ExcPending
 	if v53 != 0 {
@@ -2774,7 +2774,7 @@ L77:
 L78:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v182)), 0, 4))) = v385
-	v394 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v385-v335)<<(uint(int32(2))%32))), 8966064, 4))))
+	v394 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v385-v335)<<(uint(int32(2))%32))), 8966080, 4))))
 	v397 = base.I64_extend_i32_u(v387) + v394*base.I64_extend_i32_u(v334)
 	if v189&int32(255) == int32(45) {
 		goto L85

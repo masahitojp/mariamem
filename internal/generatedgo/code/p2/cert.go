@@ -40,7 +40,7 @@ func F_DoCertFatalAlert(m *base.Module, l0 int32, l1 int32) {
 		if l1 == int32(0) {
 			return
 		} else {
-			F_WOLFSSL_ERROR_LINE(m, l1, int32(8442516), int32(14564), int32(8706883), int32(0))
+			F_WOLFSSL_ERROR_LINE(m, l1, int32(8442516), int32(14564), int32(8706865), int32(0))
 			mBase = m.M
 			v14 = m.ExcPending
 			if v14 != 0 {

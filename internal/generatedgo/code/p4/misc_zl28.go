@@ -401,7 +401,7 @@ L7:
 	goto L12
 L8:
 	;
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v14+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v14+int32(16))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {

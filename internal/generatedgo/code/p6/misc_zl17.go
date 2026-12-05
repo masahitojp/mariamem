@@ -276,7 +276,7 @@ L4:
 	return v198
 L5:
 	;
-	v195 = F__ZN6String6appendEPKcm(m, l0, int32(8575189), int32(4))
+	v195 = F__ZN6String6appendEPKcm(m, l0, int32(8575171), int32(4))
 	mBase = m.M
 	v196 = m.ExcPending
 	if v196 != 0 {
@@ -327,11 +327,11 @@ L10:
 	}
 L11:
 	;
-	v31 = int32(8625645)
+	v31 = int32(8625627)
 	goto L13
 L12:
 	;
-	v31 = int32(8616459)
+	v31 = int32(8616441)
 	goto L13
 L13:
 	;
@@ -466,7 +466,7 @@ L29:
 	}
 L30:
 	;
-	v68 = F___dynamic_cast(m, v61, int32(16265756), int32(16586184), int32(0))
+	v68 = F___dynamic_cast(m, v61, int32(16265772), int32(16586184), int32(0))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {
@@ -1314,7 +1314,7 @@ func F__ZL17thd_send_progressP3THD(m *base.Module, l0 int32) {
 					if v54 != 0 {
 						v56 = v54
 					} else {
-						v56 = int32(8953159)
+						v56 = int32(8953178)
 					}
 					v57 = F_strlen(m, v56)
 					mBase = m.M

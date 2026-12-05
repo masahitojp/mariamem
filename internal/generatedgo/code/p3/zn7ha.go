@@ -630,7 +630,7 @@ L29:
 	}
 L30:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1257])) = v121
+	*(*int32)(unsafe.Add(mBase, _consts[1253])) = v121
 	v153 = v77
 	goto L6
 L31:
@@ -909,7 +909,7 @@ L68:
 	}
 L69:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1257])) = v304
+	*(*int32)(unsafe.Add(mBase, _consts[1253])) = v304
 	v319 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v201))+176))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v201))+176)) = v319 - int32(1)
 	goto L67
@@ -1088,7 +1088,7 @@ func F__ZN7ha_heap5closeEv(m *base.Module, l0 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = v28
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, _consts[1257])) = v27
+			*(*int32)(unsafe.Add(mBase, _consts[1253])) = v27
 		} else {
 		}
 		v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3))))

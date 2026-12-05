@@ -60,7 +60,7 @@ func F__ZNK26Type_handler_string_result14make_in_vectorEP3THDPK12Item_func_inj(m
 			if v21 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258380)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258396)
 				v26 = F_thd_calloc(m, l1, l3*int32(24))
 				mBase = m.M
 				v27 = m.ExcPending
@@ -75,7 +75,7 @@ func F__ZNK26Type_handler_string_result14make_in_vectorEP3THDPK12Item_func_inj(m
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v26
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 112, 4))) = v8 + int32(28)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+108)) = int32(18521900)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215704)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215720)
 					v43 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 124, 4))) = v43
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+116)) = int64(343597383760)
@@ -806,7 +806,7 @@ func F__ZNK26Type_handler_string_result36Item_func_hybrid_field_type_val_realEP2
 				return float64(0)
 			} else {
 				*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = v29
-				v32 = int32(8780385)
+				v32 = int32(8780367)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v32
 				v34 = int32(257)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 46, 2))) = uint16(v34)
@@ -896,7 +896,7 @@ func F__ZNK26Type_handler_string_result39Item_func_hybrid_field_type_val_decimal
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 30, 2))) = uint16(v31)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+14)) = uint16(v31)
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v9))+24)) = uint8(base.B2i32(base.Ui32(int32(1)) < base.Ui32(v28)))
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v9+int32(16), int32(0), v9+int32(14), int32(8763149), v25, v23, v24)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v9+int32(16), int32(0), v9+int32(14), int32(8763131), v25, v23, v24)
 				mBase = m.M
 				v45 = m.ExcPending
 				if v45 != 0 {

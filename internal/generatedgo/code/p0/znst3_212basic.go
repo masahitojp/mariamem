@@ -8,7 +8,7 @@ import (
 func F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_out_of_rangeB8ne200100Ev(m *base.Module) {
 	var v3 int32
 	_ = v3
-	F__ZNSt3__220__throw_out_of_rangeB8ne200100EPKc(m, int32(8602536))
+	F__ZNSt3__220__throw_out_of_rangeB8ne200100EPKc(m, int32(8602518))
 	v3 = m.ExcPending
 	if v3 != 0 {
 		return

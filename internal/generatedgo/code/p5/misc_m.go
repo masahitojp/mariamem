@@ -879,7 +879,7 @@ L6:
 	v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+548))
 	v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 84, 4)))
 	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 100852, 4)))
-	v64 = F_open_cached_file(m, v18, v58, int32(8724628), int32(524288), v63)
+	v64 = F_open_cached_file(m, v18, v58, int32(8724610), int32(524288), v63)
 	mBase = m.M
 	v65 = m.ExcPending
 	if v65 != 0 {
@@ -2106,8 +2106,8 @@ L33:
 L34:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 84, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+80)) = int32(8589370)
-	F__Z17sql_print_warningPKcz(m, int32(8626735), v10+int32(80))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+80)) = int32(8589352)
+	F__Z17sql_print_warningPKcz(m, int32(8626717), v10+int32(80))
 	mBase = m.M
 	v475 = m.ExcPending
 	if v475 != 0 {
@@ -2184,7 +2184,7 @@ L45:
 	;
 	v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 48, 4))) = v58
-	F__Z17sql_print_warningPKcz(m, int32(8834288), v10+int32(48))
+	F__Z17sql_print_warningPKcz(m, int32(8834270), v10+int32(48))
 	mBase = m.M
 	v64 = m.ExcPending
 	if v64 != 0 {
@@ -2196,7 +2196,7 @@ L46:
 	;
 	v51 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 32, 4))) = v51
-	F__Z17sql_print_warningPKcz(m, int32(8860613), v10+int32(32))
+	F__Z17sql_print_warningPKcz(m, int32(8860595), v10+int32(32))
 	mBase = m.M
 	v57 = m.ExcPending
 	if v57 != 0 {
@@ -2208,7 +2208,7 @@ L47:
 	;
 	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v40
-	F__Z17sql_print_warningPKcz(m, int32(8835997), v10+int32(16))
+	F__Z17sql_print_warningPKcz(m, int32(8835979), v10+int32(16))
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -2220,7 +2220,7 @@ L48:
 	;
 	v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v35
-	F__Z17sql_print_warningPKcz(m, int32(8664918), v10)
+	F__Z17sql_print_warningPKcz(m, int32(8664900), v10)
 	mBase = m.M
 	v39 = m.ExcPending
 	if v39 != 0 {
@@ -2461,7 +2461,7 @@ L93:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 68, 4))) = v192
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+64)) = l1
-	F__Z17sql_print_warningPKcz(m, int32(8937691), v10-int32(-64))
+	F__Z17sql_print_warningPKcz(m, int32(8937710), v10-int32(-64))
 	mBase = m.M
 	v230 = m.ExcPending
 	if v230 != 0 {
@@ -3028,7 +3028,7 @@ L190:
 	}
 L191:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8849168), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8849150), int32(0))
 	mBase = m.M
 	v559 = m.ExcPending
 	if v559 != 0 {
@@ -3067,7 +3067,7 @@ L196:
 	goto L193
 L197:
 	;
-	v525 = int32(8863664)
+	v525 = int32(8863646)
 	if v511 == int32(0) {
 		v553 = v525
 		goto L199
@@ -3187,7 +3187,7 @@ L217:
 	goto L218
 L218:
 	;
-	F__Z21make_default_log_namePPcPKcb(m, int32(27407256), int32(8596553), int32(0))
+	F__Z21make_default_log_namePPcPKcb(m, int32(27407256), int32(8596535), int32(0))
 	mBase = m.M
 	v602 = m.ExcPending
 	if v602 != 0 {
@@ -3244,7 +3244,7 @@ L228:
 	goto L224
 L229:
 	;
-	F__Z21make_default_log_namePPcPKcb(m, int32(27407260), int32(8596518), int32(0))
+	F__Z21make_default_log_namePPcPKcb(m, int32(27407260), int32(8596500), int32(0))
 	mBase = m.M
 	v607 = m.ExcPending
 	if v607 != 0 {
@@ -3255,7 +3255,7 @@ L229:
 L230:
 	;
 	v608 = int32(1)
-	F__Z21make_default_log_namePPcPKcb(m, int32(27407264), int32(8565185), v608)
+	F__Z21make_default_log_namePPcPKcb(m, int32(27407264), int32(8565167), v608)
 	mBase = m.M
 	v613 = m.ExcPending
 	if v613 != 0 {
@@ -3490,7 +3490,7 @@ L266:
 L267:
 	;
 	v751 = *(*int32)(unsafe.Add(mBase, _consts[11392]))
-	v754 = int32(8863664)
+	v754 = int32(8863646)
 	if v751 == int32(0) {
 		v782 = v754
 		goto L278
@@ -3679,9 +3679,9 @@ L301:
 	goto L299
 L302:
 	;
-	v820 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8665990, 0, 1))))
+	v820 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8665972, 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v818)), 4, 1))) = uint8(v820)
-	v823 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8665986, 0, 4)))
+	v823 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8665968, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v818)))) = v823
 	v1107 = v691
 	goto L1
@@ -3846,7 +3846,7 @@ L331:
 	goto L1
 L332:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402124, 0, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27402124, 0, 4))) = int32(8953178)
 	v1107 = v31
 	goto L1
 L333:
@@ -3865,7 +3865,7 @@ L335:
 	;
 	v964 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27402976, 0, 8))) = v964 | int64(64)
-	F__Z17sql_print_warningPKcz(m, int32(8761900), int32(0))
+	F__Z17sql_print_warningPKcz(m, int32(8761882), int32(0))
 	mBase = m.M
 	v971 = m.ExcPending
 	if v971 != 0 {
@@ -4100,7 +4100,7 @@ L368:
 L369:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1077)), 12, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1077)))) = int32(16010288)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1077)))) = int32(16010304)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v1077))+4)) = int64(0)
 	goto L371
 L370:

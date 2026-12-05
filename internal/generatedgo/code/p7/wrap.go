@@ -236,9 +236,9 @@ func F___wrap_pwrite(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64) int
 					} else {
 						v156 = v152 * int32(440)
 						v157 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v156)), 18831944, 8)))
-						*(*int64)(unsafe.Add(mBase, uint64(uint32(v156))+uint64(_consts[8]))) = v157 + base.I64_extend_i32_u(v96)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v156))+uint64(_consts[6]))) = v157 + base.I64_extend_i32_u(v96)
 						v161 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v156)), 18831960, 8)))
-						*(*int64)(unsafe.Add(mBase, uint64(uint32(v156))+uint64(_consts[9]))) = v161 + int64(1)
+						*(*int64)(unsafe.Add(mBase, uint64(uint32(v156))+uint64(_consts[7]))) = v161 + int64(1)
 						v165 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v156)), 18831968, 8)))
 						if v140 != 0 {
 							v170 = int64(0)

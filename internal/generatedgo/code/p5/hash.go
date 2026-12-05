@@ -1045,7 +1045,7 @@ L59:
 	}
 L60:
 	;
-	v237 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v226+int32(15921604))), 0, 1))))
+	v237 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v226+int32(15921620))), 0, 1))))
 	v238 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+396))
 	if v237 != v238&int32(-4) {
 		v292 = v67

@@ -60,92 +60,92 @@ func F_WOLFSSL_CIPHER_mode(m *base.Module, l0 int32) int32 {
 	if l0 == v2 {
 		v96 = int32(0)
 	} else {
-		v7 = F_strcmp(m, l0, int32(15929477))
+		v7 = F_strcmp(m, l0, int32(15929493))
 		mBase = m.M
 		if v7 == int32(0) {
 			v96 = int32(10)
 		} else {
-			v12 = F_strcmp(m, l0, int32(15929485))
+			v12 = F_strcmp(m, l0, int32(15929501))
 			mBase = m.M
 			if v12 == int32(0) {
 				v96 = int32(12)
 			} else {
-				v17 = F_strcmp(m, l0, int32(15921872))
+				v17 = F_strcmp(m, l0, int32(15921888))
 				mBase = m.M
 				if v17 == int32(0) {
 					v96 = int32(11)
 				} else {
-					v22 = F_strcmp(m, l0, int32(15921880))
+					v22 = F_strcmp(m, l0, int32(15921896))
 					mBase = m.M
 					if v22 == int32(0) {
 						v96 = int32(13)
 					} else {
-						v27 = F_strcmp(m, l0, int32(15929441))
+						v27 = F_strcmp(m, l0, int32(15929457))
 						mBase = m.M
 						if v27 == int32(0) {
 							v96 = int32(1)
 						} else {
-							v32 = F_strcmp(m, l0, int32(15929453))
+							v32 = F_strcmp(m, l0, int32(15929469))
 							mBase = m.M
 							if v32 == int32(0) {
 								v96 = int32(2)
 							} else {
-								v37 = F_strcmp(m, l0, int32(15929465))
+								v37 = F_strcmp(m, l0, int32(15929481))
 								mBase = m.M
 								if v37 == int32(0) {
 									v96 = int32(3)
 								} else {
-									v42 = F_strcmp(m, l0, int32(15921893))
+									v42 = F_strcmp(m, l0, int32(15921909))
 									mBase = m.M
 									if v42 == int32(0) {
 										v96 = int32(21)
 									} else {
-										v47 = F_strcmp(m, l0, int32(15921905))
+										v47 = F_strcmp(m, l0, int32(15921921))
 										mBase = m.M
 										if v47 == int32(0) {
 											v96 = int32(22)
 										} else {
-											v52 = F_strcmp(m, l0, int32(15921917))
+											v52 = F_strcmp(m, l0, int32(15921933))
 											mBase = m.M
 											if v52 == int32(0) {
 												v96 = int32(23)
 											} else {
-												v57 = F_strcmp(m, l0, int32(15921929))
+												v57 = F_strcmp(m, l0, int32(15921945))
 												mBase = m.M
 												if v57 == int32(0) {
 													v96 = int32(4)
 												} else {
-													v62 = F_strcmp(m, l0, int32(15921941))
+													v62 = F_strcmp(m, l0, int32(15921957))
 													mBase = m.M
 													if v62 == int32(0) {
 														v96 = int32(5)
 													} else {
-														v67 = F_strcmp(m, l0, int32(15921953))
+														v67 = F_strcmp(m, l0, int32(15921969))
 														mBase = m.M
 														if v67 == int32(0) {
 															v96 = int32(6)
 														} else {
-															v72 = F_strcmp(m, l0, int32(15921965))
+															v72 = F_strcmp(m, l0, int32(15921981))
 															mBase = m.M
 															if v72 == int32(0) {
 																v96 = int32(7)
 															} else {
-																v77 = F_strcmp(m, l0, int32(15921977))
+																v77 = F_strcmp(m, l0, int32(15921993))
 																mBase = m.M
 																if v77 == int32(0) {
 																	v96 = int32(8)
 																} else {
-																	v82 = F_strcmp(m, l0, int32(15921989))
+																	v82 = F_strcmp(m, l0, int32(15922005))
 																	mBase = m.M
 																	if v82 == int32(0) {
 																		v96 = int32(9)
 																	} else {
-																		v87 = F_strcmp(m, l0, int32(15922016))
+																		v87 = F_strcmp(m, l0, int32(15922032))
 																		mBase = m.M
 																		if v87 == int32(0) {
 																			v96 = int32(38)
 																		} else {
-																			v94 = F_strcmp(m, l0, int32(15922034))
+																			v94 = F_strcmp(m, l0, int32(15922050))
 																			mBase = m.M
 																			if v94 != 0 {
 																				v95 = int32(0)
@@ -173,7 +173,7 @@ func F_WOLFSSL_CIPHER_mode(m *base.Module, l0 int32) int32 {
 	}
 	v98 = v96 - int32(1)
 	if base.Ui32(v98) <= base.Ui32(int32(37)) {
-		v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98+int32(15930256))), 0, 1))))
+		v103 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v98+int32(15930272))), 0, 1))))
 		v104 = v103
 	} else {
 		v104 = v2

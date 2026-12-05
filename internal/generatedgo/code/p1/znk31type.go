@@ -108,7 +108,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 				if v59 != int32(1) {
 					v90 = v58
 					v91 = v7
-					F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+					F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 					mBase = m.M
 					v94 = m.ExcPending
 					if v94 != 0 {
@@ -121,7 +121,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 					if v58&int32(-17) != 0 {
 						v90 = v58
 						v91 = v7
-						F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+						F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 						mBase = m.M
 						v94 = m.ExcPending
 						if v94 != 0 {
@@ -163,7 +163,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 									v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 									v90 = v89
 									v91 = v76
-									F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+									F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 									mBase = m.M
 									v94 = m.ExcPending
 									if v94 != 0 {
@@ -177,7 +177,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 								v90 = v89
 								v91 = v76
-								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 								mBase = m.M
 								v94 = m.ExcPending
 								if v94 != 0 {
@@ -197,7 +197,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 			if v59 != int32(1) {
 				v90 = v58
 				v91 = v7
-				F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+				F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 				mBase = m.M
 				v94 = m.ExcPending
 				if v94 != 0 {
@@ -210,7 +210,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 				if v58&int32(-17) != 0 {
 					v90 = v58
 					v91 = v7
-					F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+					F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 					mBase = m.M
 					v94 = m.ExcPending
 					if v94 != 0 {
@@ -252,7 +252,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 								v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 								v90 = v89
 								v91 = v76
-								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+								F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 								mBase = m.M
 								v94 = m.ExcPending
 								if v94 != 0 {
@@ -266,7 +266,7 @@ func F__ZNK31Type_handler_temporal_with_date19create_literal_itemEP3THDPKcmPK15c
 							v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+596))
 							v90 = v89
 							v91 = v76
-							F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777689), l5)
+							F__ZL12literal_warnP3THDPK4ItemPKcmPK15charset_info_stPK20st_mysql_time_statusS5_b(m, l1, v91, l2, l3, l4, v90, int32(8777671), l5)
 							mBase = m.M
 							v94 = m.ExcPending
 							if v94 != 0 {

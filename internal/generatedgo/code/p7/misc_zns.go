@@ -31,7 +31,7 @@ func F__ZNSt11logic_errorC2ERKNSt3__212basic_stringIcNS0_11char_traitsIcEENS0_9a
 	var v33 int32
 	_ = v33
 	v6 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963416)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v10 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 11, 1))))
 	if v10 < int32(0) {
@@ -89,7 +89,7 @@ func F__ZNSt13runtime_errorC2EPKc(m *base.Module, l0 int32, l1 int32) int32 {
 	var v27 int32
 	_ = v27
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963420)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963436)
 	v8 = F_strlen(m, l1)
 	mBase = m.M
 	v11 = F__Znwm(m, v8+int32(13))
@@ -136,7 +136,7 @@ func F__ZNSt13runtime_errorD0Ev(m *base.Module, l0 int32) {
 	var v28 int64
 	_ = v28
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963420)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963436)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = base.AtomicRmwAdd32(m, v5-int32(4), v2, int32(-1))
 	if v10-int32(1) < v2 {

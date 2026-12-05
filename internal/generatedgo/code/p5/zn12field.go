@@ -131,7 +131,7 @@ func F__ZN12Field_double5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 					v29 = float64(1)
 					v30 = v16 - v26
 					if base.Ui32(int32(309)) <= base.Ui32(v30) {
-						v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 16009760, 0, 8)))
+						v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 16009776, 0, 8)))
 						v36 = v29
 						v38 = v30
 						for {
@@ -154,8 +154,8 @@ func F__ZN12Field_double5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 						v51 = v30
 					}
 					v56 = int32(3)
-					v58 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51<<(uint(v56)%32))), 16007296, 8)))
-					v63 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(v56)%32))), 16007296, 8)))
+					v58 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51<<(uint(v56)%32))), 16007312, 8)))
+					v63 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(v56)%32))), 16007312, 8)))
 					v65 = base.F64_add(base.F64_mul(v49, v58), base.F64_div(float64(-1), v63))
 					v66 = float64(1.7976931348623157e+308)
 					if base.F64_lt(v65, v66) != 0 {
@@ -226,7 +226,7 @@ func F__ZN12Field_double5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 				v29 = float64(1)
 				v30 = v16 - v26
 				if base.Ui32(int32(309)) <= base.Ui32(v30) {
-					v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 16009760, 0, 8)))
+					v34 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, 16009776, 0, 8)))
 					v36 = v29
 					v38 = v30
 					for {
@@ -249,8 +249,8 @@ func F__ZN12Field_double5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 					v51 = v30
 				}
 				v56 = int32(3)
-				v58 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51<<(uint(v56)%32))), 16007296, 8)))
-				v63 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(v56)%32))), 16007296, 8)))
+				v58 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51<<(uint(v56)%32))), 16007312, 8)))
+				v63 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26<<(uint(v56)%32))), 16007312, 8)))
 				v65 = base.F64_add(base.F64_mul(v49, v58), base.F64_div(float64(-1), v63))
 				v66 = float64(1.7976931348623157e+308)
 				if base.F64_lt(v65, v66) != 0 {
@@ -640,7 +640,7 @@ func F__ZN12Field_vector5storeExb(m *base.Module, l0 int32, l1 int64, l2 int32) 
 	base.MemoryFill(m, v10, int32(0), int32(516))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 536, 1))) = uint8(v3)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+528)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(16060548)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(16060564)
 	F__ZN12Field_vector18report_wrong_valueERK7ErrConv(m, l0, v10)
 	mBase = m.M
 	v23 = m.ExcPending

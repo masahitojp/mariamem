@@ -309,9 +309,9 @@ func F__ZN15Field_timestamp19store_timestamp_decERK10my_timevalj(m *base.Module,
 					base.MemoryFill(m, v8+int32(12), int32(0), int32(512))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+532)) = v121
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+528)) = int32(26)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+524)) = int32(8822313)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(16060348)
-					F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), v8+int32(8), int32(8634795))
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+524)) = int32(8822295)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(16060364)
+					F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), v8+int32(8), int32(8634777))
 					mBase = m.M
 					v140 = m.ExcPending
 					if v140 != 0 {
@@ -374,7 +374,7 @@ func F__ZN15Field_timestamp5storeExb(m *base.Module, l0 int32, l1 int64, l2 int3
 	base.MemoryFill(m, v11+int32(48), int32(0), int32(516))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 576, 1))) = uint8(v3)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+568)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+48)) = int32(16060548)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+48)) = int32(16060564)
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v22 != 0 {
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 32, 4)))
@@ -545,7 +545,7 @@ func F__ZN15Field_varstring7val_intEv(m *base.Module, l0 int32) int64 {
 		v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20))
 		v57 = base.B2i32(v29 == v52) | base.B2i32(v54 != int32(0))
 		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = uint8(v57)
-		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v19, v11+int32(14), int32(8744448), v21, v29, v28)
+		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v19, v11+int32(14), int32(8744430), v21, v29, v28)
 		mBase = m.M
 		v65 = m.ExcPending
 		if v65 != 0 {

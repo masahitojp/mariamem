@@ -2717,7 +2717,7 @@ func F__ZN9MYSQL_LOG17generate_new_nameEPcmPKcm(m *base.Module, l0 int32, l1 int
 	var v13 int32
 	_ = v13
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18129028, 0, 4)))
-	v10 = F_fn_format(m, l1, l3, v7, int32(8953159), int32(4))
+	v10 = F_fn_format(m, l1, l3, v7, int32(8953178), int32(4))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {

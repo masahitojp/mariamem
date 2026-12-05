@@ -70,13 +70,13 @@ func F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj(m *base.Module, l0 int32,
 				return int32(0)
 			} else {
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 				return l2
 			}
 		} else {
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 			return l2
 		}
@@ -126,13 +126,13 @@ func F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj(m *base.Module, l0 int32,
 						return int32(0)
 					} else {
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 						return l2
 					}
 				} else {
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 					return l2
 				}
@@ -158,13 +158,13 @@ func F__ZNK13Field_longstr10uncompressEP6StringS1_PKhj(m *base.Module, l0 int32,
 								return int32(0)
 							} else {
 								*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 								return l2
 							}
 						} else {
 							*(*int64)(unsafe.Add(mBase, uint64(uint32(l2))+8)) = int64(0)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953159)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4)) = int32(8953178)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v60
 							return l2
 						}

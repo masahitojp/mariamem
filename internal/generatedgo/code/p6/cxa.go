@@ -20,7 +20,7 @@ func F___cxa_free_dependent_exception(m *base.Module, l0 int32) {
 func F___cxa_pure_virtual(m *base.Module) {
 	var v4 int32
 	_ = v4
-	F___abort_message(m, int32(8916139), int32(0))
+	F___abort_message(m, int32(8916121), int32(0))
 	v4 = m.ExcPending
 	if v4 != 0 {
 		return

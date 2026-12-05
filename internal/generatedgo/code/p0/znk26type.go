@@ -47,7 +47,7 @@ func F__ZNK26Type_handler_string_result13make_cmp_itemEP3THDPK15charset_info_st(
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+104)) = int64(343597383760)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 116, 2))) = uint16(v19)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+100)) = v7 + int32(16)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16242480)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16242496)
 		} else {
 		}
 		return v7
@@ -898,8 +898,8 @@ func F__ZNK26Type_handler_string_result32Column_definition_prepare_stage1EP3THDP
 							v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4)))
 							v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 984, 4)))
 							v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 40, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 24, 4))) = int32(8745384)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+20)) = int32(8745393)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 24, 4))) = int32(8745366)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+20)) = int32(8745375)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+16)) = v45
 							v56 = F_my_snprintf(m, v21+int32(48), int32(512), v44, v21+int32(16))
 							mBase = m.M

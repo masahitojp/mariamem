@@ -488,10 +488,10 @@ L46:
 	base.MemoryFill(m, v111, v122, int32(168))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 100, 4))) = int32(3)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+68)) = int32(7)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+64)) = int32(15940126)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+64)) = int32(15940142)
 	v131 = int32(6)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v111))+80)) = uint8(v131)
-	v136 = F_GetASN_Items(m, int32(15942208), v111, v131, int32(1), v104, v106, v69)
+	v136 = F_GetASN_Items(m, int32(15942224), v111, v131, int32(1), v104, v106, v69)
 	mBase = m.M
 	if v136 == v122 {
 		goto L48
@@ -518,7 +518,7 @@ L50:
 	;
 	base.MemoryFill(m, v111, int32(0), int32(224))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 128, 4))) = int32(3)
-	v151 = F_GetASN_Items(m, int32(15942176), v111, int32(8), int32(1), v104, v106, v69)
+	v151 = F_GetASN_Items(m, int32(15942192), v111, int32(8), int32(1), v104, v106, v69)
 	mBase = m.M
 	if v151 != 0 {
 		goto L51

@@ -805,7 +805,7 @@ L26:
 L27:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v146)), 4, 4))) = v142
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v146)))) = int32(8752381)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v146)))) = int32(8752363)
 	F_my_error(m, int32(1305), int32(0), v146)
 	mBase = m.M
 	v277 = m.ExcPending
@@ -1432,7 +1432,7 @@ func F__ZN11Item_sum_sp12copy_or_sameEP3THD(m *base.Module, l0 int32, l1 int32) 
 			} else {
 				v23 = int32(172)
 				v24 = v21 + v23
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = int32(16265748)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = int32(16265764)
 				v28 = l0 + v23
 				v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 4, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v29

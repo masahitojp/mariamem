@@ -312,7 +312,7 @@ func F__ZN9Field_bit11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 int
 			v158 = v143
 		}
 		if v158&int32(30) != 0 {
-			v163 = F__Z25decimal_operation_resultsiPKcS0_(m, v158, int32(8953159), int32(8763149))
+			v163 = F__Z25decimal_operation_resultsiPKcS0_(m, v158, int32(8953178), int32(8763131))
 			mBase = m.M
 			v164 = m.ExcPending
 			if v164 != 0 {
@@ -915,7 +915,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 						} else {
 							v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 							v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+24))
-							v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+							v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533678), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 							mBase = m.M
 							v61 = m.ExcPending
 							if v61 != 0 {
@@ -1116,7 +1116,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 					} else {
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 						v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+24))
-						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533678), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 						mBase = m.M
 						v61 = m.ExcPending
 						if v61 != 0 {
@@ -1399,7 +1399,7 @@ func F__ZN9Field_num7get_intEPK15charset_info_stPKcmPxyxx(m *base.Module, l0 int
 					} else {
 						v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4)))
 						v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+24))
-						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533696), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
+						v60 = F__ZN9Field_num40check_edom_and_important_data_truncationEPKcbPK15charset_info_stS1_mS1_(m, l0, int32(8533678), base.B2i32(l2 == v54)|base.B2i32(v56 == int32(33)), l1, l2, l3, v54)
 						mBase = m.M
 						v61 = m.ExcPending
 						if v61 != 0 {

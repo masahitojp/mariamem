@@ -241,7 +241,7 @@ func F__ZN25Expression_cache_tmptable4initEv(m *base.Module, l0 int32) {
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+96)) = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 113, 2))) = uint16(v56)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v55))+109)) = uint16(v56)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642672)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642654)
 			v73 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 			v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 8, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+76)) = v74

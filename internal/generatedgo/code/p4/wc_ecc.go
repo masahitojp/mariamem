@@ -2442,7 +2442,7 @@ func F_wc_ecc_import_unsigned(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 							} else {
 								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4<<(uint(int32(2))%32)+int32(18537804))), 0, 4)))
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v42
-								v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(15956576))), 0, 1))))
+								v46 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4+int32(15956592))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v46
 								v50 = l0 + int32(6208)
 								v52 = l0 + int32(24)

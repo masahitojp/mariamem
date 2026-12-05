@@ -1398,7 +1398,7 @@ func F__ZN9Item_null26make_string_literal_concatEP3THDPK25st_mysql_const_lex_str
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = uint16(v38)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v38
 					v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16260496)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16260512)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 16, 4))) = int32(6)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 28, 4))) = v36
 					v52, v52__h = 0x0, 0x0
@@ -1431,8 +1431,8 @@ func F__ZN9Item_null26make_string_literal_concatEP3THDPK25st_mysql_const_lex_str
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v77))+512)) = v85 + int32(1)
 						}
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 80, 4))) = int32(16283964)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16283084)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 80, 4))) = int32(16283980)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16283100)
 					F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v21+int32(28), v33, v34, v13)
 					mBase = m.M
 					v94 = m.ExcPending

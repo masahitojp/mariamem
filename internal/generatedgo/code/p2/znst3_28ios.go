@@ -321,7 +321,7 @@ func F__ZNSt3__28ios_base4InitC2Ev(m *base.Module, l0 int32) int32 {
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27588520, 0, 8))) = v33
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27588560, 0, 4))) = int32(-1)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27588552, 0, 4))) = int32(27588568)
-					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680288, 0, 4)))
+					v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680304, 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27588544, 0, 4))) = v49
 					*(*int32)(unsafe.Add(mBase, _consts[1951])) = int32(16874812)
 					v55 = int32(0)
@@ -443,7 +443,7 @@ func F__ZNSt3__28ios_base4InitC2Ev(m *base.Module, l0 int32) int32 {
 								v113 = int32(0)
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27587884, 0, 1))) = uint8(v113)
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27587876, 0, 8))) = int64(-4294967296)
-								v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+								v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
 								F__ZNSt3__211__stdoutbufIcEC2EP8_IO_FILEP11__mbstate_t(m, int32(27588576), v120, int32(27588624))
 								mBase = m.M
 								v123 = m.ExcPending
@@ -507,7 +507,7 @@ func F__ZNSt3__28ios_base4InitC2Ev(m *base.Module, l0 int32) int32 {
 										v146 = int32(0)
 										*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27588064, 0, 1))) = uint8(v146)
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27588056, 0, 8))) = int64(-4294967296)
-										v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+										v153 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 										F__ZNSt3__211__stdoutbufIcEC2EP8_IO_FILEP11__mbstate_t(m, int32(27588632), v153, int32(27588680))
 										mBase = m.M
 										v156 = m.ExcPending

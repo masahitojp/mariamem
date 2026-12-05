@@ -86,7 +86,7 @@ func F__ZN4JOIN4execEv(m *base.Module, l0 int32) int32 {
 			v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 8)))
 			v43 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 10648, 8)))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v41)))) = v42 + (v34 - v43)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+uint64(_consts[522]))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+uint64(_consts[516]))) = int32(0)
 		} else {
 		}
 	} else {

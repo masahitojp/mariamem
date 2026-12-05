@@ -2434,9 +2434,9 @@ func Simd_p_fx4(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
 
 //go:noinline
 func Simd_p_fx5(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 13680368, 0)
+	n0 := Simd_v128_load(m, 13680384, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 13680352, 0)
+	n2 := Simd_v128_load(m, 13680368, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
@@ -2474,7 +2474,7 @@ func Simd_p_fx8(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx9(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8722922, 0)
+	n0 := Simd_v128_load(m, 8722904, 0)
 	_ = Simd_v128_store(m, s0, 8, n0)
 	return
 }
@@ -2753,7 +2753,7 @@ func Simd_p_fx36(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64) {
 
 //go:noinline
 func Simd_p_fx37(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8801265, 0)
+	n0 := Simd_v128_load(m, 8801247, 0)
 	_ = Simd_v128_store(m, s0, 336, n0)
 	return
 }
@@ -2830,7 +2830,7 @@ func Simd_p_fx45(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx46(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64) {
-	n0 := Simd_v128_load32_zero(m, s0+15943424, 0)
+	n0 := Simd_v128_load32_zero(m, s0+15943440, 0)
 	n1 := Simd_i16x8_extend_low_i8x16_u(n0)
 	n2 := Simd_i32x4_extend_low_i16x8_u(n1)
 	n3 := Simd_i32x4_add(n2, [2]uint64{p0, p0h})
@@ -4377,18 +4377,18 @@ func Simd_p_fx227(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx228(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930944, 16)
+	n0 := Simd_v128_load(m, 15930960, 16)
 	_ = Simd_v128_store(m, s0, 80, n0)
-	n2 := Simd_v128_load(m, 15930944, 0)
+	n2 := Simd_v128_load(m, 15930960, 0)
 	_ = Simd_v128_store(m, s0, 64, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx229(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930992, 16)
+	n0 := Simd_v128_load(m, 15931008, 16)
 	_ = Simd_v128_store(m, s0, 80, n0)
-	n2 := Simd_v128_load(m, 15930992, 0)
+	n2 := Simd_v128_load(m, 15931008, 0)
 	_ = Simd_v128_store(m, s0, 64, n2)
 	return
 }
@@ -5233,9 +5233,9 @@ func Simd_p_fx327(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64) (ui
 
 //go:noinline
 func Simd_p_fx328(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 13680336, 0)
+	n0 := Simd_v128_load(m, 13680352, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 13680320, 0)
+	n2 := Simd_v128_load(m, 13680336, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
@@ -5520,99 +5520,99 @@ func Simd_p_fx361(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx362(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929768, 0)
+	n0 := Simd_v128_load(m, 15929784, 0)
 	_ = Simd_v128_store(m, s0, 8304, n0)
-	n2 := Simd_v128_load(m, 15929784, 0)
+	n2 := Simd_v128_load(m, 15929800, 0)
 	_ = Simd_v128_store(m, s0, 8320, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx363(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929976, 0)
+	n0 := Simd_v128_load(m, 15929992, 0)
 	_ = Simd_v128_store(m, s0, 8320, n0)
-	n2 := Simd_v128_load(m, 15929960, 0)
+	n2 := Simd_v128_load(m, 15929976, 0)
 	_ = Simd_v128_store(m, s0, 8304, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx364(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929816, 0)
+	n0 := Simd_v128_load(m, 15929832, 0)
 	_ = Simd_v128_store(m, s0, 8320, n0)
-	n2 := Simd_v128_load(m, 15929800, 0)
+	n2 := Simd_v128_load(m, 15929816, 0)
 	_ = Simd_v128_store(m, s0, 8304, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx365(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929848, 0)
+	n0 := Simd_v128_load(m, 15929864, 0)
 	_ = Simd_v128_store(m, s0, 8320, n0)
-	n2 := Simd_v128_load(m, 15929832, 0)
+	n2 := Simd_v128_load(m, 15929848, 0)
 	_ = Simd_v128_store(m, s0, 8304, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx366(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929880, 0)
+	n0 := Simd_v128_load(m, 15929896, 0)
 	_ = Simd_v128_store(m, s0, 8320, n0)
-	n2 := Simd_v128_load(m, 15929864, 0)
+	n2 := Simd_v128_load(m, 15929880, 0)
 	_ = Simd_v128_store(m, s0, 8304, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx367(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929912, 0)
+	n0 := Simd_v128_load(m, 15929928, 0)
 	_ = Simd_v128_store(m, s0, 8320, n0)
-	n2 := Simd_v128_load(m, 15929896, 0)
+	n2 := Simd_v128_load(m, 15929912, 0)
 	_ = Simd_v128_store(m, s0, 8304, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx368(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929944, 0)
+	n0 := Simd_v128_load(m, 15929960, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 15929928, 0)
+	n2 := Simd_v128_load(m, 15929944, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx369(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15929976, 0)
+	n0 := Simd_v128_load(m, 15929992, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 15929960, 0)
+	n2 := Simd_v128_load(m, 15929976, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx370(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930008, 0)
+	n0 := Simd_v128_load(m, 15930024, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 15929992, 0)
+	n2 := Simd_v128_load(m, 15930008, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx371(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930040, 0)
+	n0 := Simd_v128_load(m, 15930056, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 15930024, 0)
+	n2 := Simd_v128_load(m, 15930040, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx372(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930072, 0)
+	n0 := Simd_v128_load(m, 15930088, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
-	n2 := Simd_v128_load(m, 15930056, 0)
+	n2 := Simd_v128_load(m, 15930072, 0)
 	_ = Simd_v128_store(m, s0, 0, n2)
 	return
 }
@@ -5675,7 +5675,7 @@ func Simd_p_fx378(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx379(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15942544, 0)
+	n0 := Simd_v128_load(m, 15942560, 0)
 	_ = Simd_v128_store(m, s0, 16, n0)
 	return
 }
@@ -5950,14 +5950,14 @@ func Simd_p_fx409(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
 
 //go:noinline
 func Simd_p_fx410(m *Module, s0 int32) (uint64, uint64, uint64, uint64) {
-	n0 := Simd_v128_load(m, s0+16068544, 0)
+	n0 := Simd_v128_load(m, s0+16068560, 0)
 	n1 := Simd_i32x4_extend_low_i16x8_u(n0)
 	return n0[0], n0[1], n1[0], n1[1]
 }
 
 //go:noinline
 func Simd_p_fx411(m *Module, s0 int32) (uint64, uint64, uint64, uint64) {
-	n0 := Simd_v128_load(m, s0+16068560, 0)
+	n0 := Simd_v128_load(m, s0+16068576, 0)
 	n1 := Simd_i32x4_extend_low_i16x8_u(n0)
 	return n0[0], n0[1], n1[0], n1[1]
 }
@@ -6187,7 +6187,7 @@ func Simd_p_fx437(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx438(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8898384, 0)
+	n0 := Simd_v128_load(m, 8898366, 0)
 	_ = Simd_v128_store(m, s0, 96, n0)
 	return
 }
@@ -6701,7 +6701,7 @@ func Simd_p_fx499(m *Module, s0 int32) {
 
 //go:noinline
 func Simd_p_fx500(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8683134, 0)
+	n0 := Simd_v128_load(m, 8683116, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -7977,14 +7977,14 @@ func Simd_p_fx647(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
 
 //go:noinline
 func Simd_p_fx648(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15996272, 0)
+	n0 := Simd_v128_load(m, 15996288, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
 
 //go:noinline
 func Simd_p_fx649(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15996296, 0)
+	n0 := Simd_v128_load(m, 15996312, 0)
 	_ = Simd_v128_store(m, s0, 24, n0)
 	return
 }
@@ -8111,14 +8111,14 @@ func Simd_p_fx663(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx664(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8802153, 0)
+	n0 := Simd_v128_load(m, 8802135, 0)
 	_ = Simd_v128_store(m, s0, 928, n0)
 	return
 }
 
 //go:noinline
 func Simd_p_fx665(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8927121, 0)
+	n0 := Simd_v128_load(m, 8927103, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -8672,7 +8672,7 @@ func Simd_p_fx720(m *Module, p0, p0h uint64) {
 
 //go:noinline
 func Simd_p_fx721(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8551469, 0)
+	n0 := Simd_v128_load(m, 8551451, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -8768,7 +8768,7 @@ func Simd_p_fx730(m *Module, s0 int32, p0, p0h uint64) (uint64, uint64) {
 
 //go:noinline
 func Simd_p_fx731(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15943072, 0)
+	n0 := Simd_v128_load(m, 15943088, 0)
 	_ = Simd_v128_store(m, s0, 168, n0)
 	_ = Simd_v128_store(m, s0, 184, n0)
 	_ = Simd_v128_store(m, s0, 200, n0)
@@ -9111,7 +9111,7 @@ func Simd_p_fx762(m *Module, s0 int32) {
 
 //go:noinline
 func Simd_p_fx763(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8674258, 0)
+	n0 := Simd_v128_load(m, 8674240, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -9174,7 +9174,7 @@ func Simd_p_fx770(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64, p2, p2h u
 
 //go:noinline
 func Simd_p_fx771(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8925963, 0)
+	n0 := Simd_v128_load(m, 8925945, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -9568,7 +9568,7 @@ func Simd_p_fx811(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx812(m *Module, s0 int32, s1 int32) {
-	n0 := Simd_v128_load(m, s0, 16084048)
+	n0 := Simd_v128_load(m, s0, 16084064)
 	_ = Simd_v128_store(m, s1, 0, n0)
 	return
 }
@@ -10231,18 +10231,18 @@ func Simd_p_fx875(m *Module, s0 int32, s1 int32) (uint64, uint64) {
 
 //go:noinline
 func Simd_p_fx876(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15931008, 0)
+	n0 := Simd_v128_load(m, 15931024, 0)
 	_ = Simd_v128_store(m, s0, 128, n0)
-	n2 := Simd_v128_load(m, 15930992, 0)
+	n2 := Simd_v128_load(m, 15931008, 0)
 	_ = Simd_v128_store(m, s0, 112, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx877(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15930960, 0)
+	n0 := Simd_v128_load(m, 15930976, 0)
 	_ = Simd_v128_store(m, s0, 128, n0)
-	n2 := Simd_v128_load(m, 15930944, 0)
+	n2 := Simd_v128_load(m, 15930960, 0)
 	_ = Simd_v128_store(m, s0, 112, n2)
 	return
 }
@@ -10257,7 +10257,7 @@ func Simd_p_fx878(m *Module, s0 int32, s1 int32) {
 
 //go:noinline
 func Simd_p_fx879(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 15942544, 0)
+	n0 := Simd_v128_load(m, 15942560, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
@@ -10332,387 +10332,387 @@ func Simd_p_fx886(m *Module, s0 int32, p0, p0h uint64) {
 
 //go:noinline
 func Simd_p_fx887(m *Module) {
-	n0 := Simd_v128_load(m, 16004036, 0)
+	n0 := Simd_v128_load(m, 16004052, 0)
 	_ = Simd_v128_store(m, 19001536, 0, n0)
-	n2 := Simd_v128_load(m, 16004020, 0)
+	n2 := Simd_v128_load(m, 16004036, 0)
 	_ = Simd_v128_store(m, 19001520, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx888(m *Module) {
-	n0 := Simd_v128_load(m, 16004068, 0)
+	n0 := Simd_v128_load(m, 16004084, 0)
 	_ = Simd_v128_store(m, 19001568, 0, n0)
-	n2 := Simd_v128_load(m, 16004084, 0)
+	n2 := Simd_v128_load(m, 16004100, 0)
 	_ = Simd_v128_store(m, 19001584, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx889(m *Module) {
-	n0 := Simd_v128_load(m, 16004100, 0)
+	n0 := Simd_v128_load(m, 16004116, 0)
 	_ = Simd_v128_store(m, 19001600, 0, n0)
-	n2 := Simd_v128_load(m, 16004116, 0)
+	n2 := Simd_v128_load(m, 16004132, 0)
 	_ = Simd_v128_store(m, 19001616, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx890(m *Module) {
-	n0 := Simd_v128_load(m, 16004156, 0)
+	n0 := Simd_v128_load(m, 16004172, 0)
 	_ = Simd_v128_store(m, 19001656, 0, n0)
-	n2 := Simd_v128_load(m, 16004140, 0)
+	n2 := Simd_v128_load(m, 16004156, 0)
 	_ = Simd_v128_store(m, 19001640, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx891(m *Module) {
-	n0 := Simd_v128_load(m, 16004180, 0)
+	n0 := Simd_v128_load(m, 16004196, 0)
 	_ = Simd_v128_store(m, 19001680, 0, n0)
-	n2 := Simd_v128_load(m, 16004196, 0)
+	n2 := Simd_v128_load(m, 16004212, 0)
 	_ = Simd_v128_store(m, 19001696, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx892(m *Module) {
-	n0 := Simd_v128_load(m, 16004220, 0)
+	n0 := Simd_v128_load(m, 16004236, 0)
 	_ = Simd_v128_store(m, 19001720, 0, n0)
-	n2 := Simd_v128_load(m, 16004236, 0)
+	n2 := Simd_v128_load(m, 16004252, 0)
 	_ = Simd_v128_store(m, 19001736, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx893(m *Module) {
-	n0 := Simd_v128_load(m, 16004276, 0)
+	n0 := Simd_v128_load(m, 16004292, 0)
 	_ = Simd_v128_store(m, 19001776, 0, n0)
-	n2 := Simd_v128_load(m, 16004260, 0)
+	n2 := Simd_v128_load(m, 16004276, 0)
 	_ = Simd_v128_store(m, 19001760, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx894(m *Module) {
-	n0 := Simd_v128_load(m, 16004316, 0)
+	n0 := Simd_v128_load(m, 16004332, 0)
 	_ = Simd_v128_store(m, 19001816, 0, n0)
-	n2 := Simd_v128_load(m, 16004300, 0)
+	n2 := Simd_v128_load(m, 16004316, 0)
 	_ = Simd_v128_store(m, 19001800, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx895(m *Module) {
-	n0 := Simd_v128_load(m, 16004356, 0)
+	n0 := Simd_v128_load(m, 16004372, 0)
 	_ = Simd_v128_store(m, 19001856, 0, n0)
-	n2 := Simd_v128_load(m, 16004340, 0)
+	n2 := Simd_v128_load(m, 16004356, 0)
 	_ = Simd_v128_store(m, 19001840, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx896(m *Module) {
-	n0 := Simd_v128_load(m, 16004396, 0)
+	n0 := Simd_v128_load(m, 16004412, 0)
 	_ = Simd_v128_store(m, 19001896, 0, n0)
-	n2 := Simd_v128_load(m, 16004380, 0)
+	n2 := Simd_v128_load(m, 16004396, 0)
 	_ = Simd_v128_store(m, 19001880, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx897(m *Module) {
-	n0 := Simd_v128_load(m, 16004436, 0)
+	n0 := Simd_v128_load(m, 16004452, 0)
 	_ = Simd_v128_store(m, 19001936, 0, n0)
-	n2 := Simd_v128_load(m, 16004420, 0)
+	n2 := Simd_v128_load(m, 16004436, 0)
 	_ = Simd_v128_store(m, 19001920, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx898(m *Module) {
-	n0 := Simd_v128_load(m, 16004476, 0)
+	n0 := Simd_v128_load(m, 16004492, 0)
 	_ = Simd_v128_store(m, 19001976, 0, n0)
-	n2 := Simd_v128_load(m, 16004460, 0)
+	n2 := Simd_v128_load(m, 16004476, 0)
 	_ = Simd_v128_store(m, 19001960, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx899(m *Module) {
-	n0 := Simd_v128_load(m, 16004516, 0)
+	n0 := Simd_v128_load(m, 16004532, 0)
 	_ = Simd_v128_store(m, 19002016, 0, n0)
-	n2 := Simd_v128_load(m, 16004500, 0)
+	n2 := Simd_v128_load(m, 16004516, 0)
 	_ = Simd_v128_store(m, 19002000, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx900(m *Module) {
-	n0 := Simd_v128_load(m, 16004556, 0)
+	n0 := Simd_v128_load(m, 16004572, 0)
 	_ = Simd_v128_store(m, 19002056, 0, n0)
-	n2 := Simd_v128_load(m, 16004540, 0)
+	n2 := Simd_v128_load(m, 16004556, 0)
 	_ = Simd_v128_store(m, 19002040, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx901(m *Module) {
-	n0 := Simd_v128_load(m, 16004596, 0)
+	n0 := Simd_v128_load(m, 16004612, 0)
 	_ = Simd_v128_store(m, 19002096, 0, n0)
-	n2 := Simd_v128_load(m, 16004580, 0)
+	n2 := Simd_v128_load(m, 16004596, 0)
 	_ = Simd_v128_store(m, 19002080, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx902(m *Module) {
-	n0 := Simd_v128_load(m, 16004636, 0)
+	n0 := Simd_v128_load(m, 16004652, 0)
 	_ = Simd_v128_store(m, 19002136, 0, n0)
-	n2 := Simd_v128_load(m, 16004620, 0)
+	n2 := Simd_v128_load(m, 16004636, 0)
 	_ = Simd_v128_store(m, 19002120, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx903(m *Module) {
-	n0 := Simd_v128_load(m, 16004676, 0)
+	n0 := Simd_v128_load(m, 16004692, 0)
 	_ = Simd_v128_store(m, 19002176, 0, n0)
-	n2 := Simd_v128_load(m, 16004660, 0)
+	n2 := Simd_v128_load(m, 16004676, 0)
 	_ = Simd_v128_store(m, 19002160, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx904(m *Module) {
-	n0 := Simd_v128_load(m, 16004716, 0)
+	n0 := Simd_v128_load(m, 16004732, 0)
 	_ = Simd_v128_store(m, 19002216, 0, n0)
-	n2 := Simd_v128_load(m, 16004700, 0)
+	n2 := Simd_v128_load(m, 16004716, 0)
 	_ = Simd_v128_store(m, 19002200, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx905(m *Module) {
-	n0 := Simd_v128_load(m, 16004756, 0)
+	n0 := Simd_v128_load(m, 16004772, 0)
 	_ = Simd_v128_store(m, 19002256, 0, n0)
-	n2 := Simd_v128_load(m, 16004740, 0)
+	n2 := Simd_v128_load(m, 16004756, 0)
 	_ = Simd_v128_store(m, 19002240, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx906(m *Module) {
-	n0 := Simd_v128_load(m, 16004796, 0)
+	n0 := Simd_v128_load(m, 16004812, 0)
 	_ = Simd_v128_store(m, 19002296, 0, n0)
-	n2 := Simd_v128_load(m, 16004780, 0)
+	n2 := Simd_v128_load(m, 16004796, 0)
 	_ = Simd_v128_store(m, 19002280, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx907(m *Module) {
-	n0 := Simd_v128_load(m, 16004836, 0)
+	n0 := Simd_v128_load(m, 16004852, 0)
 	_ = Simd_v128_store(m, 19002336, 0, n0)
-	n2 := Simd_v128_load(m, 16004820, 0)
+	n2 := Simd_v128_load(m, 16004836, 0)
 	_ = Simd_v128_store(m, 19002320, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx908(m *Module) {
-	n0 := Simd_v128_load(m, 16004876, 0)
+	n0 := Simd_v128_load(m, 16004892, 0)
 	_ = Simd_v128_store(m, 19002376, 0, n0)
-	n2 := Simd_v128_load(m, 16004860, 0)
+	n2 := Simd_v128_load(m, 16004876, 0)
 	_ = Simd_v128_store(m, 19002360, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx909(m *Module) {
-	n0 := Simd_v128_load(m, 16004916, 0)
+	n0 := Simd_v128_load(m, 16004932, 0)
 	_ = Simd_v128_store(m, 19002416, 0, n0)
-	n2 := Simd_v128_load(m, 16004900, 0)
+	n2 := Simd_v128_load(m, 16004916, 0)
 	_ = Simd_v128_store(m, 19002400, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx910(m *Module) {
-	n0 := Simd_v128_load(m, 16004956, 0)
+	n0 := Simd_v128_load(m, 16004972, 0)
 	_ = Simd_v128_store(m, 19002456, 0, n0)
-	n2 := Simd_v128_load(m, 16004940, 0)
+	n2 := Simd_v128_load(m, 16004956, 0)
 	_ = Simd_v128_store(m, 19002440, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx911(m *Module) {
-	n0 := Simd_v128_load(m, 16004996, 0)
+	n0 := Simd_v128_load(m, 16005012, 0)
 	_ = Simd_v128_store(m, 19002496, 0, n0)
-	n2 := Simd_v128_load(m, 16004980, 0)
+	n2 := Simd_v128_load(m, 16004996, 0)
 	_ = Simd_v128_store(m, 19002480, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx912(m *Module) {
-	n0 := Simd_v128_load(m, 16005036, 0)
+	n0 := Simd_v128_load(m, 16005052, 0)
 	_ = Simd_v128_store(m, 19002536, 0, n0)
-	n2 := Simd_v128_load(m, 16005020, 0)
+	n2 := Simd_v128_load(m, 16005036, 0)
 	_ = Simd_v128_store(m, 19002520, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx913(m *Module) {
-	n0 := Simd_v128_load(m, 16005076, 0)
+	n0 := Simd_v128_load(m, 16005092, 0)
 	_ = Simd_v128_store(m, 19002576, 0, n0)
-	n2 := Simd_v128_load(m, 16005060, 0)
+	n2 := Simd_v128_load(m, 16005076, 0)
 	_ = Simd_v128_store(m, 19002560, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx914(m *Module) {
-	n0 := Simd_v128_load(m, 16005116, 0)
+	n0 := Simd_v128_load(m, 16005132, 0)
 	_ = Simd_v128_store(m, 19002616, 0, n0)
-	n2 := Simd_v128_load(m, 16005100, 0)
+	n2 := Simd_v128_load(m, 16005116, 0)
 	_ = Simd_v128_store(m, 19002600, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx915(m *Module) {
-	n0 := Simd_v128_load(m, 16005156, 0)
+	n0 := Simd_v128_load(m, 16005172, 0)
 	_ = Simd_v128_store(m, 19002656, 0, n0)
-	n2 := Simd_v128_load(m, 16005140, 0)
+	n2 := Simd_v128_load(m, 16005156, 0)
 	_ = Simd_v128_store(m, 19002640, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx916(m *Module) {
-	n0 := Simd_v128_load(m, 16005196, 0)
+	n0 := Simd_v128_load(m, 16005212, 0)
 	_ = Simd_v128_store(m, 19002696, 0, n0)
-	n2 := Simd_v128_load(m, 16005180, 0)
+	n2 := Simd_v128_load(m, 16005196, 0)
 	_ = Simd_v128_store(m, 19002680, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx917(m *Module) {
-	n0 := Simd_v128_load(m, 16005236, 0)
+	n0 := Simd_v128_load(m, 16005252, 0)
 	_ = Simd_v128_store(m, 19002736, 0, n0)
-	n2 := Simd_v128_load(m, 16005220, 0)
+	n2 := Simd_v128_load(m, 16005236, 0)
 	_ = Simd_v128_store(m, 19002720, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx918(m *Module) {
-	n0 := Simd_v128_load(m, 16005276, 0)
+	n0 := Simd_v128_load(m, 16005292, 0)
 	_ = Simd_v128_store(m, 19002776, 0, n0)
-	n2 := Simd_v128_load(m, 16005260, 0)
+	n2 := Simd_v128_load(m, 16005276, 0)
 	_ = Simd_v128_store(m, 19002760, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx919(m *Module) {
-	n0 := Simd_v128_load(m, 16005316, 0)
+	n0 := Simd_v128_load(m, 16005332, 0)
 	_ = Simd_v128_store(m, 19002816, 0, n0)
-	n2 := Simd_v128_load(m, 16005300, 0)
+	n2 := Simd_v128_load(m, 16005316, 0)
 	_ = Simd_v128_store(m, 19002800, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx920(m *Module) {
-	n0 := Simd_v128_load(m, 16005356, 0)
+	n0 := Simd_v128_load(m, 16005372, 0)
 	_ = Simd_v128_store(m, 19002856, 0, n0)
-	n2 := Simd_v128_load(m, 16005340, 0)
+	n2 := Simd_v128_load(m, 16005356, 0)
 	_ = Simd_v128_store(m, 19002840, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx921(m *Module) {
-	n0 := Simd_v128_load(m, 16005396, 0)
+	n0 := Simd_v128_load(m, 16005412, 0)
 	_ = Simd_v128_store(m, 19002896, 0, n0)
-	n2 := Simd_v128_load(m, 16005380, 0)
+	n2 := Simd_v128_load(m, 16005396, 0)
 	_ = Simd_v128_store(m, 19002880, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx922(m *Module) {
-	n0 := Simd_v128_load(m, 16005436, 0)
+	n0 := Simd_v128_load(m, 16005452, 0)
 	_ = Simd_v128_store(m, 19002936, 0, n0)
-	n2 := Simd_v128_load(m, 16005420, 0)
+	n2 := Simd_v128_load(m, 16005436, 0)
 	_ = Simd_v128_store(m, 19002920, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx923(m *Module) {
-	n0 := Simd_v128_load(m, 16005476, 0)
+	n0 := Simd_v128_load(m, 16005492, 0)
 	_ = Simd_v128_store(m, 19002976, 0, n0)
-	n2 := Simd_v128_load(m, 16005460, 0)
+	n2 := Simd_v128_load(m, 16005476, 0)
 	_ = Simd_v128_store(m, 19002960, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx924(m *Module) {
-	n0 := Simd_v128_load(m, 16005516, 0)
+	n0 := Simd_v128_load(m, 16005532, 0)
 	_ = Simd_v128_store(m, 19003016, 0, n0)
-	n2 := Simd_v128_load(m, 16005500, 0)
+	n2 := Simd_v128_load(m, 16005516, 0)
 	_ = Simd_v128_store(m, 19003000, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx925(m *Module) {
-	n0 := Simd_v128_load(m, 16005556, 0)
+	n0 := Simd_v128_load(m, 16005572, 0)
 	_ = Simd_v128_store(m, 19003056, 0, n0)
-	n2 := Simd_v128_load(m, 16005540, 0)
+	n2 := Simd_v128_load(m, 16005556, 0)
 	_ = Simd_v128_store(m, 19003040, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx926(m *Module) {
-	n0 := Simd_v128_load(m, 16005596, 0)
+	n0 := Simd_v128_load(m, 16005612, 0)
 	_ = Simd_v128_store(m, 19003096, 0, n0)
-	n2 := Simd_v128_load(m, 16005580, 0)
+	n2 := Simd_v128_load(m, 16005596, 0)
 	_ = Simd_v128_store(m, 19003080, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx927(m *Module) {
-	n0 := Simd_v128_load(m, 16005636, 0)
+	n0 := Simd_v128_load(m, 16005652, 0)
 	_ = Simd_v128_store(m, 19003136, 0, n0)
-	n2 := Simd_v128_load(m, 16005620, 0)
+	n2 := Simd_v128_load(m, 16005636, 0)
 	_ = Simd_v128_store(m, 19003120, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx928(m *Module) {
-	n0 := Simd_v128_load(m, 16005676, 0)
+	n0 := Simd_v128_load(m, 16005692, 0)
 	_ = Simd_v128_store(m, 19003176, 0, n0)
-	n2 := Simd_v128_load(m, 16005660, 0)
+	n2 := Simd_v128_load(m, 16005676, 0)
 	_ = Simd_v128_store(m, 19003160, 0, n2)
 	return
 }
 
 //go:noinline
 func Simd_p_fx929(m *Module) {
-	n0 := Simd_v128_load(m, 16005716, 0)
+	n0 := Simd_v128_load(m, 16005732, 0)
 	_ = Simd_v128_store(m, 19003216, 0, n0)
-	n2 := Simd_v128_load(m, 16005700, 0)
+	n2 := Simd_v128_load(m, 16005716, 0)
 	_ = Simd_v128_store(m, 19003200, 0, n2)
 	return
 }
@@ -11213,20 +11213,13 @@ func Simd_p_fx987(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64
 
 //go:noinline
 func Simd_p_fx988(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8609131, 0)
+	n0 := Simd_v128_load(m, 8609113, 0)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx989(m *Module, s0 int32) {
-	n0 := Simd_v128_load(m, 8520018, 0)
-	_ = Simd_v128_store(m, s0, 0, n0)
-	return
-}
-
-//go:noinline
-func Simd_p_fx990(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64) {
+func Simd_p_fx989(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64) {
 	n0 := Simd_i8x16_shuffle([2]uint64{p0, p0h}, [2]uint64{p1, p1h}, [2]uint64{1663540288323457296, 506097522914230528})
 	n1 := Simd_i8x16_shuffle(n0, [2]uint64{p2, p2h}, [2]uint64{938188073609731092, 1082868419285884438})
 	n2 := Simd_i8x16_shuffle(n0, [2]uint64{p2, p2h}, [2]uint64{648827382257424400, 793507727933577746})
@@ -11236,21 +11229,21 @@ func Simd_p_fx990(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64, p2, p2h u
 }
 
 //go:noinline
-func Simd_p_fx991(m *Module, s0 int32) {
+func Simd_p_fx990(m *Module, s0 int32) {
 	n0 := Simd_v128_load(m, s0, 112)
 	_ = Simd_v128_store(m, s0, 136, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx992(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx991(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 8)
 	_ = Simd_v128_store(m, s1, 120, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx993(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx992(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load(m, s0, 80)
 	_ = Simd_v128_store(m, s1, 16, n0)
 	n2 := Simd_v128_load(m, s0, 64)
@@ -11259,7 +11252,7 @@ func Simd_p_fx993(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64
 }
 
 //go:noinline
-func Simd_p_fx994(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx993(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load(m, s0, s1)
 	_ = Simd_v128_store(m, s2, 16, n0)
 	n2 := Simd_v128_load(m, s0, 64)
@@ -11275,7 +11268,7 @@ func Simd_p_fx994(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32) (
 }
 
 //go:noinline
-func Simd_p_fx995(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx994(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 68)
 	_ = Simd_v128_store(m, s1, 27, n0)
 	n2 := Simd_v128_load(m, s0, 52)
@@ -11284,7 +11277,7 @@ func Simd_p_fx995(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx996(m *Module, p0, p0h uint64) (uint64, uint64) {
+func Simd_p_fx995(m *Module, p0, p0h uint64) (uint64, uint64) {
 	n0 := Simd_i16x8_extend_low_i8x16_u([2]uint64{p0, p0h})
 	n1 := Simd_i32x4_extend_low_i16x8_u(n0)
 	n2 := Simd_i32x4_shr_u(n1, 2)
@@ -11325,7 +11318,7 @@ func Simd_p_fx996(m *Module, p0, p0h uint64) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_fx997(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx996(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 197)
 	_ = Simd_v128_store(m, s1, 133, n0)
 	n2 := Simd_v128_load(m, s0, 181)
@@ -11336,7 +11329,7 @@ func Simd_p_fx997(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx998(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx997(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 16)
 	_ = Simd_v128_store(m, s1, 16, n0)
 	n2 := Simd_v128_load(m, s0, 32)
@@ -11345,7 +11338,7 @@ func Simd_p_fx998(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx999(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx998(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 27)
 	_ = Simd_v128_store(m, s1, 68, n0)
 	n2 := Simd_v128_load(m, s0, 11)
@@ -11354,7 +11347,7 @@ func Simd_p_fx999(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx1000(m *Module, s0 int32) {
+func Simd_p_fx999(m *Module, s0 int32) {
 	n0 := Simd_v128_load(m, 18536592, 0)
 	_ = Simd_v128_store(m, s0, 27, n0)
 	n2 := Simd_v128_load(m, 18536576, 0)
@@ -11363,7 +11356,7 @@ func Simd_p_fx1000(m *Module, s0 int32) {
 }
 
 //go:noinline
-func Simd_p_fx1001(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32, s5 int32, s6 int32, s7 int32) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx1000(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32, s5 int32, s6 int32, s7 int32) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load32_zero(m, s0, 0)
 	n1 := Simd_v128_load32_lane(m, s1, 0, 1, n0)
 	n2 := Simd_v128_load32_lane(m, s2, 0, 2, n1)
@@ -11376,7 +11369,7 @@ func Simd_p_fx1001(m *Module, s0 int32, s1 int32, s2 int32, s3 int32, s4 int32, 
 }
 
 //go:noinline
-func Simd_p_fx1002(m *Module, s0 int32, s1 int32) (uint64, uint64) {
+func Simd_p_fx1001(m *Module, s0 int32, s1 int32) (uint64, uint64) {
 	n0 := Simd_scalar_i32_shl(s1, 5)
 	n1 := Simd_scalar_i32_add(s0, n0)
 	n2 := Simd_v128_load(m, n1, 0)
@@ -11384,7 +11377,7 @@ func Simd_p_fx1002(m *Module, s0 int32, s1 int32) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_fx1003(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64, p4, p4h uint64, p5, p5h uint64) (uint64, uint64) {
+func Simd_p_fx1002(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64, p4, p4h uint64, p5, p5h uint64) (uint64, uint64) {
 	n0 := Simd_v128_and([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_v128_and([2]uint64{p2, p2h}, [2]uint64{p3, p3h})
 	n2 := Simd_v128_or(n0, n1)
@@ -11394,7 +11387,7 @@ func Simd_p_fx1003(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3
 }
 
 //go:noinline
-func Simd_p_fx1004(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx1003(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_i16x8_extend_low_i8x16_u([2]uint64{p0, p0h})
 	n1 := Simd_i32x4_extend_low_i16x8_u(n0)
 	n2 := Simd_i32x4_add(n1, [2]uint64{p1, p1h})
@@ -11402,7 +11395,7 @@ func Simd_p_fx1004(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, u
 }
 
 //go:noinline
-func Simd_p_fx1005(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64, p4, p4h uint64, p5, p5h uint64, p6, p6h uint64) (uint64, uint64) {
+func Simd_p_fx1004(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64, p4, p4h uint64, p5, p5h uint64, p6, p6h uint64) (uint64, uint64) {
 	n0 := Simd_i32x4_add([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_i32x4_add([2]uint64{p0, p0h}, [2]uint64{p2, p2h})
 	n2 := Simd_v128_xor(n0, n1)
@@ -11420,7 +11413,7 @@ func Simd_p_fx1005(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3
 }
 
 //go:noinline
-func Simd_p_fx1006(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
+func Simd_p_fx1005(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
 	n0 := Simd_i32x4_add([2]uint64{p1, p1h}, [2]uint64{p2, p2h})
 	n1 := Simd_v128_xor([2]uint64{p0, p0h}, n0)
 	n2 := Simd_i32x4_shr_u(n1, 8)
@@ -11430,7 +11423,7 @@ func Simd_p_fx1006(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3
 }
 
 //go:noinline
-func Simd_p_fx1007(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
+func Simd_p_fx1006(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
 	n0 := Simd_i32x4_add([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_v128_xor(n0, [2]uint64{p2, p2h})
 	n2 := Simd_i32x4_shr_u(n1, 8)
@@ -11440,7 +11433,7 @@ func Simd_p_fx1007(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3
 }
 
 //go:noinline
-func Simd_p_fx1008(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
+func Simd_p_fx1007(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3, p3h uint64) (uint64, uint64) {
 	n0 := Simd_i32x4_add([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_i32x4_add([2]uint64{p0, p0h}, [2]uint64{p2, p2h})
 	n2 := Simd_v128_xor(n0, n1)
@@ -11451,7 +11444,7 @@ func Simd_p_fx1008(m *Module, p0, p0h uint64, p1, p1h uint64, p2, p2h uint64, p3
 }
 
 //go:noinline
-func Simd_p_fx1009(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64) {
+func Simd_p_fx1008(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64) {
 	n0 := Simd_i8x16_eq([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_i16x8_extend_low_i8x16_s(n0)
 	n2 := Simd_i32x4_extend_low_i16x8_s(n1)
@@ -11460,7 +11453,7 @@ func Simd_p_fx1009(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_fx1010(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
+func Simd_p_fx1009(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
 	n0 := Simd_i16x8_extend_high_i8x16_u([2]uint64{p0, p0h})
 	n1 := Simd_i32x4_extend_high_i16x8_u(n0)
 	n2 := Simd_i32x4_extend_low_i16x8_u(n0)
@@ -11469,7 +11462,7 @@ func Simd_p_fx1010(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, u
 }
 
 //go:noinline
-func Simd_p_fx1011(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
+func Simd_p_fx1010(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_and([2]uint64{p0, p0h}, [2]uint64{p1, p1h})
 	n1 := Simd_i16x8_extend_high_i8x16_u(n0)
 	n2 := Simd_i32x4_extend_high_i16x8_u(n1)
@@ -11478,7 +11471,7 @@ func Simd_p_fx1011(m *Module, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, u
 }
 
 //go:noinline
-func Simd_p_fx1012(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, uint64, uint64) {
+func Simd_p_fx1011(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, uint64, uint64) {
 	n0 := Simd_i16x8_extend_low_i8x16_u([2]uint64{p0, p0h})
 	n1 := Simd_i32x4_extend_high_i16x8_u(n0)
 	n2 := Simd_i32x4_extend_low_i16x8_u(n0)
@@ -11486,7 +11479,7 @@ func Simd_p_fx1012(m *Module, p0, p0h uint64) (uint64, uint64, uint64, uint64, u
 }
 
 //go:noinline
-func Simd_p_fx1013(m *Module, s0 int32, s1 int32, s2 int32, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx1012(m *Module, s0 int32, s1 int32, s2 int32, p0, p0h uint64, p1, p1h uint64) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_i8x16_shuffle([2]uint64{p0, p0h}, [2]uint64{p1, p1h}, [2]uint64{1948679894439893000, 2238040585792199692})
 	n1 := Simd_i8x16_shuffle([2]uint64{p0, p0h}, [2]uint64{p1, p1h}, [2]uint64{1369958511735279616, 1659319203087586308})
 	_ = Simd_v128_store(m, s0, s1, n0)
@@ -11495,7 +11488,7 @@ func Simd_p_fx1013(m *Module, s0 int32, s1 int32, s2 int32, p0, p0h uint64, p1, 
 }
 
 //go:noinline
-func Simd_p_fx1014(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx1013(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load(m, s0, 64)
 	_ = Simd_v128_store(m, s1, 64, n0)
 	n2 := Simd_v128_load_rng(m, s0, 48, 32, 32)
@@ -11504,21 +11497,21 @@ func Simd_p_fx1014(m *Module, s0 int32, s1 int32) (uint64, uint64, uint64, uint6
 }
 
 //go:noinline
-func Simd_p_fx1015(m *Module, s0 int32) {
+func Simd_p_fx1014(m *Module, s0 int32) {
 	n0 := Simd_v128_load(m, 27396048, 0)
 	_ = Simd_v128_store(m, s0, 1092, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx1016(m *Module, s0 int32) {
+func Simd_p_fx1015(m *Module, s0 int32) {
 	n0 := Simd_v128_load(m, s0, 1092)
 	_ = Simd_v128_store(m, 27396048, 0, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx1017(m *Module, s0 int32, s1 int32, s2 int32) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
+func Simd_p_fx1016(m *Module, s0 int32, s1 int32, s2 int32) (uint64, uint64, uint64, uint64, uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load(m, s0, 64)
 	n1 := Simd_v128_load(m, s1, s2)
 	n2 := Simd_v128_xor(n0, n1)
@@ -11528,7 +11521,7 @@ func Simd_p_fx1017(m *Module, s0 int32, s1 int32, s2 int32) (uint64, uint64, uin
 }
 
 //go:noinline
-func Simd_p_fx1018(m *Module, s0 int32) (uint64, uint64, uint64, uint64) {
+func Simd_p_fx1017(m *Module, s0 int32) (uint64, uint64, uint64, uint64) {
 	n0 := Simd_v128_load(m, s0, 56)
 	_ = Simd_v128_store(m, s0, 24, n0)
 	n2 := Simd_v128_load(m, s0, 40)
@@ -11537,7 +11530,7 @@ func Simd_p_fx1018(m *Module, s0 int32) (uint64, uint64, uint64, uint64) {
 }
 
 //go:noinline
-func Simd_p_fx1019(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx1018(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 48)
 	_ = Simd_v128_store(m, s0, 0, n0)
 	_ = Simd_v128_store(m, s1, 0, n0)
@@ -11545,14 +11538,14 @@ func Simd_p_fx1019(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx1020(m *Module, s0 int32) {
+func Simd_p_fx1019(m *Module, s0 int32) {
 	n0 := Simd_v128_load(m, s0, 120)
 	_ = Simd_v128_store(m, s0, 92, n0)
 	return
 }
 
 //go:noinline
-func Simd_p_fx1021(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx1020(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 16)
 	_ = Simd_v128_store(m, s1, 144, n0)
 	n2 := Simd_v128_load(m, s0, 0)
@@ -11561,7 +11554,7 @@ func Simd_p_fx1021(m *Module, s0 int32, s1 int32) {
 }
 
 //go:noinline
-func Simd_p_fx1022(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
+func Simd_p_fx1021(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
 	_ = Simd_v128_store(m, s0, 160, [2]uint64{p0, p0h})
 	n1 := Simd_v128_load(m, s1, 196)
 	_ = Simd_v128_store(m, s0, 196, n1)
@@ -11571,9 +11564,20 @@ func Simd_p_fx1022(m *Module, s0 int32, s1 int32, p0, p0h uint64) {
 }
 
 //go:noinline
-func Simd_p_fx1023(m *Module, s0 int32, s1 int32) {
+func Simd_p_fx1022(m *Module, s0 int32, s1 int32) {
 	n0 := Simd_v128_load(m, s0, 192)
 	_ = Simd_v128_store(m, s1, 192, n0)
+	return
+}
+
+//go:noinline
+func Simd_p_fx1023(m *Module, s0 int32, p0, p0h uint64, p1, p1h uint64) {
+	n0 := Simd_v128_load(m, s0, 96)
+	n1 := Simd_f64x2_add(n0, [2]uint64{p0, p0h})
+	_ = Simd_v128_store(m, s0, 96, n1)
+	n3 := Simd_v128_load(m, s0, 112)
+	n4 := Simd_f64x2_add(n3, [2]uint64{p1, p1h})
+	_ = Simd_v128_store(m, s0, 112, n4)
 	return
 }
 

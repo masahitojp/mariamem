@@ -16,7 +16,7 @@ func F_EccEnumToNID(m *base.Module, l0 int32) int32 {
 	_ = v13
 	v5 = l0 - int32(1)
 	if base.Ui32(v5) <= base.Ui32(int32(26)) {
-		v12 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
+		v12 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(1))%32)+int32(15930376))), 0, 2))))
 		v13 = v12
 	} else {
 		v13 = int32(-1)

@@ -425,39 +425,39 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 							v161 = int32(100)
 							v162 = base.I32_div_u_s(v158, v161)
 							v165 = int32(1)
-							v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162&int32(255)<<(uint(v165)%32))), 16019760, 2))))
+							v167 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v162&int32(255)<<(uint(v165)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154)))) = uint16(v167)
-							v176 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v158-v162*v161)&int32(65535)<<(uint(v165)%32))), 16019760, 2))))
+							v176 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v158-v162*v161)&int32(65535)<<(uint(v165)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+2)) = uint16(v176)
 							v178 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+4)))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 7, 1))) = uint8(v159)
-							v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v178<<(uint(v165)%32))), 16019760, 2))))
+							v183 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v178<<(uint(v165)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+5)) = uint16(v183)
 							v185 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+8)))
 							v186 = int32(32)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 10, 1))) = uint8(v186)
-							v190 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185<<(uint(v165)%32))), 16019760, 2))))
+							v190 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185<<(uint(v165)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+8)) = uint16(v190)
 							v192 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+12)))
 							v193 = int32(58)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 13, 1))) = uint8(v193)
-							v197 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v192<<(uint(v165)%32))), 16019760, 2))))
+							v197 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v192<<(uint(v165)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+11)) = uint16(v197)
 							v206 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+16)))
 							v207 = int32(58)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 16, 1))) = uint8(v207)
 							v209 = int32(1)
-							v211 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206<<(uint(v209)%32))), 16019760, 2))))
+							v211 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206<<(uint(v209)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v154))+14)) = uint16(v211)
 							v213 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v148))+20)))
-							v216 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213<<(uint(v209)%32))), 16019760, 2))))
+							v216 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v213<<(uint(v209)%32))), 16019776, 2))))
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154)), 17, 2))) = uint16(v216)
 							v234 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v154+int32(19))), 0, 1))) = uint8(v234)
 						} else {
 						}
 						v238 = v13 + int32(88)
-						v240 = F__ZN11Json_writer10add_memberEPKc(m, v238, int32(8610818))
+						v240 = F__ZN11Json_writer10add_memberEPKc(m, v238, int32(8610800))
 						mBase = m.M
 						v241 = m.ExcPending
 						if v241 != 0 {
@@ -741,7 +741,7 @@ func F__ZN17Histogram_json_hb14create_builderEP5Fieldjy(m *base.Module, l0 int32
 												}
 											} else {
 												m.G0 = v134 + int32(192)
-												v262 = F__ZN11Json_writer10add_memberEPKc(m, v56, int32(8707861))
+												v262 = F__ZN11Json_writer10add_memberEPKc(m, v56, int32(8707843))
 												mBase = m.M
 												v263 = m.ExcPending
 												if v263 != 0 {

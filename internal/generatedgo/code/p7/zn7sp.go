@@ -973,12 +973,12 @@ func F__ZN7sp_head18set_local_variableEP3THDP11sp_pcontextPK19Sp_rcontext_handle
 				} else {
 					v33 = F__ZN4ItemC2EP3THD(m, v20, l1)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 80, 4))) = int32(16281048)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33)))) = int32(16280172)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 80, 4))) = int32(16281064)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33)))) = int32(16280188)
 					v38 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v33))+74)) = uint8(v38)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+56)) = int32(4)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+52)) = int32(8761110)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+52)) = int32(8761092)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+4)) = int32(0)
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v33))+16)) = int64(8)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+12)) = int32(18521900)
@@ -1261,7 +1261,7 @@ func F__ZN7sp_head26is_not_allowed_in_functionEPKc(m *base.Module, l0 int32, l1 
 	m.G0 = v7
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4)))
 	if v9&int32(16) != 0 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 4))) = int32(8758818)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 48, 4))) = int32(8758800)
 		F_my_error(m, int32(1336), int32(0), v5+int32(-16))
 		mBase = m.M
 		v21 = m.ExcPending
@@ -1313,7 +1313,7 @@ func F__ZN7sp_head26is_not_allowed_in_functionEPKc(m *base.Module, l0 int32, l1 
 					}
 				} else {
 					if v9&int32(1024) != 0 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8729576)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8729558)
 						F_my_error(m, int32(1336), int32(0), v5+int32(-48))
 						mBase = m.M
 						v54 = m.ExcPending
@@ -1330,7 +1330,7 @@ func F__ZN7sp_head26is_not_allowed_in_functionEPKc(m *base.Module, l0 int32, l1 
 							m.G0 = v7 - int32(-64)
 							return base.B2i32(v65&int32(3288) != int32(0))
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8765555)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8765537)
 							F_my_error(m, int32(1336), int32(0), v7)
 							mBase = m.M
 							v64 = m.ExcPending
@@ -1541,7 +1541,7 @@ L4:
 	goto L5
 L5:
 	;
-	v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[442])))
+	v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[440])))
 	v57 = v55
 	goto L1
 L6:
@@ -1715,7 +1715,7 @@ L30:
 	goto L31
 L31:
 	;
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v120+int32(756), int32(2), v103, v140, v186, int32(1), int32(8595252), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v120+int32(756), int32(2), v103, v140, v186, int32(1), int32(8595234), int32(2687))
 	mBase = m.M
 	v191 = m.ExcPending
 	if v191 != 0 {

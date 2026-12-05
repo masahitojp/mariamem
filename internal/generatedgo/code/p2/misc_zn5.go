@@ -932,7 +932,7 @@ func F__ZN5FieldC2EPhjS0_hNS_5utypeEPK25st_mysql_const_lex_string(m *base.Module
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int64(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l3
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16040584)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16040600)
 	v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8))) = v17
 	base.Simd_p_v128_store(m, l0, int32(40), v8, v8__h)
@@ -950,7 +950,7 @@ func F__ZN5FieldC2EPhjS0_hNS_5utypeEPK25st_mysql_const_lex_string(m *base.Module
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int64(4607182418800017408)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = uint16(v9)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v9
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(8953178)
 	return l0
 }
 func F__ZN5MyCTX4initEPKciPKhjS3_j(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32 {
@@ -2910,7 +2910,7 @@ L86:
 	v578 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v576)), 352, 4)))
 	v579 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v391)), 80, 4)))
 	v580 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v579)), 56, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 28, 4))) = int32(8762562)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v103)), 28, 4))) = int32(8762544)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v103))+24)) = v580
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v103))+20)) = v578
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v103))+16)) = v577
@@ -4461,7 +4461,7 @@ L20:
 	v152 = int64(0)
 	v153 = int32(0)
 	atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27746184), int32(0), 8))), uint64(v152))
-	F__Z15sql_print_errorPKcz(m, int32(8800604), v153)
+	F__Z15sql_print_errorPKcz(m, int32(8800586), v153)
 	mBase = m.M
 	v159 = m.ExcPending
 	if v159 != 0 {

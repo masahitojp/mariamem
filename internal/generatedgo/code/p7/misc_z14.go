@@ -89,7 +89,7 @@ func F__Z14open_log_tableP3THDP10TABLE_LISTP18Open_tables_backup(m *base.Module,
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+336)) = v34
 			v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+4))
 			if v37 == int32(0) {
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[800]))) = v5
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[798]))) = v5
 				return v28
 			} else {
 				v41 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
@@ -100,7 +100,7 @@ func F__Z14open_log_tableP3THDP10TABLE_LISTP18Open_tables_backup(m *base.Module,
 				if v44 != 0 {
 					return int32(0)
 				} else {
-					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[800]))) = v5
+					*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[798]))) = v5
 					return v28
 				}
 			}
@@ -111,7 +111,7 @@ func F__Z14open_log_tableP3THDP10TABLE_LISTP18Open_tables_backup(m *base.Module,
 			if v48 != 0 {
 				return int32(0)
 			} else {
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[800]))) = v5
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[798]))) = v5
 				return v28
 			}
 		}
@@ -523,7 +523,7 @@ func F__Z14st_append_jsonP6StringPK15charset_info_stPKhj(m *base.Module, l0 int3
 								v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 140, 4)))
 								v72 = int32(0)
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 4))) = v72
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = int32(8545649)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = int32(8545631)
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = v72
 								F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v64, int32(1), int32(4035), v71, v9+int32(16))
 								mBase = m.M

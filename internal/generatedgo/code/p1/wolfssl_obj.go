@@ -33,7 +33,7 @@ func F_wolfSSL_OBJ_nid2sn(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	return int32(8813334)
+	return int32(8813316)
 L2:
 	;
 	goto L3

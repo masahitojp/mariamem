@@ -449,6 +449,9 @@ func F__ZNSt3__26threadC2IZN7Manager12scheduleKillERKNS_10shared_ptrI7SessionEEE
 //go:linkname F__ZN7Session7closeIOEi github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7Session7closeIOEi
 func F__ZN7Session7closeIOEi(m *base.Module, l0 int32, l1 int32)
 
+//go:linkname F__ZN7Manager22retirePeerOutputLockedEP7Session github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7Manager22retirePeerOutputLockedEP7Session
+func F__ZN7Manager22retirePeerOutputLockedEP7Session(m *base.Module, l0 int32, l1 int32)
+
 //go:linkname F__ZNSt3__25dequeIhNS_9allocatorIhEEE20__add_front_capacityEm github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZNSt3__25dequeIhNS_9allocatorIhEEE20__add_front_capacityEm
 func F__ZNSt3__25dequeIhNS_9allocatorIhEEE20__add_front_capacityEm(m *base.Module, l0 int32, l1 int32)
 

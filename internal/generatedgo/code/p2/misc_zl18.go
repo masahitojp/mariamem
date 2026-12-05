@@ -28,13 +28,13 @@ func F__ZL18append_drop_columnP3THDP6StringP5Field(m *base.Module, l0 int32, l1 
 	_ = v18
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 	if v4 != 0 {
-		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8930938), int32(2))
+		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8930920), int32(2))
 		mBase = m.M
 		v8 = m.ExcPending
 		if v8 != 0 {
 			return
 		} else {
-			v11 = F__ZN6String6appendEPKcm(m, l1, int32(8927445), int32(12))
+			v11 = F__ZN6String6appendEPKcm(m, l1, int32(8927427), int32(12))
 			mBase = m.M
 			v12 = m.ExcPending
 			if v12 != 0 {
@@ -53,7 +53,7 @@ func F__ZL18append_drop_columnP3THDP6StringP5Field(m *base.Module, l0 int32, l1 
 			}
 		}
 	} else {
-		v11 = F__ZN6String6appendEPKcm(m, l1, int32(8927445), int32(12))
+		v11 = F__ZN6String6appendEPKcm(m, l1, int32(8927427), int32(12))
 		mBase = m.M
 		v12 = m.ExcPending
 		if v12 != 0 {
@@ -1510,7 +1510,7 @@ L44:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v279)))) = int32(8192)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v279))+84)) = v294
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v279))+60)) = int64(3)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v279))+56)) = int32(8583610)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v279))+56)) = int32(8583592)
 	v309 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+20))
 	v311 = v258 << (uint(int32(2)) % 32)
 	v312 = F_alloc_root(m, v309, v311)
@@ -6928,7 +6928,7 @@ L227:
 	goto L226
 L228:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824609), int32(8574850), int32(233))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824591), int32(8574832), int32(233))
 	mBase = m.M
 	v2385 = m.ExcPending
 	if v2385 != 0 {
@@ -7752,7 +7752,7 @@ L348:
 	goto L168
 L349:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+1428)) = int32(8953178)
 	v2517 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v402)), 8, 4)))
 	if v2517 != 0 {
 		goto L350
@@ -7977,7 +7977,7 @@ func F__ZL18log_decrypt_legacyPhPKhS1_jS_(m *base.Module, l0 int32, l1 int32, l2
 		}
 	} else {
 		if v23 != 0 {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8876422), int32(8702310), int32(480))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8876404), int32(8702292), int32(480))
 			mBase = m.M
 			v29 = m.ExcPending
 			if v29 != 0 {
@@ -9524,7 +9524,7 @@ L129:
 	v598 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v597)), 0, 4)))
 	v599 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v598)), 3724, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v461)), 8, 8))) = base.I64_extend_i32_u(v594)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v461)))) = int32(8802687)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v461)))) = int32(8802669)
 	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1931), v599, v461)
 	mBase = m.M
 	v607 = m.ExcPending
@@ -10009,7 +10009,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = l2
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = l1
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16040600)
 				v116 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 8))) = v116
 				base.Simd_p_v128_store(m, v13, int32(40), v107, v107__h)
@@ -10027,7 +10027,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+100)) = uint16(v108)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+36)) = v108
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = int32(8953178)
 				v149 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96)) = v149 | int32(128)
 				v153 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+88)))
@@ -10035,7 +10035,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96)) = v149 | int32(8320)
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16053896)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16053912)
 				return v13
 			}
 		}
@@ -10071,7 +10071,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+8)) = l2
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+4)) = l1
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16040600)
 				v53 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 24, 8))) = v53
 				base.Simd_p_v128_store(m, v24, int32(40), v44, v44__h)
@@ -10089,7 +10089,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v24))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v24))+100)) = uint16(v45)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+36)) = v45
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+32)) = int32(8953178)
 				v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+96))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+96)) = v86 | int32(128)
 				v90 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v24))+88)))
@@ -10098,7 +10098,7 @@ func F__ZL18new_Field_datetimeP11st_mem_rootPhS1_hN5Field5utypeEPK25st_mysql_con
 				} else {
 				}
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 136, 2))) = uint16(v39)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16054568)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(16054584)
 				return v24
 			}
 		}
@@ -10487,7 +10487,7 @@ L28:
 	v184 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))))
 	v185 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))))
 	v186 = v185 - v43
-	v187 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16859824), int32(8869518), v179, v182+v43, v184, v186)
+	v187 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16859824), int32(8869500), v179, v182+v43, v184, v186)
 	mBase = m.M
 	v188 = m.ExcPending
 	if v188 != 0 {
@@ -10497,7 +10497,7 @@ L28:
 	}
 L29:
 	;
-	v152 = F_create_temp_file(m, v21+int32(144), v150, int32(8707858))
+	v152 = F_create_temp_file(m, v21+int32(144), v150, int32(8707840))
 	mBase = m.M
 	v153 = m.ExcPending
 	if v153 != 0 {
@@ -10572,7 +10572,7 @@ L39:
 	goto L28
 L40:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 668, 4))) = int32(8640459)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 668, 4))) = int32(8640441)
 	goto L41
 L41:
 	;
@@ -10780,7 +10780,7 @@ func F__ZL18row_merge_drop_ftsPvS_(m *base.Module, l0 int32, l1 int32) int32 {
 			v38 = int64(8)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = v24<<(uint(v25)%64) | v24&v27<<(uint(v29)%64) | (v24&v32<<(uint(v34)%64) | v24&v36<<(uint(v38)%64)) | (int64(base.Ui64(v24)>>(uint(v38)%64))&v36 | int64(base.Ui64(v24)>>(uint(v34)%64))&v32 | (int64(base.Ui64(v24)>>(uint(v29)%64))&v27 | int64(base.Ui64(v24)>>(uint(v25)%64))))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9)))) = v22<<(uint(v25)%64) | v22&v27<<(uint(v29)%64) | (v22&v32<<(uint(v34)%64) | v22&v36<<(uint(v38)%64)) | (int64(base.Ui64(v22)>>(uint(v38)%64))&v36 | int64(base.Ui64(v22)>>(uint(v34)%64))&v32 | (int64(base.Ui64(v22)>>(uint(v29)%64))&v27 | int64(base.Ui64(v22)>>(uint(v25)%64))))
-			v101 = F_snprintf(m, v7+int32(-48), int32(46), int32(8714331), v9)
+			v101 = F_snprintf(m, v7+int32(-48), int32(46), int32(8714313), v9)
 			mBase = m.M
 			v104 = m.ExcPending
 			if v104 != 0 {
@@ -10792,7 +10792,7 @@ func F__ZL18row_merge_drop_ftsPvS_(m *base.Module, l0 int32, l1 int32) int32 {
 				if v106 != 0 {
 					return int32(0)
 				} else {
-					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v105, int32(8637849), v7+int32(-48))
+					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v105, int32(8637831), v7+int32(-48))
 					mBase = m.M
 					v111 = m.ExcPending
 					if v111 != 0 {
@@ -11087,11 +11087,11 @@ L16:
 	}
 L17:
 	;
-	v70 = int32(8550198)
+	v70 = int32(8550180)
 	goto L19
 L18:
 	;
-	v70 = int32(8550307)
+	v70 = int32(8550289)
 	goto L19
 L19:
 	;

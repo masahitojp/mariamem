@@ -1,5 +1,5 @@
 {
-  "symbol_map_sha256": "9cf435e0606218707b5e10e051d93390d39f07a628ad7b140181b8fce0526594",
+  "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d",
   "compiled_guest_source_scope": "MariaDB 12.3.4 B1 native-wire guest, existing WASIX owners, prepared UCA and lexer, bundled PCRE2 10.49; native-wire LOCAL INFILE, default OFF (#308)",
   "guest_sha256": "52d5c1f5269e9a90f424eb4bcb5a30f7ca6a265b6301a1618a7d3f71ccc8c8bc",
   "prepared_source": {
@@ -532,7 +532,7 @@
       "symbol_map_sha256": "9cf435e0606218707b5e10e051d93390d39f07a628ad7b140181b8fce0526594"
     }
   ],
-  "completed": true,
+  "completed": false,
   "full_guest_regeneration": "PASS: two independent Linux arm64 source builds produced identical linked and optimized WASM and symbol map. Exact final-candidate CI qualification pending.",
   "ci_evidence": null,
   "previous_canonical_evidence": {

@@ -503,7 +503,7 @@ func F__ZN20fsp_binlog_page_fifo14flush_one_pageEyb(m *base.Module, l0 int32, l1
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8542871), int32(8704502), int32(182))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8542853), int32(8704484), int32(182))
 	mBase = m.M
 	v920 = m.ExcPending
 	if v920 != 0 {
@@ -726,7 +726,7 @@ L36:
 	}
 L37:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612299), int32(8704502), int32(411))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612281), int32(8704484), int32(411))
 	mBase = m.M
 	v789 = m.ExcPending
 	if v789 != 0 {
@@ -816,7 +816,7 @@ L51:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 8, 8))) = l1
 	v234 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614412, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v20)))) = v234
-	v240 = F_snprintf(m, v20+int32(16), int32(4000), int32(8708725), v20)
+	v240 = F_snprintf(m, v20+int32(16), int32(4000), int32(8708707), v20)
 	mBase = m.M
 	v241 = m.ExcPending
 	if v241 != 0 {
@@ -870,7 +870,7 @@ L59:
 	goto L60
 L60:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822709), int32(8704502), int32(409))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822691), int32(8704484), int32(409))
 	mBase = m.M
 	v700 = m.ExcPending
 	if v700 != 0 {
@@ -1491,7 +1491,7 @@ L146:
 	}
 L147:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821179), int32(8704502), int32(180))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821161), int32(8704484), int32(180))
 	mBase = m.M
 	v813 = m.ExcPending
 	if v813 != 0 {

@@ -287,7 +287,7 @@ func F___cxx_global_array_dtor_x2e35_3(m *base.Module, l0 int32) {
 	} else {
 	}
 	if v4 != 0 {
-		v9 = *(*int32)(unsafe.Add(mBase, _consts[1221]))
+		v9 = *(*int32)(unsafe.Add(mBase, _consts[1219]))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v9
 	} else {
 	}
@@ -340,7 +340,7 @@ func F___cxx_global_array_dtor_x2e94(m *base.Module, l0 int32) {
 	if v3 == int32(1) {
 		v6 = m.G0
 		v8 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, _consts[1163])) = uint8(v8)
+		*(*uint8)(unsafe.Add(mBase, _consts[1161])) = uint8(v8)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27473648, 0, 4)))
 		F_my_free(m, v11)
 		mBase = m.M

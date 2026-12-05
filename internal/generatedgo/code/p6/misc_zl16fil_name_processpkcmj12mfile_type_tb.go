@@ -4196,7 +4196,7 @@ L347:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1112)), 8, 4))) = v1186
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+4)) = v1184
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112)))) = v1106
-	F__Z21sql_print_informationPKcz(m, int32(8859936), v1112)
+	F__Z21sql_print_informationPKcz(m, int32(8859918), v1112)
 	mBase = m.M
 	v1192 = m.ExcPending
 	if v1192 != 0 {
@@ -4769,7 +4769,7 @@ L423:
 	goto L421
 L424:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1112)), 828, 4))) = int32(8912544)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1112)), 828, 4))) = int32(8912526)
 	goto L425
 L425:
 	;
@@ -4809,7 +4809,7 @@ L428:
 	}
 L429:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+828)) = int32(8912366)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+828)) = int32(8912348)
 	v1548 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1542, v1112+int32(828))
 	mBase = m.M
 	v1549 = m.ExcPending
@@ -4832,7 +4832,7 @@ L430:
 	}
 L431:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+828)) = int32(8832828)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+828)) = int32(8832810)
 	v1560 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1554, v1112+int32(828))
 	mBase = m.M
 	v1561 = m.ExcPending
@@ -5178,7 +5178,7 @@ L478:
 	}
 L479:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912284)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912266)
 	v1853 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1847, v1112+int32(252))
 	mBase = m.M
 	v1854 = m.ExcPending
@@ -5201,7 +5201,7 @@ L480:
 	}
 L481:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912782)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912764)
 	v1865 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1859, v1112+int32(252))
 	mBase = m.M
 	v1866 = m.ExcPending
@@ -5252,7 +5252,7 @@ L487:
 	}
 L488:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912254)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8912236)
 	v1884 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1878, v1112+int32(252))
 	mBase = m.M
 	v1885 = m.ExcPending
@@ -5275,7 +5275,7 @@ L489:
 	}
 L490:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8917001)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8916983)
 	v1896 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1890, v1112+int32(252))
 	mBase = m.M
 	v1897 = m.ExcPending
@@ -5296,7 +5296,7 @@ L491:
 	}
 L492:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8917922)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8917904)
 	v1906 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1900, v1112+int32(252))
 	mBase = m.M
 	v1907 = m.ExcPending
@@ -5317,7 +5317,7 @@ L493:
 	}
 L494:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8916963)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1112))+252)) = int32(8916945)
 	v1916 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v1910, v1112+int32(252))
 	mBase = m.M
 	v1917 = m.ExcPending
@@ -5827,7 +5827,7 @@ L576:
 	goto L586
 L577:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8868814), v27-int32(-64))
+	F__Z15sql_print_errorPKcz(m, int32(8868796), v27-int32(-64))
 	mBase = m.M
 	v2222 = m.ExcPending
 	if v2222 != 0 {
@@ -5847,7 +5847,7 @@ L580:
 	goto L578
 L581:
 	;
-	F__Z21sql_print_informationPKcz(m, int32(8848149), int32(0))
+	F__Z21sql_print_informationPKcz(m, int32(8848131), int32(0))
 	mBase = m.M
 	v2226 = m.ExcPending
 	if v2226 != 0 {
@@ -6460,7 +6460,7 @@ L677:
 	;
 	v2576 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2574)), 140, 1))) = uint8(v2576)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 380, 4))) = int32(8923189)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v27)), 380, 4))) = int32(8923171)
 	goto L678
 L678:
 	;
@@ -6499,7 +6499,7 @@ L681:
 	}
 L682:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8920513)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8920495)
 	v2592 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2586, v27+int32(380))
 	mBase = m.M
 	v2593 = m.ExcPending
@@ -6520,7 +6520,7 @@ L683:
 	}
 L684:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8920454)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8920436)
 	v2601 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2595, v27+int32(380))
 	mBase = m.M
 	v2602 = m.ExcPending
@@ -6541,7 +6541,7 @@ L685:
 	}
 L686:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8928797)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8928779)
 	v2610 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2604, v27+int32(380))
 	mBase = m.M
 	v2611 = m.ExcPending
@@ -6607,7 +6607,7 @@ L694:
 	goto L688
 L695:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8897846)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8897828)
 	v2649 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2643, v27+int32(380))
 	mBase = m.M
 	v2650 = m.ExcPending
@@ -6628,7 +6628,7 @@ L696:
 	}
 L697:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8930450)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8930432)
 	v2657 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2651, v27+int32(380))
 	mBase = m.M
 	v2658 = m.ExcPending
@@ -6639,7 +6639,7 @@ L697:
 	}
 L698:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8860362)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+380)) = int32(8860344)
 	v2663 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v2657, v27+int32(380))
 	mBase = m.M
 	v2664 = m.ExcPending
@@ -7684,7 +7684,7 @@ L868:
 	}
 L869:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3200)), 0, 4))) = int32(8961908)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3200)), 0, 4))) = int32(8961924)
 	goto L872
 L870:
 	;
@@ -7695,7 +7695,7 @@ L871:
 	goto L869
 L872:
 	;
-	F___cxa_throw(m, v3200, int32(8962076), int32(53))
+	F___cxa_throw(m, v3200, int32(8962092), int32(53))
 	mBase = m.M
 	v3207 = m.ExcPending
 	if v3207 != 0 {
@@ -9096,7 +9096,7 @@ L1103:
 L1104:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v27))+4)) = v3825
-	F__Z15sql_print_errorPKcz(m, int32(8843304), v27)
+	F__Z15sql_print_errorPKcz(m, int32(8843286), v27)
 	mBase = m.M
 	v3829 = m.ExcPending
 	if v3829 != 0 {

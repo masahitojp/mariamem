@@ -637,7 +637,7 @@ func F__Z23ibb_xa_rollback_orderedP3THDPK5xid_tPPv(m *base.Module, l0 int32, l1 
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 765, 1))) = uint8(v28)
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 				if base.Ui32(int32(65)) <= base.Ui32(v32) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814674), int32(8704550), int32(635))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814656), int32(8704532), int32(635))
 					mBase = m.M
 					v123 = m.ExcPending
 					if v123 != 0 {
@@ -749,7 +749,7 @@ func F__Z23ibb_xa_rollback_orderedP3THDPK5xid_tPPv(m *base.Module, l0 int32, l1 
 					}
 				}
 			} else {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814724), int32(8704550), int32(633))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814706), int32(8704532), int32(633))
 				mBase = m.M
 				v118 = m.ExcPending
 				if v118 != 0 {
@@ -774,7 +774,7 @@ func F__Z23ibb_xa_rollback_orderedP3THDPK5xid_tPPv(m *base.Module, l0 int32, l1 
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 765, 1))) = uint8(v28)
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 			if base.Ui32(int32(65)) <= base.Ui32(v32) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814674), int32(8704550), int32(635))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814656), int32(8704532), int32(635))
 				mBase = m.M
 				v123 = m.ExcPending
 				if v123 != 0 {
@@ -886,7 +886,7 @@ func F__Z23ibb_xa_rollback_orderedP3THDPK5xid_tPPv(m *base.Module, l0 int32, l1 
 				}
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814724), int32(8704550), int32(633))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814706), int32(8704532), int32(633))
 			mBase = m.M
 			v118 = m.ExcPending
 			if v118 != 0 {
@@ -1150,13 +1150,13 @@ func F__Z23prepare_select_for_nameP3THDPKcmP5TABLEP5FieldPi(m *base.Module, l0 i
 										} else {
 											if v53 != 0 {
 												v61 = m.G0
-												v63 = F_strlen(m, int32(8717050))
+												v63 = F_strlen(m, int32(8717032))
 												mBase = m.M
 												v64 = F__ZN4ItemC2EP3THD(m, v53, l0)
 												mBase = m.M
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283964)
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283084)
-												F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717050), v63, int32(18522012))
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283980)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283100)
+												F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717032), v63, int32(18522012))
 												mBase = m.M
 												v74 = m.ExcPending
 												if v74 != 0 {
@@ -1397,13 +1397,13 @@ func F__Z23prepare_select_for_nameP3THDPKcmP5TABLEP5FieldPi(m *base.Module, l0 i
 								} else {
 									if v53 != 0 {
 										v61 = m.G0
-										v63 = F_strlen(m, int32(8717050))
+										v63 = F_strlen(m, int32(8717032))
 										mBase = m.M
 										v64 = F__ZN4ItemC2EP3THD(m, v53, l0)
 										mBase = m.M
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283964)
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283084)
-										F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717050), v63, int32(18522012))
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283980)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283100)
+										F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717032), v63, int32(18522012))
 										mBase = m.M
 										v74 = m.ExcPending
 										if v74 != 0 {
@@ -1677,13 +1677,13 @@ func F__Z23prepare_select_for_nameP3THDPKcmP5TABLEP5FieldPi(m *base.Module, l0 i
 									} else {
 										if v53 != 0 {
 											v61 = m.G0
-											v63 = F_strlen(m, int32(8717050))
+											v63 = F_strlen(m, int32(8717032))
 											mBase = m.M
 											v64 = F__ZN4ItemC2EP3THD(m, v53, l0)
 											mBase = m.M
-											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283964)
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283084)
-											F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717050), v63, int32(18522012))
+											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283980)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283100)
+											F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717032), v63, int32(18522012))
 											mBase = m.M
 											v74 = m.ExcPending
 											if v74 != 0 {
@@ -1924,13 +1924,13 @@ func F__Z23prepare_select_for_nameP3THDPKcmP5TABLEP5FieldPi(m *base.Module, l0 i
 							} else {
 								if v53 != 0 {
 									v61 = m.G0
-									v63 = F_strlen(m, int32(8717050))
+									v63 = F_strlen(m, int32(8717032))
 									mBase = m.M
 									v64 = F__ZN4ItemC2EP3THD(m, v53, l0)
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283964)
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283084)
-									F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717050), v63, int32(18522012))
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 80, 4))) = int32(16283980)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v64)))) = int32(16283100)
+									F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v64+int32(28), int32(8717032), v63, int32(18522012))
 									mBase = m.M
 									v74 = m.ExcPending
 									if v74 != 0 {

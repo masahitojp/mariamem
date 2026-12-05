@@ -211,7 +211,7 @@ func F_dynamic_column_exists_internal(m *base.Module, l0 int32, l1 int32, l2 int
 		} else {
 			v31 = base.B2i32(base.Ui32(int32(3)) < base.Ui32(v27))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+48)) = v31
-			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31*int32(48))), 16215600, 4)))
+			v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31*int32(48))), 16215616, 4)))
 			if base.Ui32(v22) < base.Ui32(v35) {
 				v83 = v25
 				m.G0 = v15 + int32(80)

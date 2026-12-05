@@ -888,7 +888,7 @@ func F__ZNK26Type_handler_sys_refcursor16make_table_fieldEP11st_mem_rootPK25st_m
 	v7 = m.G0
 	v9 = v7 - int32(16)
 	m.G0 = v9
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(8782234)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = int32(8782216)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8519893)
 	F_my_error(m, int32(4079), int32(0), v9)
 	mBase = m.M

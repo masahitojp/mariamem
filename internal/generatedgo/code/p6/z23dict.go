@@ -1496,7 +1496,7 @@ L140:
 L141:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = v691
-	F_my_printf_error(m, int32(4185), int32(8645653), int32(64), v8+int32(-32))
+	F_my_printf_error(m, int32(4185), int32(8645635), int32(64), v8+int32(-32))
 	mBase = m.M
 	v701 = m.ExcPending
 	if v701 != 0 {
@@ -1556,7 +1556,7 @@ L152:
 L153:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v720
-	F_my_printf_error(m, int32(1877), int32(8847598), int32(64), v8+int32(-48))
+	F_my_printf_error(m, int32(1877), int32(8847580), int32(64), v8+int32(-48))
 	mBase = m.M
 	v728 = m.ExcPending
 	if v728 != 0 {
@@ -1865,7 +1865,7 @@ L212:
 L213:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v865
-	F_my_printf_error(m, int32(1877), int32(8847598), int32(64), v10)
+	F_my_printf_error(m, int32(1877), int32(8847580), int32(64), v10)
 	mBase = m.M
 	v871 = m.ExcPending
 	if v871 != 0 {

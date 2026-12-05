@@ -1165,7 +1165,7 @@ func F__Z12report_errorP5TABLEi(m *base.Module, l0 int32, l1 int32) int32 {
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 360, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v16
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = l1
-			F__Z15sql_print_errorPKcz(m, int32(8908904), v6)
+			F__Z15sql_print_errorPKcz(m, int32(8908886), v6)
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {

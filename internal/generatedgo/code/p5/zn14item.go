@@ -1667,7 +1667,7 @@ func F__ZN14Item_func_atan8val_realEv(m *base.Module, l0 int32) float64 {
 							v501 = v365
 							return v501
 						} else {
-							F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8780385))
+							F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8780367))
 							mBase = m.M
 							v373 = m.ExcPending
 							if v373 != 0 {

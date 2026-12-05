@@ -82,31 +82,31 @@ func F__Z22destroy_background_thdP3THD(m *base.Module, l0 int32) {
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7396, 4)))
 	v8 = F__my_thread_var(m)
 	mBase = m.M
-	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[953])))
+	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[952])))
 	F_set_mysys_var(m, v9)
 	mBase = m.M
 	F__Z15set_current_thdP3THD(m, l0)
 	mBase = m.M
 	v12 = F__my_thread_var(m)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[953]))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[952]))) = v12
 	v14 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10312, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 120, 8))) = v14
-	v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[953])))
+	v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[952])))
 	v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10320, 8)))
 	if v17 == int64(0) {
 		v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 128, 8)))
-		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1011]))) = v20
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1010]))) = v20
 		v24 = v16
 	} else {
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 128, 8))) = v17
-		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[953])))
+		v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[952])))
 		v24 = v23
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10328, 4))) = int32(0)
 	v27 = F___pthread_self_internal(m)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1013]))) = v27
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1012]))) = v27
 	v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521872, 0, 4)))
 	F_my_get_stack_bounds(m, l0+int32(5428), v24+int32(108), v34)
 	mBase = m.M
@@ -115,7 +115,7 @@ func F__Z22destroy_background_thdP3THD(m *base.Module, l0 int32) {
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+660)) = l0
 	} else {
 	}
-	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[953])))
+	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[952])))
 	F_thr_lock_info_init(m, l0+int32(5192), v40)
 	mBase = m.M
 	v45 = base.AtomicRmwAdd32(m, int32(0), int32(27397984), int32(1))
@@ -152,7 +152,7 @@ func F__Z22destroy_background_thdP3THD(m *base.Module, l0 int32) {
 				v84 = int32(18968600)
 				v86 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4)))
 				v88 = v86 - int32(1)
-				*(*int32)(unsafe.Add(mBase, _consts[1015])) = v88
+				*(*int32)(unsafe.Add(mBase, _consts[1014])) = v88
 				if v88 == int32(0) {
 					v93 = F_pthread_cond_signal(m, int32(18968856))
 					mBase = m.M

@@ -93,7 +93,7 @@ func F__ZN14sp_instr_cpush9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 int32,
 						v49 = v32
 						return v49
 					} else {
-						v42 = F__ZL22mysql_sql_stmt_executeP3THDRK13Lex_ident_sysPKcbP13select_resultPP18Server_side_cursor(m, l1, v19+int32(4836), int32(8756596), int32(1), v11+int32(32), v11+int32(72))
+						v42 = F__ZL22mysql_sql_stmt_executeP3THDRK13Lex_ident_sysPKcbP13select_resultPP18Server_side_cursor(m, l1, v19+int32(4836), int32(8756578), int32(1), v11+int32(32), v11+int32(72))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {

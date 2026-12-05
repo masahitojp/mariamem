@@ -206,10 +206,10 @@ func F__ZN14Sql_cmd_signal7executeEP3THD(m *base.Module, l0 int32, l1 int32) int
 		v113 = v106
 	}
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v91))+556)) = v113
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[830]))) = int64(0)
-	v117 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[401])))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[824]))) = int64(0)
+	v117 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[395])))
 	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v117)), 688, 4)))
-	v119 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[678])))
+	v119 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[672])))
 	F__ZN12Warning_info5clearEy(m, v118, v119)
 	mBase = m.M
 	v121 = m.ExcPending
@@ -346,9 +346,9 @@ func F__ZN14Sql_cmd_signal7executeEP3THD(m *base.Module, l0 int32, l1 int32) int
 						if base.Ui32(int32(1)) < base.Ui32(v130) {
 							v192 = v127
 						} else {
-							*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[830]))) = int64(0)
-							v135 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[401])))
-							v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[730])))
+							*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[824]))) = int64(0)
+							v135 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[395])))
+							v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[724])))
 							if v136 != 0 {
 								v138 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 564, 1))))
 								if v138 != 0 {

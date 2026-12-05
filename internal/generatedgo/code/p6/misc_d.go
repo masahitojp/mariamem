@@ -205,14 +205,14 @@ func F_DecodeAsymKeyPublic_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, 
 							if v33 <= int32(2058777634) {
 								switch v33 - int32(2025223203) {
 								case 0:
-									v55 = int32(15940108)
+									v55 = int32(15940124)
 									v57 = v55
 									v58 = int32(9)
 								case 1, 2, 3, 4:
 									v57 = v7
 									v58 = v7
 								case 5:
-									v55 = int32(15940117)
+									v55 = int32(15940133)
 									v57 = v55
 									v58 = int32(9)
 								default:
@@ -220,7 +220,7 @@ func F_DecodeAsymKeyPublic_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, 
 										v57 = v7
 										v58 = v7
 									} else {
-										v57 = int32(15940126)
+										v57 = int32(15940142)
 										v58 = int32(7)
 									}
 								}
@@ -230,7 +230,7 @@ func F_DecodeAsymKeyPublic_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, 
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 80, 1))) = uint8(v61)
 							} else {
 								if v33 == int32(2058777635) {
-									v55 = int32(15940136)
+									v55 = int32(15940152)
 									v57 = v55
 									v58 = int32(9)
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 68, 4))) = v58
@@ -239,7 +239,7 @@ func F_DecodeAsymKeyPublic_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, 
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 80, 1))) = uint8(v61)
 								} else {
 									if v33 == int32(2140104148) {
-										v57 = int32(15940133)
+										v57 = int32(15940149)
 										v58 = int32(3)
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 68, 4))) = v58
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+64)) = v57
@@ -259,7 +259,7 @@ func F_DecodeAsymKeyPublic_Assign(m *base.Module, l0 int32, l1 int32, l2 int32, 
 									}
 								}
 							}
-							v68 = F_GetASN_Items(m, int32(15940720), v14, int32(4), int32(1), l0, l1, l2)
+							v68 = F_GetASN_Items(m, int32(15940736), v14, int32(4), int32(1), l0, l1, l2)
 							mBase = m.M
 							v69 = int32(-140)
 							v70 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))

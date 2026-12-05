@@ -85,24 +85,24 @@ func F_thd_progress_next_stage(m *base.Module, l0 int32) {
 	var v22 int32
 	_ = v22
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 9964, 4)))
-	v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1006])))
+	v4 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1005])))
 	if v3 != v4 {
 		return
 	} else {
 		v7 = l0 + int32(5216)
 		v8 = F___pthread_mutex_lock(m, v7)
 		mBase = m.M
-		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1007]))) = int64(0)
-		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1008])))
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1006]))) = int64(0)
+		v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1007])))
 		v12 = int32(1)
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1008]))) = v11 + v12
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1007]))) = v11 + v12
 		v15 = F___pthread_mutex_unlock(m, v7)
 		mBase = m.M
-		v16 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1009]))))
+		v16 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1008]))))
 		if v16 != v12 {
 			return
 		} else {
-			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1010]))) = int64(0)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1009]))) = int64(0)
 			F__ZL17thd_send_progressP3THD(m, l0)
 			mBase = m.M
 			v22 = m.ExcPending

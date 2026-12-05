@@ -2107,7 +2107,7 @@ func F__ZN5fts_tC2EPK12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32,
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760012), int32(8702712), int32(4925))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759994), int32(8702694), int32(4925))
 		mBase = m.M
 		v67 = m.ExcPending
 		if v67 != 0 {
@@ -2362,7 +2362,7 @@ func F__ZN5log_t10close_fileEb(m *base.Module) {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929675)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929657)
 							v107 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v101, v96+int32(140))
 							mBase = m.M
 							v108 = m.ExcPending
@@ -2480,7 +2480,7 @@ func F__ZN5log_t10close_fileEb(m *base.Module) {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929675)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929657)
 								v107 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v101, v96+int32(140))
 								mBase = m.M
 								v108 = m.ExcPending
@@ -2596,7 +2596,7 @@ func F__ZN5log_t10close_fileEb(m *base.Module) {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929675)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929657)
 							v107 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v101, v96+int32(140))
 							mBase = m.M
 							v108 = m.ExcPending
@@ -2751,7 +2751,7 @@ func F__ZN5log_t10close_fileEb(m *base.Module) {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929675)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96)), 140, 4))) = int32(8929657)
 									v107 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v101, v96+int32(140))
 									mBase = m.M
 									v108 = m.ExcPending

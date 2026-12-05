@@ -482,6 +482,9 @@ func F__ZNSt3__26threadC2IZN7Manager4openERK5FrameEUlvE_JETnNS_9enable_ifIXntsr7
 //go:linkname F__ZZN7Manager4openERK5FrameENUlvE_D2Ev github.com/masahitojp/mariamem/internal/generatedgo/code/p7.F__ZZN7Manager4openERK5FrameENUlvE_D2Ev
 func F__ZZN7Manager4openERK5FrameENUlvE_D2Ev(m *base.Module, l0 int32)
 
+//go:linkname F__ZN7Manager22retirePeerOutputLockedEP7Session github.com/masahitojp/mariamem/internal/generatedgo/code/p1.F__ZN7Manager22retirePeerOutputLockedEP7Session
+func F__ZN7Manager22retirePeerOutputLockedEP7Session(m *base.Module, l0 int32, l1 int32)
+
 //go:linkname F__ZN7Manager5admitEP7Session github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZN7Manager5admitEP7Session
 func F__ZN7Manager5admitEP7Session(m *base.Module, l0 int32, l1 int32) int32
 

@@ -170,7 +170,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8418857), int32(8702712), int32(2142))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8418857), int32(8702694), int32(2142))
 		mBase = m.M
 		v72 = m.ExcPending
 		if v72 != 0 {

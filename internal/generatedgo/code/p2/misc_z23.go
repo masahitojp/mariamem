@@ -798,7 +798,7 @@ func F__Z23buf_unzip_LRU_add_blockP11buf_block_tm(m *base.Module, l0 int32, l1 i
 	_ = v53
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 172, 4)))
 	if v5 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895408), int32(8701809), int32(628))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895390), int32(8701791), int32(628))
 		mBase = m.M
 		v53 = m.ExcPending
 		if v53 != 0 {
@@ -811,7 +811,7 @@ func F__Z23buf_unzip_LRU_add_blockP11buf_block_tm(m *base.Module, l0 int32, l1 i
 	} else {
 		v8 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
 		if v8 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895408), int32(8701809), int32(628))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895390), int32(8701791), int32(628))
 			mBase = m.M
 			v53 = m.ExcPending
 			if v53 != 0 {
@@ -931,7 +931,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 		if v15 != 0 {
 			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 			if v16 != int32(1) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8781028), int32(8702357), int32(1004))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8781010), int32(8702339), int32(1004))
 				mBase = m.M
 				v82 = m.ExcPending
 				if v82 != 0 {
@@ -951,7 +951,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 					} else {
 						v23 = v21
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1428, 4))) = int32(8501047)
-						F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12394), l2)
+						F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699186), int32(12394), l2)
 						mBase = m.M
 						v29 = m.ExcPending
 						if v29 != 0 {
@@ -963,13 +963,13 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 							if v32 != 0 {
 								return int32(0)
 							} else {
-								F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v11, int32(8637301), v9)
+								F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v11, int32(8637283), v9)
 								mBase = m.M
 								v35 = m.ExcPending
 								if v35 != 0 {
 									return int32(0)
 								} else {
-									v37 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v11, int32(8803711))
+									v37 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v11, int32(8803693))
 									mBase = m.M
 									v38 = m.ExcPending
 									if v38 != 0 {
@@ -1031,7 +1031,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 				} else {
 					v23 = l0
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1428, 4))) = int32(8501047)
-					F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12394), l2)
+					F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699186), int32(12394), l2)
 					mBase = m.M
 					v29 = m.ExcPending
 					if v29 != 0 {
@@ -1043,13 +1043,13 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 						if v32 != 0 {
 							return int32(0)
 						} else {
-							F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v11, int32(8637301), v9)
+							F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v11, int32(8637283), v9)
 							mBase = m.M
 							v35 = m.ExcPending
 							if v35 != 0 {
 								return int32(0)
 							} else {
-								v37 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v11, int32(8803711))
+								v37 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l1, v11, int32(8803693))
 								mBase = m.M
 								v38 = m.ExcPending
 								if v38 != 0 {
@@ -1110,7 +1110,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 				}
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760426), int32(8702357), int32(1003))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760408), int32(8702339), int32(1003))
 			mBase = m.M
 			v77 = m.ExcPending
 			if v77 != 0 {
@@ -2265,7 +2265,7 @@ L12:
 	;
 	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v40
-	F__Z15sql_print_errorPKcz(m, int32(8839399), v10)
+	F__Z15sql_print_errorPKcz(m, int32(8839381), v10)
 	mBase = m.M
 	v44 = m.ExcPending
 	if v44 != 0 {

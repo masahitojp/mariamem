@@ -3636,7 +3636,7 @@ L203:
 	;
 	v866 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26))+480)) = uint8(v866)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259496)
 	v871 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v855))+28))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+476)) = v871
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+472)) = v871
@@ -3663,7 +3663,7 @@ L206:
 	v859 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v26))+480)) = uint8(v859)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v26))+472)) = int64(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259496)
 	v880 = v855
 	v882 = v859
 	goto L202
@@ -7629,7 +7629,7 @@ L725:
 	goto L726
 L726:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+468)) = int32(16259496)
 	if v913 != 0 {
 		goto L732
 	} else {

@@ -172,7 +172,7 @@ func F__ZN17Field_date_common13store_decimalEPK10my_decimal(m *base.Module, l0 i
 	m.G0 = v7
 	base.MemoryFill(m, v7+int32(40), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 552, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+36)) = int32(16060672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+36)) = int32(16060688)
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v17 != 0 {
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 32, 4)))
@@ -206,7 +206,7 @@ func F__ZN17Field_date_common13store_decimalEPK10my_decimal(m *base.Module, l0 i
 				} else {
 					v48 = int32(1265)
 				}
-				F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v48, v7+int32(36), int32(8623537))
+				F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v48, v7+int32(36), int32(8623519))
 				mBase = m.M
 				v53 = m.ExcPending
 				if v53 != 0 {
@@ -253,7 +253,7 @@ func F__ZN17Field_date_common13store_decimalEPK10my_decimal(m *base.Module, l0 i
 			if v72 != 0 {
 				return int32(0)
 			} else {
-				v76 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v68, v7+int32(36), int32(8623537))
+				v76 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v68, v7+int32(36), int32(8623519))
 				mBase = m.M
 				v77 = m.ExcPending
 				if v77 != 0 {
@@ -339,7 +339,7 @@ func F__ZN17Field_date_common5storeEd(m *base.Module, l0 int32, l1 float64) int3
 	m.G0 = v8
 	base.MemoryFill(m, v8+int32(40), int32(0), int32(516))
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 560, 8))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = int32(16060452)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = int32(16060468)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v20 != 0 {
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 32, 4)))
@@ -373,7 +373,7 @@ func F__ZN17Field_date_common5storeEd(m *base.Module, l0 int32, l1 float64) int3
 				} else {
 					v51 = int32(1265)
 				}
-				F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v51, v8+int32(40), int32(8623537))
+				F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v51, v8+int32(40), int32(8623519))
 				mBase = m.M
 				v56 = m.ExcPending
 				if v56 != 0 {
@@ -420,7 +420,7 @@ func F__ZN17Field_date_common5storeEd(m *base.Module, l0 int32, l1 float64) int3
 			if v75 != 0 {
 				return int32(0)
 			} else {
-				v79 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v71, v8+int32(40), int32(8623537))
+				v79 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, v71, v8+int32(40), int32(8623519))
 				mBase = m.M
 				v80 = m.ExcPending
 				if v80 != 0 {
@@ -478,7 +478,7 @@ func F__ZN17Field_new_decimal13save_in_fieldEP5Field(m *base.Module, l0 int32, l
 		return int32(0)
 	} else {
 		if v18&int32(30) != 0 {
-			v26 = F__Z25decimal_operation_resultsiPKcS0_(m, v18, int32(8953159), int32(8763149))
+			v26 = F__Z25decimal_operation_resultsiPKcS0_(m, v18, int32(8953178), int32(8763131))
 			mBase = m.M
 			v27 = m.ExcPending
 			if v27 != 0 {
@@ -1431,7 +1431,7 @@ L77:
 	;
 	v319 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v235)), 0, 4)))
 	v320 = int32(2)
-	v329 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v237<<(uint(v320)%32)+(v120^int32(-1))<<(uint(v320)%32)+int32(16037152))), 0, 4)))
+	v329 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v237<<(uint(v320)%32)+(v120^int32(-1))<<(uint(v320)%32)+int32(16037168))), 0, 4)))
 	v330 = base.I32_div_s(v319, v329)
 	v331 = int32(10)
 	v332 = base.I32_div_s(v330, v331)
@@ -1930,7 +1930,7 @@ L154:
 L155:
 	;
 	v627 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v577)), 0, 4)))
-	v632 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v624<<(uint(int32(2))%32)+int32(16037152))), 0, 4)))
+	v632 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v624<<(uint(int32(2))%32)+int32(16037168))), 0, 4)))
 	if v627 < v632 {
 		goto L154
 	} else {
@@ -1955,7 +1955,7 @@ L159:
 	goto L63
 L160:
 	;
-	v692 = F__Z25decimal_operation_resultsiPKcS0_(m, v687, int32(8953159), int32(8763149))
+	v692 = F__Z25decimal_operation_resultsiPKcS0_(m, v687, int32(8953178), int32(8763131))
 	mBase = m.M
 	v693 = m.ExcPending
 	if v693 != 0 {
@@ -2024,7 +2024,7 @@ L169:
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v696))+8)) = uint16(v711)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696))+4)) = v711
 	v722 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v696)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v696)), 28, 4))) = v713
 	v729, v729__h = 0x0, 0x0
@@ -2071,8 +2071,8 @@ L174:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v696))+16)) = int64(957777707015)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696))+12)) = int32(18522012)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v696)), 92, 4))) = int32(9)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696))+80)) = int32(16269568)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696)))) = int32(16268692)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696))+80)) = int32(16269584)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v696)))) = int32(16268708)
 	v775 = v696 + int32(104)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v696)), 100, 4))) = v775
 	v778 = v696 + int32(84)
@@ -2192,7 +2192,7 @@ func F__ZN17Field_new_decimal7val_intEv(m *base.Module, l0 int32) int64 {
 		return int64(0)
 	} else {
 		if v19&int32(30) != 0 {
-			v27 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8953159), int32(8763149))
+			v27 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8953178), int32(8763131))
 			mBase = m.M
 			v28 = m.ExcPending
 			if v28 != 0 {
@@ -2263,7 +2263,7 @@ func F__ZN17Field_new_decimal8val_uintEv(m *base.Module, l0 int32) int64 {
 		return int64(0)
 	} else {
 		if v18&int32(30) != 0 {
-			v26 = F__Z25decimal_operation_resultsiPKcS0_(m, v18, int32(8953159), int32(8763149))
+			v26 = F__Z25decimal_operation_resultsiPKcS0_(m, v18, int32(8953178), int32(8763131))
 			mBase = m.M
 			v27 = m.ExcPending
 			if v27 != 0 {

@@ -2279,7 +2279,7 @@ L11:
 	}
 L12:
 	;
-	v40 = F__ZN6String6appendEPKcm(m, l3, int32(8897824), int32(16))
+	v40 = F__ZN6String6appendEPKcm(m, l3, int32(8897806), int32(16))
 	mBase = m.M
 	v41 = m.ExcPending
 	if v41 != 0 {
@@ -2572,7 +2572,7 @@ L50:
 	v146 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148))
 	v147 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v146)), 116, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v135))+4)) = v147
-	v151 = F__ZN6String6appendEPKcm(m, l3, int32(8897497), int32(11))
+	v151 = F__ZN6String6appendEPKcm(m, l3, int32(8897479), int32(11))
 	mBase = m.M
 	v152 = m.ExcPending
 	if v152 != 0 {
@@ -2626,7 +2626,7 @@ L55:
 	}
 L56:
 	;
-	v160 = F__ZN6String6appendEPKcm(m, l3, int32(8930938), int32(2))
+	v160 = F__ZN6String6appendEPKcm(m, l3, int32(8930920), int32(2))
 	mBase = m.M
 	v161 = m.ExcPending
 	if v161 != 0 {
@@ -2890,7 +2890,7 @@ L89:
 	}
 L90:
 	;
-	v264 = F__ZN6String6appendEPKcm(m, l3, int32(8897802), int32(12))
+	v264 = F__ZN6String6appendEPKcm(m, l3, int32(8897784), int32(12))
 	mBase = m.M
 	v265 = m.ExcPending
 	if v265 != 0 {
@@ -3046,7 +3046,7 @@ L108:
 	goto L105
 L109:
 	;
-	v386 = F__ZN6String6appendEPKcm(m, l3, int32(8761950), int32(20))
+	v386 = F__ZN6String6appendEPKcm(m, l3, int32(8761932), int32(20))
 	mBase = m.M
 	v387 = m.ExcPending
 	if v387 != 0 {
@@ -3056,7 +3056,7 @@ L109:
 	}
 L110:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927749), int32(24))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927731), int32(24))
 	mBase = m.M
 	v383 = m.ExcPending
 	if v383 != 0 {
@@ -3066,7 +3066,7 @@ L110:
 	}
 L111:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927482), int32(25))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927464), int32(25))
 	mBase = m.M
 	v371 = m.ExcPending
 	if v371 != 0 {
@@ -3076,7 +3076,7 @@ L111:
 	}
 L112:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927527), int32(22))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927509), int32(22))
 	mBase = m.M
 	v359 = m.ExcPending
 	if v359 != 0 {
@@ -3086,7 +3086,7 @@ L112:
 	}
 L113:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927644), int32(23))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1204), l3, l4, int32(8927626), int32(23))
 	mBase = m.M
 	v353 = m.ExcPending
 	if v353 != 0 {
@@ -3099,7 +3099,7 @@ L114:
 	goto L108
 L115:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1212), l3, l4, int32(8927392), int32(4))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1212), l3, l4, int32(8927374), int32(4))
 	mBase = m.M
 	v365 = m.ExcPending
 	if v365 != 0 {
@@ -3112,7 +3112,7 @@ L116:
 	goto L108
 L117:
 	;
-	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1212), l3, l4, int32(8927922), int32(5))
+	F__ZNK18Vers_history_point5printEP6String15enum_query_typePKcm(m, l0+int32(1212), l3, l4, int32(8927904), int32(5))
 	mBase = m.M
 	v377 = m.ExcPending
 	if v377 != 0 {
@@ -3243,7 +3243,7 @@ L133:
 	}
 L134:
 	;
-	v473 = F__ZN6String6appendEPKcm(m, l3, int32(8897846), int32(2))
+	v473 = F__ZN6String6appendEPKcm(m, l3, int32(8897828), int32(2))
 	mBase = m.M
 	v474 = m.ExcPending
 	if v474 != 0 {
@@ -3253,7 +3253,7 @@ L134:
 	}
 L135:
 	;
-	v469 = F__ZN6String6appendEPKcm(m, l3, int32(8721282), int32(11))
+	v469 = F__ZN6String6appendEPKcm(m, l3, int32(8721264), int32(11))
 	mBase = m.M
 	v470 = m.ExcPending
 	if v470 != 0 {
@@ -3263,7 +3263,7 @@ L135:
 	}
 L136:
 	;
-	v465 = F__ZN6String6appendEPKcm(m, l3, int32(8721247), int32(9))
+	v465 = F__ZN6String6appendEPKcm(m, l3, int32(8721229), int32(9))
 	mBase = m.M
 	v466 = m.ExcPending
 	if v466 != 0 {
@@ -3273,7 +3273,7 @@ L136:
 	}
 L137:
 	;
-	v461 = F__ZN6String6appendEPKcm(m, l3, int32(8721257), int32(12))
+	v461 = F__ZN6String6appendEPKcm(m, l3, int32(8721239), int32(12))
 	mBase = m.M
 	v462 = m.ExcPending
 	if v462 != 0 {
@@ -3373,7 +3373,7 @@ L150:
 	goto L151
 L151:
 	;
-	v507 = *(*int32)(unsafe.Add(mBase, _consts[1308]))
+	v507 = *(*int32)(unsafe.Add(mBase, _consts[1307]))
 	v509 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16839396, 0, 4)))
 	v510 = F__ZN6String6appendEPKcm(m, l3, v507, v509)
 	mBase = m.M
@@ -3542,7 +3542,7 @@ func F__ZN10Table_stat22change_full_table_nameEPK25st_mysql_const_lex_stringS2_(
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3228, 4)))
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4)))
-		v18 = *(*int32)(unsafe.Add(mBase, _consts[261]))
+		v18 = *(*int32)(unsafe.Add(mBase, _consts[260]))
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 48, 4)))
 		v21 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32) int32)(m, v14, v15, v16, v18)

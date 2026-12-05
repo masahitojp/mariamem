@@ -1547,7 +1547,7 @@ L17:
 	goto L16
 L18:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8540121), int32(8703279), int32(3107))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8540103), int32(8703261), int32(3107))
 	mBase = m.M
 	v3424 = m.ExcPending
 	if v3424 != 0 {
@@ -1567,7 +1567,7 @@ L19:
 	}
 L20:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8540121), int32(8703279), int32(3052))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8540103), int32(8703261), int32(3052))
 	mBase = m.M
 	v3419 = m.ExcPending
 	if v3419 != 0 {
@@ -2008,7 +2008,7 @@ L76:
 	}
 L77:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v1115 = m.ExcPending
 	if v1115 != 0 {
@@ -2303,7 +2303,7 @@ L122:
 	goto L121
 L123:
 	;
-	v771 = *(*int32)(unsafe.Add(mBase, _consts[1021]))
+	v771 = *(*int32)(unsafe.Add(mBase, _consts[1017]))
 	if v737 == int32(0) {
 		goto L125
 	} else {
@@ -2477,7 +2477,7 @@ L148:
 	goto L149
 L149:
 	;
-	v912 = *(*int32)(unsafe.Add(mBase, _consts[1021]))
+	v912 = *(*int32)(unsafe.Add(mBase, _consts[1017]))
 	if v896 != 0 {
 		goto L151
 	} else {
@@ -4010,7 +4010,7 @@ L381:
 	goto L348
 L382:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v2255 = m.ExcPending
 	if v2255 != 0 {
@@ -6232,7 +6232,7 @@ L34:
 L35:
 	;
 	v123 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-	v124 = *(*int32)(unsafe.Add(mBase, _consts[1023]))
+	v124 = *(*int32)(unsafe.Add(mBase, _consts[1019]))
 	v125 = int32(1)
 	v129 = v124 & int32(2147483647)
 	if v129 != v125 {
@@ -6877,7 +6877,7 @@ L78:
 	goto L79
 L79:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704429), int32(5114))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704411), int32(5114))
 	mBase = m.M
 	v229 = m.ExcPending
 	if v229 != 0 {
@@ -6929,7 +6929,7 @@ L89:
 L90:
 	;
 	v243 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-	v244 = *(*int32)(unsafe.Add(mBase, _consts[1023]))
+	v244 = *(*int32)(unsafe.Add(mBase, _consts[1019]))
 	v245 = int32(1)
 	v249 = v244 & int32(2147483647)
 	if v249 != v245 {
@@ -7012,7 +7012,7 @@ L105:
 L106:
 	;
 	v291 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587584, 4, 4)))
-	v292 = *(*int32)(unsafe.Add(mBase, _consts[1023]))
+	v292 = *(*int32)(unsafe.Add(mBase, _consts[1019]))
 	v293 = int32(1)
 	v297 = v292 & int32(2147483647)
 	if v297 != v293 {
@@ -8162,7 +8162,7 @@ L75:
 	}
 L76:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771205), int32(8701644), int32(353))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771187), int32(8701626), int32(353))
 	mBase = m.M
 	v778 = m.ExcPending
 	if v778 != 0 {
@@ -8945,7 +8945,7 @@ func F__Z25schema_table_store_recordP3THDP5TABLE(m *base.Module, l0 int32, l1 in
 						v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 0, 8)))
 						v71 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 10648, 8)))
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v69)))) = v70 + (v62 - v71)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[908]))) = int32(0)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[904]))) = int32(0)
 					} else {
 					}
 					v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))))
@@ -9059,7 +9059,7 @@ func F__Z25schema_table_store_recordP3THDP5TABLE(m *base.Module, l0 int32, l1 in
 					v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 0, 8)))
 					v71 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 10648, 8)))
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v69)))) = v70 + (v62 - v71)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[908]))) = int32(0)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[904]))) = int32(0)
 				} else {
 				}
 				v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))))

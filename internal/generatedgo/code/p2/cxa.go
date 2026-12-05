@@ -256,7 +256,7 @@ func F___cxa_guard_release(m *base.Module, l0 int32) {
 					v62 = int32(0)
 				}
 				if v62 != 0 {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8626035)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8626017)
 					F___abort_message(m, int32(8441033), v6)
 					mBase = m.M
 					v77 = m.ExcPending
@@ -276,7 +276,7 @@ func F___cxa_guard_release(m *base.Module, l0 int32) {
 				return
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8626035)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8626017)
 			F___abort_message(m, int32(8419289), v6+int32(16))
 			mBase = m.M
 			v28 = m.ExcPending
@@ -300,7 +300,7 @@ func F___cxa_guard_release(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8626035)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 32, 4))) = int32(8626017)
 		F___abort_message(m, int32(8419316), v6+int32(32))
 		mBase = m.M
 		v72 = m.ExcPending
@@ -536,7 +536,7 @@ L22:
 	goto L18
 L23:
 	;
-	F___abort_message(m, int32(8894363), int32(0))
+	F___abort_message(m, int32(8894345), int32(0))
 	mBase = m.M
 	v66 = m.ExcPending
 	if v66 != 0 {

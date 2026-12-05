@@ -1285,7 +1285,7 @@ L75:
 L76:
 	;
 	v328 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v298))+20))
-	if v328 == int32(8865215) {
+	if v328 == int32(8865197) {
 		goto L77
 	} else {
 		goto L78
@@ -1301,7 +1301,7 @@ L77:
 L78:
 	;
 	v331 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+20))
-	if v331 == int32(8865215) {
+	if v331 == int32(8865197) {
 		goto L77
 	} else {
 		goto L79
@@ -1473,7 +1473,7 @@ L104:
 	;
 	v437 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+20))
 	v438 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+28))
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v429, int32(2), v437, v438, l6, int32(1), int32(8705004), int32(8259))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v429, int32(2), v437, v438, l6, int32(1), int32(8704986), int32(8259))
 	mBase = m.M
 	v443 = m.ExcPending
 	if v443 != 0 {

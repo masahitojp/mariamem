@@ -78,8 +78,8 @@ func F__Z11add_join_onP3THDP10TABLE_LISTP4Item(m *base.Module, l0 int32, l1 int3
 					} else {
 						v22 = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 168, 4))) = v22
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+128)) = int32(16252508)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20)))) = int32(16251608)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+128)) = int32(16252524)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20)))) = int32(16251624)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+160)) = int32(18586424)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+156)) = v22
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v20))+164)) = v20 + int32(160)
@@ -431,7 +431,7 @@ L12:
 	}
 L13:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8667116), int32(8702449), int32(119))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8667098), int32(8702431), int32(119))
 	mBase = m.M
 	v83 = m.ExcPending
 	if v83 != 0 {
@@ -482,7 +482,7 @@ L18:
 	}
 L19:
 	;
-	v249 = *(*int32)(unsafe.Add(mBase, _consts[1408]))
+	v249 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	v254 = F__Z10btr_createmP11fil_space_tyP12dict_index_tP5mtr_tP7dberr_t(m, v249, int64(1), int32(0), v14, v11+int32(732))
 	mBase = m.M
 	v255 = m.ExcPending
@@ -753,7 +753,7 @@ L58:
 	}
 L59:
 	;
-	v264 = *(*int32)(unsafe.Add(mBase, _consts[1408]))
+	v264 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	v269 = F__Z10btr_createmP11fil_space_tyP12dict_index_tP5mtr_tP7dberr_t(m, v264, int64(5), int32(0), v14, v11+int32(732))
 	mBase = m.M
 	v270 = m.ExcPending
@@ -782,7 +782,7 @@ L61:
 	}
 L62:
 	;
-	v279 = *(*int32)(unsafe.Add(mBase, _consts[1408]))
+	v279 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	v284 = F__Z10btr_createmP11fil_space_tyP12dict_index_tP5mtr_tP7dberr_t(m, v279, int64(2), int32(0), v14, v11+int32(732))
 	mBase = m.M
 	v285 = m.ExcPending
@@ -811,7 +811,7 @@ L64:
 	}
 L65:
 	;
-	v294 = *(*int32)(unsafe.Add(mBase, _consts[1408]))
+	v294 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	v299 = F__Z10btr_createmP11fil_space_tyP12dict_index_tP5mtr_tP7dberr_t(m, v294, int64(3), int32(0), v14, v11+int32(732))
 	mBase = m.M
 	v300 = m.ExcPending
@@ -840,7 +840,7 @@ L67:
 	}
 L68:
 	;
-	v309 = *(*int32)(unsafe.Add(mBase, _consts[1408]))
+	v309 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
 	v314 = F__Z10btr_createmP11fil_space_tyP12dict_index_tP5mtr_tP7dberr_t(m, v309, int64(4), int32(0), v14, v11+int32(732))
 	mBase = m.M
 	v315 = m.ExcPending
@@ -1083,7 +1083,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 					v36 = v35
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4))) = int32(0)
 					if v36 != 0 {
-						v71 = *(*int32)(unsafe.Add(mBase, _consts[1435]))
+						v71 = *(*int32)(unsafe.Add(mBase, _consts[1434]))
 						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 4, 4)))
 						v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 0, 4)))
 						v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 12, 4)))
@@ -1139,7 +1139,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 										}
 									}
 								} else {
-									v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+									v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 									v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 									mBase = m.M
 									v90 = m.ExcPending
@@ -1208,7 +1208,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 													}
 												}
 											} else {
-												v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+												v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 												v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 												mBase = m.M
 												v112 = m.ExcPending
@@ -1273,8 +1273,8 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 						}
 					} else {
 						v40 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, _consts[1558])) = uint8(v40)
-						F__Z17sql_print_warningPKcz(m, int32(8769264), v40)
+						*(*uint8)(unsafe.Add(mBase, _consts[1557])) = uint8(v40)
+						F__Z17sql_print_warningPKcz(m, int32(8769246), v40)
 						mBase = m.M
 						v45 = m.ExcPending
 						if v45 != 0 {
@@ -1353,7 +1353,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 													}
 												}
 											} else {
-												v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+												v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 												v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 												mBase = m.M
 												v90 = m.ExcPending
@@ -1422,7 +1422,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 																}
 															}
 														} else {
-															v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+															v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 															v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 															mBase = m.M
 															v112 = m.ExcPending
@@ -1484,7 +1484,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 												}
 											}
 										} else {
-											F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+											F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 											mBase = m.M
 											v69 = m.ExcPending
 											if v69 != 0 {
@@ -1527,7 +1527,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 												}
 											}
 										} else {
-											v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+											v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 											v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 											mBase = m.M
 											v90 = m.ExcPending
@@ -1596,7 +1596,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 															}
 														}
 													} else {
-														v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+														v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 														v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 														mBase = m.M
 														v112 = m.ExcPending
@@ -1658,7 +1658,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 											}
 										}
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 										mBase = m.M
 										v69 = m.ExcPending
 										if v69 != 0 {
@@ -1689,7 +1689,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 				v36 = v27
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 8, 4))) = int32(0)
 				if v36 != 0 {
-					v71 = *(*int32)(unsafe.Add(mBase, _consts[1435]))
+					v71 = *(*int32)(unsafe.Add(mBase, _consts[1434]))
 					v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 4, 4)))
 					v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 0, 4)))
 					v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 12, 4)))
@@ -1745,7 +1745,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 									}
 								}
 							} else {
-								v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+								v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 								v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 								mBase = m.M
 								v90 = m.ExcPending
@@ -1814,7 +1814,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 												}
 											}
 										} else {
-											v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+											v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 											v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 											mBase = m.M
 											v112 = m.ExcPending
@@ -1879,8 +1879,8 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 					}
 				} else {
 					v40 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, _consts[1558])) = uint8(v40)
-					F__Z17sql_print_warningPKcz(m, int32(8769264), v40)
+					*(*uint8)(unsafe.Add(mBase, _consts[1557])) = uint8(v40)
+					F__Z17sql_print_warningPKcz(m, int32(8769246), v40)
 					mBase = m.M
 					v45 = m.ExcPending
 					if v45 != 0 {
@@ -1959,7 +1959,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 												}
 											}
 										} else {
-											v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+											v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 											v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 											mBase = m.M
 											v90 = m.ExcPending
@@ -2028,7 +2028,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 															}
 														}
 													} else {
-														v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+														v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 														v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 														mBase = m.M
 														v112 = m.ExcPending
@@ -2090,7 +2090,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 											}
 										}
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 										mBase = m.M
 										v69 = m.ExcPending
 										if v69 != 0 {
@@ -2133,7 +2133,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 											}
 										}
 									} else {
-										v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+										v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 										v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 										mBase = m.M
 										v90 = m.ExcPending
@@ -2202,7 +2202,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 														}
 													}
 												} else {
-													v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+													v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 													v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 													mBase = m.M
 													v112 = m.ExcPending
@@ -2264,7 +2264,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 										}
 									}
 								} else {
-									F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+									F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 									mBase = m.M
 									v69 = m.ExcPending
 									if v69 != 0 {
@@ -2355,7 +2355,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 								}
 							}
 						} else {
-							v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+							v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 							v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 							mBase = m.M
 							v90 = m.ExcPending
@@ -2424,7 +2424,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 											}
 										}
 									} else {
-										v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+										v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 										v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 										mBase = m.M
 										v112 = m.ExcPending
@@ -2486,7 +2486,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 							}
 						}
 					} else {
-						F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+						F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 						mBase = m.M
 						v69 = m.ExcPending
 						if v69 != 0 {
@@ -2529,7 +2529,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 							}
 						}
 					} else {
-						v88 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
+						v88 = *(*int32)(unsafe.Add(mBase, _consts[1555]))
 						v89 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v85, v14)
 						mBase = m.M
 						v90 = m.ExcPending
@@ -2598,7 +2598,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 										}
 									}
 								} else {
-									v110 = *(*int32)(unsafe.Add(mBase, _consts[1557]))
+									v110 = *(*int32)(unsafe.Add(mBase, _consts[1556]))
 									v111 = F__ZN5tpool5cacheINS_5aiocbELb1EEC2Em(m, v107, v18)
 									mBase = m.M
 									v112 = m.ExcPending
@@ -2660,7 +2660,7 @@ func F__Z11os_aio_initv(m *base.Module) int32 {
 						}
 					}
 				} else {
-					F__Z15sql_print_errorPKcz(m, int32(8571947), int32(0))
+					F__Z15sql_print_errorPKcz(m, int32(8571929), int32(0))
 					mBase = m.M
 					v69 = m.ExcPending
 					if v69 != 0 {
@@ -2825,7 +2825,7 @@ func F__Z11tdc_iterateP3THDPFcPvS1_ES1_b(m *base.Module, l0 int32, l1 int32, l2 
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[988]))) = v16
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[987]))) = v16
 				v27 = v16
 				v28 = int32(3)
 				v29 = int32(65536)

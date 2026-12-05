@@ -176,7 +176,7 @@ func F__ma_check_print_info(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-	F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006024), l1, l2)
+	F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006040), l1, l2)
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {
@@ -4574,18 +4574,18 @@ func F__ma_reenable_logging_for_table(m *base.Module, l0 int32, l1 int32) int32 
 							v85 = v81*int32(1048800) + int32(20053408)
 							v86 = F___pthread_mutex_lock(m, v85)
 							mBase = m.M
-							v88 = int32(*(*uint8)(unsafe.Add(mBase, _consts[280])))
+							v88 = int32(*(*uint8)(unsafe.Add(mBase, _consts[274])))
 							if v88 != v81 {
 								v91 = v85
 								for {
 									v93 = F___pthread_mutex_unlock(m, v91)
 									mBase = m.M
 									v94 = int32(27395174)
-									v95 = int32(*(*uint8)(unsafe.Add(mBase, _consts[280])))
+									v95 = int32(*(*uint8)(unsafe.Add(mBase, _consts[274])))
 									v99 = v95*int32(1048800) + int32(20053408)
 									v100 = F___pthread_mutex_lock(m, v99)
 									mBase = m.M
-									v102 = int32(*(*uint8)(unsafe.Add(mBase, _consts[280])))
+									v102 = int32(*(*uint8)(unsafe.Add(mBase, _consts[274])))
 									if v95 != v102 {
 										v91 = v99
 										continue
@@ -5030,7 +5030,7 @@ func F__ma_set_fatal_error(m *base.Module, l0 int32, l1 int32) {
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v65
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = l1
-		F_my_printf_error(m, l1, int32(8905763), v28, v10)
+		F_my_printf_error(m, l1, int32(8905745), v28, v10)
 		mBase = m.M
 		v70 = m.ExcPending
 		if v70 != 0 {
@@ -5100,7 +5100,7 @@ func F__ma_set_fatal_error(m *base.Module, l0 int32, l1 int32) {
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v65
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = l1
-			F_my_printf_error(m, l1, int32(8905763), v28, v10)
+			F_my_printf_error(m, l1, int32(8905745), v28, v10)
 			mBase = m.M
 			v70 = m.ExcPending
 			if v70 != 0 {
@@ -5185,7 +5185,7 @@ func F__ma_set_fatal_error(m *base.Module, l0 int32, l1 int32) {
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v65
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = l1
-				F_my_printf_error(m, l1, int32(8905763), v28, v10)
+				F_my_printf_error(m, l1, int32(8905745), v28, v10)
 				mBase = m.M
 				v70 = m.ExcPending
 				if v70 != 0 {
@@ -9876,11 +9876,11 @@ func F_ma_crypt_index_pre_write_hook(m *base.Module, l0 int32) int32 {
 				v47 = int32(19001240)
 				v49 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 19001240, 0, 8)))
 				v53 = v49*int64(6364136223846793005) + int64(1)
-				*(*int64)(unsafe.Add(mBase, _consts[365])) = v53
+				*(*int64)(unsafe.Add(mBase, _consts[359])) = v53
 				v59 = int32(19001240)
-				v61 = *(*int64)(unsafe.Add(mBase, _consts[365]))
+				v61 = *(*int64)(unsafe.Add(mBase, _consts[359]))
 				v65 = v61*int64(6364136223846793005) + int64(1)
-				*(*int64)(unsafe.Add(mBase, _consts[365])) = v65
+				*(*int64)(unsafe.Add(mBase, _consts[359])) = v65
 				v69 = base.I32_wrap_i64(int64(base.Ui64(v65) >> (uint(int64(33)) % 64)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 3, 4))) = v69
 				v73 = base.I32_wrap_i64(int64(base.Ui64(v53)>>(uint(int64(33))%64))) + v69>>(uint(int32(31))%32)

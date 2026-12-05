@@ -79,7 +79,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 	} else {
 		if v19 != 0 {
 			if l1 != 0 {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751726)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751708)
 				F_my_error(m, int32(1491), int32(0), v10)
 				mBase = m.M
 				v65 = m.ExcPending
@@ -90,7 +90,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 					return
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751745)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751727)
 				F_my_error(m, int32(1491), int32(0), v10+int32(16))
 				mBase = m.M
 				v73 = m.ExcPending
@@ -105,7 +105,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 			v21 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 384, 1))))
 			if v21 != 0 {
 				if l1 != 0 {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751726)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751708)
 					F_my_error(m, int32(1491), int32(0), v10)
 					mBase = m.M
 					v65 = m.ExcPending
@@ -116,7 +116,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 						return
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751745)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751727)
 					F_my_error(m, int32(1491), int32(0), v10+int32(16))
 					mBase = m.M
 					v73 = m.ExcPending
@@ -131,7 +131,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 				v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 152, 4)))
 				if v22 == int32(0) {
 					if l1 != 0 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751726)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751708)
 						F_my_error(m, int32(1491), int32(0), v10)
 						mBase = m.M
 						v65 = m.ExcPending
@@ -142,7 +142,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 							return
 						}
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751745)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751727)
 						F_my_error(m, int32(1491), int32(0), v10+int32(16))
 						mBase = m.M
 						v73 = m.ExcPending
@@ -184,7 +184,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 						} else {
 							if v41 == int32(2) {
 								if l1 != 0 {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751726)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751708)
 									F_my_error(m, int32(1491), int32(0), v10)
 									mBase = m.M
 									v65 = m.ExcPending
@@ -195,7 +195,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 										return
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751745)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751727)
 									F_my_error(m, int32(1491), int32(0), v10+int32(16))
 									mBase = m.M
 									v73 = m.ExcPending
@@ -209,7 +209,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 							} else {
 								if base.B2i32(v29 == int32(2))&v34 != 0 {
 									if l1 != 0 {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751726)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8751708)
 										F_my_error(m, int32(1491), int32(0), v10)
 										mBase = m.M
 										v65 = m.ExcPending
@@ -220,7 +220,7 @@ func F__ZN14partition_info22report_part_expr_errorEb(m *base.Module, l0 int32, l
 											return
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751745)
+										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8751727)
 										F_my_error(m, int32(1491), int32(0), v10+int32(16))
 										mBase = m.M
 										v73 = m.ExcPending

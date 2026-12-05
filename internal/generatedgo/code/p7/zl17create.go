@@ -104,11 +104,11 @@ func F__ZL17create_func_roundP11my_xpath_stPP4Itemj(m *base.Module, l0 int32, l1
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 8))) = int64(957777707015)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+12)) = int32(18522012)
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 88, 8))) = int64(0)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+80)) = int32(16267728)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16266852)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+80)) = int32(16267744)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16266868)
 					v45 = int32(1)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+56)) = v45
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+52)) = int32(8826259)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+52)) = int32(8826241)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+4)) = v45
 				} else {
 				}

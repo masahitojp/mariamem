@@ -146,7 +146,7 @@ L6:
 L7:
 	;
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 44, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[149])) = v8
+	*(*int32)(unsafe.Add(mBase, _consts[150])) = v8
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(8))), 0, 4)))
 	goto L10
 L8:
@@ -173,7 +173,7 @@ L13:
 	return
 L14:
 	;
-	v21 = *(*int32)(unsafe.Add(mBase, _consts[149]))
+	v21 = *(*int32)(unsafe.Add(mBase, _consts[150]))
 	if v21 != 0 {
 		v6 = v21
 		goto L7
@@ -189,7 +189,7 @@ L16:
 	goto L18
 L17:
 	;
-	v34 = *(*int32)(unsafe.Add(mBase, _consts[148]))
+	v34 = *(*int32)(unsafe.Add(mBase, _consts[149]))
 	F_my_free(m, v34+int32(4))
 	mBase = m.M
 	v38 = m.ExcPending
@@ -206,6 +206,6 @@ L20:
 	goto L17
 L21:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[148])) = int32(0)
+	*(*int32)(unsafe.Add(mBase, _consts[149])) = int32(0)
 	goto L3
 }

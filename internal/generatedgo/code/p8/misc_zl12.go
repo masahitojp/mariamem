@@ -257,7 +257,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 												v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v166))+4))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 												v189 = int32(1)
-												F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
+												F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909161), v10+int32(16))
 												mBase = m.M
 												v196 = m.ExcPending
 												if v196 != 0 {
@@ -328,7 +328,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 														v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v166))+4))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 														v189 = int32(1)
-														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
+														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909161), v10+int32(16))
 														mBase = m.M
 														v196 = m.ExcPending
 														if v196 != 0 {
@@ -532,7 +532,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 														v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v166))+4))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 														v189 = int32(1)
-														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
+														F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909161), v10+int32(16))
 														mBase = m.M
 														v196 = m.ExcPending
 														if v196 != 0 {
@@ -610,7 +610,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 															v187 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v166))+4))
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = v187
 															v189 = int32(1)
-															F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909179), v10+int32(16))
+															F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, v189, int32(1105), int32(8909161), v10+int32(16))
 															mBase = m.M
 															v196 = m.ExcPending
 															if v196 != 0 {
@@ -640,7 +640,7 @@ func F__ZL12check_localeP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 int
 									base.MemoryFill(m, v87, int32(0), v89)
 									v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+4))
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+556)) = v91
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = int32(16060348)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+40)) = int32(16060364)
 									v95 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))+8))
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+560)) = v95
 									v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v76))))
@@ -984,7 +984,7 @@ L6:
 	;
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18561952, 0, 4)))
-	if base.B2i32(v16 != v18)&base.B2i32(v16 != int32(8660399)) != 0 {
+	if base.B2i32(v16 != v18)&base.B2i32(v16 != int32(8660381)) != 0 {
 		goto L3
 	} else {
 		goto L8
@@ -1436,7 +1436,7 @@ L1:
 L2:
 	;
 	v13 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, _consts[981])) = uint8(v13)
+	*(*uint8)(unsafe.Add(mBase, _consts[980])) = uint8(v13)
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27478416, 0, 4)))
 	v23 = v7 - (v16<<(uint(int32(2))%32)+int32(19))&int32(-16)
 	m.G0 = v23

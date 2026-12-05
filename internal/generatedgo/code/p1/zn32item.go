@@ -130,7 +130,7 @@ func F__ZN32Item_splocal_assoc_array_element9this_itemEv(m *base.Module, l0 int3
 		}
 	} else {
 		if v22 != 0 {
-			v27 = F___dynamic_cast(m, v22, int32(16280060), int32(16774084), int32(-2))
+			v27 = F___dynamic_cast(m, v22, int32(16280076), int32(16774084), int32(-2))
 			mBase = m.M
 			v28 = m.ExcPending
 			if v28 != 0 {

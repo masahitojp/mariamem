@@ -100,7 +100,7 @@ L8:
 L9:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(-1)
-	v31 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
+	v31 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22<<(uint(int32(1))%32)+int32(15930376))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v31
 	v39 = v6
 	goto L8
@@ -2184,43 +2184,43 @@ func F_wolfSSL_EC_curve_nid2nist(m *base.Module, l0 int32) int32 {
 	_ = v37
 	switch l0 - int32(708) {
 	case 0:
-		return int32(8821810)
+		return int32(8821792)
 	case 1:
-		v37 = int32(8821804)
+		v37 = int32(8821786)
 		return v37
 	case 2:
-		return int32(8818223)
+		return int32(8818205)
 	case 3:
-		return int32(8817521)
+		return int32(8817503)
 	case 4:
-		return int32(8814964)
+		return int32(8814946)
 	case 5:
-		return int32(8814958)
+		return int32(8814940)
 	case 6:
-		return int32(8812359)
+		return int32(8812341)
 	case 7:
-		return int32(8814547)
+		return int32(8814529)
 	case 8:
-		return int32(8819772)
+		return int32(8819754)
 	default:
 		switch l0 - int32(927) {
 		case 0:
-			return int32(8812365)
+			return int32(8812347)
 		case 1, 2, 3, 5:
 			return int32(0)
 		case 4:
-			return int32(8814553)
+			return int32(8814535)
 		case 6:
-			v37 = int32(8817869)
+			v37 = int32(8817851)
 			return v37
 		default:
 			switch l0 - int32(409) {
 			case 0:
-				return int32(8817515)
+				return int32(8817497)
 			default:
 				return int32(0)
 			case 6:
-				return int32(8812353)
+				return int32(8812335)
 			}
 		}
 	}

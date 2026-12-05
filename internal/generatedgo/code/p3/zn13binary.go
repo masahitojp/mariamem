@@ -152,7 +152,7 @@ func F__ZN13Binary_string5c_ptrEv(m *base.Module, l0 int32) int32 {
 	_ = v31
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	if v4 == int32(0) {
-		return int32(8953159)
+		return int32(8953178)
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 		v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 1))))

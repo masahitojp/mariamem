@@ -91,7 +91,7 @@ func F__ZN8DatafileD2Ev(m *base.Module, l0 int32) int32 {
 				mBase = m.M
 				return l0
 			} else {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705155), int32(156))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705137), int32(156))
 				mBase = m.M
 				v16 = m.ExcPending
 				if v16 != 0 {

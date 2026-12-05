@@ -264,7 +264,7 @@ func F__ZL13check_charsetP7sys_varP3THDP7set_var(m *base.Module, l0 int32, l1 in
 							base.MemoryFill(m, v53, int32(0), v55)
 							v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 4, 4)))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+556)) = v57
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+40)) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+40)) = int32(16060364)
 							v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 8, 4)))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+560)) = v61
 							v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v45))))

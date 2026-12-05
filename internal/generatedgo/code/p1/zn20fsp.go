@@ -246,7 +246,7 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 							}
 						}
 					} else {
-						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683869))
+						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683851))
 						mBase = m.M
 						v53 = m.ExcPending
 						if v53 != 0 {

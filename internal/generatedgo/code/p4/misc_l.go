@@ -143,7 +143,7 @@ func F___libc_sigaction(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v89 = int32(0)
 	v93 = base.AtomicRmwCmpxchg32(m, v89, int32(18773552), v89, int32(1))
 	if v93 == v89 {
-		F___wasi_callback_signal(m, int32(8578681))
+		F___wasi_callback_signal(m, int32(8578663))
 		mBase = m.M
 	} else {
 	}

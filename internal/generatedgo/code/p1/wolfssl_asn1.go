@@ -881,7 +881,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4))) = int32(61)
 						v43 = int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 40, 4))) = int32(15921811)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 40, 4))) = int32(15921827)
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v30))+32)) = int64(0)
 						v43 = v30
 					}
@@ -1085,7 +1085,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v292)), 0, 4))) = v332
 								v356 = v279*int64(31536000) + base.I64_extend_i32_s(v330*int32(24)+(base.I32_wrap_i64(v284>>(uint(int64(63))%64))+base.I32_wrap_i64(v281))*int32(97)+v331-v332)*int64(86400) + int64(946771200)
 							}
-							v361 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243<<(uint(int32(2))%32)+int32(15921824))), 0, 4)))
+							v361 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243<<(uint(int32(2))%32)+int32(15921840))), 0, 4)))
 							v364 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v215)), 12, 4)))
 							if v364 != 0 {
 								v365 = v361 + int32(86400)
@@ -1108,7 +1108,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 							v399 = int32(0)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 0, 4))) = v399
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(-52))), 0, 4))) = v399
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v398)), 0, 4))) = int32(15921811)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v398)), 0, 4))) = int32(15921827)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v394)), 0, 4))) = v399
 							v407 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 12, 4)))
 							v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 52, 4)))
@@ -1127,7 +1127,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 							v425 = int32(0)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v392)))) = v425
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(-52))), 0, 4))) = v425
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v398)))) = int32(15921811)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v398)))) = int32(15921827)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v394)))) = v425
 							v433 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(v198))+52)))
 							v434 = v372 + (v356 + base.I64_extend_i32_s(v368) + base.I64_extend_i32_s(v369-int32(1))*int64(86400) + v370*int64(3600) + v371*int64(60)) - (v419 + base.I64_extend_i32_s(v408)) + v433
@@ -1185,7 +1185,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 									for {
 										v546 = v531 + int32(1)
 										v547 = v532 - v536
-										v548 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v531+int32(15921800))), 0, 1))))
+										v548 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v531+int32(15921816))), 0, 1))))
 										if v548 <= v547 {
 											v531 = v546
 											v532 = v547
@@ -1423,7 +1423,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v292)), 0, 4))) = v332
 								v356 = v279*int64(31536000) + base.I64_extend_i32_s(v330*int32(24)+(base.I32_wrap_i64(v284>>(uint(int64(63))%64))+base.I32_wrap_i64(v281))*int32(97)+v331-v332)*int64(86400) + int64(946771200)
 							}
-							v361 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243<<(uint(int32(2))%32)+int32(15921824))), 0, 4)))
+							v361 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v243<<(uint(int32(2))%32)+int32(15921840))), 0, 4)))
 							v364 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v215)), 12, 4)))
 							if v364 != 0 {
 								v365 = v361 + int32(86400)
@@ -1446,7 +1446,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 							v399 = int32(0)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 0, 4))) = v399
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(-52))), 0, 4))) = v399
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v398)), 0, 4))) = int32(15921811)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v398)), 0, 4))) = int32(15921827)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v394)), 0, 4))) = v399
 							v407 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 12, 4)))
 							v408 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 52, 4)))
@@ -1465,7 +1465,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 							v425 = int32(0)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v392)))) = v425
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(-52))), 0, 4))) = v425
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v398)))) = int32(15921811)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v398)))) = int32(15921827)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v394)))) = v425
 							v433 = int64(*(*int32)(unsafe.Add(mBase, uint64(uint32(v198))+52)))
 							v434 = v372 + (v356 + base.I64_extend_i32_s(v368) + base.I64_extend_i32_s(v369-int32(1))*int64(86400) + v370*int64(3600) + v371*int64(60)) - (v419 + base.I64_extend_i32_s(v408)) + v433
@@ -1523,7 +1523,7 @@ func F_wolfSSL_ASN1_TIME_to_tm(m *base.Module, l0 int32, l1 int32) int32 {
 									for {
 										v546 = v531 + int32(1)
 										v547 = v532 - v536
-										v548 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v531+int32(15921800))), 0, 1))))
+										v548 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v531+int32(15921816))), 0, 1))))
 										if v548 <= v547 {
 											v531 = v546
 											v532 = v547

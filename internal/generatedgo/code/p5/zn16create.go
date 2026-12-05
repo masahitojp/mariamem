@@ -383,7 +383,7 @@ func F__ZN16Create_func_lpad13create_nativeEP3THDPK25st_mysql_const_lex_stringP4
 					v100 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 96, 4))) = v100
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+80)) = v100
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99)))) = int32(16279188)
 					v106 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v99))+68)))
 					v108 = v106 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v99))+68)) = uint16(v108)
@@ -2878,7 +2878,7 @@ L169:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v944))+12)) = int64(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+8)) = v961
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+4)) = v950
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16040584)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16040600)
 	v976 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 16786520, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v944)), 24, 8))) = v976
 	base.Simd_p_v128_store(m, v944, int32(40), v967, v967__h)
@@ -2896,10 +2896,10 @@ L169:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v944))+104)) = int64(4607182418800017408)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v944))+100)) = uint16(v961)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+36)) = v961
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+32)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+32)) = int32(8953178)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v944)), 140, 8))) = int64(1095216660481)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+136)) = int32(18521900)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16041176)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16041192)
 	v1015 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v966)), 8, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944))+144)) = v1015
 	v1017 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v966))))
@@ -2926,7 +2926,7 @@ L173:
 	;
 	v1026 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v944)), 148, 1))) = uint8(v1026)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16055836)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v944)))) = int32(16055852)
 	goto L168
 L174:
 	;

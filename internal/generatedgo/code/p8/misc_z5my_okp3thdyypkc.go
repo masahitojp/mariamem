@@ -52,9 +52,9 @@ func F__Z5my_okP3THDyyPKc(m *base.Module, l0 int32, l1 int64, l2 int64, l3 int32
 	} else {
 		v11 = v8
 	}
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1027]))) = v7 + v11
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1026]))) = v7 + v11
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16248, 4)))
-	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[937])))
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[936])))
 	if v15 != 0 {
 		v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 564, 1))))
 		if v16 != 0 {

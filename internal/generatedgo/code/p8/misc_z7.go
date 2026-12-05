@@ -41,7 +41,7 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 			if v11 != 0 {
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[924]))) = int32(0)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[923]))) = int32(0)
 				v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 				F__ZN15LEX_MASTER_INFO5resetEb(m, l0+int32(3576), base.B2i32(v16 == int32(60)))
 				mBase = m.M
@@ -69,7 +69,7 @@ func F__Z7lex_endP3LEX(m *base.Module, l0 int32) {
 		if v11 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[924]))) = int32(0)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[923]))) = int32(0)
 			v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 			F__ZN15LEX_MASTER_INFO5resetEb(m, l0+int32(3576), base.B2i32(v16 == int32(60)))
 			mBase = m.M

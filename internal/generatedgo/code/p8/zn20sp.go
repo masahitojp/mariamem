@@ -339,7 +339,7 @@ func F__ZN20sp_instr_jump_if_not9exec_coreEP3THDPj(m *base.Module, l0 int32, l1 
 	} else {
 		if v12 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = int32(2)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(8768960)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(8768942)
 			v23 = F__ZNK4Item26check_type_can_return_boolERK25st_mysql_const_lex_string(m, v12, v8+int32(8))
 			mBase = m.M
 			v24 = m.ExcPending

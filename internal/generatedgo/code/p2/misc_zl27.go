@@ -386,7 +386,7 @@ func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Modu
 	m.G0 = v17
 	if base.Ui32(int32(19)) < base.Ui32(l5) {
 		if base.Ui32(int32(3074)) <= base.Ui32(l8) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609064), int32(8704266), int32(115))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609046), int32(8704248), int32(115))
 			mBase = m.M
 			v96 = m.ExcPending
 			if v96 != 0 {
@@ -483,7 +483,7 @@ func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Modu
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771086), int32(8704266), int32(113))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771068), int32(8704248), int32(113))
 		mBase = m.M
 		v91 = m.ExcPending
 		if v91 != 0 {

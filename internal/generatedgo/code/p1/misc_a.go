@@ -29,8 +29,8 @@ func F___abort_message(m *base.Module, l0 int32, l1 int32) {
 	v5 = m.G0
 	v7 = v5 - int32(16)
 	m.G0 = v7
-	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-	v14 = F_fwrite(m, int32(8929148), int32(11), int32(1), v13)
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v14 = F_fwrite(m, int32(8929130), int32(11), int32(1), v13)
 	mBase = m.M
 	v15 = m.ExcPending
 	if v15 != 0 {

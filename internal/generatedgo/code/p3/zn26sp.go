@@ -32,7 +32,7 @@ func F__ZN26sp_instr_set_trigger_field5printEP6String(m *base.Module, l0 int32, 
 	_ = v21
 	var v23 int32
 	_ = v23
-	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8926196), int32(18))
+	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8926178), int32(18))
 	mBase = m.M
 	v7 = m.ExcPending
 	if v7 != 0 {
@@ -47,7 +47,7 @@ func F__ZN26sp_instr_set_trigger_field5printEP6String(m *base.Module, l0 int32, 
 		if v13 != 0 {
 			return
 		} else {
-			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8802681), int32(2))
+			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8802663), int32(2))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {

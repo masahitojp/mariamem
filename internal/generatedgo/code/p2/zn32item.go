@@ -1647,7 +1647,7 @@ func F__ZN32Item_splocal_assoc_array_element10fix_fieldsEP3THDPP4Item(m *base.Mo
 							if v53 != 0 {
 								return int32(0)
 							} else {
-								v57 = F___dynamic_cast(m, v52, int32(16280060), int32(16774084), int32(-2))
+								v57 = F___dynamic_cast(m, v52, int32(16280076), int32(16774084), int32(-2))
 								mBase = m.M
 								v58 = m.ExcPending
 								if v58 != 0 {
@@ -1735,7 +1735,7 @@ func F__ZN32Item_splocal_assoc_array_element10fix_fieldsEP3THDPP4Item(m *base.Mo
 					if v53 != 0 {
 						return int32(0)
 					} else {
-						v57 = F___dynamic_cast(m, v52, int32(16280060), int32(16774084), int32(-2))
+						v57 = F___dynamic_cast(m, v52, int32(16280076), int32(16774084), int32(-2))
 						mBase = m.M
 						v58 = m.ExcPending
 						if v58 != 0 {

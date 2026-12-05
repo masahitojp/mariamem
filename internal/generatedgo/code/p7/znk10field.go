@@ -53,7 +53,7 @@ func F__ZNK10Field_blob12type_handlerEv(m *base.Module, l0 int32) int32 {
 		} else {
 			v19 = v7 - int32(1)
 			if base.Ui32(v19) <= base.Ui32(int32(2)) {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19<<(uint(int32(2))%32))), 16062984, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19<<(uint(int32(2))%32))), 16063000, 4)))
 				v26 = v24
 			} else {
 				v26 = int32(18770124)

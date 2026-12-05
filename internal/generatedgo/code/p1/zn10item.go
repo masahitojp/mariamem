@@ -62,7 +62,7 @@ func F__ZN10Item_cache19create_tmp_field_exEP11st_mem_rootP5TABLEP13Tmp_field_sr
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v20
 			v26 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 2))))
 			if v26&int32(1) != 0 {
-				v29 = int32(8953159)
+				v29 = int32(8953178)
 			} else {
 				v29 = v20
 			}
@@ -872,7 +872,7 @@ func F__ZN10Item_field21load_data_set_no_dataEP3THDPK15Load_data_param(m *base.M
 	} else {
 		if v13 == int32(0) {
 			v19 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10072, 8)))
-			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[396]))) = v19 + int64(1)
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[397]))) = v19 + int64(1)
 			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+2516))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4)))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 1044, 4)))
@@ -1101,7 +1101,7 @@ func F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field(m *base.Module, 
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v21)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v21
 	v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v19
 	v35, v35__h = 0x0, 0x0
@@ -1136,7 +1136,7 @@ func F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field(m *base.Module, 
 	}
 	v70 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = v70
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16261360)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16261376)
 	v74 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+68)))
 	v76 = v74 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+68)) = uint16(v76)
@@ -1161,8 +1161,8 @@ func F__ZN10Item_fieldC2EP3THDP23Name_resolution_contextP5Field(m *base.Module, 
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+168)) = uint8(v70)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+160)) = v92
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+156)) = v70
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148)) = int32(16266812)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16265924)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148)) = int32(16266828)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16265940)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v95
 	v109 = base.I32_wrap_i64(v85)
 	if v109 != 0 {

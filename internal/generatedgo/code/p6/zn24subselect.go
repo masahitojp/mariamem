@@ -36,7 +36,7 @@ func F__ZN24subselect_hash_sj_engine5printEP6String15enum_query_type(m *base.Mod
 	_ = v25
 	var v26 int32
 	_ = v26
-	v7 = F__ZN6String6appendEPKcm(m, l1, int32(8897824), int32(16))
+	v7 = F__ZN6String6appendEPKcm(m, l1, int32(8897806), int32(16))
 	mBase = m.M
 	v8 = m.ExcPending
 	if v8 != 0 {
@@ -51,7 +51,7 @@ func F__ZN24subselect_hash_sj_engine5printEP6String15enum_query_type(m *base.Mod
 		if v13 != 0 {
 			return
 		} else {
-			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8930936), int32(4))
+			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8930918), int32(4))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {
@@ -70,7 +70,7 @@ func F__ZN24subselect_hash_sj_engine5printEP6String15enum_query_type(m *base.Mod
 						return
 					}
 				} else {
-					v25 = F__ZN6String6appendEPKcm(m, l1, int32(8801158), int32(35))
+					v25 = F__ZN6String6appendEPKcm(m, l1, int32(8801140), int32(35))
 					mBase = m.M
 					v26 = m.ExcPending
 					if v26 != 0 {

@@ -69,7 +69,7 @@ func F__ZN5trx_t15rollback_finishEv(m *base.Module, l0 int32) int32 {
 		}
 	} else {
 		if v8 != int32(12) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790119), int32(8704175), int32(74))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790101), int32(8704157), int32(74))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {
@@ -93,7 +93,7 @@ func F__ZN5trx_t15rollback_finishEv(m *base.Module, l0 int32) int32 {
 		} else {
 			v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27746559, 0, 1))))
 			if v19 == int32(1) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8498345), int32(8704175), int32(76))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8498345), int32(8704157), int32(76))
 				mBase = m.M
 				v26 = m.ExcPending
 				if v26 != 0 {
@@ -336,7 +336,7 @@ func F__ZN5trx_t21drop_table_statisticsERK12table_name_t(m *base.Module, l0 int3
 	v7 = v5 - int32(416)
 	m.G0 = v7
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	v11 = F_strstr(m, v9, int32(8707852))
+	v11 = F_strstr(m, v9, int32(8707834))
 	mBase = m.M
 	if v11 != 0 {
 		v98 = v3
