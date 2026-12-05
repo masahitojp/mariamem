@@ -440,7 +440,10 @@ impact on the reader, not by subsystem:
 
 Omit empty sections. If an internal change also affects users, describe its
 observable effect once in the user-facing section. Keep installation or asset
-information separate when needed; do not reformat published notes retroactively.
+information separate when needed. See the [v0.7.1 worked example](../release/NOTES-v0.7.1.md)
+for the distinction between a new Snapshot option, cancellation fixes and
+internal wire changes. Leave the original [published release](https://github.com/masahitojp/mariamem/releases/tag/v0.7.1)
+and other historical notes unchanged.
 
 Reconcile README and all current Python/Go/Live/Django/preparation/dump/Node
 guides, including example READMEs. Update package installation examples to the
