@@ -134,9 +134,8 @@ compression mode. The [native-wire handshake probe](https://github.com/masahitoj
 also observed `CLIENT_DEPRECATE_EOF` in the server greeting. An advertised flag
 is not an acceptance result for every client path.
 
-The [v0.6.0 wire contract](decisions/go-wire-contract-v0.6.0.md) records the old
-Go wire scope, not a capability list for native wire. Do not infer support
-from upstream dispatch alone. In particular, alternative authentication,
+A command that MariaDB recognizes is not necessarily supported by mariamem's
+local test endpoint. In particular, alternative authentication,
 session reset (`COM_RESET_CONNECTION`), user changes, administrative commands,
 and binlog/replication streaming are not promised by this local test profile.
 [Packet and pipelining limits](mysql-protocol.md) still apply; native wire does

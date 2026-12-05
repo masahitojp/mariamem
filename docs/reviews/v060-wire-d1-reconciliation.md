@@ -18,7 +18,7 @@ not proof that D1 is impossible or necessarily expensive.
 The Human adopted the original English sentence, with the exact accepted set,
 remaining-path OUT dispositions, bounded reopening trigger, canonical location
 and Release-CI evidence limit now fixed in
-[docs/decisions/go-wire-contract-v0.6.0.md](../decisions/go-wire-contract-v0.6.0.md).
+[legacy Go wire decision](../decisions/legacy-go-wire-scope.md).
 That decision is authoritative; the weaker Japanese conversational summary is
 not the approval text. Native/guest and declared-client-path anchors remain
 distinct and do not assert paired native comparison for G1/EP1/EG1. Uncaptured

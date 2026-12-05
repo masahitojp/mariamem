@@ -59,7 +59,7 @@ LOCAL INFILE, administrative commands, binlog/replication, COM_RESET_CONNECTION,
 server-side cursors, packet continuation and capacity increases remain outside
 the declared profile. Live Reset is not COM_RESET_CONNECTION. A concrete required
 sequence or discrepancy reopens a bounded probe. Release CI adds no wire coverage.
-See [the exact wire contract](../docs/decisions/go-wire-contract-v0.6.0.md).
+See [the exact wire contract](../docs/decisions/legacy-go-wire-scope.md).
 
 ## Compatibility and accepted limitations
 

@@ -1,8 +1,14 @@
-# v0.6.0 wire-contract completion basis
+# What the retired Go wire handler supported
 
-**Historical scope:** This decision describes the v0.6 Go wire implementation.
-For v0.7.1 and later, use the [native-wire compatibility guide](../compatibility.md#wire-scope),
-not the command and capability list below.
+For the endpoint you use today, see the [current wire compatibility guide](../compatibility.md#wire-scope).
+
+mariamem used to handle MySQL client commands in Go. This decision records
+which commands the project agreed to support and what evidence it required.
+A driver passing its tests did not prove that every command worked. MariaDB
+now handles the protocol, so the list below is a historical record, not a
+checklist for choosing a driver today.
+
+## Original release decision
 
 **Subsequent disposition (2026-11-05):** The adopted 0.6.0 scope below remains the baseline. Later releases add
 placeholder credentials (0.6.1), prepared-driver fixes and bounded pipelining
