@@ -154,7 +154,7 @@ For a platform/artifact mismatch, reinstall the matching wheel rather than
 combining files from releases. `start(host_binary=...)` is a development override.
 
 Current internal architecture and technical limits belong in
-[architecture](v04-generated-go-architecture.md); published historical
+[architecture](architecture.md); published historical
 measurements are [evidence](../benchmarks/v043-characterization.md), not a
 performance promise.
 

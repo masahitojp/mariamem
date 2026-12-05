@@ -8,6 +8,21 @@ each test an independent database from that initial state.
 
 Version documented here: Python `0.7.1` / Go `v0.7.1` ([release notes](release/NOTES-v0.7.1.md)).
 
+## Before using mariamem
+
+**If you use MySQL in production, match your test database's `sql_mode` to
+production.** Run `SELECT @@SESSION.sql_mode` on a connection opened by your
+production application. On `main`, set the supported modes when starting
+mariamem: [Go](docs/go.md#startup-sql_mode) or [Python/pytest](docs/python-reference.md#startup-sql_mode).
+The published v0.7.1 packages do not have this startup option.
+
+For example, MySQL 8.0 enables `ONLY_FULL_GROUP_BY` by default; mariamem uses
+MariaDB's default, which omits it. `SELECT name FROM users GROUP BY country`
+can therefore pass in tests but fail in production: if several users can share
+a country, the query does not say which name to return. Matching modes helps
+catch this difference, but does not guarantee MySQL compatibility. See
+[SQL mode limits](docs/compatibility.md#startup-sql_mode-limits).
+
 ## Installation
 
 Release CI runs the Go backend on macOS (arm64), Linux (x86_64 and arm64),
@@ -138,7 +153,7 @@ before acquiring more and choose worker counts for your memory budget. See
 [Python limits](docs/python-reference.md) or [Go limits](docs/go-reference.md),
 including failure paths that require a fresh lineage.
 
-[Documentation](docs/README.md) · [Current architecture](docs/v04-generated-go-architecture.md) ·
+[Documentation](docs/README.md) · [Current architecture](docs/architecture.md) ·
 [Project status](docs/project-status.md) · [History](docs/history/README.md).
 
 <details>

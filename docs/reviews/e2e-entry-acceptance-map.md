@@ -42,7 +42,7 @@ executable source identity and still require protected PR checks.
 
 Detailed retained-baseline1/2/3, peak RSS/FD/session/temp census, resource guards
 and tuning remain deferred to shared v0.7.x by the
-[existing sequencing decision](../decisions/e2e-v060-work-sequencing.md).
+[existing sequencing decision](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/decisions/e2e-v060-work-sequencing.md).
 They are unmeasured, not PASS, and not v0.6.0 blockers. Observed cleanup or
 isolation defects would still block acceptance.
 

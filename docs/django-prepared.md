@@ -1,12 +1,9 @@
 # Prepared Django tests
 
-This opt-in entry, deferred startup, routing exclusion, local pytest-xdist
-workers and Django 5.2/6.0/6.1 support shipped in 0.6.1. Use the
-[published platform wheel](../README.md#installation).
-Release CI checks installed-wheel serial/xdist profiles on both supported OSes
-with Python 3.11/3.14; see [current release evidence](project-status.md#current-published-release).
-The [standard-runner recipe](django-testing.md) remains available when Django
-should own ordinary rollback/flush isolation.
+Use the [published platform wheel](../README.md#installation) with Django
+5.2, 6.0 or 6.1. Choose the [standard runner](django-testing.md) instead if
+Django should own ordinary rollback/flush isolation. See [release evidence](project-status.md#current-published-release)
+for the tested serial and local pytest-xdist profiles.
 
 Use this entry when every test must start from the same migrated schema and
 seed, including after committed writes, DDL or an ordinary test failure. A run

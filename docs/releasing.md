@@ -1,10 +1,9 @@
 # Releasing mariamem
 
-This guide covers `v0.7.1`; the Python version is `0.7.1`.
-Its [versioned notes](../release/NOTES-v0.7.1.md) describe shipped scope and
-limitations; [Project status](project-status.md#current-published-release)
-links the exact release and its acceptance. The procedure below applies to
-the next human-selected candidate; preparation alone is not qualification.
+Use this procedure for the next human-selected release candidate. Preparing a
+candidate neither qualifies it nor authorizes publication. For what is already
+published, see the [release notes](../release/NOTES-v0.7.1.md) for `v0.7.1`
+(Python `0.7.1`) and [its acceptance record](project-status.md#current-published-release).
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
 
@@ -173,7 +172,7 @@ The Go module and corresponding-source archive retain repository and historical 
 and notices. Only the external Wasmer engine archive is excluded from the normal
 corresponding-source input set; guest/sysroot/runtime/header/converter sources
 remain. Original library texts are checked against pinned source archives.
-See [artifact license inventory](v04-license-inventory.md). Changed packaging/
+See the [distribution license manifest](../release/distribution-licenses.json) and the [original artifact audit](v04-license-inventory.md). Changed packaging/
 notice bytes require new exact-SHA verification; previous READY is not reused.
 
 WASM is a **build intermediate**, not the normal runtime format:
@@ -426,6 +425,25 @@ tracked `release/NOTES-vX.Y.Z.md` (or prerelease equivalent). The versioned file
 is the input to `scripts/release_prepare.py`; there is no separate unreleased
 staging file. Keep the versioned notes and original source-bound receipts as
 history.
+
+For new notes, start with `# mariamem <tag>`, then organize changes by their
+impact on the reader, not by subsystem:
+
+- **`## New features`** — what users can do that they could not do before.
+  For example, a startup `sql_mode` option belongs here, with a link to its usage.
+- **`## Fixes and compatibility`** — when relevant, describe observable fixes,
+  changed defaults, breaking changes and any action needed to upgrade. A leak
+  fixed across repeated Start/Close cycles is a fix, not a new feature.
+- **`## Internal changes`** — changes to implementation, tooling, CI or
+  maintenance that require no change from users. For example, improved symbol
+  names in generated Go belong here, not under new features.
+
+Omit empty sections. If an internal change also affects users, describe its
+observable effect once in the user-facing section. Keep installation or asset
+information separate when needed. See the [v0.7.1 worked example](../release/NOTES-v0.7.1.md)
+for the distinction between a new Snapshot option, cancellation fixes and
+internal wire changes. Leave the original [published release](https://github.com/masahitojp/mariamem/releases/tag/v0.7.1)
+and other historical notes unchanged.
 
 Reconcile README and all current Python/Go/Live/Django/preparation/dump/Node
 guides, including example READMEs. Update package installation examples to the

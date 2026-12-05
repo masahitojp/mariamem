@@ -31,7 +31,7 @@ a failing declared-profile control would reverse this recommendation.
 
 The review inputs and decision to request were reconstructed from #18,
 [the pre-code authorization](../decisions/e2e-entry-implementation.md),
-[current sequencing](../decisions/e2e-v060-work-sequencing.md) and
+[sequencing for that release](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/decisions/e2e-v060-work-sequencing.md) and
 [the accepted E2E hook contract](v06x-e2e-entry-contract.md). This is the fixed
 v0.6.0 exit after the Human's shared v0.7.x resource deferral, not the superseded
 full resource campaign.

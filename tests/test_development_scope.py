@@ -479,11 +479,7 @@ def test_issue253_plan_verifies_v047_deletions_against_archive_blobs(monkeypatch
     git('add', '.')
     git('commit', '-qm', 'add archived evidence')
     base = git('rev-parse', 'HEAD')
-    blob_sha = git('rev-parse', 'HEAD:benchmarks/v047-upstream-evidence/product/sample.json')
-
-    monkeypatch.setattr(scope, 'v047_archive_blobs', lambda _r: {
-        'benchmarks/v047-upstream-evidence/product/sample.json': blob_sha,
-    })
+    monkeypatch.setattr(scope, 'V047_ARCHIVE_COMMIT', base)
 
     # Deleting exact matching archived blob -> lightweight docs + v047 check
     git('rm', '-q', 'benchmarks/v047-upstream-evidence/product/sample.json')
@@ -515,6 +511,40 @@ def test_issue253_plan_verifies_v047_deletions_against_archive_blobs(monkeypatch
     git('commit', '-qm', 'rename archived evidence')
     mv_plan = scope.plan(root, git('rev-parse', 'HEAD'), base)
     assert mv_plan['check_scope'] == 'full' and mv_plan['integration']
+
+
+def test_retired_review_cleanup_is_deletion_and_blob_specific(git_repo, monkeypatch):
+    root, git, _ = git_repo
+    retired = Path('docs/reviews/v06x-prepared-p2-matrix-evidence/data.json')
+    protected = Path('docs/reviews/v06x-prepared-p5-pass-evidence/data.json')
+    for path in (retired, protected):
+        (root / path).parent.mkdir(parents=True)
+        (root / path).write_text('original')
+    git('add', '.')
+    git('commit', '-qm', 'archive')
+    archive = git('rev-parse', 'HEAD')
+    monkeypatch.setattr(scope, 'REVIEW_ARCHIVE_COMMIT', archive)
+
+    def commit_plan(base):
+        git('add', '-A')
+        git('commit', '-qm', 'change')
+        return scope.plan(root, git('rev-parse', 'HEAD'), base)
+
+    (root / retired).unlink()
+    (root / 'release').mkdir()
+    for name in ('NOTES-v0.5.3.md', 'NOTES-v0.6.0.md'):
+        (root / 'release' / name).write_text('Historical notes, not packaging inputs.')
+    docs = commit_plan(archive)
+    assert docs['check_scope'] == 'docs' and not docs['integration'] and not docs['linux_wheel']
+    assert not docs['check_v047_evidence']
+    (root / protected).unlink()
+    assert commit_plan(archive)['integration']  # retained acceptance receipt in a mixed diff
+    git('checkout', '-q', archive)
+    (root / retired).write_text('new contents')
+    assert commit_plan(archive)['integration']
+    changed = git('rev-parse', 'HEAD')
+    (root / retired).unlink()
+    assert commit_plan(changed)['integration']  # same path, different preimage
 
 
 def test_issue253_real_pr252_plan_uses_lightweight_docs():

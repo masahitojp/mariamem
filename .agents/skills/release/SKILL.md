@@ -36,9 +36,11 @@ runtime qualification; local preparation does not require a Go build.
    `docs/go.md`, `docs/python.md`, and the intro of `docs/releasing.md`;
    preserve historical records/evidence. Existing `check_version.py` owns checks.
 3. Prepare tracked `release/NOTES-<stage>.<serial>.md` for prereleases or
-   `release/NOTES-vX.Y.Z.md` for stable releases, matching the project style
-   in `release/NOTES-alpha.4.md`, with a heading containing the exact requested
-   tag. Summarize actual changes; do not invent product/performance claims.
+   `release/NOTES-vX.Y.Z.md` for stable releases, with a heading containing the
+   exact requested tag. Follow the [release-note format](../../../docs/releasing.md#release-notes-and-usage-reconciliation):
+   put new features first, describe fixes and compatibility separately when
+   relevant, and keep internal changes out of the feature list. Omit empty
+   sections. Summarize actual changes; do not invent product/performance claims.
 4. Run `<venv>/bin/python scripts/release_prepare.py submit <version>`. It restricts the
    diff to preparation files, invokes the focused `release_preparation_checks.py`
    without local Go compilation or runtime qualification, and commits that

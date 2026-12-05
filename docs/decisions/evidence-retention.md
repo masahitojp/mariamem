@@ -21,6 +21,12 @@ old context, not a promise to rerun that source or a new PASS at current HEAD.
 Product release assets and legally required provenance/license inputs are outside
 this cleanup.
 
+Name guides and ADRs for the question they answer, not the release that first
+needed them. Lead with the decision and whether it applies now. Keep version
+numbers where they identify an installation requirement, affected client,
+release artifact or measured source. A release note is about a release; a
+current architecture guide is not.
+
 ## What remains
 
 - Active oracles belong in `tests/fixtures/` or their maintained tooling owner,

@@ -1,11 +1,8 @@
-# Owned E2E entry
+# Reuse a browser or HTTP application across isolated tests
 
-The bounded Python BrowserEntry and Go NewHTTP entries are supported since
-0.6.0; these repository examples show their fixed EP1/EG1 profiles. The
-[decision](../../decisions/e2e-entry-implementation.md) records implementation
-approval and its probe condition; [completed Issue18](https://github.com/masahitojp/mariamem/issues/18)
-records the accepted bounded profiles and protected main integration. The [new integrated-source receipt](../../reviews/e2e-integration-ci-41095184074/assessment.json)
-includes P1 and the current release-owned CI workflow.
+Use these examples when one application should stay running while each test
+starts from the same database contents. The owner starts and stops the
+application; each case gets a reset database at the same endpoint.
 
 - [Python Django/browser example](python/test_orders.py): one `BrowserEntry` per
   fixture worker and one fresh browser context per `entry.case(browser=browser)`.
@@ -95,10 +92,6 @@ PYTHONPATH=python E2E_OWNED_RUNTIME=1 MARIAMEM_TEST_HOST="$PWD/build/mariamem-ho
   python -m pytest docs/examples/e2e_owned/python/test_orders.py -q -s
 ```
 
-The Live workflow runs these examples on both hosts, and Python on both minors,
-with the existing native/defect controls preserved. Existing receipt claims remain
-bound to their original sources. Functional example PASS alone does not complete
-the hook-failure, installed-consumer and bounded usability evidence required by
-#18. The [current sequencing decision](../../decisions/e2e-v060-work-sequencing.md)
-places detailed resource characterization in shared v0.7.x work. No release or
-performance result is implied by these commands.
+These commands exercise the examples from the checkout. They do not test an
+installed wheel or measure performance. The [original adoption record](https://github.com/masahitojp/mariamem/issues/18)
+describes the separate installed-client and failure checks.

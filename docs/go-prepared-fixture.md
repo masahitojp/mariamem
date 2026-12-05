@@ -1,9 +1,8 @@
 # Prepared Go tests
 
-The `github.com/masahitojp/mariamem/mariamemtest` helper is supported since
-0.6.0. The helper owns
-preparation, capture, child pools and cleanup;
-your callback owns the migration/seed instructions and their success signal.
+Use `github.com/masahitojp/mariamem/mariamemtest` to prepare a database once
+and give each test its own pool. The helper owns capture and cleanup; your
+callback runs the migrations and seed and reports whether they succeeded.
 
 ```go
 package app_test

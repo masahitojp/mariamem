@@ -228,7 +228,7 @@ Implementation may proceed without accepting the exception yet; adoption may not
 2006/HY000 presentation is documented behavior when the raw wire still returns
 1064/42000 and the same pinned native consumer produces 2006. Split the oracle
 (raw wire1064, pure1064, C extension2006); keep the original1064 attempt as a
-historical FAIL. See the [implementation progress record](v06x-prepared-implementation.md).
+historical FAIL. See the [implementation progress record](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/v06x-prepared-implementation.md).
 
 ### Python3.14 / OpenSSL
 

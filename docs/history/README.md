@@ -20,6 +20,8 @@ To reproduce an old observation, start from its pinned source and the inputs
 recorded with it. Old FAIL, SKIP, or pending entries are not current work or
 release conditions. A historical PASS does not qualify later source.
 
-Continuing decisions and limits still belong in [Decisions](../decisions/).
+Use the [decision guide](../decisions/README.md) for continuing rules and for
+alternatives deliberately not adopted. Design drafts, gate reviews and CI
+receipts describe the source they examined, not what to implement next.
 Keep only compact records with a continuing purpose in the current tree; do
 not copy removed documents here. See the [evidence retention policy](../decisions/evidence-retention.md).

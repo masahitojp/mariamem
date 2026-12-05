@@ -1,7 +1,7 @@
 # 起動・Snapshot・Fork の処理と計測の読み方
 
 現行ソースの処理を追うための見取り図です。API の境界は
-[アーキテクチャ](../v04-generated-go-architecture.md)と
+[アーキテクチャ](../architecture.md)と
 [Snapshot 契約](../decisions/snapshot-product-contract.md)を参照してください。
 過去の計測や試作結果は [History](../history/README.md) にあります。
 

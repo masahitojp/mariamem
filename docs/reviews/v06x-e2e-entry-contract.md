@@ -1,6 +1,6 @@
 # Prepared E2E entry contract — EP1/EG1 design proposal
 
-Current completion tracking: the [2026-10-30 sequencing decision](../decisions/e2e-v060-work-sequencing.md)
+For the original release, the [sequencing decision](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/decisions/e2e-v060-work-sequencing.md)
 supersedes this historical proposal's detailed resource-campaign prerequisite.
 The functional lifecycle/hook obligations below remain in force.
 

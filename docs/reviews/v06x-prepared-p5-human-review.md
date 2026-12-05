@@ -31,7 +31,7 @@ Reconstructed from the current handoff, rather than supplied as a new review
 tuple: branch `experiment/prepared-consumers`, candidate/source_commit
 `c5dddf36aac2d62cfe8d4edd22b41fb8da7fdd9b`; P5 base/source_commit
 `371641c8df48f7593b3e008d711b9ad546a03b37` (P4 closure).
-Reviewed artifacts at that candidate: [P5 candidate](v06x-prepared-p5-consumers.md)
+Reviewed artifacts at that candidate: [P5 candidate](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/v06x-prepared-p5-consumers.md)
 and [comparison-gate correction](v06x-prepared-p5-ci-diagnosis.md).
 
 [CI39769591459](https://github.com/masahitojp/mariamem/actions/runs/39769591459)
@@ -43,7 +43,7 @@ The runtime is a development generation, not canonical adoption or Qualification
 
 Cross-checks: [original prepared requirement](v06x-prepared-design.md),
 [production design §2, §6–§8](v06x-prepared-product-design.md),
-[P4 finite closure](v06x-prepared-p4-failures.md),
+[P4 finite closure](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/v06x-prepared-p4-failures.md),
 [Snapshot contract](../decisions/snapshot-product-contract.md),
 [routine scope](../decisions/routine-support-scope.md), and current
 [status](../project-status.md). The original design and production design are

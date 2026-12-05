@@ -1,7 +1,7 @@
 # Django standard-runner recipe
 
-The bounded standard-runner recipe is supported since 0.6.0.
-Use an explicit parent process and ordinary Django MySQL settings. The parent
+Use this recipe when Django should own test isolation. Use a parent process
+and ordinary Django MySQL settings. The parent
 starts one disposable mariamem server, supplies its endpoint before Django loads
 settings, runs `manage.py test` or pytest-django, and closes the server afterward.
 Django retains ownership of test database creation, migrations, transactions,

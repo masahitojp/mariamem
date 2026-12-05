@@ -1,13 +1,10 @@
 # Disposable databases and fixed baselines
 
-Status: maintainer-approved product contract, updated for D block storage and
-Python shared-host main adoption on 2026-10-17. Release approval remains separate.
-The ownership update below was approved for productization on 2026-10-17 and
-subsequently adopted on main at candidate `52c078b`, then published in
-[v0.5.2](../../release/NOTES-v0.5.2.md). Releases through 0.6.2 retain that
-ownership contract. Historical v0.5.1 has the earlier D/shared-host implementation;
-v0.5.0 retains the file-backed/save-load contract. See the
-[v0.5.1 release notes](../../release/NOTES-v0.5.1.md) for the API changes.
+**Decision in use.** A Snapshot is an immutable baseline owned by the running
+process, not a database export. Use Fork for an independent mutable database.
+Capture consumes the source by default; the explicit Keep option preserves it.
+See the [Go](../go-reference.md#keepdatabase) and [Python](../python-reference.md#keep-database)
+guides for the conditions on non-consuming capture.
 
 ## Product boundary
 
@@ -108,10 +105,19 @@ See the [adoption decision and evidence](https://github.com/masahitojp/mariamem/
 
 The Human approved the ownership boundary above and the minimal FileStore/Root/
 capture-binding implementation, adapters and ownership oracles on 2026-10-17.
-See [productization status](../reviews/snapshot-owned-root-productization.md).
-The Human subsequently approved main adoption of fixed candidate `52c078b`.
-See [current adoption status](../project-status.md#adopted-ownership-optimization--unreleased).
-Neither approval authorizes a release.
+The adopted candidate `52c078b` shipped in [v0.5.2](../../release/NOTES-v0.5.2.md).
+The [original integration review](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/snapshot-owned-root-productization.md)
+records its conditions, not a pending release gate.
+
+**Alternatives not selected.** Direct copying of the old file-backed Snapshot
+improved some small cases, but the larger comparisons were mixed and it kept
+an export path the product no longer needed. File-level copy-on-write and an
+external block store were explored, not adopted or shown universally slower.
+Neither fewer allocations nor a quicker capture alone established faster test
+suites. Revisit if a concrete persistence requirement or end-to-end workload
+justifies the added ownership and cleanup costs. See the [comparison](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/storage-investment-reassessment.md)
+and [design alternatives](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/storage-design-directions.md)
+for the original measurements and uncertainties.
 
 ## Routine boundary — shipped in 0.6.0
 
