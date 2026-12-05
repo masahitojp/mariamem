@@ -131,9 +131,11 @@ yourself inside the callback or return a cleanup function. Custom overrides of
 Normal `pytest` runs tests sequentially. With pytest-xdist installed,
 `pytest -n 2` uses two workers. Each worker has its own preparation, host and
 baseline, and its tests have independent mutable children. There is no shared
-baseline across workers or saved baseline across runs. The acceptance harness
-uses group scheduling to prove baseline reuse inside each worker; applications
-do not need group markers merely to use `shadow_maria`.
+baseline across workers or saved baseline across runs. For example, with two
+workers and `mariamem_max_forks` set to 2, each worker can have up to two
+children of its baseline, not two shared by the whole test run. See the
+[pytest fixture options](python-reference.md#pytest-fixture-options) to set the
+cap and the capacity-wait timeout. No group markers are needed for `shadow_maria`.
 
 If migration or seed raises, its original error is propagated and that
 preparation chain produces no Snapshot or child. MariaDB DDL can persist before

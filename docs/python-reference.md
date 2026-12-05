@@ -187,8 +187,8 @@ current OpenSSL3 CI environment does not cover this OpenSSL4 combination. See
 | `mariamem_options` | session | Start options; default `{}` |
 | `mariamem_server` | session | Preparation DB; consumed by successful Snapshot |
 | `mariamem_prepare` | session | None, preparation callback or `PrepareCommand` |
-| `mariamem_max_forks` | session | Since 0.6.1: finite Snapshot cap; default `None` selects auto |
-| `mariamem_fork_timeout` | session | Since 0.6.1: per-child capacity wait; default30 seconds, positive finite only |
+| `mariamem_max_forks` | session | Child databases per worker's Snapshot; default `None` selects a finite automatic cap |
+| `mariamem_fork_timeout` | session | Capacity wait for a child database, not a SQL timeout; default 30 seconds, positive and finite |
 | `mariamem_snapshot` | session | Fixed baseline captured after preparation |
 | `mariamem_fork` | function | Independent mutable DB for one test |
 | `mariamem_connection_info` | function | Driver arguments for that test's DB |
@@ -198,8 +198,9 @@ For prepared tests, return your migrations/seed callback from
 worker, closes its source after use and owns the disconnect wait, Snapshot and
 per-test Fork teardown. Use the platform wheel from [installation](../README.md#installation).
 
-Since 0.6.1, override `mariamem_max_forks` with a positive
-integer and `mariamem_fork_timeout` with positive finite seconds when needed:
+`pytest -n` selects how many xdist workers run; it does not change the Fork cap
+within a worker. To bound that cap or change the wait for a slot, override the
+session fixtures in `conftest.py`:
 
 ```python
 # conftest.py: optional settings alongside your mariamem_prepare fixture.
