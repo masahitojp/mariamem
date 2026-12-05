@@ -67,17 +67,28 @@ explicitly selects an empty baseline. Nothing persists between `go test` runs.
 The helper closes its preparation pool and waits for physical disconnect before
 capture; retire any pools/connections opened by your callback or migration tool.
 There is no implicit rollback, retry or original-database fallback. Child pools
-use normal driver prepared execution, max-open2/max-idle1; preparation uses
-max-open1. Arbitrary caller-created pools are outside those budgets.
+use normal driver prepared execution (at most 2 open connections, 1 idle);
+the preparation pool allows 1 open connection. These are limits on SQL
+connections in a pool, not on the number of child databases.
 
-Repeated `fixture.DB(t)` returns the same test-owned pool. A distinct subtest gets
-a distinct child. Call `t.Parallel()` **before** requesting DB. MaxForks defaults
-to2 per fixture and counts child startup and unreclaimed owners, not only running
-test bodies. `go test -parallel` limits scheduling; `-p` and multiple fixtures can
-multiply the DB budget. Do not hold a parent's child while waiting for nested
-children at capacity. Admission times out with an actionable error rather than
-borrowing another test's DB. OperationTimeout defaults to120s and covers setup
-and each acquisition; it is cooperative, not a forced callback/guest kill.
+## Parallel tests and Fork capacity
+
+Call `t.Parallel()` **before** `fixture.DB(t)`. Repeated calls for the same
+`testing.T` return the same pool; a subtest requesting its own pool needs
+another child database.
+
+`go test -parallel` controls test scheduling. `mariamemtest.Options.MaxForks`
+controls child databases **per fixture** (omitted or `0`: **2**, not automatic),
+including children starting up or still being cleaned up. Compare the
+[Fork defaults by API](fork-capacity.md) if you also use Snapshots directly. Increasing `-parallel` does not add
+slots. Separate fixtures and packages running under `go test -p` have separate
+budgets.
+
+For example, with `MaxForks: 1`, a parent that holds a child cannot wait for a
+subtest to acquire its own: the parent cleanup runs too late to free the slot.
+Let the subtest acquire the only child instead. Increasing `OperationTimeout`
+only extends the wait. Its default is 120 seconds for setup and each acquisition;
+it is cooperative and does not forcibly kill a stuck callback or guest.
 
 `DB(t)` registers pool-before-child cleanup. `Fixture.Close()` stops admission,
 actively ends all helper-owned handles and then closes the baseline; it does not
@@ -86,11 +97,10 @@ TestMain use `New(ctx, options)` and check `Close()` yourself. Underlying shutdo
 uses its own lifetime; canceled test contexts do not skip cleanup. Hard kills,
 noncooperative work and unregistered external pools are not automatically reaped.
 
-Since 0.6.1, the helper also passes its resolved `MaxForks`
-(default2) to its private Snapshot. The outer lifecycle budget still owns SQL
+The helper passes the same `MaxForks` to its private Snapshot. The outer lifecycle budget still owns SQL
 pool cleanup; the Snapshot owns DB startup/disposal. Acquire outer before inner
 and dispose the DB before releasing outer, so the inner limit does not add a
-second healthy capacity wait. Explicit values must fit1..2,147,483,647.
+second healthy capacity wait. Explicit limits range from 1 to 2,147,483,647.
 
 Helper setup/acquisition errors explain the stage, preserved original failure,
 cleanup state and a next action (or an unknown underlying cause). `errors.Is` and
