@@ -274,6 +274,10 @@ The Development required gate checks both the selection and the actual result:
 selected work must succeed, unselected work must be skipped, and missing or
 invalid outputs fail. Existing protected job names remain stable.
 
+To report one run back to the local Codex session that prepared the PR, use the
+[optional CI completion watcher](resume-after-ci.md). It previews by default;
+it is not a required check and does not change the Release CI handoff.
+
 Daily source smoke, installed Linux wheels and PyPI smoke share
 `scripts/pypi_smoke.py` for start/SELECT 1/Close/successful host exit. Daily smoke
 passes its one built host explicitly and retains the separate Live/Snapshot and

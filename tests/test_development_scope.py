@@ -73,6 +73,7 @@ def test_evidence_scope_does_not_exempt_unknown_code_or_directories(path):
 
 
 @pytest.mark.parametrize('path', [
+    'scripts/resume_after_ci.py', 'tests/test_resume_after_ci.py',
     'scripts/experiment_workspace.py', 'scripts/generated_release_acceptance.py',
     'scripts/release_generated_ci.py', 'scripts/validate_product_candidate.py',
     'tests/consumer/run_sqlalchemy.py', 'tests/consumer/run_gorm.py',

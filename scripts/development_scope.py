@@ -95,6 +95,7 @@ TOOLING = {
     'scripts/pypi_release.py', 'scripts/pypi_smoke.py',
     'release/baselines/v0.6.2.json',  # immutable publication identity; no runtime build input
     'scripts/ci_release_summary.py', 'scripts/check_release.py',
+    'scripts/resume_after_ci.py',  # optional local PR notifier, not executed by Actions
     'scripts/distribution_licenses.py', 'scripts/audit_generated_licenses.py',
     'scripts/update_evidence_records.py', 'release/attribution-tolerance.json',
     'scripts/consumer_module.py', 'scripts/consumer_acceptance.py',
@@ -132,7 +133,7 @@ PURE_TESTS = {
     'tests/test_development_scope.py',
     'tests/test_check_development_docs.py',
     'tests/test_distribution_licenses.py', 'tests/test_update_evidence_records.py',
-    'tests/test_experiment_workspace.py',
+    'tests/test_experiment_workspace.py', 'tests/test_resume_after_ci.py',
     'tests/test_final_latency.py',
     'tests/test_generated_default.py',
     'tests/test_generated_release.py',
