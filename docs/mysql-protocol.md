@@ -19,7 +19,7 @@ connection is terminated** (its active query is killed and any uncommitted
 transaction is rolled back during session cleanup); other physical connections
 and the database instance itself continue operating normally. Only if the
 offending worker cannot be terminated within the session deadline does the
-instance fall back to fatal termination. Reduce outstanding requests or disable
+instance fall back to fatal termination ([decision](decisions/abandoned-response-retirement.md)). Reduce outstanding requests or disable
 the driver's pipelining for large bursts.
 
 ## Abandoned responses retire one session
