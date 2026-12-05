@@ -236,7 +236,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 								}
 							}
 						} else {
-							v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897470), int32(11))
+							v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897452), int32(11))
 							mBase = m.M
 							v59 = m.ExcPending
 							if v59 != 0 {
@@ -767,7 +767,7 @@ func F__ZN32Item_splocal_assoc_array_element14append_for_logEP3THDP6String(m *ba
 						}
 					}
 				} else {
-					v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897470), int32(11))
+					v58 = F__ZN6String6appendEPKcm(m, l2, int32(8897452), int32(11))
 					mBase = m.M
 					v59 = m.ExcPending
 					if v59 != 0 {

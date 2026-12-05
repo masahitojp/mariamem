@@ -614,7 +614,7 @@ func F__ZNK26Type_handler_sys_refcursor34Item_sum_hybrid_fix_length_and_decEP15I
 		v36 = v21 - base.B2i32(v25 == int32(40))
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+528)) = v36
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+524)) = v20
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(16060348)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(16060364)
 		v42 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v29, v31, v20, v36, v27)
 		mBase = m.M
 		v43 = m.ExcPending

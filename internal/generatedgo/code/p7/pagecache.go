@@ -1165,8 +1165,8 @@ func F_pagecache_read(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4
 	v23 = v21 - int32(32)
 	m.G0 = v23
 	v31 = base.B2i32(l4 == int32(0))<<(uint(int32(6))%32) + l6<<(uint(int32(3))%32)
-	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16003508, 4)))
-	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+uint64(_consts[223])))
+	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 16003524, 4)))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+uint64(_consts[221])))
 	if l7 != 0 {
 		goto L1
 	} else {
@@ -1219,7 +1219,7 @@ L6:
 L7:
 	;
 	v44 = l0 + int32(108)
-	v48 = l6*int32(12) + int32(16003696)
+	v48 = l6*int32(12) + int32(16003712)
 	goto L8
 L8:
 	;

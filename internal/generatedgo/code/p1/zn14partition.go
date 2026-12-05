@@ -825,7 +825,7 @@ L12:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+1880)) = int64(0)
 	v130 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10461, 1))))
 	v131 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[973]))) = uint8(v131)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[974]))) = uint8(v131)
 	goto L37
 L13:
 	;
@@ -915,7 +915,7 @@ L22:
 	;
 	v94 = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+48)) = v94
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v85))+uint64(_consts[760]))) = int32(12)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v85))+uint64(_consts[761]))) = int32(12)
 	if v92 == v94 {
 		v110 = int32(0)
 		goto L23
@@ -924,7 +924,7 @@ L22:
 	}
 L23:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v85))+uint64(_consts[760]))) = v86
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v85))+uint64(_consts[761]))) = v86
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+48)) = v89
 	if v110 != 0 {
 		v120 = v110
@@ -1040,7 +1040,7 @@ L39:
 	goto L10
 L40:
 	;
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[973]))) = uint8(v130)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[974]))) = uint8(v130)
 	v149 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4)))
 	v151 = F_memdup_root(m, v149, v150, v57)
@@ -1060,7 +1060,7 @@ L41:
 	}
 L42:
 	;
-	v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[973]))))
+	v140 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[974]))))
 	if v140 != int32(1) {
 		goto L40
 	} else {

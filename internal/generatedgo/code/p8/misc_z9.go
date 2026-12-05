@@ -552,7 +552,7 @@ L17:
 	}
 L18:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(599))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(599))
 	mBase = m.M
 	v119 = m.ExcPending
 	if v119 != 0 {
@@ -683,7 +683,7 @@ L37:
 	}
 L38:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(636))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(636))
 	mBase = m.M
 	v492 = m.ExcPending
 	if v492 != 0 {
@@ -703,7 +703,7 @@ L39:
 	}
 L40:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(643))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(643))
 	mBase = m.M
 	v443 = m.ExcPending
 	if v443 != 0 {
@@ -723,7 +723,7 @@ L41:
 	}
 L42:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756910), int32(8704335), int32(317))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756892), int32(8704317), int32(317))
 	mBase = m.M
 	v436 = m.ExcPending
 	if v436 != 0 {
@@ -1079,7 +1079,7 @@ L89:
 	goto L90
 L90:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(435))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(435))
 	mBase = m.M
 	v431 = m.ExcPending
 	if v431 != 0 {
@@ -1225,7 +1225,7 @@ L111:
 	goto L110
 L112:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(253))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(253))
 	mBase = m.M
 	v468 = m.ExcPending
 	if v468 != 0 {
@@ -1312,7 +1312,7 @@ L124:
 	goto L123
 L125:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(555))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(555))
 	mBase = m.M
 	v564 = m.ExcPending
 	if v564 != 0 {
@@ -1680,7 +1680,7 @@ func F__Z9reset_thdP3THD(m *base.Module, l0 int32) {
 	var v41 int32
 	_ = v41
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 7164, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[871]))) = int32(8453259)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[870]))) = int32(8453259)
 	v8 = F__Z19close_thread_tablesP3THD(m, l0)
 	mBase = m.M
 	v9 = m.ExcPending
@@ -1784,7 +1784,7 @@ L14:
 	goto L11
 L15:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[871]))) = v5
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[870]))) = v5
 	return
 }
 func F__Z9uuid_initPv(m *base.Module, l0 int32) int32 {

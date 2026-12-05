@@ -1118,7 +1118,7 @@ L110:
 	v447 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 	v448 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8))
 	v451 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-	v452 = F_AddPacketInfo(m, l0, int32(8543005), int32(22), v447, v448, int32(1), int32(0), v451)
+	v452 = F_AddPacketInfo(m, l0, int32(8542987), int32(22), v447, v448, int32(1), int32(0), v451)
 	mBase = m.M
 	v453 = m.ExcPending
 	if v453 != 0 {
@@ -1277,7 +1277,7 @@ func F_SendTls13KeyUpdate(m *base.Module, l0 int32) int32 {
 					v50 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1049, 1))))
 					if v50 != 0 {
 						v55 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-						v56 = F_AddPacketInfo(m, l0, int32(8622500), int32(22), v13, v43, int32(1), int32(0), v55)
+						v56 = F_AddPacketInfo(m, l0, int32(8622482), int32(22), v13, v43, int32(1), int32(0), v55)
 						mBase = m.M
 						v57 = m.ExcPending
 						if v57 != 0 {

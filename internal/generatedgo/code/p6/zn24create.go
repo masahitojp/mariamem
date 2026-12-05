@@ -76,9 +76,9 @@ func F__ZN24Create_func_dyncol_check12create_1_argEP3THDP4Item(m *base.Module, l
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+12)) = int32(18522012)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16363304)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v18))+70)) = uint16(v39)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 128, 4))) = int32(16254404)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 128, 4))) = int32(16254420)
 			v50 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16253504)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16253520)
 			v55 = v50 * int64(21)
 			if base.I32_wrap_i64(int64(base.Ui64(v55)>>(uint(int64(32))%64))) != 0 {
 				v60 = int32(-1)

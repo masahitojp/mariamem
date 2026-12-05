@@ -511,7 +511,7 @@ func F_wolfSSL_GetHmacType_ex(m *base.Module, l0 int32) int32 {
 		v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10, 1))))
 		v12 = (v8 - int32(1)) & int32(255)
 		if base.Ui32(v12) <= base.Ui32(int32(4)) {
-			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12<<(uint(int32(2))%32)+int32(15921752))), 0, 4)))
+			v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12<<(uint(int32(2))%32)+int32(15921768))), 0, 4)))
 			v20 = v19
 		} else {
 			v20 = int32(-1)
@@ -3624,7 +3624,7 @@ func F_wolfSSL_SendUserCanceled(m *base.Module, l0 int32) int32 {
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 448, 4))) = v9
 			if v9 < int32(0) {
-				F_WOLFSSL_ERROR_LINE(m, v9, int32(8685911), int32(4013), int32(8706838), int32(0))
+				F_WOLFSSL_ERROR_LINE(m, v9, int32(8685893), int32(4013), int32(8706820), int32(0))
 				mBase = m.M
 				v21 = m.ExcPending
 				if v21 != 0 {
@@ -4678,7 +4678,7 @@ func F_wolfSSL_get_signature_type_nid(m *base.Module, l0 int32, l1 int32) int32 
 				if int32(base.Ui32(int32(784143))>>(uint(v8)%32))&int32(1) == int32(0) {
 					v25 = v3
 				} else {
-					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8<<(uint(int32(2))%32)+int32(15930780))), 0, 4)))
+					v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8<<(uint(int32(2))%32)+int32(15930796))), 0, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v21
 					v25 = int32(1)
 				}
@@ -4778,7 +4778,7 @@ func F_wolfSSL_i2s_ASN1_STRING(m *base.Module, l0 int32, l1 int32) int32 {
 							v40 = int32(0)
 							for {
 								v45 = int32(1)
-								v47 = int32(15929504)
+								v47 = int32(15929520)
 								v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40+v36)), 0, 1))))
 								v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+v49&int32(15))), 0, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38+v45)), 0, 1))) = uint8(v53)
@@ -5087,7 +5087,7 @@ L9:
 	}
 L10:
 	;
-	v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+int32(15930416))), 0, 1))))
+	v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+int32(15930432))), 0, 1))))
 	v40 = v39
 	goto L12
 L11:
@@ -8128,14 +8128,14 @@ func F_wolfSSL_state_string_long(m *base.Module, l0 int32) int32 {
 			v106 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+v104)), 0, 1))))
 			v110 = (v106 - int32(1)) & int32(255)
 			if base.Ui32(v110) < base.Ui32(int32(16)) {
-				v117 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110+int32(15930744))), 0, 1))))
+				v117 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110+int32(15930760))), 0, 1))))
 				v119 = v117
 			} else {
 				v119 = int32(0)
 			}
 		}
 		if v33 != 0 {
-			return int32(8953159)
+			return int32(8953178)
 		} else {
 			v131 = int32(1)
 			if v10 != v131 {

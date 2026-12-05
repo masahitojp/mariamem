@@ -208,11 +208,11 @@ L6:
 	return int32(0)
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(8961908)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 0, 4))) = int32(8961924)
 	goto L8
 L8:
 	;
-	F___cxa_throw(m, v17, int32(8962076), int32(53))
+	F___cxa_throw(m, v17, int32(8962092), int32(53))
 	mBase = m.M
 	v26 = m.ExcPending
 	if v26 != 0 {
@@ -371,7 +371,7 @@ L30:
 	;
 	v113 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 140, 1))) = uint8(v113)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 156, 4))) = int32(8923189)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 156, 4))) = int32(8923171)
 	goto L31
 L31:
 	;
@@ -419,7 +419,7 @@ L34:
 	}
 L35:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8920513)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8920495)
 	v129 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10+int32(156))
 	mBase = m.M
 	v130 = m.ExcPending
@@ -440,7 +440,7 @@ L36:
 	}
 L37:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8920454)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8920436)
 	v138 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v132, v10+int32(156))
 	mBase = m.M
 	v139 = m.ExcPending
@@ -461,7 +461,7 @@ L38:
 	}
 L39:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8928797)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8928779)
 	v147 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v141, v10+int32(156))
 	mBase = m.M
 	v148 = m.ExcPending
@@ -527,7 +527,7 @@ L47:
 	goto L41
 L48:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8897846)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8897828)
 	v186 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v180, v10+int32(156))
 	mBase = m.M
 	v187 = m.ExcPending
@@ -548,7 +548,7 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8930450)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8930432)
 	v194 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v188, v10+int32(156))
 	mBase = m.M
 	v195 = m.ExcPending
@@ -559,7 +559,7 @@ L50:
 	}
 L51:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8860362)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+156)) = int32(8860344)
 	v200 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v194, v10+int32(156))
 	mBase = m.M
 	v201 = m.ExcPending
@@ -591,11 +591,11 @@ L54:
 	}
 L55:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v214)), 0, 4))) = int32(8961908)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v214)), 0, 4))) = int32(8961924)
 	goto L56
 L56:
 	;
-	F___cxa_throw(m, v214, int32(8962076), int32(53))
+	F___cxa_throw(m, v214, int32(8962092), int32(53))
 	mBase = m.M
 	v221 = m.ExcPending
 	if v221 != 0 {

@@ -790,7 +790,7 @@ L33:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v108)), 504, 1))) = uint8(v115)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v108))+32)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v108))+468)) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v108))+168)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v108))+168)) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v108))+164)) = int32(18521900)
 	v125 = F__ZN17Virtual_tmp_table4initEj(m, v108, v115)
 	mBase = m.M
@@ -1190,7 +1190,7 @@ L90:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v53))+96)) = int32(1)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v53))+113)) = uint16(v321)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v53))+109)) = uint16(v321)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v53))+28)) = int32(8642672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v53))+28)) = int32(8642654)
 	goto L91
 L91:
 	;

@@ -3323,7 +3323,7 @@ func F_SetAlgoIDImpl(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 
 				v73 = v62
 			}
 		}
-		v77 = v73<<(uint(int32(2))%32) + int32(15942384)
+		v77 = v73<<(uint(int32(2))%32) + int32(15942400)
 		v79 = v73 ^ int32(3)
 		v82 = F_SizeASN_Items(m, v77, v72, v79, v11+int32(8))
 		mBase = m.M
@@ -5261,7 +5261,7 @@ L48:
 	goto L49
 L49:
 	;
-	v272 = F_strcasecmp(m, int32(8819018), v267)
+	v272 = F_strcasecmp(m, int32(8819000), v267)
 	mBase = m.M
 	if v272 == int32(0) {
 		goto L50
@@ -5277,7 +5277,7 @@ L51:
 	goto L52
 L52:
 	;
-	v277 = F_strcasecmp(m, int32(8818977), v267)
+	v277 = F_strcasecmp(m, int32(8818959), v267)
 	mBase = m.M
 	if v277 == int32(0) {
 		goto L53
@@ -5293,7 +5293,7 @@ L54:
 	goto L55
 L55:
 	;
-	v282 = F_strcasecmp(m, int32(8818998), v267)
+	v282 = F_strcasecmp(m, int32(8818980), v267)
 	mBase = m.M
 	if v282 == int32(0) {
 		goto L56
@@ -5309,7 +5309,7 @@ L57:
 	goto L58
 L58:
 	;
-	v287 = F_strcasecmp(m, int32(8819008), v267)
+	v287 = F_strcasecmp(m, int32(8818990), v267)
 	mBase = m.M
 	if v287 == int32(0) {
 		goto L59
@@ -5325,7 +5325,7 @@ L60:
 	goto L61
 L61:
 	;
-	v294 = F_strcasecmp(m, int32(8819028), v267)
+	v294 = F_strcasecmp(m, int32(8819010), v267)
 	mBase = m.M
 	if v294 != 0 {
 		goto L62
@@ -6483,11 +6483,11 @@ L9:
 	goto L10
 L10:
 	;
-	v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897824, 0, 8)))
+	v38 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897840, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(16))), 0, 8))) = v38
-	v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897816, 0, 8)))
+	v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897832, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 8))) = v41
-	v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897808, 0, 8)))
+	v44 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15897824, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v13)))) = v44
 	goto L15
 L11:
@@ -8173,7 +8173,7 @@ L297:
 	goto L299
 L298:
 	;
-	v905 = int32(8796641)
+	v905 = int32(8796623)
 	goto L299
 L299:
 	;
@@ -8207,7 +8207,7 @@ L303:
 	goto L305
 L304:
 	;
-	v916 = int32(8796641)
+	v916 = int32(8796623)
 	goto L305
 L305:
 	;
@@ -8242,7 +8242,7 @@ L309:
 	goto L311
 L310:
 	;
-	v927 = int32(8796641)
+	v927 = int32(8796623)
 	goto L311
 L311:
 	;
@@ -8277,7 +8277,7 @@ L315:
 	goto L317
 L316:
 	;
-	v938 = int32(8796641)
+	v938 = int32(8796623)
 	goto L317
 L317:
 	;
@@ -8312,7 +8312,7 @@ L321:
 	goto L323
 L322:
 	;
-	v949 = int32(8796641)
+	v949 = int32(8796623)
 	goto L323
 L323:
 	;
@@ -8347,7 +8347,7 @@ L327:
 	goto L329
 L328:
 	;
-	v960 = int32(8796641)
+	v960 = int32(8796623)
 	goto L329
 L329:
 	;
@@ -8568,7 +8568,7 @@ L368:
 	goto L370
 L369:
 	;
-	v1053 = int32(8796641)
+	v1053 = int32(8796623)
 	goto L370
 L370:
 	;
@@ -9695,7 +9695,7 @@ func F_stat(m *base.Module, l0 int32, l1 int32) int32 {
 				if base.Ui32(int32(8)) < base.Ui32(v120) {
 					v130 = v61
 				} else {
-					v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120<<(uint(int32(2))%32))), 8954352, 4)))
+					v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120<<(uint(int32(2))%32))), 8954368, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1+int32(24))), 0, 4))) = v127
 					v130 = v61
 				}
@@ -10973,7 +10973,7 @@ func F_struct_end_cb(m *base.Module, l0 int32) int32 {
 	} else {
 		v10 = int32(0)
 	}
-	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10*int32(60)+int32(15992152))), 0, 4)))
+	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10*int32(60)+int32(15992168))), 0, 4)))
 	v16 = m.T0[v15].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
 	v19 = m.ExcPending

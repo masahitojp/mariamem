@@ -118,25 +118,25 @@ func F__Z28double_to_datetime_with_warnP3THDdP13st_mysql_time11date_mode_tPK11TA
 			v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52)), 32, 4)))
 			if int32(0) <= v53 {
 				if v53 == int32(2) {
-					v60 = int32(8635969)
+					v60 = int32(8635951)
 				} else {
-					v60 = int32(8634795)
+					v60 = int32(8634777)
 				}
 				if v53 != 0 {
 					v62 = v60
 				} else {
-					v62 = int32(8623537)
+					v62 = int32(8623519)
 				}
 				v73 = v62
 			} else {
 				v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+556))
 				if v64&int32(24) != 0 {
-					v73 = int32(8577824)
+					v73 = int32(8577806)
 				} else {
 					if v64&int32(4) != 0 {
-						v71 = int32(8635969)
+						v71 = int32(8635951)
 					} else {
-						v71 = int32(8634795)
+						v71 = int32(8634777)
 					}
 					v73 = v71
 				}
@@ -413,7 +413,7 @@ func F__Z28ibb_write_xa_prepare_orderedP3THDP31handler_binlog_event_group_infoh(
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 17, 1))) = uint8(v48)
 		v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 8, 4)))
 		if base.Ui32(int32(65)) <= base.Ui32(v52) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814674), int32(8704550), int32(600))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814656), int32(8704532), int32(600))
 			mBase = m.M
 			v353 = m.ExcPending
 			if v353 != 0 {
@@ -625,7 +625,7 @@ func F__Z28ibb_write_xa_prepare_orderedP3THDP31handler_binlog_event_group_infoh(
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814724), int32(8704550), int32(598))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814706), int32(8704532), int32(598))
 		mBase = m.M
 		v348 = m.ExcPending
 		if v348 != 0 {
@@ -723,7 +723,7 @@ L2:
 	}
 L3:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701507), int32(2457))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701489), int32(2457))
 	mBase = m.M
 	v96 = m.ExcPending
 	if v96 != 0 {

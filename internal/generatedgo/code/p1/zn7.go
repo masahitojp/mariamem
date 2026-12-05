@@ -441,7 +441,7 @@ L28:
 	v143 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 0, 1))))
 	v147 = v143&int32(240) | int32(4)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v142)))) = uint8(v147)
-	v150 = *(*int32)(unsafe.Add(mBase, _consts[997]))
+	v150 = *(*int32)(unsafe.Add(mBase, _consts[998]))
 	v151 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+732))
 	v154 = int32(0)
 	v155 = v129
@@ -576,6 +576,388 @@ L45:
 	base.Wasm_trap_unreachable()
 	for {
 	}
+}
+func F__ZN7Manager22retirePeerOutputLockedEP7Session(m *base.Module, l0 int32, l1 int32) {
+	mBase := m.M
+	_ = mBase
+	var v7 int32
+	_ = v7
+	var v9 int32
+	_ = v9
+	var v13 int32
+	_ = v13
+	var v18 int32
+	_ = v18
+	var v19 int32
+	_ = v19
+	var v20 int32
+	_ = v20
+	var v28 int32
+	_ = v28
+	var v34 int32
+	_ = v34
+	var v41 int32
+	_ = v41
+	var v42 int32
+	_ = v42
+	var v43 int32
+	_ = v43
+	var v45 int32
+	_ = v45
+	var v47 int32
+	_ = v47
+	var v50 int32
+	_ = v50
+	var v53 int32
+	_ = v53
+	var v54 int32
+	_ = v54
+	var v55 int32
+	_ = v55
+	var v56 int32
+	_ = v56
+	var v59 int32
+	_ = v59
+	var v63 int32
+	_ = v63
+	var v66 int32
+	_ = v66
+	var v68 int32
+	_ = v68
+	var v69 int32
+	_ = v69
+	var v72 int64
+	_ = v72
+	var v77 int64
+	_ = v77
+	var v78 int32
+	_ = v78
+	var v79 int32
+	_ = v79
+	var v84 int32
+	_ = v84
+	var v88 int32
+	_ = v88
+	var v92 int32
+	_ = v92
+	var v93 int32
+	_ = v93
+	var v94 int64
+	_ = v94
+	var v100 int32
+	_ = v100
+	var v104 int32
+	_ = v104
+	var v109 int32
+	_ = v109
+	var v110 int32
+	_ = v110
+	var v111 int32
+	_ = v111
+	var v113 int32
+	_ = v113
+	var v115 int32
+	_ = v115
+	v7 = m.G0
+	v9 = v7 - int32(16)
+	m.G0 = v9
+	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 8))) = int64(0)
+	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
+	if base.Ui32(int32(15)) < base.Ui32(v13) {
+		goto L1
+	} else {
+		goto L2
+	}
+L1:
+	;
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8))
+	if v50 == int32(0) {
+		goto L18
+	} else {
+		goto L19
+	}
+L2:
+	;
+	v18 = l0 + v13<<(uint(int32(3))%32)
+	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 216, 4)))
+	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 220, 4)))
+	if v20 == int32(0) {
+		goto L6
+	} else {
+		goto L7
+	}
+L3:
+	;
+	v41 = base.AtomicRmwAdd32(m, v20, int32(4), int32(-1))
+	if v41 != 0 {
+		goto L1
+	} else {
+		goto L14
+	}
+L4:
+	;
+	if v20 == int32(0) {
+		goto L1
+	} else {
+		goto L13
+	}
+L5:
+	;
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12)) = v20
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v19
+	goto L4
+L6:
+	;
+	if v19 == int32(0) {
+		goto L4
+	} else {
+		goto L9
+	}
+L7:
+	;
+	goto L8
+L8:
+	;
+	v28 = base.AtomicRmwAdd32(m, v20, int32(4), int32(1))
+	if v19 == int32(0) {
+		goto L3
+	} else {
+		goto L11
+	}
+L9:
+	;
+	if l1 == v19 {
+		goto L5
+	} else {
+		goto L10
+	}
+L10:
+	;
+	goto L4
+L11:
+	;
+	if l1 != v19 {
+		goto L3
+	} else {
+		goto L12
+	}
+L12:
+	;
+	v34 = base.AtomicRmwAdd32(m, v20, int32(4), int32(1))
+	goto L5
+L13:
+	;
+	goto L3
+L14:
+	;
+	v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
+	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 8, 4)))
+	m.T0[v43].(func(*base.Module, int32))(m, v20)
+	mBase = m.M
+	v45 = m.ExcPending
+	if v45 != 0 {
+		goto L15
+	} else {
+		goto L16
+	}
+L15:
+	;
+	return
+L16:
+	;
+	F__ZNSt3__219__shared_weak_count14__release_weakEv(m, v20)
+	mBase = m.M
+	v47 = m.ExcPending
+	if v47 != 0 {
+		goto L15
+	} else {
+		goto L17
+	}
+L17:
+	;
+	goto L1
+L18:
+	;
+	v104 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12))
+	if v104 == int32(0) {
+		goto L36
+	} else {
+		goto L37
+	}
+L19:
+	;
+	v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 531, 1))))
+	if v53 != 0 {
+		goto L18
+	} else {
+		goto L20
+	}
+L20:
+	;
+	v54 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+530)))
+	if v54 != 0 {
+		goto L18
+	} else {
+		goto L21
+	}
+L21:
+	;
+	v55 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 222, 1))))
+	if v55 != 0 {
+		goto L18
+	} else {
+		goto L22
+	}
+L22:
+	;
+	v56 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 232, 4)))
+	if v56 == int32(5) {
+		goto L18
+	} else {
+		goto L23
+	}
+L23:
+	;
+	v59 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+4))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v59
+	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56<<(uint(int32(2))%32))), 8965632, 4)))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v63
+	v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v68 = F_fprintf(m, v66, int32(8935179), v9)
+	mBase = m.M
+	v69 = m.ExcPending
+	if v69 != 0 {
+		goto L15
+	} else {
+		goto L24
+	}
+L24:
+	;
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+232)) = int32(5)
+	v72 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 248, 8)))
+	if v72 == int64(0) {
+		goto L25
+	} else {
+		goto L26
+	}
+L25:
+	;
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v50))+248)) = int64(1)
+	goto L27
+L26:
+	;
+	goto L27
+L27:
+	;
+	v77 = F__ZNSt3__26chrono12steady_clock3nowEv(m)
+	mBase = m.M
+	v78 = m.ExcPending
+	if v78 != 0 {
+		goto L15
+	} else {
+		goto L28
+	}
+L28:
+	;
+	v79 = int32(1)
+	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 280, 1))) = uint8(v79)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v50))+272)) = v77
+	goto L29
+L29:
+	;
+	F__ZN7Session7closeIOEi(m, v50, int32(64))
+	mBase = m.M
+	v84 = m.ExcPending
+	if v84 != 0 {
+		goto L31
+	} else {
+		goto L32
+	}
+L30:
+	;
+	goto L18
+L31:
+	;
+	v93 = int32(m.ExcTag)
+	v94 = int64(m.ExcVals[0])
+	m.ExcPending = 0
+	m.G0 = v9
+	F__ZNSt3__210shared_ptrI7SessionED2B8ne200100Ev(m, v9+int32(8))
+	mBase = m.M
+	v100 = m.ExcPending
+	if v100 != 0 {
+		goto L15
+	} else {
+		goto L35
+	}
+L32:
+	;
+	F__ZN7Manager12scheduleKillERKNSt3__210shared_ptrI7SessionEE(m, l0, v9+int32(8))
+	mBase = m.M
+	v88 = m.ExcPending
+	if v88 != 0 {
+		goto L31
+	} else {
+		goto L33
+	}
+L33:
+	;
+	F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE(m, l0, v9+int32(8))
+	mBase = m.M
+	v92 = m.ExcPending
+	if v92 != 0 {
+		goto L31
+	} else {
+		goto L34
+	}
+L34:
+	;
+	goto L30
+L35:
+	;
+	{
+		m.ExcTag = uint32(v93)
+		m.ExcVals[0] = uint64(v94)
+		m.ExcPending = 1
+	}
+	goto L15
+L36:
+	;
+	m.G0 = v9 + int32(16)
+	return
+L37:
+	;
+	v109 = base.AtomicRmwAdd32(m, v104, int32(4), int32(-1))
+	if v109 != 0 {
+		goto L36
+	} else {
+		goto L38
+	}
+L38:
+	;
+	v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104)), 0, 4)))
+	v111 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110)), 8, 4)))
+	m.T0[v111].(func(*base.Module, int32))(m, v104)
+	mBase = m.M
+	v113 = m.ExcPending
+	if v113 != 0 {
+		goto L15
+	} else {
+		goto L39
+	}
+L39:
+	;
+	F__ZNSt3__219__shared_weak_count14__release_weakEv(m, v104)
+	mBase = m.M
+	v115 = m.ExcPending
+	if v115 != 0 {
+		goto L15
+	} else {
+		goto L40
+	}
+L40:
+	;
+	goto L36
 }
 func F__ZN7Session7closeIOEi(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M

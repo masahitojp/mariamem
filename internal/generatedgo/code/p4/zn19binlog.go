@@ -160,7 +160,7 @@ func F__ZN19binlog_chunk_reader11restore_posEPNS_14saved_positionE(m *base.Modul
 					mBase = m.M
 					v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
 					if v19 == int32(0) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824605), int32(8704484), int32(277))
 						mBase = m.M
 						v95 = m.ExcPending
 						if v95 != 0 {
@@ -321,7 +321,7 @@ func F__ZN19binlog_chunk_reader11restore_posEPNS_14saved_positionE(m *base.Modul
 				mBase = m.M
 				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4)))
 				if v19 == int32(0) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824605), int32(8704484), int32(277))
 					mBase = m.M
 					v95 = m.ExcPending
 					if v95 != 0 {
@@ -722,7 +722,7 @@ L11:
 	goto L10
 L12:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821236), int32(8704502), int32(256))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821218), int32(8704484), int32(256))
 	mBase = m.M
 	v251 = m.ExcPending
 	if v251 != 0 {
@@ -922,7 +922,7 @@ L39:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 24, 8))) = v164
 	v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614412, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+16)) = v176
-	v184 = F_snprintf(m, v18+int32(176), int32(4000), int32(8708725), v18+int32(16))
+	v184 = F_snprintf(m, v18+int32(176), int32(4000), int32(8708707), v18+int32(16))
 	mBase = m.M
 	v185 = m.ExcPending
 	if v185 != 0 {

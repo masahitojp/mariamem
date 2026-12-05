@@ -1216,7 +1216,7 @@ L130:
 	v452 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v451)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v452
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v12 + int32(128)
-	F__Z15sql_print_errorPKcz(m, int32(8832103), v12)
+	F__Z15sql_print_errorPKcz(m, int32(8832085), v12)
 	mBase = m.M
 	v459 = m.ExcPending
 	if v459 != 0 {
@@ -1880,7 +1880,7 @@ L14:
 L15:
 	;
 	v61 = v51
-	v62 = int32(8597199)
+	v62 = int32(8597181)
 	v63 = int32(31)
 	goto L18
 L17:

@@ -141,7 +141,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 					if v84 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912716)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912698)
 						v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v10+int32(8))
 						mBase = m.M
 						v90 = m.ExcPending
@@ -184,7 +184,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 								}
 								return int32(0)
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802197)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802179)
 								v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v10+int32(8))
 								mBase = m.M
 								v100 = m.ExcPending
@@ -227,7 +227,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 										}
 										return int32(0)
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801760)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801742)
 										v109 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v103, v10+int32(8))
 										mBase = m.M
 										v110 = m.ExcPending
@@ -272,7 +272,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 												}
 												return int32(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802204)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802186)
 												v119 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v10)
 												mBase = m.M
 												v120 = m.ExcPending
@@ -315,7 +315,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 														}
 														return int32(0)
 													} else {
-														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801760)
+														*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801742)
 														v127 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10)
 														mBase = m.M
 														v128 = m.ExcPending
@@ -413,7 +413,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 										if v84 != 0 {
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912716)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912698)
 											v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v10+int32(8))
 											mBase = m.M
 											v90 = m.ExcPending
@@ -456,7 +456,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 													}
 													return int32(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802197)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802179)
 													v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v10+int32(8))
 													mBase = m.M
 													v100 = m.ExcPending
@@ -499,7 +499,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 															}
 															return int32(0)
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801760)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801742)
 															v109 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v103, v10+int32(8))
 															mBase = m.M
 															v110 = m.ExcPending
@@ -544,7 +544,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																	}
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802204)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802186)
 																	v119 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v10)
 																	mBase = m.M
 																	v120 = m.ExcPending
@@ -587,7 +587,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																			}
 																			return int32(0)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801760)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801742)
 																			v127 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10)
 																			mBase = m.M
 																			v128 = m.ExcPending
@@ -679,7 +679,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 										if v84 != 0 {
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912716)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912698)
 											v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v10+int32(8))
 											mBase = m.M
 											v90 = m.ExcPending
@@ -722,7 +722,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 													}
 													return int32(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802197)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802179)
 													v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v10+int32(8))
 													mBase = m.M
 													v100 = m.ExcPending
@@ -765,7 +765,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 															}
 															return int32(0)
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801760)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801742)
 															v109 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v103, v10+int32(8))
 															mBase = m.M
 															v110 = m.ExcPending
@@ -810,7 +810,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																	}
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802204)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802186)
 																	v119 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v10)
 																	mBase = m.M
 																	v120 = m.ExcPending
@@ -853,7 +853,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																			}
 																			return int32(0)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801760)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801742)
 																			v127 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10)
 																			mBase = m.M
 																			v128 = m.ExcPending
@@ -937,7 +937,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 								if v84 != 0 {
 									return int32(0)
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912716)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912698)
 									v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v10+int32(8))
 									mBase = m.M
 									v90 = m.ExcPending
@@ -980,7 +980,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 											}
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802197)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802179)
 											v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v10+int32(8))
 											mBase = m.M
 											v100 = m.ExcPending
@@ -1023,7 +1023,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 													}
 													return int32(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801760)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801742)
 													v109 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v103, v10+int32(8))
 													mBase = m.M
 													v110 = m.ExcPending
@@ -1068,7 +1068,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 															}
 															return int32(0)
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802204)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802186)
 															v119 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v10)
 															mBase = m.M
 															v120 = m.ExcPending
@@ -1111,7 +1111,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																	}
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801760)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801742)
 																	v127 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10)
 																	mBase = m.M
 																	v128 = m.ExcPending
@@ -1200,7 +1200,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 										if v84 != 0 {
 											return int32(0)
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912716)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8912698)
 											v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v10+int32(8))
 											mBase = m.M
 											v90 = m.ExcPending
@@ -1243,7 +1243,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 													}
 													return int32(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802197)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8802179)
 													v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v10+int32(8))
 													mBase = m.M
 													v100 = m.ExcPending
@@ -1286,7 +1286,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 															}
 															return int32(0)
 														} else {
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801760)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = int32(8801742)
 															v109 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v103, v10+int32(8))
 															mBase = m.M
 															v110 = m.ExcPending
@@ -1331,7 +1331,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																	}
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802204)
+																	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8802186)
 																	v119 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v115, v10)
 																	mBase = m.M
 																	v120 = m.ExcPending
@@ -1374,7 +1374,7 @@ func F__ZN8Datafile14validate_to_ddEjj(m *base.Module, l0 int32, l1 int32, l2 in
 																			}
 																			return int32(0)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801760)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8801742)
 																			v127 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v123, v10)
 																			mBase = m.M
 																			v128 = m.ExcPending
@@ -1885,7 +1885,7 @@ L57:
 	goto L52
 L58:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8828429), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8828411), int32(0))
 	mBase = m.M
 	v201 = m.ExcPending
 	if v201 != 0 {
@@ -2047,7 +2047,7 @@ func F__ZN8DeadlockL5printERK9ib_lock_t(m *base.Module, l0 int32) {
 					return
 				}
 			} else {
-				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+				v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 				F__ZL14lock_rec_printP8_IO_FILEPK9ib_lock_tR5mtr_t(m, v44, l0, v6)
 				mBase = m.M
 				v46 = m.ExcPending
@@ -2094,7 +2094,7 @@ func F__ZN8DeadlockL5printERK9ib_lock_t(m *base.Module, l0 int32) {
 				m.G0 = v6 + int32(720)
 				return
 			} else {
-				v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+				v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 				F__ZL16lock_table_printP8_IO_FILEPK9ib_lock_t(m, v63, l0)
 				mBase = m.M
 				v65 = m.ExcPending
@@ -3088,7 +3088,7 @@ L6:
 	v70 = v22 + int32(48)
 	v72 = int32(512)
 	base.MemoryFill(m, v70, int32(0), v72)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+44)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+44)) = int32(16060364)
 	v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+4))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+560)) = v76
 	v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
@@ -3159,7 +3159,7 @@ L13:
 L14:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+4)) = v70
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(8765550)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(8765532)
 	F_my_error(m, int32(1231), int32(0), v22)
 	mBase = m.M
 	v91 = m.ExcPending
@@ -3339,7 +3339,7 @@ L40:
 	v566 = v22 + int32(48)
 	v568 = int32(512)
 	base.MemoryFill(m, v566, int32(0), v568)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+44)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+44)) = int32(16060364)
 	v572 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+576))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+560)) = v572
 	v574 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+580))
@@ -3469,7 +3469,7 @@ L55:
 	goto L54
 L56:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+16)) = int32(8765550)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+16)) = int32(8765532)
 	F_my_error(m, int32(1742), int32(0), v22+int32(16))
 	mBase = m.M
 	v185 = m.ExcPending
@@ -4019,7 +4019,7 @@ L133:
 L134:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+36)) = v566
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = int32(8765550)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+32)) = int32(8765532)
 	F_my_error(m, int32(1231), int32(0), v22+int32(32))
 	mBase = m.M
 	v589 = m.ExcPending

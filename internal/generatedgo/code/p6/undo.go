@@ -146,7 +146,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 										v105 = int64(base.Ui64(v102) >> (uint(int64(32)) % 64))
 										*(*uint32)(unsafe.Add(mBase, uint64(uint32(v11)))) = uint32(v105)
 										v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-										F_tprint(m, v108, int32(8950806), v11)
+										F_tprint(m, v108, int32(8950825), v11)
 										mBase = m.M
 										v111 = m.ExcPending
 										if v111 != 0 {
@@ -159,7 +159,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 									}
 								} else {
 									v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-									F_eprint(m, v83, int32(8661303), int32(0))
+									F_eprint(m, v83, int32(8661285), int32(0))
 									mBase = m.M
 									v87 = m.ExcPending
 									if v87 != 0 {
@@ -173,7 +173,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 							}
 						} else {
 							v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-							F_eprint(m, v83, int32(8661303), int32(0))
+							F_eprint(m, v83, int32(8661285), int32(0))
 							mBase = m.M
 							v87 = m.ExcPending
 							if v87 != 0 {
@@ -216,7 +216,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 									v105 = int64(base.Ui64(v102) >> (uint(int64(32)) % 64))
 									*(*uint32)(unsafe.Add(mBase, uint64(uint32(v11)))) = uint32(v105)
 									v108 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-									F_tprint(m, v108, int32(8950806), v11)
+									F_tprint(m, v108, int32(8950825), v11)
 									mBase = m.M
 									v111 = m.ExcPending
 									if v111 != 0 {
@@ -229,7 +229,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 								}
 							} else {
 								v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-								F_eprint(m, v83, int32(8661303), int32(0))
+								F_eprint(m, v83, int32(8661285), int32(0))
 								mBase = m.M
 								v87 = m.ExcPending
 								if v87 != 0 {
@@ -243,7 +243,7 @@ func F_exec_UNDO_LOGREC_UNDO_KEY_DELETE(m *base.Module, l0 int32, l1 int32) int3
 						}
 					} else {
 						v83 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-						F_eprint(m, v83, int32(8661303), int32(0))
+						F_eprint(m, v83, int32(8661285), int32(0))
 						mBase = m.M
 						v87 = m.ExcPending
 						if v87 != 0 {

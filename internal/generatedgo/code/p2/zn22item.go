@@ -65,9 +65,9 @@ func F__ZN22Item_date_add_interval5printEP6String15enum_query_type(m *base.Modul
 	} else {
 		v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 1))))
 		if v17 != 0 {
-			v18 = int32(8922118)
+			v18 = int32(8922100)
 		} else {
-			v18 = int32(8922131)
+			v18 = int32(8922113)
 		}
 		v20 = F__ZN6String6appendEPKcm(m, l1, v18, int32(12))
 		mBase = m.M
@@ -336,7 +336,7 @@ func F__ZN22Item_func_conv_charset5printEP6String15enum_query_type(m *base.Modul
 	v6 = m.G0
 	v8 = v6 - int32(16)
 	m.G0 = v8
-	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897177), int32(8))
+	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897159), int32(8))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -352,7 +352,7 @@ func F__ZN22Item_func_conv_charset5printEP6String15enum_query_type(m *base.Modul
 		if v19 != 0 {
 			return
 		} else {
-			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8922398), int32(7))
+			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8922380), int32(7))
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {
@@ -814,7 +814,7 @@ func F__ZN22Item_func_get_user_var5printEP6String15enum_query_type(m *base.Modul
 	_ = v14
 	var v15 int32
 	_ = v15
-	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8800462), int32(1))
+	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8800444), int32(1))
 	mBase = m.M
 	v7 = m.ExcPending
 	if v7 != 0 {
@@ -979,7 +979,7 @@ func F__ZN22Item_func_json_extract11val_decimalEP10my_decimal(m *base.Module, l0
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 30, 2))) = uint16(v45)
 							*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+2)) = uint16(v45)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = uint8(base.B2i32(base.Ui32(int32(1)) < base.Ui32(v42)))
-							F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v10+int32(16), int32(0), v10+int32(2), int32(8763149), v39, v37, v38)
+							F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v10+int32(16), int32(0), v10+int32(2), int32(8763131), v39, v37, v38)
 							mBase = m.M
 							v59 = m.ExcPending
 							if v59 != 0 {
@@ -1071,7 +1071,7 @@ func F__ZN22Item_func_json_extract11val_decimalEP10my_decimal(m *base.Module, l0
 							m.G0 = v10 + int32(32)
 							return v839
 						} else {
-							v447 = F__Z25decimal_operation_resultsiPKcS0_(m, v302, int32(8953159), int32(8763149))
+							v447 = F__Z25decimal_operation_resultsiPKcS0_(m, v302, int32(8953178), int32(8763131))
 							mBase = m.M
 							v448 = m.ExcPending
 							if v448 != 0 {
@@ -1266,14 +1266,14 @@ func F__ZN22Item_func_regexp_instrD2Ev(m *base.Module, l0 int32) int32 {
 	var v27 int32
 	_ = v27
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16250656)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16250672)
 	F__ZN21Regexp_processor_pcreD2Ev(m, l0+int32(128))
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v14 == int32(1) {
 			v17 = int32(0)
@@ -1704,7 +1704,7 @@ L37:
 L38:
 	;
 	v115 = v102 + v105&int32(65535) + int32(2)
-	v116 = int32(8953159)
+	v116 = int32(8953178)
 	v117 = int32(192)
 	goto L41
 L40:
@@ -3003,7 +3003,7 @@ L81:
 L82:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v188)), 0, 4))) = v395
-	v404 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v395-v345)<<(uint(int32(2))%32))), 8966064, 4))))
+	v404 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v395-v345)<<(uint(int32(2))%32))), 8966080, 4))))
 	v407 = base.I64_extend_i32_u(v397) + v404*base.I64_extend_i32_u(v344)
 	if v119&int32(255) == int32(45) {
 		goto L89

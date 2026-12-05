@@ -1960,7 +1960,7 @@ func F__ZNK13Field_longstr37cmp_to_string_with_stricter_collationEPK14Item_bool_
 func F__ZNK13Field_xmltype8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	var v6 int32
 	_ = v6
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8630694), int32(7))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8630676), int32(7))
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return

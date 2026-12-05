@@ -48,7 +48,7 @@ func F__ZSt11__terminatePFvvE(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				F___abort_message(m, int32(8548043), int32(0))
+				F___abort_message(m, int32(8548025), int32(0))
 				v22 = m.ExcPending
 				if v22 != 0 {
 					m.ExcPending = 0
@@ -83,7 +83,7 @@ func F__ZSt11__terminatePFvvE(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		F___abort_message(m, int32(8681459), int32(0))
+		F___abort_message(m, int32(8681441), int32(0))
 		v9 = m.ExcPending
 		if v9 != 0 {
 			v10 = int32(m.ExcTag)
@@ -106,7 +106,7 @@ func F__ZSt11__terminatePFvvE(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					F___abort_message(m, int32(8548043), int32(0))
+					F___abort_message(m, int32(8548025), int32(0))
 					v22 = m.ExcPending
 					if v22 != 0 {
 						m.ExcPending = 0

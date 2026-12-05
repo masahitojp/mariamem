@@ -124,7 +124,7 @@ func F__ZNSt3__210__function16__policy_invokerIFvP16Master_info_fileEE11__call_i
 	v3 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 5688, 1))))
 	if v3 == int32(1) {
 		v6 = int32(0)
-		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1589]))) = uint8(v6)
+		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1585]))) = uint8(v6)
 	} else {
 	}
 	return

@@ -891,7 +891,7 @@ L22:
 	}
 L23:
 	;
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v35, int32(0), int32(1478), int32(8547823))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, v35, int32(0), int32(1478), int32(8547805))
 	mBase = m.M
 	v130 = m.ExcPending
 	if v130 != 0 {
@@ -2089,7 +2089,7 @@ L181:
 L182:
 	;
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v28))+132)) = uint8(v882)
-	v886 = int32(8953159)
+	v886 = int32(8953178)
 	v889 = F_fn_format(m, v28+int32(144), l1, v886, v886, int32(260))
 	mBase = m.M
 	v890 = m.ExcPending
@@ -2328,7 +2328,7 @@ func F__ZN8ha_maria8optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32, l
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 101628, 4))) = int32(65536)
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+584)) = v31
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+uint64(_consts[384]))) = v51 + int32(108)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+20)) = int32(8613264)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+20)) = int32(8613246)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+8)) = l1
 				v62 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))))
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+2808)) = v62 | int64(46401536)
@@ -2406,7 +2406,7 @@ func F__ZN8ha_maria8optimizeEP3THDP15st_ha_check_opt(m *base.Module, l0 int32, l
 								v119 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+12))
 								*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 8))) = v119
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v118
-								F__Z17sql_print_warningPKcz(m, int32(8599724), v9)
+								F__Z17sql_print_warningPKcz(m, int32(8599706), v9)
 								mBase = m.M
 								v124 = m.ExcPending
 								if v124 != 0 {

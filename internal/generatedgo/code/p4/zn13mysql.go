@@ -364,7 +364,7 @@ func F__ZN13MYSQL_BIN_LOG17generate_new_nameEPcmPKcm(m *base.Module, l0 int32, l
 	v21 = v19 - int32(1136)
 	m.G0 = v21
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18129028, 0, 4)))
-	v27 = F_fn_format(m, l1, l3, v24, int32(8953159), int32(4))
+	v27 = F_fn_format(m, l1, l3, v24, int32(8953178), int32(4))
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
@@ -579,9 +579,9 @@ L35:
 	}
 L36:
 	;
-	v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8820058, 0, 1))))
+	v98 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8820040, 0, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v84)), 2, 1))) = uint8(v98)
-	v101 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8820056, 0, 2))))
+	v101 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8820038, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v84)))) = uint16(v101)
 	goto L31
 L37:
@@ -1020,7 +1020,7 @@ L103:
 L104:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 32, 4))) = v439
-	F__Z15sql_print_errorPKcz(m, int32(8835777), v21+int32(32))
+	F__Z15sql_print_errorPKcz(m, int32(8835759), v21+int32(32))
 	mBase = m.M
 	v457 = m.ExcPending
 	if v457 != 0 {
@@ -1071,7 +1071,7 @@ L110:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+56)) = v479
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+48)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+52)) = v21 + int32(112)
-	F__Z15sql_print_errorPKcz(m, int32(8835893), v21+int32(48))
+	F__Z15sql_print_errorPKcz(m, int32(8835875), v21+int32(48))
 	mBase = m.M
 	v491 = m.ExcPending
 	if v491 != 0 {
@@ -1115,7 +1115,7 @@ L116:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+64)) = v459
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+68)) = int32(2147483646) - v439
-	F__Z17sql_print_warningPKcz(m, int32(8835460), v21-int32(-64))
+	F__Z17sql_print_warningPKcz(m, int32(8835442), v21-int32(-64))
 	mBase = m.M
 	v513 = m.ExcPending
 	if v513 != 0 {
@@ -1264,7 +1264,7 @@ func F__ZN13MYSQL_BIN_LOG30write_transaction_handle_errorEPNS_18group_commit_ent
 		}
 	default:
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = v8
-		F_my_printf_error(m, v8, int32(8697965), int32(64), v6)
+		F_my_printf_error(m, v8, int32(8697947), int32(64), v6)
 		mBase = m.M
 		v37 = m.ExcPending
 		if v37 != 0 {

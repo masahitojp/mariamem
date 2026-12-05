@@ -451,7 +451,7 @@ func F___uselocale(m *base.Module, l0 int32) int32 {
 		} else {
 			v9 = l0
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[700])) = v9
+		*(*int32)(unsafe.Add(mBase, _consts[699])) = v9
 	} else {
 	}
 	v11 = int32(-1)

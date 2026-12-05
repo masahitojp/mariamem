@@ -84,7 +84,7 @@ func F__ZNSt3__212ctype_bynameIwEC1ERKNS_12basic_stringIcNS_11char_traitsIcEENS_
 			m.G0 = v7 + int32(16)
 			return l0
 		} else {
-			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8920067), l1)
+			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8920049), l1)
 			mBase = m.M
 			v26 = m.ExcPending
 			if v26 != 0 {
@@ -163,7 +163,7 @@ func F__ZNSt3__212ctype_bynameIwED1Ev(m *base.Module, l0 int32) int32 {
 	_ = v6
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16503388)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-	if base.B2i32(v6 != int32(0))&base.B2i32(v6 != int32(8962632))&base.B2i32(v6 != int32(8962656))&base.B2i32(v6 != int32(27464304))&base.B2i32(v6 != int32(27464328)) != 0 {
+	if base.B2i32(v6 != int32(0))&base.B2i32(v6 != int32(8962648))&base.B2i32(v6 != int32(8962672))&base.B2i32(v6 != int32(27464304))&base.B2i32(v6 != int32(27464328)) != 0 {
 		F_dlfree(m, v6)
 		mBase = m.M
 	} else {

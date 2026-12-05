@@ -392,7 +392,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 							v34 = int32(0)
 							v42 = int32(128)
 							v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
-							v46 = F_wc_RNG_HealthTest_ex_internal(m, v13, int32(1), v34, v34, int32(15988640), int32(48), int32(15988688), int32(32), v13+v42, v42, v45)
+							v46 = F_wc_RNG_HealthTest_ex_internal(m, v13, int32(1), v34, v34, int32(15988656), int32(48), int32(15988704), int32(32), v13+v42, v42, v45)
 							mBase = m.M
 							if v46 == v34 {
 								v52 = v34
@@ -401,9 +401,9 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 									v59 = int32(128)
 									v61 = v13 + v59 + v52
 									v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61+int32(4))), 0, 4)))
-									v67 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+int32(15988720))), 0, 8)))
+									v67 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+int32(15988736))), 0, 8)))
 									v68 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 0, 8)))
-									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+int32(15988724))), 0, 4)))
+									v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v52+int32(15988740))), 0, 4)))
 									__sv1, __sv1__h = base.Simd_p_i64x2_splat(v67 ^ v68)
 									v81, v81__h = base.Simd_p_fx382(m, v64^v76, v55, v55__h, __sv1, __sv1__h)
 									v83 = v52 + int32(8)
@@ -417,7 +417,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 									break
 								}
 								if base.Simd_p_v128_any_true(v81, v81__h) == int32(0) {
-									v104 = F___wrap_open(m, int32(8571381), int32(67108864), int32(0))
+									v104 = F___wrap_open(m, int32(8571363), int32(67108864), int32(0))
 									mBase = m.M
 									v107 = m.ExcPending
 									if v107 != 0 {
@@ -425,7 +425,7 @@ func F_wc_RNG_GenerateBlock(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 									} else {
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v104
 										if v104 == int32(-1) {
-											v114 = F___wrap_open(m, int32(8571394), int32(67108864), int32(0))
+											v114 = F___wrap_open(m, int32(8571376), int32(67108864), int32(0))
 											mBase = m.M
 											v115 = m.ExcPending
 											if v115 != 0 {

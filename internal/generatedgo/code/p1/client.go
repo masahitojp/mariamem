@@ -530,7 +530,7 @@ L33:
 	goto L32
 L34:
 	;
-	v167 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[65])))
+	v167 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[66])))
 	if v167 != 0 {
 		goto L62
 	} else {
@@ -950,7 +950,7 @@ L104:
 	goto L105
 L105:
 	;
-	v337 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[63])))
+	v337 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[64])))
 	if v337 == int32(0) {
 		goto L110
 	} else {

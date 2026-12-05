@@ -1255,7 +1255,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 128, 4)))
 				switch v27 {
 				case 0:
-					v30 = F__ZN6String6appendEPKcm(m, l1, int32(8745433), int32(4))
+					v30 = F__ZN6String6appendEPKcm(m, l1, int32(8745415), int32(4))
 					mBase = m.M
 					v31 = m.ExcPending
 					if v31 != 0 {
@@ -1314,7 +1314,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 1:
-					v34 = F__ZN6String6appendEPKcm(m, l1, int32(8742994), int32(7))
+					v34 = F__ZN6String6appendEPKcm(m, l1, int32(8742976), int32(7))
 					mBase = m.M
 					v35 = m.ExcPending
 					if v35 != 0 {
@@ -1373,7 +1373,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 2:
-					v38 = F__ZN6String6appendEPKcm(m, l1, int32(8764868), int32(5))
+					v38 = F__ZN6String6appendEPKcm(m, l1, int32(8764850), int32(5))
 					mBase = m.M
 					v39 = m.ExcPending
 					if v39 != 0 {
@@ -1432,7 +1432,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 3:
-					v42 = F__ZN6String6appendEPKcm(m, l1, int32(8763769), int32(4))
+					v42 = F__ZN6String6appendEPKcm(m, l1, int32(8763751), int32(4))
 					mBase = m.M
 					v43 = m.ExcPending
 					if v43 != 0 {
@@ -1491,7 +1491,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 4:
-					v46 = F__ZN6String6appendEPKcm(m, l1, int32(8720061), int32(3))
+					v46 = F__ZN6String6appendEPKcm(m, l1, int32(8720043), int32(3))
 					mBase = m.M
 					v47 = m.ExcPending
 					if v47 != 0 {
@@ -1550,7 +1550,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 5:
-					v50 = F__ZN6String6appendEPKcm(m, l1, int32(8739254), int32(4))
+					v50 = F__ZN6String6appendEPKcm(m, l1, int32(8739236), int32(4))
 					mBase = m.M
 					v51 = m.ExcPending
 					if v51 != 0 {
@@ -1609,7 +1609,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 6:
-					v54 = F__ZN6String6appendEPKcm(m, l1, int32(8773205), int32(6))
+					v54 = F__ZN6String6appendEPKcm(m, l1, int32(8773187), int32(6))
 					mBase = m.M
 					v55 = m.ExcPending
 					if v55 != 0 {
@@ -1668,7 +1668,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 7:
-					v58 = F__ZN6String6appendEPKcm(m, l1, int32(8786237), int32(6))
+					v58 = F__ZN6String6appendEPKcm(m, l1, int32(8786219), int32(6))
 					mBase = m.M
 					v59 = m.ExcPending
 					if v59 != 0 {
@@ -1727,7 +1727,7 @@ func F__ZN24Item_func_timestamp_diff5printEP6String15enum_query_type(m *base.Mod
 						}
 					}
 				case 8:
-					v62 = F__ZN6String6appendEPKcm(m, l1, int32(8786209), int32(11))
+					v62 = F__ZN6String6appendEPKcm(m, l1, int32(8786191), int32(11))
 					mBase = m.M
 					v63 = m.ExcPending
 					if v63 != 0 {

@@ -40,7 +40,7 @@ func F__ZN19Json_schema_min_len14handle_keywordEP3THDP11st_mem_rootP16st_json_en
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 28, 4))) = int32(0)
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v15 != int32(4) {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8590521)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8590503)
 		F_my_error(m, int32(4193), int32(0), v11+int32(16))
 		mBase = m.M
 		v27 = m.ExcPending
@@ -64,7 +64,7 @@ func F__ZN19Json_schema_min_len14handle_keywordEP3THDP11st_mem_rootP16st_json_en
 			return int32(0)
 		} else {
 			if base.F64_lt(v38, float64(0)) != 0 {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8590521)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8590503)
 				F_my_error(m, int32(4193), int32(0), v11)
 				mBase = m.M
 				v47 = m.ExcPending
@@ -155,7 +155,7 @@ func F__ZN19Json_schema_pattern14handle_keywordEP3THDP11st_mem_rootP16st_json_en
 	m.G0 = v10
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 36, 4)))
 	if v12 != int32(3) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8545426)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8545408)
 		F_my_error(m, int32(4193), int32(0), v10)
 		mBase = m.M
 		v22 = m.ExcPending
@@ -202,7 +202,7 @@ func F__ZN19Json_schema_pattern14handle_keywordEP3THDP11st_mem_rootP16st_json_en
 			} else {
 				if v37 != 0 {
 					v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+20))
-					v48 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v37, l1, int32(8953159), int32(0), v47)
+					v48 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v37, l1, int32(8953178), int32(0), v47)
 					mBase = m.M
 					v49 = m.ExcPending
 					if v49 != 0 {

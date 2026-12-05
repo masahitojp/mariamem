@@ -209,7 +209,7 @@ L6:
 	goto L4
 L7:
 	;
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[583]))) = uint8(v35)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[581]))) = uint8(v35)
 	v201 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+524)) = uint8(v201)
 	goto L6
@@ -500,7 +500,7 @@ L47:
 L48:
 	;
 	v176 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[583]))) = uint8(v176)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[581]))) = uint8(v176)
 	v178 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+124))
 	if v178 != 0 {
 		goto L49
@@ -571,8 +571,8 @@ L57:
 	goto L58
 L58:
 	;
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[583]))) = uint8(v35)
-	v189 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[203])))
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[581]))) = uint8(v35)
+	v189 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[201])))
 	v190 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v189)), 556, 4)))
 	v219 = base.B2i32(v190 == int32(5))
 	goto L4
@@ -792,7 +792,7 @@ func F__Z11ib_senderrfP3THD14ib_log_level_tjz(m *base.Module, l0 int32, l1 int32
 	} else {
 		if l0 != 0 {
 			if v11 == int32(0) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825763), int32(8706166), int32(21416))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825745), int32(8706148), int32(21416))
 				mBase = m.M
 				v39 = m.ExcPending
 				if v39 != 0 {
@@ -821,7 +821,7 @@ func F__Z11ib_senderrfP3THD14ib_log_level_tjz(m *base.Module, l0 int32, l1 int32
 					return
 				} else {
 					if l1 == int32(3) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706166), int32(21439))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8706148), int32(21439))
 						mBase = m.M
 						v44 = m.ExcPending
 						if v44 != 0 {
@@ -838,7 +838,7 @@ func F__Z11ib_senderrfP3THD14ib_log_level_tjz(m *base.Module, l0 int32, l1 int32
 				}
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825881), int32(8706166), int32(21413))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825863), int32(8706148), int32(21413))
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {

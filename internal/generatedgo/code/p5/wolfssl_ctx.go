@@ -351,7 +351,7 @@ func F_wolfSSL_CTX_set_default_verify_paths(m *base.Module, l0 int32) int32 {
 	_ = v58
 	var v60 int32
 	_ = v60
-	v5 = F_getenv(m, int32(8742504))
+	v5 = F_getenv(m, int32(8742486))
 	mBase = m.M
 	v8 = m.ExcPending
 	if v8 != 0 {
@@ -363,7 +363,7 @@ func F_wolfSSL_CTX_set_default_verify_paths(m *base.Module, l0 int32) int32 {
 		if v11 != 0 {
 			return int32(0)
 		} else {
-			v14 = F_getenv(m, int32(8779631))
+			v14 = F_getenv(m, int32(8779613))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {

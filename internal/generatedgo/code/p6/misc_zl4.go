@@ -717,7 +717,7 @@ L42:
 	goto L41
 L43:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8917510)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8917492)
 	goto L44
 L44:
 	;
@@ -755,7 +755,7 @@ L47:
 	}
 L48:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8924826)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8924808)
 	v215 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v209, v13+int32(4))
 	mBase = m.M
 	v216 = m.ExcPending
@@ -777,7 +777,7 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928484)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928466)
 	v226 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v220, v13+int32(4))
 	mBase = m.M
 	v227 = m.ExcPending
@@ -798,7 +798,7 @@ L51:
 	}
 L52:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928478)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928460)
 	v234 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v228, v13+int32(4))
 	mBase = m.M
 	v235 = m.ExcPending
@@ -833,7 +833,7 @@ L55:
 	goto L4
 L56:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8917510)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8917492)
 	goto L57
 L57:
 	;
@@ -871,7 +871,7 @@ L60:
 	}
 L61:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8924826)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8924808)
 	v274 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v268, v13+int32(4))
 	mBase = m.M
 	v275 = m.ExcPending
@@ -893,7 +893,7 @@ L62:
 	}
 L63:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928368)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928350)
 	v285 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v279, v13+int32(4))
 	mBase = m.M
 	v286 = m.ExcPending
@@ -914,7 +914,7 @@ L64:
 	}
 L65:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928478)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int32(8928460)
 	v293 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v287, v13+int32(4))
 	mBase = m.M
 	v294 = m.ExcPending
@@ -1090,7 +1090,7 @@ L86:
 	}
 L87:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8700055), int32(8705700), int32(980))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8700037), int32(8705682), int32(980))
 	mBase = m.M
 	v398 = m.ExcPending
 	if v398 != 0 {

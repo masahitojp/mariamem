@@ -985,7 +985,7 @@ L5:
 	goto L4
 L6:
 	;
-	v37 = F_fn_format(m, l3, l3, int32(8953159), l1, int32(3))
+	v37 = F_fn_format(m, l3, l3, int32(8953178), l1, int32(3))
 	mBase = m.M
 	v40 = m.ExcPending
 	if v40 != 0 {
@@ -1500,7 +1500,7 @@ L22:
 	goto L9
 L23:
 	;
-	v93 = F__ZN6String6appendEPKcm(m, v17+int32(-48), int32(8714371), int32(3))
+	v93 = F__ZN6String6appendEPKcm(m, v17+int32(-48), int32(8714353), int32(3))
 	mBase = m.M
 	v94 = m.ExcPending
 	if v94 != 0 {

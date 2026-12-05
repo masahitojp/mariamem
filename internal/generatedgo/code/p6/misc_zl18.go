@@ -39,7 +39,7 @@ func F__ZL18check_tx_isolationP7sys_varP3THDP7set_var(m *base.Module, l0 int32, 
 			m.G0 = v7 + int32(16)
 			return v24
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8753357)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8753339)
 			F_my_error(m, int32(1568), int32(0), v7)
 			mBase = m.M
 			v22 = m.ExcPending
@@ -1376,15 +1376,15 @@ func F__ZL18my_wc_mb_item_namePK15charset_info_stmPhS2_(m *base.Module, l0 int32
 		} else {
 			v13 = int32(30812)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 2))) = uint16(v13)
-			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1&int32(15))), 9692512, 1))))
+			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1&int32(15))), 9692528, 1))))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 3, 1))) = uint8(v17)
 			v19 = int32(4)
-			v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(l1)>>(uint(v19)%32))&int32(255))), 9692512, 1))))
+			v23 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(l1)>>(uint(v19)%32))&int32(255))), 9692528, 1))))
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l2))+2)) = uint8(v23)
 			return v19
 		}
 	} else {
-		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13661896, 0, 4)))
+		v28 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13661912, 0, 4)))
 		v29 = m.T0[v28].(func(*base.Module, int32, int32, int32, int32) int32)(m, l0, l1, l2, l3)
 		mBase = m.M
 		v32 = m.ExcPending

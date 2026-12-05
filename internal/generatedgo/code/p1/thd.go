@@ -100,7 +100,7 @@ func F_thd_kill_level(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[731])))
+		v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[732])))
 		if v25&int32(1) != 0 {
 			v28 = int32(100)
 		} else {
@@ -118,10 +118,10 @@ func F_thd_progress_end(m *base.Module, l0 int32) {
 	var v3 int32
 	_ = v3
 	v2 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 9964, 4)))
-	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[237])))
+	v3 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[238])))
 	if v2 == v3 {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[237]))) = int32(0)
-		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[248]))) = int64(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[238]))) = int32(0)
+		*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[249]))) = int64(0)
 	} else {
 	}
 	return
@@ -204,11 +204,11 @@ func F_thd_progress_report(m *base.Module, l0 int32, l1 int64, l2 int64) {
 	var v169 int32
 	_ = v169
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 9964, 4)))
-	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[237])))
+	v6 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[238])))
 	if v5 != v6 {
 		return
 	} else {
-		v8 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[248])))
+		v8 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[249])))
 		if l2 != v8 {
 			v11 = l0 + int32(5216)
 			v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 1))))
@@ -878,11 +878,11 @@ func F_thd_progress_report(m *base.Module, l0 int32, l1 int64, l2 int64) {
 			if v159 != 0 {
 				return
 			} else {
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[248]))) = l2
-				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[241]))) = l1
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[249]))) = l2
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[242]))) = l1
 				v162 = F___pthread_mutex_unlock(m, v11)
 				mBase = m.M
-				v165 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[243]))))
+				v165 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[244]))))
 				if v165 != int32(1) {
 					return
 				} else {
@@ -897,8 +897,8 @@ func F_thd_progress_report(m *base.Module, l0 int32, l1 int64, l2 int64) {
 				}
 			}
 		} else {
-			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[241]))) = l1
-			v165 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[243]))))
+			*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[242]))) = l1
+			v165 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[244]))))
 			if v165 != int32(1) {
 				return
 			} else {

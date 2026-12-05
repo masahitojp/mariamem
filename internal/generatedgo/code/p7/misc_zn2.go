@@ -1123,7 +1123,7 @@ func F__ZN20cmp_item_sort_stringD2Ev(m *base.Module, l0 int32) int32 {
 	_ = v13
 	var v21 int32
 	_ = v21
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16242480)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16242496)
 	v5 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 116, 1))))
 	if v5 == int32(1) {
 		v8 = m.G0
@@ -1827,7 +1827,7 @@ L4:
 	}
 L5:
 	;
-	v60 = F_open_cached_file(m, v26, v56, int32(8718604), int32(1024), int32(2097168))
+	v60 = F_open_cached_file(m, v26, v56, int32(8718586), int32(1024), int32(2097168))
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -1837,7 +1837,7 @@ L5:
 	}
 L6:
 	;
-	v34 = *(*int32)(unsafe.Add(mBase, _consts[537]))
+	v34 = *(*int32)(unsafe.Add(mBase, _consts[535]))
 	v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4)))
 	v56 = v35
 	goto L5
@@ -1849,10 +1849,10 @@ L8:
 	v37 = int32(27406024)
 	v38 = F___pthread_mutex_lock(m, v37)
 	mBase = m.M
-	v39 = *(*int32)(unsafe.Add(mBase, _consts[537]))
-	v40 = *(*int32)(unsafe.Add(mBase, _consts[538]))
+	v39 = *(*int32)(unsafe.Add(mBase, _consts[535]))
+	v40 = *(*int32)(unsafe.Add(mBase, _consts[536]))
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39+v40<<(uint(int32(2))%32))), 0, 4)))
-	v48 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v48 = *(*int32)(unsafe.Add(mBase, _consts[534]))
 	if v40 != v48 {
 		goto L9
 	} else {
@@ -1868,7 +1868,7 @@ L10:
 	goto L11
 L11:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[538])) = v50
+	*(*int32)(unsafe.Add(mBase, _consts[536])) = v50
 	v52 = F___pthread_mutex_unlock(m, v37)
 	mBase = m.M
 	v56 = v44
@@ -2224,7 +2224,7 @@ func F__ZN22Sql_cmd_optimize_table7executeEP3THD(m *base.Module, l0 int32, l1 in
 	} else {
 		v31 = int32(1)
 		v32 = int32(0)
-		v39 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v12, v10+int32(3168), int32(16825216), int32(13), v31, v32, v32, v32, int32(10922), v32, v32, v31)
+		v39 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v12, v10+int32(3168), int32(16825216), int32(13), v31, v32, v32, v32, int32(10923), v32, v32, v31)
 		mBase = m.M
 		v40 = m.ExcPending
 		if v40 != 0 {
@@ -3562,7 +3562,7 @@ L27:
 L28:
 	;
 	v117 = int32(4)
-	v119 = int32(8761110)
+	v119 = int32(8761092)
 	goto L23
 L29:
 	;
@@ -3977,7 +3977,7 @@ func F__ZN26Field_varstring_compressed7val_intEv(m *base.Module, l0 int32) int64
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 62, 2))) = uint16(v68)
 			v70 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+62)))
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+6)) = uint16(v70)
-			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v8+int32(-56), v18, v8+int32(-58), int32(8744448), v41, v42, v43)
+			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v8+int32(-56), v18, v8+int32(-58), int32(8744430), v41, v42, v43)
 			mBase = m.M
 			v78 = m.ExcPending
 			if v78 != 0 {

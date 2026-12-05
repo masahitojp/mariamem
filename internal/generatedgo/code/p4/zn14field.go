@@ -130,7 +130,7 @@ func F__ZN14Field_longlong4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) i
 				return v27
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009972), int32(16010128), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {

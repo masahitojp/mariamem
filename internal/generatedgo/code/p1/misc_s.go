@@ -746,7 +746,7 @@ func F___secs_to_zone(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) {
 	v5 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v5
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(15921811)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4))) = int32(15921827)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = v5
 	return
 }
@@ -1231,7 +1231,7 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1510])) = int32(8388608)
+	*(*int32)(unsafe.Add(mBase, _consts[1511])) = int32(8388608)
 	goto L9
 L8:
 	;
@@ -1413,7 +1413,7 @@ L29:
 	goto L28
 L30:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1636])) = int32(8)
+	*(*int32)(unsafe.Add(mBase, _consts[1637])) = int32(8)
 	goto L32
 L31:
 	;
@@ -1477,7 +1477,7 @@ L40:
 	mBase = m.M
 	F___unlock(m, v121)
 	mBase = m.M
-	F___wasi_callback_signal(m, int32(8578681))
+	F___wasi_callback_signal(m, int32(8578663))
 	mBase = m.M
 	v129 = v124
 	goto L34
@@ -1551,7 +1551,7 @@ L51:
 	goto L49
 L52:
 	;
-	F___wasi_callback_signal(m, int32(8578681))
+	F___wasi_callback_signal(m, int32(8578663))
 	mBase = m.M
 	goto L54
 L53:

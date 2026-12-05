@@ -3945,7 +3945,7 @@ func F_wolfSSL_UseSupportedCurve(m *base.Module, l0 int32, l1 int32) int32 {
 	} else {
 		v11 = (l1 - int32(15)) & int32(65535)
 		if base.Ui32(v11) <= base.Ui32(int32(245)) {
-			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(15930416))), 0, 1))))
+			v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(15930432))), 0, 1))))
 			v17 = v16
 		} else {
 			v17 = int32(0)
@@ -4680,7 +4680,7 @@ L5:
 	;
 	v19 = int32(-344)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+448)) = v19
-	F_WOLFSSL_ERROR_LINE(m, v19, int32(8815616), int32(14778), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v19, int32(8815598), int32(14778), int32(8707419), int32(0))
 	mBase = m.M
 	v29 = m.ExcPending
 	if v29 != 0 {
@@ -4767,7 +4767,7 @@ L17:
 	;
 	v39 = int32(-317)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+448)) = v39
-	F_WOLFSSL_ERROR_LINE(m, v39, int32(8815616), int32(14834), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v39, int32(8815598), int32(14834), int32(8707419), int32(0))
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {
@@ -4798,7 +4798,7 @@ L22:
 	;
 	v51 = int32(-317)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+448)) = v51
-	F_WOLFSSL_ERROR_LINE(m, v51, int32(8815616), int32(14853), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v51, int32(8815598), int32(14853), int32(8707419), int32(0))
 	mBase = m.M
 	v59 = m.ExcPending
 	if v59 != 0 {
@@ -4817,7 +4817,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+448)) = v66
-	F_WOLFSSL_ERROR_LINE(m, v66, int32(8815616), int32(14917), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v66, int32(8815598), int32(14917), int32(8707419), int32(0))
 	mBase = m.M
 	v1274 = m.ExcPending
 	if v1274 != 0 {
@@ -4895,7 +4895,7 @@ L33:
 L34:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+448)) = v87
-	F_WOLFSSL_ERROR_LINE(m, v87, int32(8815616), int32(14925), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v87, int32(8815598), int32(14925), int32(8707419), int32(0))
 	mBase = m.M
 	v95 = m.ExcPending
 	if v95 != 0 {
@@ -5096,7 +5096,7 @@ L54:
 	}
 L55:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v110, int32(8815616), int32(14950), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v110, int32(8815598), int32(14950), int32(8707419), int32(0))
 	mBase = m.M
 	v120 = m.ExcPending
 	if v120 != 0 {
@@ -5172,7 +5172,7 @@ L64:
 	}
 L65:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v149, int32(8815616), int32(14976), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v149, int32(8815598), int32(14976), int32(8707419), int32(0))
 	mBase = m.M
 	v159 = m.ExcPending
 	if v159 != 0 {
@@ -5207,7 +5207,7 @@ L69:
 	}
 L70:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v192, int32(8815616), int32(15008), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v192, int32(8815598), int32(15008), int32(8707419), int32(0))
 	mBase = m.M
 	v205 = m.ExcPending
 	if v205 != 0 {
@@ -5271,7 +5271,7 @@ L79:
 	}
 L80:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v232, int32(8815616), int32(15037), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v232, int32(8815598), int32(15037), int32(8707419), int32(0))
 	mBase = m.M
 	v242 = m.ExcPending
 	if v242 != 0 {
@@ -5483,7 +5483,7 @@ L108:
 	;
 	v342 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(144))), 0, 4)))
 	v345 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0+int32(4484))), 0, 4)))
-	v346 = F_wc_Tls13_HKDF_Expand_Label_ex(m, v268+int32(16), v329, v278+int32(117), v329, int32(15930920), int32(6), int32(15930927), int32(7), v292+int32(224), v329, v328, v342, v345)
+	v346 = F_wc_Tls13_HKDF_Expand_Label_ex(m, v268+int32(16), v329, v278+int32(117), v329, int32(15930936), int32(6), int32(15930943), int32(7), v292+int32(224), v329, v328, v342, v345)
 	mBase = m.M
 	v348 = v346
 	goto L93
@@ -6152,7 +6152,7 @@ L213:
 	goto L86
 L214:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v771, int32(8815616), int32(15073), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v771, int32(8815598), int32(15073), int32(8707419), int32(0))
 	mBase = m.M
 	v784 = m.ExcPending
 	if v784 != 0 {
@@ -6644,7 +6644,7 @@ L305:
 	goto L223
 L306:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v1054, int32(8815616), int32(15090), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v1054, int32(8815598), int32(15090), int32(8707419), int32(0))
 	mBase = m.M
 	v1070 = m.ExcPending
 	if v1070 != 0 {
@@ -6691,7 +6691,7 @@ L311:
 	}
 L312:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v1099, int32(8815616), int32(15108), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v1099, int32(8815598), int32(15108), int32(8707419), int32(0))
 	mBase = m.M
 	v1109 = m.ExcPending
 	if v1109 != 0 {
@@ -6738,7 +6738,7 @@ L317:
 	}
 L318:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v1129, int32(8815616), int32(15123), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v1129, int32(8815598), int32(15123), int32(8707419), int32(0))
 	mBase = m.M
 	v1139 = m.ExcPending
 	if v1139 != 0 {
@@ -6763,7 +6763,7 @@ L320:
 	}
 L321:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v1152, int32(8815616), int32(15134), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v1152, int32(8815598), int32(15134), int32(8707419), int32(0))
 	mBase = m.M
 	v1162 = m.ExcPending
 	if v1162 != 0 {
@@ -6793,7 +6793,7 @@ L324:
 	}
 L325:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v1193, int32(8815616), int32(15169), int32(8707437), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v1193, int32(8815598), int32(15169), int32(8707419), int32(0))
 	mBase = m.M
 	v1203 = m.ExcPending
 	if v1203 != 0 {
@@ -7688,7 +7688,7 @@ func F_wolfSSL_key_update_response(m *base.Module, l0 int32, l1 int32) int32 {
 	return v30
 }
 func F_wolfSSL_lib_version(m *base.Module) int32 {
-	return int32(8820011)
+	return int32(8819993)
 }
 func F_wolfSSL_set_read_ahead(m *base.Module, l0 int32, l1 int32) int32 {
 	mBase := m.M

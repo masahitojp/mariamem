@@ -156,7 +156,7 @@ func F__ZN10buf_pool_t22insert_into_flush_listEP10buf_page_tP11buf_block_ty(m *b
 				atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, l1, int32(16), 8))), uint64(v3))
 				return
 			} else {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 				mBase = m.M
 				v28 = m.ExcPending
 				if v28 != 0 {
@@ -337,7 +337,7 @@ L9:
 	}
 L10:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895197), int32(8704841), int32(1286))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895179), int32(8704823), int32(1286))
 	mBase = m.M
 	v24 = m.ExcPending
 	if v24 != 0 {
@@ -361,7 +361,7 @@ L13:
 	goto L1
 L14:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {

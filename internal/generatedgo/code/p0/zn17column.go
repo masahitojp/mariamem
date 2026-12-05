@@ -435,15 +435,15 @@ func F__ZN17Column_definition18prepare_blob_fieldEP3THD(m *base.Module, l0 int32
 				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				v33 = base.B2i32(v31 == int32(18521900))
 				if v31 == int32(18521900) {
-					v34 = int32(8797075)
+					v34 = int32(8797057)
 				} else {
-					v34 = int32(8722912)
+					v34 = int32(8722894)
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = v34
 				if v31 == int32(18521900) {
-					v38 = int32(8718396)
+					v38 = int32(8718378)
 				} else {
-					v38 = int32(8745384)
+					v38 = int32(8745366)
 				}
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v38
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v28

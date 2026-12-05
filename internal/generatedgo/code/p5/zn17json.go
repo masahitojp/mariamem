@@ -122,7 +122,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 							} else {
 								v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 								if v83 != 0 {
-									F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v85, v78, int32(8781017), int32(1), int32(2))
+									F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v85, v78, int32(8780999), int32(1), int32(2))
 									mBase = m.M
 									v90 = m.ExcPending
 									if v90 != 0 {
@@ -169,7 +169,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 					} else {
 						v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 						if v36 != 0 {
-							F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8781017), int32(1), int32(2))
+							F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8780999), int32(1), int32(2))
 							mBase = m.M
 							v43 = m.ExcPending
 							if v43 != 0 {
@@ -215,7 +215,7 @@ func F__ZN17Json_table_column3setEP3THDNS_9enum_typeERK25st_mysql_const_lex_stri
 				} else {
 					v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))))
 					if v36 != 0 {
-						F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8781017), int32(1), int32(2))
+						F__Z20report_path_error_exPKcP14st_json_path_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v38, v31, int32(8780999), int32(1), int32(2))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {

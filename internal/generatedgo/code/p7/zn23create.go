@@ -603,7 +603,7 @@ func F__ZN23Create_func_lpad_oracle13create_nativeEP3THDPK25st_mysql_const_lex_s
 					v100 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 96, 4))) = v100
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99))+80)) = v100
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v99)))) = int32(16279188)
 					v106 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v99))+68)))
 					v108 = v106 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v99))+68)) = uint16(v108)

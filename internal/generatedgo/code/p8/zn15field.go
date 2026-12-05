@@ -154,7 +154,7 @@ func F__ZN15Field_timestamp13store_decimalEPK10my_decimal(m *base.Module, l0 int
 	}
 	base.MemoryFill(m, v8+int32(40), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 552, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+36)) = int32(16060672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+36)) = int32(16060688)
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 1880, 4)))
 	v30 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 1884, 1))))
 	if v30&int32(4) != 0 {
@@ -269,7 +269,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 	if v14&int32(1) != 0 {
 		v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4)))
 		if v33 != int32(1) {
-			F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634795))
+			F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634777))
 			mBase = m.M
 			v40 = m.ExcPending
 			if v40 != 0 {
@@ -299,7 +299,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 				if v53 != 0 {
 					return int32(0)
 				} else {
-					v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+					v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 					mBase = m.M
 					v56 = m.ExcPending
 					if v56 != 0 {
@@ -333,7 +333,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 						} else {
 							v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 							if v77 != 0 {
-								F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+								F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 								mBase = m.M
 								v81 = m.ExcPending
 								if v81 != 0 {
@@ -344,7 +344,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 									return v96
 								}
 							} else {
-								v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+								v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 								mBase = m.M
 								v84 = m.ExcPending
 								if v84 != 0 {
@@ -359,7 +359,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 					} else {
 						v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+24))
 						if v63 == int32(0) {
-							F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634795))
+							F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634777))
 							mBase = m.M
 							v89 = m.ExcPending
 							if v89 != 0 {
@@ -393,7 +393,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 							} else {
 								v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 								if v77 != 0 {
-									F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+									F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 									mBase = m.M
 									v81 = m.ExcPending
 									if v81 != 0 {
@@ -404,7 +404,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 										return v96
 									}
 								} else {
-									v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+									v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 									mBase = m.M
 									v84 = m.ExcPending
 									if v84 != 0 {
@@ -431,7 +431,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 			if v18 == int32(0) {
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4)))
 				if v33 != int32(1) {
-					F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634795))
+					F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634777))
 					mBase = m.M
 					v40 = m.ExcPending
 					if v40 != 0 {
@@ -461,7 +461,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 						if v53 != 0 {
 							return int32(0)
 						} else {
-							v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+							v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 							mBase = m.M
 							v56 = m.ExcPending
 							if v56 != 0 {
@@ -495,7 +495,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 								} else {
 									v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 									if v77 != 0 {
-										F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+										F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 										mBase = m.M
 										v81 = m.ExcPending
 										if v81 != 0 {
@@ -506,7 +506,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 											return v96
 										}
 									} else {
-										v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+										v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 										mBase = m.M
 										v84 = m.ExcPending
 										if v84 != 0 {
@@ -521,7 +521,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 							} else {
 								v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+24))
 								if v63 == int32(0) {
-									F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634795))
+									F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634777))
 									mBase = m.M
 									v89 = m.ExcPending
 									if v89 != 0 {
@@ -555,7 +555,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 									} else {
 										v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 										if v77 != 0 {
-											F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+											F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 											mBase = m.M
 											v81 = m.ExcPending
 											if v81 != 0 {
@@ -566,7 +566,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 												return v96
 											}
 										} else {
-											v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+											v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 											mBase = m.M
 											v84 = m.ExcPending
 											if v84 != 0 {
@@ -594,7 +594,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 				} else {
 					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 32, 4)))
 					if v33 != int32(1) {
-						F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634795))
+						F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1265), l3, int32(8634777))
 						mBase = m.M
 						v40 = m.ExcPending
 						if v40 != 0 {
@@ -624,7 +624,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 							if v53 != 0 {
 								return int32(0)
 							} else {
-								v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+								v55 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 								mBase = m.M
 								v56 = m.ExcPending
 								if v56 != 0 {
@@ -658,7 +658,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 									} else {
 										v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 										if v77 != 0 {
-											F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+											F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 											mBase = m.M
 											v81 = m.ExcPending
 											if v81 != 0 {
@@ -669,7 +669,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 												return v96
 											}
 										} else {
-											v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+											v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 											mBase = m.M
 											v84 = m.ExcPending
 											if v84 != 0 {
@@ -684,7 +684,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 								} else {
 									v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+24))
 									if v63 == int32(0) {
-										F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634795))
+										F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, int32(1264), l3, int32(8634777))
 										mBase = m.M
 										v89 = m.ExcPending
 										if v89 != 0 {
@@ -718,7 +718,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 										} else {
 											v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4)))
 											if v77 != 0 {
-												F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634795))
+												F__ZNK5Field20set_datetime_warningEN21Sql_state_errno_level18enum_warning_levelEjPK7ErrConvPKci(m, l0, v77, l3, int32(8634777))
 												mBase = m.M
 												v81 = m.ExcPending
 												if v81 != 0 {
@@ -729,7 +729,7 @@ func F__ZN15Field_timestamp23store_TIME_with_warningEP3THDPK8DatetimePK7ErrConvi
 													return v96
 												}
 											} else {
-												v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634795))
+												v83 = F__ZN14Field_temporal36store_TIME_return_code_with_warningsEiPK7ErrConvPKc(m, l0, l4, l3, int32(8634777))
 												mBase = m.M
 												v84 = m.ExcPending
 												if v84 != 0 {
@@ -851,7 +851,7 @@ func F__ZN15Field_varstring11val_decimalEP10my_decimal(m *base.Module, l0 int32,
 		v46 = (v22 ^ v38) & int32(255) * int32(257)
 		*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 30, 2))) = uint16(v46)
 		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+14)) = uint16(v46)
-		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v19, v11+int32(14), int32(8763149), v21, v30, v28)
+		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v19, v11+int32(14), int32(8763131), v21, v30, v28)
 		mBase = m.M
 		v55 = m.ExcPending
 		if v55 != 0 {

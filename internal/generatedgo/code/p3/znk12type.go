@@ -640,7 +640,7 @@ func F__ZNK12Type_handler43Column_definition_validate_check_constraintEP3THDP17C
 				v44 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+40))
 				v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v45
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = int32(8764256)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = int32(8764238)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v44
 				F_my_error(m, int32(1901), int32(0), v8)
 				mBase = m.M

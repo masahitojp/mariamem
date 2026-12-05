@@ -4140,7 +4140,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 							v87 = v30
 						} else {
 							v35 = int32(4)
-							v37 = F_strcmp(m, int32(8800273), l1)
+							v37 = F_strcmp(m, int32(8800255), l1)
 							mBase = m.M
 							if v37 == int32(0) {
 								v77 = v35
@@ -4156,7 +4156,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 								}
 								v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 							} else {
-								v41 = F_strcmp(m, int32(8819077), l1)
+								v41 = F_strcmp(m, int32(8819059), l1)
 								mBase = m.M
 								if v41 == int32(0) {
 									v77 = v35
@@ -4172,7 +4172,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 									}
 									v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 								} else {
-									v45 = F_strcmp(m, int32(8814951), l1)
+									v45 = F_strcmp(m, int32(8814933), l1)
 									mBase = m.M
 									if v45 == int32(0) {
 										v77 = int32(5)
@@ -4188,7 +4188,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 										}
 										v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 									} else {
-										v50 = F_strcmp(m, int32(8812339), l1)
+										v50 = F_strcmp(m, int32(8812321), l1)
 										mBase = m.M
 										if v50 == int32(0) {
 											v77 = int32(6)
@@ -4204,7 +4204,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 											}
 											v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 										} else {
-											v55 = F_strcmp(m, int32(8814540), l1)
+											v55 = F_strcmp(m, int32(8814522), l1)
 											mBase = m.M
 											if v55 == int32(0) {
 												v77 = int32(7)
@@ -4220,7 +4220,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 												}
 												v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 											} else {
-												v60 = F_strcmp(m, int32(8817854), l1)
+												v60 = F_strcmp(m, int32(8817836), l1)
 												mBase = m.M
 												if v60 == int32(0) {
 													v77 = int32(8)
@@ -4236,7 +4236,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 													}
 													v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 												} else {
-													v65 = F_strcmp(m, int32(8814979), l1)
+													v65 = F_strcmp(m, int32(8814961), l1)
 													mBase = m.M
 													if v65 == int32(0) {
 														v77 = int32(16)
@@ -4252,7 +4252,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 														}
 														v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 													} else {
-														v70 = F_strcmp(m, int32(8812438), l1)
+														v70 = F_strcmp(m, int32(8812420), l1)
 														mBase = m.M
 														if v70 == int32(0) {
 															v77 = int32(17)
@@ -4268,7 +4268,7 @@ func F_wolfSSL_X509_pubkey_digest(m *base.Module, l0 int32, l1 int32, l2 int32, 
 															}
 															v87 = int32(base.Ui32(v79^int32(-1)) >> (uint(int32(31)) % 32))
 														} else {
-															v75 = F_strcmp(m, int32(8813334), l1)
+															v75 = F_strcmp(m, int32(8813316), l1)
 															mBase = m.M
 															if v75 != 0 {
 																v87 = v30

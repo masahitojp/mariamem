@@ -322,8 +322,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 										v115 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114)), 0, 8)))
 										v120 = v99 + v103
 										if base.B2i32(v115&int64(-256) == int64(4849336966747728640))&base.B2i32(v110 != v54) == int32(0) {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8961992)
-											v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8962008)
+											v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962020), v16+int32(8), l0, v51)
 											mBase = m.M
 											v157 = m.ExcPending
 											if v157 != 0 {
@@ -468,8 +468,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 																return
 															}
 														} else {
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8961992)
-															F___cxa_throw(m, v161, int32(8962004), int32(53))
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8962008)
+															F___cxa_throw(m, v161, int32(8962020), int32(53))
 															mBase = m.M
 															v168 = m.ExcPending
 															if v168 != 0 {
@@ -562,8 +562,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 												}
 											} else {
 												if v133 != 0 {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8961992)
-													v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962004), v16+int32(8), l0, v51)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = int32(8962008)
+													v156 = F__ZN10__cxxabiv1L24exception_spec_can_catchExPKhhPKNS_16__shim_type_infoEPvP17_Unwind_Exceptionm(m, v53, v120, v76, int32(8962020), v16+int32(8), l0, v51)
 													mBase = m.M
 													v157 = m.ExcPending
 													if v157 != 0 {
@@ -708,8 +708,8 @@ func F___cxa_call_unexpected(m *base.Module, l0 int32) {
 																		return
 																	}
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8961992)
-																	F___cxa_throw(m, v161, int32(8962004), int32(53))
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 0, 4))) = int32(8962008)
+																	F___cxa_throw(m, v161, int32(8962020), int32(53))
 																	mBase = m.M
 																	v168 = m.ExcPending
 																	if v168 != 0 {

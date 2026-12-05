@@ -2542,7 +2542,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v315)))) = v338
 							v340 = base.F64_convert_i32_u(v338)
 							v341 = base.F64_mul(v250, v340)
-							v346 = *(*float64)(unsafe.Add(mBase, _consts[972]))
+							v346 = *(*float64)(unsafe.Add(mBase, _consts[973]))
 							v352 = base.F64_add(v299, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v341, v341), float64(0.000244140625)), v346), base.F64_mul(l4, base.F64_mul(v340, float64(2.807354922057604)))))
 							v354 = v293 + int32(28)
 							v356 = v297 + int32(7)
@@ -2659,7 +2659,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v528)), 0, 4))) = v530
 					v548 = base.F64_convert_i32_u(v530)
 					v549 = base.F64_mul(v250, v548)
-					v554 = *(*float64)(unsafe.Add(mBase, _consts[972]))
+					v554 = *(*float64)(unsafe.Add(mBase, _consts[973]))
 					v562 = F_log2(m, base.F64_convert_i32_u((v537-v526)>>(uint(int32(2))%32)+int32(1)))
 					mBase = m.M
 					v566 = base.F64_add(v532, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v549, v549), float64(0.000244140625)), v554), base.F64_mul(l4, base.F64_mul(v562, v548))))
@@ -2793,7 +2793,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v315)))) = v338
 						v340 = base.F64_convert_i32_u(v338)
 						v341 = base.F64_mul(v250, v340)
-						v346 = *(*float64)(unsafe.Add(mBase, _consts[972]))
+						v346 = *(*float64)(unsafe.Add(mBase, _consts[973]))
 						v352 = base.F64_add(v299, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v341, v341), float64(0.000244140625)), v346), base.F64_mul(l4, base.F64_mul(v340, float64(2.807354922057604)))))
 						v354 = v293 + int32(28)
 						v356 = v297 + int32(7)
@@ -2910,7 +2910,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v528)), 0, 4))) = v530
 				v548 = base.F64_convert_i32_u(v530)
 				v549 = base.F64_mul(v250, v548)
-				v554 = *(*float64)(unsafe.Add(mBase, _consts[972]))
+				v554 = *(*float64)(unsafe.Add(mBase, _consts[973]))
 				v562 = F_log2(m, base.F64_convert_i32_u((v537-v526)>>(uint(int32(2))%32)+int32(1)))
 				mBase = m.M
 				v566 = base.F64_add(v532, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v549, v549), float64(0.000244140625)), v554), base.F64_mul(l4, base.F64_mul(v562, v548))))
@@ -3007,7 +3007,7 @@ func F__ZN6Unique12get_use_costEP3THDPjmjmdbPb(m *base.Module, l0 int32, l1 int3
 		v739 = float64(0.000244140625)
 		v743 = base.F64_convert_i32_u(v711)
 		v744 = base.F64_mul(v737, v743)
-		v749 = *(*float64)(unsafe.Add(mBase, _consts[972]))
+		v749 = *(*float64)(unsafe.Add(mBase, _consts[973]))
 		v780 = base.F64_add(base.F64_mul(base.F64_ceil(base.F64_mul(base.F64_mul(base.F64_convert_i32_u(l1), v737), v739)), v78), base.F64_add(base.F64_add(base.F64_mul(v78, base.F64_ceil(base.F64_mul(base.F64_mul(v81, v35), v84))), base.F64_add(base.F64_mul(base.F64_mul(v78, base.F64_convert_i32_u(v32)), base.F64_ceil(base.F64_mul(base.F64_mul(v81, base.F64_convert_i32_u(v31)), v84))), v75)), base.F64_add(v578, base.F64_add(base.F64_mul(base.F64_mul(base.F64_add(v744, v744), v739), v749), base.F64_mul(l4, base.F64_mul(v735, v743))))))
 	}
 	return v780

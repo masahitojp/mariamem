@@ -20,7 +20,7 @@ func F__ZNK21Field_blob_compressed8sql_typeER6String(m *base.Module, l0 int32, l
 	if v4 != 0 {
 		return
 	} else {
-		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
+		v7 = F__ZN6String6appendEPKcm(m, l1, int32(8827029), int32(24))
 		v8 = m.ExcPending
 		if v8 != 0 {
 			return

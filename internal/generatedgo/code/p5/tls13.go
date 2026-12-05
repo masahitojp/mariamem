@@ -1387,7 +1387,7 @@ L128:
 L129:
 	;
 	v554 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-	v555 = F_AddPacketInfo(m, l0, int32(8623839), int32(22), v243, v544, int32(1), int32(0), v554)
+	v555 = F_AddPacketInfo(m, l0, int32(8623821), int32(22), v243, v544, int32(1), int32(0), v554)
 	mBase = m.M
 	v556 = m.ExcPending
 	if v556 != 0 {

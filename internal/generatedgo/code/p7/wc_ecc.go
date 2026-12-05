@@ -5062,8 +5062,8 @@ L1:
 	v58 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 8312, 4))) = v58
 	base.Simd_p_v128_store(m, v19, int32(8272), v55, v55__h)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[135]))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[137]))) = v19 + int32(8320)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[133]))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[135]))) = v19 + int32(8320)
 	if l3 == v58 {
 		goto L6
 	} else {
@@ -5298,7 +5298,7 @@ L40:
 	}
 L41:
 	;
-	v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[138])))
+	v147 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+uint64(_consts[136])))
 	if v147 == int32(0) {
 		goto L45
 	} else {

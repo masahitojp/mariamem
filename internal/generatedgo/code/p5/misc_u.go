@@ -3900,9 +3900,9 @@ func F_ungetwc(m *base.Module, l0 int32, l1 int32) int32 {
 		if v100 == v98 {
 			v106 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772168, 0, 4)))
 			if v106 != 0 {
-				v107 = int32(8962656)
+				v107 = int32(8962672)
 			} else {
-				v107 = int32(8962632)
+				v107 = int32(8962648)
 			}
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+128)) = v107
 		} else {
@@ -5817,7 +5817,7 @@ L134:
 	v457 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v299))+4))
 	v458 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v457)), 12, 4)))
 	v459 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v458)), 0, 1))))
-	v462 = int32(8953159)
+	v462 = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295+int32(20))), 0, 4))) = v462
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295+int32(76))), 0, 4))) = v459
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v295+v452)), 0, 4))) = v462
@@ -7119,7 +7119,7 @@ func F_update_state_info(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218+int32(368))), 0, 4)))
 				v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v222
-				F_mi_check_print_error(m, l0, int32(8638623), v15)
+				F_mi_check_print_error(m, l0, int32(8638605), v15)
 				mBase = m.M
 				v226 = m.ExcPending
 				if v226 != 0 {
@@ -7155,7 +7155,7 @@ func F_update_state_info(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218+int32(368))), 0, 4)))
 						v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 4)))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v222
-						F_mi_check_print_error(m, l0, int32(8638623), v15)
+						F_mi_check_print_error(m, l0, int32(8638605), v15)
 						mBase = m.M
 						v226 = m.ExcPending
 						if v226 != 0 {
@@ -7193,7 +7193,7 @@ func F_update_state_info(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				v221 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v218+int32(368))), 0, 4)))
 				v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = v222
-				F_mi_check_print_error(m, l0, int32(8638623), v15)
+				F_mi_check_print_error(m, l0, int32(8638605), v15)
 				mBase = m.M
 				v226 = m.ExcPending
 				if v226 != 0 {

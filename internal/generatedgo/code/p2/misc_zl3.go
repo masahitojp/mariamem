@@ -28,7 +28,7 @@ func F__ZL30binlog_create_tmp_format_checkP7sys_varP3THDP7set_var(m *base.Module
 	v8 = base.B2i32(v6 == v4)
 	if v8 != base.B2i32(v6&int64(2) == v4) {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		v16 = F__Z20throw_bounds_warningP3THDPKcS2_(m, l1, v14, int32(8788737))
+		v16 = F__Z20throw_bounds_warningP3THDPKcS2_(m, l1, v14, int32(8788719))
 		mBase = m.M
 		v19 = m.ExcPending
 		if v19 != 0 {
@@ -2115,9 +2115,9 @@ L4:
 	}
 L5:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 72, 4))) = int32(8821460)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+68)) = int32(8611081)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+64)) = int32(8797696)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 72, 4))) = int32(8821442)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+68)) = int32(8611063)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+64)) = int32(8797678)
 	F_my_error(m, int32(1621), int32(0), v38-int32(-64))
 	mBase = m.M
 	v53 = m.ExcPending
@@ -2288,7 +2288,7 @@ L26:
 	v111 = int32(20)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 4, 4))) = int32(base.Ui32(v75) >> (uint(v111) % 32))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38)))) = int32(base.Ui32(v35) >> (uint(v111) % 32))
-	F__Z15sql_print_errorPKcz(m, int32(8570751), v38)
+	F__Z15sql_print_errorPKcz(m, int32(8570733), v38)
 	mBase = m.M
 	v119 = m.ExcPending
 	if v119 != 0 {
@@ -2733,7 +2733,7 @@ L92:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v600))+40)) = v607
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v600))+36)) = v602
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v600))+32)) = v612
-	F__Z21sql_print_informationPKcz(m, int32(8867067), v600+int32(32))
+	F__Z21sql_print_informationPKcz(m, int32(8867049), v600+int32(32))
 	mBase = m.M
 	v666 = m.ExcPending
 	if v666 != 0 {
@@ -3126,7 +3126,7 @@ L157:
 	goto L154
 L158:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790907), int32(8704841), int32(1859))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790889), int32(8704823), int32(1859))
 	mBase = m.M
 	v1099 = m.ExcPending
 	if v1099 != 0 {
@@ -3308,7 +3308,7 @@ L184:
 	}
 L185:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895198), int32(8704841), int32(1878))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895180), int32(8704823), int32(1878))
 	mBase = m.M
 	v1200 = m.ExcPending
 	if v1200 != 0 {
@@ -4437,7 +4437,7 @@ L371:
 	}
 L372:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 	mBase = m.M
 	v2077 = m.ExcPending
 	if v2077 != 0 {
@@ -5108,7 +5108,7 @@ L478:
 	;
 	v2762 = F___pthread_mutex_unlock(m, int32(18742272))
 	mBase = m.M
-	F_my_printf_error(m, int32(1221), int32(8671014), int32(64), int32(0))
+	F_my_printf_error(m, int32(1221), int32(8670996), int32(64), int32(0))
 	mBase = m.M
 	v2768 = m.ExcPending
 	if v2768 != 0 {
@@ -7105,7 +7105,7 @@ L792:
 	v4880 = int32(20)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v2783))+24)) = int32(base.Ui32(v2794) >> (uint(v4880) % 32))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v2783))+16)) = int32(base.Ui32(v2787) >> (uint(v4880) % 32))
-	F__Z21sql_print_informationPKcz(m, int32(8872967), v2783+int32(16))
+	F__Z21sql_print_informationPKcz(m, int32(8872949), v2783+int32(16))
 	mBase = m.M
 	v4890 = m.ExcPending
 	if v4890 != 0 {
@@ -8120,7 +8120,7 @@ L80:
 	goto L81
 L81:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704429), int32(5114))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704411), int32(5114))
 	mBase = m.M
 	v256 = m.ExcPending
 	if v256 != 0 {
@@ -8450,7 +8450,7 @@ L3:
 	goto L7
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8795668), int32(8702402), int32(267))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8795650), int32(8702384), int32(267))
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {
@@ -8508,7 +8508,7 @@ L10:
 	}
 L11:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756874), int32(8702402), int32(269))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756856), int32(8702384), int32(269))
 	mBase = m.M
 	v36 = m.ExcPending
 	if v36 != 0 {
@@ -8518,7 +8518,7 @@ L11:
 	}
 L12:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756941), int32(8702402), int32(268))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756923), int32(8702384), int32(268))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {
@@ -9447,7 +9447,7 @@ L11:
 	goto L12
 L12:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 	mBase = m.M
 	v90 = m.ExcPending
 	if v90 != 0 {
@@ -11225,7 +11225,7 @@ func F__ZL32dict_stats_report_bad_index_statPK12dict_table_tPK12dict_index_tPKcm
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = l3
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 12, 4))) = v8 + int32(32)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v8 + int32(240)
-		F__Z21sql_print_informationPKcz(m, int32(8745890), v8)
+		F__Z21sql_print_informationPKcz(m, int32(8745872), v8)
 		mBase = m.M
 		v30 = m.ExcPending
 		if v30 != 0 {
@@ -11282,7 +11282,7 @@ func F__ZL33get_partition_id_linear_key_nosubP14partition_infoPjPx(m *base.Modul
 func F__ZL33i_s_innodb_buffer_pool_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12604)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12605)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18748224)
 	return int32(0)
 }
@@ -11862,7 +11862,7 @@ L7:
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 340, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 32, 4))) = l0
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10975)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10976)
 	if v32 != 0 {
 		goto L8
 	} else {
@@ -11870,11 +11870,11 @@ L7:
 	}
 L8:
 	;
-	v38 = int32(10977)
+	v38 = int32(10978)
 	goto L10
 L9:
 	;
-	v38 = int32(10978)
+	v38 = int32(10979)
 	goto L10
 L10:
 	;
@@ -11900,11 +11900,11 @@ L12:
 	}
 L13:
 	;
-	v54 = int32(10979)
+	v54 = int32(10980)
 	goto L15
 L14:
 	;
-	v54 = int32(10980)
+	v54 = int32(10981)
 	goto L15
 L15:
 	;

@@ -597,7 +597,7 @@ L50:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+300)) = v154
 	v157 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+412))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+316)) = v154 + v157 - base.I32_wrap_i64(v65)&int32(4095)
-	v170 = *(*int32)(unsafe.Add(mBase, _consts[665]))
+	v170 = *(*int32)(unsafe.Add(mBase, _consts[659]))
 	v171 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170)), 196, 4)))
 	m.T0[v171].(func(*base.Module, int32, int32, int32, int32))(m, l0, l1+int32(448), l1+int32(1200), int32(0))
 	mBase = m.M
@@ -1151,12 +1151,12 @@ func F__ZL25fill_schema_table_by_openP3THDP11st_mem_rootbP5TABLEP15st_schema_tab
 	v18 = v16 - int32(4928)
 	m.G0 = v18
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 4924, 2))) = uint16(v10)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[901]))) = int32(3)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[902]))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[903]))) = v10
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[895]))) = int32(3)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[896]))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[897]))) = v10
 	v27 = int32(16782440)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[904]))) = v27
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[905]))) = v27
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[898]))) = v27
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[899]))) = v27
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 	v33 = F__ZN3LEXC2Ev(m, v18+int32(96))
 	mBase = m.M
@@ -1172,7 +1172,7 @@ L1:
 L2:
 	;
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 9964, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[542]))) = v18 + int32(4908)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[536]))) = v18 + int32(4908)
 	goto L3
 L3:
 	;
@@ -1608,7 +1608,7 @@ L57:
 	}
 L58:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[542]))) = v37
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[536]))) = v37
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = v30
 	v199 = v18 + int32(4908)
 	v201 = v18 + int32(4888)

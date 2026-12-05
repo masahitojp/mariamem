@@ -60,7 +60,7 @@ func F__ZN18Json_writer_objectD0Ev(m *base.Module, l0 int32) {
 	var v31 int64
 	_ = v31
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259480)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16259496)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v7 == int32(0) {
 		if l0 == int32(0) {

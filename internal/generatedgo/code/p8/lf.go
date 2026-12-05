@@ -105,7 +105,7 @@ L1:
 	;
 	v24 = v15 - int32(1)
 	v28 = v18 - int32(4)
-	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+int32(16003196))), 0, 4)))
+	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18+int32(16003212))), 0, 4)))
 	if base.Ui32(l1) < base.Ui32(v29) {
 		v15 = v24
 		v18 = v28
@@ -131,7 +131,7 @@ L4:
 L5:
 	;
 	v41 = v24
-	v43 = v28 + int32(16003216)
+	v43 = v28 + int32(16003232)
 	v44 = v31
 	v45 = v32
 	goto L8

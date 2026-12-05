@@ -142,7 +142,7 @@ func F_thd_kill_timeout(m *base.Module, l0 int32) {
 		v29 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16512, 8)))
 		*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 8))) = base.F64_div(base.F64_convert_i64_u(v29), float64(1e+06))
 		v34 = int32(32)
-		v40 = F_my_snprintf(m, v7+v34, v34, int32(8608971), v7+int32(16))
+		v40 = F_my_snprintf(m, v7+v34, v34, int32(8608953), v7+int32(16))
 		mBase = m.M
 		v41 = m.ExcPending
 		if v41 != 0 {
@@ -160,7 +160,7 @@ func F_thd_kill_timeout(m *base.Module, l0 int32) {
 			if v51 != 0 {
 				v72 = v40
 				v73 = int32(32)
-				v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8700001), int32(0))
+				v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8699983), int32(0))
 				mBase = m.M
 				v81 = m.ExcPending
 				if v81 != 0 {
@@ -210,7 +210,7 @@ func F_thd_kill_timeout(m *base.Module, l0 int32) {
 				if v61 != 0 {
 					v72 = v40
 					v73 = int32(32)
-					v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8700001), int32(0))
+					v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8699983), int32(0))
 					mBase = m.M
 					v81 = m.ExcPending
 					if v81 != 0 {
@@ -249,7 +249,7 @@ func F_thd_kill_timeout(m *base.Module, l0 int32) {
 					}
 				} else {
 					v62 = int32(32)
-					v69 = F_my_snprintf(m, v7+v62+v40, v62-v40, int32(8822706), int32(0))
+					v69 = F_my_snprintf(m, v7+v62+v40, v62-v40, int32(8822688), int32(0))
 					mBase = m.M
 					v70 = m.ExcPending
 					if v70 != 0 {
@@ -257,7 +257,7 @@ func F_thd_kill_timeout(m *base.Module, l0 int32) {
 					} else {
 						v72 = v69 + v40
 						v73 = int32(32)
-						v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8700001), int32(0))
+						v80 = F_my_snprintf(m, v7+v73+v72, v73-v72, int32(8699983), int32(0))
 						mBase = m.M
 						v81 = m.ExcPending
 						if v81 != 0 {

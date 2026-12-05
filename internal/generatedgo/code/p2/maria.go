@@ -775,13 +775,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 				m.G0 = v11 + int32(1024)
 				return v173
 			} else {
-				v33 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+				v33 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 				mBase = m.M
 				v34 = m.ExcPending
 				if v34 != 0 {
 					return int32(0)
 				} else {
-					v38 = F_fn_format(m, v11, l0, int32(8953159), int32(8794928), int32(260))
+					v38 = F_fn_format(m, v11, l0, int32(8953178), int32(8794910), int32(260))
 					mBase = m.M
 					v39 = m.ExcPending
 					if v39 != 0 {
@@ -806,13 +806,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 								} else {
 									if v49 != 0 {
 										v100 = int32(16)
-										v108 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+										v108 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 										mBase = m.M
 										v109 = m.ExcPending
 										if v109 != 0 {
 											return int32(0)
 										} else {
-											v113 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+											v113 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 											mBase = m.M
 											v114 = m.ExcPending
 											if v114 != 0 {
@@ -832,13 +832,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 													} else {
 														v125 = int32(0)
 													}
-													v131 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8794928), int32(260))
+													v131 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8794910), int32(260))
 													mBase = m.M
 													v132 = m.ExcPending
 													if v132 != 0 {
 														return int32(0)
 													} else {
-														v136 = F_fn_format(m, v11, l1, int32(8953159), int32(8794928), int32(260))
+														v136 = F_fn_format(m, v11, l1, int32(8953178), int32(8794910), int32(260))
 														mBase = m.M
 														v137 = m.ExcPending
 														if v137 != 0 {
@@ -894,13 +894,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 																					m.G0 = v11 + int32(1024)
 																					return v173
 																				} else {
-																					v160 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+																					v160 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 																					mBase = m.M
 																					v161 = m.ExcPending
 																					if v161 != 0 {
 																						return int32(0)
 																					} else {
-																						v165 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+																						v165 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 																						mBase = m.M
 																						v166 = m.ExcPending
 																						if v166 != 0 {
@@ -959,13 +959,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 						return int32(0)
 					} else {
 						v100 = v93
-						v108 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+						v108 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 						mBase = m.M
 						v109 = m.ExcPending
 						if v109 != 0 {
 							return int32(0)
 						} else {
-							v113 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+							v113 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 							mBase = m.M
 							v114 = m.ExcPending
 							if v114 != 0 {
@@ -985,13 +985,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 									} else {
 										v125 = int32(0)
 									}
-									v131 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8794928), int32(260))
+									v131 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8794910), int32(260))
 									mBase = m.M
 									v132 = m.ExcPending
 									if v132 != 0 {
 										return int32(0)
 									} else {
-										v136 = F_fn_format(m, v11, l1, int32(8953159), int32(8794928), int32(260))
+										v136 = F_fn_format(m, v11, l1, int32(8953178), int32(8794910), int32(260))
 										mBase = m.M
 										v137 = m.ExcPending
 										if v137 != 0 {
@@ -1047,13 +1047,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 																	m.G0 = v11 + int32(1024)
 																	return v173
 																} else {
-																	v160 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+																	v160 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 																	mBase = m.M
 																	v161 = m.ExcPending
 																	if v161 != 0 {
 																		return int32(0)
 																	} else {
-																		v165 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+																		v165 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 																		mBase = m.M
 																		v166 = m.ExcPending
 																		if v166 != 0 {
@@ -1102,13 +1102,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 							return int32(0)
 						} else {
 							v100 = v93
-							v108 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+							v108 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 							mBase = m.M
 							v109 = m.ExcPending
 							if v109 != 0 {
 								return int32(0)
 							} else {
-								v113 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+								v113 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 								mBase = m.M
 								v114 = m.ExcPending
 								if v114 != 0 {
@@ -1128,13 +1128,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 										} else {
 											v125 = int32(0)
 										}
-										v131 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8794928), int32(260))
+										v131 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8794910), int32(260))
 										mBase = m.M
 										v132 = m.ExcPending
 										if v132 != 0 {
 											return int32(0)
 										} else {
-											v136 = F_fn_format(m, v11, l1, int32(8953159), int32(8794928), int32(260))
+											v136 = F_fn_format(m, v11, l1, int32(8953178), int32(8794910), int32(260))
 											mBase = m.M
 											v137 = m.ExcPending
 											if v137 != 0 {
@@ -1190,13 +1190,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 																		m.G0 = v11 + int32(1024)
 																		return v173
 																	} else {
-																		v160 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+																		v160 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 																		mBase = m.M
 																		v161 = m.ExcPending
 																		if v161 != 0 {
 																			return int32(0)
 																		} else {
-																			v165 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+																			v165 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 																			mBase = m.M
 																			v166 = m.ExcPending
 																			if v166 != 0 {
@@ -1312,13 +1312,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 													return int32(0)
 												} else {
 													v100 = v93
-													v108 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+													v108 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 													mBase = m.M
 													v109 = m.ExcPending
 													if v109 != 0 {
 														return int32(0)
 													} else {
-														v113 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+														v113 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 														mBase = m.M
 														v114 = m.ExcPending
 														if v114 != 0 {
@@ -1338,13 +1338,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 																} else {
 																	v125 = int32(0)
 																}
-																v131 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8794928), int32(260))
+																v131 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8794910), int32(260))
 																mBase = m.M
 																v132 = m.ExcPending
 																if v132 != 0 {
 																	return int32(0)
 																} else {
-																	v136 = F_fn_format(m, v11, l1, int32(8953159), int32(8794928), int32(260))
+																	v136 = F_fn_format(m, v11, l1, int32(8953178), int32(8794910), int32(260))
 																	mBase = m.M
 																	v137 = m.ExcPending
 																	if v137 != 0 {
@@ -1400,13 +1400,13 @@ func F_maria_rename(m *base.Module, l0 int32, l1 int32) int32 {
 																								m.G0 = v11 + int32(1024)
 																								return v173
 																							} else {
-																								v160 = F_fn_format(m, v11+int32(512), l0, int32(8953159), int32(8764775), int32(260))
+																								v160 = F_fn_format(m, v11+int32(512), l0, int32(8953178), int32(8764757), int32(260))
 																								mBase = m.M
 																								v161 = m.ExcPending
 																								if v161 != 0 {
 																									return int32(0)
 																								} else {
-																									v165 = F_fn_format(m, v11, l1, int32(8953159), int32(8764775), int32(260))
+																									v165 = F_fn_format(m, v11, l1, int32(8953178), int32(8764757), int32(260))
 																									mBase = m.M
 																									v166 = m.ExcPending
 																									if v166 != 0 {
@@ -3007,7 +3007,7 @@ L6:
 L7:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 160, 4))) = l2
-	F_printf(m, int32(8951961), v44+int32(160))
+	F_printf(m, int32(8951980), v44+int32(160))
 	mBase = m.M
 	v67 = m.ExcPending
 	if v67 != 0 {
@@ -3043,7 +3043,7 @@ L11:
 L12:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+144)) = v69
-	F_printf(m, int32(8935374), v44+int32(144))
+	F_printf(m, int32(8935393), v44+int32(144))
 	mBase = m.M
 	v77 = m.ExcPending
 	if v77 != 0 {
@@ -3359,7 +3359,7 @@ L51:
 	v477 = int32(0)
 	v479 = l0 + int32(100868)
 	v480 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+1164))
-	v484 = F_fn_format(m, v479, v480, int32(8953159), int32(8786818), int32(6))
+	v484 = F_fn_format(m, v479, v480, int32(8953178), int32(8786800), int32(6))
 	mBase = m.M
 	v485 = m.ExcPending
 	if v485 != 0 {
@@ -3402,7 +3402,7 @@ L55:
 L56:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+32)) = v479
-	F__ma_check_print_error(m, l0, int32(8909813), v44+int32(32))
+	F__ma_check_print_error(m, l0, int32(8909795), v44+int32(32))
 	mBase = m.M
 	v498 = m.ExcPending
 	if v498 != 0 {
@@ -3431,7 +3431,7 @@ L59:
 L60:
 	;
 	v499 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+776))
-	v501 = F_maria_filecopy(m, l0, v489, v499, v460, int32(8534761))
+	v501 = F_maria_filecopy(m, l0, v489, v499, v460, int32(8534743))
 	mBase = m.M
 	v502 = m.ExcPending
 	if v502 != 0 {
@@ -3893,7 +3893,7 @@ L114:
 L115:
 	;
 	v1015 = int32(0)
-	F__ma_check_print_error(m, l0, int32(8914025), v1015)
+	F__ma_check_print_error(m, l0, int32(8914007), v1015)
 	mBase = m.M
 	v1019 = m.ExcPending
 	if v1019 != 0 {
@@ -4026,7 +4026,7 @@ L131:
 L132:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+128)) = v1077 + int32(1)
-	F_printf(m, int32(8939264), v44+int32(128))
+	F_printf(m, int32(8939283), v44+int32(128))
 	mBase = m.M
 	v1111 = m.ExcPending
 	if v1111 != 0 {
@@ -4108,7 +4108,7 @@ L141:
 	}
 L142:
 	;
-	F__ma_check_print_error(m, l0, int32(8913922), int32(0))
+	F__ma_check_print_error(m, l0, int32(8913904), int32(0))
 	mBase = m.M
 	v1161 = m.ExcPending
 	if v1161 != 0 {
@@ -4593,7 +4593,7 @@ L208:
 	}
 L209:
 	;
-	F__ma_check_print_error(m, l0, int32(8694336), int32(0))
+	F__ma_check_print_error(m, l0, int32(8694318), int32(0))
 	mBase = m.M
 	v1652 = m.ExcPending
 	if v1652 != 0 {
@@ -4713,7 +4713,7 @@ L227:
 	}
 L228:
 	;
-	F__ma_check_print_error(m, l0, int32(8694336), int32(0))
+	F__ma_check_print_error(m, l0, int32(8694318), int32(0))
 	mBase = m.M
 	v1734 = m.ExcPending
 	if v1734 != 0 {
@@ -4818,7 +4818,7 @@ L245:
 	;
 	v1896 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1888))+80))
 	v1897 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1896)), 0, 4)))
-	v1899 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+	v1899 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
 	v1905 = v1890
 	v1906 = v1011
 	v1919 = v1882
@@ -4919,7 +4919,7 @@ L258:
 	v1960 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1906)), 1216, 4))))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1886)), 56, 8))) = v1960
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1886))+48)) = v1959 + int32(1)
-	F_my_fprintf(m, v1899, int32(8933589), v1886+int32(48))
+	F_my_fprintf(m, v1899, int32(8933571), v1886+int32(48))
 	mBase = m.M
 	v1969 = m.ExcPending
 	if v1969 != 0 {
@@ -5343,7 +5343,7 @@ L318:
 	v2380 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v2213))+1216)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v1886))+40)) = v2380
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1886))+32)) = v2379 + int32(1)
-	F_my_fprintf(m, v2208, int32(8933618), v1886+int32(32))
+	F_my_fprintf(m, v2208, int32(8933600), v1886+int32(32))
 	mBase = m.M
 	v2389 = m.ExcPending
 	if v2389 != 0 {
@@ -5414,7 +5414,7 @@ L328:
 	;
 	v2413 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2213))+1200))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1886))+16)) = v2413 + int32(1)
-	F_printf(m, int32(8933647), v1886+int32(16))
+	F_printf(m, int32(8933629), v1886+int32(16))
 	mBase = m.M
 	v2421 = m.ExcPending
 	if v2421 != 0 {
@@ -5568,7 +5568,7 @@ L348:
 	;
 	v2509 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v2213))+1200))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1886)), 0, 4))) = v2509 + int32(1)
-	F_printf(m, int32(8933686), v1886)
+	F_printf(m, int32(8933668), v1886)
 	mBase = m.M
 	v2515 = m.ExcPending
 	if v2515 != 0 {
@@ -6139,7 +6139,7 @@ L426:
 	v3046 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v1022))))
 	*(*uint32)(unsafe.Add(mBase, uint64(uint32(v44))+116)) = uint32(v54)
 	*(*uint32)(unsafe.Add(mBase, uint64(uint32(v44))+112)) = uint32(v3046)
-	F__ma_check_print_error(m, l0, int32(8670176), v44+int32(112))
+	F__ma_check_print_error(m, l0, int32(8670158), v44+int32(112))
 	mBase = m.M
 	v3053 = m.ExcPending
 	if v3053 != 0 {
@@ -6220,7 +6220,7 @@ L437:
 	}
 L438:
 	;
-	F__ma_check_print_error(m, l0, int32(8537694), int32(0))
+	F__ma_check_print_error(m, l0, int32(8537676), int32(0))
 	mBase = m.M
 	v3101 = m.ExcPending
 	if v3101 != 0 {
@@ -6294,7 +6294,7 @@ L447:
 	;
 	v3135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3134)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+96)) = v3135
-	F__ma_check_print_warning(m, l0, int32(8697589), v44+int32(96))
+	F__ma_check_print_warning(m, l0, int32(8697571), v44+int32(96))
 	mBase = m.M
 	v3141 = m.ExcPending
 	if v3141 != 0 {
@@ -6358,7 +6358,7 @@ L456:
 	;
 	v3161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3160)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+80)) = v3161
-	F__ma_check_print_warning(m, l0, int32(8697497), v44+int32(80))
+	F__ma_check_print_warning(m, l0, int32(8697479), v44+int32(80))
 	mBase = m.M
 	v3167 = m.ExcPending
 	if v3167 != 0 {
@@ -6394,7 +6394,7 @@ L460:
 L461:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+64)) = v3174
-	F_printf(m, int32(8935374), v44-int32(-64))
+	F_printf(m, int32(8935393), v44-int32(-64))
 	mBase = m.M
 	v3182 = m.ExcPending
 	if v3182 != 0 {
@@ -6431,7 +6431,7 @@ L465:
 L466:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+48)) = v3188
-	F__ma_check_print_warning(m, l0, int32(8669133), v44+int32(48))
+	F__ma_check_print_warning(m, l0, int32(8669115), v44+int32(48))
 	mBase = m.M
 	v3196 = m.ExcPending
 	if v3196 != 0 {
@@ -6605,7 +6605,7 @@ L486:
 	v3318 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 2880, 8)))
 	v3319 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+2808))
 	v3322 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+1164))
-	v3326 = F_fn_format(m, v44+int32(4672), v3322, int32(8953159), int32(8794928), int32(38))
+	v3326 = F_fn_format(m, v44+int32(4672), v3322, int32(8953178), int32(8794910), int32(38))
 	mBase = m.M
 	v3327 = m.ExcPending
 	if v3327 != 0 {
@@ -6617,7 +6617,7 @@ L487:
 	;
 	v3328 = int32(1)
 	v3330 = v44 + int32(4672)
-	v3338 = F_fn_format(m, v44+int32(4160), v3330, int32(8953159), int32(8786818), int32(6))
+	v3338 = F_fn_format(m, v44+int32(4160), v3330, int32(8953178), int32(8786800), int32(6))
 	mBase = m.M
 	v3339 = m.ExcPending
 	if v3339 != 0 {
@@ -6694,7 +6694,7 @@ L497:
 	;
 	v3362 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3361)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+16)) = v3362
-	F__ma_check_print_error(m, l0, int32(8526309), v44+int32(16))
+	F__ma_check_print_error(m, l0, int32(8526291), v44+int32(16))
 	mBase = m.M
 	v3368 = m.ExcPending
 	if v3368 != 0 {

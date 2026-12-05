@@ -256,8 +256,8 @@ func F__ZN15Create_func_oct12create_1_argEP3THDP4Item(m *base.Module, l0 int32, 
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 16, 8))) = int64(957777707015)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = int32(18522012)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 88, 8))) = int64(10)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+80)) = int32(16267728)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16266852)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+80)) = int32(16267744)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16266868)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = int32(2)
 		} else {
 		}
@@ -285,8 +285,8 @@ func F__ZN15Create_func_oct12create_1_argEP3THDP4Item(m *base.Module, l0 int32, 
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 16, 8))) = int64(957777707015)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+12)) = int32(18522012)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 88, 8))) = int64(8)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+80)) = int32(16267728)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45)))) = int32(16266852)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+80)) = int32(16267744)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45)))) = int32(16266868)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+4)) = int32(1)
 			} else {
 			}
@@ -314,7 +314,7 @@ func F__ZN15Create_func_oct12create_1_argEP3THDP4Item(m *base.Module, l0 int32, 
 					v70 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v69)), 96, 4))) = v70
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v69))+80)) = v70
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v69)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v69)))) = int32(16279188)
 					v76 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v69))+68)))
 					v78 = v76 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v69))+68)) = uint16(v78)

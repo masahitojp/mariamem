@@ -1476,7 +1476,7 @@ func F__ZL14ib_heap_resizeP10ib_alloc_tPvmm(m *base.Module, l0 int32, l1 int32, 
 			return v45
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612320), int32(8574850), int32(71))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8612302), int32(8574832), int32(71))
 		mBase = m.M
 		v52 = m.ExcPending
 		if v52 != 0 {
@@ -1594,7 +1594,7 @@ func F__ZL14read_link_filePKc(m *base.Module, l0 int32) int32 {
 	var v78 int32
 	_ = v78
 	v2 = int32(0)
-	v6 = F_fopen(m, l0, int32(8708801))
+	v6 = F_fopen(m, l0, int32(8708783))
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {
@@ -2728,8 +2728,8 @@ L81:
 	;
 	v249 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v247)), 168, 4))) = v249
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+128)) = int32(16252508)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247)))) = int32(16251608)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+128)) = int32(16252524)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247)))) = int32(16251624)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+160)) = int32(18586424)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+156)) = v249
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v247))+164)) = v247 + int32(160)

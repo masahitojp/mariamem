@@ -254,7 +254,7 @@ func F__ZNSt3__215__num_get_floatB8ne200100IeEET_PKcS3_Rj(m *base.Module, l0 int
 						return
 					}
 				} else {
-					v34 = F___newlocale(m, int32(8796641))
+					v34 = F___newlocale(m, int32(8796623))
 					mBase = m.M
 					v35 = m.ExcPending
 					if v35 != 0 {

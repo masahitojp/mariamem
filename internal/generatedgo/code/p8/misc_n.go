@@ -208,7 +208,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 			mBase = m.M
 			m.G0 = v99 + int32(112)
 			v138 = int32(0)
-			v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1017(m, v43, v9, v138)
+			v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1016(m, v43, v9, v138)
 			v145 = int32(16)
 			v146, v146__h = base.Simd_p_v128_load32_zero(m, v9, v145)
 			__sv1, __sv1__h = base.Simd_p_v128_xor(v144, v144__h, v146, v146__h)
@@ -345,7 +345,7 @@ func F_native_password_auth_client(m *base.Module, l0 int32, l1 int32) int32 {
 						mBase = m.M
 						m.G0 = v99 + int32(112)
 						v138 = int32(0)
-						v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1017(m, v43, v9, v138)
+						v137, v137__h, v139, v139__h, v140, v140__h, v144, v144__h = base.Simd_p_fx1016(m, v43, v9, v138)
 						v145 = int32(16)
 						v146, v146__h = base.Simd_p_v128_load32_zero(m, v9, v145)
 						__sv2, __sv2__h = base.Simd_p_v128_xor(v144, v144__h, v146, v146__h)

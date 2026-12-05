@@ -752,7 +752,7 @@ L6:
 L7:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 36, 4))) = int32(4)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(8631889)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(8631871)
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485176, 0, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 40, 8))) = int64(0)
 	v49 = F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_st10Derivation(m, v25, l0, v12+int32(32), v12+int32(40), int32(18485088), int32(6))
@@ -772,8 +772,8 @@ L9:
 L10:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 4, 4))) = v40 * int32(10)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 80, 4))) = int32(16284916)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v49)))) = int32(16284036)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 80, 4))) = int32(16284932)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v49)))) = int32(16284052)
 	goto L9
 L11:
 	;
@@ -875,7 +875,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 36, 4))) = int32(4)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(8638064)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = int32(8638046)
 	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18485176, 0, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 40, 8))) = int64(0)
 	v109 = F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_st10Derivation(m, v87, l0, v12+int32(32), v12+int32(40), int32(18485088), int32(6))
@@ -895,8 +895,8 @@ L27:
 L28:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 4, 4))) = v100 << (uint(int32(9)) % 32)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 80, 4))) = int32(16284916)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v109)))) = int32(16284036)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v109)), 80, 4))) = int32(16284932)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v109)))) = int32(16284052)
 	goto L27
 L29:
 	;
@@ -1019,8 +1019,8 @@ L45:
 L46:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169)), 4, 4))) = v160 * int32(10)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169)), 80, 4))) = int32(16284916)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v169)))) = int32(16284036)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169)), 80, 4))) = int32(16284932)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v169)))) = int32(16284052)
 	goto L45
 L47:
 	;
@@ -1407,7 +1407,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+92)) = v12 + int32(112)
 	if v24 != int32(1) {
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+96)) = int32(0)
-		v36 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927367), int32(5))
+		v36 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927349), int32(5))
 		mBase = m.M
 		v37 = m.ExcPending
 		if v37 != 0 {
@@ -1454,7 +1454,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 			}
 		} else {
 			if l6 != 0 {
-				v42 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8926793), int32(10))
+				v42 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8926775), int32(10))
 				mBase = m.M
 				v43 = m.ExcPending
 				if v43 != 0 {
@@ -1500,7 +1500,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 						return
 					}
 				} else {
-					v48 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927126), int32(16))
+					v48 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927108), int32(16))
 					mBase = m.M
 					v49 = m.ExcPending
 					if v49 != 0 {
@@ -1690,7 +1690,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 										return
 									}
 								} else {
-									v79 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8827132), int32(50))
+									v79 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8827114), int32(50))
 									mBase = m.M
 									v80 = m.ExcPending
 									if v80 != 0 {
@@ -1821,7 +1821,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 												base.Simd_p_v128_store(m, v12, int32(68), v90, v90__h)
 												base.Simd_p_v128_store(m, v12, int32(52), v90, v90__h)
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int32(17)
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774233)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774215)
 												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = uint8(v5)
 												v101 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 												*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v101
@@ -1916,7 +1916,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 					}
 				}
 			} else {
-				v48 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927126), int32(16))
+				v48 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8927108), int32(16))
 				mBase = m.M
 				v49 = m.ExcPending
 				if v49 != 0 {
@@ -2106,7 +2106,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 									return
 								}
 							} else {
-								v79 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8827132), int32(50))
+								v79 = F__ZN6String6appendEPKcm(m, v12+int32(88), int32(8827114), int32(50))
 								mBase = m.M
 								v80 = m.ExcPending
 								if v80 != 0 {
@@ -2237,7 +2237,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 											base.Simd_p_v128_store(m, v12, int32(68), v90, v90__h)
 											base.Simd_p_v128_store(m, v12, int32(52), v90, v90__h)
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int32(17)
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774233)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774215)
 											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = uint8(v5)
 											v101 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 											*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v101
@@ -2369,7 +2369,7 @@ func F__Z14log_drop_tableP3THDPK25st_mysql_const_lex_stringS3_S3_bPK34st_mysql_c
 			base.Simd_p_v128_store(m, v12, int32(68), v90, v90__h)
 			base.Simd_p_v128_store(m, v12, int32(52), v90, v90__h)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int32(17)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774233)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(8774215)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v12))+84)) = uint8(v5)
 			v101 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+44)) = v101
@@ -2626,7 +2626,7 @@ L4:
 L5:
 	;
 	v29 = int32(1)
-	v32 = F__Z18check_if_log_tablePK10TABLE_LISTbPKc(m, v25, v29, int32(8747624))
+	v32 = F__Z18check_if_log_tablePK10TABLE_LISTbPKc(m, v25, v29, int32(8747606))
 	mBase = m.M
 	v35 = m.ExcPending
 	if v35 != 0 {
@@ -3411,7 +3411,7 @@ L20:
 	goto L18
 L21:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771164), int32(8701899), int32(51))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771146), int32(8701881), int32(51))
 	mBase = m.M
 	v194 = m.ExcPending
 	if v194 != 0 {
@@ -3709,7 +3709,7 @@ L1:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+60)) = v131
 	v135 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18632632, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v11))+52)) = v135
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v11+int32(788), int32(2), base.I32_wrap_i64(v135), base.I32_wrap_i64(v131), v128, int32(1), int32(8595252), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v11+int32(788), int32(2), base.I32_wrap_i64(v135), base.I32_wrap_i64(v131), v128, int32(1), int32(8595234), int32(2687))
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {
@@ -3755,7 +3755,7 @@ L7:
 L8:
 	;
 	v68 = base.AtomicFence(m)
-	v69 = *(*int32)(unsafe.Add(mBase, _consts[900]))
+	v69 = *(*int32)(unsafe.Add(mBase, _consts[896]))
 	if v69 == int32(0) {
 		goto L6
 	} else {
@@ -3763,7 +3763,7 @@ L8:
 	}
 L9:
 	;
-	v72 = *(*int32)(unsafe.Add(mBase, _consts[901]))
+	v72 = *(*int32)(unsafe.Add(mBase, _consts[897]))
 	if v72 != 0 {
 		goto L6
 	} else {
@@ -3787,7 +3787,7 @@ L12:
 	goto L13
 L13:
 	;
-	v83 = *(*int32)(unsafe.Add(mBase, _consts[900]))
+	v83 = *(*int32)(unsafe.Add(mBase, _consts[896]))
 	if v83 == int32(0) {
 		goto L15
 	} else {
@@ -3830,7 +3830,7 @@ L19:
 	goto L18
 L20:
 	;
-	v104 = *(*int32)(unsafe.Add(mBase, _consts[901]))
+	v104 = *(*int32)(unsafe.Add(mBase, _consts[897]))
 	v108 = base.AtomicRmwCmpxchg32(m, v54, int32(4), v104, v104-int32(1))
 	if v104 != v108 {
 		goto L20
@@ -4032,7 +4032,7 @@ L48:
 L49:
 	;
 	v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27479236, 4, 4)))
-	v232 = *(*int32)(unsafe.Add(mBase, _consts[900]))
+	v232 = *(*int32)(unsafe.Add(mBase, _consts[896]))
 	v233 = int32(1)
 	v237 = v232 & int32(2147483647)
 	if v237 != v233 {
@@ -4203,7 +4203,7 @@ L4:
 	return int32(0)
 L5:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1321]))) = v12
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1317]))) = v12
 	if v12 != 0 {
 		v18 = v12
 		goto L2
@@ -4342,7 +4342,7 @@ L28:
 	}
 L29:
 	;
-	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1321])))
+	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1317])))
 	v93 = int32(0)
 	atomic.StoreUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, v92, int32(8), 4))), uint32(v93))
 	v98 = v91

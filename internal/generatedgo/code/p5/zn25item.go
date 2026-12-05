@@ -642,7 +642,7 @@ L23:
 	goto L24
 L24:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(8630167)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24)))) = int32(8630149)
 	F_my_error(m, int32(3037), int32(0), v24)
 	mBase = m.M
 	v117 = m.ExcPending
@@ -1306,8 +1306,8 @@ L104:
 	}
 L105:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+4)) = int32(8630167)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163)))) = int32(8716882)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+4)) = int32(8630149)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163)))) = int32(8716864)
 	F_my_error(m, int32(3048), int32(0), v163)
 	mBase = m.M
 	v536 = m.ExcPending
@@ -1331,8 +1331,8 @@ L108:
 	goto L104
 L109:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+20)) = int32(8630167)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+16)) = int32(8716854)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+20)) = int32(8630149)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v163))+16)) = int32(8716836)
 	F_my_error(m, int32(3048), int32(0), v163+int32(16))
 	mBase = m.M
 	v548 = m.ExcPending
@@ -1370,7 +1370,7 @@ L114:
 	goto L104
 L115:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+16)) = int32(8846431)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+16)) = int32(8846413)
 	F_my_error(m, int32(1815), int32(0), v24+int32(16))
 	mBase = m.M
 	v574 = m.ExcPending

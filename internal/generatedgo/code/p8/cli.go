@@ -332,7 +332,7 @@ L7:
 	goto L8
 L8:
 	;
-	v60 = *(*int32)(unsafe.Add(mBase, _consts[613]))
+	v60 = *(*int32)(unsafe.Add(mBase, _consts[612]))
 	v62 = v36 + int32(8)
 	v64 = int32(0)
 	v67 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 855, 1))))

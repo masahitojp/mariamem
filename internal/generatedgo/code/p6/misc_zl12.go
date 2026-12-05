@@ -4093,7 +4093,7 @@ L120:
 L121:
 	;
 	v368 = int32(0)
-	v374 = F_init_queue(m, v51+int32(252), int32(10000), v368, v368, int32(12210), v368, v368, v368)
+	v374 = F_init_queue(m, v51+int32(252), int32(10000), v368, v368, int32(12211), v368, v368, v368)
 	mBase = m.M
 	v375 = m.ExcPending
 	if v375 != 0 {
@@ -4117,7 +4117,7 @@ L123:
 L124:
 	;
 	v378 = int32(0)
-	v384 = F_init_queue(m, v51+int32(216), v88, v378, int32(1), int32(12210), v378, v378, v378)
+	v384 = F_init_queue(m, v51+int32(216), v88, v378, int32(1), int32(12211), v378, v378, v378)
 	mBase = m.M
 	v385 = m.ExcPending
 	if v385 != 0 {

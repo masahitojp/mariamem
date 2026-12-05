@@ -688,7 +688,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 						v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 						if v269 == int32(5) {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-							F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+							F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 							mBase = m.M
 							v277 = m.ExcPending
 							if v277 != 0 {
@@ -699,7 +699,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 									m.G0 = v12 + int32(16)
 									return v293
 								} else {
-									F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+									F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 									mBase = m.M
 									v283 = m.ExcPending
 									if v283 != 0 {
@@ -717,7 +717,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 								m.G0 = v12 + int32(16)
 								return v293
 							} else {
-								F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+								F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 								mBase = m.M
 								v283 = m.ExcPending
 								if v283 != 0 {
@@ -763,7 +763,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 								v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 								if v269 == int32(5) {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-									F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+									F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 									mBase = m.M
 									v277 = m.ExcPending
 									if v277 != 0 {
@@ -774,7 +774,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 											m.G0 = v12 + int32(16)
 											return v293
 										} else {
-											F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+											F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 											mBase = m.M
 											v283 = m.ExcPending
 											if v283 != 0 {
@@ -792,7 +792,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 										m.G0 = v12 + int32(16)
 										return v293
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 										mBase = m.M
 										v283 = m.ExcPending
 										if v283 != 0 {
@@ -871,7 +871,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 								v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 								if v269 == int32(5) {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-									F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+									F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 									mBase = m.M
 									v277 = m.ExcPending
 									if v277 != 0 {
@@ -882,7 +882,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 											m.G0 = v12 + int32(16)
 											return v293
 										} else {
-											F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+											F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 											mBase = m.M
 											v283 = m.ExcPending
 											if v283 != 0 {
@@ -900,7 +900,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 										m.G0 = v12 + int32(16)
 										return v293
 									} else {
-										F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+										F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 										mBase = m.M
 										v283 = m.ExcPending
 										if v283 != 0 {
@@ -946,7 +946,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 										v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 										if v269 == int32(5) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-											F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+											F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 											mBase = m.M
 											v277 = m.ExcPending
 											if v277 != 0 {
@@ -957,7 +957,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													m.G0 = v12 + int32(16)
 													return v293
 												} else {
-													F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+													F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 													mBase = m.M
 													v283 = m.ExcPending
 													if v283 != 0 {
@@ -975,7 +975,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 												m.G0 = v12 + int32(16)
 												return v293
 											} else {
-												F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+												F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 												mBase = m.M
 												v283 = m.ExcPending
 												if v283 != 0 {
@@ -998,7 +998,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 								if v57 == int32(1) {
 									v60 = int32(27469688)
 									v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469688, 0, 4)))
-									*(*int32)(unsafe.Add(mBase, _consts[734])) = v62 + int32(1)
+									*(*int32)(unsafe.Add(mBase, _consts[732])) = v62 + int32(1)
 									v66 = int32(27467936)
 									v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467936, 0, 4)))
 									if v68 == int32(0) {
@@ -1032,21 +1032,21 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 										v103 = int32(27467512)
 										v104 = F___pthread_mutex_lock(m, v103)
 										mBase = m.M
-										v105 = *(*int64)(unsafe.Add(mBase, _consts[738]))
-										v106 = *(*int32)(unsafe.Add(mBase, _consts[739]))
-										v107 = *(*int32)(unsafe.Add(mBase, _consts[740]))
+										v105 = *(*int64)(unsafe.Add(mBase, _consts[736]))
+										v106 = *(*int32)(unsafe.Add(mBase, _consts[737]))
+										v107 = *(*int32)(unsafe.Add(mBase, _consts[738]))
 										v108 = F___pthread_mutex_unlock(m, v103)
 										mBase = m.M
 										v128 = v105 + base.I64_extend_i32_s(v107-v106)
 									} else {
-										v112 = *(*int64)(unsafe.Add(mBase, _consts[724]))
+										v112 = *(*int64)(unsafe.Add(mBase, _consts[722]))
 										if v99 == int32(2) {
 											v117 = int32(40)
 										} else {
 											v117 = int32(16)
 										}
 										v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95+v117)), 0, 4)))
-										v120 = *(*int32)(unsafe.Add(mBase, _consts[725]))
+										v120 = *(*int32)(unsafe.Add(mBase, _consts[723]))
 										v128 = v112 + base.I64_extend_i32_s(v119-v120)
 									}
 									*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27470248, 0, 8))) = v128
@@ -1145,7 +1145,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 										v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 										if v269 == int32(5) {
 											*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-											F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+											F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 											mBase = m.M
 											v277 = m.ExcPending
 											if v277 != 0 {
@@ -1156,7 +1156,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													m.G0 = v12 + int32(16)
 													return v293
 												} else {
-													F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+													F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 													mBase = m.M
 													v283 = m.ExcPending
 													if v283 != 0 {
@@ -1174,7 +1174,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 												m.G0 = v12 + int32(16)
 												return v293
 											} else {
-												F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+												F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 												mBase = m.M
 												v283 = m.ExcPending
 												if v283 != 0 {
@@ -1220,7 +1220,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 												v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 												if v269 == int32(5) {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-													F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+													F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 													mBase = m.M
 													v277 = m.ExcPending
 													if v277 != 0 {
@@ -1231,7 +1231,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 															m.G0 = v12 + int32(16)
 															return v293
 														} else {
-															F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+															F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 															mBase = m.M
 															v283 = m.ExcPending
 															if v283 != 0 {
@@ -1249,7 +1249,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 														m.G0 = v12 + int32(16)
 														return v293
 													} else {
-														F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+														F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 														mBase = m.M
 														v283 = m.ExcPending
 														if v283 != 0 {
@@ -1269,13 +1269,13 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 								v40 = int32(27469528)
 								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469528, 0, 4)))
 								v44 = v42 + int32(1)
-								*(*int32)(unsafe.Add(mBase, _consts[741])) = v44
+								*(*int32)(unsafe.Add(mBase, _consts[739])) = v44
 								if base.Ui32(v44) < base.Ui32(v37) {
 									v57 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27469684, 0, 1))))
 									if v57 == int32(1) {
 										v60 = int32(27469688)
 										v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469688, 0, 4)))
-										*(*int32)(unsafe.Add(mBase, _consts[734])) = v62 + int32(1)
+										*(*int32)(unsafe.Add(mBase, _consts[732])) = v62 + int32(1)
 										v66 = int32(27467936)
 										v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467936, 0, 4)))
 										if v68 == int32(0) {
@@ -1309,21 +1309,21 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 											v103 = int32(27467512)
 											v104 = F___pthread_mutex_lock(m, v103)
 											mBase = m.M
-											v105 = *(*int64)(unsafe.Add(mBase, _consts[738]))
-											v106 = *(*int32)(unsafe.Add(mBase, _consts[739]))
-											v107 = *(*int32)(unsafe.Add(mBase, _consts[740]))
+											v105 = *(*int64)(unsafe.Add(mBase, _consts[736]))
+											v106 = *(*int32)(unsafe.Add(mBase, _consts[737]))
+											v107 = *(*int32)(unsafe.Add(mBase, _consts[738]))
 											v108 = F___pthread_mutex_unlock(m, v103)
 											mBase = m.M
 											v128 = v105 + base.I64_extend_i32_s(v107-v106)
 										} else {
-											v112 = *(*int64)(unsafe.Add(mBase, _consts[724]))
+											v112 = *(*int64)(unsafe.Add(mBase, _consts[722]))
 											if v99 == int32(2) {
 												v117 = int32(40)
 											} else {
 												v117 = int32(16)
 											}
 											v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95+v117)), 0, 4)))
-											v120 = *(*int32)(unsafe.Add(mBase, _consts[725]))
+											v120 = *(*int32)(unsafe.Add(mBase, _consts[723]))
 											v128 = v112 + base.I64_extend_i32_s(v119-v120)
 										}
 										*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27470248, 0, 8))) = v128
@@ -1422,7 +1422,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 											v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 											if v269 == int32(5) {
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-												F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+												F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 												mBase = m.M
 												v277 = m.ExcPending
 												if v277 != 0 {
@@ -1433,7 +1433,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 														m.G0 = v12 + int32(16)
 														return v293
 													} else {
-														F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+														F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 														mBase = m.M
 														v283 = m.ExcPending
 														if v283 != 0 {
@@ -1451,7 +1451,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													m.G0 = v12 + int32(16)
 													return v293
 												} else {
-													F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+													F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 													mBase = m.M
 													v283 = m.ExcPending
 													if v283 != 0 {
@@ -1497,7 +1497,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 													if v269 == int32(5) {
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-														F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+														F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 														mBase = m.M
 														v277 = m.ExcPending
 														if v277 != 0 {
@@ -1508,7 +1508,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																m.G0 = v12 + int32(16)
 																return v293
 															} else {
-																F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																mBase = m.M
 																v283 = m.ExcPending
 																if v283 != 0 {
@@ -1526,7 +1526,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 															m.G0 = v12 + int32(16)
 															return v293
 														} else {
-															F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+															F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 															mBase = m.M
 															v283 = m.ExcPending
 															if v283 != 0 {
@@ -1544,7 +1544,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 									}
 								} else {
 									v47 = int32(0)
-									*(*int32)(unsafe.Add(mBase, _consts[741])) = v47
+									*(*int32)(unsafe.Add(mBase, _consts[739])) = v47
 									v52 = F_my_sync(m, v30, int32(16))
 									mBase = m.M
 									v53 = m.ExcPending
@@ -1607,7 +1607,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 												v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 												if v269 == int32(5) {
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-													F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+													F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 													mBase = m.M
 													v277 = m.ExcPending
 													if v277 != 0 {
@@ -1618,7 +1618,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 															m.G0 = v12 + int32(16)
 															return v293
 														} else {
-															F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+															F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 															mBase = m.M
 															v283 = m.ExcPending
 															if v283 != 0 {
@@ -1636,7 +1636,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 														m.G0 = v12 + int32(16)
 														return v293
 													} else {
-														F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+														F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 														mBase = m.M
 														v283 = m.ExcPending
 														if v283 != 0 {
@@ -1682,7 +1682,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 														v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 														if v269 == int32(5) {
 															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-															F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+															F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 															mBase = m.M
 															v277 = m.ExcPending
 															if v277 != 0 {
@@ -1693,7 +1693,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																	m.G0 = v12 + int32(16)
 																	return v293
 																} else {
-																	F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																	F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																	mBase = m.M
 																	v283 = m.ExcPending
 																	if v283 != 0 {
@@ -1711,7 +1711,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																m.G0 = v12 + int32(16)
 																return v293
 															} else {
-																F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																mBase = m.M
 																v283 = m.ExcPending
 																if v283 != 0 {
@@ -1731,7 +1731,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 											if v57 == int32(1) {
 												v60 = int32(27469688)
 												v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27469688, 0, 4)))
-												*(*int32)(unsafe.Add(mBase, _consts[734])) = v62 + int32(1)
+												*(*int32)(unsafe.Add(mBase, _consts[732])) = v62 + int32(1)
 												v66 = int32(27467936)
 												v68 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27467936, 0, 4)))
 												if v68 == int32(0) {
@@ -1765,21 +1765,21 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													v103 = int32(27467512)
 													v104 = F___pthread_mutex_lock(m, v103)
 													mBase = m.M
-													v105 = *(*int64)(unsafe.Add(mBase, _consts[738]))
-													v106 = *(*int32)(unsafe.Add(mBase, _consts[739]))
-													v107 = *(*int32)(unsafe.Add(mBase, _consts[740]))
+													v105 = *(*int64)(unsafe.Add(mBase, _consts[736]))
+													v106 = *(*int32)(unsafe.Add(mBase, _consts[737]))
+													v107 = *(*int32)(unsafe.Add(mBase, _consts[738]))
 													v108 = F___pthread_mutex_unlock(m, v103)
 													mBase = m.M
 													v128 = v105 + base.I64_extend_i32_s(v107-v106)
 												} else {
-													v112 = *(*int64)(unsafe.Add(mBase, _consts[724]))
+													v112 = *(*int64)(unsafe.Add(mBase, _consts[722]))
 													if v99 == int32(2) {
 														v117 = int32(40)
 													} else {
 														v117 = int32(16)
 													}
 													v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v95+v117)), 0, 4)))
-													v120 = *(*int32)(unsafe.Add(mBase, _consts[725]))
+													v120 = *(*int32)(unsafe.Add(mBase, _consts[723]))
 													v128 = v112 + base.I64_extend_i32_s(v119-v120)
 												}
 												*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27470248, 0, 8))) = v128
@@ -1878,7 +1878,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 													v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 													if v269 == int32(5) {
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-														F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+														F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 														mBase = m.M
 														v277 = m.ExcPending
 														if v277 != 0 {
@@ -1889,7 +1889,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																m.G0 = v12 + int32(16)
 																return v293
 															} else {
-																F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																mBase = m.M
 																v283 = m.ExcPending
 																if v283 != 0 {
@@ -1907,7 +1907,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 															m.G0 = v12 + int32(16)
 															return v293
 														} else {
-															F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+															F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 															mBase = m.M
 															v283 = m.ExcPending
 															if v283 != 0 {
@@ -1953,7 +1953,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 															v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 															if v269 == int32(5) {
 																*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-																F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+																F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 																mBase = m.M
 																v277 = m.ExcPending
 																if v277 != 0 {
@@ -1964,7 +1964,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																		m.G0 = v12 + int32(16)
 																		return v293
 																	} else {
-																		F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																		F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																		mBase = m.M
 																		v283 = m.ExcPending
 																		if v283 != 0 {
@@ -1982,7 +1982,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 																	m.G0 = v12 + int32(16)
 																	return v293
 																} else {
-																	F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+																	F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 																	mBase = m.M
 																	v283 = m.ExcPending
 																	if v283 != 0 {
@@ -2014,7 +2014,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 			v269 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v268)), 556, 4)))
 			if v269 == int32(5) {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v268 + int32(18)
-				F__Z15sql_print_errorPKcz(m, int32(8949811), v12)
+				F__Z15sql_print_errorPKcz(m, int32(8949830), v12)
 				mBase = m.M
 				v277 = m.ExcPending
 				if v277 != 0 {
@@ -2025,7 +2025,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 						m.G0 = v12 + int32(16)
 						return v293
 					} else {
-						F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+						F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 						mBase = m.M
 						v283 = m.ExcPending
 						if v283 != 0 {
@@ -2043,7 +2043,7 @@ func F__ZN13MYSQL_BIN_LOG14write_incidentEP3THD(m *base.Module, l0 int32) int32 
 					m.G0 = v12 + int32(16)
 					return v293
 				} else {
-					F__Z15sql_print_errorPKcz(m, int32(8855376), int32(0))
+					F__Z15sql_print_errorPKcz(m, int32(8855358), int32(0))
 					mBase = m.M
 					v283 = m.ExcPending
 					if v283 != 0 {

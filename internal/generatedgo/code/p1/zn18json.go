@@ -20,7 +20,7 @@ func F__ZN18Json_writer_object14add_table_nameEPK5TABLE(m *base.Module, l0 int32
 	_ = v10
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v4 != 0 {
-		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8647212))
+		v6 = F__ZN11Json_writer10add_memberEPKc(m, v4, int32(8647194))
 		mBase = m.M
 		v7 = m.ExcPending
 		if v7 != 0 {

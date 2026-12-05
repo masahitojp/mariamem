@@ -2591,7 +2591,7 @@ func F_maria_open(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	v39 = v37 - int32(8928)
 	m.G0 = v39
 	base.MemoryFill(m, v39+int32(4456), v4, int32(1208))
-	v53 = F_fn_format(m, v39+int32(6688), l0, int32(8953159), int32(8764775), int32(4))
+	v53 = F_fn_format(m, v39+int32(6688), l0, int32(8953178), int32(8764757), int32(4))
 	mBase = m.M
 	v56 = m.ExcPending
 	if v56 != 0 {
@@ -3290,7 +3290,7 @@ L97:
 	;
 	v393 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 0, 1))) = uint8(v393)
-	v402 = F_fn_format(m, v39+int32(5664), v39+int32(6688), int32(8953159), int32(8794928), int32(260))
+	v402 = F_fn_format(m, v39+int32(5664), v39+int32(6688), int32(8953178), int32(8794910), int32(260))
 	mBase = m.M
 	v403 = m.ExcPending
 	if v403 != 0 {
@@ -5100,7 +5100,7 @@ L305:
 L306:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v2792))+72)) = v3050
-	v3089 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15996288, 0, 8)))
+	v3089 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15996304, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3050)), 16, 8))) = v3089
 	v3092 = int32(0)
 	base.Simd_p_fx648(m, v3050)
@@ -5115,7 +5115,7 @@ L306:
 	}
 L307:
 	;
-	v3107 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15996312, 0, 8)))
+	v3107 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 15996328, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3050)), 40, 8))) = v3107
 	v3110 = int32(0)
 	base.Simd_p_fx649(m, v3050)

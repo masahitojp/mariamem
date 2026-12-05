@@ -26,8 +26,8 @@ func F__ZSt28__throw_bad_array_new_lengthB8ne200100v(m *base.Module) {
 	if v3 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 0, 4))) = int32(8961928)
-		F___cxa_throw(m, v2, int32(8962036), int32(53))
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v2)), 0, 4))) = int32(8961944)
+		F___cxa_throw(m, v2, int32(8962052), int32(53))
 		mBase = m.M
 		v9 = m.ExcPending
 		if v9 != 0 {

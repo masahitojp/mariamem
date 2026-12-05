@@ -312,7 +312,7 @@ L35:
 L36:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = v12 - int32(-64)
-	v149 = F_snprintf(m, l0+int32(8), int32(128), int32(8881727), v12)
+	v149 = F_snprintf(m, l0+int32(8), int32(128), int32(8881709), v12)
 	mBase = m.M
 	v150 = m.ExcPending
 	if v150 != 0 {
@@ -349,7 +349,7 @@ L42:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v121+v116)), 0, 1))) = uint8(v123)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = v12 - int32(-64)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 20, 4))) = v121
-	v137 = F_snprintf(m, l0+int32(8), int32(128), int32(8881768), v12+int32(16))
+	v137 = F_snprintf(m, l0+int32(8), int32(128), int32(8881750), v12+int32(16))
 	mBase = m.M
 	v140 = m.ExcPending
 	if v140 != 0 {

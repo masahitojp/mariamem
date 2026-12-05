@@ -117,7 +117,7 @@ func F__ZN11Item_string5printEP6String15enum_query_type(m *base.Module, l0 int32
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 524, 4))) = v46
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+520)) = v40
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+516)) = v39
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060348)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060364)
 					v54 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v42, v44, v39, v40, v46)
 					mBase = m.M
 					v55 = m.ExcPending
@@ -262,7 +262,7 @@ func F__ZN11Item_string5printEP6String15enum_query_type(m *base.Module, l0 int32
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 524, 4))) = v46
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+520)) = v40
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+516)) = v39
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060364)
 							v54 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v42, v44, v39, v40, v46)
 							mBase = m.M
 							v55 = m.ExcPending
@@ -416,7 +416,7 @@ func F__ZN11Item_string5printEP6String15enum_query_type(m *base.Module, l0 int32
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 524, 4))) = v46
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+520)) = v40
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+516)) = v39
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060348)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16060364)
 									v54 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v42, v44, v39, v40, v46)
 									mBase = m.M
 									v55 = m.ExcPending
@@ -616,7 +616,7 @@ func F__ZN11Item_string7val_intEv(m *base.Module, l0 int32) int64 {
 		*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = uint16(v31)
 		v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20))
 		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = uint8(base.B2i32(int32(0) < v47))
-		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v10+int32(16), v20, v10+int32(12), int32(8744448), v14, v13, v12)
+		F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v10+int32(16), v20, v10+int32(12), int32(8744430), v14, v13, v12)
 		mBase = m.M
 		v57 = m.ExcPending
 		if v57 != 0 {

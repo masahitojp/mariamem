@@ -163,7 +163,7 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v36)))) = v14
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = int32(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v36
-				v47 = F___wrap_pthread_create(m, v7+int32(4), int32(0), int32(12468), v36)
+				v47 = F___wrap_pthread_create(m, v7+int32(4), int32(0), int32(12469), v36)
 				mBase = m.M
 				v48 = m.ExcPending
 				if v48 != 0 {
@@ -246,7 +246,7 @@ func F__ZN20fsp_binlog_page_fifo18start_flush_threadEv(m *base.Module, l0 int32)
 							}
 						}
 					} else {
-						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683869))
+						F__ZNSt3__220__throw_system_errorEiPKc(m, v47, int32(8683851))
 						mBase = m.M
 						v53 = m.ExcPending
 						if v53 != 0 {

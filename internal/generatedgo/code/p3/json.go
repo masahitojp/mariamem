@@ -26,7 +26,7 @@ func F_json_scan_start(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) i
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = v9
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(15991112)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100, 4))) = int32(15991128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v5
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96)) = v5
 	return v5
@@ -182,7 +182,7 @@ L16:
 	v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v50 = v49 + v28
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v50
-	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(2))%32))), 15991632, 4)))
+	v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42<<(uint(int32(2))%32))), 15991648, 4)))
 	if v54 == int32(16) {
 		v21 = v50
 		goto L3
@@ -199,7 +199,7 @@ L18:
 L19:
 	;
 	v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
-	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67*int32(60)+v58<<(uint(int32(2))%32)+int32(15992144))), 0, 4)))
+	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67*int32(60)+v58<<(uint(int32(2))%32)+int32(15992160))), 0, 4)))
 	v76 = m.T0[v75].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
 	v77 = m.ExcPending

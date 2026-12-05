@@ -15,7 +15,7 @@ func F___block_all_sigs(m *base.Module) {
 	v1 = base.AtomicFence(m)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18772224, 0, 4))) = int32(1)
 	v5 = base.AtomicFence(m)
-	F___wasi_callback_signal(m, int32(8688316))
+	F___wasi_callback_signal(m, int32(8688298))
 	mBase = m.M
 	return
 }

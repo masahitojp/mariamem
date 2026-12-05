@@ -43,7 +43,7 @@ func F__ZThn140_N38Item_splocal_assoc_array_element_fieldD0Ev(m *base.Module, l0
 	_ = v20
 	var v26 int32
 	_ = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(140))), 0, 4))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(140))), 0, 4))) = int32(16260512)
 	v9 = l0 - int32(92)
 	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 1))))
 	if v10 == int32(1) {

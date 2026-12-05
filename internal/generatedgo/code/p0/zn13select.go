@@ -555,7 +555,7 @@ L32:
 	}
 L33:
 	;
-	v135 = int32(*(*uint8)(unsafe.Add(mBase, _consts[511])))
+	v135 = int32(*(*uint8)(unsafe.Add(mBase, _consts[505])))
 	if v135 == int32(0) {
 		goto L36
 	} else {
@@ -635,7 +635,7 @@ L44:
 	v167 = v143 + int32(272)
 	v168 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v143)), 1212, 1))) = uint8(v168)
-	v171 = *(*int32)(unsafe.Add(mBase, _consts[665]))
+	v171 = *(*int32)(unsafe.Add(mBase, _consts[659]))
 	if v171 != 0 {
 		goto L51
 	} else {
@@ -719,7 +719,7 @@ L56:
 	;
 	v201 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v202 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v201)), 10192, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v201))+uint64(_consts[833]))) = v202
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v201))+uint64(_consts[827]))) = v202
 	v206 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v207 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v206)), 9608, 8)))
 	F__Z18ddl_log_update_xidP16st_ddl_log_statey(m, l0+int32(180), v207)
@@ -781,7 +781,7 @@ L60:
 	v259 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 28, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = v259
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v258
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8774233)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8774215)
 	v264 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v247))+4))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v264
 	F__Z14backup_log_ddlPK15backup_log_info(m, v12+int32(8))
@@ -877,7 +877,7 @@ L70:
 	;
 	v296 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v297 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v296)), 16248, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v296))+uint64(_consts[401]))) = v294
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v296))+uint64(_consts[395]))) = v294
 	goto L71
 L71:
 	;

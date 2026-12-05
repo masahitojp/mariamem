@@ -686,12 +686,12 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v27
 			if v23 != 0 {
-				v32 = int32(8536232)
+				v32 = int32(8536214)
 			} else {
 				v32 = int32(8412709)
 			}
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v32
-			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868707), v12)
+			v35 = m.T0[v20].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v18, v17, v16, int32(8868689), v12)
 			mBase = m.M
 			v36 = m.ExcPending
 			if v36 != 0 {
@@ -700,7 +700,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v35
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 1882, 1))))
 				if v38&int32(3) == int32(0) {
-					v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
+					v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827029), int32(24))
 					mBase = m.M
 					v65 = m.ExcPending
 					if v65 != 0 {
@@ -719,7 +719,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 						return
 					} else {
 						if v45 == int32(0) {
-							v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
+							v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827029), int32(24))
 							mBase = m.M
 							v65 = m.ExcPending
 							if v65 != 0 {
@@ -739,7 +739,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 							} else {
 								v53 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 12, 1))))
 								if v53&int32(16) == int32(0) {
-									v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
+									v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827029), int32(24))
 									mBase = m.M
 									v65 = m.ExcPending
 									if v65 != 0 {
@@ -755,7 +755,7 @@ func F__ZNK26Field_varstring_compressed8sql_typeER6String(m *base.Module, l0 int
 									if v61 != 0 {
 										return
 									} else {
-										v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827047), int32(24))
+										v64 = F__ZN6String6appendEPKcm(m, l1, int32(8827029), int32(24))
 										mBase = m.M
 										v65 = m.ExcPending
 										if v65 != 0 {

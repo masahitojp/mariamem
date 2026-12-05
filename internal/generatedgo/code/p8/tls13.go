@@ -2195,7 +2195,7 @@ L58:
 L59:
 	;
 	v254 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20))
-	base.Simd_p_fx999(m, v199, v254)
+	base.Simd_p_fx998(m, v199, v254)
 	v263 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+416))
 	v264 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 100, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 43, 1))) = uint8(v264)
@@ -2223,7 +2223,7 @@ L61:
 L62:
 	;
 	v244 = int32(0)
-	base.Simd_p_fx1000(m, v199)
+	base.Simd_p_fx999(m, v199)
 	goto L59
 L63:
 	;
@@ -2619,7 +2619,7 @@ L123:
 L124:
 	;
 	v467 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-	v468 = F_AddPacketInfo(m, l0, int32(8543017), int32(22), v199, v192, int32(1), int32(0), v467)
+	v468 = F_AddPacketInfo(m, l0, int32(8542999), int32(22), v199, v192, int32(1), int32(0), v467)
 	mBase = m.M
 	v469 = m.ExcPending
 	if v469 != 0 {

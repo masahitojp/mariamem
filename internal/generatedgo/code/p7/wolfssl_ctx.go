@@ -547,7 +547,7 @@ L9:
 	}
 L10:
 	;
-	v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+int32(15930416))), 0, 1))))
+	v39 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34+int32(15930432))), 0, 1))))
 	v40 = v39
 	goto L12
 L11:
@@ -2548,7 +2548,7 @@ func F_wolfssl_ctx_set_tmp_dh(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 							v45 = int32(-125)
 						} else {
 							v42 = int32(0)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[94]))) = v42
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[92]))) = v42
 							v45 = v42
 						}
 					}

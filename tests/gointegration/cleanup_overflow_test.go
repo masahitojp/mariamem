@@ -156,6 +156,12 @@ func TestCleanupFailureActualGuestRejectsSnapshotKeepAndFailsClose(t *testing.T)
 
 func rawOverflowSession(t *testing.T, port int, setupSQL ...string) net.Conn {
 	t.Helper()
+	return rawHandshakeSession(t, port, 1|8|512|32768|524288, setupSQL...)
+}
+
+// rawHandshakeSession completes the fixture handshake with explicit client flags.
+func rawHandshakeSession(t *testing.T, port int, flags uint32, setupSQL ...string) net.Conn {
+	t.Helper()
 	conn, err := net.DialTimeout("tcp4", fmt.Sprintf("127.0.0.1:%d", port), 5*time.Second)
 	if err != nil {
 		t.Fatal(err)
@@ -187,7 +193,6 @@ func rawOverflowSession(t *testing.T, port int, setupSQL ...string) net.Conn {
 	// Read greeting, send minimal handshake for database "test".
 	_ = readPkt()
 	var resp bytes.Buffer
-	flags := uint32(1 | 8 | 512 | 32768 | 524288)
 	_ = binary.Write(&resp, binary.LittleEndian, flags)
 	_ = binary.Write(&resp, binary.LittleEndian, uint32(16*1024*1024))
 	resp.WriteByte(45)
@@ -296,11 +301,12 @@ func TestOverflowCleanupDeadlineActualGuest(t *testing.T) {
 	})
 }
 
-// M2 actual-guest regression (#239 / #251): when a client requests a large
-// multi-packet response (>64 KiB) and abruptly disconnects while the guest is
-// streaming output, the guest must receive peer output EOF, poison the instance
-// with peer_output_error, and reject subsequent operations rather than hanging.
-func TestMidResponseDisconnectActualGuestPoisonsInstance(t *testing.T) {
+// M2 actual-guest regression (#239 / #251, revised for #308): when a client
+// requests a large multi-packet response (>64 KiB) and abruptly disconnects
+// while the guest is streaming output, the guest retires that session. Other
+// sessions and new connections stay usable; the instance poisons itself only if
+// the session cannot retire by its deadline.
+func TestMidResponseDisconnectActualGuestRetiresSession(t *testing.T) {
 	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
 	defer cancel()
 	svc, stderr := startActualGuestWithInject(t, ctx, 0, 0)
@@ -327,15 +333,27 @@ func TestMidResponseDisconnectActualGuestPoisonsInstance(t *testing.T) {
 	}
 	_ = conn.Close()
 
+	peer := openServiceSQL(t, svc)
+	reconnect := func() error {
+		conn, err := peer.Conn(ctx)
+		if err != nil {
+			return err
+		}
+		defer conn.Close()
+		var n int
+		return conn.QueryRowContext(ctx, "SELECT 1").Scan(&n)
+	}
 	deadline := time.Now().Add(15 * time.Second)
-	for svc.Failure() == nil && time.Now().Before(deadline) {
+	for svc.Active() > 1 && time.Now().Before(deadline) {
 		time.Sleep(10 * time.Millisecond)
 	}
-	failure := svc.Failure()
-	if failure == nil {
-		t.Fatalf("expected peer_output_error poison after mid-response disconnect, but instance stayed alive\nstderr:\n%s", stderr.String())
+	if failure := svc.Failure(); failure != nil {
+		t.Fatalf("mid-response disconnect poisoned the instance: %v\nstderr:\n%s", failure, stderr.String())
 	}
-	if !strings.Contains(failure.Error(), "peer_output_error") {
-		t.Fatalf("expected peer_output_error failure after mid-response disconnect, got %v\nstderr:\n%s", failure, stderr.String())
+	if svc.Active() != 1 {
+		t.Fatalf("vanished session did not retire: active=%d\nstderr:\n%s", svc.Active(), stderr.String())
+	}
+	if err := reconnect(); err != nil {
+		t.Fatalf("peer unusable after mid-response disconnect: %v\nstderr:\n%s", err, stderr.String())
 	}
 }

@@ -38,7 +38,7 @@ func F__ZNSt3__217__assoc_sub_state10__sub_waitERNS_11unique_lockINS_5mutexEEE(m
 	}
 L1:
 	;
-	F__ZNSt3__220__throw_system_errorEiPKc(m, int32(63), int32(8688510))
+	F__ZNSt3__220__throw_system_errorEiPKc(m, int32(63), int32(8688492))
 	mBase = m.M
 	v44 = m.ExcPending
 	if v44 != 0 {
@@ -153,7 +153,7 @@ func F__ZNSt3__217__assoc_sub_stateD0Ev(m *base.Module, l0 int32) {
 	_ = v23
 	var v26 int64
 	_ = v26
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965500)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965516)
 	v6 = F__ZNSt3__218condition_variableD2Ev(m, l0+int32(36))
 	mBase = m.M
 	v7 = m.ExcPending

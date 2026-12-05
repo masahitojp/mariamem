@@ -118,7 +118,7 @@ func F__Z21fts_add_doc_id_columnP12dict_table_tP16mem_block_info_t(m *base.Modul
 	_ = v8
 	var v9 int32
 	_ = v9
-	F__Z22dict_mem_table_add_colP12dict_table_tP16mem_block_info_tPKcmmm(m, l0, l1, int32(8787882), int32(6), int32(1795), int32(8))
+	F__Z22dict_mem_table_add_colP12dict_table_tP16mem_block_info_tPKcmmm(m, l0, l1, int32(8787864), int32(6), int32(1795), int32(8))
 	mBase = m.M
 	v8 = m.ExcPending
 	if v8 != 0 {
@@ -191,7 +191,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 	v13 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 8)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 692, 4))) = v12
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+672)) = v13
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8818811)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8818793)
 	v18 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+680)) = v18
 	F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, v3)
@@ -211,7 +211,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 				m.G0 = v8 + int32(704)
 				return v74
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8817093)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8817075)
 				F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, int32(0))
 				mBase = m.M
 				v35 = m.ExcPending
@@ -229,7 +229,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 							m.G0 = v8 + int32(704)
 							return v74
 						} else {
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8815328)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8815310)
 							F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, int32(0))
 							mBase = m.M
 							v44 = m.ExcPending
@@ -247,7 +247,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 										m.G0 = v8 + int32(704)
 										return v74
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8813927)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8813909)
 										F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, int32(0))
 										mBase = m.M
 										v53 = m.ExcPending
@@ -265,7 +265,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 													m.G0 = v8 + int32(704)
 													return v74
 												} else {
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8813235)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8813217)
 													F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, int32(0))
 													mBase = m.M
 													v62 = m.ExcPending
@@ -283,7 +283,7 @@ func F__Z21fts_lock_index_tablesP5trx_tRK12dict_index_t(m *base.Module, l0 int32
 																m.G0 = v8 + int32(704)
 																return v74
 															} else {
-																*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8810937)
+																*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+688)) = int32(8810919)
 																F__Z18fts_get_table_namePK11fts_table_tPcb(m, v8+int32(664), v8, int32(0))
 																mBase = m.M
 																v71 = m.ExcPending
@@ -350,7 +350,7 @@ func F__Z21innobase_next_autoincyyyyy(m *base.Module, l0 int64, l1 int64, l2 int
 	_ = v73
 	if l1 != int64(0) {
 		if l2 == int64(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824319), int32(8706166), int32(2517))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824301), int32(8706148), int32(2517))
 			v68 = m.ExcPending
 			if v68 != 0 {
 				return int64(0)
@@ -361,7 +361,7 @@ func F__Z21innobase_next_autoincyyyyy(m *base.Module, l0 int64, l1 int64, l2 int
 			}
 		} else {
 			if l4 == int64(0) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824569), int32(8706166), int32(2518))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824551), int32(8706148), int32(2518))
 				v73 = m.ExcPending
 				if v73 != 0 {
 					return int64(0)
@@ -450,7 +450,7 @@ func F__Z21innobase_next_autoincyyyyy(m *base.Module, l0 int64, l1 int64, l2 int
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824641), int32(8706166), int32(2516))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8706148), int32(2516))
 		v63 = m.ExcPending
 		if v63 != 0 {
 			return int64(0)
@@ -1263,9 +1263,9 @@ func F__Z21log_tmp_block_encryptPKhmPhyb(m *base.Module, l0 int32, l1 int32, l2 
 				return int32(0)
 			} else {
 				if l4 != 0 {
-					v39 = int32(8546686)
+					v39 = int32(8546668)
 				} else {
-					v39 = int32(8546721)
+					v39 = int32(8546703)
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 172, 4))) = v39
 				v43 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v35, v9+int32(172))
@@ -1289,7 +1289,7 @@ func F__Z21log_tmp_block_encryptPKhmPhyb(m *base.Module, l0 int32, l1 int32, l2 
 					}
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+172)) = int32(8929417)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+172)) = int32(8929399)
 					v49 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v43, v9+int32(172))
 					mBase = m.M
 					v50 = m.ExcPending
@@ -1385,7 +1385,7 @@ func F__Z21make_default_log_namePPcPKcb(m *base.Module, l0 int32, l1 int32, l2 i
 	v7 = v5 - int32(528)
 	m.G0 = v7
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27400528, 0, 4)))
-	v13 = F_fn_format(m, v7, v10, int32(8953159), l1, int32(2))
+	v13 = F_fn_format(m, v7, v10, int32(8953178), l1, int32(2))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -1650,7 +1650,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 		return int32(0)
 	} else {
 		v19 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18673076), int32(0), 4)))))
-		v25 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(4), v19+int32(32), int32(12567), v7+int32(144))
+		v25 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(4), v19+int32(32), int32(12568), v7+int32(144))
 		mBase = m.M
 		v26 = m.ExcPending
 		if v26 != 0 {
@@ -1683,7 +1683,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 			}
 			return int32(0)
 		} else {
-			v30 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v13, int32(12566), v25)
+			v30 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v13, int32(12567), v25)
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {
@@ -1836,7 +1836,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 										if v107 != 0 {
 											return int32(0)
 										} else {
-											v110 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v106, int32(12568), int32(0))
+											v110 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v106, int32(12569), int32(0))
 											mBase = m.M
 											v111 = m.ExcPending
 											if v111 != 0 {

@@ -127,7 +127,7 @@ func F_thd_key_create(m *base.Module, l0 int32) int32 {
 		}
 		v44 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27406960, 80, 1))) = uint8(v44)
-		v50 = F__ZL12register_varPKcS0_i(m, int32(8931152), v7+int32(16), int32(3333))
+		v50 = F__ZL12register_varPKcS0_i(m, int32(8931134), v7+int32(16), int32(3333))
 		mBase = m.M
 		v51 = m.ExcPending
 		if v51 != 0 {

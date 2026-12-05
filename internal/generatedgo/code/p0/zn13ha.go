@@ -70,7 +70,7 @@ func F__ZN13ha_json_table8rnd_nextEPh(m *base.Module, l0 int32, l1 int32) int32 
 				} else {
 					v19 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1244))
 					v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4)))
-					F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v20, v15+int32(108), int32(8781017), int32(0), int32(2))
+					F__Z20report_json_error_exPKcP16st_json_engine_tS0_iN21Sql_state_errno_level18enum_warning_levelE(m, v20, v15+int32(108), int32(8780999), int32(0), int32(2))
 					mBase = m.M
 					v27 = m.ExcPending
 					if v27 != 0 {

@@ -92,7 +92,7 @@ func F__ZN11sp_expr_lex10sp_if_exprEP3THD(m *base.Module, l0 int32, l1 int32) in
 			return int32(1)
 		} else {
 			v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4808, 4)))
-			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 			v29 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 32, 4))) = v29
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+28)) = v28
@@ -116,7 +116,7 @@ func F__ZN11sp_expr_lex10sp_if_exprEP3THD(m *base.Module, l0 int32, l1 int32) in
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 92, 4))) = v29
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+88)) = v13 + int32(84)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+80)) = v40
-			v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+			v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 96, 4))) = v67
 			base.Simd_p_v128_store(m, v13, int32(104), v7, v7__h)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 120, 4))) = v27
@@ -124,8 +124,8 @@ func F__ZN11sp_expr_lex10sp_if_exprEP3THD(m *base.Module, l0 int32, l1 int32) in
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(17032904)
 			v76 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4812, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 124, 8))) = v76
-			v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
-			v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+			v78 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
+			v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 			v85 = F__ZN11sp_pcontext10push_labelEP3THDPK25st_mysql_const_lex_stringjN8sp_label9enum_typeEP4ListIS5_E(m, v79, l1, int32(16786528), v29, v29, v79+int32(200))
 			mBase = m.M
 			v86 = m.ExcPending
@@ -142,7 +142,7 @@ func F__ZN11sp_expr_lex10sp_if_exprEP3THD(m *base.Module, l0 int32, l1 int32) in
 						v99 = v37
 						return v99
 					} else {
-						v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+						v89 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 						v92 = F__ZN7sp_head18add_cont_backpatchEP17sp_instr_opt_meta(m, v89, v13+int32(100))
 						mBase = m.M
 						v93 = m.ExcPending
@@ -153,7 +153,7 @@ func F__ZN11sp_expr_lex10sp_if_exprEP3THD(m *base.Module, l0 int32, l1 int32) in
 								v99 = v37
 								return v99
 							} else {
-								v94 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+								v94 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 								v95 = F__ZN7sp_head9add_instrEP8sp_instr(m, v94, v13)
 								mBase = m.M
 								v96 = m.ExcPending

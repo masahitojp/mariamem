@@ -490,7 +490,7 @@ func F__ZN18Item_char_typecastD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -520,7 +520,7 @@ func F__ZN18Item_char_typecastD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -1143,7 +1143,7 @@ func F__ZN18Item_func_boundaryD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -1173,7 +1173,7 @@ func F__ZN18Item_func_boundaryD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -2766,7 +2766,7 @@ func F__ZN18Item_func_intervalC2EP3THDP8Item_row(m *base.Module, l0 int32, l1 in
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v5))+70)) = uint16(v26)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 132, 4))) = v8
 	v37 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16237224)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16237240)
 	v42 = v37 * int64(21)
 	if base.I32_wrap_i64(int64(base.Ui64(v42)>>(uint(int64(32))%64))) != 0 {
 		v47 = int32(-1)
@@ -3750,7 +3750,7 @@ func F__ZN18Item_func_user_var25check_vcol_func_processorEPv(m *base.Module, l0 
 	var v9 int32
 	_ = v9
 	v4 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 144, 4)))
-	v6 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, int32(8800462), v4, l1, int32(2))
+	v6 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, int32(8800444), v4, l1, int32(2))
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {

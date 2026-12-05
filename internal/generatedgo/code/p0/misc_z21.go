@@ -945,7 +945,7 @@ L94:
 	goto L95
 L95:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8830372), v15-int32(-64))
+	F__Z15sql_print_errorPKcz(m, int32(8830354), v15-int32(-64))
 	mBase = m.M
 	v606 = m.ExcPending
 	if v606 != 0 {
@@ -1399,7 +1399,7 @@ L158:
 	;
 	v1057 = F__Z14ut_fold_binaryPKhm(m, l1+int32(4), int32(22))
 	mBase = m.M
-	v1061 = *(*int32)(unsafe.Add(mBase, _consts[968]))
+	v1061 = *(*int32)(unsafe.Add(mBase, _consts[962]))
 	v1064 = F__Z14ut_fold_binaryPKhm(m, l1+int32(38), v1061-int32(46))
 	mBase = m.M
 	goto L159
@@ -1503,7 +1503,7 @@ L173:
 	goto L174
 L174:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8830372), v15+int32(16))
+	F__Z15sql_print_errorPKcz(m, int32(8830354), v15+int32(16))
 	mBase = m.M
 	v1181 = m.ExcPending
 	if v1181 != 0 {
@@ -1870,7 +1870,7 @@ func F__Z21fill_key_cache_tablesP3THDP10TABLE_LISTP4Item(m *base.Module, l0 int3
 	var v9 int32
 	_ = v9
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-	v6 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11506), v5)
+	v6 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11507), v5)
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {

@@ -408,7 +408,7 @@ L2:
 L3:
 	;
 	v220 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v215)), 28, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = int32(8773733)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 4, 4))) = int32(8773715)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v220
 	F_my_error(m, int32(1109), int32(0), v11)
 	mBase = m.M
@@ -439,13 +439,13 @@ L6:
 	goto L7
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1172]))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1170]))) = int32(1)
 	v215 = v18
 	goto L3
 L8:
 	;
-	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1172])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1172]))) = v29 + int32(1)
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1170])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1170]))) = v29 + int32(1)
 	v35 = int32(0)
 	v36 = v14
 	goto L10

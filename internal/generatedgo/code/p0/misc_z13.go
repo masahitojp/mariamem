@@ -747,7 +747,7 @@ L1:
 	v49 = int32(1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+3652)) = v48 + v49
 	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 10224, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+uint64(_consts[493]))) = v52 + v49
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+uint64(_consts[487]))) = v52 + v49
 	v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 44, 4))) = v56
 	v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
@@ -2381,7 +2381,7 @@ L3:
 	v31 = int32(8)
 	v39 = int32(base.Ui32((v18<<(uint(v31)%32)|int32(base.Ui32(v18)>>(uint(v31)%32)))&int32(2046)) >> (uint(int32(1)) % 32))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+128)) = v39
-	v44 = F_fprintf(m, l0, int32(8932961), v14+int32(128))
+	v44 = F_fprintf(m, l0, int32(8932943), v14+int32(128))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -2402,7 +2402,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884836), int32(8706121), int32(1070))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8884818), int32(8706103), int32(1070))
 	mBase = m.M
 	v318 = m.ExcPending
 	if v318 != 0 {
@@ -2449,7 +2449,7 @@ L10:
 L11:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+112)) = int32(0)
-	v104 = F_fprintf(m, l0, int32(8808275), v14+int32(112))
+	v104 = F_fprintf(m, l0, int32(8808257), v14+int32(112))
 	mBase = m.M
 	v105 = m.ExcPending
 	if v105 != 0 {
@@ -2460,7 +2460,7 @@ L11:
 L12:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+80)) = int32(0)
-	v83 = F_fprintf(m, l0, int32(8808275), v14+int32(80))
+	v83 = F_fprintf(m, l0, int32(8808257), v14+int32(80))
 	mBase = m.M
 	v84 = m.ExcPending
 	if v84 != 0 {
@@ -2530,7 +2530,7 @@ L21:
 L22:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+64)) = v77
-	v94 = F_fprintf(m, l0, int32(8872368), v14-int32(-64))
+	v94 = F_fprintf(m, l0, int32(8872350), v14-int32(-64))
 	mBase = m.M
 	v95 = m.ExcPending
 	if v95 != 0 {
@@ -2555,7 +2555,7 @@ L25:
 L26:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+96)) = v125
-	v130 = F_fprintf(m, l0, int32(8917764), v14+int32(96))
+	v130 = F_fprintf(m, l0, int32(8917746), v14+int32(96))
 	mBase = m.M
 	v131 = m.ExcPending
 	if v131 != 0 {
@@ -2643,7 +2643,7 @@ L38:
 L39:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+48)) = v152
-	v231 = F_fprintf(m, l0, int32(8808275), v14+int32(48))
+	v231 = F_fprintf(m, l0, int32(8808257), v14+int32(48))
 	mBase = m.M
 	v232 = m.ExcPending
 	if v232 != 0 {
@@ -2654,7 +2654,7 @@ L39:
 L40:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+32)) = v152
-	v206 = F_fprintf(m, l0, int32(8808275), v14+int32(32))
+	v206 = F_fprintf(m, l0, int32(8808257), v14+int32(32))
 	mBase = m.M
 	v207 = m.ExcPending
 	if v207 != 0 {
@@ -2742,7 +2742,7 @@ L51:
 L52:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v208
-	v223 = F_fprintf(m, l0, int32(8872368), v14+int32(16))
+	v223 = F_fprintf(m, l0, int32(8872350), v14+int32(16))
 	mBase = m.M
 	v224 = m.ExcPending
 	if v224 != 0 {
@@ -2759,7 +2759,7 @@ L54:
 L55:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = v266 - v265
-	v270 = F_fprintf(m, l0, int32(8917764), v14)
+	v270 = F_fprintf(m, l0, int32(8917746), v14)
 	mBase = m.M
 	v271 = m.ExcPending
 	if v271 != 0 {
@@ -2921,8 +2921,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 			v23 = l0
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 7168, 4))) = int32(0)
-		v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[184])))
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[184]))) = int32(8595998)
+		v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[178])))
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+uint64(_consts[178]))) = int32(8595980)
 		if l1 != 0 {
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27403360, 0, 4)))
 			if base.Ui32(v29) < base.Ui32(int32(3)) {
@@ -2955,8 +2955,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 				} else {
 				}
 				v74 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[727]))) = uint8(v74)
-				v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[494])))
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721]))) = uint8(v74)
+				v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[488])))
 				if v77 == int32(2) {
 					F__ZN3THD12reset_killedEv(m, l0)
 					mBase = m.M
@@ -2983,8 +2983,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 								v128 = l0
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 							v135 = base.B2i32(int32(0) < v119)
 							m.G0 = v10 + int32(16)
 							return v135
@@ -3010,8 +3010,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 							v128 = l0
 						}
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 						v135 = base.B2i32(int32(0) < v119)
 						m.G0 = v10 + int32(16)
 						return v135
@@ -3050,8 +3050,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 					} else {
 					}
 					v74 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[727]))) = uint8(v74)
-					v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[494])))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721]))) = uint8(v74)
+					v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[488])))
 					if v77 == int32(2) {
 						F__ZN3THD12reset_killedEv(m, l0)
 						mBase = m.M
@@ -3078,8 +3078,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 									v128 = l0
 								}
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 								v135 = base.B2i32(int32(0) < v119)
 								m.G0 = v10 + int32(16)
 								return v135
@@ -3105,8 +3105,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 								v128 = l0
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+							v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 							v135 = base.B2i32(int32(0) < v119)
 							m.G0 = v10 + int32(16)
 							return v135
@@ -3144,8 +3144,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 						} else {
 						}
 						v74 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[727]))) = uint8(v74)
-						v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[494])))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721]))) = uint8(v74)
+						v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[488])))
 						if v77 == int32(2) {
 							F__ZN3THD12reset_killedEv(m, l0)
 							mBase = m.M
@@ -3172,8 +3172,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 										v128 = l0
 									}
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 									v135 = base.B2i32(int32(0) < v119)
 									m.G0 = v10 + int32(16)
 									return v135
@@ -3199,8 +3199,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 									v128 = l0
 								}
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+								v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 								v135 = base.B2i32(int32(0) < v119)
 								m.G0 = v10 + int32(16)
 								return v135
@@ -3209,7 +3209,7 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 					} else {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = l2
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = v36
-						F__Z17sql_print_warningPKcz(m, int32(8845954), v10)
+						F__Z17sql_print_warningPKcz(m, int32(8845936), v10)
 						mBase = m.M
 						v45 = m.ExcPending
 						if v45 != 0 {
@@ -3244,8 +3244,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 							} else {
 							}
 							v74 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[727]))) = uint8(v74)
-							v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[494])))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[721]))) = uint8(v74)
+							v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[488])))
 							if v77 == int32(2) {
 								F__ZN3THD12reset_killedEv(m, l0)
 								mBase = m.M
@@ -3272,8 +3272,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 											v128 = l0
 										}
 										*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-										v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+										v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 										v135 = base.B2i32(int32(0) < v119)
 										m.G0 = v10 + int32(16)
 										return v135
@@ -3299,8 +3299,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 										v128 = l0
 									}
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+									v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 									v135 = base.B2i32(int32(0) < v119)
 									m.G0 = v10 + int32(16)
 									return v135
@@ -3345,8 +3345,8 @@ func F__Z13write_bin_logP3THDbPKcmb(m *base.Module, l0 int32, l1 int32, l2 int32
 					v128 = l0
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v128)), 7168, 4))) = int32(0)
-				v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184])))
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[184]))) = v121
+				v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178])))
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v128))+uint64(_consts[178]))) = v121
 				v135 = base.B2i32(int32(0) < v119)
 				m.G0 = v10 + int32(16)
 				return v135

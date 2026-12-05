@@ -494,7 +494,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 							return int32(0)
 						} else {
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = v19
-							F__Z15sql_print_errorPKcz(m, int32(8948862), v14)
+							F__Z15sql_print_errorPKcz(m, int32(8948881), v14)
 							mBase = m.M
 							v42 = m.ExcPending
 							if v42 != 0 {
@@ -527,7 +527,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 							return int32(0)
 						} else {
 							if v58 == int64(-1) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820218), int32(8702168), int32(4503))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820200), int32(8702150), int32(4503))
 								mBase = m.M
 								v256 = m.ExcPending
 								if v256 != 0 {
@@ -870,7 +870,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																							if v233 != 0 {
 																								return int32(0)
 																							} else {
-																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579178)
+																								*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579160)
 																								v238 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v232, v14+int32(156))
 																								mBase = m.M
 																								v239 = m.ExcPending
@@ -913,7 +913,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																												if v271 != 0 {
 																													return int32(0)
 																												} else {
-																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916230)
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916212)
 																													v276 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v270, v14+int32(156))
 																													mBase = m.M
 																													v277 = m.ExcPending
@@ -1001,7 +1001,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																												if v294 != 0 {
 																													return int32(0)
 																												} else {
-																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915592)
+																													*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915574)
 																													v299 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v293, v14+int32(156))
 																													mBase = m.M
 																													v300 = m.ExcPending
@@ -1183,7 +1183,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																						if v233 != 0 {
 																							return int32(0)
 																						} else {
-																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579178)
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579160)
 																							v238 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v232, v14+int32(156))
 																							mBase = m.M
 																							v239 = m.ExcPending
@@ -1226,7 +1226,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																											if v271 != 0 {
 																												return int32(0)
 																											} else {
-																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916230)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916212)
 																												v276 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v270, v14+int32(156))
 																												mBase = m.M
 																												v277 = m.ExcPending
@@ -1314,7 +1314,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																											if v294 != 0 {
 																												return int32(0)
 																											} else {
-																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915592)
+																												*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915574)
 																												v299 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v293, v14+int32(156))
 																												mBase = m.M
 																												v300 = m.ExcPending
@@ -1525,7 +1525,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																					if v233 != 0 {
 																						return int32(0)
 																					} else {
-																						*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579178)
+																						*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579160)
 																						v238 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v232, v14+int32(156))
 																						mBase = m.M
 																						v239 = m.ExcPending
@@ -1568,7 +1568,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																										if v271 != 0 {
 																											return int32(0)
 																										} else {
-																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916230)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916212)
 																											v276 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v270, v14+int32(156))
 																											mBase = m.M
 																											v277 = m.ExcPending
@@ -1656,7 +1656,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																										if v294 != 0 {
 																											return int32(0)
 																										} else {
-																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915592)
+																											*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915574)
 																											v299 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v293, v14+int32(156))
 																											mBase = m.M
 																											v300 = m.ExcPending
@@ -1838,7 +1838,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																				if v233 != 0 {
 																					return int32(0)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579178)
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8579160)
 																					v238 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v232, v14+int32(156))
 																					mBase = m.M
 																					v239 = m.ExcPending
@@ -1881,7 +1881,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																									if v271 != 0 {
 																										return int32(0)
 																									} else {
-																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916230)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8916212)
 																										v276 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v270, v14+int32(156))
 																										mBase = m.M
 																										v277 = m.ExcPending
@@ -1969,7 +1969,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 																									if v294 != 0 {
 																										return int32(0)
 																									} else {
-																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915592)
+																										*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+156)) = int32(8915574)
 																										v299 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v293, v14+int32(156))
 																										mBase = m.M
 																										v300 = m.ExcPending
@@ -2071,7 +2071,7 @@ func F__ZL22fil_tablespace_iteratePKcmR16AbstractCallbackS0_(m *base.Module, l0 
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824050), int32(8702168), int32(4469))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824032), int32(8702150), int32(4469))
 		mBase = m.M
 		v251 = m.ExcPending
 		if v251 != 0 {
@@ -2449,7 +2449,7 @@ func F__ZL22print_key_cache_statusPKcP12st_key_cachePv(m *base.Module, l0 int32,
 	v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 64, 1))))
 	if v17 == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 0, 4))) = l0
-		F_printf(m, int32(8937605), v15)
+		F_printf(m, int32(8937624), v15)
 		mBase = m.M
 		v25 = m.ExcPending
 		if v25 != 0 {
@@ -2500,7 +2500,7 @@ func F__ZL22print_key_cache_statusPKcP12st_key_cachePv(m *base.Module, l0 int32,
 			*(*uint32)(unsafe.Add(mBase, uint64(uint32(v15))+24)) = uint32(v32)
 			*(*uint32)(unsafe.Add(mBase, uint64(uint32(v15))+20)) = uint32(v31)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+16)) = l0
-			F_printf(m, int32(8952818), v15+int32(16))
+			F_printf(m, int32(8952837), v15+int32(16))
 			mBase = m.M
 			v90 = m.ExcPending
 			if v90 != 0 {

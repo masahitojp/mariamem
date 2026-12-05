@@ -74,7 +74,7 @@ func F__ZN16sp_instr_preturn5printEP6String(m *base.Module, l0 int32, l1 int32) 
 	_ = v5
 	var v6 int32
 	_ = v6
-	v5 = F__ZN6String6appendEPKcm(m, l1, int32(8545389), int32(7))
+	v5 = F__ZN6String6appendEPKcm(m, l1, int32(8545371), int32(7))
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return

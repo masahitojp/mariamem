@@ -372,7 +372,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 							m.G0 = v10 + int32(16)
 							return
 						} else {
-							v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[140])))
+							v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[141])))
 							if v44 != 0 {
 								m.G0 = v10 + int32(16)
 								return
@@ -394,7 +394,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 						m.G0 = v10 + int32(16)
 						return
 					} else {
-						v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[140])))
+						v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[141])))
 						if v44 != 0 {
 							m.G0 = v10 + int32(16)
 							return
@@ -432,7 +432,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 						m.G0 = v10 + int32(16)
 						return
 					} else {
-						v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[140])))
+						v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[141])))
 						if v44 != 0 {
 							m.G0 = v10 + int32(16)
 							return
@@ -454,7 +454,7 @@ func F__mi_decrement_open_count(m *base.Module, l0 int32) {
 					m.G0 = v10 + int32(16)
 					return
 				} else {
-					v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[140])))
+					v44 = int32(*(*uint8)(unsafe.Add(mBase, _consts[141])))
 					if v44 != 0 {
 						m.G0 = v10 + int32(16)
 						return
@@ -3333,7 +3333,7 @@ L35:
 	goto L37
 L36:
 	;
-	v95 = int32(8953159)
+	v95 = int32(8953178)
 	goto L37
 L37:
 	;
@@ -3561,7 +3561,7 @@ func F_mi_update_status(m *base.Module, l0 int32) {
 							v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))))
 							v50 = v48 | int32(2)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v47))+200)) = uint8(v50)
-							F__mi_report_crashed(m, l0, int32(8707015), int32(354))
+							F__mi_report_crashed(m, l0, int32(8706997), int32(354))
 							mBase = m.M
 							v55 = m.ExcPending
 							if v55 != 0 {
@@ -3608,7 +3608,7 @@ func F_mi_update_status(m *base.Module, l0 int32) {
 						v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 200, 1))))
 						v50 = v48 | int32(2)
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v47))+200)) = uint8(v50)
-						F__mi_report_crashed(m, l0, int32(8707015), int32(354))
+						F__mi_report_crashed(m, l0, int32(8706997), int32(354))
 						mBase = m.M
 						v55 = m.ExcPending
 						if v55 != 0 {

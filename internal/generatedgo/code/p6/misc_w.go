@@ -115,7 +115,7 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 				mBase = m.M
 				F___unlock(m, v52)
 				mBase = m.M
-				F___wasi_callback_signal(m, int32(8578681))
+				F___wasi_callback_signal(m, int32(8578663))
 				mBase = m.M
 				v60 = v55
 			}
@@ -156,7 +156,7 @@ func F___wasm_sigaction(m *base.Module, l0 int32, l1 int32) int32 {
 				mBase = m.M
 				F___unlock(m, v52)
 				mBase = m.M
-				F___wasi_callback_signal(m, int32(8578681))
+				F___wasi_callback_signal(m, int32(8578663))
 				mBase = m.M
 				v60 = v55
 			}
@@ -323,5 +323,5 @@ func F_wolfSSLv23_server_method_ex(m *base.Module, l0 int32) int32 {
 	}
 }
 func F_wsrep_thd_query(m *base.Module, l0 int32) int32 {
-	return int32(8761110)
+	return int32(8761092)
 }

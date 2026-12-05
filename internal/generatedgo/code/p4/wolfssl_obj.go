@@ -197,7 +197,7 @@ L5:
 	v39, v39__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v33, v30, v39, v39__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v33))+16)) = v28
-	v46 = F_GetASN_Items(m, int32(15940482), v33, int32(1), v30, v23, v10+int32(8), v29)
+	v46 = F_GetASN_Items(m, int32(15940498), v33, int32(1), v30, v23, v10+int32(8), v29)
 	mBase = m.M
 	if v46 == v30 {
 		goto L7
@@ -512,7 +512,7 @@ L59:
 	v214, v214__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v208, v198, v214, v214__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v208))+16)) = v204
-	v221 = F_GetASN_Items(m, int32(15940482), v208, int32(1), v198, v124, v10+int32(8), v123)
+	v221 = F_GetASN_Items(m, int32(15940498), v208, int32(1), v198, v124, v10+int32(8), v123)
 	mBase = m.M
 	if v221 == v198 {
 		goto L61

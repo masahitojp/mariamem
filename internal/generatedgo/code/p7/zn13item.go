@@ -1021,7 +1021,7 @@ func F__ZN13Item_str_func8val_realEv(m *base.Module, l0 int32) float64 {
 				}
 			} else {
 				*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 120, 8))) = v41
-				v44 = int32(8780385)
+				v44 = int32(8780367)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 128, 4))) = v44
 				v46 = int32(257)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 142, 2))) = uint16(v46)

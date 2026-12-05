@@ -325,7 +325,7 @@ func F__ZNK29Type_handler_timestamp_common14make_in_vectorEP3THDPK12Item_func_in
 		}
 	} else {
 		if v8 != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258380)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16258396)
 			v22 = F_thd_calloc(m, l1, l3<<(uint(int32(7))%32))
 			mBase = m.M
 			v23 = m.ExcPending
@@ -343,7 +343,7 @@ func F__ZNK29Type_handler_timestamp_common14make_in_vectorEP3THDPK12Item_func_in
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 48, 1))) = uint8(v33)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = v26
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+32)) = int64(0)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215812)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16215828)
 				return v8
 			}
 		} else {

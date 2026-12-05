@@ -392,9 +392,9 @@ func F__ZNK20Type_handler_varchar16show_binlog_typeERK11Conv_sourceRK5FieldP6Str
 					return
 				} else {
 					if v29 != 0 {
-						v31 = int32(8871595)
+						v31 = int32(8871577)
 					} else {
-						v31 = int32(8868693)
+						v31 = int32(8868675)
 					}
 					v32 = v31
 					v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4)))
@@ -415,7 +415,7 @@ func F__ZNK20Type_handler_varchar16show_binlog_typeERK11Conv_sourceRK5FieldP6Str
 					}
 				}
 			} else {
-				v32 = int32(8871595)
+				v32 = int32(8871577)
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 12, 4)))
 				v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+4))
 				v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 104, 4)))
@@ -600,7 +600,7 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v21))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+8)) = v150
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+4)) = v149
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16040600)
 				v180 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(24))), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 24, 8))) = v180
 				base.Simd_p_v128_store(m, v21, int32(40), v171, v171__h)
@@ -618,11 +618,11 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v21))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v21))+100)) = uint16(v165)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+36)) = v165
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+32)) = int32(8953178)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+92)) = base.I32_wrap_i64(int64(-1)<<(uint(base.I64_extend_i32_u(int32(32)))%64)) ^ int32(-1)
 				v225 = int32(18521900)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 136, 4))) = v225
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16041176)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16041192)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 140, 8))) = int64(1095216660481)
 				v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v170)), 8, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+144)) = v231
@@ -632,7 +632,7 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 				v236 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v235)), 12, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 152, 4))) = v225
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+148)) = int32(4)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16041772)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16041788)
 				base.Simd_p_v128_store(m, v21, int32(156), v171, v171__h)
 				v244 = int32(0)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 172, 2))) = uint16(v244)
@@ -696,7 +696,7 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v32))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+8)) = v47
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+4)) = v46
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16040600)
 				v78 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(24))), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 24, 8))) = v78
 				base.Simd_p_v128_store(m, v32, int32(40), v69, v69__h)
@@ -715,10 +715,10 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v32))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v32))+100)) = uint16(v64)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+36)) = v64
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+32)) = int32(8953178)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 140, 8))) = int64(1095216660481)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+136)) = int32(18521900)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16041176)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16041192)
 				v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 8, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+144)) = v117
 				v119 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v68))))
@@ -735,7 +735,7 @@ func F__ZNK20Type_handler_varchar17make_schema_fieldEP11st_mem_rootP5TABLERK11Re
 					v132 = int32(2)
 				}
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 148, 4))) = v132
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16056460)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v32)))) = int32(16056476)
 				v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45)), 612, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v45))+612)) = v136 + int32(1)
 				v268 = v32
@@ -1094,7 +1094,7 @@ L38:
 	goto L40
 L39:
 	;
-	v158 = int32(8953159)
+	v158 = int32(8953178)
 	goto L40
 L40:
 	;
@@ -1107,7 +1107,7 @@ L40:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 540, 4))) = v160
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+536)) = v159
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+532)) = v158
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+16)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+16)) = int32(16060364)
 	v171 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v146))+256))
 	v173 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v162, v164, v158, v159, v160)
 	mBase = m.M

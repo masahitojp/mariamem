@@ -137,7 +137,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 						v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 						v81 = F_list_delete(m, v80, l0+int32(564))
 						mBase = m.M
-						*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+						*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 						v84 = F___pthread_mutex_unlock(m, v76)
 						mBase = m.M
 						v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -172,7 +172,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 					v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 					v81 = F_list_delete(m, v80, l0+int32(564))
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+					*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 					v84 = F___pthread_mutex_unlock(m, v76)
 					mBase = m.M
 					v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -261,7 +261,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 											v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 											v81 = F_list_delete(m, v80, l0+int32(564))
 											mBase = m.M
-											*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+											*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 											v84 = F___pthread_mutex_unlock(m, v76)
 											mBase = m.M
 											v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -296,7 +296,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 										v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 										v81 = F_list_delete(m, v80, l0+int32(564))
 										mBase = m.M
-										*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+										*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 										v84 = F___pthread_mutex_unlock(m, v76)
 										mBase = m.M
 										v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -357,7 +357,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 										v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 										v81 = F_list_delete(m, v80, l0+int32(564))
 										mBase = m.M
-										*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+										*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 										v84 = F___pthread_mutex_unlock(m, v76)
 										mBase = m.M
 										v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -392,7 +392,7 @@ func F__ZL10free_shareP13st_tina_share(m *base.Module, l0 int32) int32 {
 									v80 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 									v81 = F_list_delete(m, v80, l0+int32(564))
 									mBase = m.M
-									*(*int32)(unsafe.Add(mBase, _consts[1116])) = v81
+									*(*int32)(unsafe.Add(mBase, _consts[1115])) = v81
 									v84 = F___pthread_mutex_unlock(m, v76)
 									mBase = m.M
 									v87 = F_pthread_mutex_destroy(m, l0+int32(576))
@@ -716,7 +716,7 @@ L4:
 	goto L5
 L5:
 	;
-	v157 = F__ZN6String6appendEPKcm(m, l2, int32(8578341), int32(4))
+	v157 = F__ZN6String6appendEPKcm(m, l2, int32(8578323), int32(4))
 	mBase = m.M
 	v158 = m.ExcPending
 	if v158 != 0 {
@@ -1403,7 +1403,7 @@ L120:
 	}
 L121:
 	;
-	v397 = F__ZN6String6appendEPKcm(m, l2, int32(8921777), int32(11))
+	v397 = F__ZN6String6appendEPKcm(m, l2, int32(8921759), int32(11))
 	mBase = m.M
 	v398 = m.ExcPending
 	if v398 != 0 {
@@ -1427,7 +1427,7 @@ L124:
 	goto L120
 L125:
 	;
-	v404 = F__ZN6String6appendEPKcm(m, l2, int32(8921761), int32(15))
+	v404 = F__ZN6String6appendEPKcm(m, l2, int32(8921743), int32(15))
 	mBase = m.M
 	v405 = m.ExcPending
 	if v405 != 0 {
@@ -1451,7 +1451,7 @@ L128:
 	goto L120
 L129:
 	;
-	v411 = F__ZN6String6appendEPKcm(m, l2, int32(8921789), int32(11))
+	v411 = F__ZN6String6appendEPKcm(m, l2, int32(8921771), int32(11))
 	mBase = m.M
 	v412 = m.ExcPending
 	if v412 != 0 {
@@ -1464,7 +1464,7 @@ L130:
 	goto L131
 L131:
 	;
-	v415 = F__ZN6String6appendEPKcm(m, l2, int32(8921794), int32(6))
+	v415 = F__ZN6String6appendEPKcm(m, l2, int32(8921776), int32(6))
 	mBase = m.M
 	v416 = m.ExcPending
 	if v416 != 0 {
@@ -1488,7 +1488,7 @@ L134:
 	}
 L135:
 	;
-	v424 = F__ZN6String6appendEPKcm(m, l2, int32(8897322), int32(4))
+	v424 = F__ZN6String6appendEPKcm(m, l2, int32(8897304), int32(4))
 	mBase = m.M
 	v425 = m.ExcPending
 	if v425 != 0 {
@@ -1537,7 +1537,7 @@ func F__ZL10spike_peerP6st_vioPcPtm(m *base.Module, l0 int32, l1 int32, l2 int32
 	_ = v10
 	var v11 int32
 	_ = v11
-	v7 = F_snprintf(m, l1, l3, int32(8820049), int32(0))
+	v7 = F_snprintf(m, l1, l3, int32(8820031), int32(0))
 	mBase = m.M
 	v10 = m.ExcPending
 	if v10 != 0 {

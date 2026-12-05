@@ -95,7 +95,7 @@ func F__ZN11purge_sys_t17undo_truncate_tryEjj(m *base.Module, l0 int32, l1 int32
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820621), int32(8705287), int32(559))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820603), int32(8705269), int32(559))
 	mBase = m.M
 	v145 = m.ExcPending
 	if v145 != 0 {

@@ -166,7 +166,7 @@ func F__ZN7Item_spC2EP3THDP23Name_resolution_contextP7sp_name(m *base.Module, l0
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v6
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l3
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l2
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16265748)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16265764)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 	v20 = F_alloc_root(m, v18, int32(1580))
 	mBase = m.M
@@ -642,7 +642,7 @@ func F__ZN7Trigger16get_trigger_infoEP25st_mysql_const_lex_stringS1_P19st_mysql_
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 444, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = int32(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v31
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8800462)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8800444)
 			v39 = m.G0
 			v41 = v39 - int32(16)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 12, 4))) = v8
@@ -840,7 +840,7 @@ func F__ZN7Trigger17change_table_nameEPv(m *base.Module, l0 int32, l1 int32) int
 			return int32(0)
 		}
 	} else {
-		v32 = F__ZN6String6appendEPKcm(m, v8+int32(8), int32(8927441), int32(3))
+		v32 = F__ZN6String6appendEPKcm(m, v8+int32(8), int32(8927423), int32(3))
 		mBase = m.M
 		v33 = m.ExcPending
 		if v33 != 0 {
@@ -934,7 +934,7 @@ func F__ZN7Trigger17change_table_nameEPv(m *base.Module, l0 int32, l1 int32) int
 					return int32(0)
 				}
 			} else {
-				v46 = F__ZN6String6appendEPKcm(m, v8+int32(8), int32(8931046), int32(1))
+				v46 = F__ZN6String6appendEPKcm(m, v8+int32(8), int32(8931028), int32(1))
 				mBase = m.M
 				v47 = m.ExcPending
 				if v47 != 0 {

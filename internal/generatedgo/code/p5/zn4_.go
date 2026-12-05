@@ -41,7 +41,7 @@ func F__ZN4_x24_118__invokeEP9bz_streamii(m *base.Module, l0 int32, l1 int32, l2
 			m.G0 = v6 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8559897)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8559879)
 			F_my_error(m, int32(4185), int32(2112), v6)
 			mBase = m.M
 			v26 = m.ExcPending
@@ -61,7 +61,7 @@ func F__ZN4_x24_118__invokeEP9bz_streamii(m *base.Module, l0 int32, l1 int32, l2
 			m.G0 = v6 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8559897)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(8559879)
 			F_my_error(m, int32(4185), int32(2112), v6+int32(16))
 			mBase = m.M
 			v39 = m.ExcPending
@@ -113,7 +113,7 @@ func F__ZN4_x24_188__invokeEPKcPcii(m *base.Module, l0 int32, l1 int32, l2 int32
 			m.G0 = v7 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8559881)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = int32(8559863)
 			F_my_error(m, int32(4185), int32(2112), v7)
 			mBase = m.M
 			v27 = m.ExcPending
@@ -133,7 +133,7 @@ func F__ZN4_x24_188__invokeEPKcPcii(m *base.Module, l0 int32, l1 int32, l2 int32
 			m.G0 = v7 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8559881)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16, 4))) = int32(8559863)
 			F_my_error(m, int32(4185), int32(2112), v7+int32(16))
 			mBase = m.M
 			v40 = m.ExcPending

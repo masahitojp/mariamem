@@ -60,7 +60,7 @@ func F_default_local_infile_init(m *base.Module, l0 int32, l1 int32, l2 int32) i
 			v17 = int32(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v17
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 12, 1))) = uint8(v17)
-			v23 = int32(8953159)
+			v23 = int32(8953178)
 			v26 = F_fn_format(m, v7+int32(16), l1, v23, v23, int32(4))
 			mBase = m.M
 			v27 = m.ExcPending

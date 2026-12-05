@@ -3474,11 +3474,11 @@ func F__ZN9Item_nullC2EP3THDPKcPK15charset_info_st(m *base.Module, l0 int32, l1 
 	_ = v19
 	v3 = F__ZN4ItemC2EP3THD(m, l0, l1)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 80, 4))) = int32(16281048)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3)))) = int32(16280172)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3)), 80, 4))) = int32(16281064)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3)))) = int32(16280188)
 	v8 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v3))+74)) = uint8(v8)
-	v10 = int32(8761110)
+	v10 = int32(8761092)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+52)) = v10
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v3))+4)) = int32(0)
 	v14 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v3))+68)))
@@ -3502,7 +3502,7 @@ func F__ZN9Item_proc25check_vcol_func_processorEPv(m *base.Module, l0 int32, l1 
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v6 | v4
 	if base.Ui32(v6) < base.Ui32(v4) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8698864)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8698846)
 	} else {
 	}
 	return int32(0)

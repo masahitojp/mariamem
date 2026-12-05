@@ -35,7 +35,7 @@ func F_my_aes_crypt_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 	var v41 int32
 	_ = v41
 	if l1 == int32(2) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(15920500)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(15920516)
 		v12 = F_wolfSSL_EVP_CIPHER_CTX_new(m)
 		mBase = m.M
 		v15 = m.ExcPending
@@ -76,7 +76,7 @@ func F_my_aes_crypt_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(15920500)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(15920516)
 		v19 = F_wolfSSL_EVP_CIPHER_CTX_new(m)
 		mBase = m.M
 		v20 = m.ExcPending
@@ -86,7 +86,7 @@ func F_my_aes_crypt_init(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v19
 			if l2&int32(2) == int32(0) {
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(15920544)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(15920560)
 			}
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1<<(uint(int32(2))%32))), 18522572, 4)))
 			v31 = m.T0[v30].(func(*base.Module, int32) int32)(m, l4)
@@ -340,23 +340,23 @@ func F_my_bytes_to_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 	if l6 == v8 {
 		switch l5 {
 		case 0:
-			v18 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
+			v18 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819059))
 			mBase = m.M
 			v27 = v18
 		case 1:
-			v20 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814951))
+			v20 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814933))
 			mBase = m.M
 			v27 = v20
 		case 2:
-			v22 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
+			v22 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812321))
 			mBase = m.M
 			v27 = v22
 		case 3:
-			v24 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
+			v24 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814522))
 			mBase = m.M
 			v27 = v24
 		case 4:
-			v26 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
+			v26 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817836))
 			mBase = m.M
 			v27 = v26
 		default:
@@ -368,7 +368,7 @@ func F_my_bytes_to_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 		m.G0 = v33
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 140, 4))) = v30
 		base.MemoryFill(m, v33, v30, int32(140))
-		v40 = F_wc_EncryptedInfoGet(m, v33, int32(15929465))
+		v40 = F_wc_EncryptedInfoGet(m, v33, int32(15929481))
 		mBase = m.M
 		if v30 <= v40 {
 			if l1 == int32(0) {
@@ -406,30 +406,30 @@ func F_my_bytes_to_key(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 	} else {
 		switch l5 {
 		case 0:
-			v72 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
+			v72 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819059))
 			mBase = m.M
 			v81 = v72
 		case 1:
-			v74 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814951))
+			v74 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814933))
 			mBase = m.M
 			v81 = v74
 		case 2:
-			v76 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
+			v76 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812321))
 			mBase = m.M
 			v81 = v76
 		case 3:
-			v78 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
+			v78 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814522))
 			mBase = m.M
 			v81 = v78
 		case 4:
-			v80 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
+			v80 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817836))
 			mBase = m.M
 			v81 = v80
 		default:
 			v81 = v8
 		}
 		if l1 == int32(0) {
-			v93 = int32(8953159)
+			v93 = int32(8953178)
 			v94 = int32(0)
 		} else {
 			if l2 != int32(-1) {
@@ -3199,7 +3199,7 @@ L75:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 24, 4))) = int32(48)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20)) = v167
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = v168
-	F_my_printf_error(m, int32(5), int32(8612781), int32(2176), v11+int32(16))
+	F_my_printf_error(m, int32(5), int32(8612763), int32(2176), v11+int32(16))
 	mBase = m.M
 	v196 = m.ExcPending
 	if v196 != 0 {
@@ -5013,13 +5013,13 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 		v15 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
 		v17 = v15 & int32(255)
 		if int32(0) <= v15 {
-			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+			v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 			if base.Ui32(v21) < base.Ui32(v17) {
 				v216 = v17
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v216
 				return int32(1)
 			} else {
-				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 				v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 				if v25 == int32(0) {
 					v216 = v17
@@ -5093,11 +5093,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 															v161 = int32(128)
 															v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 															v181 = v176 | (v146&v159 ^ v161)
-															v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+															v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 															if base.Ui32(v183) < base.Ui32(v181) {
 																v202 = v181
 															} else {
-																v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																if v192 == int32(0) {
 																	v202 = v181
@@ -5160,11 +5160,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																v161 = int32(128)
 																v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																v181 = v176 | (v146&v159 ^ v161)
-																v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																if base.Ui32(v183) < base.Ui32(v181) {
 																	v202 = v181
 																} else {
-																	v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																	v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																	v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																	if v192 == int32(0) {
 																		v202 = v181
@@ -5227,11 +5227,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																	v161 = int32(128)
 																	v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																	v181 = v176 | (v146&v159 ^ v161)
-																	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																	if base.Ui32(v183) < base.Ui32(v181) {
 																		v202 = v181
 																	} else {
-																		v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																		v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																		v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																		if v192 == int32(0) {
 																			v202 = v181
@@ -5293,11 +5293,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																		v161 = int32(128)
 																		v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																		v181 = v176 | (v146&v159 ^ v161)
-																		v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																		v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																		if base.Ui32(v183) < base.Ui32(v181) {
 																			v202 = v181
 																		} else {
-																			v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																			v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																			v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																			if v192 == int32(0) {
 																				v202 = v181
@@ -5320,11 +5320,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 											v95 = int32(128)
 											v103 = (v82&v93^v95)<<(uint(int32(6))%32) | v15&int32(15)<<(uint(int32(12))%32)
 											v108 = v103 | (v85&v93 ^ v95)
-											v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+											v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 											if base.Ui32(v110) < base.Ui32(v108) {
 												v129 = v108
 											} else {
-												v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+												v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 												v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v113+int32(base.Ui32(v103)>>(uint(int32(6))%32))&int32(1020))), 0, 4)))
 												if v119 == int32(0) {
 													v129 = v108
@@ -5392,11 +5392,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																v161 = int32(128)
 																v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																v181 = v176 | (v146&v159 ^ v161)
-																v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																if base.Ui32(v183) < base.Ui32(v181) {
 																	v202 = v181
 																} else {
-																	v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																	v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																	v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																	if v192 == int32(0) {
 																		v202 = v181
@@ -5459,11 +5459,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																	v161 = int32(128)
 																	v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																	v181 = v176 | (v146&v159 ^ v161)
-																	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																	if base.Ui32(v183) < base.Ui32(v181) {
 																		v202 = v181
 																	} else {
-																		v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																		v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																		v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																		if v192 == int32(0) {
 																			v202 = v181
@@ -5526,11 +5526,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																		v161 = int32(128)
 																		v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																		v181 = v176 | (v146&v159 ^ v161)
-																		v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																		v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																		if base.Ui32(v183) < base.Ui32(v181) {
 																			v202 = v181
 																		} else {
-																			v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																			v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																			v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																			if v192 == int32(0) {
 																				v202 = v181
@@ -5592,11 +5592,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 																			v161 = int32(128)
 																			v176 = (v140&v159^v161)<<(uint(int32(12))%32) | v15&int32(7)<<(uint(int32(18))%32) | (v143&v159^v161)<<(uint(int32(6))%32)
 																			v181 = v176 | (v146&v159 ^ v161)
-																			v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+																			v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 																			if base.Ui32(v183) < base.Ui32(v181) {
 																				v202 = v181
 																			} else {
-																				v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+																				v186 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 																				v192 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v186+int32(base.Ui32(v176)>>(uint(int32(6))%32))&int32(32764))), 0, 4)))
 																				if v192 == int32(0) {
 																					v202 = v181
@@ -5619,11 +5619,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 												v95 = int32(128)
 												v103 = (v82&v93^v95)<<(uint(int32(6))%32) | v15&int32(15)<<(uint(int32(12))%32)
 												v108 = v103 | (v85&v93 ^ v95)
-												v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+												v110 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 												if base.Ui32(v110) < base.Ui32(v108) {
 													v129 = v108
 												} else {
-													v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+													v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 													v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v113+int32(base.Ui32(v103)>>(uint(int32(6))%32))&int32(1020))), 0, 4)))
 													if v119 == int32(0) {
 														v129 = v108
@@ -5642,11 +5642,11 @@ func F_my_scan_weight_utf8mb4_general1400_as_ci(m *base.Module, l0 int32, l1 int
 						} else {
 							v50 = v15 & int32(31)
 							v53 = v42&int32(255) ^ int32(128) | v50<<(uint(int32(6))%32)
-							v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102816, 0, 4)))
+							v55 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102832, 0, 4)))
 							if base.Ui32(v55) < base.Ui32(v53) {
 								v71 = v53
 							} else {
-								v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102820, 0, 4)))
+								v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 9102836, 0, 4)))
 								v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58+v50&int32(28))), 0, 4)))
 								if v62 == int32(0) {
 									v71 = v53

@@ -82,7 +82,7 @@ func F__ZN16Lex_ident_sys_st8copy_sysEPK3THDPK25st_mysql_const_lex_string(m *bas
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 540, 4))) = v35
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+536)) = v11
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+532)) = v10
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(16060348)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(16060364)
 			v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
 			v44 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v31, v33, v10, v11, v35)
 			mBase = m.M

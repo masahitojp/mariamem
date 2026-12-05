@@ -76,7 +76,7 @@ func F__ZL25binlog_engine_xa_rollbackP3THDP17binlog_cache_mngr(m *base.Module, l
 		if v22 != 0 {
 			v34 = int32(1)
 			v36 = l1 + int32(272)
-			v38 = *(*int32)(unsafe.Add(mBase, _consts[873]))
+			v38 = *(*int32)(unsafe.Add(mBase, _consts[872]))
 			if v38 != 0 {
 				F__ZN17binlog_cache_data23reset_for_engine_binlogEv(m, v36)
 				mBase = m.M
@@ -116,7 +116,7 @@ func F__ZL25binlog_engine_xa_rollbackP3THDP17binlog_cache_mngr(m *base.Module, l
 				}
 			}
 		} else {
-			v30 = *(*int32)(unsafe.Add(mBase, _consts[873]))
+			v30 = *(*int32)(unsafe.Add(mBase, _consts[872]))
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 220, 4)))
 			v32 = m.T0[v31].(func(*base.Module, int32, int32, int32) int32)(m, l0, v11, v18)
 			mBase = m.M
@@ -126,7 +126,7 @@ func F__ZL25binlog_engine_xa_rollbackP3THDP17binlog_cache_mngr(m *base.Module, l
 			} else {
 				v34 = v32
 				v36 = l1 + int32(272)
-				v38 = *(*int32)(unsafe.Add(mBase, _consts[873]))
+				v38 = *(*int32)(unsafe.Add(mBase, _consts[872]))
 				if v38 != 0 {
 					F__ZN17binlog_cache_data23reset_for_engine_binlogEv(m, v36)
 					mBase = m.M
@@ -206,7 +206,7 @@ func F__ZL25change_to_partiton_enginePP13st_plugin_int(m *base.Module, l0 int32)
 		return int32(0)
 	} else {
 		if v14 == int32(0) {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(8548124)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(8548106)
 			F_my_error(m, int32(1290), int32(0), v6)
 			mBase = m.M
 			v25 = m.ExcPending
@@ -794,7 +794,7 @@ func F__ZL25innodb_doublewrite_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Modul
 		mBase = m.M
 		v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18741616, 0, 1))))
 		v18 = int32(0)
-		v21 = *(*int32)(unsafe.Add(mBase, _consts[1728]))
+		v21 = *(*int32)(unsafe.Add(mBase, _consts[1727]))
 		v24 = base.B2i32(v17 == v18) & base.B2i32(base.Ui32(v21) < base.Ui32(int32(2)))
 		base.AtomicStore32_8(m, int32(18741618), v18, v24)
 	} else {

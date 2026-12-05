@@ -422,6 +422,9 @@ func F__ZNSt3__25mutex4lockEv(m *base.Module, l0 int32)
 //go:linkname F__ZNSt3__25mutex6unlockEv github.com/masahitojp/mariamem/internal/generatedgo/code/p8.F__ZNSt3__25mutex6unlockEv
 func F__ZNSt3__25mutex6unlockEv(m *base.Module, l0 int32)
 
+//go:linkname F__ZNSt3__26chrono12steady_clock3nowEv github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZNSt3__26chrono12steady_clock3nowEv
+func F__ZNSt3__26chrono12steady_clock3nowEv(m *base.Module) int64
+
 //go:linkname F___original_main github.com/masahitojp/mariamem/internal/generatedgo/code/p3.F___original_main
 func F___original_main(m *base.Module) int32
 
@@ -445,6 +448,12 @@ func F__ZNSt3__220__throw_length_errorB8ne200100EPKc(m *base.Module, l0 int32)
 
 //go:linkname F__ZSt28__throw_bad_array_new_lengthB8ne200100v github.com/masahitojp/mariamem/internal/generatedgo/code/p2.F__ZSt28__throw_bad_array_new_lengthB8ne200100v
 func F__ZSt28__throw_bad_array_new_lengthB8ne200100v(m *base.Module)
+
+//go:linkname F__ZN7Manager12scheduleKillERKNSt3__210shared_ptrI7SessionEE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7Manager12scheduleKillERKNSt3__210shared_ptrI7SessionEE
+func F__ZN7Manager12scheduleKillERKNSt3__210shared_ptrI7SessionEE(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE
+func F__ZN7Manager5stateERKNSt3__210shared_ptrI7SessionEE(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEENS_9allocatorIS4_EEE12emplace_backIJS4_EEEvDpOT_ github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEENS_9allocatorIS4_EEE12emplace_backIJS4_EEEvDpOT_
 func F__ZNSt3__214__split_bufferIPNS_10shared_ptrI7SessionEENS_9allocatorIS4_EEE12emplace_backIJS4_EEEvDpOT_(m *base.Module, l0 int32, l1 int32)
@@ -3235,6 +3244,9 @@ func F_my_net_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname F_net_write_command github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_net_write_command
 func F_net_write_command(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname F_my_net_read_packet github.com/masahitojp/mariamem/internal/generatedgo/code/p7.F_my_net_read_packet
+func F_my_net_read_packet(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname F__ZL12my_real_readP6st_netPmc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL12my_real_readP6st_netPmc
 func F__ZL12my_real_readP6st_netPmc(m *base.Module, l0 int32, l1 int32, l2 int32) int32

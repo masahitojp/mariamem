@@ -1323,7 +1323,7 @@ func F__Z21fseg_n_reserved_pagesRK11buf_block_tPKhPjP5mtr_t(m *base.Module, l0 i
 								}
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v231 + ((int32(base.Ui32((v105^base.I32_rotr(v105, int32(16)))&int32(-16711936))>>(uint(v111)%32))^base.I32_rotr(v105, v111))*v123 + (int32(base.Ui32((v125^base.I32_rotr(v125, int32(16)))&int32(-16711936))>>(uint(v131)%32)) ^ base.I32_rotr(v125, v131)))
-							v248 = *(*int32)(unsafe.Add(mBase, _consts[1404]))
+							v248 = *(*int32)(unsafe.Add(mBase, _consts[1403]))
 							if base.Ui32(int32(14)) <= base.Ui32(v248) {
 								v252 = int32(32)
 							} else {

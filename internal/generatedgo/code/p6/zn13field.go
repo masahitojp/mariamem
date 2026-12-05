@@ -766,5 +766,5 @@ func F__ZN13Field_newdate8val_realEv(m *base.Module, l0 int32) float64 {
 	return base.F64_convert_i32_u(int32(base.Ui32(v4)>>(uint(int32(5))%32))&int32(15)*int32(100) + v4&int32(31) + int32(base.Ui32(v16<<(uint(int32(16))%32)|v4)>>(uint(int32(9))%32))*int32(10000))
 }
 func F__ZN13field_decimal12collect_enumEv(m *base.Module, l0 int32) int32 {
-	return int32(11276)
+	return int32(11277)
 }

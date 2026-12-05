@@ -994,7 +994,7 @@ L20:
 	}
 L21:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 1428, 4))) = int32(8603194)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 1428, 4))) = int32(8603176)
 	v75 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+1424)))
 	if v75 != int32(1) {
 		goto L30
@@ -1023,7 +1023,7 @@ L24:
 	}
 L25:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701507), int32(2428))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701489), int32(2428))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {
@@ -1075,7 +1075,7 @@ L31:
 	goto L32
 L32:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8680532), int32(8701507), int32(2192))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8680514), int32(8701489), int32(2192))
 	mBase = m.M
 	v186 = m.ExcPending
 	if v186 != 0 {
@@ -1245,7 +1245,7 @@ L52:
 	goto L53
 L53:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771896), int32(8701507), int32(2196))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771878), int32(8701489), int32(2196))
 	mBase = m.M
 	v352 = m.ExcPending
 	if v352 != 0 {
@@ -1578,7 +1578,7 @@ L110:
 	}
 L112:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+1428)) = int32(8953178)
 	m.G0 = v57 + int32(720)
 	v1553 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+1435)) = uint8(v1553)
@@ -3455,7 +3455,7 @@ L421:
 	goto L422
 L422:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704429), int32(5114))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704411), int32(5114))
 	mBase = m.M
 	v1448 = m.ExcPending
 	if v1448 != 0 {
@@ -3801,7 +3801,7 @@ L14:
 L15:
 	;
 	v112 = v25 + int32(1)
-	v113 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1177])))
+	v113 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1175])))
 	if base.Ui32(v112) < base.Ui32(v113) {
 		v22 = v108
 		v25 = v112
@@ -3960,7 +3960,7 @@ L39:
 L40:
 	;
 	v135 = v117 + int32(1)
-	v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1177])))
+	v136 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1175])))
 	if base.Ui32(v135) < base.Ui32(v136) {
 		v117 = v135
 		goto L38
@@ -4808,7 +4808,7 @@ L27:
 	v120 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 8, 4)))
 	v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119)), 0, 4)))
 	v122 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v119)), 4, 4)))
-	v124 = *(*int32)(unsafe.Add(mBase, _consts[514]))
+	v124 = *(*int32)(unsafe.Add(mBase, _consts[512]))
 	v125 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 0, 4)))
 	v126 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 48, 4)))
 	v127 = m.T0[v126].(func(*base.Module, int32, int32, int32, int32) int32)(m, v120, v121, v122, v124)
@@ -4873,7 +4873,7 @@ L35:
 	;
 	v131 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 16, 4)))
 	v132 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v130)), 20, 4)))
-	v134 = *(*int32)(unsafe.Add(mBase, _consts[514]))
+	v134 = *(*int32)(unsafe.Add(mBase, _consts[512]))
 	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 0, 4)))
 	v136 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v135)), 48, 4)))
 	v137 = m.T0[v136].(func(*base.Module, int32, int32, int32, int32) int32)(m, v129, v131, v132, v134)
@@ -5093,7 +5093,7 @@ func F__ZL19write_log_completedP16st_ddl_log_stateb(m *base.Module, l0 int32) {
 				v26 = int32(27500952)
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500952, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4)) = v27
-				*(*int32)(unsafe.Add(mBase, _consts[1218])) = v19
+				*(*int32)(unsafe.Add(mBase, _consts[1216])) = v19
 				v31 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 				if v31 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 4, 4))) = v25
@@ -5124,7 +5124,7 @@ func F__ZL19write_log_completedP16st_ddl_log_stateb(m *base.Module, l0 int32) {
 				v51 = int32(27500952)
 				v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27500952, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+4)) = v52
-				*(*int32)(unsafe.Add(mBase, _consts[1218])) = v44
+				*(*int32)(unsafe.Add(mBase, _consts[1216])) = v44
 				v56 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v44))+8))
 				if v56 != 0 {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4))) = v50

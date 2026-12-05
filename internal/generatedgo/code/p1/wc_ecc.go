@@ -6507,7 +6507,7 @@ L406:
 	goto L404
 L407:
 	;
-	v1590 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v365))+uint64(_consts[116]))))
+	v1590 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v365))+uint64(_consts[117]))))
 	if v1590&int32(1) == int32(0) {
 		v1620 = v1528
 		goto L55
@@ -6638,7 +6638,7 @@ L434:
 	goto L432
 L435:
 	;
-	v1688 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v151))+uint64(_consts[116]))))
+	v1688 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v151))+uint64(_consts[117]))))
 	if v1688&int32(1) == int32(0) {
 		v1700 = v1620
 		goto L49
@@ -7225,7 +7225,7 @@ func F_wc_ecc_sig_to_rs(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v22))+68)) = uint8(v31)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+84)) = l5
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+80)) = l4
-						v46 = F_GetASN_Items(m, int32(15942152), v27, int32(3), int32(1), l0, v22+int32(12), l1)
+						v46 = F_GetASN_Items(m, int32(15942168), v27, int32(3), int32(1), l0, v22+int32(12), l1)
 						mBase = m.M
 						m.G0 = v22 + v21
 						v50 = v46

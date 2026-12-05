@@ -150,7 +150,7 @@ func F__ZNK10Item_ident17full_name_cstringEv(m *base.Module, l0 int32, l1 int32)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v84
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(9)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8665034)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8665016)
 			}
 			m.G0 = v9 + int32(48)
 			return
@@ -179,7 +179,7 @@ func F__ZNK10Item_ident17full_name_cstringEv(m *base.Module, l0 int32, l1 int32)
 						v108 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+128))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(0)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v108
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8863664)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8863646)
 						v116 = m.G0
 						v118 = v116 - int32(16)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 12, 4))) = v9
@@ -249,7 +249,7 @@ func F__ZNK10Item_ident17full_name_cstringEv(m *base.Module, l0 int32, l1 int32)
 							v108 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+128))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(0)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v108
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8863664)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8863646)
 							v116 = m.G0
 							v118 = v116 - int32(16)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 12, 4))) = v9
@@ -312,7 +312,7 @@ func F__ZNK10Item_ident17full_name_cstringEv(m *base.Module, l0 int32, l1 int32)
 						v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+128))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(32))), 0, 4))) = int32(0)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 28, 4))) = v37
-						v43 = int32(8863664)
+						v43 = int32(8863646)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+24)) = v43
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = v36
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = v43
@@ -371,7 +371,7 @@ func F__ZNK10Item_ident17full_name_cstringEv(m *base.Module, l0 int32, l1 int32)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 8))) = v84
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(9)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8665034)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8665016)
 			}
 		} else {
 			v81 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 128, 8)))

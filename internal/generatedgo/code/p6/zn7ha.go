@@ -2683,7 +2683,7 @@ L4:
 	;
 	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1868])))
 	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1867])))
-	F_my_qsort(m, v27, (v28-v27)>>(uint(int32(4))%32), int32(16), int32(12919))
+	F_my_qsort(m, v27, (v28-v27)>>(uint(int32(4))%32), int32(16), int32(12920))
 	mBase = m.M
 	v35 = m.ExcPending
 	if v35 != 0 {
@@ -2703,7 +2703,7 @@ L5:
 L6:
 	;
 	v40 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v36))))
-	v44 = F_fn_format(m, v12, v40, int32(8953159), int32(8749849), int32(6))
+	v44 = F_fn_format(m, v12, v40, int32(8953178), int32(8749831), int32(6))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -3081,7 +3081,7 @@ L56:
 	;
 	v190 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1284))
 	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v190)), 0, 4)))
-	v195 = F_fn_format(m, v12, v191, int32(8953159), int32(8749849), int32(6))
+	v195 = F_fn_format(m, v12, v191, int32(8953178), int32(8749831), int32(6))
 	mBase = m.M
 	v196 = m.ExcPending
 	if v196 != 0 {

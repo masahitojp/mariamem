@@ -804,7 +804,7 @@ func F_GetNameHash_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 	v18 = int32(0)
 	base.Simd_p_v128_store(m, v9, v18, v6, v6__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = int32(21)
-	v25 = F_GetASN_Items(m, int32(15942288), v9, int32(2), v18, l0, l1, l3)
+	v25 = F_GetASN_Items(m, int32(15942304), v9, int32(2), v18, l0, l1, l3)
 	mBase = m.M
 	if v25 == v18 {
 		v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28))
@@ -4620,7 +4620,7 @@ func F_get_type(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v13
 	var v15 int32
 	_ = v15
-	v4 = int32(8800708)
+	v4 = int32(8800690)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	if base.Ui32(v5) <= base.Ui32(l1) {
 		v15 = v4

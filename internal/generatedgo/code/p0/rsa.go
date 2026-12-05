@@ -111,7 +111,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+116)) = v47
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = v47
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+360)) = v11 + int32(14)
-				v70 = F_GetASN_Items(m, int32(15942400), v46, int32(15), int32(1), l0, v11+int32(8), l1)
+				v70 = F_GetASN_Items(m, int32(15942416), v46, int32(15), int32(1), l0, v11+int32(8), l1)
 				mBase = m.M
 				if v70 != 0 {
 					v91 = v70
@@ -129,7 +129,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 							if int32(base.Ui32(int32(75))>>(uint(v77)%32))&int32(1) == int32(0) {
 								v91 = v74
 							} else {
-								v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77+int32(15943116))), 0, 1))))
+								v88 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77+int32(15943132))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l2)))) = v88
 								v91 = int32(0)
 							}
@@ -181,7 +181,7 @@ func F_DecodeRsaPssParams(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 							if int32(base.Ui32(int32(75))>>(uint(v107)%32))&int32(1) == int32(0) {
 								v129 = v104
 							} else {
-								v118 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15943124))), 0, 1))))
+								v118 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107+int32(15943140))), 0, 1))))
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l3)))) = v118
 								v122 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v11))+14)))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v122
@@ -304,7 +304,7 @@ L2:
 	}
 L3:
 	;
-	v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(15989288))), 0, 1))))
+	v20 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(15989304))), 0, 1))))
 	v21 = int32(0)
 	v29 = m.G0
 	v31 = v29 - int32(1024)
@@ -865,8 +865,8 @@ L28:
 L29:
 	;
 	v193 = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[157]))) = v193
-	v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[158])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[151]))) = v193
+	v195 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[152])))
 	if v195 == v193 {
 		goto L62
 	} else {
@@ -899,7 +899,7 @@ L32:
 	}
 L33:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[157]))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[151]))) = int32(1)
 	if l4 == int32(0) {
 		goto L35
 	} else {
@@ -1035,7 +1035,7 @@ L56:
 	}
 L57:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[157]))) = int32(2)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[151]))) = int32(2)
 	goto L32
 L58:
 	;
@@ -1047,7 +1047,7 @@ L58:
 	}
 L59:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[157]))) = int32(3)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[151]))) = int32(3)
 	if v174 < int32(0) {
 		v187 = v174
 		goto L30
@@ -1079,7 +1079,7 @@ L63:
 	}
 L64:
 	;
-	v201 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[112])))
+	v201 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[110])))
 	if v201&int32(-2) != int32(2) {
 		goto L62
 	} else {
@@ -1240,7 +1240,7 @@ L88:
 	goto L86
 L89:
 	;
-	v281 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[158])))
+	v281 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[152])))
 	if v281 != 0 {
 		goto L92
 	} else {
@@ -1252,8 +1252,8 @@ L90:
 L91:
 	;
 	v287 = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[159]))) = v287
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[158]))) = v287
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[153]))) = v287
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[152]))) = v287
 	v294 = v192
 	goto L1
 L92:
@@ -1272,7 +1272,7 @@ L93:
 L94:
 	;
 	v284 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[160]))) = uint8(v284)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l4))+uint64(_consts[154]))) = uint8(v284)
 	goto L91
 L95:
 	;

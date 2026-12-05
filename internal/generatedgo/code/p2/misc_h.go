@@ -31,8 +31,8 @@ func F_handle_escdsw(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int
 		v24 = int32(-2145648624)
 		v25 = int32(1)
 	} else {
-		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(2))%32))), 16206764, 4)))
-		v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(1))%32))), 16206752, 2))))
+		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(2))%32))), 16206780, 4)))
+		v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10<<(uint(int32(1))%32))), 16206768, 2))))
 		v24 = v17
 		v25 = base.B2i32(l3&v20 == int32(0))
 	}

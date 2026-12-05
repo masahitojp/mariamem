@@ -422,7 +422,7 @@ L2:
 	;
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 16, 4))) = v24
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v18+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v18+int32(16))
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -758,7 +758,7 @@ L51:
 L52:
 	;
 	v268 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v269 = *(*int32)(unsafe.Add(mBase, _consts[1051]))
+	v269 = *(*int32)(unsafe.Add(mBase, _consts[1052]))
 	v270 = int32(1)
 	v274 = v269 & int32(2147483647)
 	if v274 != v270 {
@@ -853,7 +853,7 @@ L71:
 L72:
 	;
 	v307 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v308 = *(*int32)(unsafe.Add(mBase, _consts[1051]))
+	v308 = *(*int32)(unsafe.Add(mBase, _consts[1052]))
 	v309 = int32(1)
 	v313 = v308 & int32(2147483647)
 	if v313 != v309 {

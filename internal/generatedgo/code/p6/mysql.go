@@ -71,7 +71,7 @@ L1:
 L2:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = int32(8668136)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = int32(8668118)
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550820, 0, 4)))
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550796, 0, 4)))
 	F_set_mysql_extended_error(m, l0, int32(2059), v19, v21, v8+int32(16))
@@ -514,7 +514,7 @@ func F_mysql_errno_to_sqlstate(m *base.Module, l0 int32) int32 {
 		v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26+int32(18627920))), 4, 4)))
 		v32 = v31
 	} else {
-		v32 = int32(8822430)
+		v32 = int32(8822412)
 	}
 	return v32
 }
@@ -633,7 +633,7 @@ L3:
 	}
 L4:
 	;
-	v18 = int32(8693464)
+	v18 = int32(8693446)
 	goto L7
 L5:
 	;
@@ -1619,7 +1619,7 @@ L6:
 	v47 = F_sysconf(m, int32(30))
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521864, 0, 4))) = v47
-	v50 = F_getenv(m, int32(8763448))
+	v50 = F_getenv(m, int32(8763430))
 	mBase = m.M
 	v53 = m.ExcPending
 	if v53 != 0 {
@@ -1653,7 +1653,7 @@ L10:
 	goto L11
 L11:
 	;
-	v389 = F_getenv(m, int32(8742550))
+	v389 = F_getenv(m, int32(8742532))
 	mBase = m.M
 	v390 = m.ExcPending
 	if v390 != 0 {
@@ -2116,8 +2116,8 @@ L86:
 	;
 	v726 = int32(18968592)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968588, 0, 4))) = v726
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893936, 0, 4))) = int32(8544668)
-	v733 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680288, 0, 4)))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893936, 0, 4))) = int32(8544650)
+	v733 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680304, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968592, 0, 4))) = v733
 	v736 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968596, 0, 4))) = v736
@@ -2846,7 +2846,7 @@ L199:
 	}
 L200:
 	;
-	v1284 = F_getenv(m, int32(8777246))
+	v1284 = F_getenv(m, int32(8777228))
 	mBase = m.M
 	v1285 = m.ExcPending
 	if v1285 != 0 {
@@ -2863,7 +2863,7 @@ L202:
 	;
 	v1137 = v1126 - v1115 + int32(1) + v1115
 	*(*int32)(unsafe.Add(mBase, _consts[343])) = v1137
-	v1139 = int32(8708032)
+	v1139 = int32(8708014)
 	goto L212
 L203:
 	;
@@ -3015,7 +3015,7 @@ L227:
 L228:
 	;
 	v1221 = v1208 - v1200 + int32(1) + (v23 + int32(16))
-	v1222 = int32(8708032)
+	v1222 = int32(8708014)
 	goto L238
 L229:
 	;
@@ -3260,8 +3260,8 @@ L266:
 	m.G0 = v1339
 	v1342 = v1335 + int32(12)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1342)), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1339)), 4, 4))) = int32(8953159)
-	v1351 = F_strtoul(m, int32(8573909), v1339+int32(4), int32(10))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1339)), 4, 4))) = int32(8953178)
+	v1351 = F_strtoul(m, int32(8573891), v1339+int32(4), int32(10))
 	mBase = m.M
 	v1352 = m.ExcPending
 	if v1352 != 0 {
@@ -3297,8 +3297,8 @@ L270:
 	goto L271
 L271:
 	;
-	v1361 = int32(8540587)
-	v1365 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8540587, 0, 1))))
+	v1361 = int32(8540569)
+	v1365 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8540569, 0, 1))))
 	v1366 = int32(*(*uint8)(unsafe.Add(mBase, _consts[394])))
 	if v1366 == int32(0) {
 		v1389 = v1365
@@ -3328,7 +3328,7 @@ L274:
 	}
 L275:
 	;
-	v1371 = int32(8540588)
+	v1371 = int32(8540570)
 	v1374 = v1371
 	v1375 = v1371
 	goto L276
@@ -3363,7 +3363,7 @@ L279:
 	goto L277
 L280:
 	;
-	v1396 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8540470, 0, 1))))
+	v1396 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8540452, 0, 1))))
 	v1397 = int32(*(*uint8)(unsafe.Add(mBase, _consts[394])))
 	if v1397 == int32(0) {
 		v1420 = v1396
@@ -3379,7 +3379,7 @@ L281:
 L282:
 	;
 	v1427 = int32(0)
-	v1429 = F___lookup_serv(m, v1339+int32(8), int32(8573909), v1426, v1427, v1427)
+	v1429 = F___lookup_serv(m, v1339+int32(8), int32(8573891), v1426, v1427, v1427)
 	mBase = m.M
 	v1430 = m.ExcPending
 	if v1430 != 0 {
@@ -3408,8 +3408,8 @@ L285:
 	}
 L286:
 	;
-	v1405 = int32(8540588)
-	v1406 = int32(8540471)
+	v1405 = int32(8540570)
+	v1406 = int32(8540453)
 	goto L287
 L287:
 	;
@@ -3470,7 +3470,7 @@ L296:
 	goto L297
 L297:
 	;
-	v1441 = int32(8573909)
+	v1441 = int32(8573891)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459052, 0, 4))) = v1441
 	v1444 = int32(27459068)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459056, 0, 4))) = v1444
@@ -3504,11 +3504,11 @@ L301:
 	}
 L302:
 	;
-	v1471 = int32(8540587)
+	v1471 = int32(8540569)
 	goto L304
 L303:
 	;
-	v1471 = int32(8540470)
+	v1471 = int32(8540452)
 	goto L304
 L304:
 	;
@@ -3540,7 +3540,7 @@ L309:
 	goto L310
 L310:
 	;
-	v1494 = F_getenv(m, int32(8724664))
+	v1494 = F_getenv(m, int32(8724646))
 	mBase = m.M
 	v1495 = m.ExcPending
 	if v1495 != 0 {
@@ -3679,8 +3679,8 @@ L331:
 L332:
 	;
 	v1569 = int32(27459116)
-	*(*int32)(unsafe.Add(mBase, _consts[393])) = int32(8580571)
-	v1574 = F_getenv(m, int32(8724636))
+	*(*int32)(unsafe.Add(mBase, _consts[393])) = int32(8580553)
+	v1574 = F_getenv(m, int32(8724618))
 	mBase = m.M
 	v1575 = m.ExcPending
 	if v1575 != 0 {
@@ -3718,7 +3718,7 @@ L336:
 	goto L338
 L337:
 	;
-	v1577 = int32(8580571)
+	v1577 = int32(8580553)
 	goto L338
 L338:
 	;

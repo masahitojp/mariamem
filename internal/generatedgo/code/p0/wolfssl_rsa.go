@@ -438,7 +438,7 @@ L31:
 	}
 L32:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+uint64(_consts[112]))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+uint64(_consts[110]))) = int32(1)
 	goto L31
 L33:
 	;
@@ -712,7 +712,7 @@ L80:
 	goto L77
 L81:
 	;
-	v156 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+	v156 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 	if v156 != 0 {
 		goto L84
 	} else {
@@ -723,7 +723,7 @@ L82:
 	goto L83
 L83:
 	;
-	v169 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+	v169 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 	if v169 == int32(0) {
 		goto L2
 	} else {
@@ -753,7 +753,7 @@ L86:
 	}
 L87:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[108])) = int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[106])) = int32(1)
 	goto L84
 L88:
 	;
@@ -915,7 +915,7 @@ L114:
 	}
 L115:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v183))+uint64(_consts[112]))) = int32(1)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v183))+uint64(_consts[110]))) = int32(1)
 	goto L114
 L116:
 	;

@@ -123,7 +123,7 @@ func F__ZNK19Type_handler_string25make_table_field_from_defEP11TABLE_SHAREP11st_
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+8)) = v32
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+4)) = v31
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16040600)
 			v58 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 24, 8))) = v58
 			base.Simd_p_v128_store(m, v15, int32(40), v49, v49__h)
@@ -142,10 +142,10 @@ func F__ZNK19Type_handler_string25make_table_field_from_defEP11TABLE_SHAREP11st_
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v15))+100)) = uint16(v50)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+36)) = v50
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+32)) = int32(8953178)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 140, 8))) = int64(1095216660481)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+136)) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041176)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041192)
 			v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v48)), 8, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+144)) = v97
 			v99 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v48))))
@@ -158,7 +158,7 @@ func F__ZNK19Type_handler_string25make_table_field_from_defEP11TABLE_SHAREP11st_
 			}
 			v108 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 148, 1))) = uint8(v108)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16055836)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16055852)
 		} else {
 		}
 		m.G0 = v12 + int32(16)

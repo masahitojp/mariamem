@@ -77,7 +77,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 				}
 				return
 			} else {
-				F___cxa_throw(m, v9, int32(8965456), int32(104))
+				F___cxa_throw(m, v9, int32(8965472), int32(104))
 				mBase = m.M
 				v41 = m.ExcPending
 				if v41 != 0 {
@@ -121,7 +121,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 						}
 						return
 					} else {
-						F___cxa_throw(m, v9, int32(8965456), int32(104))
+						F___cxa_throw(m, v9, int32(8965472), int32(104))
 						mBase = m.M
 						v41 = m.ExcPending
 						if v41 != 0 {
@@ -164,7 +164,7 @@ func F__ZNSt3__220__throw_future_errorB8ne200100ENS_11future_errcE(m *base.Modul
 							}
 							return
 						} else {
-							F___cxa_throw(m, v9, int32(8965456), int32(104))
+							F___cxa_throw(m, v9, int32(8965472), int32(104))
 							mBase = m.M
 							v41 = m.ExcPending
 							if v41 != 0 {

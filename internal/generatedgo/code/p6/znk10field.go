@@ -186,8 +186,8 @@ func F__ZNK10Field_blob8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 		v16 = int32(8413082)
 		v17 = int32(4)
 	} else {
-		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32))), 16062996, 4)))
-		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16063008, 1))))
+		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7<<(uint(int32(2))%32))), 16063012, 4)))
+		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 16063024, 1))))
 		v16 = v14
 		v17 = v15
 	}
@@ -206,7 +206,7 @@ func F__ZNK10Field_blob8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 			return
 		} else {
 			if v22 == int32(18521900) {
-				v28 = F__ZN6String6appendEPKcm(m, l1, int32(8707792), int32(4))
+				v28 = F__ZN6String6appendEPKcm(m, l1, int32(8707774), int32(4))
 				mBase = m.M
 				v29 = m.ExcPending
 				if v29 != 0 {
@@ -229,7 +229,7 @@ func F__ZNK10Field_blob8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 						if v40&int32(2) == int32(0) {
 							return
 						} else {
-							v47 = F__ZN6String6appendEPKcm(m, l1, int32(8891004), int32(7))
+							v47 = F__ZN6String6appendEPKcm(m, l1, int32(8890986), int32(7))
 							mBase = m.M
 							v48 = m.ExcPending
 							if v48 != 0 {

@@ -81,7 +81,7 @@ func F__ZN4Item3negEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = uint16(v23)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v23
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16260512)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(6)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 4))) = v21
 			v37, v37__h = 0x0, 0x0
@@ -130,7 +130,7 @@ func F__ZN4Item3negEP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 			v92 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 70, 2))))
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+70)) = uint16(v92)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(128))), 0, 4))) = int32(18769848)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16318420)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16318436)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 132, 8))) = int64(0)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int64(957777707015)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = int32(18522012)

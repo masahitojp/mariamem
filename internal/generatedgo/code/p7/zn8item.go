@@ -1091,7 +1091,7 @@ func F__ZN8Item_sum25check_vcol_func_processorEPv(m *base.Module, l0 int32, l1 i
 				v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21<<(uint(int32(2))%32))), 16636300, 4)))
 				v28 = v27
 			} else {
-				v28 = int32(8896016)
+				v28 = int32(8895998)
 			}
 			v30 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v18, v28, l1, int32(32))
 			mBase = m.M

@@ -210,7 +210,7 @@ func F__ZN19sp_instr_hpush_jump5printEP6String(m *base.Module, l0 int32, l1 int3
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+v7+int32(37))), 0, 1))) = uint8(v16)
 			v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4)))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4)))
-			base.MemoryCopy(m, v23+v24, int32(8920839), int32(12))
+			base.MemoryCopy(m, v23+v24, int32(8920821), int32(12))
 			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v27 + int32(11)
 			v30 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))))
@@ -241,14 +241,14 @@ func F__ZN19sp_instr_hpush_jump5printEP6String(m *base.Module, l0 int32, l1 int3
 			case 0:
 				v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 				v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
-				base.MemoryCopy(m, v68+v69, int32(8728595), int32(6))
+				base.MemoryCopy(m, v68+v69, int32(8728577), int32(6))
 				v72 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v72 + int32(5)
 				return
 			case 1:
 				v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))))
 				v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
-				base.MemoryCopy(m, v80+v81, int32(8772770), int32(10))
+				base.MemoryCopy(m, v80+v81, int32(8772752), int32(10))
 				v84 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v84 + int32(9)
 				return

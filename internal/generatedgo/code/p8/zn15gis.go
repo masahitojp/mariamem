@@ -125,9 +125,9 @@ L10:
 	goto L11
 L11:
 	;
-	v51 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674472, 0, 8)))
+	v51 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674454, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 0, 8))) = v51
-	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674477, 0, 8)))
+	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674459, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 5, 8))) = v54
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11))+2)) = uint8(v2)
 	v57 = int32(1)

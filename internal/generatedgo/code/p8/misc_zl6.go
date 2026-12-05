@@ -97,16 +97,16 @@ func F__ZL6escapeP3THD(m *base.Module, l0 int32) int32 {
 	} else {
 		if v17 != 0 {
 			if v14&int64(1048576) == int64(0) {
-				v33 = int32(8717050)
+				v33 = int32(8717032)
 			} else {
-				v33 = int32(8953159)
+				v33 = int32(8953178)
 			}
 			v34 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 1))))
 			v37 = m.G0
 			v38 = F__ZN4ItemC2EP3THD(m, v17, l0)
 			mBase = m.M
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 80, 4))) = int32(16283964)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v38)))) = int32(16283084)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 80, 4))) = int32(16283980)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v38)))) = int32(16283100)
 			F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v38+int32(28), v33, base.B2i32(v34 != int32(0)), int32(18522012))
 			mBase = m.M
 			v47 = m.ExcPending

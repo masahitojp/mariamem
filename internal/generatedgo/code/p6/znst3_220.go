@@ -8,7 +8,7 @@ import (
 func F__ZNSt3__220__shared_ptr_emplaceI7SessionNS_9allocatorIS1_EEED2Ev(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965652)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965668)
 	return l0
 }
 func F__ZNSt3__220__throw_system_errorEiPKc(m *base.Module, l0 int32, l1 int32) {
@@ -88,7 +88,7 @@ func F__ZNSt3__220__throw_system_errorEiPKc(m *base.Module, l0 int32, l1 int32) 
 			}
 			return
 		} else {
-			F___cxa_throw(m, v19, int32(8964484), int32(85))
+			F___cxa_throw(m, v19, int32(8964500), int32(85))
 			mBase = m.M
 			v37 = m.ExcPending
 			if v37 != 0 {

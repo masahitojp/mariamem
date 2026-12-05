@@ -920,7 +920,7 @@ func F__Z10fts_blexerP7YYSTYPEPv(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 L1:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894888))
 	mBase = m.M
 	v1537 = m.ExcPending
 	if v1537 != 0 {
@@ -930,7 +930,7 @@ L1:
 	}
 L2:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894888))
 	mBase = m.M
 	v1534 = m.ExcPending
 	if v1534 != 0 {
@@ -974,7 +974,7 @@ L8:
 	}
 L9:
 	;
-	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680288, 0, 4)))
+	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 13680304, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4)) = v30
 	goto L11
 L10:
@@ -990,7 +990,7 @@ L11:
 	}
 L12:
 	;
-	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+	v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = v36
 	goto L14
 L13:
@@ -1273,7 +1273,7 @@ L52:
 	}
 L53:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894592))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894574))
 	mBase = m.M
 	v1501 = m.ExcPending
 	if v1501 != 0 {
@@ -1330,7 +1330,7 @@ L59:
 	goto L58
 L60:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8678094))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8678076))
 	mBase = m.M
 	v651 = m.ExcPending
 	if v651 != 0 {
@@ -1343,7 +1343,7 @@ L61:
 	return int32(0)
 L62:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8662967))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8662949))
 	mBase = m.M
 	v646 = m.ExcPending
 	if v646 != 0 {
@@ -2142,7 +2142,7 @@ L170:
 	goto L166
 L171:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8684089))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8684071))
 	mBase = m.M
 	v874 = m.ExcPending
 	if v874 != 0 {
@@ -2170,7 +2170,7 @@ L174:
 	}
 L175:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8684089))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8684071))
 	mBase = m.M
 	v976 = m.ExcPending
 	if v976 != 0 {
@@ -2351,7 +2351,7 @@ L202:
 	goto L197
 L203:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894888))
 	mBase = m.M
 	v1163 = m.ExcPending
 	if v1163 != 0 {
@@ -2361,7 +2361,7 @@ L203:
 	}
 L204:
 	;
-	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894906))
+	F__ZL14yy_fatal_errorPKcPv_1(m, int32(8894888))
 	mBase = m.M
 	v1160 = m.ExcPending
 	if v1160 != 0 {

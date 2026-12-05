@@ -320,7 +320,7 @@ func F__ZNK23Type_handler_olddecimal27make_conversion_table_fieldEP11st_mem_root
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v14
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v13
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v12
-	F__Z15sql_print_errorPKcz(m, int32(8836897), v8)
+	F__Z15sql_print_errorPKcz(m, int32(8836879), v8)
 	mBase = m.M
 	v22 = m.ExcPending
 	if v22 != 0 {

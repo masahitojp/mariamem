@@ -102,6 +102,19 @@ read-only／backup／archive等の全経路を未使用と判断しない。
 decommitのaccountingのみの実装、nonnull recommitの非zero-fill、protectとfile lockの
 no-opという制約は、パッチ共通化によって解消したとは扱わない。
 
+## 12.3.4 native-wire の LOCAL INFILE 棚卸し
+
+旧系列の上記一覧とは別に、`guest/input.json` の `native_wire_patch` が次の 12.3.4 固有差分を管理する。
+
+| ファイル | 目的 | 更新時に確認する点 |
+| --- | --- | --- |
+| `sql/sql_load.cc` | native-wire セッションだけ上流 LOCAL のネットワーク経路を使う | embedded C API と非 LOCAL のファイル処理、上流の警告・エラーを維持 |
+| `sql/mf_iocache.cc`、`sql/slave.cc` | 上流のファイル要求を共有し、embedded 側で同じネットワーク読み込みを使う | レプリケーション依存を追加しない。送受信・切断の正負対照を実ゲストで確認 |
+| `sql/sys_vars.cc` | mariamem のゲストでは `local_infile` を既定 OFF にする | 標準の `SET GLOBAL local_infile` とクライアント能力検査を維持 |
+
+由来・上流の照合と試作の検証記録は [#308](https://github.com/masahitojp/mariamem/issues/308)。
+他系列への適用や、試作証拠からの製品 qualification の推定はしない。
+
 ## 更新時に残す棚卸し記録
 
 | 項目 | 記録する内容 |

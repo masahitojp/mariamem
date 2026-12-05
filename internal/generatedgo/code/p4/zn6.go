@@ -159,9 +159,9 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+540)) = int32(0)
 				v132 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 				if v132 != 0 {
-					v133 = int32(11792)
-				} else {
 					v133 = int32(11793)
+				} else {
+					v133 = int32(11794)
 				}
 				v134 = F_tree_walk(m, v25, v133, l0)
 				mBase = m.M
@@ -203,9 +203,9 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+8)) = v62 + base.I64_extend_i32_s(v84-v64)
 				v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 				if v91 != 0 {
-					v92 = int32(11789)
-				} else {
 					v92 = int32(11790)
+				} else {
+					v92 = int32(11791)
 				}
 				v93 = F_tree_walk(m, v25, v92, l0)
 				mBase = m.M
@@ -306,9 +306,9 @@ func F__ZN6Unique3getEP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 		*(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+8)) = v62 + base.I64_extend_i32_s(v84-v64)
 		v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 		if v91 != 0 {
-			v92 = int32(11789)
-		} else {
 			v92 = int32(11790)
+		} else {
+			v92 = int32(11791)
 		}
 		v93 = F_tree_walk(m, v25, v92, l0)
 		mBase = m.M

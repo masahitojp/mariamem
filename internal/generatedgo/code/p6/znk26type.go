@@ -1970,7 +1970,7 @@ func F__ZNK26Type_handler_sys_refcursor32Column_definition_set_attributesEP3THDP
 	m.G0 = v8
 	switch l4 {
 	case 0:
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = int32(8782234)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = int32(8782216)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int32(8519893)
 		F_my_error(m, int32(4079), int32(0), v8+int32(16))
 		mBase = m.M

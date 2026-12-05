@@ -13,7 +13,7 @@ func F_exec_REDO_LOGREC_CHECKPOINT(m *base.Module, l0 int32) int32 {
 	var v9 int32
 	_ = v9
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-	F_tprint(m, v3, int32(8938214), int32(0))
+	F_tprint(m, v3, int32(8938233), int32(0))
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {
@@ -174,7 +174,7 @@ L6:
 	}
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[279])) = v24
+	*(*int32)(unsafe.Add(mBase, _consts[278])) = v24
 	v30 = int32(27396528)
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27396528, 0, 4)))
 	v34 = F_my_realloc(m, v32, v24, int32(80))
@@ -195,14 +195,14 @@ L9:
 	goto L6
 L10:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[280])) = v34
+	*(*int32)(unsafe.Add(mBase, _consts[279])) = v34
 	v39 = v34
 	goto L6
 L11:
 	;
 	v59 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27396600, 0, 8)))
 	v60 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
-	v62 = *(*int32)(unsafe.Add(mBase, _consts[280]))
+	v62 = *(*int32)(unsafe.Add(mBase, _consts[279]))
 	v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))))
 	v64 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 336, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v63))+336)) = v64 | int32(385)
@@ -235,7 +235,7 @@ L13:
 L14:
 	;
 	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-	F_eprint(m, v51, int32(8661303), int32(0))
+	F_eprint(m, v51, int32(8661285), int32(0))
 	mBase = m.M
 	v55 = m.ExcPending
 	if v55 != 0 {

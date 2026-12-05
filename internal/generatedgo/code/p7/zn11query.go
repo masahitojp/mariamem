@@ -346,7 +346,7 @@ L37:
 	v131 = int32(27407496)
 	v133 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407496, 0, 4)))
 	v135 = v133 - int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[805])) = v135
+	*(*int32)(unsafe.Add(mBase, _consts[803])) = v135
 	if v135 != 0 {
 		goto L47
 	} else {
@@ -402,7 +402,7 @@ L47:
 	goto L1
 L48:
 	;
-	v138 = *(*int32)(unsafe.Add(mBase, _consts[801]))
+	v138 = *(*int32)(unsafe.Add(mBase, _consts[799]))
 	if v138 != int32(1) {
 		goto L47
 	} else {
@@ -420,6 +420,6 @@ L49:
 	}
 L50:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[801])) = int32(2)
+	*(*int32)(unsafe.Add(mBase, _consts[799])) = int32(2)
 	goto L47
 }

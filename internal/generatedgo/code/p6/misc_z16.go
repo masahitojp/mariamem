@@ -244,7 +244,7 @@ func F__Z16ib_vector_createP10ib_alloc_tmm(m *base.Module, l0 int32, l1 int32, l
 	var v26 int32
 	_ = v26
 	if l2 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824560), int32(8706033), int32(41))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824542), int32(8706015), int32(41))
 		mBase = m.M
 		v13 = m.ExcPending
 		if v13 != 0 {
@@ -1291,7 +1291,7 @@ L19:
 	goto L1
 L20:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8822617)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8822599)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = int32(0)
 	v83 = int32(16)
 	v88 = m.G0
@@ -1729,7 +1729,7 @@ L29:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 44, 4))) = v53
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+40)) = l0
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = l2
-	F__Z15sql_print_errorPKcz(m, int32(8696466), v11+int32(-32))
+	F__Z15sql_print_errorPKcz(m, int32(8696448), v11+int32(-32))
 	mBase = m.M
 	v70 = m.ExcPending
 	if v70 != 0 {
@@ -1943,7 +1943,7 @@ L64:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(-48))), 0, 4))) = v151
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 8))) = l2
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = l0
-	F__Z15sql_print_errorPKcz(m, int32(8696402), v13)
+	F__Z15sql_print_errorPKcz(m, int32(8696384), v13)
 	mBase = m.M
 	v157 = m.ExcPending
 	if v157 != 0 {

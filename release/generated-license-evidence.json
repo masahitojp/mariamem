@@ -6,13 +6,10 @@
     "Imported functions are host requirements, not copied library function bodies; examples require generated definitions.",
     "Does not independently rebuild sysroot or provide a complete linked-file SBOM."
   ],
-  "audit_source_commit": "3471a12503bb561d7ca60155c084dc8e3aff75f2",
-  "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
-  "linked_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
-  "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af",
-  "symbol_map_entries": 21798,
-  "generated_provenance_sha256": "ca83735f207b6a45f8647f15baefc36bb71cd2d7bb8f2de357de622465a1da8b",
-  "method": "Pinned Binaryen133 symbol map reproduces guest bytes; actual canonical Go definitions and clean-source native host symbols re-audited.",
+  "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
+  "linked_sha256": "41e55f1ede2e4d6e00ab12762ab78e9bfb2120b7ffa74635fda4c846c3da3fa9",
+  "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d",
+  "symbol_map_entries": 21800,
   "retained_symbols": {
     "MariaDB": {
       "pattern": "^(mysql_server_init|mysql_real_query)$",
@@ -21,14 +18,14 @@
       "host_named_definitions": 2,
       "examples": [
         {
-          "index": 6041,
+          "index": 6042,
           "symbol": "mysql_server_init",
           "generated_file": "internal/generatedgo/code/p6/mysql.go",
           "generated_function": "F_mysql_server_init",
           "host_symbol_retained": true
         },
         {
-          "index": 6103,
+          "index": 6104,
           "symbol": "mysql_real_query",
           "generated_file": "internal/generatedgo/code/p6/mysql.go",
           "generated_function": "F_mysql_real_query",
@@ -38,6 +35,7 @@
     },
     "lite4mariadb": {
       "pattern": "^(l4m_|mariamem_init_|routine_(scalar|statement|failure|result)$)",
+      "note": "Modified wasm/lite4mariadb.c compiles l4m_open/l4m_close (inlined by Binaryen into native-wire bootstrap) plus retained mariamem_init_* and routine_* helpers.",
       "named_matches": 6,
       "generated_definitions": 6,
       "host_named_definitions": 6,
@@ -63,8 +61,7 @@
           "generated_function": "F_routine_scalar",
           "host_symbol_retained": true
         }
-      ],
-      "note": "Modified wasm/lite4mariadb.c compiles l4m_open/l4m_close (inlined by Binaryen into native-wire bootstrap) plus retained mariamem_init_* and routine_* helpers."
+      ]
     },
     "WASIX libc": {
       "pattern": "^(pthread_|__pthread|__wasi|__wasilibc|__imported_wasix_)",
@@ -102,21 +99,21 @@
       "host_named_definitions": 345,
       "examples": [
         {
-          "index": 1574,
+          "index": 1575,
           "symbol": "wolfSSL_ResourceFree",
           "generated_file": "internal/generatedgo/code/p6/wolfssl.go",
           "generated_function": "F_wolfSSL_ResourceFree",
           "host_symbol_retained": true
         },
         {
-          "index": 1652,
+          "index": 1653,
           "symbol": "wolfSSL_ERR_func_error_string",
           "generated_file": "internal/generatedgo/code/p4/wolfssl_err.go",
           "generated_function": "F_wolfSSL_ERR_func_error_string",
           "host_symbol_retained": true
         },
         {
-          "index": 1706,
+          "index": 1707,
           "symbol": "wolfSSL_CTX_set_groups",
           "generated_file": "internal/generatedgo/code/p2/wolfssl_ctx.go",
           "generated_function": "F_wolfSSL_CTX_set_groups",
@@ -131,21 +128,21 @@
       "host_named_definitions": 14,
       "examples": [
         {
-          "index": 4795,
+          "index": 4796,
           "symbol": "crc32_z",
           "generated_file": "internal/generatedgo/code/p2/misc_c.go",
           "generated_function": "F_crc32_z",
           "host_symbol_retained": true
         },
         {
-          "index": 7030,
+          "index": 7031,
           "symbol": "adler32",
           "generated_file": "internal/generatedgo/code/p3/misc_a.go",
           "generated_function": "F_adler32",
           "host_symbol_retained": true
         },
         {
-          "index": 7038,
+          "index": 7039,
           "symbol": "deflateInit_",
           "generated_file": "internal/generatedgo/code/p2/misc_d.go",
           "generated_function": "F_deflateInit_",
@@ -160,21 +157,21 @@
       "host_named_definitions": 8,
       "examples": [
         {
-          "index": 7526,
+          "index": 7527,
           "symbol": "pcre2_match_data_free_8",
           "generated_file": "internal/generatedgo/code/p6/pcre2.go",
           "generated_function": "F_pcre2_match_data_free_8",
           "host_symbol_retained": true
         },
         {
-          "index": 7529,
+          "index": 7530,
           "symbol": "_pcre2_strncmp_8",
           "generated_file": "internal/generatedgo/code/p2/pcre2.go",
           "generated_function": "F__pcre2_strncmp_8",
           "host_symbol_retained": true
         },
         {
-          "index": 7534,
+          "index": 7535,
           "symbol": "_pcre2_compile_process_capture_list",
           "generated_file": "internal/generatedgo/code/p5/pcre2.go",
           "generated_function": "F__pcre2_compile_process_capture_list",
@@ -189,21 +186,21 @@
       "host_named_definitions": 59,
       "examples": [
         {
-          "index": 10908,
+          "index": 10909,
           "symbol": "_ZN3fmt3v1219basic_memory_bufferIcLm500E12my_allocatorIcEE4growERNS0_6detail6bufferIcEEm",
           "generated_file": "internal/generatedgo/code/p6/misc_zn3.go",
           "generated_function": "F__ZN3fmt3v1219basic_memory_bufferIcLm500E12my_allocatorIcEE4growERNS0_6detail6bufferIcEEm",
           "host_symbol_retained": true
         },
         {
-          "index": 11279,
+          "index": 11280,
           "symbol": "_ZN3fmt3v126detail5valueINS0_7contextEE13format_customI6StringEEvPvRNS0_13parse_contextIcEERS3_",
           "generated_file": "internal/generatedgo/code/p5/misc_zn3.go",
           "generated_function": "F__ZN3fmt3v126detail5valueINS0_7contextEE13format_customI6StringEEvPvRNS0_13parse_contextIcEERS3_",
           "host_symbol_retained": true
         },
         {
-          "index": 11280,
+          "index": 11281,
           "symbol": "_ZN3fmt3v126detail18parse_format_specsIcEEPKT_S5_S5_RNS1_20dynamic_format_specsIS3_EERNS0_13parse_contextIS3_EENS1_4typeE",
           "generated_file": "internal/generatedgo/code/p1/misc_zn3.go",
           "generated_function": "F__ZN3fmt3v126detail18parse_format_specsIcEEPKT_S5_S5_RNS1_20dynamic_format_specsIS3_EERNS0_13parse_contextIS3_EENS1_4typeE",
@@ -355,7 +352,6 @@
     "path": "release/generated-license-evidence.json",
     "sha256": "d6be8ec2d2b3601a77d34e437b967508a0cb9f54373b68aa74c374b9f00f9067"
   },
-  "result": "PASS: positive retained-function evidence for every recorded component family",
   "previous_attribution": {
     "source_commit": "808df8b614906a9cd918229e2754d33a5a76dc4b",
     "path": "release/generated-license-evidence.json",
@@ -581,12 +577,6 @@
       "note": "Diagnostic attribution, not new release approval."
     }
   },
-  "host_check": {
-    "source_commit": "3471a12503bb561d7ca60155c084dc8e3aff75f2",
-    "sha256": "a601319391e63eae3635b9db6fc8905d3e9edf60ab751bd6eed648a2308cbe88",
-    "buildinfo": "mariamem-host: go1.26.11\n\tpath\tgithub.com/masahitojp/mariamem/cmd/mariamem-host\n\tmod\tgithub.com/masahitojp/mariamem\tv0.7.1-0.20261204121459-3471a12503bb\t\n\tdep\tgithub.com/masahitojp/mariamem/internal\t(devel)\t\n\tdep\tgithub.com/masahitojp/mariamem/internal/control\t(devel)\t\n\tdep\tgithub.com/masahitojp/mariamem/internal/generatedgo\t(devel)\t\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\tCGO_ENABLED=1\n\tbuild\tCGO_CFLAGS=\n\tbuild\tCGO_CPPFLAGS=\n\tbuild\tCGO_CXXFLAGS=\n\tbuild\tCGO_LDFLAGS=\n\tbuild\tGOARCH=arm64\n\tbuild\tGOOS=darwin\n\tbuild\tGOARM64=v8.0\n\tbuild\tvcs=git\n\tbuild\tvcs.revision=3471a12503bb561d7ca60155c084dc8e3aff75f2\n\tbuild\tvcs.time=2026-12-04T12:14:59Z\n\tbuild\tvcs.modified=false\n",
-    "note": "Diagnostic attribution, not new release approval."
-  },
   "previous_candidate_audit": {
     "guest_sha256": "7a98604b367501326f2895d7e9896a7be8c01f1539e9df48d974ae19c661c0c4",
     "record_sha256": "eed8f8badde5290bbd46d701486d14d9933c84bd4070e55060d5ae2b0f2f3308",
@@ -626,12 +616,36 @@
     "previous_guest_sha256": "67fbc6f0d16360383fbf5a033abd5ba0d3bd272c3384c4bbd077e61efd54ca5d",
     "scope": "Native control-plane refactor in guest/native/wasm/issue65_control.cc (#256). Re-audited retained functions without changing upstream libraries or notices."
   },
-  "audited_image_metadata_sha256": "15aa36acbbba4af0914c5013ab3d02de023eeb89f69b36ccfb5e5d18dec9c8d3",
   "previous_numeric_layout_audit": {
     "source_record_commit": "8d4462a0dc58dac3dae9b8615918d65313765843",
     "evidence_sha256": "0556fd888bf6baa4ce6ec6e55da8de852e96418e7a3f1e792aade4dcf715a169",
     "audit_source_commit": "619aa7f6f9bcfd2771a6b91e4a6c555437ff8526",
     "generated_provenance_sha256": "31ab8c100c28ef2b144a93e90f6e77b27980b6d4924b187159566d5a0d06c892",
     "host_sha256": "665614bbcc8eed2949e5d402a4ab3cc783a581097e7f011209a313acb1f7da50"
+  },
+  "previous_local_infile_audit_baseline": {
+    "source_commit": "3471a12503bb561d7ca60155c084dc8e3aff75f2",
+    "evidence_sha256": "ff1d67142b2772788d8993d5fcf5e77c1ee0fc5c75b9f8453e330ee5014746a0",
+    "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
+    "linked_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
+    "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af"
+  },
+  "previous_peer_retire_baseline": {
+    "source_commit": "b5a04e8dca5dd7016193517e68cc51803f01a791",
+    "evidence_sha256": "e50844d5ce197d0b43f192a02d927cad4c50caed16ac928eb0b5f00e8e9eb76b",
+    "guest_sha256": "52d5c1f5269e9a90f424eb4bcb5a30f7ca6a265b6301a1618a7d3f71ccc8c8bc",
+    "linked_sha256": "0b5305749b9a8203ba8955e836d7c3a6c22d148e85f6ff727d0b90b839e42206",
+    "symbol_map_sha256": "9cf435e0606218707b5e10e051d93390d39f07a628ad7b140181b8fce0526594"
+  },
+  "audit_source_commit": "a4b89c63ccbf9cc2befdaab98d7a62263f27a8cd",
+  "generated_provenance_sha256": "4f639942e07eeb752312a920549bbb7529e9784b3d4d55a99c375be15c2247e7",
+  "audited_image_metadata_sha256": "2e1b1d04b60d12b376ea19fad194e9ecfa2a475259d9e498619dbad0fca451da",
+  "result": "PASS: positive retained-function evidence for every recorded component family",
+  "method": "Pinned Binaryen133 symbol map reproduces guest bytes; actual canonical Go definitions and clean-source native host symbols re-audited.",
+  "host_check": {
+    "source_commit": "a4b89c63ccbf9cc2befdaab98d7a62263f27a8cd",
+    "sha256": "9dda017b003ed906b6d83165dc861502d24aab765fb0540f1d871dc6e1d009f6",
+    "buildinfo": "mariamem-host: go1.26.11\n\tpath\tgithub.com/masahitojp/mariamem/cmd/mariamem-host\n\tmod\tgithub.com/masahitojp/mariamem\tv0.0.0-20261205144001-a4b89c63ccbf\t\n\tdep\tgithub.com/masahitojp/mariamem/internal\t(devel)\t\n\tdep\tgithub.com/masahitojp/mariamem/internal/control\t(devel)\t\n\tdep\tgithub.com/masahitojp/mariamem/internal/generatedgo\t(devel)\t\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\t-trimpath=true\n\tbuild\tCGO_ENABLED=0\n\tbuild\tGOARCH=arm64\n\tbuild\tGOOS=darwin\n\tbuild\tGOARM64=v8.0\n\tbuild\tvcs=git\n\tbuild\tvcs.revision=a4b89c63ccbf9cc2befdaab98d7a62263f27a8cd\n\tbuild\tvcs.time=2026-12-05T14:40:01Z\n\tbuild\tvcs.modified=false\n",
+    "note": "Diagnostic attribution, not new release approval."
   }
 }

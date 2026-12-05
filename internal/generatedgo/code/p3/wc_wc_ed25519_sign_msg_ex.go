@@ -573,7 +573,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 													v633 = v277
 												} else {
 													if base.Ui32(v6) <= base.Ui32(int32(1)) {
-														v245 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+														v245 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 														mBase = m.M
 														if v245 != 0 {
 															v277 = v245
@@ -854,7 +854,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																				} else {
 																					v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																					if base.Ui32(v466) <= base.Ui32(int32(1)) {
-																						v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+																						v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 																						mBase = m.M
 																						if v473 != 0 {
 																							v507 = v473
@@ -1507,7 +1507,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																	} else {
 																		v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																		if base.Ui32(v466) <= base.Ui32(int32(1)) {
-																			v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+																			v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 																			mBase = m.M
 																			if v473 != 0 {
 																				v507 = v473
@@ -2186,7 +2186,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 														v633 = v277
 													} else {
 														if base.Ui32(v6) <= base.Ui32(int32(1)) {
-															v245 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+															v245 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 															mBase = m.M
 															if v245 != 0 {
 																v277 = v245
@@ -2467,7 +2467,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																					} else {
 																						v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																						if base.Ui32(v466) <= base.Ui32(int32(1)) {
-																							v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+																							v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 																							mBase = m.M
 																							if v473 != 0 {
 																								v507 = v473
@@ -3120,7 +3120,7 @@ func F_wc_ed25519_sign_msg_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 i
 																		} else {
 																			v466 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+367)))
 																			if base.Ui32(v466) <= base.Ui32(int32(1)) {
-																				v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956608), int32(32))
+																				v473 = F_wc_Sha512Update(m, v14+int32(368), int32(15956624), int32(32))
 																				mBase = m.M
 																				if v473 != 0 {
 																					v507 = v473

@@ -175,7 +175,7 @@ L4:
 	v175 = m.G1
 	v176 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v175)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v176
-	F__Z15sql_print_errorPKcz(m, int32(8832103), v10)
+	F__Z15sql_print_errorPKcz(m, int32(8832085), v10)
 	mBase = m.M
 	v180 = m.ExcPending
 	if v180 != 0 {
@@ -385,10 +385,10 @@ L34:
 L35:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = int32(27402688)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = int32(8546404)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = int32(8546386)
 	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18893932, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = v107
-	v115 = F_my_snprintf(m, v10+int32(176), int32(512), int32(8931186), v10+int32(16))
+	v115 = F_my_snprintf(m, v10+int32(176), int32(512), int32(8931168), v10+int32(16))
 	mBase = m.M
 	v116 = m.ExcPending
 	if v116 != 0 {
@@ -422,7 +422,7 @@ L38:
 L39:
 	;
 	v126 = v119
-	v127 = int32(8933308)
+	v127 = int32(8933290)
 	v128 = v122
 	goto L40
 L40:

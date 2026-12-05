@@ -68,7 +68,7 @@ func F__ZN8MDL_lock20lf_alloc_constructorEPh(m *base.Module, l0 int32) {
 	_ = v45
 	v2 = int32(0)
 	v3, v3__h = 0x0, 0x0
-	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
+	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003504, 0, 4)))
 	v8 = l0 + v7
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 496, 8))) = int64(0)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v8))+492)) = uint16(v2)

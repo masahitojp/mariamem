@@ -3775,7 +3775,7 @@ L115:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v339)), 22, 2))) = uint16(v357)
 	v359 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v335)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v339)), 420, 4))) = int32(1667)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v339))+416)) = int32(8705034)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v339))+416)) = int32(8705016)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v339))+16)) = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v339))+4)) = int32(1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v339)))) = v344
@@ -5863,8 +5863,8 @@ L409:
 L410:
 	;
 	v1365 = int32(0)
-	v1366 = int32(8953159)
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v23+int32(112), v1365, v1366, v1366, v1323, v1365, int32(8705034), int32(2417))
+	v1366 = int32(8953178)
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v23+int32(112), v1365, v1366, v1366, v1323, v1365, int32(8705016), int32(2417))
 	mBase = m.M
 	v1372 = m.ExcPending
 	if v1372 != 0 {

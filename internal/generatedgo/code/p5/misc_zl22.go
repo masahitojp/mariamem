@@ -60,7 +60,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 	v5 = m.G0
 	v7 = v5 - int32(16)
 	m.G0 = v7
-	v11 = F__ZN6String6appendEPKcm(m, l0, int32(8926850), int32(4))
+	v11 = F__ZN6String6appendEPKcm(m, l0, int32(8926832), int32(4))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -73,7 +73,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 			m.G0 = v7 + int32(16)
 			return v58
 		default:
-			v18 = F__ZN6String6appendEPKcm(m, l0, int32(8928243), int32(12))
+			v18 = F__ZN6String6appendEPKcm(m, l0, int32(8928225), int32(12))
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -83,7 +83,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 				v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+368))
 				switch v21 - int32(1) {
 				case 0:
-					v26 = F__ZN6String6appendEPKcm(m, l0, int32(8819553), int32(7))
+					v26 = F__ZN6String6appendEPKcm(m, l0, int32(8819535), int32(7))
 					mBase = m.M
 					v27 = m.ExcPending
 					if v27 != 0 {
@@ -118,7 +118,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 						return v58
 					}
 				case 2:
-					v31 = F__ZN6String6appendEPKcm(m, l0, int32(8819675), int32(6))
+					v31 = F__ZN6String6appendEPKcm(m, l0, int32(8819657), int32(6))
 					mBase = m.M
 					v32 = m.ExcPending
 					if v32 != 0 {
@@ -139,7 +139,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 						}
 					}
 				case 3:
-					v36 = F__ZN6String6appendEPKcm(m, l0, int32(8796636), int32(6))
+					v36 = F__ZN6String6appendEPKcm(m, l0, int32(8796618), int32(6))
 					mBase = m.M
 					v37 = m.ExcPending
 					if v37 != 0 {
@@ -160,7 +160,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 						}
 					}
 				case 4:
-					v41 = F__ZN6String6appendEPKcm(m, l0, int32(8817688), int32(5))
+					v41 = F__ZN6String6appendEPKcm(m, l0, int32(8817670), int32(5))
 					mBase = m.M
 					v42 = m.ExcPending
 					if v42 != 0 {
@@ -181,7 +181,7 @@ func F__ZL22add_key_with_algorithmP6StringPK14partition_info(m *base.Module, l0 
 						}
 					}
 				case 5:
-					v46 = F__ZN6String6appendEPKcm(m, l0, int32(8815367), int32(4))
+					v46 = F__ZN6String6appendEPKcm(m, l0, int32(8815349), int32(4))
 					mBase = m.M
 					v47 = m.ExcPending
 					if v47 != 0 {
@@ -284,7 +284,7 @@ func F__ZL22buf_flush_discard_pageP10buf_page_t(m *base.Module, l0 int32) {
 	v12 = m.G0
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742568, 0, 4)))
 	if v14 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 		mBase = m.M
 		v21 = m.ExcPending
 		if v21 != 0 {
@@ -560,7 +560,7 @@ func F__ZL22embedded_error_handlerjPKcm(m *base.Module, l0 int32, l1 int32, l2 i
 			} else {
 				v31 = v30
 			}
-			F__ZN3THD15raise_conditionEjPKcN21Sql_state_errno_level18enum_warning_levelES1_(m, v15, l0, int32(16009792), v31, l1)
+			F__ZN3THD15raise_conditionEjPKcN21Sql_state_errno_level18enum_warning_levelES1_(m, v15, l0, int32(16009808), v31, l1)
 			mBase = m.M
 			v33 = m.ExcPending
 			if v33 != 0 {
@@ -5315,11 +5315,11 @@ func F__ZL22sp_get_assoc_array_keyP3THDP4ListI4ItemEb(m *base.Module, l0 int32, 
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = v9
 		v11 = int32(0)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v11
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(8953159)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(8953178)
 		if l2 != 0 {
-			v18 = int32(8723222)
+			v18 = int32(8723204)
 		} else {
-			v18 = int32(8724595)
+			v18 = int32(8724577)
 		}
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = v18
 		F_my_error(m, int32(1318), int32(0), v7)
@@ -5767,7 +5767,7 @@ L4:
 	goto L5
 L5:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822376), int32(8703694), int32(535))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8822358), int32(8703676), int32(535))
 	mBase = m.M
 	v531 = m.ExcPending
 	if v531 != 0 {

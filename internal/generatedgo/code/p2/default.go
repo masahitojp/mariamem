@@ -97,7 +97,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v61 = m.G0
 		v63 = v61 - int32(16)
 		m.G0 = v63
-		v66 = int32(8953648)
+		v66 = int32(8953664)
 		if base.Ui32(int32(-64)) <= base.Ui32(l0-int32(65)) {
 			v71 = l0
 			v72 = v66
@@ -123,7 +123,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v81 = F___lctrans_cur(m, v80)
 		mBase = m.M
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 0, 4))) = v81
-		v85 = F_fprintf(m, int32(18128576), int32(8935634), v63)
+		v85 = F_fprintf(m, int32(18128576), int32(8935653), v63)
 		mBase = m.M
 		v86 = m.ExcPending
 		if v86 != 0 {
@@ -144,7 +144,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v5 = m.G0
 		v7 = v5 - int32(16)
 		m.G0 = v7
-		v10 = int32(8953648)
+		v10 = int32(8953664)
 		if base.Ui32(int32(-64)) <= base.Ui32(l0-int32(65)) {
 			v15 = l0
 			v16 = v10
@@ -170,7 +170,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v25 = F___lctrans_cur(m, v24)
 		mBase = m.M
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4))) = v25
-		v29 = F_fprintf(m, int32(18128576), int32(8935675), v7)
+		v29 = F_fprintf(m, int32(18128576), int32(8935694), v7)
 		mBase = m.M
 		v30 = m.ExcPending
 		if v30 != 0 {
@@ -193,7 +193,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v33 = m.G0
 		v35 = v33 - int32(16)
 		m.G0 = v35
-		v38 = int32(8953648)
+		v38 = int32(8953664)
 		if base.Ui32(int32(-64)) <= base.Ui32(l0-int32(65)) {
 			v43 = l0
 			v44 = v38
@@ -219,7 +219,7 @@ func F___default_handler(m *base.Module, l0 int32) {
 		v53 = F___lctrans_cur(m, v52)
 		mBase = m.M
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 0, 4))) = v53
-		v57 = F_fprintf(m, int32(18128576), int32(8935600), v35)
+		v57 = F_fprintf(m, int32(18128576), int32(8935619), v35)
 		mBase = m.M
 		v58 = m.ExcPending
 		if v58 != 0 {

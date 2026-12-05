@@ -293,7 +293,7 @@ L24:
 	;
 	v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 588, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 4, 4))) = v91
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(8913498)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(8913480)
 	v99 = F_snprintf(m, v12+int32(-32), int32(32), int32(8428843), v14)
 	mBase = m.M
 	v100 = m.ExcPending
@@ -1802,7 +1802,7 @@ L6:
 	goto L1
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+64)) = int32(8756588)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+64)) = int32(8756570)
 	v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18632616, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+68)) = v39
 	F_my_error(m, int32(1221), int32(0), v21-int32(-64))
@@ -1841,7 +1841,7 @@ L11:
 	v93 = int32(1)
 	v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+20))
 	v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28))
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, l1+int32(756), int32(2), v97, v98, int32(3), v93, int32(8703379), int32(335))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, l1+int32(756), int32(2), v97, v98, int32(3), v93, int32(8703361), int32(335))
 	mBase = m.M
 	v104 = m.ExcPending
 	if v104 != 0 {

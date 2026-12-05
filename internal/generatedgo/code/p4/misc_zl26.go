@@ -1040,7 +1040,7 @@ L77:
 func F__ZL26innodb_sys_tablestats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12608)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12609)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18751968)
 	return int32(0)
 }
@@ -1111,7 +1111,7 @@ func F__ZL26open_proc_table_for_updateP3THD(m *base.Module, l0 int32) int32 {
 	v26 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18632664, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+52)) = v26
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+36)) = v26
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v9+int32(764), int32(2), base.I32_wrap_i64(v23), base.I32_wrap_i64(v26), int32(4), v18, int32(8595252), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v9+int32(764), int32(2), base.I32_wrap_i64(v23), base.I32_wrap_i64(v26), int32(4), v18, int32(8595234), int32(2687))
 	mBase = m.M
 	v41 = m.ExcPending
 	if v41 != 0 {
@@ -2133,7 +2133,7 @@ func F__ZL26row_merge_file_create_modePKci(m *base.Module, l0 int32) int32 {
 		}
 		v40 = v39
 	}
-	v42 = F_create_temp_file(m, v6+int32(144), v40, int32(8707858))
+	v42 = F_create_temp_file(m, v6+int32(144), v40, int32(8707840))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -2148,7 +2148,7 @@ func F__ZL26row_merge_file_create_modePKci(m *base.Module, l0 int32) int32 {
 			if v56 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 668, 4))) = int32(8640459)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 668, 4))) = int32(8640441)
 				v61 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v55, v6+int32(668))
 				mBase = m.M
 				v62 = m.ExcPending

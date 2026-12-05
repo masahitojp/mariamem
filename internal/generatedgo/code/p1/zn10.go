@@ -853,9 +853,9 @@ L25:
 	goto L36
 L26:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 24, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 24, 4))) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+20)) = int32(146)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+16)) = int32(8538828)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+16)) = int32(8538810)
 	F___abort_message(m, int32(8516888), v26+int32(16))
 	mBase = m.M
 	v72 = m.ExcPending
@@ -911,9 +911,9 @@ L33:
 	}
 L34:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 8, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v26)), 8, 4))) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+4)) = int32(167)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26)))) = int32(8538828)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26)))) = int32(8538810)
 	F___abort_message(m, int32(8516888), v26)
 	mBase = m.M
 	v106 = m.ExcPending

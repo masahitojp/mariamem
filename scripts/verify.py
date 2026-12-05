@@ -3,6 +3,7 @@
 from layout import BENCHMARKS as BENCHMARK_ROOT, GENERATED
 
 import argparse
+import json
 import os
 from pathlib import Path
 import subprocess
@@ -146,6 +147,20 @@ def integration(host=None):
              "--output", Path(temporary)/"prepared-consumers"], env=env)
 
 
+def require_local_infile_smoke(env):
+    name = "TestLoadDataLocalTCP"
+    command = ["go", "test", "-p", "1", "-vet=off", "-tags=integration", "-json",
+               "./tests/gointegration", "-run", "^" + name + "$", "-count=1", "-timeout=45s"]
+    print("+", " ".join(command), flush=True)
+    result = observed_run(command, cwd=ROOT, env=go_environment(env), text=True,
+                          stdout=subprocess.PIPE, phase="verify:go:local-infile-smoke")
+    print(result.stdout, end="")
+    result.check_returncode()
+    if not any(row.get("Test") == name and row.get("Action") == "pass"
+               for row in map(json.loads, result.stdout.splitlines())):
+        raise ValueError("LOCAL INFILE smoke test did not pass (missing or skipped)")
+
+
 def smoke():
     """Representative source runtime checks without browser/native/ORM campaigns."""
     env = os.environ.copy()
@@ -170,6 +185,7 @@ def smoke():
     run(["go", "test", "-p", "1", "-vet=off", "-tags", "integration",
          "./tests/gointegration", "-run", "^(TestShutdownModeSnapshotAndResnapshot|TestAnalyzeTimerFreshAndFork)$",
          "-count=1"], env=env)
+    require_local_infile_smoke(env)
 
 
 def main():

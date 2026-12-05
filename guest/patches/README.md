@@ -11,7 +11,13 @@
 | 3 | `12.3.4-prepared.patch` | Embedded prepared statement fixes rebased onto the 12.3.4 server with the same affected-function checks. |
 | 4 | `12.3.4-buffer-alignment.patch` | Preserve 4 KiB and extent-aligned WASIX allocation contracts alongside the upstream large-page flags. |
 
-The manifest binds both patch hashes, application order, per-file preimages and
+After the portability series and `guest/source.patch`, the manifest applies
+`12.3.4-native-wire.patch`. This separate overlay connects MariaDB's native
+protocol to the embedded runtime. Its `LOAD DATA LOCAL INFILE` changes share
+the upstream request and receive paths only for native-wire sessions; embedded
+C API loading remains in-process. The guest starts with `local_infile` off.
+
+The manifest binds patch hashes, application order, per-file preimages and
 postimages to the source archive digest and checksum-bound six-file lite4 recipe.
 A null preimage means the file must not exist. Application is batch/forward,
 fuzz=0, checked return status; postimages are then verified. Fuzz and whitespace

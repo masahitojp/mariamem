@@ -535,7 +535,7 @@ func F__ZNK11ha_innobase18can_convert_nocopyERK5FieldRK17Column_definition(m *ba
 	var v723 int32
 	_ = v723
 	v4 = int32(0)
-	v13 = F___dynamic_cast(m, l1, int32(16042980), int32(17016404), v4)
+	v13 = F___dynamic_cast(m, l1, int32(16042996), int32(17016404), v4)
 	mBase = m.M
 	v16 = m.ExcPending
 	if v16 != 0 {
@@ -560,7 +560,7 @@ L3:
 L4:
 	;
 	v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
-	if v17 == int32(16055836) {
+	if v17 == int32(16055852) {
 		goto L5
 	} else {
 		goto L6
@@ -584,7 +584,7 @@ L6:
 	goto L7
 L7:
 	;
-	v214 = F___dynamic_cast(m, l1, int32(16042980), int32(16057052), int32(0))
+	v214 = F___dynamic_cast(m, l1, int32(16042996), int32(16057068), int32(0))
 	mBase = m.M
 	v215 = m.ExcPending
 	if v215 != 0 {
@@ -687,7 +687,7 @@ L19:
 	goto L18
 L20:
 	;
-	v64 = F_strcmp(m, v58, int32(8815320))
+	v64 = F_strcmp(m, v58, int32(8815302))
 	mBase = m.M
 	if v64 == int32(0) {
 		goto L21
@@ -696,7 +696,7 @@ L20:
 	}
 L21:
 	;
-	v68 = F_strcmp(m, v61, int32(8813919))
+	v68 = F_strcmp(m, v61, int32(8813901))
 	mBase = m.M
 	if v68 == int32(0) {
 		v72 = v54
@@ -939,7 +939,7 @@ L58:
 	goto L59
 L59:
 	;
-	v449 = F___dynamic_cast(m, l1, int32(16042980), int32(17003000), int32(0))
+	v449 = F___dynamic_cast(m, l1, int32(16042996), int32(17003000), int32(0))
 	mBase = m.M
 	v450 = m.ExcPending
 	if v450 != 0 {
@@ -1118,7 +1118,7 @@ L78:
 	goto L77
 L79:
 	;
-	v283 = F_strcmp(m, v277, int32(8815320))
+	v283 = F_strcmp(m, v277, int32(8815302))
 	mBase = m.M
 	if v283 == int32(0) {
 		goto L80
@@ -1127,7 +1127,7 @@ L79:
 	}
 L80:
 	;
-	v287 = F_strcmp(m, v280, int32(8813919))
+	v287 = F_strcmp(m, v280, int32(8813901))
 	mBase = m.M
 	if v287 == int32(0) {
 		v291 = v273
@@ -1384,7 +1384,7 @@ L120:
 	}
 L121:
 	;
-	v454 = F___dynamic_cast(m, l1, int32(16042980), int32(16057728), int32(0))
+	v454 = F___dynamic_cast(m, l1, int32(16042996), int32(16057744), int32(0))
 	mBase = m.M
 	v455 = m.ExcPending
 	if v455 != 0 {
@@ -1539,7 +1539,7 @@ L137:
 	goto L136
 L138:
 	;
-	v511 = F_strcmp(m, v505, int32(8815320))
+	v511 = F_strcmp(m, v505, int32(8815302))
 	mBase = m.M
 	if v511 == int32(0) {
 		goto L139
@@ -1548,7 +1548,7 @@ L138:
 	}
 L139:
 	;
-	v515 = F_strcmp(m, v508, int32(8813919))
+	v515 = F_strcmp(m, v508, int32(8813901))
 	mBase = m.M
 	if v515 == int32(0) {
 		v519 = v501

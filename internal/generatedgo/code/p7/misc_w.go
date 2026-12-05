@@ -73,7 +73,7 @@ func F_wcschr(m *base.Module, l0 int32) int32 {
 	var v26 int32
 	_ = v26
 	if l0 != 0 {
-		v6 = int32(8962460)
+		v6 = int32(8962476)
 		for {
 			v9 = v6 + int32(4)
 			v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
@@ -100,7 +100,7 @@ func F_wcschr(m *base.Module, l0 int32) int32 {
 		v21 = int32(0)
 		for {
 			v25 = v21 + int32(4)
-			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(8962464)+v21)), 0, 4)))
+			v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(8962480)+v21)), 0, 4)))
 			if v26 != 0 {
 				v21 = v25
 				continue
@@ -109,7 +109,7 @@ func F_wcschr(m *base.Module, l0 int32) int32 {
 			}
 			break
 		}
-		return (v25-int32(4))>>(uint(int32(2))%32)<<(uint(int32(2))%32) + int32(8962464)
+		return (v25-int32(4))>>(uint(int32(2))%32)<<(uint(int32(2))%32) + int32(8962480)
 	}
 }
 func F_wqueue_release_one_locktype_from_queue(m *base.Module, l0 int32) {

@@ -1192,8 +1192,8 @@ func F_SetEccPublicKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+72)) = v64
 							v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+124))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+112)) = v74
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+48)) = int32(15940126)
-							v82 = F_SizeASN_Items(m, int32(15942208), v13, int32(6), v13+int32(120))
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+48)) = int32(15940142)
+							v82 = F_SizeASN_Items(m, int32(15942224), v13, int32(6), v13+int32(120))
 							mBase = m.M
 							v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+120))
 							v84 = v83
@@ -1224,7 +1224,7 @@ func F_SetEccPublicKey(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l
 							v103 = l0
 							v104 = v6
 						} else {
-							v98 = F_SetASN_Items(m, int32(15942208), v13, int32(6), l0)
+							v98 = F_SetASN_Items(m, int32(15942224), v13, int32(6), l0)
 							mBase = m.M
 							v99 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+124))
 							v102 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+68))

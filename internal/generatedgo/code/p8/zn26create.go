@@ -200,7 +200,7 @@ func F__ZN26Create_func_replace_oracle12create_3_argEP3THDP4ItemS3_S3_(m *base.M
 			v23 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v22)), 96, 4))) = v23
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+80)) = v23
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16279172)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v22)))) = int32(16279188)
 			v29 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v22))+68)))
 			v31 = v29 & int32(65531)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v22))+68)) = uint16(v31)

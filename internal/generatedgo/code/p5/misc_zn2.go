@@ -182,7 +182,7 @@ L16:
 	;
 	v59 = v54 - int32(1)
 	v61 = base.I64_div_u_s(v51, int64(10))
-	v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v51+v61*int64(4294967286)))), 9692512, 1))))
+	v66 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v51+v61*int64(4294967286)))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 1))) = uint8(v66)
 	if base.Ui64(int64(21474836479)) < base.Ui64(v51) {
 		v51 = v61
@@ -211,7 +211,7 @@ L20:
 	;
 	v88 = v83 - int32(1)
 	v90 = base.I32_div_u_s(v82, int32(10))
-	v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v90*int32(246)+v82)&int32(255))), 9692512, 1))))
+	v96 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v90*int32(246)+v82)&int32(255))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 0, 1))) = uint8(v96)
 	if base.Ui32(int32(9)) < base.Ui32(v82) {
 		v82 = v90
@@ -1014,7 +1014,7 @@ func F__ZN21Json_schema_min_items14handle_keywordEP3THDP11st_mem_rootP16st_json_
 			return int32(0)
 		} else {
 			if base.F64_lt(v38, float64(0)) != 0 {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8590511)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8590493)
 				F_my_error(m, int32(4193), int32(0), v11)
 				mBase = m.M
 				v47 = m.ExcPending
@@ -1260,7 +1260,7 @@ func F__ZN21set_var_authorization5checkEP3THD(m *base.Module, l0 int32, l1 int32
 		v19 = int32(1)
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 10340, 4)))
 		if v20&v19 != 0 {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8753135)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8753117)
 			F_my_error(m, int32(1568), int32(0), v6)
 			mBase = m.M
 			v28 = m.ExcPending
@@ -2362,7 +2362,7 @@ func F__ZN23Json_schema_multiple_of14handle_keywordEP3THDP11st_mem_rootP16st_jso
 				return int32(0)
 			} else {
 				if v44 <= int64(0) {
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8610051)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8610033)
 					F_my_error(m, int32(4193), int32(0), v11)
 					mBase = m.M
 					v53 = m.ExcPending
@@ -2382,7 +2382,7 @@ func F__ZN23Json_schema_multiple_of14handle_keywordEP3THDP11st_mem_rootP16st_jso
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8610051)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8610033)
 			F_my_error(m, int32(4193), int32(0), v11+int32(16))
 			mBase = m.M
 			v32 = m.ExcPending
@@ -2395,7 +2395,7 @@ func F__ZN23Json_schema_multiple_of14handle_keywordEP3THDP11st_mem_rootP16st_jso
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8610051)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(8610033)
 		F_my_error(m, int32(4193), int32(0), v11+int32(16))
 		mBase = m.M
 		v32 = m.ExcPending
@@ -3185,7 +3185,7 @@ func F__ZN24Type_handler_assoc_array25check_key_expression_typeEP4Item(m *base.M
 				} else {
 					v69 = v8 + int32(24)
 					base.MemoryFill(m, v69, int32(0), int32(512))
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060348)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060364)
 					v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+552))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+536)) = v75
 					v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+556))
@@ -3378,7 +3378,7 @@ func F__ZN24Type_handler_assoc_array25check_key_expression_typeEP4Item(m *base.M
 		} else {
 			v69 = v8 + int32(24)
 			base.MemoryFill(m, v69, int32(0), int32(512))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060348)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060364)
 			v75 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+552))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+536)) = v75
 			v77 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+556))
@@ -3654,7 +3654,7 @@ func F__ZN24Type_handler_assoc_array26check_subscript_expressionEPK12Type_handle
 					return int32(0)
 				} else {
 					v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 4, 4)))
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = int32(8800908)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = int32(8800890)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = v25
 					F_my_error(m, int32(4079), int32(0), v8)
 					mBase = m.M
@@ -3744,7 +3744,7 @@ func F__ZN24Type_handler_assoc_array26check_subscript_expressionEPK12Type_handle
 								} else {
 									v79 = v8 + int32(24)
 									base.MemoryFill(m, v79, int32(0), int32(512))
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060348)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060364)
 									v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+552))
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+536)) = v85
 									v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+556))
@@ -3937,7 +3937,7 @@ func F__ZN24Type_handler_assoc_array26check_subscript_expressionEPK12Type_handle
 						} else {
 							v79 = v8 + int32(24)
 							base.MemoryFill(m, v79, int32(0), int32(512))
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060348)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = int32(16060364)
 							v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+552))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+536)) = v85
 							v87 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+556))
@@ -5955,7 +5955,7 @@ func F__ZN28Range_rowid_filter_cost_info12apply_filterEP3THDP5TABLEP13ALL_READ_C
 			m.G0 = v35 + int32(16)
 			return v254
 		} else {
-			v110 = F__ZN18Json_writer_objectC2EP3THDPKc(m, v35, l1, int32(8529996))
+			v110 = F__ZN18Json_writer_objectC2EP3THDPKc(m, v35, l1, int32(8529978))
 			mBase = m.M
 			v111 = m.ExcPending
 			if v111 != 0 {
@@ -6314,7 +6314,7 @@ func F__ZN28Range_rowid_filter_cost_info12apply_filterEP3THDP5TABLEP13ALL_READ_C
 																	}
 																	return int32(0)
 																} else {
-																	v217 = F__ZN18Json_writer_object3addEPKcb(m, v212, int32(8675946), v104&int32(1))
+																	v217 = F__ZN18Json_writer_object3addEPKcb(m, v212, int32(8675928), v104&int32(1))
 																	mBase = m.M
 																	v218 = m.ExcPending
 																	if v218 != 0 {

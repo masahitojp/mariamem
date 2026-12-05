@@ -29,7 +29,7 @@ func F__ZNK12Type_handler17make_outvar_fieldEP3THDRK16Lex_ident_sys_stRK16sp_rco
 	m.G0 = v10
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v12
-	F_my_printf_error(m, int32(1105), int32(8648381), int32(0), v10)
+	F_my_printf_error(m, int32(1105), int32(8648363), int32(0), v10)
 	mBase = m.M
 	v20 = m.ExcPending
 	if v20 != 0 {
@@ -405,7 +405,7 @@ L10:
 L11:
 	;
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
-	v45 = F__ZN6String6appendEPKcmPK15charset_info_st(m, l1, int32(8911554), int32(2), v44)
+	v45 = F__ZN6String6appendEPKcmPK15charset_info_st(m, l1, int32(8911536), int32(2), v44)
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -435,7 +435,7 @@ L15:
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+32)) = uint16(v158)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+20)) = int64(274877906944)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+16)) = v9 + int32(34)
-	v168 = *(*int32)(unsafe.Add(mBase, _consts[514]))
+	v168 = *(*int32)(unsafe.Add(mBase, _consts[512]))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+12)) = v168
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v158
 	goto L54

@@ -67,7 +67,7 @@ func F__ZNK18Type_handler_float14Item_get_cacheEP3THDPK4Item(m *base.Module, l0 
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 80, 4))) = int32(18769836)
 			v20 = int64(0)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 96, 8))) = v20
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16303096)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16303112)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v17))+84)) = v20
 			v26 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+92)) = uint8(v26)
@@ -77,7 +77,7 @@ func F__ZNK18Type_handler_float14Item_get_cacheEP3THDPK4Item(m *base.Module, l0 
 			v32 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v17))+68)))
 			v36 = v32&int32(65530) | v28
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v17))+68)) = uint16(v36)
-			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16303156, 0, 4)))
+			v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16303172, 0, 4)))
 			m.T0[v39].(func(*base.Module, int32))(m, v17)
 			mBase = m.M
 			v41 = m.ExcPending
@@ -100,7 +100,7 @@ func F__ZNK18Type_handler_float14Item_get_cacheEP3THDPK4Item(m *base.Module, l0 
 				return int32(0)
 			} else {
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 112, 8))) = int64(0)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16311556)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v17)))) = int32(16311572)
 				return v7
 			}
 		} else {

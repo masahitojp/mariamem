@@ -194,13 +194,13 @@ func F__ZN13Field_decimal14make_new_fieldEP11st_mem_rootP5TABLEb(m *base.Module,
 				v63 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
 				if v63 != 0 {
 					v69 = int32(0)
-					v70 = int32(8953159)
+					v70 = int32(8953178)
 				} else {
 					v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
 					v65 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 484, 4)))
 					if v65 != 0 {
 						v69 = int32(0)
-						v70 = int32(8953159)
+						v70 = int32(8953178)
 					} else {
 						v69 = int32(1)
 						v70 = int32(0)
@@ -214,7 +214,7 @@ func F__ZN13Field_decimal14make_new_fieldEP11st_mem_rootP5TABLEb(m *base.Module,
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v50))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+8)) = v70
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+4)) = v74
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = int32(16040600)
 				v83 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 24, 8))) = v83
 				v85, v85__h = 0x0, 0x0
@@ -242,7 +242,7 @@ func F__ZN13Field_decimal14make_new_fieldEP11st_mem_rootP5TABLEb(m *base.Module,
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v50))+104)) = int64(4607182418800017408)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+100)) = v111
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+36)) = v111
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+32)) = int32(8953178)
 				if v102|v73&int32(1) != 0 {
 					v124 = v69 | v102
 					if v73&int32(1) != 0 {
@@ -273,7 +273,7 @@ func F__ZN13Field_decimal14make_new_fieldEP11st_mem_rootP5TABLEb(m *base.Module,
 				v158 = base.I32_div_s(v156, v157)
 				v159 = int32(-36)
 				v161 = int32(2)
-				v164 = int32(16037232)
+				v164 = int32(16037248)
 				v166 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158*v159+v156<<(uint(v161)%32)+v164)), 0, 4)))
 				v168 = base.I32_div_u_s(v109, v157)
 				v180 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v168*v159+v109<<(uint(v161)%32)+v164)), 0, 4)))

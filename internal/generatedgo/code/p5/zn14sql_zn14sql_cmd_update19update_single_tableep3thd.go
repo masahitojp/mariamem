@@ -2500,7 +2500,7 @@ L25:
 L26:
 	;
 	v121 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v39))+44))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+68)) = int32(8774536)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+68)) = int32(8774518)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+64)) = v121
 	F_my_error(m, int32(1288), int32(0), v35-int32(-64))
 	mBase = m.M
@@ -5274,7 +5274,7 @@ L409:
 	goto L403
 L410:
 	;
-	v1745 = F_open_cached_file(m, v35+int32(80), v1741, int32(8718604), int32(65536), int32(2097168))
+	v1745 = F_open_cached_file(m, v35+int32(80), v1741, int32(8718586), int32(65536), int32(2097168))
 	mBase = m.M
 	v1746 = m.ExcPending
 	if v1746 != 0 {

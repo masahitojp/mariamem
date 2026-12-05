@@ -451,9 +451,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 			}
 			return
 		} else {
-			v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
+			v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649076, 0, 1))))
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
+			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649072, 0, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v60)))) = v98
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v60
 			v102 = v60 + int32(5)
@@ -598,9 +598,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 				}
 				return
 			} else {
-				v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
+				v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649076, 0, 1))))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-				v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
+				v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649072, 0, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v60)))) = v98
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v60
 				v102 = v60 + int32(5)
@@ -746,9 +746,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 					}
 					return
 				} else {
-					v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
+					v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649076, 0, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-					v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
+					v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649072, 0, 4)))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v60)))) = v98
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v60
 					v102 = v60 + int32(5)
@@ -904,9 +904,9 @@ func F__ZN7Manager5matchERK5Frame(m *base.Module, l0 int32, l1 int32, l2 int32) 
 						}
 						return
 					} else {
-						v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649094, 0, 1))))
+						v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8649076, 0, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v60)), 4, 1))) = uint8(v95)
-						v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649090, 0, 4)))
+						v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8649072, 0, 4)))
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v60)))) = v98
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+56)) = v60
 						v102 = v60 + int32(5)

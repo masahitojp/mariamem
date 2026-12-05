@@ -24,8 +24,8 @@ func F_set_thd_proc_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 		v12 = l0
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 7168, 4))) = int32(0)
-	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[433])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[433]))) = l1
+	v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[431])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[431]))) = l1
 	return v15
 }
 func F_set_thd_stage_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) {
@@ -55,7 +55,7 @@ func F_set_thd_stage_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	if l2 != 0 {
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 7168, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v14
-		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[433])))
+		v16 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[431])))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4, 4))) = v16
 	} else {
 	}
@@ -63,7 +63,7 @@ func F_set_thd_stage_info(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 		v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 7168, 4))) = v18
 		v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[433]))) = v20
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+uint64(_consts[431]))) = v20
 	} else {
 	}
 	return

@@ -4565,7 +4565,7 @@ L14:
 	;
 	v44 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 16, 4))) = v44
-	F__ma_check_print_error(m, v21, int32(8638798), v18+int32(16))
+	F__ma_check_print_error(m, v21, int32(8638780), v18+int32(16))
 	mBase = m.M
 	v50 = m.ExcPending
 	if v50 != 0 {
@@ -4632,7 +4632,7 @@ L25:
 	;
 	v75 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v74)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 32, 4))) = v75
-	F__ma_check_print_error(m, v21, int32(8638798), v18+int32(32))
+	F__ma_check_print_error(m, v21, int32(8638780), v18+int32(32))
 	mBase = m.M
 	v81 = m.ExcPending
 	if v81 != 0 {
@@ -4818,7 +4818,7 @@ L50:
 	;
 	v204 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+48)) = v204
-	F__ma_check_print_error(m, v21, int32(8661148), v18+int32(48))
+	F__ma_check_print_error(m, v21, int32(8661130), v18+int32(48))
 	mBase = m.M
 	v210 = m.ExcPending
 	if v210 != 0 {
@@ -4912,7 +4912,7 @@ L64:
 	;
 	v264 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v263)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+64)) = v264
-	F__ma_check_print_error(m, v21, int32(8638798), v18-int32(-64))
+	F__ma_check_print_error(m, v21, int32(8638780), v18-int32(-64))
 	mBase = m.M
 	v270 = m.ExcPending
 	if v270 != 0 {
@@ -5189,7 +5189,7 @@ L111:
 	;
 	v376 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v375)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+80)) = v376
-	F__ma_check_print_error(m, v21, int32(8638798), v18+int32(80))
+	F__ma_check_print_error(m, v21, int32(8638780), v18+int32(80))
 	mBase = m.M
 	v382 = m.ExcPending
 	if v382 != 0 {
@@ -5231,7 +5231,7 @@ L115:
 L116:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = v433
-	F_printf(m, int32(8931090), v18)
+	F_printf(m, int32(8931072), v18)
 	mBase = m.M
 	v439 = m.ExcPending
 	if v439 != 0 {
@@ -5241,7 +5241,7 @@ L116:
 	}
 L117:
 	;
-	v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
+	v441 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
 	v442 = F_fflush(m, v441)
 	mBase = m.M
 	v443 = m.ExcPending

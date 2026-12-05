@@ -1019,7 +1019,7 @@ L13:
 	}
 L14:
 	;
-	F_WOLFSSL_ERROR_LINE(m, v108, int32(8631822), int32(613), int32(8706785), int32(0))
+	F_WOLFSSL_ERROR_LINE(m, v108, int32(8631804), int32(613), int32(8706767), int32(0))
 	mBase = m.M
 	v254 = m.ExcPending
 	if v254 != 0 {
@@ -4358,7 +4358,7 @@ func F_wolfSSL_PKCS5_PBKDF2_HMAC_SHA1(m *base.Module, l0 int32, l1 int32, l2 int
 	var v22 int32
 	_ = v22
 	if l0 == int32(0) {
-		v17 = int32(8953159)
+		v17 = int32(8953178)
 		v18 = int32(0)
 	} else {
 		if l1 != int32(-1) {
@@ -6436,13 +6436,13 @@ func F_wolfSSL_add_client_CA(m *base.Module, l0 int32, l1 int32) int32 {
 				} else {
 					if v12 == int32(0) {
 						v29 = int32(0)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[66]))) = v29
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[67]))) = v29
 						return v29
 					} else {
 						v18, v18__h = 0x0, 0x0
 						base.Simd_p_v128_store(m, v12, int32(0), v18, v18__h)
 						*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 8))) = int64(38654705664)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[66]))) = v12
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[67]))) = v12
 						v24 = v12
 						v25 = F_add_to_ca_names_list(m, v24, l1)
 						mBase = m.M
@@ -8017,15 +8017,15 @@ func F_wolfSSL_get_version(m *base.Module, l0 int32) int32 {
 	var v24 int32
 	_ = v24
 	if l0 == int32(0) {
-		return int32(8544668)
+		return int32(8544650)
 	} else {
 		v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 494, 1))))
 		if v8 != int32(3) {
-			return int32(8544668)
+			return int32(8544650)
 		} else {
 			v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 495, 1))))
 			if base.Ui32(int32(4)) < base.Ui32(v14) {
-				return int32(8544668)
+				return int32(8544650)
 			} else {
 				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14<<(uint(int32(2))%32)+int32(18536404))), 0, 4)))
 				return v24
@@ -8513,7 +8513,7 @@ L3:
 	return
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[66]))) = l1
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[67]))) = l1
 	goto L3
 L5:
 	;

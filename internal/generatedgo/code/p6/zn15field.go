@@ -238,7 +238,7 @@ func F__ZN15Field_timestamp14store_time_decEPK13st_mysql_timej(m *base.Module, l
 	m.G0 = v10
 	base.MemoryFill(m, v10+int32(40), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 552, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = int32(16060500)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = int32(16060516)
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v20 != 0 {
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 32, 4)))

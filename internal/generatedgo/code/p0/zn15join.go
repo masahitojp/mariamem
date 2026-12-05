@@ -77,7 +77,7 @@ func F__ZN15JOIN_CACHE_BKAH4initEb(m *base.Module, l0 int32, l1 int32) int32 {
 		if v12 != 0 {
 			v18 = int32(0)
 		} else {
-			v18 = int32(14987)
+			v18 = int32(14988)
 		}
 		v44 = v18
 	} else {
@@ -97,7 +97,7 @@ func F__ZN15JOIN_CACHE_BKAH4initEb(m *base.Module, l0 int32, l1 int32) int32 {
 			if v33 != 0 {
 				v39 = int32(0)
 			} else {
-				v39 = int32(14987)
+				v39 = int32(14988)
 			}
 			if v30 != 0 {
 				v41 = v39
@@ -138,11 +138,11 @@ func F__ZN15JOIN_CACHE_BKAH4initEb(m *base.Module, l0 int32, l1 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+8)) = v67
 			v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 648, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 44, 4))) = v66
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+36)) = int32(14988)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+36)) = int32(14989)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+32)) = v44
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+28)) = int32(14989)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+24)) = int32(14990)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+20)) = int32(14986)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+28)) = int32(14990)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+24)) = int32(14991)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+20)) = int32(14987)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = int32(16944932)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+12)) = v73
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+164)) = v50

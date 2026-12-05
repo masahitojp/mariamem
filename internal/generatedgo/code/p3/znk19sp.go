@@ -18,5 +18,5 @@ func F__ZNK19Sp_handler_function23package_routine_handlerEv(m *base.Module, l0 i
 	return int32(18561428)
 }
 func F__ZNK19Sp_handler_function32show_create_routine_col3_captionEv(m *base.Module, l0 int32) int32 {
-	return int32(8550944)
+	return int32(8550926)
 }

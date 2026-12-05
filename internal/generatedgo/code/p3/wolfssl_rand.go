@@ -78,7 +78,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 				return int32(0)
 			} else {
 				if v46 == int32(0) {
-					v51 = F_fopen(m, l0, int32(8707566))
+					v51 = F_fopen(m, l0, int32(8707548))
 					mBase = m.M
 					v52 = m.ExcPending
 					if v52 != 0 {
@@ -175,7 +175,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 									return int32(0)
 								} else {
 									if v46 == int32(0) {
-										v51 = F_fopen(m, l0, int32(8707566))
+										v51 = F_fopen(m, l0, int32(8707548))
 										mBase = m.M
 										v52 = m.ExcPending
 										if v52 != 0 {
@@ -253,7 +253,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 								return int32(0)
 							} else {
 								if v46 == int32(0) {
-									v51 = F_fopen(m, l0, int32(8707566))
+									v51 = F_fopen(m, l0, int32(8707548))
 									mBase = m.M
 									v52 = m.ExcPending
 									if v52 != 0 {
@@ -331,7 +331,7 @@ func F_wolfSSL_RAND_write_file(m *base.Module, l0 int32) int32 {
 						return int32(0)
 					} else {
 						if v46 == int32(0) {
-							v51 = F_fopen(m, l0, int32(8707566))
+							v51 = F_fopen(m, l0, int32(8707548))
 							mBase = m.M
 							v52 = m.ExcPending
 							if v52 != 0 {

@@ -744,7 +744,7 @@ func F__ZN5Field34validate_value_in_record_with_warnEP3THDPKh(m *base.Module, l0
 				v52 = v12 + int32(16)
 				v54 = int32(512)
 				base.MemoryFill(m, v52, int32(0), v54)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(16060348)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+12)) = int32(16060364)
 				v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+544))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+528)) = v58
 				v60 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+548))
@@ -1153,25 +1153,25 @@ func F__ZN5Field8get_dateEP13st_mysql_time11date_mode_t(m *base.Module, l0 int32
 				v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 32, 4)))
 				if int32(0) <= v130 {
 					if v130 == int32(2) {
-						v137 = int32(8635969)
+						v137 = int32(8635951)
 					} else {
-						v137 = int32(8634795)
+						v137 = int32(8634777)
 					}
 					if v130 != 0 {
 						v139 = v137
 					} else {
-						v139 = int32(8623537)
+						v139 = int32(8623519)
 					}
 					v150 = v139
 				} else {
 					v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556))
 					if v141&int32(24) != 0 {
-						v150 = int32(8577824)
+						v150 = int32(8577806)
 					} else {
 						if v141&int32(4) != 0 {
-							v148 = int32(8635969)
+							v148 = int32(8635951)
 						} else {
-							v148 = int32(8634795)
+							v148 = int32(8634777)
 						}
 						v150 = v148
 					}
@@ -1331,25 +1331,25 @@ func F__ZN5Field8get_dateEP13st_mysql_time11date_mode_t(m *base.Module, l0 int32
 					v130 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129)), 32, 4)))
 					if int32(0) <= v130 {
 						if v130 == int32(2) {
-							v137 = int32(8635969)
+							v137 = int32(8635951)
 						} else {
-							v137 = int32(8634795)
+							v137 = int32(8634777)
 						}
 						if v130 != 0 {
 							v139 = v137
 						} else {
-							v139 = int32(8623537)
+							v139 = int32(8623519)
 						}
 						v150 = v139
 					} else {
 						v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556))
 						if v141&int32(24) != 0 {
-							v150 = int32(8577824)
+							v150 = int32(8577806)
 						} else {
 							if v141&int32(4) != 0 {
-								v148 = int32(8635969)
+								v148 = int32(8635951)
 							} else {
-								v148 = int32(8634795)
+								v148 = int32(8634777)
 							}
 							v150 = v148
 						}
@@ -2799,7 +2799,7 @@ func F__ZN5log_t16resize_write_bufEPKhm(m *base.Module, l0 int32, l1 int32) {
 				v57 = v44
 			}
 			v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746360, 0, 4)))
-			v62 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16877224), int32(8819868), v61, v34, v57, v35)
+			v62 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16877224), int32(8819850), v61, v34, v57, v35)
 			mBase = m.M
 			v63 = m.ExcPending
 			if v63 != 0 {
@@ -2819,7 +2819,7 @@ func F__ZN5log_t16resize_write_bufEPKhm(m *base.Module, l0 int32, l1 int32) {
 				if v62 == int32(0) {
 					return
 				} else {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733536), int32(8704678), int32(991))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733518), int32(8704660), int32(991))
 					mBase = m.M
 					v70 = m.ExcPending
 					if v70 != 0 {
@@ -2860,7 +2860,7 @@ func F__ZN5log_t16resize_write_bufEPKhm(m *base.Module, l0 int32, l1 int32) {
 			v57 = v44
 		}
 		v61 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746360, 0, 4)))
-		v62 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16877224), int32(8819868), v61, v34, v57, v35)
+		v62 = F__Z18os_file_write_funcRK9IORequestPKciPKvym(m, int32(16877224), int32(8819850), v61, v34, v57, v35)
 		mBase = m.M
 		v63 = m.ExcPending
 		if v63 != 0 {
@@ -2880,7 +2880,7 @@ func F__ZN5log_t16resize_write_bufEPKhm(m *base.Module, l0 int32, l1 int32) {
 			if v62 == int32(0) {
 				return
 			} else {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733536), int32(8704678), int32(991))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733518), int32(8704660), int32(991))
 				mBase = m.M
 				v70 = m.ExcPending
 				if v70 != 0 {

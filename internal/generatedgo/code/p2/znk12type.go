@@ -197,25 +197,25 @@ func F__ZNK12Type_handler23Item_get_date_with_warnEP3THDP4ItemP13st_mysql_time11
 						v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 32, 4)))
 						if int32(0) <= v69 {
 							if v69 == int32(2) {
-								v76 = int32(8635969)
+								v76 = int32(8635951)
 							} else {
-								v76 = int32(8634795)
+								v76 = int32(8634777)
 							}
 							if v69 != 0 {
 								v78 = v76
 							} else {
-								v78 = int32(8623537)
+								v78 = int32(8623519)
 							}
 							v89 = v78
 						} else {
 							v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+556))
 							if v80&int32(24) != 0 {
-								v89 = int32(8577824)
+								v89 = int32(8577806)
 							} else {
 								if v80&int32(4) != 0 {
-									v87 = int32(8635969)
+									v87 = int32(8635951)
 								} else {
-									v87 = int32(8634795)
+									v87 = int32(8634777)
 								}
 								v89 = v87
 							}
@@ -309,7 +309,7 @@ func F__ZNK12Type_handler26Key_part_spec_init_spatialEP13Key_part_specRK17Column
 	v4 = m.G0
 	v6 = v4 - int32(16)
 	m.G0 = v6
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8721220)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(8721202)
 	F_my_error(m, int32(1210), int32(0), v6)
 	mBase = m.M
 	v15 = m.ExcPending
@@ -422,9 +422,9 @@ func F__ZNK12Type_handler27create_item_method_or_errorEP3THDNS_20object_method_t
 				return int32(0)
 			} else {
 				if l2 != 0 {
-					v43 = int32(8775622)
+					v43 = int32(8775604)
 				} else {
-					v43 = int32(8752381)
+					v43 = int32(8752363)
 				}
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = v43
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v13 + int32(48)

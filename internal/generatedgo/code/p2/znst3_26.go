@@ -46,7 +46,7 @@ func F__ZNSt3__26__clocEv(m *base.Module) int32 {
 				v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27464520, 0, 4)))
 				return v33
 			} else {
-				v16 = F___newlocale(m, int32(8796641))
+				v16 = F___newlocale(m, int32(8796623))
 				mBase = m.M
 				v17 = m.ExcPending
 				if v17 != 0 {

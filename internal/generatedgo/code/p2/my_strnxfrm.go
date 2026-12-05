@@ -2261,7 +2261,7 @@ func F_my_strnxfrm_tis620(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 							base.MemoryCopy(m, v32, v32+int32(1), v87)
 						} else {
 						}
-						v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42*int32(20)+int32(15846592))), 4, 1))))
+						v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42*int32(20)+int32(15846608))), 4, 1))))
 						v94 = v54 + v91 - int32(8)
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+v21-int32(1))), 0, 1))) = uint8(v94)
 						v104 = v35
@@ -2281,7 +2281,7 @@ func F_my_strnxfrm_tis620(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 								base.MemoryCopy(m, v32, v32+int32(1), v87)
 							} else {
 							}
-							v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42*int32(20)+int32(15846592))), 4, 1))))
+							v91 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42*int32(20)+int32(15846608))), 4, 1))))
 							v94 = v54 + v91 - int32(8)
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+v21-int32(1))), 0, 1))) = uint8(v94)
 							v104 = v35

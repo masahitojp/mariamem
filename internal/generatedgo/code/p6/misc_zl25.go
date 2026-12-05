@@ -114,7 +114,7 @@ func F__ZL25dict_sys_tables_rec_checkPKh(m *base.Module, l0 int32) int32 {
 	m.G0 = v6
 	v11 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0-int32(4))), 0, 2))))
 	if v11&int32(65031) != int32(5120) {
-		v104 = int32(8661565)
+		v104 = int32(8661547)
 		m.G0 = v6 + int32(16)
 		return v104
 	} else {
@@ -124,7 +124,7 @@ func F__ZL25dict_sys_tables_rec_checkPKh(m *base.Module, l0 int32) int32 {
 		if v22 != 0 {
 			return int32(0)
 		} else {
-			v23 = int32(8737142)
+			v23 = int32(8737124)
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 12, 4)))
 			if base.Ui32(v24+int32(1)) < base.Ui32(int32(2)) {
 				v104 = v23
@@ -229,7 +229,7 @@ func F__ZL25dict_sys_tables_rec_checkPKh(m *base.Module, l0 int32) int32 {
 																				} else {
 																					v100 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+12))
 																					if v100 != int32(4) {
-																						v103 = int32(8737142)
+																						v103 = int32(8737124)
 																					} else {
 																						v103 = int32(0)
 																					}
@@ -715,7 +715,7 @@ L2:
 	;
 	v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 16, 4))) = v20
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v14+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v14+int32(16))
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
@@ -1016,11 +1016,11 @@ L44:
 	}
 L45:
 	;
-	v168 = int32(8779283)
+	v168 = int32(8779265)
 	goto L40
 L46:
 	;
-	v168 = int32(8779283)
+	v168 = int32(8779265)
 	goto L40
 L47:
 	;
@@ -1392,11 +1392,11 @@ L105:
 	}
 L106:
 	;
-	v321 = int32(8678857)
+	v321 = int32(8678839)
 	goto L108
 L107:
 	;
-	v321 = int32(8699523)
+	v321 = int32(8699505)
 	goto L108
 L108:
 	;
@@ -1493,11 +1493,11 @@ L121:
 	}
 L122:
 	;
-	v349 = int32(8641985)
+	v349 = int32(8641967)
 	goto L124
 L123:
 	;
-	v349 = int32(8572283)
+	v349 = int32(8572265)
 	goto L124
 L124:
 	;
@@ -1973,7 +1973,7 @@ func F__ZL25innodb_monitor_set_optionPK14monitor_info_t12mon_option_t(m *base.Mo
 			v212 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(base.Ui32(v14)>>(uint(int32(3))%32))&int32(536870908), int32(27569456), 4)))))
 			if int32(base.Ui32(v212)>>(uint(v14)%32))&int32(1) != 0 {
 				if int32(196) <= v14 {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8739486), int32(8703740), int32(1080))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8739468), int32(8703722), int32(1080))
 					mBase = m.M
 					v222 = m.ExcPending
 					if v222 != 0 {
@@ -1997,7 +1997,7 @@ func F__ZL25innodb_monitor_set_optionPK14monitor_info_t12mon_option_t(m *base.Mo
 				} else {
 					v225 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14*int32(24))), 18634736, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v205)), 0, 4))) = v225
-					F__Z17sql_print_warningPKcz(m, int32(8828057), v205)
+					F__Z17sql_print_warningPKcz(m, int32(8828039), v205)
 					mBase = m.M
 					v229 = m.ExcPending
 					if v229 != 0 {
@@ -2082,7 +2082,7 @@ func F__ZL25innodb_monitor_set_optionPK14monitor_info_t12mon_option_t(m *base.Mo
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8890033), int32(8706166), int32(18265))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8890015), int32(8706148), int32(18265))
 		mBase = m.M
 		v266 = m.ExcPending
 		if v266 != 0 {

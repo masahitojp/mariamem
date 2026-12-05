@@ -50,7 +50,7 @@ func F__Z29os_file_delete_if_exists_funcPKcPb(m *base.Module, l0 int32, l1 int32
 			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 			if v14 != int32(44) {
 				v23 = int32(0)
-				v27 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, l0, int32(8620905), v23, v23)
+				v27 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, l0, int32(8620887), v23, v23)
 				mBase = m.M
 				v28 = m.ExcPending
 				if v28 != 0 {

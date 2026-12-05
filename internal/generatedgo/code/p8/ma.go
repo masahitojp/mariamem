@@ -851,11 +851,11 @@ func F__ma_check_print_warning(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	m.G0 = v7
 	v9 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 100858, 1))))
 	v11 = v9 + int32(1)
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[253]))) = uint8(v11)
-	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[303])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[303]))) = v13 | int32(4)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[252]))) = uint8(v11)
+	v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[302])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[302]))) = v13 | int32(4)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-	F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006032), l1, l2)
+	F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006048), l1, l2)
 	mBase = m.M
 	v20 = m.ExcPending
 	if v20 != 0 {
@@ -4078,7 +4078,7 @@ func F__ma_get_status(m *base.Module, l0 int32, l1 int32) int32 {
 	v8 = int32(64)
 	v12 = int32(48)
 	v14 = int32(32)
-	v13, v13__h, v15, v15__h = base.Simd_p_fx1014(m, v7, l0)
+	v13, v13__h, v15, v15__h = base.Simd_p_fx1013(m, v7, l0)
 	v16 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 24, 8)))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1113, 1))) = uint8(v2)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = l0 + int32(24)
@@ -10120,7 +10120,7 @@ L35:
 	goto L37
 L36:
 	;
-	v111 = int32(8953159)
+	v111 = int32(8953178)
 	goto L37
 L37:
 	;
@@ -11519,7 +11519,7 @@ func F_ma_checkpoint_execute(m *base.Module) int32 {
 			for {
 				v12 = F___pthread_cond_timedwait(m, int32(27396392), int32(27396360), int32(0))
 				mBase = m.M
-				v14 = *(*int32)(unsafe.Add(mBase, _consts[274]))
+				v14 = *(*int32)(unsafe.Add(mBase, _consts[273]))
 				if v14 != 0 {
 					continue
 				} else {
@@ -11529,7 +11529,7 @@ func F_ma_checkpoint_execute(m *base.Module) int32 {
 			}
 		} else {
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[274])) = int32(3)
+		*(*int32)(unsafe.Add(mBase, _consts[273])) = int32(3)
 		v20 = F___pthread_mutex_unlock(m, int32(27396360))
 		mBase = m.M
 		v21 = F_really_execute_checkpoint(m)

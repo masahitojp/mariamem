@@ -263,12 +263,12 @@ func F__ZNK15Field_varstring12sql_rpl_typeEP6String(m *base.Module, l0 int32, l1
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 4, 4))) = v52
 					if v48 != 0 {
-						v57 = int32(8536232)
+						v57 = int32(8536214)
 					} else {
 						v57 = int32(8412709)
 					}
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v57
-					v60 = m.T0[v45].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v43, v42, v41, int32(8868707), v12)
+					v60 = m.T0[v45].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v43, v42, v41, int32(8868689), v12)
 					mBase = m.M
 					v61 = m.ExcPending
 					if v61 != 0 {

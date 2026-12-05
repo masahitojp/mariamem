@@ -780,7 +780,7 @@ L46:
 	}
 L47:
 	;
-	v172 = *(*int32)(unsafe.Add(mBase, _consts[997]))
+	v172 = *(*int32)(unsafe.Add(mBase, _consts[998]))
 	if v150 != 0 {
 		goto L48
 	} else {
@@ -3029,7 +3029,7 @@ L35:
 	goto L34
 L36:
 	;
-	v187 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
+	v187 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
 	if v187 == int32(0) {
 		goto L54
 	} else {
@@ -3266,7 +3266,7 @@ L78:
 	goto L77
 L79:
 	;
-	v271 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
+	v271 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
 	if v271 == int32(0) {
 		goto L87
 	} else {
@@ -3465,7 +3465,7 @@ L106:
 	goto L103
 L107:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1257])) = v365
+	*(*int32)(unsafe.Add(mBase, _consts[1258])) = v365
 	v368 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v314))))
 	v369 = v368
 	goto L109
@@ -3475,7 +3475,7 @@ L108:
 	goto L109
 L109:
 	;
-	v371 = *(*int32)(unsafe.Add(mBase, _consts[1255]))
+	v371 = *(*int32)(unsafe.Add(mBase, _consts[1256]))
 	v375 = base.B2i32(v371 == v369)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v369)), 12, 1))) = uint8(v375)
 	if v371 == v369 {
@@ -3488,7 +3488,7 @@ L110:
 	v487 = int32(27618800)
 	v489 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618800, 0, 4)))
 	v490 = int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[1258])) = v489 + v490
+	*(*int32)(unsafe.Add(mBase, _consts[1259])) = v489 + v490
 	v495 = v317
 	v499 = v490
 	goto L101
@@ -3868,7 +3868,7 @@ L174:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+8)) = v72
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+4)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = l0
-	F__Z15sql_print_errorPKcz(m, int32(8852921), v15)
+	F__Z15sql_print_errorPKcz(m, int32(8852903), v15)
 	mBase = m.M
 	v540 = m.ExcPending
 	if v540 != 0 {

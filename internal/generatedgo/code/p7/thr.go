@@ -93,7 +93,7 @@ func F_thr_lock_init(m *base.Module, l0 int32) {
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(0)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v54
 	}
-	*(*int32)(unsafe.Add(mBase, _consts[172])) = l0
+	*(*int32)(unsafe.Add(mBase, _consts[170])) = l0
 	v70 = F___pthread_mutex_unlock(m, int32(18968632))
 	mBase = m.M
 	return

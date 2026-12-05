@@ -2059,7 +2059,7 @@ func F_wolfSSL_X509_STORE_set_default_paths(m *base.Module, l0 int32) int32 {
 	_ = v22
 	var v24 int32
 	_ = v24
-	v5 = F_getenv(m, int32(8779631))
+	v5 = F_getenv(m, int32(8779613))
 	v8 = m.ExcPending
 	if v8 != 0 {
 		return int32(0)
@@ -2069,7 +2069,7 @@ func F_wolfSSL_X509_STORE_set_default_paths(m *base.Module, l0 int32) int32 {
 		if v11 != 0 {
 			return int32(0)
 		} else {
-			v14 = F_getenv(m, int32(8742504))
+			v14 = F_getenv(m, int32(8742486))
 			v15 = m.ExcPending
 			if v15 != 0 {
 				return int32(0)
@@ -2285,7 +2285,7 @@ func F_wolfSSL_X509_cmp_current_time(m *base.Module, l0 int32) int32 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 0, 4))) = int32(61)
 						v38 = int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 40, 4))) = int32(15921811)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25)), 40, 4))) = int32(15921827)
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v25))+32)) = int64(0)
 						v38 = v25
 					}
@@ -3398,7 +3398,7 @@ func F_wolfSSL_X509_verify(m *base.Module, l0 int32, l1 int32) int32 {
 						v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 4)))
 						v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 20, 4)))
 						v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+12))
-						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20<<(uint(int32(2))%32)+int32(15930868))), 0, 4)))
+						v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20<<(uint(int32(2))%32)+int32(15930884))), 0, 4)))
 						v32 = F_CheckCertSignaturePubKey(m, v15, v23, v24, v25, v26, v31)
 						mBase = m.M
 						v35 = m.ExcPending
@@ -3439,10 +3439,10 @@ func F_wolfSSL_X509_verify_cert_error_string(m *base.Module, l0 int32) int32 {
 				v54 = v37
 			} else {
 				if v24 == int32(0) {
-					v54 = int32(8579771)
+					v54 = int32(8579753)
 				} else {
 					if base.Ui32(v24) <= base.Ui32(int32(-518)) {
-						v54 = int32(8535001)
+						v54 = int32(8534983)
 					} else {
 						v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 						v54 = v51
@@ -3458,10 +3458,10 @@ func F_wolfSSL_X509_verify_cert_error_string(m *base.Module, l0 int32) int32 {
 					v54 = v37
 				} else {
 					if v24 == int32(0) {
-						v54 = int32(8579771)
+						v54 = int32(8579753)
 					} else {
 						if base.Ui32(v24) <= base.Ui32(int32(-518)) {
-							v54 = int32(8535001)
+							v54 = int32(8534983)
 						} else {
 							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 							v54 = v51
@@ -3481,10 +3481,10 @@ func F_wolfSSL_X509_verify_cert_error_string(m *base.Module, l0 int32) int32 {
 			v54 = v37
 		} else {
 			if v24 == int32(0) {
-				v54 = int32(8579771)
+				v54 = int32(8579753)
 			} else {
 				if base.Ui32(v24) <= base.Ui32(int32(-518)) {
-					v54 = int32(8535001)
+					v54 = int32(8534983)
 				} else {
 					v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24<<(uint(int32(2))%32)+int32(18526400))), 0, 4)))
 					v54 = v51

@@ -957,7 +957,7 @@ func F__ZN21Item_func_char_lengthD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -987,7 +987,7 @@ func F__ZN21Item_func_char_lengthD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -1532,7 +1532,7 @@ func F__ZN21Item_func_from_base64D0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -1562,7 +1562,7 @@ func F__ZN21Item_func_from_base64D0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -2299,7 +2299,7 @@ func F__ZN21Item_func_sec_to_time8get_dateEP3THDP13st_mysql_time11date_mode_t(m 
 						v131 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
 						v134 = v130 + v131*int32(24)
 						if base.Ui32(int32(839)) <= base.Ui32(v134) {
-							v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129<<(uint(int32(2))%32))), 16019728, 4)))
+							v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129<<(uint(int32(2))%32))), 16019744, 4)))
 							v151 = v139
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+24)) = v151
 							v153, v153__h = 0x34600000000, 0x3b0000003b
@@ -2314,7 +2314,7 @@ func F__ZN21Item_func_sec_to_time8get_dateEP3THDP13st_mysql_time11date_mode_t(m 
 								} else {
 									if v134 != int32(838) {
 									} else {
-										v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129<<(uint(int32(2))%32))), 16019728, 4)))
+										v148 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v129<<(uint(int32(2))%32))), 16019744, 4)))
 										v149 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+24))
 										if base.Ui32(v149) <= base.Ui32(v148) {
 										} else {
@@ -2342,9 +2342,9 @@ func F__ZN21Item_func_sec_to_time8get_dateEP3THDP13st_mysql_time11date_mode_t(m 
 					m.G0 = v172
 					v176 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v17))+12)))
 					if v176 != 0 {
-						v177 = int32(8864451)
+						v177 = int32(8864433)
 					} else {
-						v177 = int32(8953159)
+						v177 = int32(8953178)
 					}
 					v178 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v17))))
 					v179 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+8))
@@ -2675,7 +2675,7 @@ L14:
 	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v53)), 8, 4)))
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 4)))
 	v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v53))))
-	v86 = F__ZL17extract_date_timeP3THDP19st_date_time_formatPKcjP13st_mysql_time25enum_mysql_timestamp_typePS4_S4_16date_conv_mode_tPK9MY_LOCALEPK15charset_info_st(m, l1, v12+int32(184), v75, v76, l2, l4, int32(0), int32(8634795), v79&int32(58720256)|l3&int32(58720285), v45, v85)
+	v86 = F__ZL17extract_date_timeP3THDP19st_date_time_formatPKcjP13st_mysql_time25enum_mysql_timestamp_typePS4_S4_16date_conv_mode_tPK9MY_LOCALEPK15charset_info_st(m, l1, v12+int32(184), v75, v76, l2, l4, int32(0), int32(8634777), v79&int32(58720256)|l3&int32(58720285), v45, v85)
 	mBase = m.M
 	v87 = m.ExcPending
 	if v87 != 0 {
@@ -2971,7 +2971,7 @@ func F__ZN21Item_func_str_to_dateD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 					v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 					if v38 == int32(1) {
 						v41 = int32(0)
@@ -3001,7 +3001,7 @@ func F__ZN21Item_func_str_to_dateD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 				if v38 == int32(1) {
 					v41 = int32(0)
@@ -3054,7 +3054,7 @@ func F__ZN21Item_func_str_to_dateD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 				v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 				if v38 == int32(1) {
 					v41 = int32(0)
@@ -3084,7 +3084,7 @@ func F__ZN21Item_func_str_to_dateD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v38 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v38 == int32(1) {
 				v41 = int32(0)
@@ -3406,7 +3406,7 @@ func F__ZN21Item_func_xpath_countD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -3436,7 +3436,7 @@ func F__ZN21Item_func_xpath_countD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)

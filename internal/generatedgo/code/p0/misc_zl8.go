@@ -864,7 +864,7 @@ L2:
 	}
 L3:
 	;
-	v38 = F_fopen(m, v16+int32(368), int32(8537406))
+	v38 = F_fopen(m, v16+int32(368), int32(8537388))
 	mBase = m.M
 	v39 = m.ExcPending
 	if v39 != 0 {
@@ -1048,17 +1048,17 @@ L30:
 	}
 L31:
 	;
-	v110 = int32(8607945)
+	v110 = int32(8607927)
 	goto L33
 L32:
 	;
-	v110 = int32(8602461)
+	v110 = int32(8602443)
 	goto L33
 L33:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = v110
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+20)) = v16 + int32(368)
-	F__ZL15buf_load_status15status_severityPKcz(m, int32(1), int32(8891609), v16+int32(16))
+	F__ZL15buf_load_status15status_severityPKcz(m, int32(1), int32(8891591), v16+int32(16))
 	mBase = m.M
 	v120 = m.ExcPending
 	if v120 != 0 {
@@ -1084,7 +1084,7 @@ L35:
 L36:
 	;
 	v130 = int32(18772168)
-	*(*int32)(unsafe.Add(mBase, _consts[476])) = v130
+	*(*int32)(unsafe.Add(mBase, _consts[470])) = v130
 	v133 = v130
 	goto L38
 L37:
@@ -1128,7 +1128,7 @@ L43:
 	}
 L44:
 	;
-	v415 = *(*int32)(unsafe.Add(mBase, _consts[1083]))
+	v415 = *(*int32)(unsafe.Add(mBase, _consts[1079]))
 	if v415 != 0 {
 		goto L125
 	} else {
@@ -1306,7 +1306,7 @@ L67:
 L68:
 	;
 	v196 = int32(18772168)
-	*(*int32)(unsafe.Add(mBase, _consts[476])) = v196
+	*(*int32)(unsafe.Add(mBase, _consts[470])) = v196
 	v199 = v196
 	goto L70
 L69:
@@ -1413,7 +1413,7 @@ L86:
 	;
 	v262 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27744601, 0, 1))) = uint8(v262)
-	v265 = *(*int32)(unsafe.Add(mBase, _consts[1083]))
+	v265 = *(*int32)(unsafe.Add(mBase, _consts[1079]))
 	if v265 != 0 {
 		goto L46
 	} else {
@@ -1559,7 +1559,7 @@ L105:
 L106:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+112)) = v16 + int32(368)
-	F__ZL15buf_load_status15status_severityPKcz(m, int32(1), int32(8891228), v16+int32(112))
+	F__ZL15buf_load_status15status_severityPKcz(m, int32(1), int32(8891210), v16+int32(112))
 	mBase = m.M
 	v330 = m.ExcPending
 	if v330 != 0 {
@@ -1572,7 +1572,7 @@ L107:
 	goto L4
 L108:
 	;
-	v343 = *(*int32)(unsafe.Add(mBase, _consts[1083]))
+	v343 = *(*int32)(unsafe.Add(mBase, _consts[1079]))
 	if v343 == int32(0) {
 		v268 = v268 + int32(8)
 		v274 = v338
@@ -1618,7 +1618,7 @@ L116:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+36)) = v16 + int32(368)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+32)) = v16 + int32(208)
-	F__ZL15buf_load_status15status_severityPKcz(m, int32(0), int32(8865750), v16+int32(32))
+	F__ZL15buf_load_status15status_severityPKcz(m, int32(0), int32(8865732), v16+int32(32))
 	mBase = m.M
 	v368 = m.ExcPending
 	if v368 != 0 {
@@ -1665,7 +1665,7 @@ L123:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+132)) = v16 + int32(368)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+128)) = v16 + int32(208)
-	F__ZL15buf_load_status15status_severityPKcz(m, int32(0), int32(8871661), v16+int32(128))
+	F__ZL15buf_load_status15status_severityPKcz(m, int32(0), int32(8871643), v16+int32(128))
 	mBase = m.M
 	v411 = m.ExcPending
 	if v411 != 0 {
@@ -3240,7 +3240,7 @@ L385:
 	goto L382
 L386:
 	;
-	v1158 = *(*int32)(unsafe.Add(mBase, _consts[1083]))
+	v1158 = *(*int32)(unsafe.Add(mBase, _consts[1079]))
 	if v1158 == int32(0) {
 		goto L387
 	} else {
@@ -3519,7 +3519,7 @@ L427:
 	goto L4
 L428:
 	;
-	v1269 = *(*int32)(unsafe.Add(mBase, _consts[1083]))
+	v1269 = *(*int32)(unsafe.Add(mBase, _consts[1079]))
 	if v1269 == int32(0) {
 		v1164 = v1164 + int32(8)
 		v1166 = v1264
@@ -3624,7 +3624,7 @@ L443:
 L444:
 	;
 	v1319 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, _consts[1277])) = uint8(v1319)
+	*(*uint8)(unsafe.Add(mBase, _consts[1273])) = uint8(v1319)
 	goto L4
 L445:
 	;

@@ -162,7 +162,7 @@ func F_ToTraditionalInline_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 			v30 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+84)) = uint8(v30)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+68)) = v10 + int32(31)
-			v42 = F_GetASN_Items(m, int32(15940496), v22, int32(9), v30, l0, v10+int32(24), l2)
+			v42 = F_GetASN_Items(m, int32(15940512), v22, int32(9), v30, l0, v10+int32(24), l2)
 			mBase = m.M
 			v45 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+31)))
 			if base.Ui32(v30) < base.Ui32(v45) {
@@ -283,7 +283,7 @@ func F_ToTraditionalInline_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v100))+116)) = v136
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v100))+8)) = v136
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v100))+360)) = v100 + int32(14)
-										v159 = F_GetASN_Items(m, int32(15942400), v135, int32(15), int32(1), v84, v100+int32(8), v88)
+										v159 = F_GetASN_Items(m, int32(15942416), v135, int32(15), int32(1), v84, v100+int32(8), v88)
 										mBase = m.M
 										if v159 != 0 {
 											v180 = v159
@@ -301,7 +301,7 @@ func F_ToTraditionalInline_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 													if int32(base.Ui32(int32(75))>>(uint(v166)%32))&int32(1) == int32(0) {
 														v180 = v163
 													} else {
-														v177 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166+int32(15943116))), 0, 1))))
+														v177 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v166+int32(15943132))), 0, 1))))
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v90)))) = v177
 														v180 = int32(0)
 													}
@@ -353,7 +353,7 @@ func F_ToTraditionalInline_ex2(m *base.Module, l0 int32, l1 int32, l2 int32, l3 
 													if int32(base.Ui32(int32(75))>>(uint(v196)%32))&int32(1) == int32(0) {
 														v218 = v193
 													} else {
-														v207 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(15943124))), 0, 1))))
+														v207 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v196+int32(15943140))), 0, 1))))
 														*(*int32)(unsafe.Add(mBase, uint64(uint32(v92)))) = v207
 														v211 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v100))+14)))
 														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 0, 4))) = v211
@@ -561,7 +561,7 @@ func F_ToTraditional_ex(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				v42 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v22))+84)) = uint8(v42)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v22))+68)) = v22 + int32(31)
-				v54 = F_GetASN_Items(m, int32(15940496), v34, int32(9), v42, l0, v22+int32(24), l1)
+				v54 = F_GetASN_Items(m, int32(15940512), v34, int32(9), v42, l0, v22+int32(24), l1)
 				mBase = m.M
 				v57 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v22))+31)))
 				if base.Ui32(v42) < base.Ui32(v57) {

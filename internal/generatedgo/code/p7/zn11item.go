@@ -189,7 +189,7 @@ func F__ZN11Item_sum_sp11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 
 	v6 = m.G1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(372))), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[702]))) = v10 | int32(128)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[700]))) = v10 | int32(128)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	v20 = F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m, l0+int32(172), v9, l0+int32(74), v18, v19)
@@ -198,7 +198,7 @@ func F__ZN11Item_sum_sp11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 
 	if v23 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[702]))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[700]))) = v10
 		if v20 != 0 {
 			v32 = int32(0)
 			return v32
@@ -322,7 +322,7 @@ func F__ZN11Item_sum_sp7val_intEv(m *base.Module, l0 int32) int64 {
 	v6 = m.G1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(372))), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[702]))) = v10 | int32(128)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[700]))) = v10 | int32(128)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	v20 = F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m, l0+int32(172), v9, l0+int32(74), v18, v19)
@@ -331,7 +331,7 @@ func F__ZN11Item_sum_sp7val_intEv(m *base.Module, l0 int32) int64 {
 	if v23 != 0 {
 		return int64(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[702]))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[700]))) = v10
 		if v20 != 0 {
 			v31 = int64(0)
 			return v31

@@ -189,8 +189,8 @@ func F__ZN9Item_boolC2EP3THDPKcx(m *base.Module, l0 int32, l1 int32, l2 int32, l
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 16, 8))) = int64(957777707015)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+12)) = int32(18522012)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 88, 8))) = l3
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+80)) = int32(16267728)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16266852)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+80)) = int32(16267744)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16266868)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+52)) = l2
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = int32(5)
 	if l2 != 0 {
@@ -201,8 +201,8 @@ func F__ZN9Item_boolC2EP3THDPKcx(m *base.Module, l0 int32, l1 int32, l2 int32, l
 		v20 = int32(0)
 	}
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+56)) = v20
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+80)) = int32(16282016)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16281140)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+80)) = int32(16282032)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5)))) = int32(16281156)
 	return v5
 }
 func F__ZN9Item_cond14split_sum_funcEP3THD20Bounds_checked_arrayIP4ItemER4ListIS3_Ej(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) {

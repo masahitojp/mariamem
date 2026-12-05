@@ -323,14 +323,14 @@ func F__ZNK23Type_handler_int_result30make_const_item_for_comparisonEP3THDP4Item
 					v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+52))
 					v67 = F__ZN4ItemC2EP3THD(m, v19, l1)
 					mBase = m.M
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 80, 4))) = int32(16281048)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v67)))) = int32(16280172)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v67)), 80, 4))) = int32(16281064)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v67)))) = int32(16280188)
 					v72 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v67))+74)) = uint8(v72)
 					if v66 != 0 {
 						v75 = v66
 					} else {
-						v75 = int32(8761110)
+						v75 = int32(8761092)
 					}
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v67))+52)) = v75
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v67))+4)) = int32(0)
@@ -373,8 +373,8 @@ func F__ZNK23Type_handler_int_result30make_const_item_for_comparisonEP3THDP4Item
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 16, 8))) = int64(957777707015)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+12)) = int32(18522012)
 					*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 88, 8))) = v10
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+80)) = int32(16267728)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42)))) = int32(16266852)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+80)) = int32(16267744)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42)))) = int32(16266868)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+52)) = v41
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+4)) = v40
 					if v41 == int32(0) {
@@ -1221,7 +1221,7 @@ func F__ZNK23Type_handler_int_result39Item_func_hybrid_field_type_val_decimalEP2
 				v541 = v540
 			}
 			if v541&int32(30) != 0 {
-				v546 = F__Z25decimal_operation_resultsiPKcS0_(m, v541, int32(8953159), int32(8763149))
+				v546 = F__Z25decimal_operation_resultsiPKcS0_(m, v541, int32(8953178), int32(8763131))
 				mBase = m.M
 				v547 = m.ExcPending
 				if v547 != 0 {

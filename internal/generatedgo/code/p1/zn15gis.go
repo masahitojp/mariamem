@@ -284,7 +284,7 @@ L23:
 	goto L1
 L24:
 	;
-	F__ZN15Gis_read_stream13set_error_msgEPKc(m, l1, int32(8767753))
+	F__ZN15Gis_read_stream13set_error_msgEPKc(m, l1, int32(8767735))
 	mBase = m.M
 	v117 = m.ExcPending
 	if v117 != 0 {

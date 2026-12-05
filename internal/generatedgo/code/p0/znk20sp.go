@@ -22,5 +22,5 @@ func F__ZNK20Sp_handler_procedure22empty_body_lex_cstringEy(m *base.Module, l0 i
 	return
 }
 func F__ZNK20Sp_handler_procedure32show_create_routine_col1_captionEv(m *base.Module, l0 int32) int32 {
-	return int32(8629790)
+	return int32(8629772)
 }

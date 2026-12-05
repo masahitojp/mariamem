@@ -43,7 +43,7 @@ func F_WOLFSSL_ERROR_LINE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	mBase = m.M
 	if v13 != 0 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = l0
-		v22 = F_snprintf(m, v8+int32(48), int32(80), int32(8697260), v8+int32(32))
+		v22 = F_snprintf(m, v8+int32(48), int32(80), int32(8697242), v8+int32(32))
 		mBase = m.M
 		v23 = m.ExcPending
 		if v23 != 0 {
@@ -79,7 +79,7 @@ func F_WOLFSSL_ERROR_LINE(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = l0
-			v52 = F_snprintf(m, v8+int32(48), int32(80), int32(8697260), v8)
+			v52 = F_snprintf(m, v8+int32(48), int32(80), int32(8697242), v8)
 			mBase = m.M
 			v53 = m.ExcPending
 			if v53 != 0 {

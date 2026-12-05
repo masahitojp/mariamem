@@ -251,7 +251,7 @@ L13:
 	}
 L14:
 	;
-	v67 = int32(8913733)
+	v67 = int32(8913715)
 	goto L17
 L15:
 	;
@@ -410,7 +410,7 @@ L40:
 	}
 L41:
 	;
-	v151 = *(*int32)(unsafe.Add(mBase, _consts[673]))
+	v151 = *(*int32)(unsafe.Add(mBase, _consts[672]))
 	v152 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l4))))
 	v157 = F_strlen(m, v11)
 	mBase = m.M

@@ -765,8 +765,8 @@ L67:
 	v251 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1184))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 40, 8))) = v173
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+32)) = v251 + int32(1)
-	v257 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965744, 0, 4)))
-	F_my_fprintf(m, v257, int32(8933547), v21+int32(32))
+	v257 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8965760, 0, 4)))
+	F_my_fprintf(m, v257, int32(8933529), v21+int32(32))
 	mBase = m.M
 	v262 = m.ExcPending
 	if v262 != 0 {
@@ -1404,8 +1404,8 @@ func F_thr_timer_settime(m *base.Module, l0 int32, l1 int64) {
 		if v48 == int32(0) {
 			v86 = int32(2)
 			if v86 != 0 {
-				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-				v92 = F_fwrite(m, int32(8936902), int32(33), int32(1), v91)
+				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+				v92 = F_fwrite(m, int32(8936921), int32(33), int32(1), v91)
 				mBase = m.M
 				v93 = m.ExcPending
 				if v93 != 0 {
@@ -1505,8 +1505,8 @@ func F_thr_timer_settime(m *base.Module, l0 int32, l1 int64) {
 				if v62 == int32(0) {
 					v86 = int32(1)
 					if v86 != 0 {
-						v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-						v92 = F_fwrite(m, int32(8936902), int32(33), int32(1), v91)
+						v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+						v92 = F_fwrite(m, int32(8936921), int32(33), int32(1), v91)
 						mBase = m.M
 						v93 = m.ExcPending
 						if v93 != 0 {
@@ -1613,8 +1613,8 @@ func F_thr_timer_settime(m *base.Module, l0 int32, l1 int64) {
 					} else {
 						v86 = int32(0)
 						if v86 != 0 {
-							v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-							v92 = F_fwrite(m, int32(8936902), int32(33), int32(1), v91)
+							v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+							v92 = F_fwrite(m, int32(8936921), int32(33), int32(1), v91)
 							mBase = m.M
 							v93 = m.ExcPending
 							if v93 != 0 {
@@ -1717,8 +1717,8 @@ func F_thr_timer_settime(m *base.Module, l0 int32, l1 int64) {
 		} else {
 			v86 = int32(0)
 			if v86 != 0 {
-				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-				v92 = F_fwrite(m, int32(8936902), int32(33), int32(1), v91)
+				v91 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+				v92 = F_fwrite(m, int32(8936921), int32(33), int32(1), v91)
 				mBase = m.M
 				v93 = m.ExcPending
 				if v93 != 0 {

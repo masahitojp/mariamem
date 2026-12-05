@@ -1037,7 +1037,7 @@ L13:
 L14:
 	;
 	v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+44))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 84, 4))) = int32(8724927)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 84, 4))) = int32(8724909)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+80)) = v45
 	F_my_error(m, int32(1471), int32(0), v19+int32(80))
 	mBase = m.M
@@ -1356,7 +1356,7 @@ L57:
 	goto L52
 L58:
 	;
-	v225 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[784])))
+	v225 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[785])))
 	if v225 == int32(0) {
 		goto L19
 	} else {
@@ -1381,7 +1381,7 @@ L60:
 L61:
 	;
 	v510 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+44))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4))) = int32(8724927)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 4, 4))) = int32(8724909)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = v510
 	F_my_error(m, int32(1471), int32(0), v19)
 	mBase = m.M

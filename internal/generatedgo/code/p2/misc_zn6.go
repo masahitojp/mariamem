@@ -179,8 +179,8 @@ func F__ZN6LOGGER17general_log_writeEP3THD19enum_server_commandPKcm(m *base.Modu
 	v22 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))))
 	v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(28))), 0, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(24))), 0, 4))) = int32(8717027)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(16))), 0, 4))) = int32(8717148)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(24))), 0, 4))) = int32(8717009)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(16))), 0, 4))) = int32(8717130)
 	if v23 != 0 {
 		goto L1
 	} else {
@@ -192,13 +192,13 @@ L1:
 	goto L3
 L2:
 	;
-	v39 = int32(8953159)
+	v39 = int32(8953178)
 	goto L3
 L3:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15+int32(20))), 0, 4))) = v39
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4))) = int32(8928151)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(8717149)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 8, 4))) = int32(8928133)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(8717131)
 	if v22 != 0 {
 		goto L4
 	} else {
@@ -210,7 +210,7 @@ L4:
 	goto L6
 L5:
 	;
-	v46 = int32(8953159)
+	v46 = int32(8953178)
 	goto L6
 L6:
 	;
@@ -226,7 +226,7 @@ L7:
 	goto L9
 L8:
 	;
-	v49 = int32(8953159)
+	v49 = int32(8953178)
 	goto L9
 L9:
 	;
@@ -243,7 +243,7 @@ L10:
 	goto L12
 L11:
 	;
-	v57 = int32(8953159)
+	v57 = int32(8953178)
 	goto L12
 L12:
 	;
@@ -1208,10 +1208,10 @@ L38:
 	v103 = int32(30812)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 0, 2))) = uint16(v103)
 	v105 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v82)))))
-	v108 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105&int32(15))), 9692512, 1))))
+	v108 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v105&int32(15))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 3, 1))) = uint8(v108)
 	v110 = int32(4)
-	v112 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v105)>>(uint(v110)%32)))), 9692512, 1))))
+	v112 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(int32(base.Ui32(v105)>>(uint(v110)%32)))), 9692528, 1))))
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v83))+2)) = uint8(v112)
 	v117 = v83 + v110
 	goto L34

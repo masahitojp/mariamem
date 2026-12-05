@@ -948,8 +948,8 @@ func F__ZN11Query_cache16lock_and_suspendEv(m *base.Module) {
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v11
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 16, 4))) = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 28, 4))) = int32(691)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+24)) = int32(8705257)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+20)) = int32(8800898)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+24)) = int32(8705239)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+20)) = int32(8800880)
 	v24 = v6 + int32(8)
 	if v11 != 0 {
 		v25 = int32(18550156)
@@ -963,21 +963,21 @@ func F__ZN11Query_cache16lock_and_suspendEv(m *base.Module) {
 		if v24 != 0 {
 			v33 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 7168, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4))) = v33
-			v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+uint64(_consts[871])))
+			v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+uint64(_consts[870])))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4))) = v35
 		} else {
 		}
 		v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550156, 0, 4)))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 7168, 4))) = v37
 		v39 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18550156, 4, 4)))
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+uint64(_consts[871]))) = v39
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v32))+uint64(_consts[870]))) = v39
 	} else {
 	}
 	v42 = F___pthread_mutex_lock(m, int32(27407508))
 	mBase = m.M
 	v43 = int32(27407496)
 	v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407496, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[945])) = v45 + int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[944])) = v45 + int32(1)
 	for {
 		v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407500, 0, 4)))
 		if v53 != 0 {
@@ -989,7 +989,7 @@ func F__ZN11Query_cache16lock_and_suspendEv(m *base.Module) {
 		}
 		break
 	}
-	*(*int32)(unsafe.Add(mBase, _consts[946])) = int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[945])) = int32(1)
 	v61 = int32(27407444)
 	v63 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407444, 0, 4)))
 	if v63 == int32(0) {
@@ -1032,7 +1032,7 @@ func F__ZN11Query_cache16lock_and_suspendEv(m *base.Module) {
 			v105 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100)), 7168, 4))) = v105
 			v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 4, 4)))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v100))+uint64(_consts[871]))) = v107
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v100))+uint64(_consts[870]))) = v107
 		} else {
 		}
 	} else {
@@ -1219,7 +1219,7 @@ L11:
 	goto L6
 L12:
 	;
-	v96 = *(*int32)(unsafe.Add(mBase, _consts[952]))
+	v96 = *(*int32)(unsafe.Add(mBase, _consts[951]))
 	F__ZN11Query_cache19free_query_internalEP17Query_cache_block(m, int32(27407404), v96)
 	mBase = m.M
 	v98 = m.ExcPending
@@ -1373,7 +1373,7 @@ L36:
 	goto L25
 L37:
 	;
-	v100 = *(*int32)(unsafe.Add(mBase, _consts[952]))
+	v100 = *(*int32)(unsafe.Add(mBase, _consts[951]))
 	if v100 != 0 {
 		v19 = v100
 		goto L10
@@ -1388,7 +1388,7 @@ L39:
 	v133 = int32(27407496)
 	v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27407496, 0, 4)))
 	v137 = v135 - int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[945])) = v137
+	*(*int32)(unsafe.Add(mBase, _consts[944])) = v137
 	if v137 != 0 {
 		goto L49
 	} else {
@@ -1444,7 +1444,7 @@ L49:
 	goto L3
 L50:
 	;
-	v140 = *(*int32)(unsafe.Add(mBase, _consts[950]))
+	v140 = *(*int32)(unsafe.Add(mBase, _consts[949]))
 	if v140 != int32(1) {
 		goto L49
 	} else {
@@ -1462,6 +1462,6 @@ L51:
 	}
 L52:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[950])) = int32(2)
+	*(*int32)(unsafe.Add(mBase, _consts[949])) = int32(2)
 	goto L49
 }

@@ -1059,7 +1059,7 @@ func F__ZN20Item_func_json_value18fix_length_and_decEP3THD(m *base.Module, l0 in
 	var v54 int32
 	_ = v54
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 400, 4))) = int32(10)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+396)) = int32(8616729)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+396)) = int32(8616711)
 	v9 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
 	v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 12, 8)))
@@ -1826,7 +1826,7 @@ L25:
 	}
 L26:
 	;
-	v96 = F__ZN6String6appendEPKcm(m, l1, int32(8609210), int32(4))
+	v96 = F__ZN6String6appendEPKcm(m, l1, int32(8609192), int32(4))
 	mBase = m.M
 	v97 = m.ExcPending
 	if v97 != 0 {
@@ -1839,7 +1839,7 @@ L27:
 	goto L28
 L28:
 	;
-	v100 = F__ZN6String6appendEPKcm(m, l1, int32(8609211), int32(3))
+	v100 = F__ZN6String6appendEPKcm(m, l1, int32(8609193), int32(3))
 	mBase = m.M
 	v101 = m.ExcPending
 	if v101 != 0 {
@@ -1855,7 +1855,7 @@ L30:
 	goto L22
 L31:
 	;
-	v105 = F__ZN6String6appendEPKcm(m, l1, int32(8749592), int32(3))
+	v105 = F__ZN6String6appendEPKcm(m, l1, int32(8749574), int32(3))
 	mBase = m.M
 	v106 = m.ExcPending
 	if v106 != 0 {

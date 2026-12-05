@@ -1142,7 +1142,7 @@ L44:
 	;
 	v167 = F__ZN4ItemC2EP3THD(m, v157, l1)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 0, 4))) = int32(16256544)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 0, 4))) = int32(16256560)
 	v170 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167)), 68, 2))))
 	v172 = v170 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v167))+68)) = uint16(v172)
@@ -1588,7 +1588,7 @@ func F__ZNK24Type_handler_time_common14make_in_vectorEP3THDPK12Item_func_inj(m *
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16242420)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16242436)
 				return v8
 			}
 		} else {

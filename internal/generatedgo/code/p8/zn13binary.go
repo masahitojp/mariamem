@@ -309,7 +309,7 @@ func F__ZN13Binary_string9qs_appendEy(m *base.Module, l0 int32, l1 int64) {
 			for {
 				v47 = v42 - int32(1)
 				v49 = base.I64_div_u_s(v39, int64(10))
-				v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v39+v49*int64(4294967286)))), 9692512, 1))))
+				v54 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v39+v49*int64(4294967286)))), 9692528, 1))))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 0, 1))) = uint8(v54)
 				if base.Ui64(int64(21474836479)) < base.Ui64(v39) {
 					v39 = v49
@@ -330,7 +330,7 @@ func F__ZN13Binary_string9qs_appendEy(m *base.Module, l0 int32, l1 int64) {
 				for {
 					v76 = v71 - int32(1)
 					v78 = base.I32_div_u_s(v70, int32(10))
-					v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v78*int32(246)+v70)&int32(255))), 9692512, 1))))
+					v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v78*int32(246)+v70)&int32(255))), 9692528, 1))))
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 1))) = uint8(v84)
 					if base.Ui32(int32(9)) < base.Ui32(v70) {
 						v70 = v78
@@ -351,7 +351,7 @@ func F__ZN13Binary_string9qs_appendEy(m *base.Module, l0 int32, l1 int64) {
 			for {
 				v76 = v71 - int32(1)
 				v78 = base.I32_div_u_s(v70, int32(10))
-				v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v78*int32(246)+v70)&int32(255))), 9692512, 1))))
+				v84 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v78*int32(246)+v70)&int32(255))), 9692528, 1))))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v76)), 0, 1))) = uint8(v84)
 				if base.Ui32(int32(9)) < base.Ui32(v70) {
 					v70 = v78

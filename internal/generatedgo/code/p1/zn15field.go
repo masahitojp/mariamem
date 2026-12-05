@@ -210,7 +210,7 @@ func F__ZN15Field_timestamp5storeEPKcmPK15charset_info_st(m *base.Module, l0 int
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 572, 4))) = l3
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+568)) = l2
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+564)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+48)) = int32(16060364)
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v24 != 0 {
 		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 4)))
@@ -386,7 +386,7 @@ func F__ZN15Field_timestamp5storeEd(m *base.Module, l0 int32, l1 float64) int32 
 	m.G0 = v8
 	base.MemoryFill(m, v8+int32(40), int32(0), int32(516))
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 560, 8))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = int32(16060452)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+40)) = int32(16060468)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 12, 4)))
 	if v18 != 0 {
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 32, 4)))

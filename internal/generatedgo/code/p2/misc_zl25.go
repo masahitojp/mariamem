@@ -851,7 +851,7 @@ L6:
 	}
 L7:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8879203), int32(8706390), int32(1929))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8879185), int32(8706372), int32(1929))
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {
@@ -3380,7 +3380,7 @@ func F__ZL25row_ins_foreign_trx_printP5trx_t(m *base.Module, l0 int32) {
 					return
 				} else {
 					v77 = *(*int32)(unsafe.Add(mBase, _consts[1879]))
-					v78 = F_fwrite(m, int32(8947073), int32(14), int32(1), v77)
+					v78 = F_fwrite(m, int32(8947092), int32(14), int32(1), v77)
 					mBase = m.M
 					v79 = m.ExcPending
 					if v79 != 0 {
@@ -3454,7 +3454,7 @@ func F__ZL25row_ins_foreign_trx_printP5trx_t(m *base.Module, l0 int32) {
 				return
 			} else {
 				v77 = *(*int32)(unsafe.Add(mBase, _consts[1879]))
-				v78 = F_fwrite(m, int32(8947073), int32(14), int32(1), v77)
+				v78 = F_fwrite(m, int32(8947092), int32(14), int32(1), v77)
 				mBase = m.M
 				v79 = m.ExcPending
 				if v79 != 0 {
@@ -3522,7 +3522,7 @@ func F__ZL25row_merge_drop_index_dictP5trx_ty(m *base.Module, l0 int32, l1 int64
 	if v11 != 0 {
 		return
 	} else {
-		F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v10, int32(8665671), l1)
+		F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v10, int32(8665653), l1)
 		mBase = m.M
 		v14 = m.ExcPending
 		if v14 != 0 {
@@ -3545,7 +3545,7 @@ func F__ZL25row_merge_drop_index_dictP5trx_ty(m *base.Module, l0 int32, l1 int64
 					if v26 != 0 {
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 140, 4))) = int32(8919452)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 140, 4))) = int32(8919434)
 						v31 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v25, v8+int32(140))
 						mBase = m.M
 						v32 = m.ExcPending
@@ -3594,7 +3594,7 @@ func F__ZL25row_merge_drop_index_dictP5trx_ty(m *base.Module, l0 int32, l1 int64
 								if v43 != 0 {
 									return
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1428)) = int32(8953159)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1428)) = int32(8953178)
 									m.G0 = v8 + int32(144)
 									return
 								}
@@ -3602,7 +3602,7 @@ func F__ZL25row_merge_drop_index_dictP5trx_ty(m *base.Module, l0 int32, l1 int64
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1428)) = int32(8953159)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1428)) = int32(8953178)
 					m.G0 = v8 + int32(144)
 					return
 				}
@@ -3792,7 +3792,7 @@ func F__ZL25row_sel_store_mysql_fieldPhP14row_prebuilt_tPKhPK12dict_index_tPKtmP
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759360), int32(8704266), int32(3041))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759342), int32(8704248), int32(3041))
 	mBase = m.M
 	v283 = m.ExcPending
 	if v283 != 0 {
@@ -3996,7 +3996,7 @@ L30:
 	goto L28
 L31:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8789211), int32(8704266), int32(3037))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8789193), int32(8704248), int32(3037))
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {

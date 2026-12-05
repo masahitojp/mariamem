@@ -314,7 +314,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 						v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 						v41 = v39 + int32(360)
 						v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+						v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 						if v41 == int32(0) {
 							v57 = int32(-173)
 						} else {
@@ -333,7 +333,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 							v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 							v60 = v58 + int32(556)
 							v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-							v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+							v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 							if v60 == int32(0) {
 								v78 = int32(-173)
 							} else {
@@ -353,7 +353,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 								v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 								v81 = v79 + int32(672)
 								v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-								v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+								v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 								if v81 == int32(0) {
 									v106 = int32(-173)
 								} else {
@@ -378,7 +378,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 									v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 									v109 = v107 + int32(896)
 									v110 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-									v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+									v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 									if v109 == int32(0) {
 										v137 = int32(-173)
 									} else {
@@ -440,7 +440,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 					v39 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 					v41 = v39 + int32(360)
 					v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-					v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+					v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 					if v41 == int32(0) {
 						v57 = int32(-173)
 					} else {
@@ -459,7 +459,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 						v58 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 						v60 = v58 + int32(556)
 						v61 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-						v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+						v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 						if v60 == int32(0) {
 							v78 = int32(-173)
 						} else {
@@ -479,7 +479,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 							v79 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 							v81 = v79 + int32(672)
 							v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-							v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+							v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 							if v81 == int32(0) {
 								v106 = int32(-173)
 							} else {
@@ -504,7 +504,7 @@ func F_InitHandshakeHashes(m *base.Module, l0 int32) int32 {
 								v107 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 								v109 = v107 + int32(896)
 								v110 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
-								v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[83])))
+								v111 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[81])))
 								if v109 == int32(0) {
 									v137 = int32(-173)
 								} else {
@@ -2314,7 +2314,7 @@ func F_inflateInit2_(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v189
 	var v195 int32
 	_ = v195
-	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818096, 0, 1))))
+	v10 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8818078, 0, 1))))
 	if v10 == int32(49) {
 		if l0 == int32(0) {
 			return int32(-2)

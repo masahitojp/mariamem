@@ -1420,7 +1420,7 @@ func F__ZN10Item_param13save_in_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int3
 			v45 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 4, 4)))
 			v47 = v45 - int32(4)
 			if base.Ui32(v47) <= base.Ui32(int32(68)) {
-				v50 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 16063040, 1))))
+				v50 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 16063056, 1))))
 				v52 = v50
 			} else {
 				v52 = int32(0)
@@ -2217,7 +2217,7 @@ func F__ZN10Item_param5printEP6String15enum_query_type(m *base.Module, l0 int32,
 			return
 		}
 	case 5:
-		v18 = F__ZN6String6appendEPKcm(m, l1, int32(8629916), int32(6))
+		v18 = F__ZN6String6appendEPKcm(m, l1, int32(8629898), int32(6))
 		mBase = m.M
 		v19 = m.ExcPending
 		if v19 != 0 {
@@ -2387,7 +2387,7 @@ func F__ZN10Item_param8val_realEv(m *base.Module, l0 int32) float64 {
 					return float64(0)
 				} else {
 					*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 24, 8))) = v63
-					v66 = int32(8780385)
+					v66 = int32(8780367)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 32, 4))) = v66
 					v68 = int32(257)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 46, 2))) = uint16(v68)
@@ -2604,7 +2604,7 @@ func F__ZN10Item_paramD0Ev(m *base.Module, l0 int32) {
 						}
 					}
 				} else {
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 					v34 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 					if v34 == int32(1) {
 						v37 = int32(0)
@@ -2634,7 +2634,7 @@ func F__ZN10Item_paramD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 				v34 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 				if v34 == int32(1) {
 					v37 = int32(0)
@@ -2687,7 +2687,7 @@ func F__ZN10Item_paramD0Ev(m *base.Module, l0 int32) {
 					}
 				}
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 				v34 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 				if v34 == int32(1) {
 					v37 = int32(0)
@@ -2717,7 +2717,7 @@ func F__ZN10Item_paramD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v34 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v34 == int32(1) {
 				v37 = int32(0)

@@ -2518,7 +2518,7 @@ L90:
 	v372 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v365))))
 	v373 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v372)), 248, 8)))
 	v374 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v372))+232))
-	v377 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v374<<(uint(int32(2))%32))), 8965616, 4)))
+	v377 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v374<<(uint(int32(2))%32))), 8965632, 4)))
 	v378 = F_strlen(m, v377)
 	mBase = m.M
 	if base.Ui32(int32(2147483640)) <= base.Ui32(v378) {

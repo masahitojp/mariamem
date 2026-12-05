@@ -52,7 +52,7 @@ func F__ZN13sp_instr_hpop5printEP6String(m *base.Module, l0 int32, l1 int32) {
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(13))), 0, 1))) = uint8(v17)
 			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			base.MemoryCopy(m, v24+v25, int32(8920827), int32(6))
+			base.MemoryCopy(m, v24+v25, int32(8920809), int32(6))
 			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v28 + int32(5)
 			v31 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4))))
@@ -1533,7 +1533,7 @@ L105:
 L106:
 	;
 	v381 = v356
-	v382 = int32(8953159)
+	v382 = int32(8953178)
 	goto L105
 L107:
 	;
@@ -1767,7 +1767,7 @@ L138:
 	v434 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+236))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v429)), 4800, 4))) = v434
 	v436 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+228))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v429))+uint64(_consts[1330]))) = v436
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v429))+uint64(_consts[1326]))) = v436
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v429)), 4804, 4))) = v436
 	v439 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v158))+232))
 	if v434 != 0 {
@@ -1785,7 +1785,7 @@ L140:
 	goto L141
 L141:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v429))+uint64(_consts[1331]))) = v442
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v429))+uint64(_consts[1327]))) = v442
 	F__Z9lex_startP3THD(m, l1)
 	mBase = m.M
 	v445 = m.ExcPending
@@ -1848,7 +1848,7 @@ L145:
 	}
 L146:
 	;
-	v505 = int32(8953159)
+	v505 = int32(8953178)
 	goto L145
 L147:
 	;
@@ -1924,7 +1924,7 @@ L158:
 L159:
 	;
 	v516 = int32(0)
-	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1333]))) = uint8(v516)
+	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[1329]))) = uint8(v516)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v153))+224)) = v480
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[71]))) = v474
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[72]))) = v477

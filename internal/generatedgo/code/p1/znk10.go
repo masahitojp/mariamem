@@ -333,7 +333,7 @@ func F__ZNK10__cxxabiv119__pointer_type_info9can_catchEPKNS_16__shim_type_infoER
 	v11 = v9 + int32(-64)
 	m.G0 = v11
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	if v13 == int32(8960152) {
+	if v13 == int32(8960168) {
 		goto L2
 	} else {
 		goto L3
@@ -361,7 +361,7 @@ L4:
 L5:
 	;
 	v76 = int32(0)
-	v80 = F___dynamic_cast(m, l1, int32(8959668), int32(8959812), v76)
+	v80 = F___dynamic_cast(m, l1, int32(8959684), int32(8959828), v76)
 	mBase = m.M
 	v81 = m.ExcPending
 	if v81 != 0 {
@@ -388,7 +388,7 @@ L7:
 	}
 L8:
 	;
-	v25 = F___dynamic_cast(m, l1, int32(8959668), int32(8959764), int32(0))
+	v25 = F___dynamic_cast(m, l1, int32(8959684), int32(8959780), int32(0))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -563,14 +563,14 @@ L33:
 	goto L34
 L34:
 	;
-	if v101 == int32(8960100) {
+	if v101 == int32(8960116) {
 		goto L35
 	} else {
 		goto L36
 	}
 L35:
 	;
-	v111 = F___dynamic_cast(m, v102, int32(8959668), int32(8959860), int32(0))
+	v111 = F___dynamic_cast(m, v102, int32(8959684), int32(8959876), int32(0))
 	mBase = m.M
 	v112 = m.ExcPending
 	if v112 != 0 {
@@ -583,7 +583,7 @@ L36:
 	goto L37
 L37:
 	;
-	v118 = F___dynamic_cast(m, v100, int32(8959668), int32(8959812), int32(0))
+	v118 = F___dynamic_cast(m, v100, int32(8959684), int32(8959828), int32(0))
 	mBase = m.M
 	v119 = m.ExcPending
 	if v119 != 0 {
@@ -615,7 +615,7 @@ L41:
 	goto L42
 L42:
 	;
-	v185 = F___dynamic_cast(m, v100, int32(8959668), int32(8959912), int32(0))
+	v185 = F___dynamic_cast(m, v100, int32(8959684), int32(8959928), int32(0))
 	mBase = m.M
 	v186 = m.ExcPending
 	if v186 != 0 {
@@ -647,7 +647,7 @@ L46:
 	}
 L47:
 	;
-	v165 = F___dynamic_cast(m, v148, int32(8959668), int32(8959912), int32(0))
+	v165 = F___dynamic_cast(m, v148, int32(8959684), int32(8959928), int32(0))
 	mBase = m.M
 	v166 = m.ExcPending
 	if v166 != 0 {
@@ -657,7 +657,7 @@ L47:
 	}
 L48:
 	;
-	v138 = F___dynamic_cast(m, v125, int32(8959668), int32(8959812), int32(0))
+	v138 = F___dynamic_cast(m, v125, int32(8959684), int32(8959828), int32(0))
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -705,7 +705,7 @@ L52:
 	}
 L53:
 	;
-	v160 = F___dynamic_cast(m, v148, int32(8959668), int32(8959812), int32(0))
+	v160 = F___dynamic_cast(m, v148, int32(8959684), int32(8959828), int32(0))
 	mBase = m.M
 	v161 = m.ExcPending
 	if v161 != 0 {
@@ -767,7 +767,7 @@ L61:
 	goto L62
 L62:
 	;
-	v196 = F___dynamic_cast(m, v100, int32(8959668), int32(8959716), int32(0))
+	v196 = F___dynamic_cast(m, v100, int32(8959684), int32(8959732), int32(0))
 	mBase = m.M
 	v197 = m.ExcPending
 	if v197 != 0 {
@@ -799,7 +799,7 @@ L65:
 	}
 L66:
 	;
-	v203 = F___dynamic_cast(m, v102, int32(8959668), int32(8959716), int32(0))
+	v203 = F___dynamic_cast(m, v102, int32(8959684), int32(8959732), int32(0))
 	mBase = m.M
 	v204 = m.ExcPending
 	if v204 != 0 {

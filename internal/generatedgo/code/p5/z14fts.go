@@ -139,7 +139,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 						v59 = v49 + v51
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = l0
-					v63 = F__Z10rbt_createmPFiPKvS0_E(m, int32(4), int32(12402))
+					v63 = F__Z10rbt_createmPFiPKvS0_E(m, int32(4), int32(12403))
 					mBase = m.M
 					v64 = m.ExcPending
 					if v64 != 0 {
@@ -157,7 +157,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49+int32(36))), 0, 4))) = v50
 				v59 = v49 + v51
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 0, 4))) = l0
-				v63 = F__Z10rbt_createmPFiPKvS0_E(m, int32(4), int32(12402))
+				v63 = F__Z10rbt_createmPFiPKvS0_E(m, int32(4), int32(12403))
 				mBase = m.M
 				v64 = m.ExcPending
 				if v64 != 0 {
@@ -170,7 +170,7 @@ func F__Z14fts_trx_createP5trx_t(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8418857), int32(8702712), int32(2142))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8418857), int32(8702694), int32(2142))
 		mBase = m.M
 		v72 = m.ExcPending
 		if v72 != 0 {

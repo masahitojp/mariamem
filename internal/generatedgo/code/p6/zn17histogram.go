@@ -724,7 +724,7 @@ func F__ZN17Histogram_json_hb5parseEP11st_mem_rootPKcS3_P5FieldS3_m(m *base.Modu
 	v22 = m.G0
 	v24 = v22 - int32(192)
 	m.G0 = v24
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 84, 4))) = int32(8522880)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 84, 4))) = int32(8522862)
 	F_mem_root_dynamic_array_init(m, l1, v8, v24+int32(152), int32(4), v8)
 	mBase = m.M
 	v36 = m.ExcPending
@@ -750,7 +750,7 @@ L2:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 24, 4))) = v45
 	v49 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 68, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 0, 4))) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 100, 4))) = int32(15991112)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 100, 4))) = int32(15991128)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+32)) = v41
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v38))+96)) = v41
 	goto L3
@@ -859,8 +859,8 @@ L18:
 L19:
 	;
 	v102 = v24 + int32(40)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 4, 4))) = int32(8707873)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102)))) = int32(8707861)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 4, 4))) = int32(8707855)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102)))) = int32(8707843)
 	goto L22
 L20:
 	;
@@ -1239,8 +1239,8 @@ L69:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v173))+8)) = v233
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v173)))) = v234
 	v266 = v165 + int32(156)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v266)), 4, 4))) = int32(8613215)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v266)))) = int32(8613211)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v266)), 4, 4))) = int32(8613197)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v266)))) = int32(8613193)
 	goto L72
 L70:
 	;
@@ -1346,7 +1346,7 @@ L82:
 	goto L83
 L83:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(8616913)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(8616895)
 	v1212 = int32(1)
 	v1213 = v218
 	v1215 = v223
@@ -1400,7 +1400,7 @@ L89:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v173))+8)) = v233
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v173)))) = v234
 	v839 = v165 + int32(100)
-	v840 = int32(8663732)
+	v840 = int32(8663714)
 	v841 = F_strlen(m, v840)
 	mBase = m.M
 	F_json_string_set_str(m, v839, v840, v841+v840)
@@ -1846,7 +1846,7 @@ L151:
 L152:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v446)), 0, 4))) = v649
-	v658 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v649-v599)<<(uint(int32(2))%32))), 8966064, 4))))
+	v658 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v649-v599)<<(uint(int32(2))%32))), 8966080, 4))))
 	v661 = base.I64_extend_i32_u(v651) + v658*base.I64_extend_i32_u(v598)
 	if v453&int32(255) == int32(45) {
 		goto L159
@@ -2074,7 +2074,7 @@ L191:
 	goto L192
 L192:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(8617540)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v158)), 0, 4))) = int32(8617522)
 	v1212 = int32(1)
 	v1213 = v218
 	v1215 = v826

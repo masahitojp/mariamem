@@ -2163,7 +2163,7 @@ func F__Z16fts_ast_add_nodeP14fts_ast_node_tS0_(m *base.Module, l0 int32, l1 int
 		if v6 == int32(0) {
 			v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 			if base.Ui32(int32(3)) <= base.Ui32(v9-int32(4)) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724300), int32(8702075), int32(383))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724282), int32(8702057), int32(383))
 				mBase = m.M
 				v33 = m.ExcPending
 				if v33 != 0 {
@@ -2178,7 +2178,7 @@ func F__Z16fts_ast_add_nodeP14fts_ast_node_tS0_(m *base.Module, l0 int32, l1 int
 				v15 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 				if v15 == int32(0) {
 					if v14 != 0 {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576611), int32(8702075), int32(386))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576593), int32(8702057), int32(386))
 						mBase = m.M
 						v38 = m.ExcPending
 						if v38 != 0 {
@@ -2195,7 +2195,7 @@ func F__Z16fts_ast_add_nodeP14fts_ast_node_tS0_(m *base.Module, l0 int32, l1 int
 					}
 				} else {
 					if v14 == int32(0) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576612), int32(8702075), int32(390))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576594), int32(8702057), int32(390))
 						mBase = m.M
 						v43 = m.ExcPending
 						if v43 != 0 {
@@ -2213,7 +2213,7 @@ func F__Z16fts_ast_add_nodeP14fts_ast_node_tS0_(m *base.Module, l0 int32, l1 int
 				}
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8432709), int32(8702075), int32(380))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8432709), int32(8702057), int32(380))
 			mBase = m.M
 			v28 = m.ExcPending
 			if v28 != 0 {
@@ -3222,7 +3222,7 @@ func F__Z16srv_mon_get_name12monitor_id_t(m *base.Module, l0 int32) int32 {
 	var v13 int32
 	_ = v13
 	if int32(196) <= l0 {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8739486), int32(8703740), int32(1080))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8739468), int32(8703722), int32(1080))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {

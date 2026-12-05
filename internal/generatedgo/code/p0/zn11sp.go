@@ -51,10 +51,10 @@ func F__ZN11sp_expr_lexC2EP3THDP3LEX(m *base.Module, l0 int32, l1 int32, l2 int3
 	} else {
 		v12 = int32(18586424)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4804, 4))) = v12
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[741]))) = v12
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[742]))) = int32(0)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[735]))) = v12
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[736]))) = int32(0)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16770108)
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[743]))) = v8 + int32(4792)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[737]))) = v8 + int32(4792)
 		F__ZN3LEX5startEP3THD(m, v8, l1)
 		mBase = m.M
 		v24 = m.ExcPending
@@ -77,9 +77,9 @@ func F__ZN11sp_expr_lexC2EP3THDP3LEX(m *base.Module, l0 int32, l1 int32, l2 int3
 			return int32(0)
 		} else {
 			v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4396, 4)))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[566]))) = v32
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[560]))) = v32
 			v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 4444, 4)))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[722]))) = v34
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+uint64(_consts[716]))) = v34
 			v36 = int32(4492)
 			v37, v37__h = base.Simd_p_v128_load_rng(m, l2, v36, int32(4476), int32(32))
 			v38 = int32(4476)

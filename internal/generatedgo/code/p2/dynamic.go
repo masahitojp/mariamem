@@ -87,7 +87,7 @@ func F_dynamic_column_get_internal(m *base.Module, l0 int32, l1 int32, l2 int32,
 		} else {
 			v32 = base.B2i32(base.Ui32(int32(3)) < base.Ui32(v28))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+48)) = v32
-			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32*int32(48))), 16215600, 4)))
+			v36 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32*int32(48))), 16215616, 4)))
 			if base.Ui32(v23) < base.Ui32(v36) {
 				v85 = v26
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4))) = int32(0)
@@ -784,7 +784,7 @@ L50:
 	v169 = base.I32_div_s(v167, v168)
 	v170 = int32(-36)
 	v172 = int32(2)
-	v175 = int32(16037232)
+	v175 = int32(16037248)
 	v177 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169*v170+v167<<(uint(v172)%32)+v175)), 0, 4)))
 	v179 = base.I32_div_u_s(v165, v168)
 	v191 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v179*v170+v165<<(uint(v172)%32)+v175)), 0, 4)))

@@ -8,7 +8,7 @@ import (
 func F___cxa_deleted_virtual(m *base.Module) {
 	var v4 int32
 	_ = v4
-	F___abort_message(m, int32(8916169), int32(0))
+	F___abort_message(m, int32(8916151), int32(0))
 	v4 = m.ExcPending
 	if v4 != 0 {
 		return

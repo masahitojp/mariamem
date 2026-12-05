@@ -41,7 +41,7 @@ func F_wolfSSL_DH_1024_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15922816), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15922832), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -98,7 +98,7 @@ func F_wolfSSL_DH_1024_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15922816), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15922832), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {
@@ -168,7 +168,7 @@ func F_wolfSSL_DH_4096_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15924800), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15924816), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -225,7 +225,7 @@ func F_wolfSSL_DH_4096_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15924800), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15924816), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {

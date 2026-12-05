@@ -81,17 +81,17 @@ func F__ZN14JOIN_CACHE_BKA17save_explain_dataEP16EXPLAIN_BKA_TYPE(m *base.Module
 	} else {
 		switch v19 {
 		case 0:
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8759083)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8759065)
 		case 1:
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8765761)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8765743)
 		case 2:
 			v27 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = uint8(v27)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8799692)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8799674)
 		case 3:
 			v31 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+12)) = uint8(v31)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8766214)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+8)) = int32(8766196)
 		default:
 		}
 		v35 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
@@ -131,7 +131,7 @@ func F__ZN14JOIN_CACHE_BKA17save_explain_dataEP16EXPLAIN_BKA_TYPE(m *base.Module
 						return v69
 					}
 				} else {
-					v56 = F__ZN6String6appendEPKcm(m, v50, int32(8928275), int32(2))
+					v56 = F__ZN6String6appendEPKcm(m, v50, int32(8928257), int32(2))
 					mBase = m.M
 					v57 = m.ExcPending
 					if v57 != 0 {

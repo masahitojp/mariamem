@@ -1627,11 +1627,11 @@ L86:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+96)) = int32(1)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v318)), 113, 2))) = uint16(v319)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v318))+109)) = uint16(v319)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+28)) = int32(8642672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+28)) = int32(8642654)
 	goto L87
 L87:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+28)) = int32(8622493)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+28)) = int32(8622475)
 	v338 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+92))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+68)) = v338
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v318))+64)) = v338
@@ -3443,7 +3443,7 @@ L91:
 	}
 L92:
 	;
-	F_my_message(m, int32(1105), int32(8622460), int32(0))
+	F_my_message(m, int32(1105), int32(8622442), int32(0))
 	mBase = m.M
 	v325 = m.ExcPending
 	if v325 != 0 {
