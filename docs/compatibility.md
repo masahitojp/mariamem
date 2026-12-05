@@ -115,36 +115,30 @@ Host paths such as `/var/lib/mysql-files/data.csv` are outside that filesystem,
 even when the file exists on the machine running the tests. A missing directory
 can produce error 1290 mentioning `--secure-file-priv`.
 
-On current-source native-wire builds with MariaDB 12.3.4, direct TCP clients
-can use [MariaDB's standard `LOAD DATA LOCAL INFILE`](https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile#load-data-local-infile).
-mariamem starts with `local_infile` off. Use the server's standard `SET GLOBAL
-local_infile` setting and the client's file permission controls. A Fork starts
-with the default off; it does not inherit a runtime enable from the source DB.
-This does not change non-`LOCAL` file access.
+[MariaDB's `LOAD DATA LOCAL INFILE`](https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile#load-data-local-infile)
+instead reads a file on the client. Direct TCP supports this on `main` with the
+MariaDB 12.3.4 guest, **not in v0.7.1**. See [Seed from a client-side CSV](preparing-test-data.md#seed-from-a-client-side-csv)
+for the per-DB opt-in, client permissions and the v0.7.1 alternative.
 
-The maintained direct TCP check uses go-sql-driver/mysql with an explicitly
-registered test file. This does not cover [connection routing](connection-routing.md)
-or other guest series, and it does not establish a maximum supported CSV size.
-If the connection path or driver cannot authorize the transfer, read the CSV
-in the test client and use parameterized `INSERT` statements for fixture setup.
-A refused or abandoned transfer leaves no rows and retires only that physical
-connection, as described in [abandoned responses](mysql-protocol.md#abandoned-responses-retire-one-session).
-A driver that reuses a connection after refusing the file itself must expect that
-connection to be gone; MariaDB 12.3.4 behaves the same way.
+A client refusing a file does **not** always lose its connection. In the
+[Connector/Python 9.5.0 comparison](https://github.com/masahitojp/mariamem/issues/308#issuecomment-7440875508),
+a file outside the allowed directory inserted no rows on either mariamem or
+the MariaDB 12.3.4 control. The next query depended on the implementation:
 
-MySQL Connector/Python chooses an implementation at connect time. Without
-`use_pure`, its C extension is preferred and the pure Python implementation is
-the fallback. The two differ in how a locally refused file ends the connection,
-so record which one a test actually used before comparing results:
+| Direct TCP client | After the refusal |
+| --- | --- |
+| `CMySQLConnection` (C extension) | Error 2068; the same physical connection could run the next query. |
+| `MySQLConnection` (pure Python) | The next query on the same connection failed because the connection was lost. Other existing connections and a new connection remained usable. |
 
-```python
-conn = mysql.connector.connect(host=..., port=..., user='root', database='test')
-print(type(conn).__name__)   # CMySQLConnection or MySQLConnection
-```
+Check `type(conn).__name__` on the actual connection. Without `use_pure`, the
+C extension is preferred when available; this was the [reported application path](https://github.com/masahitojp/mariamem/issues/308#issuecomment-7441005320),
+not a guarantee for every installation. If the peer disappears during an
+exchange, [session retirement](mysql-protocol.md#abandoned-responses-retire-one-session)
+applies; the refusal check is not a rollback guarantee for an interrupted upload.
 
-Both implementations were compared against MariaDB 12.3.4 for the checks above.
-They are not promises for every driver setting, and the implementation a given
-application ends up with depends on its own installed wheel.
+The [Go regression test](../tests/gointegration/local_infile_test.go) uses an
+explicitly registered file over TCP. These checks do not cover [connection routing](connection-routing.md),
+other guest series, every driver or disconnect timing, or a maximum CSV size.
 
 <a id="wire-scope-for-current-source-builds"></a>
 
