@@ -34,6 +34,8 @@ Node 24.22.1, Prisma/client/official MariaDB adapter 7.10.1 and mariadb 3.5.4.
 The zero-parameter prepared and last-statement-alias fixes are included in
 0.6.2. There is no Node SDK addition.
 
-The [policy decision](decisions/issue94-bounded-pipeline.md) records authorization.
-Historical protocol scope and remaining command/capability gaps remain in the
-[wire contract](decisions/v060-wire-contract.md).
+See [current wire compatibility](compatibility.md#wire-scope) for the
+native-wire profile and its evidence limits. The
+[original pipelining decision](decisions/issue94-bounded-pipeline.md) and
+[v0.6.0 wire contract](decisions/v060-wire-contract.md) describe earlier
+implementations, not the native-wire capability list.
