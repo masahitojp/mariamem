@@ -214,7 +214,7 @@ worker owns a separate Snapshot budget; tune worker count and cap independently.
 
 ## Startup `sql_mode`
 
-This option is on `main` and is not available in the published v0.7.1.
+The `sql_mode` startup option requires mariamem 0.8.0 or later.
 
 `Database(..., sql_mode=None)` and `mariamem.start(..., sql_mode=None)` accept a
 raw comma-separated `sql_mode` string (`None` keeps MariaDB's default; `""`
