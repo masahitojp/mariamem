@@ -459,24 +459,17 @@ candidate receipts as acceptance of the new version's artifacts.
 
 ## Known limitations and release preparation
 
-Full generated guest `-race` remains **GENERAL SHARED-MEMORY MODEL WORK REQUIRED**;
-the full generated-engine race run is not a release gate. Focused handwritten
-FD/MemFS/thread/TLS/futex race coverage remains enabled in normal integration CI.
-Forced query-timeout reclamation/hard failure containment is not guaranteed.
-The v0.5.0 ~1s startup mode has a source correction in v0.5.1;
-bounded checks passed on both platforms. The subsequent macOS
-[Product Verification](../benchmarks/main-product-verification.md) completed 274
-executions. Its old slow small resource trial did not recur in bounded repeats;
-its cause remains unknown. The maintainer accepted the performance tradeoff and
-deferred the adverse 100 MiB Go Fresh result until after v0.5.1 release; this is
-not an added release gate. The current runtime releases its
-mmap-backed linear memory after cooperative join; remaining Go filesystem/metadata
-heap and OS accounting still differ from live allocations. The exact combined
-source's external Go1.27.2 consumers passed on both native platforms in
-[final Qualification](reviews/main-storage-qualification.md); that historical
-qualification used Go1.26.8. Current build/forward-compatibility
-pins are Go1.26.11/1.27.3, and minimum Go remains 1.26.0. See
-[historical compiler compatibility scope](go-compatibility.md).
+The full generated-engine race run is not a release gate. Normal integration CI
+checks the handwritten FD/MemFS/thread/TLS/futex paths; passing those checks
+is not proof that the full guest is race-free. See the [shared-memory evidence
+limits](decisions/shared-memory-evidence-limits.md). Forced reclamation of a hung
+query and an immediate drop in process RSS after Close are not guaranteed.
+
+Use the [Go toolchain guide](go-compatibility.md) for the module minimum,
+build compiler and additional consumer check. The earlier [startup/resource
+comparison](../benchmarks/main-product-verification.md) and [storage
+qualification](reviews/main-storage-qualification.md) apply to their recorded
+sources; neither is a measurement to repeat or a receipt to reuse by default.
 
 For each release, submit its exact pushed SHA once with `operation=release`.
 CI collects or revalidates hosted-runner evidence before publication. Local
