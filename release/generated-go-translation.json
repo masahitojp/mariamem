@@ -1,7 +1,22 @@
 {
-  "chunks": 9,
-  "converter_archive_sha256": "0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192",
+  "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
   "converter_commit": "00aa9c706bd201543ed977474c4ad419be9f3809",
+  "converter_archive_sha256": "0f0f6efba81c3245227eca86e74455e875fd9a9ff49a4032ea893093d3023192",
+  "patched_converter_sha256": "3314be9e7c10fe4f923bf07a67a7f15c3f38757b8ab104ffa25334ba487083ed",
+  "patches_sha256": {
+    "imported-memory.patch": "9e05149ed2ad75780ee939a7caa577f420d151855ab723498ec60c533f805d40",
+    "relaxed-madd.patch": "c96738bfa8362fed8a4511bfb4496a1157a67cf5e1b047c57cd2b071b1c67a31",
+    "pure-memory32.patch": "3dc448c46f15665af796b2173e1a6c656fa3ceecad86f5d0083326f2e9ae001d",
+    "controlled-thread-traps.patch": "d33801c90855087f4ec3585001cf06b10527c811765b5ba5579673a4180561dd",
+    "host-logical-memory.patch": "6104fbd6644d73b03656a88214e1fc2400fa786f7caab41c49e22c1f521440ec",
+    "linear-memory-owner.patch": "b71f170fcb2bc5532df1a0c144b9fa4fd31f724ce6799e97138128af13d89df5",
+    "helper-bridge.patch": "9a4da8b8e4aaa24d998e1232a42a4bea2fc86ef074b30d23cbea0f93ef4bb485",
+    "export-collision.patch": "2e4866056a3e65c7be0fbc343207157319f609391b07cb8123bed4ab2b2f8f93",
+    "zero-bulk-bounds.patch": "85c05f04b24a03e3f65b86b73e8682221615ab10df1d66bde05157d3348813eb",
+    "wait-timeout-range.patch": "980da7652e8b22322cc639a9b39efffaf3a1035b5fdea1467593bf0e50dff5ff",
+    "thread-id-range.patch": "ef07a969971433966fd18ce246d5e515da8c5faa3f10f32e67a09108283a54cf",
+    "memory32-bounds-subsumption.patch": "07998bb2700d626010b672031a6add12b4affa56721c45704927d0bb64584098"
+  },
   "files_sha256": {
     "alias.go": "72ece9586cb55dfe1429005cb78380443767f4c818550141f56be6d9036b6d0d",
     "base/base.go": "4f200d331d9a7632bb9ff3a6d2213e11252da9808a0f3a3804c435aa658030fc",
@@ -3952,30 +3967,15 @@
     "p8/zthn96.go": "e64d167232ae61fcff868fe2311d4dc649bd38c902a6c3bdfb5bc65eb94c4fae",
     "p8/ztv0.go": "a2f8c2467f1fa176b8bdbe1da68c933eca40d863cc3d15f5b28fab3cc135930f"
   },
-  "group_filename_cap_patch_sha256": "332e0cd085639d573f5ff66ec05af1da0068b8421c22f496a1b567c61d17bcad",
-  "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
-  "layout_patches_sha256": {
-    "721c2fb192abde7f0daf122daa00fd6e50b9ef21": "203278515fa9a8e3283f7449195a1c7c999c42c1be145c5019c9993812d6fd62",
-    "73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8": "aec34cd047ef45c6d0bdc03ce3e185b6bf086c6ce0599c779fcb18e5f9e60c8e",
-    "d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d": "39484d3a1472823c07353d8985f60f75408e8fc7d02012c50b783a1d78fa04a6",
-    "fd02ee4700e71737852a1ef2c6a71e13bdab7e15": "347f3ca08c54da3a74c50e800ad967ddd4e0500b8d732b8f5c56523280aaa3f4"
-  },
-  "patched_converter_sha256": "3314be9e7c10fe4f923bf07a67a7f15c3f38757b8ab104ffa25334ba487083ed",
-  "patches_sha256": {
-    "controlled-thread-traps.patch": "d33801c90855087f4ec3585001cf06b10527c811765b5ba5579673a4180561dd",
-    "export-collision.patch": "2e4866056a3e65c7be0fbc343207157319f609391b07cb8123bed4ab2b2f8f93",
-    "helper-bridge.patch": "9a4da8b8e4aaa24d998e1232a42a4bea2fc86ef074b30d23cbea0f93ef4bb485",
-    "host-logical-memory.patch": "6104fbd6644d73b03656a88214e1fc2400fa786f7caab41c49e22c1f521440ec",
-    "imported-memory.patch": "9e05149ed2ad75780ee939a7caa577f420d151855ab723498ec60c533f805d40",
-    "linear-memory-owner.patch": "b71f170fcb2bc5532df1a0c144b9fa4fd31f724ce6799e97138128af13d89df5",
-    "memory32-bounds-subsumption.patch": "07998bb2700d626010b672031a6add12b4affa56721c45704927d0bb64584098",
-    "pure-memory32.patch": "3dc448c46f15665af796b2173e1a6c656fa3ceecad86f5d0083326f2e9ae001d",
-    "relaxed-madd.patch": "c96738bfa8362fed8a4511bfb4496a1157a67cf5e1b047c57cd2b071b1c67a31",
-    "thread-id-range.patch": "ef07a969971433966fd18ce246d5e515da8c5faa3f10f32e67a09108283a54cf",
-    "wait-timeout-range.patch": "980da7652e8b22322cc639a9b39efffaf3a1035b5fdea1467593bf0e50dff5ff",
-    "zero-bulk-bounds.patch": "85c05f04b24a03e3f65b86b73e8682221615ab10df1d66bde05157d3348813eb"
-  },
-  "symbol_map_adapter_sha256": "4fc659488bc1f5422fbd28869fae3d6721269095f1407743cf22ef143f7539f7",
   "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d",
+  "layout_patches_sha256": {
+    "d69f3d5a3b5dc18a885ca7b542396bcba46b0c3d": "39484d3a1472823c07353d8985f60f75408e8fc7d02012c50b783a1d78fa04a6",
+    "73e4ccc623ab6ac0f616f31a45da3ecdf3b83bc8": "aec34cd047ef45c6d0bdc03ce3e185b6bf086c6ce0599c779fcb18e5f9e60c8e",
+    "fd02ee4700e71737852a1ef2c6a71e13bdab7e15": "347f3ca08c54da3a74c50e800ad967ddd4e0500b8d732b8f5c56523280aaa3f4",
+    "721c2fb192abde7f0daf122daa00fd6e50b9ef21": "203278515fa9a8e3283f7449195a1c7c999c42c1be145c5019c9993812d6fd62"
+  },
+  "group_filename_cap_patch_sha256": "332e0cd085639d573f5ff66ec05af1da0068b8421c22f496a1b567c61d17bcad",
+  "chunks": 9,
+  "symbol_map_adapter_sha256": "4fc659488bc1f5422fbd28869fae3d6721269095f1407743cf22ef143f7539f7",
   "symbol_names_adapter_sha256": "abdd08b326ef55d36e52d92199fa9c6b173320fdaefde34ec211ab9df506709e"
 }
