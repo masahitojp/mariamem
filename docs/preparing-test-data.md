@@ -10,8 +10,9 @@ the preparation DB; that callback can invoke your own setup code. A declarative
 discover migration commands or route their connections automatically. The concrete
 recipe below uses synchronous Alembic with SQLAlchemy/PyMySQL. It does not
 rewrite SQL or automatically redirect preparation SQL. The separate
-[dump preparation recipe](importing-dump.md) describes the supported bounded reader. Install the platform wheel and optional
-extras as shown in [installation](../README.md#installation).
+[dump preparation recipe](importing-dump.md) reads SQL dumps. For a CSV on the
+test machine, see [Seed from a client-side CSV](#seed-from-a-client-side-csv).
+Install the platform wheel and optional extras as shown in [installation](../README.md#installation).
 
 ## An existing Alembic application
 
@@ -119,6 +120,32 @@ def test_update_user():
 If direct SQL is needed alongside the application, request `mariamem_app_db`;
 it is the same child used by the marker. See [connection routing](connection-routing.md)
 for engine ownership, early guards and supported driver entries.
+
+## Seed from a client-side CSV
+
+**Published v0.7.1:** read the CSV with a CSV parser in your preparation callback
+and insert the rows using parameterized `INSERT` statements. Use this approach
+also if your driver or connection path cannot restrict which files may be sent.
+
+**On `main` (not v0.7.1):** with a direct TCP connection to the preparation DB,
+you can keep your existing `LOAD DATA LOCAL INFILE` statement and client-side
+path. This is separate from both `import_dump` and application connection routing.
+
+1. Connect to the test DB's own endpoint (`db.connection_info()` in Python).
+   Restrict file access on the client: with MySQL Connector/Python 9.5.0, pass
+   `allow_local_infile=False` and set `allow_local_infile_in_path` to the
+   absolute path of a dedicated directory containing only the intended CSVs.
+   With go-sql-driver/mysql, register the specific file with `mysql.RegisterLocalFile`
+   and deregister it after use. Do not enable unrestricted file access.
+2. On that test DB, execute `SET GLOBAL local_infile = 1` (the default is off),
+   then run the existing statement. Keep `LOCAL`: without it, MariaDB looks for
+   the file in the guest filesystem, not on the test machine.
+3. Commit the seed rows, turn the server setting off with `SET GLOBAL local_infile = 0`,
+   and close the preparation connections before capture. Forks get the committed
+   rows, not the runtime opt-in: a child starts with `local_infile` off.
+
+If a client refuses the file, check the [driver-specific connection outcome](compatibility.md#csv-files-and-load-data)
+before reusing that connection. Do not broaden the directory to bypass the refusal.
 
 ## Lifetime, parallel execution and failures
 
