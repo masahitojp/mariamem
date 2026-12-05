@@ -1,6 +1,6 @@
 {
   "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
-  "input_manifest_sha256": "1374b2eef77777f70613a3a2d192b9d7fe58c4d256ccddb97872e5c97a309680",
+  "input_manifest_sha256": "0d15a4c8c2f570d6a80fe8f3ffcfb290f79e9afdd1f49ccb6dd5b4b3f371dd4f",
   "files_sha256": {
     "code/alias.go": "669aba5596b8e276e873e0b575920efd097726c7b3161e07787412f45449ab28",
     "code/base/audit.go": "17c3e5d41b4696827e40cbee88777540aad5d54d7f2595ba986f70e8394d2fbe",
