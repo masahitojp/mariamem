@@ -22,6 +22,20 @@ offending worker cannot be terminated within the session deadline does the
 instance fall back to fatal termination. Reduce outstanding requests or disable
 the driver's pipelining for large bursts.
 
+## Abandoned responses retire one session
+
+A client can disappear after the server has started writing a response, or after
+the server requested a `LOAD DATA LOCAL INFILE` file and before the client answers.
+The server then cannot deliver that exchange, and the client cannot be relied on
+to release it. **Only that physical connection is retired**: its worker is killed,
+its uncommitted transaction is rolled back during cleanup, and other connections
+and new connections keep working. As with input overflow, the instance falls back
+to fatal termination only if the worker cannot finish retiring within the session
+deadline. Retiring the session asserts nothing about how much of the abandoned
+response the client received, and nothing about the guest's engine state beyond
+what session rollback and cleanup provide. A client-side `LOCAL` refusal that
+then closes is this case: the refused file is never read and no row is inserted.
+
 Disconnect monitoring continues after future input arrives, including when the
 buffer is full. Query deadlines and owner shutdown retain their existing abort
 behavior. Ordinary SQL errors still return their SQL error and permit subsequent

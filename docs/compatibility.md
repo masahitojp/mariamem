@@ -127,6 +127,10 @@ registered test file. This does not cover [connection routing](connection-routin
 or other guest series, and it does not establish a maximum supported CSV size.
 If the connection path or driver cannot authorize the transfer, read the CSV
 in the test client and use parameterized `INSERT` statements for fixture setup.
+A refused or abandoned transfer leaves no rows and retires only that physical
+connection, as described in [abandoned responses](mysql-protocol.md#abandoned-responses-retire-one-session).
+A driver that reuses a connection after refusing the file itself must expect that
+connection to be gone; MariaDB 12.3.4 behaves the same way.
 
 <a id="wire-scope-for-current-source-builds"></a>
 

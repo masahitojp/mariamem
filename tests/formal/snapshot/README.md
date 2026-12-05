@@ -33,7 +33,8 @@ work. They omit actual queue sizes, mutex interleavings, RPC durations and
 post-acceptance shutdown. Permanent silence in the one-connection model is a
 fault assumption. `SharedTransport.tla` models an orderly disconnect of the
 other client. An abrupt disconnect during the stalled client's response is a
-different path, where the guest can invalidate the instance.
+different path: the guest retires that one session, and invalidates the instance
+only if the session cannot retire within its deadline ([protocol limits](../../mysql-protocol.md#abandoned-responses-retire-one-session)).
 
 The real-guest regression exercises a second connection, its orderly disconnect
 and replacement, a non-consuming capture rejection, then a successful retry

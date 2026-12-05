@@ -11,7 +11,7 @@
     },
     "wasm/issue65_control.cc": {
       "file": "guest/native/wasm/issue65_control.cc",
-      "sha256": "89424e128a8fc92e9386cfa86027bbbdff5541d858967dfb840706a858cc0223"
+      "sha256": "077c504c0894ff1d00577da46ea6eefebb239123ef453a4e92a9f029d6cbb128"
     },
     "wasm/issue65_deadline.h": {
       "file": "guest/native/wasm/issue65_deadline.h",

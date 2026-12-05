@@ -69,6 +69,16 @@ struct Manager {
  void wakeProgressLocked(){++progressSeq;progress.notify_all();}
  void emit(Frame f){bool overflowed=false;{std::lock_guard<std::mutex> l(outMu);size_t n=33+f.data.size();if(f.kind==POISON){urgent=std::make_unique<Frame>(std::move(f));}else if(controlBytes+n>65536){controlOverflow.store(true,std::memory_order_release);overflowed=true;}else{controlBytes+=n;controlPeak=std::max<uint64_t>(controlPeak,controlBytes);controls.push_back(std::move(f));}++outSeq;outReady.notify_one();}if(overflowed)progress.notify_all();}
  void state(const std::shared_ptr<Session>& s){s->statePending=true;wakeWriter();wakeProgressLocked();}
+ // A vanished peer is retired like an isolated overflow: kill this session and
+ // fall back to instance poison only if it cannot retire by the deadline.
+ void retirePeerOutputLocked(Session *raw){
+  std::shared_ptr<Session> sp;
+  if(raw->slot<slots.size()){auto c=slots[raw->slot];if(c&&c.get()==raw)sp=c;}
+  if(!sp||poisoned||closing||sp->overflowed||sp->phase==RETIRING)return;
+  fprintf(stderr,"PEER_OUTPUT_RETIRE slot=%u phase=%s\n",sp->slot,phase_name(sp->phase));
+  sp->phase=RETIRING;if(sp->command==0)++sp->command;sp->deadline.arm(Clock::now());
+  sp->closeIO(EPIPE);scheduleKill(sp);state(sp);
+ }
  void scheduleKill(const std::shared_ptr<Session>& s){std::lock_guard<std::mutex> l(killMu);if(killerStop)return;killQueue.push_back(s);if(!killer.joinable()){killer=std::thread([this]{need(!mysql_thread_init(),"killer thread init");for(;;){std::shared_ptr<Session>k;{std::unique_lock<std::mutex> ql(killMu);killReady.wait(ql,[&]{return killerStop||!killQueue.empty();});if(killQueue.empty()&&killerStop)break;k=killQueue.front();killQueue.pop_front();}std::lock_guard<std::mutex> pin(k->handle);if(k->thd)mariamem_spike_kill(k->thd);}mysql_thread_end();});}killReady.notify_all();}
  // gate held; queue closing never waits for external I/O or THD engine locks.
  void cancelLocked(int err){for(auto &s:slots)if(s){s->closeIO(err);scheduleKill(s);}wakeProgressLocked();wakeWriter();}
@@ -149,7 +159,7 @@ struct Manager {
   if(s->armed){l.unlock();if(!s->owner->admit(s))return size_t(-1);l.lock();if(s->closed)return size_t(-1);}
   n=std::min({n,s->input.size(),CHUNK});for(size_t i=0;i<n;++i){to[i]=s->input.front();s->input.pop_front();}s->consumed+=n;s->creditPending=true;l.unlock();s->owner->wakeWriter();return n;
  }
- static size_t writeCb(void *p,const unsigned char *from,size_t n){auto *s=(Session*)p;std::unique_lock<std::mutex> l(s->io);s->changed.wait(l,[&]{return s->closed||s->eofDuringResponse||s->produced-s->acked<OUTPUT_LIMIT;});if(s->closed)return size_t(-1);if(s->eofDuringResponse&&n>0){s->closed=true;s->error=EPIPE;s->changed.notify_all();l.unlock();{std::lock_guard<std::mutex> g(s->owner->gate);s->owner->poisonLocked("peer_output_error");}return size_t(-1);}n=std::min({n,size_t(OUTPUT_LIMIT-(s->produced-s->acked)),CHUNK});s->output.insert(s->output.end(),from,from+n);s->produced+=n;s->outputPeak=std::max<size_t>(s->outputPeak,s->produced-s->acked);l.unlock();s->owner->wakeWriter();return n;}
+ static size_t writeCb(void *p,const unsigned char *from,size_t n){auto *s=(Session*)p;std::unique_lock<std::mutex> l(s->io);s->changed.wait(l,[&]{return s->closed||s->eofDuringResponse||s->produced-s->acked<OUTPUT_LIMIT;});if(s->closed)return size_t(-1);if(s->eofDuringResponse&&n>0){s->closed=true;s->error=EPIPE;s->changed.notify_all();l.unlock();{std::lock_guard<std::mutex> g(s->owner->gate);s->owner->retirePeerOutputLocked(s);}return size_t(-1);}n=std::min({n,size_t(OUTPUT_LIMIT-(s->produced-s->acked)),CHUNK});s->output.insert(s->output.end(),from,from+n);s->produced+=n;s->outputPeak=std::max<size_t>(s->outputPeak,s->produced-s->acked);l.unlock();s->owner->wakeWriter();return n;}
  static int errorCb(void *p){auto *s=(Session*)p;std::lock_guard<std::mutex> l(s->io);return s->error?s->error:EIO;}
  static void closeCb(void *p){((Session*)p)->closeIO(ECANCELED);}
  static int waitCb(void *p,int kind,int ms){auto *s=(Session*)p;std::unique_lock<std::mutex> l(s->io);auto ready=[&]{return s->closed||(kind==0?(s->inputEOF||!s->input.empty()):s->produced-s->acked<OUTPUT_LIMIT);};if(ms<0)s->changed.wait(l,ready);else if(!s->changed.wait_for(l,std::chrono::milliseconds(ms),ready)){s->error=ETIMEDOUT;return 0;}return s->closed?-1:1;}
@@ -196,7 +206,7 @@ struct Manager {
  void acknowledge(const Frame &f){std::lock_guard<std::mutex> l(gate);auto s=match(f);if(!s)return;{std::lock_guard<std::mutex> q(s->io);if(f.value<s->acked||f.value>s->sent){pendingPoison="output_offset";return;}s->acked=f.value;s->changed.notify_all();}wakeWriter();}
  void peerEOF(const Frame &f){std::lock_guard<std::mutex> l(gate);auto s=match(f);if(!s||s->phase==RETIRING||s->overflowed||(fenced&&captureID))return;
   bool responseSent=false;{std::lock_guard<std::mutex> q(s->io);s->inputEOF=true;responseSent=s->sent>s->cmdProducedStart;if(!f.value&&!fenced&&!closing&&!poisoned&&s->phase==EXECUTING&&!allows_peer_eof_during_exec(s->nativeCommand)&&responseSent)s->eofDuringResponse=true;s->changed.notify_all();}
-  if(f.value){if(s->command&&s->phase!=IDLE){poisonLocked("peer_output_error");return;}s->phase=RETIRING;s->deadline.disarm();s->closeIO(ECANCELED);scheduleKill(s);state(s);return;}
+  if(f.value){if(s->command&&s->phase!=IDLE){retirePeerOutputLocked(s.get());return;}s->phase=RETIRING;s->deadline.disarm();s->closeIO(ECANCELED);scheduleKill(s);state(s);return;}
   if(!fenced&&!closing&&!poisoned&&s->phase==EXECUTING&&!allows_peer_eof_during_exec(s->nativeCommand)){if(!responseSent)poisonLocked("unexpected_peer_eof");else{s->eofResponseGrace=true;s->eofResponseAt=Clock::now();wakeProgressLocked();}}
  }
  void tryCapture(const Frame &f){std::lock_guard<std::mutex> l(gate);
