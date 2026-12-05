@@ -5,5 +5,5 @@ apply to the Wasmer-era runtime. This path is retained because the historical
 notice generator and notice text reference it. It is not a current release
 procedure or a supported runtime fallback.
 
-For the current compiled-in runtime, see the [artifact license inventory](v04-license-inventory.md)
+For the current compiled-in runtime, see the [distribution license manifest](../release/distribution-licenses.json)
 and [release verification](releasing.md#build-and-sourceprovenance-verification).

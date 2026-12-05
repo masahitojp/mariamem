@@ -1,4 +1,10 @@
-# EP1 / EG1 implementation decision
+# Let one test owner manage the browser or HTTP application
+
+**Adopted.** The Python browser entry and Go HTTP entry own the application
+and the database lifecycle; the application supplies hooks for quiescence and
+physical connection retirement. For how to use them today, see the
+[working examples](../examples/e2e_owned/README.md). The implementation and
+probe conditions below belong to the original adoption, not current tasks.
 
 Human approved implementing the bounded entry design, conditional on recording
 the probe result in this decision document before implementation.

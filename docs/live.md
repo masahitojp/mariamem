@@ -1,9 +1,5 @@
 # Stable endpoints for browser E2E
 
-Live is available since 0.6.0. Use the [published packages](../README.md#installation).
-The [main adoption receipt](reviews/v06x-live-main-integration/README.md) preserves
-the original source identities and bounded CI evidence.
-
 Use Live when an application stays running while sequential tests each need the
 same initial database. Prepare with explicit settings, commit and close the
 preparation connections, then capture a Snapshot. Keep that Snapshot open until

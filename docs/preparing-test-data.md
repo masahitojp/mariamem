@@ -1,7 +1,6 @@
 # Prepare once, test independently
 
-This preparation path is available since 0.6.0. Use an
-existing migration chain and seed to prepare one baseline per pytest worker;
+Use your migration chain and seed to prepare one baseline per pytest worker;
 each marked test starts an independent child from that baseline. A test's
 committed changes do not become the next test's starting data.
 

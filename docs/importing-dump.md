@@ -1,14 +1,12 @@
 # Prepare tests from a MariaDB dump
 
-This helper is available since 0.6.0; the statement limit was corrected in 0.6.1.
-Install the [published platform wheel](../README.md#installation) with the
-`pytest`, `dump` and `routing-pymysql` extras for the recipe below.
-
 `import_dump` loads a supported SQL dump into a fresh mariamem database. The pytest
 plugin then prepares a baseline once per worker. Each marked test gets an
 independent child, so commits in one test do not change the next test's data.
 Importing needs no native MariaDB executable; generating the dump needs the
 pinned MariaDB 12.3.3 `mariadb-dump` producer described below.
+Install the [platform wheel](../README.md#installation) with the `pytest`,
+`dump` and `routing-pymysql` extras for this recipe.
 
 ```python
 # conftest.py

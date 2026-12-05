@@ -1,10 +1,9 @@
 # Releasing mariamem
 
-This guide covers `v0.7.1`; the Python version is `0.7.1`.
-Its [versioned notes](../release/NOTES-v0.7.1.md) describe shipped scope and
-limitations; [Project status](project-status.md#current-published-release)
-links the exact release and its acceptance. The procedure below applies to
-the next human-selected candidate; preparation alone is not qualification.
+Use this procedure for the next human-selected release candidate. Preparing a
+candidate neither qualifies it nor authorizes publication. For what is already
+published, see the [release notes](../release/NOTES-v0.7.1.md) for `v0.7.1`
+(Python `0.7.1`) and [its acceptance record](project-status.md#current-published-release).
 A normal release requires one human request authorizing one exact final-version SHA.
 An optional `verify` audit never authorizes publication.
 
@@ -173,7 +172,7 @@ The Go module and corresponding-source archive retain repository and historical 
 and notices. Only the external Wasmer engine archive is excluded from the normal
 corresponding-source input set; guest/sysroot/runtime/header/converter sources
 remain. Original library texts are checked against pinned source archives.
-See [artifact license inventory](v04-license-inventory.md). Changed packaging/
+See the [distribution license manifest](../release/distribution-licenses.json) and the [original artifact audit](v04-license-inventory.md). Changed packaging/
 notice bytes require new exact-SHA verification; previous READY is not reused.
 
 WASM is a **build intermediate**, not the normal runtime format:

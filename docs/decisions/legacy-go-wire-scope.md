@@ -8,6 +8,19 @@ A driver passing its tests did not prove that every command worked. MariaDB
 now handles the protocol, so the list below is a historical record, not a
 checklist for choosing a driver today.
 
+**What replaced it.** The host still owns the listener, admission and cleanup;
+MariaDB handles commands through an in-memory transport in the guest. That
+removed the need for a second prepared-input parser and rejection policy in
+Go. It did not remove endpoint size or lifecycle limits. The earlier proposal
+to dial a guest socket was not the implementation chosen; the proposal was
+never a test that proved sockets impossible. See [current architecture](../architecture.md#native-wire-and-client-connections)
+and the [native-wire adoption](https://github.com/masahitojp/mariamem/issues/239).
+
+The [old prepared-handler implementation record](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/v06x-prepared-implementation.md)
+links its staged experiments, failures and repairs at a fixed source. They no
+longer guide implementation. The [accepted driver exceptions](prepared-consumer-exceptions.md)
+and their maintained test fixtures remain separate from those experiments.
+
 ## Original release decision
 
 **Subsequent disposition (2026-11-05):** The adopted 0.6.0 scope below remains the baseline. Later releases add
@@ -40,7 +53,7 @@ The accepted set is `wire.supported_commands`, `wire.base_capability_bits` and
 [the fixture acceptance contract](../../tests/fixtures/fixture-entry/acceptance.json), fixed
 at the adopted source286976c7; the formerly proposed LOCAL INFILE,
 CHANGE_USER/STATISTICS/PROCESS_INFO and binlog/replication rows in
-[Remaining-path dispositions](../reviews/v060-wire-d1-reconciliation.md#remaining-path-dispositions)
+[Remaining-path dispositions](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/v060-wire-d1-reconciliation.md#remaining-path-dispositions)
 are explicitly **OUT for0.6.0**.
 
 If a concrete required protocol sequence or native/guest/client-path discrepancy

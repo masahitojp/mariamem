@@ -213,7 +213,7 @@ gh release download v0.7.1 --repo masahitojp/mariamem \
   --pattern 'SHA256SUMS' --pattern 'mariamem-0.7.1-corresponding-source.tar.gz'
 ```
 
-Runtime details belong in [architecture](v04-generated-go-architecture.md).
+Runtime details belong in [architecture](architecture.md).
 See [local verification](development.md#local-verification) for scoped
 development checks and [release notes](../release/NOTES-v0.7.1.md).
 The full generated guest is not
@@ -253,6 +253,9 @@ for lifetime, sharing and failure behavior.
 
 
 ## Asynchronous cleanup
+
+For why stopping the database and releasing its Fork slot are separate, see the
+[cleanup ownership decision](decisions/database-cleanup-ownership.md).
 
 `CloseAsync(ctx)` stops use of a database and waits for guest execution, readers
 and host sessions to stop. Memory and other cleanup then continue in the

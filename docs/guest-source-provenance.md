@@ -1,7 +1,7 @@
 # Guest source provenance
 
 For the current generated-Go release path, see
-[releasing](releasing.md) and [artifact license inventory](v04-license-inventory.md).
+[releasing](releasing.md) and [distribution license manifest](../release/distribution-licenses.json).
 The historical WASIX/LLVM runtime source pins below remain source inputs; the
 LLVM23 compiler is a distinct build tool. Current attribution also traces retained
 WASM functions into generated Go and the host, without using Wasmer validation.

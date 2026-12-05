@@ -27,12 +27,12 @@ are versioned; [History](history/README.md) indexes older records.
 
 ## Maintainer guides
 
-- [Architecture](v04-generated-go-architecture.md) and [Snapshot contract](decisions/snapshot-product-contract.md)
+- [How the engine runs](architecture.md) and [why it works this way](decisions/README.md)
 - [Startup, Snapshot and Fork lifecycle (日本語)](internals/startup-lifecycle.md) — processing stages and reuse boundaries
 - [Development and proportional verification](development.md)
 - [Release preparation and CI handoff](releasing.md)
 - [Disposable experiment workspaces](experiment-workspace.md)
-- [Artifact licenses](v04-license-inventory.md)
+- [Distribution licenses and notices](../release/distribution-licenses.json); [original artifact audit](v04-license-inventory.md)
 
 ## Historical material
 

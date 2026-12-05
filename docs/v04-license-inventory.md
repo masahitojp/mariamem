@@ -1,4 +1,10 @@
-# v0.4 artifact license inventory
+# Original audit of licenses in the generated-Go distribution
+
+For current packaging inputs, use the [distribution license manifest](../release/distribution-licenses.json)
+and [generated license evidence](../release/generated-license-evidence.json).
+The component analysis and reproduction steps below describe the pinned audit
+build, not a fresh audit of the current binaries. This document stays at its
+original path because the distributed notices refer to it.
 
 Audit base: `05d85afccefdb61f448ea68e9b29a6e20bcba053`, whose
 [hosted verify run](https://github.com/masahitojp/mariamem/actions/runs/37096640237)

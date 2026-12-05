@@ -27,7 +27,7 @@ non-consuming snapshots and Snapshot cancellation and cleanup fixes. Read the
 separated the generated guest from the root Go module ZIP, and added standard
 engine-independent statistics tables to Fresh bootstrap. It has also fixed
 WASI input-reader disposal. These are integrated changes, not claims about
-published v0.7.1 artifacts. See the [current source architecture](v04-generated-go-architecture.md).
+published v0.7.1 artifacts. See the [current source architecture](architecture.md).
 
 The maintainer selected **v0.8.0** for preparation, but publication is on hold
 until the [documentation inventory and corrections](https://github.com/masahitojp/mariamem/issues/303)
@@ -97,8 +97,6 @@ or a workload-independent speedup.
 
 ## Current work tracking
 
-- [#303](https://github.com/masahitojp/mariamem/issues/303): align user-facing
-  documentation and the checks that consume it before preparing the release.
 - [#290](https://github.com/masahitojp/mariamem/issues/290),
   [#289](https://github.com/masahitojp/mariamem/issues/289), and
   [#291](https://github.com/masahitojp/mariamem/issues/291): fixed-series

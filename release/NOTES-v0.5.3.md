@@ -20,7 +20,7 @@ SQL execution, the guest, or Snapshot storage.
 
 The platform-check change passed focused native macOS/Ubuntu development CI,
 and its main integration passed the canonical development check and integration
-suite. See the [implementation and adoption record](../docs/reviews/macos-platform-cache-results.md).
+suite. See the [implementation and adoption record](https://github.com/masahitojp/mariamem/blob/541db12ce0da1d19263c0744145910179b3afdea/docs/reviews/macos-platform-cache-results.md).
 These earlier checks are not relabelled as final-version artifact qualification;
 Release CI must accept the exact v0.5.3 source and its artifacts before publication.
 
