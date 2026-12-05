@@ -192,7 +192,7 @@ func F__ZN14partition_info19add_named_partitionEPKcm(m *base.Module, l0 int32, l
 			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+272))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 168, 4)))
 			if v24 == int32(0) {
-				v50 = int32(8953159)
+				v50 = int32(8953178)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4))) = v50
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = l1
 				F_my_error(m, int32(1735), int32(0), v10)
@@ -516,7 +516,7 @@ func F__ZN14partition_info25set_up_default_partitionsEP3THDP7handlerP14HA_CREATE
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 316, 4)))
 	switch v18 - int32(1) {
 	case 0:
-		v48 = int32(8783398)
+		v48 = int32(8783380)
 		goto L3
 	case 1:
 		goto L5
@@ -549,7 +549,7 @@ L3:
 	}
 L4:
 	;
-	v48 = int32(8724459)
+	v48 = int32(8724441)
 	goto L3
 L5:
 	;
@@ -895,7 +895,7 @@ L49:
 	}
 L50:
 	;
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v124))+56)) = int64(8598480031)
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v124))+56)) = int64(8598480013)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v124))+104)) = int32(1)
 	goto L48
 L51:

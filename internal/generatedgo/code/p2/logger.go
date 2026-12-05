@@ -107,7 +107,7 @@ func F_logger_open(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
 		*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+680)) = l1
 		v17 = v10 + int32(168)
 		v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18129028, 0, 4)))
-		v22 = F_fn_format(m, v17, l0, v19, int32(8953159), int32(4))
+		v22 = F_fn_format(m, v17, l0, v19, int32(8953178), int32(4))
 		mBase = m.M
 		v25 = m.ExcPending
 		if v25 != 0 {

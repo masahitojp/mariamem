@@ -880,8 +880,8 @@ func F__Z18print_keydup_errorP5TABLEP6st_keyPKcm(m *base.Module, l0 int32, l1 in
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 44, 2))) = uint16(v5)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+28)) = v9 + int32(48)
 	if l1 == int32(0) {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = int32(8865221)
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8953159)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = int32(8865203)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8953178)
 		F_my_printf_error(m, int32(1062), l2, l3, v9)
 		mBase = m.M
 		v31 = m.ExcPending
@@ -1025,7 +1025,7 @@ func F__Z18print_keydup_errorP5TABLEP6st_keyPKcm(m *base.Module, l0 int32, l1 in
 			mBase = m.M
 			if base.Ui32(int32(512)-v59) <= base.Ui32(v57) {
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32)) = int32(508) - v59
-				v69 = F__ZN6String6appendEPKcm(m, v9+int32(24), int32(8861548), int32(3))
+				v69 = F__ZN6String6appendEPKcm(m, v9+int32(24), int32(8861530), int32(3))
 				mBase = m.M
 				v70 = m.ExcPending
 				if v70 != 0 {
@@ -2119,7 +2119,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 								v82 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l7+v78<<(uint(int32(1))%32))), 4, 2))))
 								v84 = v82 & int32(16383)
 								if base.Ui32(int32(65536)) <= base.Ui32(v57+v84) {
-									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609027), int32(8705381), int32(1450))
+									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609009), int32(8705363), int32(1450))
 									mBase = m.M
 									v149 = m.ExcPending
 									if v149 != 0 {
@@ -2132,7 +2132,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 								} else {
 									v89 = *(*int32)(unsafe.Add(mBase, _consts[1360]))
 									if base.Ui32(v89) <= base.Ui32(v84+v71) {
-										F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715753), int32(8705381), int32(1451))
+										F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715735), int32(8705363), int32(1451))
 										mBase = m.M
 										v154 = m.ExcPending
 										if v154 != 0 {
@@ -2274,7 +2274,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 										v82 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l7+v78<<(uint(int32(1))%32))), 4, 2))))
 										v84 = v82 & int32(16383)
 										if base.Ui32(int32(65536)) <= base.Ui32(v57+v84) {
-											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609027), int32(8705381), int32(1450))
+											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609009), int32(8705363), int32(1450))
 											mBase = m.M
 											v149 = m.ExcPending
 											if v149 != 0 {
@@ -2287,7 +2287,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 										} else {
 											v89 = *(*int32)(unsafe.Add(mBase, _consts[1360]))
 											if base.Ui32(v89) <= base.Ui32(v84+v71) {
-												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715753), int32(8705381), int32(1451))
+												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715735), int32(8705363), int32(1451))
 												mBase = m.M
 												v154 = m.ExcPending
 												if v154 != 0 {
@@ -2414,7 +2414,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 							v82 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l7+v78<<(uint(int32(1))%32))), 4, 2))))
 							v84 = v82 & int32(16383)
 							if base.Ui32(int32(65536)) <= base.Ui32(v57+v84) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609027), int32(8705381), int32(1450))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609009), int32(8705363), int32(1450))
 								mBase = m.M
 								v149 = m.ExcPending
 								if v149 != 0 {
@@ -2427,7 +2427,7 @@ func F__Z18row_merge_read_recPhPA65536_hPKhPK12dict_index_tRK13pfs_os_file_tPmPS
 							} else {
 								v89 = *(*int32)(unsafe.Add(mBase, _consts[1360]))
 								if base.Ui32(v89) <= base.Ui32(v84+v71) {
-									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715753), int32(8705381), int32(1451))
+									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715735), int32(8705363), int32(1451))
 									mBase = m.M
 									v154 = m.ExcPending
 									if v154 != 0 {

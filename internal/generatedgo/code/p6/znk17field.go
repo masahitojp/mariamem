@@ -341,7 +341,7 @@ func F__ZNK17Field_assoc_array14element_by_keyEP3THDP6String(m *base.Module, l0 
 									}
 								}
 							} else {
-								v70 = F___dynamic_cast(m, v64, int32(16886728), int32(16280060), int32(-2))
+								v70 = F___dynamic_cast(m, v64, int32(16886728), int32(16280076), int32(-2))
 								mBase = m.M
 								v71 = m.ExcPending
 								if v71 != 0 {

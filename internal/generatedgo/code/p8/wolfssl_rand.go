@@ -101,7 +101,7 @@ L5:
 	goto L6
 L6:
 	;
-	v12 = F_getenv(m, int32(8780214))
+	v12 = F_getenv(m, int32(8780196))
 	mBase = m.M
 	v15 = m.ExcPending
 	if v15 != 0 {
@@ -112,7 +112,7 @@ L6:
 L7:
 	;
 	v26 = int32(0)
-	v28 = F_getenv(m, int32(8777246))
+	v28 = F_getenv(m, int32(8777228))
 	mBase = m.M
 	v29 = m.ExcPending
 	if v29 != 0 {
@@ -256,7 +256,7 @@ L27:
 	goto L26
 L28:
 	;
-	v77 = int32(8663089)
+	v77 = int32(8663071)
 	v78 = v69
 	v79 = v73
 	goto L29

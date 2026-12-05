@@ -39,7 +39,7 @@ func F__ZNK27Type_handler_decimal_result11sort_lengthEP3THDPK19Type_std_attribut
 	v15 = base.I32_div_s(v13, v14)
 	v16 = int32(-36)
 	v18 = int32(2)
-	v21 = int32(16037232)
+	v21 = int32(16037248)
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15*v16+v13<<(uint(v18)%32)+v21)), 0, 4)))
 	v25 = base.I32_div_u_s(v6, v14)
 	v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25*v16+v6<<(uint(v18)%32)+v21)), 0, 4)))

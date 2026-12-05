@@ -409,7 +409,7 @@ func F__ZN17Column_definition19prepare_stage2_blobEP7handleryj(m *base.Module, l
 		v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 72, 4)))
 		v30 = v25 - int32(8) - int32(1)
 		if base.Ui32(v30) <= base.Ui32(int32(7)) {
-			v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 16063020, 1))))
+			v33 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 16063036, 1))))
 			v34 = v33
 		} else {
 			v34 = int32(0)

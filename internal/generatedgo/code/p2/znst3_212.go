@@ -491,7 +491,7 @@ func F__ZNSt3__212_GLOBAL__N_114make_error_strERKNS_10error_codeENS_12basic_stri
 				}
 			} else {
 				v53 = int32(2)
-				F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE21__grow_by_and_replaceEmmmmmmPKc(m, l2, v29, v20-v29+v53, v20, v20, int32(0), v53, int32(8929880))
+				F__ZNSt3__212basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE21__grow_by_and_replaceEmmmmmmPKc(m, l2, v29, v20-v29+v53, v20, v20, int32(0), v53, int32(8929862))
 				mBase = m.M
 				v59 = m.ExcPending
 				if v59 != 0 {

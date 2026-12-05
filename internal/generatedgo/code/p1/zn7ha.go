@@ -914,7 +914,7 @@ func F__ZN7ha_tina10update_rowEPKhS1_(m *base.Module, l0 int32, l1 int32, l2 int
 				v18 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v17)), 680, 1))))
 				if v18 == int32(0) {
 					v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))))
-					v25 = F_fn_format(m, v8, v21, int32(8953159), int32(8749849), int32(6))
+					v25 = F_fn_format(m, v8, v21, int32(8953178), int32(8749831), int32(6))
 					mBase = m.M
 					v26 = m.ExcPending
 					if v26 != 0 {
@@ -1159,8 +1159,8 @@ L3:
 L4:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 7168, 4))) = int32(0)
-	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[239])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[239]))) = int32(8645363)
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[240])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+uint64(_consts[240]))) = int32(8645345)
 	goto L1
 L5:
 	;
@@ -1180,7 +1180,7 @@ L6:
 	}
 L7:
 	;
-	v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1515])))
+	v62 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516])))
 	F__ZN16Transparent_file9init_buffEi(m, v62, v61)
 	mBase = m.M
 	v64 = m.ExcPending
@@ -1191,7 +1191,7 @@ L7:
 	}
 L8:
 	;
-	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516])))
+	v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1517])))
 	v61 = v27
 	goto L7
 L9:
@@ -1199,8 +1199,8 @@ L9:
 	goto L10
 L10:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1514]))) = v24
-	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1515]))) = v24
+	v29 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1517])))
 	v31 = F_my_close(m, v29, int32(0))
 	mBase = m.M
 	v34 = m.ExcPending
@@ -1241,7 +1241,7 @@ L15:
 	goto L18
 L16:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516]))) = v42
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1517]))) = v42
 	if v42 != int32(-1) {
 		v61 = v42
 		goto L7
@@ -1409,8 +1409,8 @@ L40:
 L41:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v131)), 7168, 4))) = int32(0)
-	v134 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v131))+uint64(_consts[239])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v131))+uint64(_consts[239]))) = v21
+	v134 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v131))+uint64(_consts[240])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v131))+uint64(_consts[240]))) = v21
 	goto L38
 L42:
 	;
@@ -1475,7 +1475,7 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 	v5 = m.G0
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 13656, 1))))
 	if v6 != 0 {
-		v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1518])))
+		v7 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519])))
 		F_my_free(m, v7)
 		mBase = m.M
 		v9 = m.ExcPending
@@ -1493,7 +1493,7 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1515])))
+			v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516])))
 			if v10 != 0 {
 				v11 = m.G0
 				v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
@@ -1554,11 +1554,11 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 							}
 						}
 					} else {
-						v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))))
+						v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))))
 						if v49 == int32(1) {
 							v52 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))) = uint8(v52)
-							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1513])))
+							*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))) = uint8(v52)
+							v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1514])))
 							F_my_free(m, v54)
 							mBase = m.M
 							v56 = m.ExcPending
@@ -1601,11 +1601,11 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))))
+					v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))))
 					if v49 == int32(1) {
 						v52 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))) = uint8(v52)
-						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1513])))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))) = uint8(v52)
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1514])))
 						F_my_free(m, v54)
 						mBase = m.M
 						v56 = m.ExcPending
@@ -1632,7 +1632,7 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1515])))
+		v10 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1516])))
 		if v10 != 0 {
 			v11 = m.G0
 			v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 4, 4)))
@@ -1693,11 +1693,11 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 						}
 					}
 				} else {
-					v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))))
+					v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))))
 					if v49 == int32(1) {
 						v52 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))) = uint8(v52)
-						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1513])))
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))) = uint8(v52)
+						v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1514])))
 						F_my_free(m, v54)
 						mBase = m.M
 						v56 = m.ExcPending
@@ -1740,11 +1740,11 @@ func F__ZN7ha_tinaD2Ev(m *base.Module, l0 int32) int32 {
 					}
 				}
 			} else {
-				v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))))
+				v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))))
 				if v49 == int32(1) {
 					v52 = int32(0)
-					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1519]))) = uint8(v52)
-					v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1513])))
+					*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1520]))) = uint8(v52)
+					v54 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1514])))
 					F_my_free(m, v54)
 					mBase = m.M
 					v56 = m.ExcPending

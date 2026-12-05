@@ -1506,7 +1506,7 @@ L4:
 	}
 L5:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v1092 = m.ExcPending
 	if v1092 != 0 {
@@ -1552,7 +1552,7 @@ L9:
 	}
 L10:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574696), int32(222))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8574678), int32(222))
 	mBase = m.M
 	v205 = m.ExcPending
 	if v205 != 0 {
@@ -3302,7 +3302,7 @@ func F__Z25fill_optimizer_trace_infoP3THDP10TABLE_LISTP4Item(m *base.Module, l0 
 		v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4)))
 		v15 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 32, 1))))
 		if v15 != 0 {
-			v16 = int32(8953159)
+			v16 = int32(8953178)
 			v28 = v16
 			v29 = int32(18521900)
 			v30 = v6
@@ -3997,7 +3997,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 					for {
 						v199 = v194 - int32(1)
 						v201 = base.I64_div_u_s(v191, int64(10))
-						v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692512, 1))))
+						v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692528, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 0, 1))) = uint8(v206)
 						if base.Ui64(int64(21474836479)) < base.Ui64(v191) {
 							v191 = v201
@@ -4018,7 +4018,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 						for {
 							v228 = v223 - int32(1)
 							v230 = base.I32_div_u_s(v222, int32(10))
-							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 							if base.Ui32(int32(9)) < base.Ui32(v222) {
 								v222 = v230
@@ -4039,7 +4039,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 					for {
 						v228 = v223 - int32(1)
 						v230 = base.I32_div_u_s(v222, int32(10))
-						v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+						v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 						if base.Ui32(int32(9)) < base.Ui32(v222) {
 							v222 = v230
@@ -4086,7 +4086,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 						for {
 							v199 = v194 - int32(1)
 							v201 = base.I64_div_u_s(v191, int64(10))
-							v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692512, 1))))
+							v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692528, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 0, 1))) = uint8(v206)
 							if base.Ui64(int64(21474836479)) < base.Ui64(v191) {
 								v191 = v201
@@ -4107,7 +4107,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 							for {
 								v228 = v223 - int32(1)
 								v230 = base.I32_div_u_s(v222, int32(10))
-								v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+								v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 								if base.Ui32(int32(9)) < base.Ui32(v222) {
 									v222 = v230
@@ -4128,7 +4128,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 						for {
 							v228 = v223 - int32(1)
 							v230 = base.I32_div_u_s(v222, int32(10))
-							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 							if base.Ui32(int32(9)) < base.Ui32(v222) {
 								v222 = v230
@@ -4175,7 +4175,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 					for {
 						v199 = v194 - int32(1)
 						v201 = base.I64_div_u_s(v191, int64(10))
-						v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692512, 1))))
+						v206 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v191+v201*int64(4294967286)))), 9692528, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v199)), 0, 1))) = uint8(v206)
 						if base.Ui64(int64(21474836479)) < base.Ui64(v191) {
 							v191 = v201
@@ -4196,7 +4196,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 						for {
 							v228 = v223 - int32(1)
 							v230 = base.I32_div_u_s(v222, int32(10))
-							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+							v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 							*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 							if base.Ui32(int32(9)) < base.Ui32(v222) {
 								v222 = v230
@@ -4217,7 +4217,7 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 					for {
 						v228 = v223 - int32(1)
 						v230 = base.I32_div_u_s(v222, int32(10))
-						v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692512, 1))))
+						v236 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v230*int32(246)+v222)&int32(255))), 9692528, 1))))
 						*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228)), 0, 1))) = uint8(v236)
 						if base.Ui32(int32(9)) < base.Ui32(v222) {
 							v222 = v230
@@ -4263,25 +4263,25 @@ func F__Z25int_to_datetime_with_warnP3THDRK15Longlong_hybridP13st_mysql_time11da
 			v281 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v280)), 32, 4)))
 			if int32(0) <= v281 {
 				if v281 == int32(2) {
-					v288 = int32(8635969)
+					v288 = int32(8635951)
 				} else {
-					v288 = int32(8634795)
+					v288 = int32(8634777)
 				}
 				if v281 != 0 {
 					v290 = v288
 				} else {
-					v290 = int32(8623537)
+					v290 = int32(8623519)
 				}
 				v301 = v290
 			} else {
 				v292 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+556))
 				if v292&int32(24) != 0 {
-					v301 = int32(8577824)
+					v301 = int32(8577806)
 				} else {
 					if v292&int32(4) != 0 {
-						v299 = int32(8635969)
+						v299 = int32(8635951)
 					} else {
-						v299 = int32(8634795)
+						v299 = int32(8634777)
 					}
 					v301 = v299
 				}
@@ -4323,7 +4323,7 @@ func F__Z25mark_unsupported_functionPKcPvj(m *base.Module, l0 int32, l1 int32, l
 		if l0 != 0 {
 			v10 = l0
 		} else {
-			v10 = int32(8953159)
+			v10 = int32(8953178)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v10
 	} else {

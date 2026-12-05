@@ -595,7 +595,7 @@ func F__ZL15fts_query_cacheP11fts_query_tPK12fts_string_t(m *base.Module, l0 int
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824984), int32(8704886), int32(984))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824966), int32(8704868), int32(984))
 	mBase = m.M
 	v144 = m.ExcPending
 	if v144 != 0 {
@@ -666,7 +666,7 @@ L12:
 	goto L13
 L13:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760918), int32(8704886), int32(1335))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760900), int32(8704868), int32(1335))
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {
@@ -949,7 +949,7 @@ func F__ZL15fts_query_unionP11fts_query_tP12fts_string_t(m *base.Module, l0 int3
 			if v33 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(12578)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(12579)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = l0
 				v41 = F__Z21fts_index_fetch_nodesP5trx_tPP10que_fork_tP11fts_table_tPK12fts_string_tP11fts_fetch_t(m, v11, v9, l0+int32(56), l1, v9+int32(4))
 				mBase = m.M
@@ -977,7 +977,7 @@ func F__ZL15fts_query_unionP11fts_query_tP12fts_string_t(m *base.Module, l0 int3
 							v49 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+120))
 							v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 8, 4)))
 							if base.Ui32(v50) < base.Ui32(v25) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8500971), int32(8704886), int32(1413))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8500971), int32(8704868), int32(1413))
 								mBase = m.M
 								v66 = m.ExcPending
 								if v66 != 0 {
@@ -998,7 +998,7 @@ func F__ZL15fts_query_unionP11fts_query_tP12fts_string_t(m *base.Module, l0 int3
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8767442), int32(8704886), int32(1381))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8767424), int32(8704868), int32(1381))
 		mBase = m.M
 		v61 = m.ExcPending
 		if v61 != 0 {
@@ -1455,7 +1455,7 @@ L5:
 	}
 L6:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8613866), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8613848), int32(0))
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {
@@ -1733,7 +1733,7 @@ L46:
 	}
 L47:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+1428)) = int32(8598442)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+1428)) = int32(8598424)
 	F__Z15log_write_up_toybPK19completion_callback(m, v113, v117&int32(1), int32(0))
 	mBase = m.M
 	v161 = m.ExcPending
@@ -1784,7 +1784,7 @@ L52:
 	goto L50
 L53:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+8)) = int32(12565)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+8)) = int32(12566)
 	F__Z15log_write_up_toybPK19completion_callback(m, v113, v117&int32(1), v111+int32(8))
 	mBase = m.M
 	v153 = m.ExcPending
@@ -1798,7 +1798,7 @@ L54:
 	goto L41
 L55:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+1428)) = int32(8953178)
 	goto L41
 L56:
 	;
@@ -3810,7 +3810,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 													*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 													base.MemoryFill(m, v15+int32(8), v134, int32(714))
 													v145 = int32(2)
-													F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+													F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 													mBase = m.M
 													v151 = m.ExcPending
 													if v151 != 0 {
@@ -4009,7 +4009,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 												base.MemoryFill(m, v15+int32(8), v134, int32(714))
 												v145 = int32(2)
-												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 												mBase = m.M
 												v151 = m.ExcPending
 												if v151 != 0 {
@@ -4223,7 +4223,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 												base.MemoryFill(m, v15+int32(8), v134, int32(714))
 												v145 = int32(2)
-												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 												mBase = m.M
 												v151 = m.ExcPending
 												if v151 != 0 {
@@ -4422,7 +4422,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 											base.MemoryFill(m, v15+int32(8), v134, int32(714))
 											v145 = int32(2)
-											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 											mBase = m.M
 											v151 = m.ExcPending
 											if v151 != 0 {
@@ -4656,7 +4656,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 												base.MemoryFill(m, v15+int32(8), v134, int32(714))
 												v145 = int32(2)
-												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+												F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 												mBase = m.M
 												v151 = m.ExcPending
 												if v151 != 0 {
@@ -4855,7 +4855,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 											base.MemoryFill(m, v15+int32(8), v134, int32(714))
 											v145 = int32(2)
-											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 											mBase = m.M
 											v151 = m.ExcPending
 											if v151 != 0 {
@@ -5069,7 +5069,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 											base.MemoryFill(m, v15+int32(8), v134, int32(714))
 											v145 = int32(2)
-											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+											F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 											mBase = m.M
 											v151 = m.ExcPending
 											if v151 != 0 {
@@ -5268,7 +5268,7 @@ func F__ZL15rename_triggersP3THDP16st_ddl_log_entryb(m *base.Module, l0 int32, l
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+728)) = int32(-1)
 										base.MemoryFill(m, v15+int32(8), v134, int32(714))
 										v145 = int32(2)
-										F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704605), int32(1264))
+										F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v15+int32(728), v145, v50, v116, int32(9), v145, int32(8704587), int32(1264))
 										mBase = m.M
 										v151 = m.ExcPending
 										if v151 != 0 {
@@ -5992,7 +5992,7 @@ L17:
 	goto L15
 L18:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8800464)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8800446)
 	goto L19
 L19:
 	;
@@ -6085,7 +6085,7 @@ L32:
 	goto L29
 L33:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8668956), int32(8595107), int32(487))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8668938), int32(8595089), int32(487))
 	mBase = m.M
 	v105 = m.ExcPending
 	if v105 != 0 {
@@ -6381,7 +6381,7 @@ L69:
 	}
 L70:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8732413), int32(8703694), int32(1158))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8732395), int32(8703676), int32(1158))
 	mBase = m.M
 	v296 = m.ExcPending
 	if v296 != 0 {

@@ -168,10 +168,10 @@ func F_pem_write_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 			m.G0 = v17 + int32(16)
 			return v120
 		} else {
-			v51 = int32(8927458)
-			v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8927458, 7, 4)))
+			v51 = int32(8927440)
+			v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8927440, 7, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 7, 4))) = v52
-			v54 = *(*int64)(unsafe.Add(mBase, _consts[188]))
+			v54 = *(*int64)(unsafe.Add(mBase, _consts[187]))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v44)))) = v54
 			v57 = v44 + int32(11)
 			v58 = int32(0)
@@ -181,10 +181,10 @@ func F_pem_write_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 			} else {
 			}
 			v63 = v57 + v30
-			v64 = int32(8950457)
-			v66 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8950457, 4, 2))))
+			v64 = int32(8950476)
+			v66 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8950476, 4, 2))))
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 4, 2))) = uint16(v66)
-			v68 = *(*int32)(unsafe.Add(mBase, _consts[190]))
+			v68 = *(*int32)(unsafe.Add(mBase, _consts[189]))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v63)))) = v68
 			v71 = v63 + int32(6)
 			if int32(0) < v34 {
@@ -205,10 +205,10 @@ func F_pem_write_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 			if v88 == int32(0) {
 				v91 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v17))+12))
 				v92 = v81 + v91
-				v94 = int32(8927912)
-				v95 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8927912, 0, 8)))
+				v94 = int32(8927894)
+				v95 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8927894, 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 0, 8))) = v95
-				v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8927912, 8, 1))))
+				v97 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8927894, 8, 1))))
 				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 8, 1))) = uint8(v97)
 				v100 = v92 + int32(9)
 				if v59 == int32(0) {
@@ -216,10 +216,10 @@ func F_pem_write_data(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4
 				} else {
 				}
 				v104 = v100 + v30
-				v105 = int32(8950457)
-				v107 = int32(*(*uint16)(unsafe.Add(mBase, _consts[189])))
+				v105 = int32(8950476)
+				v107 = int32(*(*uint16)(unsafe.Add(mBase, _consts[188])))
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v104)), 4, 2))) = uint16(v107)
-				v109 = *(*int32)(unsafe.Add(mBase, _consts[190]))
+				v109 = *(*int32)(unsafe.Add(mBase, _consts[189]))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v104)))) = v109
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = v44
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 4))) = v104 - v44 + int32(6)

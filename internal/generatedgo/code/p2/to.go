@@ -132,7 +132,7 @@ func F_ToTraditionalEnc(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, 
 						v49 = int32(1)
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+84)) = uint8(v49)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v29))+68)) = v29 + int32(31)
-						v61 = F_GetASN_Items(m, int32(15940496), v41, int32(9), v49, l0, v29+int32(24), v11)
+						v61 = F_GetASN_Items(m, int32(15940512), v41, int32(9), v49, l0, v29+int32(24), v11)
 						mBase = m.M
 						v64 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v29))+31)))
 						if base.Ui32(v49) < base.Ui32(v64) {

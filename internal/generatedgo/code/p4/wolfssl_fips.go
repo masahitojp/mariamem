@@ -51,7 +51,7 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 	} else {
 		if v6 == int32(0) {
 			v12 = int32(0)
-			F_WOLFSSL_ERROR_LINE(m, v12, int32(8422918), int32(20439), int32(8706838), v12)
+			F_WOLFSSL_ERROR_LINE(m, v12, int32(8422918), int32(20439), int32(8706820), v12)
 			mBase = m.M
 			v18 = m.ExcPending
 			if v18 != 0 {
@@ -80,7 +80,7 @@ func F_wolfSSL_FIPS_drbg_new(m *base.Module, l0 int32, l1 int32) int32 {
 						return v6
 					} else {
 						v39 = int32(0)
-						F_WOLFSSL_ERROR_LINE(m, v39, int32(8422918), int32(20439), int32(8706838), v39)
+						F_WOLFSSL_ERROR_LINE(m, v39, int32(8422918), int32(20439), int32(8706820), v39)
 						mBase = m.M
 						v46 = m.ExcPending
 						if v46 != 0 {

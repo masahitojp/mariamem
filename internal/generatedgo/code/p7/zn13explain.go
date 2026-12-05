@@ -276,7 +276,7 @@ L13:
 L14:
 	;
 	v58 = v47 & int32(8)
-	v59 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v15))+uint64(_consts[1173]))))
+	v59 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v15))+uint64(_consts[1171]))))
 	v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v60 != 0 {
 		goto L17

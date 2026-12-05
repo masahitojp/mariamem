@@ -44,7 +44,7 @@ func F__ZN8MDL_lock19lf_alloc_destructorEPh(m *base.Module, l0 int32) {
 	_ = v50
 	var v53 int64
 	_ = v53
-	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003488, 0, 4)))
+	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16003504, 0, 4)))
 	v7 = l0 + v6
 	v12 = F_pthread_cond_destroy(m, v7+int32(420))
 	mBase = m.M
@@ -287,7 +287,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 								v77 = F___pthread_mutex_unlock(m, v69)
 								mBase = m.M
 								v81 = v65 + v74
-								v83 = *(*int32)(unsafe.Add(mBase, _consts[1803]))
+								v83 = *(*int32)(unsafe.Add(mBase, _consts[1802]))
 								if base.Ui32(v81) < base.Ui32(v83) {
 									v63 = v63 - int32(-64)
 									v65 = v81
@@ -342,7 +342,7 @@ func F__ZN8MDL_lock7upgradeEP10MDL_ticket13enum_mdl_typeS1_(m *base.Module, l0 i
 							v77 = F___pthread_mutex_unlock(m, v69)
 							mBase = m.M
 							v81 = v65 + v74
-							v83 = *(*int32)(unsafe.Add(mBase, _consts[1803]))
+							v83 = *(*int32)(unsafe.Add(mBase, _consts[1802]))
 							if base.Ui32(v81) < base.Ui32(v83) {
 								v63 = v63 - int32(-64)
 								v65 = v81

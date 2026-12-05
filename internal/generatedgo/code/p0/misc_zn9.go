@@ -199,7 +199,7 @@ L9:
 	}
 L10:
 	;
-	v50 = F__ZN6String6appendEPKcm(m, l2, int32(8714371), int32(3))
+	v50 = F__ZN6String6appendEPKcm(m, l2, int32(8714353), int32(3))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -227,7 +227,7 @@ L13:
 	goto L12
 L14:
 	;
-	v60 = F__ZN6String6appendEPKcm(m, l2, int32(8897850), int32(1))
+	v60 = F__ZN6String6appendEPKcm(m, l2, int32(8897832), int32(1))
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -317,7 +317,7 @@ L26:
 	goto L27
 L27:
 	;
-	v92 = F__ZN6String6appendEPKcm(m, l2, int32(8930955), int32(2))
+	v92 = F__ZN6String6appendEPKcm(m, l2, int32(8930937), int32(2))
 	mBase = m.M
 	v93 = m.ExcPending
 	if v93 != 0 {

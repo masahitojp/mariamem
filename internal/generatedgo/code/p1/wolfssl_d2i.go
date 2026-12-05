@@ -49,7 +49,7 @@ func F_wolfSSL_d2i_X509_bio(m *base.Module, l0 int32, l1 int32) int32 {
 			return int32(0)
 		} else {
 			if v10 <= int32(0) {
-				F_WOLFSSL_ERROR_LINE(m, int32(-511), int32(8544015), int32(8782), int32(8707391), int32(0))
+				F_WOLFSSL_ERROR_LINE(m, int32(-511), int32(8543997), int32(8782), int32(8707373), int32(0))
 				mBase = m.M
 				v22 = m.ExcPending
 				if v22 != 0 {

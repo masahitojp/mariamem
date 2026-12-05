@@ -40,7 +40,7 @@ func F__ZNSt13runtime_errorD2Ev(m *base.Module, l0 int32) int32 {
 	var v27 int64
 	_ = v27
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963420)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963436)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	v10 = base.AtomicRmwAdd32(m, v5-int32(4), v2, int32(-1))
 	if v10-int32(1) < v2 {

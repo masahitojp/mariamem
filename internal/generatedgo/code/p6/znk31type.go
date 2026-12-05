@@ -100,7 +100,7 @@ func F__ZNK31Type_handler_temporal_with_date14make_in_vectorEP3THDPK12Item_func_
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16242356)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16242372)
 				return v8
 			}
 		} else {

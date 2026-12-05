@@ -983,7 +983,7 @@ L3:
 	}
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = int32(8726284)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 0, 4))) = int32(8726266)
 	F_my_error(m, int32(1178), int32(0), v32)
 	mBase = m.M
 	v48 = m.ExcPending
@@ -3511,7 +3511,7 @@ L8:
 	;
 	v34 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 456, 4))) = v34
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28)))) = int32(16005996)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28)))) = int32(16006012)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+448)) = l2
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+4)) = v13
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v28))+452)) = uint8(v34)
@@ -4106,7 +4106,7 @@ L78:
 	}
 L79:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 4))) = int32(16005976)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 0, 4))) = int32(16005992)
 	v401 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v226))+320))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v395)), 12, 4))) = int32(-1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v395))+8)) = v401
@@ -5851,7 +5851,7 @@ L18:
 	v288 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 	v289 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v288)), 0, 4)))
 	v290 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v289)), 1180, 4)))
-	v294 = F_fn_format(m, v18, v290, int32(8953159), int32(8794928), int32(260))
+	v294 = F_fn_format(m, v18, v290, int32(8953178), int32(8794910), int32(260))
 	mBase = m.M
 	v295 = m.ExcPending
 	if v295 != 0 {
@@ -6045,7 +6045,7 @@ L45:
 	v332 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 	v333 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v332)), 0, 4)))
 	v334 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v333)), 1180, 4)))
-	v338 = F_fn_format(m, v18, v334, int32(8953159), int32(8764775), int32(260))
+	v338 = F_fn_format(m, v18, v334, int32(8953178), int32(8764757), int32(260))
 	mBase = m.M
 	v339 = m.ExcPending
 	if v339 != 0 {

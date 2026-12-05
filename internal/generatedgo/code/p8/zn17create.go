@@ -218,7 +218,7 @@ func F__ZN17Create_func_trunc13create_nativeEP3THDPK25st_mysql_const_lex_stringP
 						return v140
 					} else {
 						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406108, 0, 4)))
-						v73 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v56, l1, int32(8794895), int32(2), v72)
+						v73 = F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m, v56, l1, int32(8794877), int32(2), v72)
 						mBase = m.M
 						v74 = m.ExcPending
 						if v74 != 0 {

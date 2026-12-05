@@ -25,7 +25,7 @@ func F__ZThn128_N15Item_func_truthD1Ev(m *base.Module, l0 int32) int32 {
 	var v29 int32
 	_ = v29
 	v6 = l0 - int32(128)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16260512)
 	v10 = l0 - int32(80)
 	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))))
 	if v11 == int32(1) {
@@ -111,7 +111,7 @@ func F__ZThn128_N17Item_func_isemptyD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260512)
 			v28 = l0 - int32(80)
 			v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 			if v29 == int32(1) {
@@ -142,7 +142,7 @@ func F__ZThn128_N17Item_func_isemptyD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260512)
 		v28 = l0 - int32(80)
 		v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 		if v29 == int32(1) {
@@ -241,7 +241,7 @@ func F__ZThn128_N32Item_nodeset_to_const_comparatorD0Ev(m *base.Module, l0 int32
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260512)
 			v28 = l0 - int32(80)
 			v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 			if v29 == int32(1) {
@@ -272,7 +272,7 @@ func F__ZThn128_N32Item_nodeset_to_const_comparatorD0Ev(m *base.Module, l0 int32
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260512)
 		v28 = l0 - int32(80)
 		v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 0, 1))))
 		if v29 == int32(1) {

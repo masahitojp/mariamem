@@ -447,7 +447,7 @@ func F_mariadb_sleep_for_space(m *base.Module, l0 int32) {
 		v66 = v14 + int32(16304)
 		v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 0, 4)))
 		v74 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v73)), 16, 4)))
-		m.T0[v74].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, v14, v66, v63, int32(18550132), v9+int32(20), int32(8800898), int32(8702806), int32(8900))
+		m.T0[v74].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32))(m, v14, v66, v63, int32(18550132), v9+int32(20), int32(8800880), int32(8702788), int32(8900))
 		mBase = m.M
 		v76 = m.ExcPending
 		if v76 != 0 {
@@ -461,7 +461,7 @@ func F_mariadb_sleep_for_space(m *base.Module, l0 int32) {
 			}
 			v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v14))))
 			v87 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v86)), 20, 4)))
-			m.T0[v87].(func(*base.Module, int32, int32, int32, int32, int32))(m, v14, v9+int32(20), int32(8800898), int32(8702806), int32(8904))
+			m.T0[v87].(func(*base.Module, int32, int32, int32, int32, int32))(m, v14, v9+int32(20), int32(8800880), int32(8702788), int32(8904))
 			mBase = m.M
 			v89 = m.ExcPending
 			if v89 != 0 {

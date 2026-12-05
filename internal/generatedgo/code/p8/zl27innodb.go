@@ -76,6 +76,6 @@ func F__ZL27innodb_cmp_per_index_updateP3THDP16st_mysql_sys_varPvPKv(m *base.Mod
 			v36 = v34
 		}
 	}
-	*(*uint8)(unsafe.Add(mBase, _consts[1574])) = uint8(base.B2i32(v36 != int32(0)))
+	*(*uint8)(unsafe.Add(mBase, _consts[1573])) = uint8(base.B2i32(v36 != int32(0)))
 	return
 }

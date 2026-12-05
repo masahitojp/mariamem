@@ -508,9 +508,9 @@ func F__ZL27convert_error_code_to_mysql7dberr_tmP3THD(m *base.Module, l0 int32, 
 	case 32:
 		v81 = l1 & int32(32)
 		if v81 != 0 {
-			v82 = int32(8953159)
+			v82 = int32(8953178)
 		} else {
-			v82 = int32(8927928)
+			v82 = int32(8927910)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 84, 4))) = v82
 		if v81 != 0 {
@@ -533,7 +533,7 @@ func F__ZL27convert_error_code_to_mysql7dberr_tmP3THD(m *base.Module, l0 int32, 
 			v103 = v93 | int32(16382)
 		}
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+80)) = v103
-		F_my_printf_error(m, int32(1118), int32(8848573), int32(0), v8+int32(80))
+		F_my_printf_error(m, int32(1118), int32(8848555), int32(0), v8+int32(80))
 		mBase = m.M
 		v111 = m.ExcPending
 		if v111 != 0 {
@@ -699,7 +699,7 @@ func F__ZL27convert_error_code_to_mysql7dberr_tmP3THD(m *base.Module, l0 int32, 
 		return v262
 	case 48:
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(15)
-		F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l2, int32(1), int32(152), int32(8566105), v8)
+		F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l2, int32(1), int32(152), int32(8566087), v8)
 		mBase = m.M
 		v19 = m.ExcPending
 		if v19 != 0 {
@@ -2095,7 +2095,7 @@ L36:
 	;
 	v169 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v130))+24))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4)) = v169
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(8797696)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(8797678)
 	F_my_error(m, int32(1167), int32(0), v19)
 	mBase = m.M
 	v176 = m.ExcPending
@@ -2833,7 +2833,7 @@ L22:
 	}
 L23:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 988, 4))) = int32(8917527)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 988, 4))) = int32(8917509)
 	goto L24
 L24:
 	;
@@ -2871,7 +2871,7 @@ L27:
 	}
 L28:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+988)) = int32(8844412)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+988)) = int32(8844394)
 	v158 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v152, v10+int32(988))
 	mBase = m.M
 	v159 = m.ExcPending

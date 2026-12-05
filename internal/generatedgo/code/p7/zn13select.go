@@ -536,7 +536,7 @@ func F__ZN13select_export9send_dataER4ListI4ItemE(m *base.Module, l0 int32, l1 i
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+200)) = v38 + int64(1)
 	v42 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4))
 	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[702]))) = v43 | int32(65536)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v42))+uint64(_consts[700]))) = v43 | int32(65536)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v25))+68)) = uint16(v3)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+64)) = v3
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v25))+56)) = int64(3289944948736)
@@ -1754,7 +1754,7 @@ L181:
 	goto L182
 L182:
 	;
-	v485 = F__my_b_write(m, v56, int32(8761110), int32(4))
+	v485 = F__my_b_write(m, v56, int32(8761092), int32(4))
 	mBase = m.M
 	v486 = m.ExcPending
 	if v486 != 0 {

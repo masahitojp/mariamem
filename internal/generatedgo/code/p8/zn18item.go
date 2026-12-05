@@ -125,7 +125,7 @@ func F__ZN18Item_cache_wrapper25check_vcol_func_processorEPv(m *base.Module, l0 
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v3 | int32(32)
 	if base.Ui32(v3) <= base.Ui32(int32(31)) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8651299)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8651281)
 	} else {
 	}
 	return int32(0)
@@ -828,7 +828,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 	v6 = m.G0
 	v8 = v6 - int32(32)
 	m.G0 = v8
-	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897171), int32(5))
+	v12 = F__ZN6String6appendEPKcm(m, l1, int32(8897153), int32(5))
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -844,7 +844,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 		if v19 != 0 {
 			return
 		} else {
-			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8536261), int32(8))
+			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8536243), int32(8))
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {
@@ -868,7 +868,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 							for {
 								v68 = v63 - int32(1)
 								v70 = base.I64_div_u_s(v60, int64(10))
-								v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v60+v70*int64(4294967286)))), 9692512, 1))))
+								v75 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v60+v70*int64(4294967286)))), 9692528, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 0, 1))) = uint8(v75)
 								if base.Ui64(int64(21474836479)) < base.Ui64(v60) {
 									v60 = v70
@@ -889,7 +889,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 								for {
 									v97 = v92 - int32(1)
 									v99 = base.I32_div_u_s(v91, int32(10))
-									v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v99*int32(246)+v91)&int32(255))), 9692512, 1))))
+									v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v99*int32(246)+v91)&int32(255))), 9692528, 1))))
 									*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 1))) = uint8(v105)
 									if base.Ui32(int32(9)) < base.Ui32(v91) {
 										v91 = v99
@@ -910,7 +910,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 							for {
 								v97 = v92 - int32(1)
 								v99 = base.I32_div_u_s(v91, int32(10))
-								v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v99*int32(246)+v91)&int32(255))), 9692512, 1))))
+								v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32((v99*int32(246)+v91)&int32(255))), 9692528, 1))))
 								*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 1))) = uint8(v105)
 								if base.Ui32(int32(9)) < base.Ui32(v91) {
 									v91 = v99
@@ -981,7 +981,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 										return
 									}
 								} else {
-									v161 = F__ZN6String6appendEPKcm(m, l1, int32(8918111), int32(9))
+									v161 = F__ZN6String6appendEPKcm(m, l1, int32(8918093), int32(9))
 									mBase = m.M
 									v162 = m.ExcPending
 									if v162 != 0 {
@@ -1065,7 +1065,7 @@ func F__ZN18Item_char_typecast5printEP6String15enum_query_type(m *base.Module, l
 							return
 						}
 					} else {
-						v161 = F__ZN6String6appendEPKcm(m, l1, int32(8918111), int32(9))
+						v161 = F__ZN6String6appendEPKcm(m, l1, int32(8918093), int32(9))
 						mBase = m.M
 						v162 = m.ExcPending
 						if v162 != 0 {
@@ -2835,7 +2835,7 @@ func F__ZN18Item_func_unsigned5printEP6String15enum_query_type(m *base.Module, l
 	_ = v16
 	var v17 int32
 	_ = v17
-	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8897171), int32(5))
+	v6 = F__ZN6String6appendEPKcm(m, l1, int32(8897153), int32(5))
 	mBase = m.M
 	v7 = m.ExcPending
 	if v7 != 0 {
@@ -2851,7 +2851,7 @@ func F__ZN18Item_func_unsigned5printEP6String15enum_query_type(m *base.Module, l
 		if v13 != 0 {
 			return
 		} else {
-			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8882238), int32(13))
+			v16 = F__ZN6String6appendEPKcm(m, l1, int32(8882220), int32(13))
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {

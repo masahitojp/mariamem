@@ -458,7 +458,7 @@ L1:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v6 + int32(-4)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v6 + int32(-32)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = v6 + int32(-8)
-	v67 = F_sscanf(m, v34, int32(8570535), v8)
+	v67 = F_sscanf(m, v34, int32(8570517), v8)
 	mBase = m.M
 	v70 = m.ExcPending
 	if v70 != 0 {
@@ -663,7 +663,7 @@ func F__ZL10find_filesP3THDP13Dynamic_arrayIP25st_mysql_const_lex_stringEPK12Lex
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 20, 4))) = l1
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v15))+16)) = uint8(v6)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+4)) = l0
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16073272)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16073288)
 	v22 = int32(8)
 	v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4)))
 	if v23 == v6 {

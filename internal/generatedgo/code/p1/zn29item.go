@@ -340,7 +340,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 												}
 											}
 										} else {
-											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+											*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 											v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 											if v80 == int32(1) {
 												v83 = int32(0)
@@ -370,7 +370,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 										v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 										if v80 == int32(1) {
 											v83 = int32(0)
@@ -423,7 +423,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 										v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 										if v80 == int32(1) {
 											v83 = int32(0)
@@ -453,7 +453,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -545,7 +545,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 										v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 										if v80 == int32(1) {
 											v83 = int32(0)
@@ -575,7 +575,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -628,7 +628,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -658,7 +658,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 								v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 								if v80 == int32(1) {
 									v83 = int32(0)
@@ -773,7 +773,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 											}
 										}
 									} else {
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 										v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 										if v80 == int32(1) {
 											v83 = int32(0)
@@ -803,7 +803,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -856,7 +856,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -886,7 +886,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 								v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 								if v80 == int32(1) {
 									v83 = int32(0)
@@ -978,7 +978,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 										}
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 									v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 									if v80 == int32(1) {
 										v83 = int32(0)
@@ -1008,7 +1008,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 								v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 								if v80 == int32(1) {
 									v83 = int32(0)
@@ -1061,7 +1061,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 									}
 								}
 							} else {
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 								v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 								if v80 == int32(1) {
 									v83 = int32(0)
@@ -1091,7 +1091,7 @@ func F__ZN29Item_func_spatial_precise_relD2Ev(m *base.Module, l0 int32) int32 {
 								}
 							}
 						} else {
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 							v80 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 							if v80 == int32(1) {
 								v83 = int32(0)

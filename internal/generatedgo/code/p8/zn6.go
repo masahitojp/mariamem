@@ -218,7 +218,7 @@ L7:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+80)) = l1
 	v79 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v14))+112)) = uint8(v79)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+140)) = int32(11791)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+140)) = int32(11792)
 	v83 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(l0))+560)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+64)) = v83
 	v85 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+548))
@@ -241,7 +241,7 @@ L7:
 	}
 L8:
 	;
-	v68 = F_open_cached_file(m, v31, v64, int32(8718604), int32(65536), int32(2097168))
+	v68 = F_open_cached_file(m, v31, v64, int32(8718586), int32(65536), int32(2097168))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {
@@ -251,7 +251,7 @@ L8:
 	}
 L9:
 	;
-	v42 = *(*int32)(unsafe.Add(mBase, _consts[1376]))
+	v42 = *(*int32)(unsafe.Add(mBase, _consts[1375]))
 	v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 4)))
 	v64 = v43
 	goto L8
@@ -263,10 +263,10 @@ L11:
 	v45 = int32(27406024)
 	v46 = F___pthread_mutex_lock(m, v45)
 	mBase = m.M
-	v47 = *(*int32)(unsafe.Add(mBase, _consts[1376]))
-	v48 = *(*int32)(unsafe.Add(mBase, _consts[1377]))
+	v47 = *(*int32)(unsafe.Add(mBase, _consts[1375]))
+	v48 = *(*int32)(unsafe.Add(mBase, _consts[1376]))
 	v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47+v48<<(uint(int32(2))%32))), 0, 4)))
-	v56 = *(*int32)(unsafe.Add(mBase, _consts[1375]))
+	v56 = *(*int32)(unsafe.Add(mBase, _consts[1374]))
 	if v48 != v56 {
 		goto L12
 	} else {
@@ -282,7 +282,7 @@ L13:
 	goto L14
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1377])) = v58
+	*(*int32)(unsafe.Add(mBase, _consts[1376])) = v58
 	v60 = F___pthread_mutex_unlock(m, v45)
 	mBase = m.M
 	v64 = v52

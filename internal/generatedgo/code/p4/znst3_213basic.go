@@ -42,33 +42,33 @@ func F__ZNSt3__213basic_filebufIcNS_11char_traitsIcEEE4openEPKcj(m *base.Module,
 	} else {
 		switch l2&int32(-3) - int32(1) {
 		case 0, 16:
-			v29 = int32(8714128)
+			v29 = int32(8714110)
 		default:
 			v27 = int32(0)
 			v29 = v27
 		case 4, 20:
-			v29 = int32(8708755)
+			v29 = int32(8708737)
 		case 7:
-			v29 = int32(8537406)
+			v29 = int32(8537388)
 		case 8, 24:
-			v29 = int32(8864765)
+			v29 = int32(8864747)
 		case 11:
-			v29 = int32(8707663)
+			v29 = int32(8707645)
 		case 12, 28:
-			v29 = int32(8708805)
+			v29 = int32(8708787)
 		case 15, 47:
 			v27 = int32(8423237)
 			v29 = v27
 		case 19, 51:
-			v29 = int32(8707566)
+			v29 = int32(8707548)
 		case 23:
-			v29 = int32(8864762)
+			v29 = int32(8864744)
 		case 27:
-			v29 = int32(8708801)
+			v29 = int32(8708783)
 		case 55:
-			v29 = int32(8864759)
+			v29 = int32(8864741)
 		case 59:
-			v29 = int32(8708797)
+			v29 = int32(8708779)
 		case 79, 111:
 			v29 = int32(8418743)
 		case 83, 115:

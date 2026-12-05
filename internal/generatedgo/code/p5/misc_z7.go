@@ -48,7 +48,7 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 12, 4))) = int32(0)
 	if l0 != 0 {
 		if l3 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825763), int32(8706166), int32(21470))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825745), int32(8706148), int32(21470))
 			mBase = m.M
 			v60 = m.ExcPending
 			if v60 != 0 {
@@ -136,7 +136,7 @@ func F__Z7ib_errfP3THD14ib_log_level_tjPKcz(m *base.Module, l0 int32, l1 int32, 
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825881), int32(8706166), int32(21469))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825863), int32(8706148), int32(21469))
 		mBase = m.M
 		v55 = m.ExcPending
 		if v55 != 0 {

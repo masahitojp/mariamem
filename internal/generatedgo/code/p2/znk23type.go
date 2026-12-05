@@ -60,7 +60,7 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 68, 2))))
 			v22 = v20 & int32(1)
 			if v22 != 0 {
-				v23 = int32(8953159)
+				v23 = int32(8953178)
 			} else {
 				v23 = v16
 			}
@@ -71,7 +71,7 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = v23
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v16
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040600)
 			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(52))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v6, int32(40), v30, v30__h)
@@ -90,13 +90,13 @@ func F__ZNK23Type_handler_hex_hybrid34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+100)) = uint16(v24)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+36)) = v24
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+32)) = int32(8953178)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 139, 1))) = uint8(v29)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v6))+138)) = uint8(v24)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+136)) = uint16(v24)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16039992)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040008)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+96)) = v60 | int32(32)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16046172)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16046188)
 		} else {
 		}
 		return v6
@@ -417,7 +417,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			v20 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 68, 2))))
 			v22 = v20 & int32(1)
 			if v22 != 0 {
-				v23 = int32(8953159)
+				v23 = int32(8953178)
 			} else {
 				v23 = v16
 			}
@@ -428,7 +428,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = v23
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = v16
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040600)
 			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(52))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v6, int32(40), v30, v30__h)
@@ -447,11 +447,11 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+100)) = uint16(v24)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+36)) = v24
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+32)) = int32(8953178)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 139, 1))) = uint8(v29)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v6))+138)) = uint8(v24)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+136)) = uint16(v24)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16039992)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16040008)
 			if v24|v29 != 0 {
 				if v29 != 0 {
 					v83 = v60 | int32(32)
@@ -461,7 +461,7 @@ func F__ZNK23Type_handler_int_result34make_num_distinct_aggregator_fieldEP11st_m
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+96)) = v83
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16046172)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16046188)
 		} else {
 		}
 		return v6
@@ -662,7 +662,7 @@ func F__ZNK23Type_handler_newdecimal16make_table_fieldEP11st_mem_rootPK25st_mysq
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v59))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+8)) = v68
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+4)) = v67
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59)))) = int32(16040600)
 				v89 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v59)), 24, 8))) = v89
 				v91, v91__h = 0x0, 0x0
@@ -692,7 +692,7 @@ func F__ZNK23Type_handler_newdecimal16make_table_fieldEP11st_mem_rootPK25st_mysq
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v59))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v59))+100)) = uint16(v122)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+36)) = v122
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v59))+32)) = int32(8953178)
 				if v76|v80 != 0 {
 					if v80 != 0 {
 						v138 = v113 | int32(32)
@@ -767,7 +767,7 @@ func F__ZNK23Type_handler_olddecimal16show_binlog_typeERK11Conv_sourceRK5FieldP6
 	v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 40, 4)))
 	v17 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 2))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = v17
-	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8827026), v10)
+	v20 = m.T0[v16].(func(*base.Module, int32, int32, int32, int32, int32) int32)(m, v14, v13, v12, int32(8827008), v10)
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {

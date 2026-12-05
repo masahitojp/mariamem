@@ -211,6 +211,6 @@ func F__ZNK24Item_func_xpath_position17func_name_cstringEv(m *base.Module, l0 in
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(14)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8548653)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8548635)
 	return
 }

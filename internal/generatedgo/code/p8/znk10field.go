@@ -19,7 +19,7 @@ func F__ZNK10Field_blob11char_lengthEv(m *base.Module, l0 int32) int32 {
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
 	v5 = v3 - int32(1)
 	if base.Ui32(v5) <= base.Ui32(int32(3)) {
-		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(2))%32))), 16063112, 4)))
+		v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5<<(uint(int32(2))%32))), 16063128, 4)))
 		v11 = v10
 	} else {
 		v11 = int32(0)

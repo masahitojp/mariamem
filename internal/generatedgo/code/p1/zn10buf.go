@@ -1000,7 +1000,7 @@ func F__ZN10buf_pool_t8LRU_warnEv(m *base.Module) {
 		v11 = m.G0
 		v13 = int32(1)
 		base.AtomicStore32_8(m, int32(18742752), int32(0), v13)
-		F__Z17sql_print_warningPKcz(m, int32(8846163), int32(0))
+		F__Z17sql_print_warningPKcz(m, int32(8846145), int32(0))
 		v19 = m.ExcPending
 		if v19 != 0 {
 			m.ExcPending = 0
@@ -1293,7 +1293,7 @@ L32:
 	}
 L33:
 	;
-	v72 = *(*int32)(unsafe.Add(mBase, _consts[1385]))
+	v72 = *(*int32)(unsafe.Add(mBase, _consts[1386]))
 	if v72 != 0 {
 		goto L34
 	} else {

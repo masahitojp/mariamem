@@ -674,7 +674,7 @@ L26:
 	;
 	v102 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 	v103 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102))+uint64(_consts[702]))) = v103 | int32(1024)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102))+uint64(_consts[700]))) = v103 | int32(1024)
 	v109 = v90
 	goto L17
 L27:
@@ -921,7 +921,7 @@ L48:
 	v458 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 	v459 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v458)), 16248, 4)))
 	v460 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v459)), 688, 4)))
-	v461 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v458))+uint64(_consts[703])))
+	v461 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v458))+uint64(_consts[701])))
 	F__ZN12Warning_info5clearEy(m, v460, v461)
 	mBase = m.M
 	v463 = m.ExcPending

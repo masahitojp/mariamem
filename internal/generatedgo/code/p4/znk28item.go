@@ -87,6 +87,6 @@ func F__ZNK28Item_nodeset_func_selfbyname17func_name_cstringEv(m *base.Module, l
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = int32(16)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8636496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(8636478)
 	return
 }

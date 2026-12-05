@@ -45,8 +45,8 @@ func F__ZN11in_longlong11create_itemEP3THD(m *base.Module, l0 int32, l1 int32) i
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 8))) = int64(957777707015)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12)) = int32(18522012)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 88, 8))) = int64(0)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+80)) = int32(16267728)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16266852)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+80)) = int32(16267744)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16266868)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = int32(21)
 		} else {
 		}

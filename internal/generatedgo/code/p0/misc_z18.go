@@ -249,7 +249,7 @@ func F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv(m *base.Module, l0 int32, l1 int32
 	var v32 int32
 	_ = v32
 	if l1 == int32(0) {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8595586), int32(8702624), int32(764))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8595568), int32(8702606), int32(764))
 		mBase = m.M
 		v13 = m.ExcPending
 		if v13 != 0 {
@@ -291,7 +291,7 @@ func F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv(m *base.Module, l0 int32, l1 int32
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 12, 4))) = v21
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+4)) = v21
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4))) = l1
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(12398)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(12399)
 					return v16
 				}
 			}
@@ -477,7 +477,7 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 	m.G0 = v9
 	v11 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 456, 8)))
 	if v11 != int64(1) {
-		v16 = F__ZN6String6appendEPKcm(m, l2, int32(8802467), int32(10))
+		v16 = F__ZN6String6appendEPKcm(m, l2, int32(8802449), int32(10))
 		mBase = m.M
 		v17 = m.ExcPending
 		if v17 != 0 {
@@ -518,9 +518,9 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 					} else {
 						v49 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 464, 8)))
 						if v49 == int64(0) {
-							v52 = int32(8927328)
+							v52 = int32(8927310)
 						} else {
-							v52 = int32(8927306)
+							v52 = int32(8927288)
 						}
 						v54 = F__ZN6String6appendEPKcm(m, l2, v52, int32(21))
 						mBase = m.M
@@ -552,9 +552,9 @@ func F__Z18view_store_optionsP3THDP10TABLE_LISTP6String(m *base.Module, l0 int32
 			} else {
 				v49 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 464, 8)))
 				if v49 == int64(0) {
-					v52 = int32(8927328)
+					v52 = int32(8927310)
 				} else {
-					v52 = int32(8927306)
+					v52 = int32(8927288)
 				}
 				v54 = F__ZN6String6appendEPKcm(m, l2, v52, int32(21))
 				mBase = m.M

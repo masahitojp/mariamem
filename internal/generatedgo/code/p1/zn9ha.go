@@ -55,13 +55,13 @@ func F__ZN9ha_myisam12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2
 	v5 = m.G0
 	v7 = v5 - int32(1024)
 	m.G0 = v7
-	v14 = F_fn_format(m, v7+int32(512), l1, int32(8953159), int32(8764617), int32(260))
+	v14 = F_fn_format(m, v7+int32(512), l1, int32(8953178), int32(8764599), int32(260))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {
 		return int32(0)
 	} else {
-		v21 = F_fn_format(m, v7, l2, int32(8953159), int32(8764617), int32(260))
+		v21 = F_fn_format(m, v7, l2, int32(8953178), int32(8764599), int32(260))
 		mBase = m.M
 		v22 = m.ExcPending
 		if v22 != 0 {
@@ -81,13 +81,13 @@ func F__ZN9ha_myisam12rename_tableEPKcS1_(m *base.Module, l0 int32, l1 int32, l2
 				} else {
 					v34 = int32(0)
 				}
-				v40 = F_fn_format(m, v7+int32(512), l1, int32(8953159), int32(8785391), int32(260))
+				v40 = F_fn_format(m, v7+int32(512), l1, int32(8953178), int32(8785373), int32(260))
 				mBase = m.M
 				v41 = m.ExcPending
 				if v41 != 0 {
 					return int32(0)
 				} else {
-					v45 = F_fn_format(m, v7, l2, int32(8953159), int32(8785391), int32(260))
+					v45 = F_fn_format(m, v7, l2, int32(8953178), int32(8785373), int32(260))
 					mBase = m.M
 					v46 = m.ExcPending
 					if v46 != 0 {

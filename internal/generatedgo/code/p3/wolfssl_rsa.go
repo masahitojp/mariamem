@@ -7139,7 +7139,7 @@ L549:
 	}
 L550:
 	;
-	v792 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v785<<(uint(int32(2))%32)+int32(15990304))), 0, 4)))
+	v792 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v785<<(uint(int32(2))%32)+int32(15990320))), 0, 4)))
 	v793 = v792
 	goto L552
 L551:
@@ -7233,7 +7233,7 @@ L566:
 	}
 L567:
 	;
-	v825 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v820+int32(15989280))), 0, 1))))
+	v825 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v820+int32(15989296))), 0, 1))))
 	v826 = v825
 	goto L569
 L568:

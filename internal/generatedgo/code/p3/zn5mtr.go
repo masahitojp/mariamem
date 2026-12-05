@@ -9,7 +9,7 @@ import (
 func F__ZN5mtr_t15finisher_updateEv(m *base.Module) {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618984, 0, 4))) = int32(12524)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618984, 0, 4))) = int32(12525)
 	return
 }
 func F__ZN5mtr_t8do_writeEv(m *base.Module, l0 int32, l1 int32) {
@@ -333,7 +333,7 @@ L20:
 L21:
 	;
 	v44 = base.AtomicFence(m)
-	v45 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v45 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v45 == int32(0) {
 		goto L19
 	} else {
@@ -341,7 +341,7 @@ L21:
 	}
 L22:
 	;
-	v48 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v48 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	if v48 != 0 {
 		goto L19
 	} else {
@@ -365,7 +365,7 @@ L25:
 	goto L26
 L26:
 	;
-	v59 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v59 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	v60 = int32(2147483647)
 	if v59&v60 != v60 {
 		goto L28
@@ -409,7 +409,7 @@ L32:
 	goto L31
 L33:
 	;
-	v82 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v82 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	v86 = base.AtomicRmwCmpxchg32(m, v30, int32(4), v82, v82-int32(1))
 	if v82 != v86 {
 		goto L33
@@ -504,7 +504,7 @@ L48:
 	v257 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
 	v259 = v257 + int32(24)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v256)), 0, 4))) = v259
-	*(*int32)(unsafe.Add(mBase, _consts[1186])) = v259
+	*(*int32)(unsafe.Add(mBase, _consts[1182])) = v259
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 24, 4))) = int32(18741664)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v257)), 28, 4))) = v256
 	goto L94
@@ -521,7 +521,7 @@ L52:
 L53:
 	;
 	v138 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27746216, 4, 4)))
-	v139 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v139 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	v140 = int32(1)
 	v144 = v139 & int32(2147483647)
 	if v144 != v140 {
@@ -617,7 +617,7 @@ L70:
 	goto L71
 L71:
 	;
-	v174 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v174 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v174 == int32(0) {
 		goto L73
 	} else {
@@ -637,7 +637,7 @@ L73:
 	goto L72
 L74:
 	;
-	v177 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v177 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	if v177 != 0 {
 		goto L73
 	} else {
@@ -646,7 +646,7 @@ L74:
 L75:
 	;
 	v178 = base.AtomicFence(m)
-	v179 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v179 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v179 == int32(0) {
 		goto L73
 	} else {
@@ -654,7 +654,7 @@ L75:
 	}
 L76:
 	;
-	v182 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v182 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	if v182 != 0 {
 		goto L73
 	} else {
@@ -678,7 +678,7 @@ L79:
 	goto L80
 L80:
 	;
-	v193 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v193 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v193 == int32(0) {
 		goto L82
 	} else {
@@ -701,7 +701,7 @@ L83:
 	goto L84
 L84:
 	;
-	v199 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v199 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	v203 = base.AtomicRmwCmpxchg32(m, v164, int32(4), v199, v199+int32(1))
 	if v199 != v203 {
 		goto L84
@@ -721,7 +721,7 @@ L86:
 	goto L85
 L87:
 	;
-	v214 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v214 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	v218 = base.AtomicRmwCmpxchg32(m, v164, int32(4), v214, v214-int32(1))
 	if v214 != v218 {
 		goto L87

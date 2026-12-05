@@ -315,7 +315,7 @@ L3:
 L4:
 	;
 	v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+168))
-	v26 = *(*int32)(unsafe.Add(mBase, _consts[1021]))
+	v26 = *(*int32)(unsafe.Add(mBase, _consts[1017]))
 	v33 = v24 + int32(base.Ui32(v26)>>(uint(int32(2))%32))&int32(1073741820) + int32(88)
 	v34 = int32(0)
 	if v9 == v34 {
@@ -651,7 +651,7 @@ L19:
 	}
 L20:
 	;
-	v66 = int32(8724927)
+	v66 = int32(8724909)
 	goto L25
 L21:
 	;

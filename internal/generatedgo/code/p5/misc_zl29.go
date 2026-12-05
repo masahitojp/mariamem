@@ -91,7 +91,7 @@ func F__ZL29btr_index_rec_validate_reportPKhS0_PK12dict_index_t(m *base.Module, 
 	if v22 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(8917510)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 8, 4))) = int32(8917492)
 		v27 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v21, v12+int32(8))
 		mBase = m.M
 		v28 = m.ExcPending
@@ -134,7 +134,7 @@ func F__ZL29btr_index_rec_validate_reportPKhS0_PK12dict_index_t(m *base.Module, 
 				}
 				return
 			} else {
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8924826)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8924808)
 				v37 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v31, v12+int32(8))
 				mBase = m.M
 				v38 = m.ExcPending
@@ -178,7 +178,7 @@ func F__ZL29btr_index_rec_validate_reportPKhS0_PK12dict_index_t(m *base.Module, 
 						}
 						return
 					} else {
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8925752)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = int32(8925734)
 						v48 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v42, v12+int32(8))
 						mBase = m.M
 						v49 = m.ExcPending
@@ -232,7 +232,7 @@ func F__ZL29btr_index_rec_validate_reportPKhS0_PK12dict_index_t(m *base.Module, 
 								}
 								return
 							} else {
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 156, 4))) = int32(8918160)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 156, 4))) = int32(8918142)
 								v99 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v93, v12+int32(156))
 								mBase = m.M
 								v100 = m.ExcPending

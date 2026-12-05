@@ -1661,7 +1661,7 @@ func F_wolfSSL_BN_mod_word(m *base.Module, l0 int32, l1 int32) int32 {
 								}
 								v130 = int64(32)
 								v132 = v122&int64(4294967295) + int64(base.Ui64(v122)>>(uint(v130)%64))
-								v143 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v132*int64(1431655765))>>(uint(v130)%64))*int64(4294967293)+v132)+int32(15991014))), 0, 1))))
+								v143 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(int64(base.Ui64(v132*int64(1431655765))>>(uint(v130)%64))*int64(4294967293)+v132)+int32(15991030))), 0, 1))))
 								v421 = v143
 							default:
 								v243 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 2))))

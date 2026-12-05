@@ -2273,7 +2273,7 @@ L4:
 	;
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-	v75 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v15+int32(32), v20, v72, v73, int32(8953159), l4)
+	v75 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v15+int32(32), v20, v72, v73, int32(8953178), l4)
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {
@@ -2883,7 +2883,7 @@ func F__Z14ut_list_removeI12ut_list_baseI9ib_lock_tMS1_12ut_list_nodeIS1_EEEvRT_
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v21 - int32(1)
 		return
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 		mBase = m.M
 		v29 = m.ExcPending
 		if v29 != 0 {

@@ -67,7 +67,7 @@ func F__ZN24Item_func_get_system_varD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -97,7 +97,7 @@ func F__ZN24Item_func_get_system_varD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -250,7 +250,7 @@ func F__ZN24Item_func_json_objectaggD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -280,7 +280,7 @@ func F__ZN24Item_func_json_objectaggD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -389,7 +389,7 @@ func F__ZN24Item_func_replace_oracle5printEP6String15enum_query_type(m *base.Mod
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	if l2&int32(8192) != 0 {
-		v13 = F__ZN6String6appendEPKcm(m, l1, int32(8642214), int32(14))
+		v13 = F__ZN6String6appendEPKcm(m, l1, int32(8642196), int32(14))
 		mBase = m.M
 		v14 = m.ExcPending
 		if v14 != 0 {

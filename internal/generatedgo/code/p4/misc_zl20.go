@@ -828,7 +828,7 @@ func F__ZL20innobase_show_statusP10handlertonP3THDPFbS2_PKcmS4_mS4_mE12ha_stat_t
 												v128 = v78
 												v130 = F___pthread_mutex_unlock(m, int32(27745008))
 												mBase = m.M
-												v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953159), int32(0), v62, v128)
+												v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953178), int32(0), v62, v128)
 												mBase = m.M
 												v136 = m.ExcPending
 												if v136 != 0 {
@@ -859,7 +859,7 @@ func F__ZL20innobase_show_statusP10handlertonP3THDPFbS2_PKcmS4_mS4_mE12ha_stat_t
 													v128 = v124
 													v130 = F___pthread_mutex_unlock(m, int32(27745008))
 													mBase = m.M
-													v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953159), int32(0), v62, v128)
+													v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953178), int32(0), v62, v128)
 													mBase = m.M
 													v136 = m.ExcPending
 													if v136 != 0 {
@@ -890,7 +890,7 @@ func F__ZL20innobase_show_statusP10handlertonP3THDPFbS2_PKcmS4_mS4_mE12ha_stat_t
 														v128 = v124
 														v130 = F___pthread_mutex_unlock(m, int32(27745008))
 														mBase = m.M
-														v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953159), int32(0), v62, v128)
+														v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953178), int32(0), v62, v128)
 														mBase = m.M
 														v136 = m.ExcPending
 														if v136 != 0 {
@@ -920,7 +920,7 @@ func F__ZL20innobase_show_statusP10handlertonP3THDPFbS2_PKcmS4_mS4_mE12ha_stat_t
 															v128 = v124
 															v130 = F___pthread_mutex_unlock(m, int32(27745008))
 															mBase = m.M
-															v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953159), int32(0), v62, v128)
+															v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953178), int32(0), v62, v128)
 															mBase = m.M
 															v136 = m.ExcPending
 															if v136 != 0 {
@@ -970,7 +970,7 @@ func F__ZL20innobase_show_statusP10handlertonP3THDPFbS2_PKcmS4_mS4_mE12ha_stat_t
 																	v128 = v116 + v111
 																	v130 = F___pthread_mutex_unlock(m, int32(27745008))
 																	mBase = m.M
-																	v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953159), int32(0), v62, v128)
+																	v135 = m.T0[l2].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32)(m, l1, int32(16880260), int32(6), int32(8953178), int32(0), v62, v128)
 																	mBase = m.M
 																	v136 = m.ExcPending
 																	if v136 != 0 {
@@ -2299,7 +2299,7 @@ L14:
 L15:
 	;
 	v86 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
-	v87 = int32(8953159)
+	v87 = int32(8953178)
 	v90 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v25+int32(896), int32(527), v86, v87, v87, int32(0))
 	mBase = m.M
 	v91 = m.ExcPending
@@ -2382,9 +2382,9 @@ L24:
 	v1362 = int32(0)
 	base.MemoryFill(m, v25+int32(120), v1362, int32(68))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+148)) = int32(8)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+144)) = int32(8775089)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+144)) = int32(8775071)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+116)) = int32(4)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+112)) = int32(8747624)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+112)) = int32(8747606)
 	v1376 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v25))+128)) = v1376
 	F__Z14backup_log_ddlPK15backup_log_info(m, v25+int32(112))
@@ -2471,7 +2471,7 @@ L34:
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v25))+1448)) = uint8(v131)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+1440)) = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+1436)) = l0
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+1432)) = int32(16073272)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+1432)) = int32(16073288)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+1452)) = v25 + int32(1456)
 	goto L36
 L35:
@@ -2577,7 +2577,7 @@ L50:
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v183)), 44, 8))) = v218
 	v221 = int32(2)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v183)), 616, 4))) = v221
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v183+int32(756), v221, v214, v211, int32(9), int32(1), int32(8706217), int32(1408))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v183+int32(756), v221, v214, v211, int32(9), int32(1), int32(8706199), int32(1408))
 	mBase = m.M
 	v231 = m.ExcPending
 	if v231 != 0 {
@@ -2698,8 +2698,8 @@ L65:
 L66:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+72)) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+68)) = int32(8698550)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+64)) = int32(8827215)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+68)) = int32(8698532)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+64)) = int32(8827197)
 	v289 = v25 + int32(112)
 	v291 = v25 + int32(896)
 	v296 = m.G0
@@ -2886,7 +2886,7 @@ L93:
 	v386 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v270))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+104)) = int32(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+100)) = v386
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+96)) = int32(8827215)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+96)) = int32(8827197)
 	v393 = v25 + int32(1488)
 	v395 = v25 + int32(896)
 	v400 = m.G0
@@ -2899,7 +2899,7 @@ L93:
 	}
 L94:
 	;
-	v431 = int32(8953159)
+	v431 = int32(8953178)
 	v434 = F_fn_format(m, v25+int32(112), v25+int32(1488), v431, v431, int32(260))
 	mBase = m.M
 	v435 = m.ExcPending
@@ -3142,7 +3142,7 @@ L126:
 L127:
 	;
 	v584 = int32(1)
-	v587 = F__Z18check_if_log_tablePK10TABLE_LISTbPKc(m, v581, v584, int32(8747624))
+	v587 = F__Z18check_if_log_tablePK10TABLE_LISTbPKc(m, v581, v584, int32(8747606))
 	mBase = m.M
 	v588 = m.ExcPending
 	if v588 != 0 {
@@ -3231,7 +3231,7 @@ L138:
 	v655 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18632664, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v626))+2492)) = v655
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v626))+2476)) = v655
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v626+int32(3204), int32(2), base.I32_wrap_i64(v652), base.I32_wrap_i64(v655), v649, int32(1), int32(8595252), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v626+int32(3204), int32(2), base.I32_wrap_i64(v652), base.I32_wrap_i64(v655), v649, int32(1), int32(8595234), int32(2687))
 	mBase = m.M
 	v668 = m.ExcPending
 	if v668 != 0 {
@@ -3608,7 +3608,7 @@ L186:
 L187:
 	;
 	v805 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v623))))
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v779, v803, v805, v769, int32(9), int32(1), int32(8703543), int32(1886))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v779, v803, v805, v769, int32(9), int32(1), int32(8703525), int32(1886))
 	mBase = m.M
 	v811 = m.ExcPending
 	if v811 != 0 {
@@ -4021,7 +4021,7 @@ L246:
 	v1170 = m.G0
 	v1172 = v1170 - int32(512)
 	m.G0 = v1172
-	v1176 = int32(8953159)
+	v1176 = int32(8953178)
 	v1179 = F_fn_format(m, v1172, v1162, v1176, v1176, int32(260))
 	mBase = m.M
 	v1180 = m.ExcPending
@@ -4558,7 +4558,7 @@ L330:
 	}
 L331:
 	;
-	v1462 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8927135, 0, 8)))
+	v1462 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8927117, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1457)), 14, 8))) = v1462
 	v1465 = int32(0)
 	base.Simd_p_fx665(m, v1457)
@@ -4607,7 +4607,7 @@ L336:
 	;
 	v1511 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1503)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v25))+32)) = v1511
-	v1519 = F_my_snprintf(m, v25+int32(112), int32(515), int32(8746994), v25+int32(32))
+	v1519 = F_my_snprintf(m, v25+int32(112), int32(515), int32(8746976), v25+int32(32))
 	mBase = m.M
 	v1520 = m.ExcPending
 	if v1520 != 0 {

@@ -41,7 +41,7 @@ func F__ZN3_x24_08__invokeEPyjPK14lzma_allocatorPKhPmmPhS6_m(m *base.Module, l0 
 			m.G0 = v12 + int32(32)
 			return int32(11)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8559864)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8559846)
 			F_my_error(m, int32(4185), int32(2112), v12)
 			mBase = m.M
 			v32 = m.ExcPending
@@ -61,7 +61,7 @@ func F__ZN3_x24_08__invokeEPyjPK14lzma_allocatorPKhPmmPhS6_m(m *base.Module, l0 
 			m.G0 = v12 + int32(32)
 			return int32(11)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8559864)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8559846)
 			F_my_error(m, int32(4185), int32(2112), v12+int32(16))
 			mBase = m.M
 			v45 = m.ExcPending

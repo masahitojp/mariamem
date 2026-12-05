@@ -1467,7 +1467,7 @@ L43:
 	}
 L44:
 	;
-	v243 = *(*int32)(unsafe.Add(mBase, _consts[1093]))
+	v243 = *(*int32)(unsafe.Add(mBase, _consts[1089]))
 	if base.Ui32(int32(14)) <= base.Ui32(v243) {
 		goto L48
 	} else {
@@ -1653,7 +1653,7 @@ func F__ZL22fts_fetch_store_doc_idPvS_(m *base.Module, l0 int32, l1 int32) int32
 	if v12 == int32(1) {
 		v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 20, 4)))
 		if base.Ui32(v15-int32(32)) <= base.Ui32(int32(-32)) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8878209), int32(8702712), int32(2304))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8878191), int32(8702694), int32(2304))
 			mBase = m.M
 			v53 = m.ExcPending
 			if v53 != 0 {
@@ -1680,7 +1680,7 @@ func F__ZL22fts_fetch_store_doc_idPvS_(m *base.Module, l0 int32, l1 int32) int32
 				return int32(0)
 			} else {
 				if v33 != int32(1) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820594), int32(8702712), int32(2310))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820576), int32(8702694), int32(2310))
 					mBase = m.M
 					v58 = m.ExcPending
 					if v58 != 0 {
@@ -1697,7 +1697,7 @@ func F__ZL22fts_fetch_store_doc_idPvS_(m *base.Module, l0 int32, l1 int32) int32
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8745345), int32(8702712), int32(2303))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8745327), int32(8702694), int32(2303))
 		mBase = m.M
 		v48 = m.ExcPending
 		if v48 != 0 {
@@ -2038,7 +2038,7 @@ func F__ZL22row_undo_mod_clust_lowP11undo_node_tPPtPP16mem_block_info_tS4_PhP9qu
 				} else {
 					v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
 					if v52 != 0 {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8700055), int32(8705700), int32(135))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8700037), int32(8705682), int32(135))
 						mBase = m.M
 						v160 = m.ExcPending
 						if v160 != 0 {

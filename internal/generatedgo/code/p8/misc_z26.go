@@ -64,22 +64,22 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 	v6 = base.B2i32(v5 != l0)
 	if v6 == v2 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752088, 0, 4))) = int32(16409)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = int32(16410)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = int32(16411)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752088, 0, 4))) = int32(16410)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = int32(16411)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = int32(16412)
 	} else {
 	}
 	if l0 == int32(0) {
 		v30 = v2
 		if v6 == int32(0) {
-			v35 = *(*int32)(unsafe.Add(mBase, _consts[1826]))
+			v35 = *(*int32)(unsafe.Add(mBase, _consts[1825]))
 			F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 			mBase = m.M
 			v37 = m.ExcPending
 			if v37 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, _consts[1826])) = int32(0)
+				*(*int32)(unsafe.Add(mBase, _consts[1825])) = int32(0)
 				return v30
 			}
 		} else {
@@ -91,14 +91,14 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 		if v21 == int32(0) {
 			v30 = v2
 			if v6 == int32(0) {
-				v35 = *(*int32)(unsafe.Add(mBase, _consts[1826]))
+				v35 = *(*int32)(unsafe.Add(mBase, _consts[1825]))
 				F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 				mBase = m.M
 				v37 = m.ExcPending
 				if v37 != 0 {
 					return int32(0)
 				} else {
-					*(*int32)(unsafe.Add(mBase, _consts[1826])) = int32(0)
+					*(*int32)(unsafe.Add(mBase, _consts[1825])) = int32(0)
 					return v30
 				}
 			} else {
@@ -113,14 +113,14 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 			} else {
 				v30 = v25
 				if v6 == int32(0) {
-					v35 = *(*int32)(unsafe.Add(mBase, _consts[1826]))
+					v35 = *(*int32)(unsafe.Add(mBase, _consts[1825]))
 					F__Z13plugin_unlockP3THDP13st_plugin_int(m, int32(0), v35)
 					mBase = m.M
 					v37 = m.ExcPending
 					if v37 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, _consts[1826])) = int32(0)
+						*(*int32)(unsafe.Add(mBase, _consts[1825])) = int32(0)
 						return v30
 					}
 				} else {
@@ -273,7 +273,7 @@ L7:
 	;
 	v31 = v6 + int32(1055)
 	v32 = v6 + int32(32)
-	v34 = int32(8801837)
+	v34 = int32(8801819)
 	goto L8
 L8:
 	;
@@ -1348,7 +1348,7 @@ L92:
 	goto L93
 L93:
 	;
-	v506 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v506 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	v509 = int32(8)
 	v519 = (v506 - int32(1)) & (v492 + (v487<<(uint(v509)%32)|int32(base.Ui32(v487&int32(65280))>>(uint(v509)%32)))&int32(65535))
 	if base.Ui32(v519) < base.Ui32(int32(112)) {

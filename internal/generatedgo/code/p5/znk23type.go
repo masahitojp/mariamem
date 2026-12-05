@@ -39,7 +39,7 @@ func F__ZNK23Type_handler_int_result13make_cmp_itemEP3THDPK15charset_info_st(m *
 	} else {
 		if v7 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16255548)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16255564)
 		} else {
 		}
 		return v7

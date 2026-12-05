@@ -132,7 +132,7 @@ func F__ZL13find_bookmarkPKcS0_i(m *base.Module, l0 int32, l1 int32, l2 int32) i
 			m.G0 = v21
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 8, 4))) = int32(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = l1
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8714431)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(8714413)
 			v29 = v21 + int32(1)
 			v32 = m.G0
 			v34 = v32 - int32(16)

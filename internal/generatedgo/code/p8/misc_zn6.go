@@ -377,11 +377,11 @@ L10:
 	}
 L11:
 	;
-	v71 = int32(11789)
+	v71 = int32(11790)
 	goto L13
 L12:
 	;
-	v71 = int32(11790)
+	v71 = int32(11791)
 	goto L13
 L13:
 	;
@@ -578,7 +578,7 @@ L36:
 L37:
 	;
 	v141 = int32(0)
-	v148 = F_init_queue(m, v23+int32(148), v126, v141, v141, int32(11791), v23+int32(184), v141, v141)
+	v148 = F_init_queue(m, v23+int32(148), v126, v141, v141, int32(11792), v23+int32(184), v141, v141)
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {
@@ -1235,7 +1235,7 @@ func F__ZN6in_rowD0Ev(m *base.Module, l0 int32) {
 	_ = v117
 	var v121 int32
 	_ = v121
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215740)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215756)
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4)))
 	if v12 == int32(0) {
 		goto L1
@@ -1244,7 +1244,7 @@ func F__ZN6in_rowD0Ev(m *base.Module, l0 int32) {
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(16215920)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = int32(16215936)
 	v92 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))
 	if v92 == int32(0) {
 		goto L18
@@ -1266,7 +1266,7 @@ L3:
 L4:
 	;
 	v33 = v29 - int32(16)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(16215920)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4))) = int32(16215936)
 	v37 = v29 - int32(8)
 	v38 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 0, 4)))
 	if v38 == int32(0) {

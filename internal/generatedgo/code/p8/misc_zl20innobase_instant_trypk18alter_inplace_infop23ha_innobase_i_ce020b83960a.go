@@ -5046,7 +5046,7 @@ L409:
 	}
 L410:
 	;
-	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v2683, int32(8668071), v2682)
+	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v2683, int32(8668053), v2682)
 	mBase = m.M
 	v2687 = m.ExcPending
 	if v2687 != 0 {
@@ -5066,7 +5066,7 @@ L411:
 	}
 L412:
 	;
-	v2694 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2683, int32(8943791), l4)
+	v2694 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v2683, int32(8943810), l4)
 	mBase = m.M
 	v2695 = m.ExcPending
 	if v2695 != 0 {
@@ -5083,7 +5083,7 @@ L413:
 	}
 L414:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 32, 4))) = int32(8685555)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 32, 4))) = int32(8685537)
 	F_my_error(m, int32(1815), int32(0), v34+int32(32))
 	mBase = m.M
 	v2705 = m.ExcPending
@@ -5478,7 +5478,7 @@ L468:
 	goto L420
 L469:
 	;
-	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v3050, int32(8570566), int32(base.Ui32(v3048)>>(uint(int32(10))%32))&int32(1023)|int32(base.Ui32(v3047)>>(uint(int32(4))%32))&int32(67043328)-int32(3)|v3049<<(uint(int32(31))%32))
+	F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v3050, int32(8570548), int32(base.Ui32(v3048)>>(uint(int32(10))%32))&int32(1023)|int32(base.Ui32(v3047)>>(uint(int32(4))%32))&int32(67043328)-int32(3)|v3049<<(uint(int32(31))%32))
 	mBase = m.M
 	v3068 = m.ExcPending
 	if v3068 != 0 {
@@ -5489,7 +5489,7 @@ L469:
 L470:
 	;
 	v3070 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v36))))
-	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v3050, int32(8668071), v3070)
+	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v3050, int32(8668053), v3070)
 	mBase = m.M
 	v3072 = m.ExcPending
 	if v3072 != 0 {
@@ -5499,7 +5499,7 @@ L470:
 	}
 L471:
 	;
-	v3074 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v3050, int32(8944140), l4)
+	v3074 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v3050, int32(8944159), l4)
 	mBase = m.M
 	v3075 = m.ExcPending
 	if v3075 != 0 {
@@ -5516,7 +5516,7 @@ L472:
 	}
 L473:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 4))) = int32(8685484)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 16, 4))) = int32(8685466)
 	F_my_error(m, int32(1815), int32(0), v34+int32(16))
 	mBase = m.M
 	v3083 = m.ExcPending
@@ -5586,7 +5586,7 @@ L482:
 	}
 L483:
 	;
-	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v3091, int32(8668071), v3090)
+	F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v3091, int32(8668053), v3090)
 	mBase = m.M
 	v3095 = m.ExcPending
 	if v3095 != 0 {
@@ -5606,7 +5606,7 @@ L484:
 	}
 L485:
 	;
-	v3101 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v3091, int32(8943791), l4)
+	v3101 = F__Z12que_eval_sqlP11pars_info_tPKcP5trx_t(m, v3091, int32(8943810), l4)
 	mBase = m.M
 	v3102 = m.ExcPending
 	if v3102 != 0 {
@@ -5623,7 +5623,7 @@ L486:
 	}
 L487:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(8685555)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(8685537)
 	F_my_error(m, int32(1815), int32(0), v34)
 	mBase = m.M
 	v3110 = m.ExcPending
@@ -6178,7 +6178,7 @@ L550:
 L551:
 	;
 	v3723 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3481)), 8, 2))))
-	v3725 = *(*int32)(unsafe.Add(mBase, _consts[1447]))
+	v3725 = *(*int32)(unsafe.Add(mBase, _consts[1446]))
 	v3726 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v3507))+4)))
 	v3728 = v3726 & int32(254)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v3507))+4)) = uint8(v3728)
@@ -6558,7 +6558,7 @@ L595:
 	v4036 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3998-int32(2))), 0, 2))))
 	v4037 = int32(8)
 	v4043 = (v4036<<(uint(v4037)%32) | int32(base.Ui32(v4036)>>(uint(v4037)%32))) & int32(65535)
-	v4047 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v4047 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	v4049 = (v4028 - v4047) & v3998
 	v4050 = int32(*(*int8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4049)), 42, 1))))
 	if v4050 < v4028 {
@@ -6970,7 +6970,7 @@ L655:
 	goto L584
 L656:
 	;
-	v4370 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v4370 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	if v3998&(v4370-int32(1))&int32(65531) != int32(112) {
 		goto L586
 	} else {

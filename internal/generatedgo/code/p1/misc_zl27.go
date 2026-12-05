@@ -726,7 +726,7 @@ L11:
 L12:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 44, 4))) = int32(5)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+40)) = int32(8573909)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+40)) = int32(8573891)
 	v75 = int32(0)
 	v77 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 0, 4)))
 	if v77 != 0 {
@@ -796,7 +796,7 @@ L20:
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v62))+8)) = uint16(v96)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62))+4)) = v96
 	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 28, 4))) = v98
 	base.Simd_p_v128_store(m, v62, v91, v97, v97__h)
@@ -840,7 +840,7 @@ L25:
 	;
 	v149 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 80, 4))) = v149
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16261360)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16261376)
 	v153 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v62))+68)))
 	v155 = v153 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v62))+68)) = uint16(v155)
@@ -861,8 +861,8 @@ L25:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v62))+128)) = v168
 	v174 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v94))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v62)), 172, 4))) = v149
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62))+148)) = int32(16266812)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16265924)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62))+148)) = int32(16266828)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v62)))) = int32(16265940)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v62))+52)) = v174
 	base.Simd_p_v128_store(m, v62, int32(152), v97, v97__h)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v62))+168)) = uint8(v149)

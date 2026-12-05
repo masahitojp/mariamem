@@ -4078,7 +4078,7 @@ L33:
 L34:
 	;
 	v41 = base.AtomicFence(m)
-	v42 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v42 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v42 == int32(0) {
 		goto L32
 	} else {
@@ -4086,7 +4086,7 @@ L34:
 	}
 L35:
 	;
-	v45 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v45 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	if v45 != 0 {
 		goto L32
 	} else {
@@ -4110,7 +4110,7 @@ L38:
 	goto L39
 L39:
 	;
-	v56 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v56 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v56 == int32(0) {
 		goto L41
 	} else {
@@ -4153,7 +4153,7 @@ L45:
 	goto L44
 L46:
 	;
-	v77 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v77 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	v81 = base.AtomicRmwCmpxchg32(m, v27, int32(4), v77, v77-int32(1))
 	if v77 != v81 {
 		goto L46
@@ -4424,7 +4424,7 @@ L95:
 L96:
 	;
 	v158 = base.AtomicFence(m)
-	v159 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v159 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v159 == int32(0) {
 		goto L94
 	} else {
@@ -4432,7 +4432,7 @@ L96:
 	}
 L97:
 	;
-	v162 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v162 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	if v162 != 0 {
 		goto L94
 	} else {
@@ -4456,7 +4456,7 @@ L100:
 	goto L101
 L101:
 	;
-	v173 = *(*int32)(unsafe.Add(mBase, _consts[1179]))
+	v173 = *(*int32)(unsafe.Add(mBase, _consts[1175]))
 	if v173 == int32(0) {
 		goto L103
 	} else {
@@ -4499,7 +4499,7 @@ L107:
 	goto L106
 L108:
 	;
-	v194 = *(*int32)(unsafe.Add(mBase, _consts[1180]))
+	v194 = *(*int32)(unsafe.Add(mBase, _consts[1176]))
 	v198 = base.AtomicRmwCmpxchg32(m, v144, int32(4), v194, v194-int32(1))
 	if v194 != v198 {
 		goto L108
@@ -5702,7 +5702,7 @@ func F__Z15my_double_rounddxbb(m *base.Module, l0 float64, l1 int64) float64 {
 	v11 = l1 >> (uint(int64(63)) % 64)
 	v13 = l1 ^ v11 - v11
 	if base.Ui64(v13) <= base.Ui64(int64(308)) {
-		v19 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v13)<<(uint(int32(3))%32))), 16007296, 8)))
+		v19 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(base.I32_wrap_i64(v13)<<(uint(int32(3))%32))), 16007312, 8)))
 		v23 = v19
 	} else {
 		v22 = F_pow(m, float64(10), base.F64_convert_i64_u(v13))

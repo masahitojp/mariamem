@@ -3403,7 +3403,7 @@ L66:
 	}
 L67:
 	;
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l0, int32(1), int32(1105), int32(8634282))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l0, int32(1), int32(1105), int32(8634264))
 	mBase = m.M
 	v246 = m.ExcPending
 	if v246 != 0 {

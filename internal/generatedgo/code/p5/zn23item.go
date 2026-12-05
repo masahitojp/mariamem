@@ -581,7 +581,7 @@ func F__ZN23Item_func_weight_string18fix_length_and_decEP3THD(m *base.Module, l0
 		}
 	}
 	if v23&int32(63) == int32(0) {
-		v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32)+int32(8966276))), 0, 4)))
+		v58 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49<<(uint(int32(2))%32)+int32(8966292))), 0, 4)))
 		v160 = v58 | v23&int32(192)
 	} else {
 		v68 = v23 & (int32(0) - v23&int32(1)) & int32(65793)
@@ -742,7 +742,7 @@ func F__ZN23Item_json_str_multipathD2Ev(m *base.Module, l0 int32) int32 {
 	}
 L1:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	v61 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 	if v61 == int32(1) {
 		goto L16
@@ -898,7 +898,7 @@ func F__ZN23Item_static_string_func25check_vcol_func_processorEPv(m *base.Module
 		if v4 != 0 {
 			v12 = v4
 		} else {
-			v12 = int32(8953159)
+			v12 = int32(8953178)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v12
 	} else {

@@ -436,7 +436,7 @@ L6:
 	goto L7
 L7:
 	;
-	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v21+int32(4172), int32(2), base.I32_wrap_i64(v60), base.I32_wrap_i64(v63), int32(3), int32(1), int32(8595252), int32(2687))
+	F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v21+int32(4172), int32(2), base.I32_wrap_i64(v60), base.I32_wrap_i64(v63), int32(3), int32(1), int32(8595234), int32(2687))
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {
@@ -1085,7 +1085,7 @@ L85:
 L86:
 	;
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v21))+2464)) = int64(14)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+2460)) = int32(8799276)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+2460)) = int32(8799258)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+2456)) = v307
 	goto L83
 L87:

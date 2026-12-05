@@ -2293,7 +2293,7 @@ L11:
 	goto L1
 L12:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8717948)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 16, 4))) = int32(8717930)
 	F_my_error(m, int32(1618), int32(1024), v10+int32(16))
 	mBase = m.M
 	v58 = m.ExcPending
@@ -2319,7 +2319,7 @@ L15:
 L16:
 	;
 	v72 = int32(-1)
-	v78 = F_fn_format(m, v10+int32(48), l1, int32(8953159), int32(8757662), int32(6))
+	v78 = F_fn_format(m, v10+int32(48), l1, int32(8953178), int32(8757644), int32(6))
 	mBase = m.M
 	v79 = m.ExcPending
 	if v79 != 0 {
@@ -2338,7 +2338,7 @@ L17:
 	}
 L18:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8717932)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 4))) = int32(8717914)
 	F_my_error(m, int32(1618), int32(1024), v10)
 	mBase = m.M
 	v71 = m.ExcPending
@@ -2430,7 +2430,7 @@ L28:
 	goto L27
 L29:
 	;
-	v120 = F_fn_format(m, v10+int32(48), l1, int32(8953159), int32(8722252), int32(6))
+	v120 = F_fn_format(m, v10+int32(48), l1, int32(8953178), int32(8722234), int32(6))
 	mBase = m.M
 	v121 = m.ExcPending
 	if v121 != 0 {

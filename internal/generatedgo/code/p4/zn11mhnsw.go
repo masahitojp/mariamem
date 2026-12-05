@@ -136,7 +136,7 @@ func F__ZN11MHNSW_ShareC2EP5TABLE(m *base.Module, l0 int32, l1 int32) int32 {
 	base.Simd_p_v128_store(m, l0, int32(320), v5, v5__h)
 	base.Simd_p_v128_store(m, l0, int32(336), v5, v5__h)
 	v24 = l0 + int32(352)
-	v33 = F_my_hash_init2(m, v3, v24, v3, int32(18521900), int32(8), v3, v3, int32(12209), v3, int32(1))
+	v33 = F_my_hash_init2(m, v3, v24, v3, int32(18521900), int32(8), v3, v3, int32(12210), v3, int32(1))
 	mBase = m.M
 	v36 = m.ExcPending
 	if v36 != 0 {

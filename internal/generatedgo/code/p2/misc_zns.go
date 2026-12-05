@@ -25,7 +25,7 @@ func F__ZNSt11logic_errorC2EPKc(m *base.Module, l0 int32, l1 int32) int32 {
 	var v27 int32
 	_ = v27
 	v5 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963416)
 	v8 = F_strlen(m, l1)
 	mBase = m.M
 	v11 = F__Znwm(m, v8+int32(13))

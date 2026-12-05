@@ -64,7 +64,7 @@ func F__ZN3LEX17sp_add_agg_cfetchEv(m *base.Module, l0 int32) int32 {
 		if v14 == int32(0) {
 			return int32(1)
 		} else {
-			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 			v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 2352, 4)))
 			v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4444, 4)))
 			v31 = int32(0)
@@ -76,7 +76,7 @@ func F__ZN3LEX17sp_add_agg_cfetchEv(m *base.Module, l0 int32) int32 {
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+12)) = int32(1)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v14))+4)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(17034412)
-			v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+			v45 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 			v46 = F__ZN7sp_head9add_instrEP8sp_instr(m, v45, v14)
 			mBase = m.M
 			v47 = m.ExcPending
@@ -418,8 +418,8 @@ L24:
 	goto L25
 L25:
 	;
-	v119 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
-	v120 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+	v119 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
+	v120 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 	v121 = m.G0
 	v123 = v121 - int32(16)
 	m.G0 = v123
@@ -752,7 +752,7 @@ L66:
 	}
 L67:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178]))) = v296
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176]))) = v296
 	v300 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v296)), 200, 4)))
 	if v300 != int32(18586424) {
 		goto L68
@@ -1094,7 +1094,7 @@ L1:
 	}
 L2:
 	;
-	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+	v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 	v34 = m.G0
 	v36 = v34 - int32(16)
 	m.G0 = v36
@@ -1123,7 +1123,7 @@ L6:
 	goto L7
 L7:
 	;
-	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+	v21 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 	v26 = F__ZN11sp_pcontext10push_labelEP3THDPK25st_mysql_const_lex_stringjN8sp_label9enum_typeEP4ListIS5_E(m, v21, l1, l2, int32(0), int32(3), v21+int32(212))
 	mBase = m.M
 	v27 = m.ExcPending
@@ -1134,13 +1134,13 @@ L7:
 	}
 L8:
 	;
-	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 	v31 = v20
 	v32 = v15
 	goto L2
 L9:
 	;
-	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+	v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 212, 4)))
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29)), 4, 4)))
 	v31 = v28
@@ -1871,8 +1871,8 @@ L103:
 	goto L105
 L104:
 	;
-	v396 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
-	v397 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1178])))
+	v396 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
+	v397 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[1176])))
 	v398 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+8))
 	v399 = F__ZN7sp_head14add_instr_jumpEP3THDP11sp_pcontextj(m, v396, l1, v397, v398)
 	mBase = m.M
@@ -1960,7 +1960,7 @@ func F__ZN3LEX17sp_pop_loop_labelEP3THDPK25st_mysql_const_lex_string(m *base.Mod
 	} else {
 		v29 = v3
 	}
-	v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[769])))
+	v30 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[767])))
 	F__ZN7sp_head9backpatchEP8sp_label(m, v30, v29)
 	mBase = m.M
 	v34 = m.ExcPending

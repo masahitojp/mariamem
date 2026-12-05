@@ -820,11 +820,11 @@ L21:
 	}
 L22:
 	;
-	v84 = int32(8533334)
+	v84 = int32(8533316)
 	goto L24
 L23:
 	;
-	v84 = int32(8550935)
+	v84 = int32(8550917)
 	goto L24
 L24:
 	;
@@ -882,7 +882,7 @@ L32:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+12)) = l3
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+8)) = v134
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19))+4)) = v132
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(8752381)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v19)))) = int32(8752363)
 	F_my_error(m, int32(1318), int32(0), v19)
 	mBase = m.M
 	v143 = m.ExcPending
@@ -1382,7 +1382,7 @@ L109:
 	goto L110
 L110:
 	;
-	v328 = F__ZN6String6appendEPKcm(m, v19+int32(600), int32(8927028), int32(7))
+	v328 = F__ZN6String6appendEPKcm(m, v19+int32(600), int32(8927010), int32(7))
 	mBase = m.M
 	v329 = m.ExcPending
 	if v329 != 0 {
@@ -2263,7 +2263,7 @@ L264:
 	}
 L265:
 	;
-	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l1, int32(1), int32(1105), int32(8597401))
+	F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l1, int32(1), int32(1105), int32(8597383))
 	mBase = m.M
 	v701 = m.ExcPending
 	if v701 != 0 {
@@ -3337,11 +3337,11 @@ L20:
 	}
 L21:
 	;
-	v76 = int32(8533334)
+	v76 = int32(8533316)
 	goto L23
 L22:
 	;
-	v76 = int32(8550935)
+	v76 = int32(8550917)
 	goto L23
 L23:
 	;
@@ -3401,7 +3401,7 @@ L31:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+12)) = v126
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+8)) = v21
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+4)) = v125
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(8775622)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(8775604)
 	F_my_error(m, int32(1318), int32(0), v18)
 	mBase = m.M
 	v136 = m.ExcPending

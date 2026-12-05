@@ -679,7 +679,7 @@ func F__pcre2_ord2utf_8(m *base.Module, l0 int32, l1 int32) int32 {
 	var v118 int32
 	_ = v118
 	v3 = int32(0)
-	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075640, 0, 4)))
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16075656, 0, 4)))
 	if v8 == v3 {
 		goto L2
 	} else {
@@ -687,7 +687,7 @@ func F__pcre2_ord2utf_8(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 L1:
 	;
-	v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(2))%32))), 16075648, 4)))
+	v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v112<<(uint(int32(2))%32))), 16075664, 4)))
 	v118 = v117 | v109
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v111)), 0, 1))) = uint8(v118)
 	return v112 + int32(1)
@@ -702,7 +702,7 @@ L3:
 	goto L4
 L4:
 	;
-	v15 = int32(16075616)
+	v15 = int32(16075632)
 	v17 = v3
 	goto L9
 L5:

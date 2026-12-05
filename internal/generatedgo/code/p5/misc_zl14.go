@@ -501,7 +501,7 @@ L31:
 	}
 L32:
 	;
-	v101 = F__ZN6String6appendEPKcm(m, l0, int32(8930938), int32(2))
+	v101 = F__ZN6String6appendEPKcm(m, l0, int32(8930920), int32(2))
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {
@@ -571,7 +571,7 @@ L41:
 	}
 L42:
 	;
-	v121 = F__ZN6String6appendEPKcm(m, l0, int32(8809480), int32(2))
+	v121 = F__ZN6String6appendEPKcm(m, l0, int32(8809462), int32(2))
 	mBase = m.M
 	v122 = m.ExcPending
 	if v122 != 0 {
@@ -1031,7 +1031,7 @@ L106:
 	}
 L107:
 	;
-	v277 = F__ZN6String6appendEPKcm(m, l0, int32(8930938), int32(2))
+	v277 = F__ZN6String6appendEPKcm(m, l0, int32(8930920), int32(2))
 	mBase = m.M
 	v278 = m.ExcPending
 	if v278 != 0 {
@@ -1078,7 +1078,7 @@ L112:
 	}
 L113:
 	;
-	v295 = F__ZN6String6appendEPKcm(m, l0, int32(8809480), int32(2))
+	v295 = F__ZN6String6appendEPKcm(m, l0, int32(8809462), int32(2))
 	mBase = m.M
 	v296 = m.ExcPending
 	if v296 != 0 {
@@ -2903,7 +2903,7 @@ func F__ZL14yysyntax_errorPmPPcPsi(m *base.Module, l0 int32, l1 int32, l2 int32,
 	}
 L1:
 	;
-	v89 = int32(8520539)
+	v89 = int32(8520521)
 	if l3 == int32(-2) {
 		goto L13
 	} else {

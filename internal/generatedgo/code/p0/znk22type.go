@@ -293,7 +293,7 @@ func F__ZNK22Type_handler_timestamp16make_table_fieldEP11st_mem_rootPK25st_mysql
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v23))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+8)) = v16
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+4)) = v18
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(16040600)
 				v135 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 24, 8))) = v135
 				v137, v137__h = 0x0, 0x0
@@ -311,10 +311,10 @@ func F__ZNK22Type_handler_timestamp16make_table_fieldEP11st_mem_rootPK25st_mysql
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v23))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v23))+100)) = uint16(v126)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+36)) = v126
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+32)) = int32(8953178)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23))+96)) = base.B2i32(v16 == v126) | int32(160)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(16946888)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(16048740)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v23)))) = int32(16048756)
 				return v23
 			}
 		}
@@ -350,7 +350,7 @@ func F__ZNK22Type_handler_timestamp16make_table_fieldEP11st_mem_rootPK25st_mysql
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v34))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+8)) = v16
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+4)) = v18
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16040600)
 				v65 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 24, 8))) = v65
 				v67, v67__h = 0x0, 0x0
@@ -368,10 +368,10 @@ func F__ZNK22Type_handler_timestamp16make_table_fieldEP11st_mem_rootPK25st_mysql
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v34))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v34))+100)) = uint16(v56)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+36)) = v56
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+32)) = int32(8953178)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34))+96)) = base.B2i32(v16 == v56) | int32(160)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16946888)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16049408)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v34)))) = int32(16049424)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 136, 2))) = uint16(v49)
 				return v34
 			}

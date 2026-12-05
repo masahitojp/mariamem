@@ -58,7 +58,7 @@ func F__ZN19binlog_chunk_readerD2Ev(m *base.Module, l0 int32) {
 		mBase = m.M
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
 		if v11 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824605), int32(8704484), int32(277))
 			mBase = m.M
 			v18 = m.ExcPending
 			if v18 != 0 {

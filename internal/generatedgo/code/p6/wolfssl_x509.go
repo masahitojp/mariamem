@@ -741,7 +741,7 @@ L6:
 	}
 L7:
 	;
-	v52 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
+	v52 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812321))
 	mBase = m.M
 	if v52 == l2 {
 		v66 = int32(1280016919)
@@ -751,7 +751,7 @@ L7:
 	}
 L8:
 	;
-	v33 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812339))
+	v33 = F_wolfSSL_EVP_get_digestbyname(m, int32(8812321))
 	mBase = m.M
 	if v33 == l2 {
 		v47 = int32(2025223209)
@@ -769,7 +769,7 @@ L9:
 	goto L6
 L10:
 	;
-	v37 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
+	v37 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814522))
 	mBase = m.M
 	if v37 == l2 {
 		v47 = int32(2025223214)
@@ -779,7 +779,7 @@ L10:
 	}
 L11:
 	;
-	v41 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
+	v41 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817836))
 	mBase = m.M
 	if v41 == l2 {
 		v47 = int32(2025223215)
@@ -789,7 +789,7 @@ L11:
 	}
 L12:
 	;
-	v44 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
+	v44 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819059))
 	mBase = m.M
 	if v44 != l2 {
 		v995 = v18
@@ -811,7 +811,7 @@ L14:
 	goto L6
 L15:
 	;
-	v56 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814540))
+	v56 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814522))
 	mBase = m.M
 	if v56 == l2 {
 		v66 = int32(1296794135)
@@ -821,7 +821,7 @@ L15:
 	}
 L16:
 	;
-	v60 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817854))
+	v60 = F_wolfSSL_EVP_get_digestbyname(m, int32(8817836))
 	mBase = m.M
 	if v60 == l2 {
 		v66 = int32(1246462487)
@@ -831,7 +831,7 @@ L16:
 	}
 L17:
 	;
-	v63 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819077))
+	v63 = F_wolfSSL_EVP_get_digestbyname(m, int32(8819059))
 	mBase = m.M
 	if v63 != l2 {
 		v995 = v18
@@ -1936,7 +1936,7 @@ L179:
 	m.G0 = v693
 	base.MemoryFill(m, v693, v690, int32(84))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v693)), 44, 4))) = int32(1)
-	v702 = F_GetASN_Items(m, int32(15942384), v693, int32(3), v690, v248, v16+int32(12), v270)
+	v702 = F_GetASN_Items(m, int32(15942400), v693, int32(3), v690, v248, v16+int32(12), v270)
 	mBase = m.M
 	if v702 == v690 {
 		goto L183
@@ -5452,7 +5452,7 @@ L135:
 	v713, v713__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v707, v704, v713, v713__h)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v707))+16)) = int32(6)
-	v720 = F_GetASN_Items(m, int32(15940482), v707, int32(1), v704, v80, v14+int32(1428), v83)
+	v720 = F_GetASN_Items(m, int32(15940498), v707, int32(1), v704, v80, v14+int32(1428), v83)
 	mBase = m.M
 	if v720 == v704 {
 		goto L137
@@ -6629,7 +6629,7 @@ L6:
 L7:
 	;
 	v27 = int32(0)
-	v29 = F_fopen(m, l1, int32(8707663))
+	v29 = F_fopen(m, l1, int32(8707645))
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
@@ -6717,7 +6717,7 @@ L17:
 	goto L11
 L18:
 	;
-	v46 = F_fopen(m, l1, int32(8707663))
+	v46 = F_fopen(m, l1, int32(8707645))
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {

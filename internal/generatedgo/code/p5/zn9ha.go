@@ -170,15 +170,15 @@ func F__ZN9ha_myisam29multi_range_read_explain_infoEjPcm(m *base.Module, l0 int3
 	} else {
 		v9 = int32(1536)
 		if l1&v9 == v9 {
-			v21 = int32(8570444)
+			v21 = int32(8570426)
 		} else {
 			if l1&int32(512) != 0 {
-				v21 = int32(8570427)
+				v21 = int32(8570409)
 			} else {
 				if l1&int32(1024) != 0 {
-					v20 = int32(8570456)
+					v20 = int32(8570438)
 				} else {
-					v20 = int32(8953159)
+					v20 = int32(8953178)
 				}
 				v21 = v20
 			}
@@ -1590,7 +1590,7 @@ L128:
 	;
 	v557 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 	v558 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v557)), 160, 4)))
-	v562 = F_fn_format(m, v12+int32(16), v558, int32(8953159), int32(8785391), int32(260))
+	v562 = F_fn_format(m, v12+int32(16), v558, int32(8953178), int32(8785373), int32(260))
 	mBase = m.M
 	v563 = m.ExcPending
 	if v563 != 0 {
@@ -1635,7 +1635,7 @@ L133:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 1256, 4))) = v584
 	v588 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1240))
 	v589 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v588)), 160, 4)))
-	v593 = F_fn_format(m, v12+int32(16), v589, int32(8953159), int32(8764617), int32(260))
+	v593 = F_fn_format(m, v12+int32(16), v589, int32(8953178), int32(8764599), int32(260))
 	mBase = m.M
 	v594 = m.ExcPending
 	if v594 != 0 {

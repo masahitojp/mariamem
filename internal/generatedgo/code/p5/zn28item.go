@@ -329,7 +329,7 @@ L21:
 	;
 	v92 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+24))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v92
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8699418)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8699400)
 	F_my_error(m, int32(1367), int32(0), v9)
 	mBase = m.M
 	v99 = m.ExcPending

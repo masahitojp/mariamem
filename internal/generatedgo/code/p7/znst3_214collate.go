@@ -84,7 +84,7 @@ func F__ZNSt3__214collate_bynameIcEC1ERKNS_12basic_stringIcNS_11char_traitsIcEEN
 			m.G0 = v7 + int32(16)
 			return l0
 		} else {
-			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8920005), l1)
+			F__ZNSt3__2plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_(m, v7+int32(4), int32(8919987), l1)
 			mBase = m.M
 			v26 = m.ExcPending
 			if v26 != 0 {

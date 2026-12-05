@@ -29,16 +29,16 @@ func F__ZThn128_N12Item_func_eqD0Ev(m *base.Module, l0 int32) {
 	var v34 int32
 	_ = v34
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16225656)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16225672)
 	v8 = l0 - int32(128)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16224744)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(16224760)
 	v13 = F__ZN14Arg_comparatorD2Ev(m, l0+int32(8))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
 		return
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16260512)
 		v18 = l0 - int32(80)
 		v19 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 1))))
 		if v19 == int32(1) {
@@ -124,7 +124,7 @@ func F__ZThn128_N17Item_func_is_jsonD1Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260512)
 			v31 = l0 - int32(80)
 			v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
 			if v32 == int32(1) {
@@ -155,7 +155,7 @@ func F__ZThn128_N17Item_func_is_jsonD1Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260512)
 		v31 = l0 - int32(80)
 		v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
 		if v32 == int32(1) {
@@ -254,7 +254,7 @@ func F__ZThn128_N32Item_nodeset_to_const_comparatorD1Ev(m *base.Module, l0 int32
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260512)
 			v31 = l0 - int32(80)
 			v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
 			if v32 == int32(1) {
@@ -285,7 +285,7 @@ func F__ZThn128_N32Item_nodeset_to_const_comparatorD1Ev(m *base.Module, l0 int32
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16260512)
 		v31 = l0 - int32(80)
 		v32 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
 		if v32 == int32(1) {

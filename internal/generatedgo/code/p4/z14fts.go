@@ -181,7 +181,7 @@ func F__Z14fts_write_nodeP5trx_tPP10que_fork_tP11fts_table_tP12fts_string_tP10ft
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8667266), int32(8702712), int32(3617))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8667248), int32(8702694), int32(3617))
 	mBase = m.M
 	v313 = m.ExcPending
 	if v313 != 0 {
@@ -202,7 +202,7 @@ L3:
 	goto L4
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760478), int32(8702712), int32(3596))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760460), int32(8702694), int32(3596))
 	mBase = m.M
 	v308 = m.ExcPending
 	if v308 != 0 {
@@ -214,7 +214,7 @@ L5:
 	;
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
-	F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v29, int32(8568659), v31, v32)
+	F__Z30pars_info_bind_varchar_literalP11pars_info_tPKcPKhm(m, v29, int32(8568641), v31, v32)
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -255,7 +255,7 @@ L10:
 	}
 L11:
 	;
-	F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v19, int32(8637245), v14)
+	F__Z17pars_info_bind_idP11pars_info_tPKcS2_(m, v19, int32(8637227), v14)
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -278,7 +278,7 @@ L13:
 	v47 = int64(4278190080)
 	v49 = int64(8)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 664, 8))) = v35<<(uint(v36)%64) | v35&v38<<(uint(v40)%64) | (v35&v43<<(uint(v45)%64) | v35&v47<<(uint(v49)%64)) | (int64(base.Ui64(v35)>>(uint(v49)%64))&v47 | int64(base.Ui64(v35)>>(uint(v45)%64))&v43 | (int64(base.Ui64(v35)>>(uint(v40)%64))&v38 | int64(base.Ui64(v35)>>(uint(v36)%64))))
-	F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy(m, v29, int32(8667319), v14+int32(664))
+	F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy(m, v29, int32(8667301), v14+int32(664))
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {
@@ -297,7 +297,7 @@ L14:
 	v89 = int64(4278190080)
 	v91 = int64(8)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 672, 8))) = v77<<(uint(v78)%64) | v77&v80<<(uint(v82)%64) | (v77&v85<<(uint(v87)%64) | v77&v89<<(uint(v91)%64)) | (int64(base.Ui64(v77)>>(uint(v91)%64))&v89 | int64(base.Ui64(v77)>>(uint(v87)%64))&v85 | (int64(base.Ui64(v77)>>(uint(v82)%64))&v80 | int64(base.Ui64(v77)>>(uint(v78)%64))))
-	F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy(m, v29, int32(8667380), v14+int32(672))
+	F__Z27pars_info_bind_int8_literalP11pars_info_tPKcPKy(m, v29, int32(8667362), v14+int32(672))
 	mBase = m.M
 	v118 = m.ExcPending
 	if v118 != 0 {
@@ -482,7 +482,7 @@ L38:
 	goto L18
 L39:
 	;
-	v240 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l2, v29, int32(8806479))
+	v240 = F__Z13fts_parse_sqlP11fts_table_tP11pars_info_tPKc(m, l2, v29, int32(8806461))
 	mBase = m.M
 	v241 = m.ExcPending
 	if v241 != 0 {

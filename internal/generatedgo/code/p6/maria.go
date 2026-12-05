@@ -55,7 +55,7 @@ func F_maria_delete_table_files(m *base.Module, l0 int32, l1 int32, l2 int32) in
 	v6 = m.G0
 	v8 = v6 - int32(512)
 	m.G0 = v8
-	v13 = F_fn_format(m, v8, l0, int32(8953159), int32(8764775), int32(260))
+	v13 = F_fn_format(m, v8, l0, int32(8953178), int32(8764757), int32(260))
 	mBase = m.M
 	v16 = m.ExcPending
 	if v16 != 0 {
@@ -75,7 +75,7 @@ func F_maria_delete_table_files(m *base.Module, l0 int32, l1 int32, l2 int32) in
 			} else {
 				v25 = int32(0)
 			}
-			v29 = F_fn_format(m, v8, l0, int32(8953159), int32(8794928), int32(260))
+			v29 = F_fn_format(m, v8, l0, int32(8953178), int32(8794910), int32(260))
 			mBase = m.M
 			v30 = m.ExcPending
 			if v30 != 0 {
@@ -96,7 +96,7 @@ func F_maria_delete_table_files(m *base.Module, l0 int32, l1 int32, l2 int32) in
 						v38 = v25
 					}
 					if l1 == int32(0) {
-						v44 = F_fn_format(m, v8, l0, int32(8953159), int32(8786818), int32(260))
+						v44 = F_fn_format(m, v8, l0, int32(8953178), int32(8786800), int32(260))
 						mBase = m.M
 						v45 = m.ExcPending
 						if v45 != 0 {
@@ -273,7 +273,7 @@ func F_maria_recover_error_handler_hook(m *base.Module, l0 int32, l1 int32, l2 i
 	if v6 != 0 {
 		v8 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, _consts[290])) = uint8(v8)
-		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 		F_fputc(m, int32(10), v12)
 		mBase = m.M
 		v14 = m.ExcPending

@@ -105,7 +105,7 @@ func F__ZN20fsp_binlog_page_fifo12release_pageEP21fsp_binlog_page_entry(m *base.
 		mBase = m.M
 		return
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824623), int32(8704502), int32(277))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824605), int32(8704484), int32(277))
 		mBase = m.M
 		v47 = m.ExcPending
 		if v47 != 0 {

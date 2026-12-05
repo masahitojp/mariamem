@@ -7532,7 +7532,7 @@ L60:
 	v278 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v277)), 200, 1))))
 	v280 = v278 | int32(2)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v277))+200)) = uint8(v280)
-	F__mi_report_crashed(m, l0, int32(8707133), int32(121))
+	F__mi_report_crashed(m, l0, int32(8707115), int32(121))
 	mBase = m.M
 	v285 = m.ExcPending
 	if v285 != 0 {
@@ -9032,7 +9032,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 						v211 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210)), 200, 1))))
 						v213 = v211 | int32(2)
 						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v210))+200)) = uint8(v213)
-						F__mi_report_crashed(m, l0, int32(8707352), int32(171))
+						F__mi_report_crashed(m, l0, int32(8707334), int32(171))
 						mBase = m.M
 						v218 = m.ExcPending
 						if v218 != 0 {
@@ -9432,7 +9432,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 									v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 									v505 = v503 | int32(2)
 									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v502))+200)) = uint8(v505)
-									F__mi_report_crashed(m, l0, int32(8707352), int32(334))
+									F__mi_report_crashed(m, l0, int32(8707334), int32(334))
 									mBase = m.M
 									v510 = m.ExcPending
 									if v510 != 0 {
@@ -9676,7 +9676,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 											v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 											v505 = v503 | int32(2)
 											*(*uint8)(unsafe.Add(mBase, uint64(uint32(v502))+200)) = uint8(v505)
-											F__mi_report_crashed(m, l0, int32(8707352), int32(334))
+											F__mi_report_crashed(m, l0, int32(8707334), int32(334))
 											mBase = m.M
 											v510 = m.ExcPending
 											if v510 != 0 {
@@ -9933,7 +9933,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 														v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 														v505 = v503 | int32(2)
 														*(*uint8)(unsafe.Add(mBase, uint64(uint32(v502))+200)) = uint8(v505)
-														F__mi_report_crashed(m, l0, int32(8707352), int32(334))
+														F__mi_report_crashed(m, l0, int32(8707334), int32(334))
 														mBase = m.M
 														v510 = m.ExcPending
 														if v510 != 0 {
@@ -10174,7 +10174,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 													v503 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v502)), 200, 1))))
 													v505 = v503 | int32(2)
 													*(*uint8)(unsafe.Add(mBase, uint64(uint32(v502))+200)) = uint8(v505)
-													F__mi_report_crashed(m, l0, int32(8707352), int32(334))
+													F__mi_report_crashed(m, l0, int32(8707334), int32(334))
 													mBase = m.M
 													v510 = m.ExcPending
 													if v510 != 0 {
@@ -10394,7 +10394,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 							v393 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))))
 							v395 = v393 | int32(2)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v392))+200)) = uint8(v395)
-							F__mi_report_crashed(m, l0, int32(8707352), int32(289))
+							F__mi_report_crashed(m, l0, int32(8707334), int32(289))
 							mBase = m.M
 							v400 = m.ExcPending
 							if v400 != 0 {
@@ -10739,7 +10739,7 @@ func F_mi_extra(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 					v393 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v392)), 200, 1))))
 					v395 = v393 | int32(2)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v392))+200)) = uint8(v395)
-					F__mi_report_crashed(m, l0, int32(8707352), int32(289))
+					F__mi_report_crashed(m, l0, int32(8707334), int32(289))
 					mBase = m.M
 					v400 = m.ExcPending
 					if v400 != 0 {

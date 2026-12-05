@@ -149,7 +149,7 @@ func F__Z24dict_tables_have_same_dbPKcS0_(m *base.Module, l0 int32, l1 int32) in
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8818735), int32(8702545), int32(192))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8818717), int32(8702527), int32(192))
 	mBase = m.M
 	v41 = m.ExcPending
 	if v41 != 0 {
@@ -975,7 +975,7 @@ L83:
 	}
 L84:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8703498), int32(2522))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8703480), int32(2522))
 	mBase = m.M
 	v478 = m.ExcPending
 	if v478 != 0 {
@@ -1117,7 +1117,7 @@ func F__Z24fts_ast_create_node_termPvPK16fts_ast_string_t(m *base.Module, l0 int
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576612), int32(8702075), int32(390))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576594), int32(8702057), int32(390))
 	mBase = m.M
 	v179 = m.ExcPending
 	if v179 != 0 {
@@ -1127,7 +1127,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576611), int32(8702075), int32(386))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576593), int32(8702057), int32(386))
 	mBase = m.M
 	v174 = m.ExcPending
 	if v174 != 0 {
@@ -1137,7 +1137,7 @@ L2:
 	}
 L3:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724300), int32(8702075), int32(383))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724282), int32(8702057), int32(383))
 	mBase = m.M
 	v169 = m.ExcPending
 	if v169 != 0 {
@@ -1147,7 +1147,7 @@ L3:
 	}
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8432709), int32(8702075), int32(380))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8432709), int32(8702057), int32(380))
 	mBase = m.M
 	v164 = m.ExcPending
 	if v164 != 0 {
@@ -1157,7 +1157,7 @@ L4:
 	}
 L5:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576593), int32(8702075), int32(67))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576575), int32(8702057), int32(67))
 	mBase = m.M
 	v159 = m.ExcPending
 	if v159 != 0 {
@@ -1167,7 +1167,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576593), int32(8702075), int32(67))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8576575), int32(8702057), int32(67))
 	mBase = m.M
 	v154 = m.ExcPending
 	if v154 != 0 {
@@ -2695,7 +2695,7 @@ func F__Z24get_table_name_for_tracePK13st_join_tableP6String(m *base.Module, l0 
 				return
 			} else {
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v38
-				v45 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8801289), v8)
+				v45 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8801271), v8)
 				mBase = m.M
 				v46 = m.ExcPending
 				if v46 != 0 {
@@ -2759,7 +2759,7 @@ func F__Z24get_table_name_for_tracePK13st_join_tableP6String(m *base.Module, l0 
 					return
 				} else {
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v38
-					v45 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8801289), v8)
+					v45 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8801271), v8)
 					mBase = m.M
 					v46 = m.ExcPending
 					if v46 != 0 {
@@ -2810,7 +2810,7 @@ func F__Z24get_table_name_for_tracePK13st_join_tableP6String(m *base.Module, l0 
 			}
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 16, 4))) = v13
-			v23 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8800735), v8+int32(16))
+			v23 = F_my_snprintf(m, v8+int32(32), int32(63), int32(8800717), v8+int32(16))
 			mBase = m.M
 			v24 = m.ExcPending
 			if v24 != 0 {

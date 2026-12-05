@@ -812,7 +812,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 				}
 				return
 			} else {
-				v36 = F_fwrite(m, int32(8923731), int32(39), int32(1), v22)
+				v36 = F_fwrite(m, int32(8923713), int32(39), int32(1), v22)
 				mBase = m.M
 				v37 = m.ExcPending
 				if v37 != 0 {
@@ -879,7 +879,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 						}
 						return
 					} else {
-						v44 = F_fwrite(m, int32(8947620), int32(2), int32(1), v22)
+						v44 = F_fwrite(m, int32(8947639), int32(2), int32(1), v22)
 						mBase = m.M
 						v45 = m.ExcPending
 						if v45 != 0 {
@@ -1091,7 +1091,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 												}
 												return
 											} else {
-												v80 = F_fwrite(m, int32(8947234), int32(8), int32(1), v22)
+												v80 = F_fwrite(m, int32(8947253), int32(8), int32(1), v22)
 												mBase = m.M
 												v81 = m.ExcPending
 												if v81 != 0 {
@@ -1157,7 +1157,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 														}
 														return
 													} else {
-														v87 = F_fwrite(m, int32(8925151), int32(20), int32(1), v22)
+														v87 = F_fwrite(m, int32(8925133), int32(20), int32(1), v22)
 														mBase = m.M
 														v88 = m.ExcPending
 														if v88 != 0 {
@@ -1261,7 +1261,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 																	return
 																} else {
 																	if l3 != 0 {
-																		v101 = F_fwrite(m, int32(8947358), int32(21), int32(1), v22)
+																		v101 = F_fwrite(m, int32(8947377), int32(21), int32(1), v22)
 																		mBase = m.M
 																		v102 = m.ExcPending
 																		if v102 != 0 {
@@ -1385,7 +1385,7 @@ func F__ZL26row_ins_foreign_report_errPKcP9que_thr_tP14dict_foreign_tPKhPK8dtupl
 																			}
 																		}
 																	} else {
-																		v109 = F_fwrite(m, int32(8937815), int32(30), int32(1), v22)
+																		v109 = F_fwrite(m, int32(8937834), int32(30), int32(1), v22)
 																		mBase = m.M
 																		v110 = m.ExcPending
 																		if v110 != 0 {

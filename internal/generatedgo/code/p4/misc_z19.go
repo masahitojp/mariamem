@@ -1572,7 +1572,7 @@ func F__Z19fts0t_create_bufferP8_IO_FILEiPv(m *base.Module, l0 int32, l1 int32) 
 					}
 					F_dlfree(m, v9)
 					mBase = m.M
-					F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894680))
+					F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894662))
 					mBase = m.M
 					v80 = m.ExcPending
 					if v80 != 0 {
@@ -1631,7 +1631,7 @@ func F__Z19fts0t_create_bufferP8_IO_FILEiPv(m *base.Module, l0 int32, l1 int32) 
 				}
 			}
 		} else {
-			F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894680))
+			F__ZL14yy_fatal_errorPKcPv_2(m, int32(8894662))
 			mBase = m.M
 			v65 = m.ExcPending
 			if v65 != 0 {
@@ -2736,7 +2736,7 @@ func F__Z19os_file_delete_funcPKc(m *base.Module, l0 int32) {
 	} else {
 		if v2 != 0 {
 			v5 = int32(0)
-			v7 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, l0, int32(8620905), v5, v5)
+			v7 = F__ZL30os_file_handle_error_cond_exitPKcS0_bb(m, l0, int32(8620887), v5, v5)
 			v8 = m.ExcPending
 			if v8 != 0 {
 				return

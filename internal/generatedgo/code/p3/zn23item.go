@@ -181,7 +181,7 @@ func F__ZN23Item_func_connection_id25check_vcol_func_processorEPv(m *base.Module
 		return int32(0)
 	} else {
 		v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 4)))
-		v19 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v16, int32(8896016), l1, int32(4))
+		v19 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v16, int32(8895998), l1, int32(4))
 		mBase = m.M
 		v20 = m.ExcPending
 		if v20 != 0 {
@@ -356,7 +356,7 @@ L1:
 	}
 L2:
 	;
-	v17 = F__ZN6String6appendEPKcm(m, l1, int32(8642200), int32(13))
+	v17 = F__ZN6String6appendEPKcm(m, l1, int32(8642182), int32(13))
 	mBase = m.M
 	v18 = m.ExcPending
 	if v18 != 0 {
@@ -1410,7 +1410,7 @@ func F__ZN23Item_func_set_collation18fix_length_and_decEP3THD(m *base.Module, l0
 										return v178
 									}
 								} else {
-									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 0, 4))) = int32(8761110)
+									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v71)), 0, 4))) = int32(8761092)
 									F_my_error(m, int32(4172), int32(0), v71)
 									mBase = m.M
 									v143 = m.ExcPending

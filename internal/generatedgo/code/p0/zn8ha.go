@@ -233,7 +233,7 @@ func F__ZN8ha_maria15delete_all_rowsEv(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8726311)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8726293)
 			F_my_error(m, int32(1178), int32(0), v9)
 			mBase = m.M
 			v31 = m.ExcPending

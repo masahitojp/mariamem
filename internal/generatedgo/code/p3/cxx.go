@@ -184,12 +184,12 @@ func F___cxx_global_array_dtor_x2e17(m *base.Module, l0 int32) {
 				}
 				break
 			}
-			v64 = *(*int32)(unsafe.Add(mBase, _consts[1138]))
+			v64 = *(*int32)(unsafe.Add(mBase, _consts[1134]))
 			v65 = v64
 		} else {
 			v65 = v5
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[1139])) = v5
+		*(*int32)(unsafe.Add(mBase, _consts[1135])) = v5
 		v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618812, 0, 4)))
 		if v65 == int32(0) {
 		} else {
@@ -223,7 +223,7 @@ func F___cxx_global_array_dtor_x2e31_3(m *base.Module, l0 int32) {
 	} else {
 	}
 	if v4 != 0 {
-		v9 = *(*int32)(unsafe.Add(mBase, _consts[818]))
+		v9 = *(*int32)(unsafe.Add(mBase, _consts[814]))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v9
 	} else {
 	}
@@ -245,7 +245,7 @@ func F___cxx_global_array_dtor_x2e33_1(m *base.Module, l0 int32) {
 	} else {
 	}
 	if v4 != 0 {
-		v9 = *(*int32)(unsafe.Add(mBase, _consts[820]))
+		v9 = *(*int32)(unsafe.Add(mBase, _consts[816]))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4))) = v9
 	} else {
 	}

@@ -83,7 +83,7 @@ func F__ZN6UUIDv79constructEPc(m *base.Module, l0 int32) {
 			v10 = m.G1
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(372))), 0, 4)))
 			v14 = int32(0)
-			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582716), v14)
+			F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v13, v14, int32(1105), int32(8582698), v14)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -257,9 +257,9 @@ func F__ZN6Unique5flushEv(m *base.Module, l0 int32) int32 {
 	v40 = l0 + int32(200)
 	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 	if v43 != 0 {
-		v44 = int32(11789)
-	} else {
 		v44 = int32(11790)
+	} else {
+		v44 = int32(11791)
 	}
 	v45 = F_tree_walk(m, v40, v44, l0)
 	mBase = m.M

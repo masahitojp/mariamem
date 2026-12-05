@@ -471,7 +471,7 @@ L14:
 	;
 	v47 = v27 + v44
 	v49 = v28 + int32(1)
-	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[472])))
+	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+uint64(_consts[473])))
 	if base.Ui32(v49) < base.Ui32(v50) {
 		v27 = v47
 		v28 = v49
@@ -840,7 +840,7 @@ L42:
 	}
 L43:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	v86 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 	if v86 == int32(1) {
 		goto L44

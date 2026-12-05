@@ -999,7 +999,7 @@ func F__ZL12buf_relocateP10buf_page_tS0_(m *base.Module, l0 int32, l1 int32) {
 		}
 		v172 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18742852, 0, 4)))
 		if v172 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 			mBase = m.M
 			v179 = m.ExcPending
 			if v179 != 0 {
@@ -3278,7 +3278,7 @@ L21:
 	goto L23
 L22:
 	;
-	v85 = int32(8953159)
+	v85 = int32(8953178)
 	goto L23
 L23:
 	;
@@ -3309,7 +3309,7 @@ L25:
 	goto L27
 L26:
 	;
-	v95 = int32(8953159)
+	v95 = int32(8953178)
 	goto L27
 L27:
 	;
@@ -3337,7 +3337,7 @@ L29:
 	goto L31
 L30:
 	;
-	v103 = int32(8953159)
+	v103 = int32(8953178)
 	goto L31
 L31:
 	;
@@ -3365,7 +3365,7 @@ L33:
 	goto L35
 L34:
 	;
-	v111 = int32(8953159)
+	v111 = int32(8953178)
 	goto L35
 L35:
 	;
@@ -3393,7 +3393,7 @@ L37:
 	goto L39
 L38:
 	;
-	v119 = int32(8953159)
+	v119 = int32(8953178)
 	goto L39
 L39:
 	;
@@ -3421,7 +3421,7 @@ L41:
 	goto L43
 L42:
 	;
-	v127 = int32(8953159)
+	v127 = int32(8953178)
 	goto L43
 L43:
 	;
@@ -3567,7 +3567,7 @@ L63:
 	}
 L64:
 	;
-	v200 = int32(8953159)
+	v200 = int32(8953178)
 	goto L65
 L65:
 	;
@@ -3588,7 +3588,7 @@ L66:
 	goto L68
 L67:
 	;
-	v198 = int32(8953159)
+	v198 = int32(8953178)
 	goto L68
 L68:
 	;
@@ -3607,7 +3607,7 @@ L70:
 	goto L72
 L71:
 	;
-	v208 = int32(8953159)
+	v208 = int32(8953178)
 	goto L72
 L72:
 	;
@@ -3635,7 +3635,7 @@ L74:
 	goto L76
 L75:
 	;
-	v216 = int32(8953159)
+	v216 = int32(8953178)
 	goto L76
 L76:
 	;
@@ -4717,7 +4717,7 @@ L17:
 	goto L15
 L18:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92))+uint64(_consts[508]))) = v93
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92))+uint64(_consts[506]))) = v93
 	v197 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16))
 	v198 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12))
 	if v198 != 0 {
@@ -4747,7 +4747,7 @@ L21:
 L22:
 	;
 	v93 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 10364, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92))+uint64(_consts[508]))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92))+uint64(_consts[506]))) = int32(0)
 	v96 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+184))
 	v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+168))
 	v98 = v96 | v97
@@ -4796,7 +4796,7 @@ L28:
 	}
 L29:
 	;
-	v110 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8931046), int32(1))
+	v110 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8931028), int32(1))
 	mBase = m.M
 	v111 = m.ExcPending
 	if v111 != 0 {
@@ -4850,7 +4850,7 @@ L34:
 	}
 L35:
 	;
-	v133 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928256), int32(3))
+	v133 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928238), int32(3))
 	mBase = m.M
 	v134 = m.ExcPending
 	if v134 != 0 {
@@ -4873,7 +4873,7 @@ L38:
 	goto L32
 L39:
 	;
-	v141 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928160), int32(4))
+	v141 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928142), int32(4))
 	mBase = m.M
 	v142 = m.ExcPending
 	if v142 != 0 {
@@ -4886,7 +4886,7 @@ L40:
 	goto L41
 L41:
 	;
-	v147 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928156), int32(3))
+	v147 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928138), int32(3))
 	mBase = m.M
 	v148 = m.ExcPending
 	if v148 != 0 {
@@ -4932,7 +4932,7 @@ L46:
 	}
 L47:
 	;
-	v176 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928156), int32(3))
+	v176 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928138), int32(3))
 	mBase = m.M
 	v177 = m.ExcPending
 	if v177 != 0 {
@@ -4942,7 +4942,7 @@ L47:
 	}
 L48:
 	;
-	v170 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928160), int32(4))
+	v170 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928142), int32(4))
 	mBase = m.M
 	v171 = m.ExcPending
 	if v171 != 0 {
@@ -4952,7 +4952,7 @@ L48:
 	}
 L49:
 	;
-	v164 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928256), int32(3))
+	v164 = F__ZN6String6appendEPKcm(m, v13+int32(8), int32(8928238), int32(3))
 	mBase = m.M
 	v165 = m.ExcPending
 	if v165 != 0 {

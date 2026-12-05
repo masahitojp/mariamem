@@ -24,7 +24,7 @@ import (
 	"github.com/masahitojp/mariamem/internal/prepared"
 )
 
-// The source guard pins these actual guest bodies and their unchanged data.
+// The source guard pins the actual guest bodies and data for this layout.
 const (
 	dictionaryLatch     int32 = 18741824
 	dictionarySize      int32 = 18741900
@@ -121,7 +121,7 @@ func TestDictionaryWaitActualGuest(t *testing.T) {
 						// its existing virtual start method. No notification is injected.
 						m.T0 = append([]any(nil), m.T0...)
 						timerIndex := *dictionaryWord(m, poolTimerStartSlot)
-						dictionaryRequire(timerIndex == 12351, "timer virtual method binding")
+						dictionaryRequire(timerIndex == 12352, "timer virtual method binding")
 						originalTimer := m.T0[timerIndex]
 						starts := 0
 						m.T0[timerIndex] = func(c *base.Module, timer, delay, period int32) {

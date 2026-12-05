@@ -389,7 +389,7 @@ func F__ZN24Create_func_regexp_instr12create_2_argEP3THDP4ItemS3_(m *base.Module
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 200, 2))) = uint16(v23)
 			base.Simd_p_v128_store(m, v20, int32(184), v5, v5__h)
 			v74 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v20)))) = int32(16250656)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v20)))) = int32(16250672)
 			v79 = v74 * int64(21)
 			if base.I32_wrap_i64(int64(base.Ui64(v79)>>(uint(int64(32))%64))) != 0 {
 				v84 = int32(-1)

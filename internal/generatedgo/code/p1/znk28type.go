@@ -51,7 +51,7 @@ func F__ZNK28Type_handler_datetime_common14Item_get_cacheEP3THDPK4Item(m *base.M
 			if v19 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16306880)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 0, 4))) = int32(16306896)
 				return v7
 			}
 		} else {
@@ -138,7 +138,7 @@ func F__ZNK28Type_handler_datetime_common17make_schema_fieldEP11st_mem_rootP5TAB
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = v30
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v23
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16040600)
 			v50 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8+int32(8))), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 24, 8))) = v50
 			base.Simd_p_v128_store(m, v13, int32(40), v41, v41__h)
@@ -156,7 +156,7 @@ func F__ZNK28Type_handler_datetime_common17make_schema_fieldEP11st_mem_rootP5TAB
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+100)) = uint16(v38)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+36)) = v38
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = int32(8953178)
 			v83 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+96)) = v83 | int32(128)
 			v87 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+88)))
@@ -165,7 +165,7 @@ func F__ZNK28Type_handler_datetime_common17make_schema_fieldEP11st_mem_rootP5TAB
 			} else {
 			}
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 136, 2))) = uint16(v24)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16055204)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16055220)
 		} else {
 		}
 		m.G0 = v8 + int32(16)

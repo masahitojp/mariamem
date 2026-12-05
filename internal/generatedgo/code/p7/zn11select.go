@@ -59,7 +59,7 @@ func F__ZN11select_unit19create_result_tableEP3THDP4ListI4ItemEbyPK25st_mysql_co
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+96)) = int32(1)
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 113, 2))) = uint16(v11)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v14))+109)) = uint16(v11)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+28)) = int32(8642672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+28)) = int32(8642654)
 	v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 8, 4)))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 161, 1))) = uint8(v7)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = v32

@@ -41,7 +41,7 @@ func F_wolfSSL_DH_8192_prime(m *base.Module, l0 int32) int32 {
 		v32 = l0
 		v33 = v4
 		v34 = int32(0)
-		v37 = F_sp_read_radix(m, v33, int32(15927392), int32(16))
+		v37 = F_sp_read_radix(m, v33, int32(15927408), int32(16))
 		mBase = m.M
 		if v34 == int32(0) {
 			if v37 == int32(0) {
@@ -98,7 +98,7 @@ func F_wolfSSL_DH_8192_prime(m *base.Module, l0 int32) int32 {
 				v32 = v7
 				v33 = v17
 				v34 = v7
-				v37 = F_sp_read_radix(m, v33, int32(15927392), int32(16))
+				v37 = F_sp_read_radix(m, v33, int32(15927408), int32(16))
 				mBase = m.M
 				if v34 == int32(0) {
 					if v37 == int32(0) {
@@ -581,7 +581,7 @@ L34:
 	goto L31
 L35:
 	;
-	v84 = *(*int32)(unsafe.Add(mBase, _consts[85]))
+	v84 = *(*int32)(unsafe.Add(mBase, _consts[83]))
 	if v84 != 0 {
 		goto L38
 	} else {
@@ -592,7 +592,7 @@ L36:
 	goto L37
 L37:
 	;
-	v97 = *(*int32)(unsafe.Add(mBase, _consts[85]))
+	v97 = *(*int32)(unsafe.Add(mBase, _consts[83]))
 	if v97 == int32(0) {
 		v293 = v2
 		goto L1
@@ -623,7 +623,7 @@ L40:
 	}
 L41:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[85])) = int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[83])) = int32(1)
 	goto L38
 L42:
 	;

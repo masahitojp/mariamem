@@ -16,5 +16,5 @@ func F_wolfSSL_OPENSSL_malloc(m *base.Module, l0 int32) int32 {
 	}
 }
 func F_wolfSSL_OpenSSL_version(m *base.Module) int32 {
-	return int32(8819989)
+	return int32(8819971)
 }

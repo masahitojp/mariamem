@@ -79,7 +79,7 @@ func F__ZNK12Type_handler16create_item_copyEP3THDP4Item(m *base.Module, l0 int32
 			v18 = F__ZN4ItemC2EP3THD(m, v8, l1)
 			mBase = m.M
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 84, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16322112)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16322128)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+80)) = int32(18769848)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 68, 1))))
 			v25 = int32(1)
@@ -119,7 +119,7 @@ func F__ZNK12Type_handler16create_item_copyEP3THDP4Item(m *base.Module, l0 int32
 				return int32(0)
 			} else {
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v18))+80)) = v46
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16295532)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v18)))) = int32(16295548)
 				return v8
 			}
 		} else {

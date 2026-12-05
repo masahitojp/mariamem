@@ -409,7 +409,7 @@ L10:
 L11:
 	;
 	v670 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-	F_tprint(m, v670, int32(8952554), int32(0))
+	F_tprint(m, v670, int32(8952573), int32(0))
 	mBase = m.M
 	v674 = m.ExcPending
 	if v674 != 0 {
@@ -459,7 +459,7 @@ L14:
 L15:
 	;
 	v79 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001460, 0, 4)))
-	F_eprint(m, v79, int32(8661303), int32(0))
+	F_eprint(m, v79, int32(8661285), int32(0))
 	mBase = m.M
 	v83 = m.ExcPending
 	if v83 != 0 {

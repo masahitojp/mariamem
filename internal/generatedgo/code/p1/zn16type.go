@@ -54,7 +54,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE13Item_copy_fbtD2
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -84,7 +84,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE13Item_copy_fbtD2
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -163,7 +163,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE14Item_cache_fbtD
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -193,7 +193,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE14Item_cache_fbtD
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -399,7 +399,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE9Field_fbt13store
 	m.G0 = v6
 	base.MemoryFill(m, v6+int32(12), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 524, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060688)
 	F__ZN16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE(m, l0, v6+int32(8))
 	mBase = m.M
 	v21 = m.ExcPending
@@ -572,7 +572,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE14Item_cache_fbtD
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -602,7 +602,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE14Item_cache_fbtD
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -682,7 +682,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE17Item_typecast_f
 	v5 = m.G0
 	v7 = v5 - int32(16)
 	m.G0 = v7
-	v11 = F__ZN6String6appendEPKcm(m, l1, int32(8897171), int32(5))
+	v11 = F__ZN6String6appendEPKcm(m, l1, int32(8897153), int32(5))
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {
@@ -698,7 +698,7 @@ func F__ZN16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE17Item_typecast_f
 		if v18 != 0 {
 			return
 		} else {
-			v21 = F__ZN6String6appendEPKcm(m, l1, int32(8919266), int32(4))
+			v21 = F__ZN6String6appendEPKcm(m, l1, int32(8919248), int32(4))
 			mBase = m.M
 			v22 = m.ExcPending
 			if v22 != 0 {
@@ -1670,7 +1670,7 @@ func F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE14Item_cache_fbtD2Ev(m
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -1700,7 +1700,7 @@ func F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE14Item_cache_fbtD2Ev(m
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -1781,7 +1781,7 @@ func F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE9Field_fbt13store_deci
 	m.G0 = v6
 	base.MemoryFill(m, v6+int32(12), int32(0), int32(512))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 524, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060672)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+8)) = int32(16060688)
 	F__ZN16Type_handler_fbtI5Inet420Type_collection_inetE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE(m, l0, v6+int32(8))
 	mBase = m.M
 	v21 = m.ExcPending
@@ -2054,7 +2054,7 @@ func F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE9Field_fbt5storeExb(m 
 	base.MemoryFill(m, v10, int32(0), int32(516))
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 536, 1))) = uint8(v3)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+528)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(16060548)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(16060564)
 	F__ZN16Type_handler_fbtI5Inet620Type_collection_inetE9Field_fbt13store_warningERK7ErrConvN21Sql_state_errno_level18enum_warning_levelE(m, l0, v10)
 	mBase = m.M
 	v23 = m.ExcPending

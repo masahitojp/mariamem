@@ -79,7 +79,7 @@ func F__ZNK10__cxxabiv129__pointer_to_member_type_info9can_catchEPKNS_16__shim_t
 	var v107 int32
 	_ = v107
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	if v6 == int32(8960152) {
+	if v6 == int32(8960168) {
 		goto L1
 	} else {
 		goto L2
@@ -109,7 +109,7 @@ L4:
 	return int32(1)
 L5:
 	;
-	v14 = F___dynamic_cast(m, v9, int32(8959668), int32(8959860), int32(0))
+	v14 = F___dynamic_cast(m, v9, int32(8959684), int32(8959876), int32(0))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {
@@ -122,7 +122,7 @@ L6:
 	goto L7
 L7:
 	;
-	v20 = int32(8959980)
+	v20 = int32(8959996)
 	goto L4
 L8:
 	;
@@ -130,7 +130,7 @@ L8:
 L9:
 	;
 	if v14 != 0 {
-		v20 = int32(8959972)
+		v20 = int32(8959988)
 		goto L4
 	} else {
 		goto L10
@@ -144,7 +144,7 @@ L11:
 L12:
 	;
 	v77 = int32(0)
-	v81 = F___dynamic_cast(m, l1, int32(8959668), int32(8959912), v77)
+	v81 = F___dynamic_cast(m, l1, int32(8959684), int32(8959928), v77)
 	mBase = m.M
 	v82 = m.ExcPending
 	if v82 != 0 {
@@ -163,7 +163,7 @@ L13:
 	}
 L14:
 	;
-	v30 = F___dynamic_cast(m, l1, int32(8959668), int32(8959764), int32(0))
+	v30 = F___dynamic_cast(m, l1, int32(8959684), int32(8959780), int32(0))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {

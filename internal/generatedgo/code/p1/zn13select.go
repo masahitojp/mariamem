@@ -35,7 +35,7 @@ func F__ZN13select_exportD0Ev(m *base.Module, l0 int32) {
 	v7 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 200, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10080, 8))) = v7
 	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 10088, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+uint64(_consts[769]))) = v7 + v9
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(v6))+uint64(_consts[770]))) = v7 + v9
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16782168)
 	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	if int32(0) <= v14 {

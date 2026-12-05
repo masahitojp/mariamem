@@ -68,7 +68,7 @@ func F__ZNK20Type_handler_newdate16make_table_fieldEP11st_mem_rootPK25st_mysql_c
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v21
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v19
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16040600)
 			v39 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 24, 8))) = v39
 			base.Simd_p_v128_store(m, v9, int32(40), v30, v30__h)
@@ -86,8 +86,8 @@ func F__ZNK20Type_handler_newdate16make_table_fieldEP11st_mem_rootPK25st_mysql_c
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v9))+100)) = uint16(v29)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+36)) = v29
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32)) = int32(8953159)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16051296)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+32)) = int32(8953178)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(16051312)
 			v74 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+96))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+96)) = v74 | int32(128)
 		} else {
@@ -767,7 +767,7 @@ L24:
 	}
 L25:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 4, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v44)), 4, 4))) = int32(8953178)
 	v96 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l3))+84))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v44)))) = v96
 	v99 = l3 + int32(76)
@@ -1033,7 +1033,7 @@ L57:
 	base.MemoryFill(m, v205, int32(0), v207)
 	v209 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v119))+4))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+560)) = v209
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+44)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+44)) = int32(16060364)
 	v213 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v119))+8))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+564)) = v213
 	v215 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v119))))

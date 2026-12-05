@@ -204,7 +204,7 @@ L4:
 	return int32(0)
 L5:
 	;
-	v29 = F__ZN6String6appendEPKcm(m, l0, int32(8747133), int32(9))
+	v29 = F__ZN6String6appendEPKcm(m, l0, int32(8747115), int32(9))
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {
@@ -214,7 +214,7 @@ L5:
 	}
 L6:
 	;
-	v33 = F__ZN6String6appendEPKcm(m, l0, int32(8928252), int32(3))
+	v33 = F__ZN6String6appendEPKcm(m, l0, int32(8928234), int32(3))
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -262,7 +262,7 @@ L11:
 	}
 L12:
 	;
-	v56 = F__ZN6String6appendEPKcm(m, l0, int32(8731563), int32(8))
+	v56 = F__ZN6String6appendEPKcm(m, l0, int32(8731545), int32(8))
 	mBase = m.M
 	v57 = m.ExcPending
 	if v57 != 0 {
@@ -272,7 +272,7 @@ L12:
 	}
 L13:
 	;
-	v60 = F__ZN6String6appendEPKcm(m, l0, int32(8928252), int32(3))
+	v60 = F__ZN6String6appendEPKcm(m, l0, int32(8928234), int32(3))
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -317,7 +317,7 @@ L18:
 	goto L24
 L19:
 	;
-	v84 = F__ZN6String6appendEPKcm(m, l0, int32(8731617), int32(8))
+	v84 = F__ZN6String6appendEPKcm(m, l0, int32(8731599), int32(8))
 	mBase = m.M
 	v85 = m.ExcPending
 	if v85 != 0 {
@@ -327,7 +327,7 @@ L19:
 	}
 L20:
 	;
-	v88 = F__ZN6String6appendEPKcm(m, l0, int32(8928252), int32(3))
+	v88 = F__ZN6String6appendEPKcm(m, l0, int32(8928234), int32(3))
 	mBase = m.M
 	v89 = m.ExcPending
 	if v89 != 0 {
@@ -376,7 +376,7 @@ L25:
 	}
 L26:
 	;
-	v109 = F__ZL16add_keyword_pathP6StringPKcS2_(m, l0, int32(8717948), v107)
+	v109 = F__ZL16add_keyword_pathP6StringPKcS2_(m, l0, int32(8717930), v107)
 	mBase = m.M
 	v110 = m.ExcPending
 	if v110 != 0 {
@@ -403,7 +403,7 @@ L29:
 	goto L28
 L30:
 	;
-	v117 = F__ZL16add_keyword_pathP6StringPKcS2_(m, l0, int32(8717932), v113)
+	v117 = F__ZL16add_keyword_pathP6StringPKcS2_(m, l0, int32(8717914), v113)
 	mBase = m.M
 	v118 = m.ExcPending
 	if v118 != 0 {
@@ -436,7 +436,7 @@ L34:
 	v166 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+80))
 	switch v166 {
 	case 0:
-		v173 = int32(8749734)
+		v173 = int32(8749716)
 		goto L41
 	case 1:
 		goto L42
@@ -445,7 +445,7 @@ L34:
 	}
 L35:
 	;
-	v132 = F__ZN6String6appendEPKcm(m, l0, int32(8726995), int32(7))
+	v132 = F__ZN6String6appendEPKcm(m, l0, int32(8726977), int32(7))
 	mBase = m.M
 	v133 = m.ExcPending
 	if v133 != 0 {
@@ -455,7 +455,7 @@ L35:
 	}
 L36:
 	;
-	v136 = F__ZN6String6appendEPKcm(m, l0, int32(8928252), int32(3))
+	v136 = F__ZN6String6appendEPKcm(m, l0, int32(8928234), int32(3))
 	mBase = m.M
 	v137 = m.ExcPending
 	if v137 != 0 {
@@ -517,7 +517,7 @@ L41:
 	}
 L42:
 	;
-	v173 = int32(8722237)
+	v173 = int32(8722219)
 	goto L41
 L43:
 	;
@@ -528,7 +528,7 @@ L43:
 	goto L41
 L44:
 	;
-	v183 = F__ZN6String6appendEPKcm(m, l0, int32(8777187), int32(6))
+	v183 = F__ZN6String6appendEPKcm(m, l0, int32(8777169), int32(6))
 	mBase = m.M
 	v184 = m.ExcPending
 	if v184 != 0 {
@@ -538,7 +538,7 @@ L44:
 	}
 L45:
 	;
-	v187 = F__ZN6String6appendEPKcm(m, l0, int32(8928252), int32(3))
+	v187 = F__ZN6String6appendEPKcm(m, l0, int32(8928234), int32(3))
 	mBase = m.M
 	v188 = m.ExcPending
 	if v188 != 0 {
@@ -583,7 +583,7 @@ func F__ZL23check_pseudo_slave_modeP7sys_varP3THDP7set_var(m *base.Module, l0 in
 			if v5 != int64(0) {
 				return int32(0)
 			} else {
-				v17 = int32(8846262)
+				v17 = int32(8846244)
 				F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l1, int32(1), int32(1231), v17)
 				mBase = m.M
 				v21 = m.ExcPending
@@ -602,7 +602,7 @@ func F__ZL23check_pseudo_slave_modeP7sys_varP3THDP7set_var(m *base.Module, l0 in
 				if v5 != int64(0) {
 					return int32(0)
 				} else {
-					v17 = int32(8846262)
+					v17 = int32(8846244)
 					F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l1, int32(1), int32(1231), v17)
 					mBase = m.M
 					v21 = m.ExcPending
@@ -614,7 +614,7 @@ func F__ZL23check_pseudo_slave_modeP7sys_varP3THDP7set_var(m *base.Module, l0 in
 				}
 			}
 		} else {
-			v17 = int32(8846326)
+			v17 = int32(8846308)
 			F__Z12push_warningP3THDN21Sql_state_errno_level18enum_warning_levelEjPKc(m, l1, int32(1), int32(1231), v17)
 			mBase = m.M
 			v21 = m.ExcPending
@@ -1249,7 +1249,7 @@ L16:
 func F__ZL23innodb_sys_indexes_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12609)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12610)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18752432)
 	return int32(0)
 }

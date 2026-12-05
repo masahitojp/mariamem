@@ -671,7 +671,7 @@ func F__ZN8Item_int11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 int3
 		v533 = v532
 	}
 	if v533&int32(30) != 0 {
-		v538 = F__Z25decimal_operation_resultsiPKcS0_(m, v533, int32(8953159), int32(8763149))
+		v538 = F__Z25decimal_operation_resultsiPKcS0_(m, v533, int32(8953178), int32(8763131))
 		mBase = m.M
 		v541 = m.ExcPending
 		if v541 != 0 {
@@ -883,7 +883,7 @@ func F__ZN8Item_ref25check_vcol_func_processorEPv(m *base.Module, l0 int32, l1 i
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1)))) = v3 | int32(32)
 	if base.Ui32(v3) <= base.Ui32(int32(31)) {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8609829)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = int32(8609811)
 	} else {
 	}
 	return int32(0)
@@ -1273,7 +1273,7 @@ func F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_l
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v9)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v9
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v13
 	v29, v29__h = 0x0, 0x0
@@ -1306,7 +1306,7 @@ func F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_l
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+512)) = v60 + int32(1)
 		}
 	}
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16261360)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16261376)
 	v66 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 80, 4))) = v66
 	v68 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+68)))
@@ -1329,7 +1329,7 @@ func F__ZN8Item_refC2EP3THDP23Name_resolution_contextPP4ItemRK25st_mysql_const_l
 	v89 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l5))))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+52)) = v89
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+147)) = uint8(v7)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16272464)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16272480)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = l3
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 156, 1))) = uint8(v66)
 	if l3 == v66 {

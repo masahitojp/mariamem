@@ -449,7 +449,7 @@ L24:
 	goto L23
 L25:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1464])) = v58
+	*(*int32)(unsafe.Add(mBase, _consts[1463])) = v58
 	goto L27
 L26:
 	;
@@ -458,7 +458,7 @@ L27:
 	;
 	v69 = int32(27587784)
 	v71 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587784, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[1465])) = v71 - int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[1464])) = v71 - int32(1)
 	v81 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v26))))
 	if v81 != 0 {
 		goto L31

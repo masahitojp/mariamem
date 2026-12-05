@@ -1013,7 +1013,7 @@ L94:
 	v384 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+68))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = v332
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = v384
-	F__Z17sql_print_warningPKcz(m, int32(8855148), v16)
+	F__Z17sql_print_warningPKcz(m, int32(8855130), v16)
 	mBase = m.M
 	v389 = m.ExcPending
 	if v389 != 0 {
@@ -1039,7 +1039,7 @@ L96:
 	}
 L97:
 	;
-	v383 = F_strstr(m, v352, int32(8573973))
+	v383 = F_strstr(m, v352, int32(8573955))
 	mBase = m.M
 	if v383 != 0 {
 		v392 = v286

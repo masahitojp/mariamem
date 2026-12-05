@@ -355,7 +355,7 @@ func F__ZN12cmp_item_row9make_sameEP3THD(m *base.Module, l0 int32, l1 int32) int
 	} else {
 		if v6 != 0 {
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 8, 8))) = int64(0)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16215920)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = int32(16215936)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+4)) = int32(18521900)
 		} else {
 		}
@@ -394,7 +394,7 @@ func F__ZN12cmp_item_rowD2Ev(m *base.Module, l0 int32) int32 {
 	var v33 int32
 	_ = v33
 	v2 = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215920)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16215936)
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
 	if v8 == v2 {
 		goto L1

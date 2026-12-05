@@ -58,7 +58,7 @@ func F__Z7pars_opiPvS_(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	if l0 == int32(328) {
 		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 		if v24 != int32(16) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759031), int32(8702836), int32(402))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759013), int32(8702818), int32(402))
 			mBase = m.M
 			v56 = m.ExcPending
 			if v56 != 0 {
@@ -71,7 +71,7 @@ func F__Z7pars_opiPvS_(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		} else {
 			v29 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(28))), 0, 1))))
 			if base.Ui32(int32(2)) <= base.Ui32(v29-int32(1)) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8745267), int32(8702836), int32(368))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8745249), int32(8702818), int32(368))
 				mBase = m.M
 				v61 = m.ExcPending
 				if v61 != 0 {

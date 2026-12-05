@@ -1511,7 +1511,7 @@ func F__ZL16is_upper_key_colP4Item(m *base.Module, l0 int32) int32 {
 		v70 = int32(0)
 		return v70
 	} else {
-		v9 = F___dynamic_cast(m, l0, int32(16265756), int32(16550036), int32(0))
+		v9 = F___dynamic_cast(m, l0, int32(16265772), int32(16550036), int32(0))
 		mBase = m.M
 		v12 = m.ExcPending
 		if v12 != 0 {

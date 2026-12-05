@@ -157,7 +157,7 @@ func F__ZN11Item_func_xD0Ev(m *base.Module, l0 int32) {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v22 == int32(1) {
 				v25 = int32(0)
@@ -187,7 +187,7 @@ func F__ZN11Item_func_xD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v22 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v22 == int32(1) {
 			v25 = int32(0)
@@ -271,8 +271,8 @@ func F__ZN11Item_stringC2EP3THDPKcmPK15charset_info_st10Derivation(m *base.Modul
 	m.G0 = v11
 	v13 = F__ZN4ItemC2EP3THD(m, l0, l1)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 80, 4))) = int32(16283964)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16283084)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 80, 4))) = int32(16283980)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16283100)
 	F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v13+int32(28), l2, l3, l4)
 	mBase = m.M
 	v21 = m.ExcPending
@@ -422,8 +422,8 @@ func F__ZN11Item_stringC2EP3THDRK25st_mysql_const_lex_stringS4_PK15charset_info_
 	m.G0 = v12
 	v14 = F__ZN4ItemC2EP3THD(m, l0, l1)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 80, 4))) = int32(16283964)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(16283084)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 80, 4))) = int32(16283980)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(16283100)
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
 	F__ZN6String19set_or_copy_alignedEPKcmPK15charset_info_st(m, v14+int32(28), v21, v22, l4)
@@ -549,7 +549,7 @@ func F__ZN11Item_sum_sp10val_nativeEP3THDP6Native(m *base.Module, l0 int32, l1 i
 	v6 = m.G1
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(372))), 0, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 10340, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[626]))) = v10 | int32(128)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[627]))) = v10 | int32(128)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 	v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 96, 4)))
 	v20 = F__ZN7Item_sp7executeEP3THDPbPP4Itemj(m, l0+int32(172), v9, l0+int32(74), v18, v19)
@@ -558,7 +558,7 @@ func F__ZN11Item_sum_sp10val_nativeEP3THDP6Native(m *base.Module, l0 int32, l1 i
 	if v23 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[626]))) = v10
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+uint64(_consts[627]))) = v10
 		*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+74)) = uint8(v20)
 		if v20 != 0 {
 			v33 = int32(1)
@@ -603,7 +603,7 @@ func F__ZN11Item_sum_spD0Ev(m *base.Module, l0 int32) {
 	var v27 int32
 	_ = v27
 	v4 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 172, 4))) = int32(16265748)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 172, 4))) = int32(16265764)
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 300, 4)))
 	if v7 != 0 {
 		v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 0, 4)))
@@ -614,7 +614,7 @@ func F__ZN11Item_sum_spD0Ev(m *base.Module, l0 int32) {
 		if v11 != 0 {
 			return
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v14 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v14 == int32(1) {
 				v17 = int32(0)
@@ -644,7 +644,7 @@ func F__ZN11Item_sum_spD0Ev(m *base.Module, l0 int32) {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v14 == int32(1) {
 			v17 = int32(0)

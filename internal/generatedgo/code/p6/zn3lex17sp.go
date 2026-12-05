@@ -151,7 +151,7 @@ L5:
 	}
 L6:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(8530096)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(8530078)
 	F_my_error(m, int32(1235), int32(0), v13+int32(16))
 	mBase = m.M
 	v48 = m.ExcPending

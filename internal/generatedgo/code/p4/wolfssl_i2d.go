@@ -1000,7 +1000,7 @@ L76:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v244))+44)) = v237
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v244))+72)) = uint8(v257)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v244))+64)) = v239
-	v269 = F_SizeASN_Items(m, int32(15942152), v244+int32(16), int32(3), v244+v234)
+	v269 = F_SizeASN_Items(m, int32(15942168), v244+int32(16), int32(3), v244+v234)
 	mBase = m.M
 	if v269 != 0 {
 		v285 = v269
@@ -1038,7 +1038,7 @@ L81:
 	goto L82
 L82:
 	;
-	v278 = F_SetASN_Items(m, int32(15942152), v244+int32(16), int32(3), v230)
+	v278 = F_SetASN_Items(m, int32(15942168), v244+int32(16), int32(3), v230)
 	mBase = m.M
 	if v278 < int32(0) {
 		v285 = v278

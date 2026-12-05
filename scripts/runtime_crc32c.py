@@ -13,11 +13,11 @@ from named_go_functions import function_body, resolve, restore_numeric_names
 
 ROOT = Path(__file__).resolve().parents[1]
 
-GUEST_SHA256 = '97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf'
-PATH = 'code/p4/p4_pure.go'
-FUNCTION = 'Fn18166'
-BODY_SHA256 = 'f6fcdea4d2070e994f29bb77cb060f2c42bc348d37f429786d2dcb88d0e1af3c'
-BODY_NORMALIZED_SHA256 = 'f52d4b61d6de2562162711ac5cb06144113f5969dfd9430a79e367cedbe1761b'
+GUEST_SHA256 = 'd4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede'
+PATH = 'code/p0/misc_z21.go'
+FUNCTION = 'Fn18168'
+BODY_SHA256 = '1b537315673b8ecf10340261b32b83dab26bb7e23ae396885d15210c41785f91'
+BODY_NORMALIZED_SHA256 = '81dc315cc006fc97b6f81783a44e173d0f097ba9c77b729002d77fe0288f18ac'
 SYMBOL = '_Z21buf_page_is_corruptedbPKhj'
 TABLE_SHA256 = 'aa14839f04e2220eb7b6543158c9e0bee0f787fdd2ee2f2ee83125aa5a373dad'
 TABLE_OFFSET = 7934464
@@ -34,7 +34,7 @@ def validate_inputs(guest_sha256, data):
 def binding(locations):
     if locations is None:
         return PATH, FUNCTION
-    entry = resolve(locations, '18166', SYMBOL)
+    entry = resolve(locations, FUNCTION.removeprefix('Fn'), SYMBOL)
     return 'code/' + entry['file'], entry['go_name']
 
 

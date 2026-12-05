@@ -467,7 +467,7 @@ func F__Z16acl_authenticateP3THDj(m *base.Module, l0 int32, l1 int32) int32 {
 	v14 = v12 - int32(1824)
 	m.G0 = v14
 	base.MemoryFill(m, v14+int32(92), int32(0), int32(1116))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 1168, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 1168, 4))) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+84)) = int32(10281)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+80)) = int32(10282)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 1208, 4))) = int32(2)
@@ -1245,7 +1245,7 @@ L117:
 	goto L119
 L118:
 	;
-	v419 = int32(8953159)
+	v419 = int32(8953178)
 	goto L119
 L119:
 	;
@@ -1266,7 +1266,7 @@ L120:
 	}
 L121:
 	;
-	v436 = int32(8578572)
+	v436 = int32(8578554)
 	goto L122
 L122:
 	;
@@ -1293,7 +1293,7 @@ L124:
 L125:
 	;
 	v430 = v428 << (uint(int32(3)) % 32)
-	v431 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v430)), 16019652, 4)))
+	v431 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v430)), 16019668, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(1216))), 0, 4))) = v431
 	v433 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v430))+uint64(_consts[1716])))
 	v436 = v433
@@ -1310,7 +1310,7 @@ L128:
 	v580 = int32(0)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v290)), 396, 1))) = uint8(v580)
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v290)), 1696, 8))) = int64(1099511627775)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v290))+1688)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v290))+1688)) = int32(8953178)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v290))+1041)) = uint8(v580)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v290)), 1712, 1))) = uint8(v580)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v290))+12)) = uint8(v580)
@@ -2474,7 +2474,7 @@ L29:
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v84
 	v88 = v82 + v84 - int32(3)
-	v89 = int32(8542283)
+	v89 = int32(8542265)
 	v90 = int32(0)
 	v93 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 0, 1))))
 	if v93 == v90 {
@@ -2642,7 +2642,7 @@ L53:
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v165
 	v169 = v163 + v165 - int32(3)
-	v170 = int32(8542283)
+	v170 = int32(8542265)
 	v171 = int32(0)
 	v174 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v169)), 0, 1))))
 	if v174 == v171 {
@@ -2809,7 +2809,7 @@ L75:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+16)) = v246
 	v248 = v244 + v246
 	v250 = v248 - int32(3)
-	v251 = int32(8542283)
+	v251 = int32(8542265)
 	v252 = int32(0)
 	v255 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v250)), 0, 1))))
 	if v255 == v252 {
@@ -3058,7 +3058,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 				} else {
 					v50 = v34 + v27
 					if v50 <= int32(15) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812700), int32(8704130), int32(84))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812682), int32(8704112), int32(84))
 						mBase = m.M
 						v68 = m.ExcPending
 						if v68 != 0 {
@@ -3070,7 +3070,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 						}
 					} else {
 						if base.Ui32(int32(48)) <= base.Ui32(v50) {
-							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8765226), int32(8704130), int32(85))
+							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8765208), int32(8704112), int32(85))
 							mBase = m.M
 							v73 = m.ExcPending
 							if v73 != 0 {
@@ -3098,7 +3098,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 			} else {
 				v50 = v46
 				if v50 <= int32(15) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812700), int32(8704130), int32(84))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8812682), int32(8704112), int32(84))
 					mBase = m.M
 					v68 = m.ExcPending
 					if v68 != 0 {
@@ -3110,7 +3110,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 					}
 				} else {
 					if base.Ui32(int32(48)) <= base.Ui32(v50) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8765226), int32(8704130), int32(85))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8765208), int32(8704112), int32(85))
 						mBase = m.M
 						v73 = m.ExcPending
 						if v73 != 0 {
@@ -3127,7 +3127,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 				}
 			}
 		default:
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704130), int32(81))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704112), int32(81))
 			mBase = m.M
 			v41 = m.ExcPending
 			if v41 != 0 {
@@ -3139,7 +3139,7 @@ func F__Z16fts_get_table_idPK11fts_table_tPc(m *base.Module, l0 int32, l1 int32)
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760832), int32(8704130), int32(59))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8760814), int32(8704112), int32(59))
 		mBase = m.M
 		v63 = m.ExcPending
 		if v63 != 0 {
@@ -3574,8 +3574,8 @@ func F__Z16lock_object_nameP3THDN7MDL_key18enum_mdl_namespaceERK25st_mysql_const
 				v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+520))
 				if v37 == int32(0) {
 					v45 = int32(0)
-					v46 = int32(8953159)
-					F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(848), v45, v46, v46, int32(10), v45, int32(8704477), int32(1007))
+					v46 = int32(8953178)
+					F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(848), v45, v46, v46, int32(10), v45, int32(8704459), int32(1007))
 					mBase = m.M
 					v53 = m.ExcPending
 					if v53 != 0 {
@@ -3583,7 +3583,7 @@ func F__Z16lock_object_nameP3THDN7MDL_key18enum_mdl_namespaceERK25st_mysql_const
 					} else {
 						v56 = int32(1)
 						v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
-						F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(424), v56, v57, int32(8953159), int32(0), v56, int32(8704477), int32(1009))
+						F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8+int32(424), v56, v57, int32(8953178), int32(0), v56, int32(8704459), int32(1009))
 						mBase = m.M
 						v64 = m.ExcPending
 						if v64 != 0 {
@@ -3591,7 +3591,7 @@ func F__Z16lock_object_nameP3THDN7MDL_key18enum_mdl_namespaceERK25st_mysql_const
 						} else {
 							v65 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))))
 							v66 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 0, 4)))
-							F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8, l1, v65, v66, int32(9), int32(1), int32(8704477), int32(1011))
+							F__ZN11MDL_request16init_with_sourceEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type17enum_mdl_durationS3_j(m, v8, l1, v65, v66, int32(9), int32(1), int32(8704459), int32(1011))
 							mBase = m.M
 							v72 = m.ExcPending
 							if v72 != 0 {

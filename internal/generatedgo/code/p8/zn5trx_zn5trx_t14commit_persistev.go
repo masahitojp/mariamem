@@ -3405,7 +3405,7 @@ L10:
 	}
 L11:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895036), int32(8701507), int32(1821))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895018), int32(8701489), int32(1821))
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {
@@ -3889,7 +3889,7 @@ L60:
 L61:
 	;
 	v357 = base.AtomicFence(m)
-	v358 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v358 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	if v358 == int32(0) {
 		goto L59
 	} else {
@@ -3897,7 +3897,7 @@ L61:
 	}
 L62:
 	;
-	v361 = *(*int32)(unsafe.Add(mBase, _consts[1422]))
+	v361 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
 	if v361 != 0 {
 		goto L59
 	} else {
@@ -3921,7 +3921,7 @@ L65:
 	goto L66
 L66:
 	;
-	v372 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v372 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v373 = int32(2147483647)
 	if v372&v373 != v373 {
 		goto L68
@@ -3965,7 +3965,7 @@ L72:
 	goto L71
 L73:
 	;
-	v395 = *(*int32)(unsafe.Add(mBase, _consts[1422]))
+	v395 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
 	v399 = base.AtomicRmwCmpxchg32(m, v343, int32(4), v395, v395-int32(1))
 	if v395 != v399 {
 		goto L73
@@ -4069,7 +4069,7 @@ L92:
 L93:
 	;
 	v456 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v457 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v457 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v458 = int32(1)
 	v462 = v457 & int32(2147483647)
 	if v462 != v458 {
@@ -5315,7 +5315,7 @@ L256:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1366)), 80, 4))) = v1395
 	v1399 = base.AtomicRmwAdd32(m, int32(0), int32(27549892), v1395)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1366))+72)) = v1388
-	v1402 = *(*int32)(unsafe.Add(mBase, _consts[1442]))
+	v1402 = *(*int32)(unsafe.Add(mBase, _consts[1441]))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1366))+76)) = v1402
 	v1404 = v1402
 	goto L255
@@ -5352,7 +5352,7 @@ L261:
 L262:
 	;
 	v1412 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1366))+72))
-	v1413 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1366))+uint64(_consts[1682])))
+	v1413 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1366))+uint64(_consts[1681])))
 	v1420 = v1412 + v1413
 	goto L250
 L263:
@@ -7223,7 +7223,7 @@ L508:
 	goto L14
 L509:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 	mBase = m.M
 	v5397 = m.ExcPending
 	if v5397 != 0 {
@@ -7275,7 +7275,7 @@ L516:
 	v3702 = int32(27561800)
 	v3704 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561800, 0, 8)))
 	v3706 = v3704 + int64(1)
-	*(*int64)(unsafe.Add(mBase, _consts[1683])) = v3706
+	*(*int64)(unsafe.Add(mBase, _consts[1682])) = v3706
 	v3709 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561808, 0, 8)))
 	if v3704 < v3709 {
 		goto L515
@@ -7284,7 +7284,7 @@ L516:
 	}
 L517:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1684])) = v3706
+	*(*int64)(unsafe.Add(mBase, _consts[1683])) = v3706
 	goto L515
 L518:
 	;
@@ -7372,7 +7372,7 @@ L534:
 	v3744 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v3657))+72))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3737)), 8, 4))) = v3741
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v3737)))) = v3744
-	F__Z15sql_print_errorPKcz(m, int32(8891296), v3737)
+	F__Z15sql_print_errorPKcz(m, int32(8891278), v3737)
 	mBase = m.M
 	v3749 = m.ExcPending
 	if v3749 != 0 {
@@ -7833,7 +7833,7 @@ L596:
 L597:
 	;
 	v4061 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4057)), 168, 4)))
-	v4063 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v4063 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	v4070 = v4061 + int32(base.Ui32(v4063)>>(uint(int32(2))%32))&int32(1073741820) + int32(72)
 	v4071 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4061)), 38, 4)))
 	if v4071 != 0 {
@@ -8037,7 +8037,7 @@ L631:
 L632:
 	;
 	v4240 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
-	v4241 = *(*int32)(unsafe.Add(mBase, _consts[1685]))
+	v4241 = *(*int32)(unsafe.Add(mBase, _consts[1684]))
 	v4242 = int32(1)
 	v4246 = v4241 & int32(2147483647)
 	if v4246 != v4242 {
@@ -8257,7 +8257,7 @@ L676:
 L677:
 	;
 	v4355 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
-	v4356 = *(*int32)(unsafe.Add(mBase, _consts[1685]))
+	v4356 = *(*int32)(unsafe.Add(mBase, _consts[1684]))
 	v4357 = int32(1)
 	v4361 = v4356 & int32(2147483647)
 	if v4361 != v4357 {
@@ -8377,7 +8377,7 @@ L696:
 L697:
 	;
 	v4410 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
-	v4411 = *(*int32)(unsafe.Add(mBase, _consts[1685]))
+	v4411 = *(*int32)(unsafe.Add(mBase, _consts[1684]))
 	v4412 = int32(1)
 	v4416 = v4411 & int32(2147483647)
 	if v4416 != v4412 {
@@ -8907,7 +8907,7 @@ L768:
 	goto L529
 L769:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733370), int32(8705287), int32(264))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733352), int32(8705269), int32(264))
 	mBase = m.M
 	v5273 = m.ExcPending
 	if v5273 != 0 {
@@ -8942,7 +8942,7 @@ L772:
 	goto L773
 L773:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8654053), int32(8705287), int32(184))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8654035), int32(8705269), int32(184))
 	mBase = m.M
 	v5268 = m.ExcPending
 	if v5268 != 0 {
@@ -9458,7 +9458,7 @@ L840:
 	;
 	v5153 = base.AtomicLoad32_16u(m, v4810, int32(178))
 	v5155 = v5153 & int32(7)
-	v5158 = *(*int32)(unsafe.Add(mBase, _consts[1407]))
+	v5158 = *(*int32)(unsafe.Add(mBase, _consts[1406]))
 	if v5155 != 0 {
 		goto L841
 	} else {
@@ -9785,7 +9785,7 @@ L890:
 	}
 L891:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8680551), int32(8701507), int32(1658))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8680533), int32(8701489), int32(1658))
 	mBase = m.M
 	v5645 = m.ExcPending
 	if v5645 != 0 {
@@ -9796,7 +9796,7 @@ L891:
 	}
 L892:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825432), int32(8701507), int32(1666))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825414), int32(8701489), int32(1666))
 	mBase = m.M
 	v5640 = m.ExcPending
 	if v5640 != 0 {
@@ -9847,7 +9847,7 @@ L898:
 	v5463 = int32(27561704)
 	v5465 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561704, 0, 8)))
 	v5467 = v5465 + int64(1)
-	*(*int64)(unsafe.Add(mBase, _consts[1691])) = v5467
+	*(*int64)(unsafe.Add(mBase, _consts[1690])) = v5467
 	v5470 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561712, 0, 8)))
 	if v5465 < v5470 {
 		goto L889
@@ -9856,7 +9856,7 @@ L898:
 	}
 L899:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1692])) = v5467
+	*(*int64)(unsafe.Add(mBase, _consts[1691])) = v5467
 	goto L889
 L900:
 	;
@@ -10286,7 +10286,7 @@ L978:
 L979:
 	;
 	v5699 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18639936, 4, 4)))
-	v5700 = *(*int32)(unsafe.Add(mBase, _consts[1685]))
+	v5700 = *(*int32)(unsafe.Add(mBase, _consts[1684]))
 	v5701 = int32(1)
 	v5705 = v5700 & int32(2147483647)
 	if v5705 != v5701 {
@@ -10466,7 +10466,7 @@ L1007:
 	v5823 = int32(27561608)
 	v5825 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561608, 0, 8)))
 	v5827 = v5825 + int64(1)
-	*(*int64)(unsafe.Add(mBase, _consts[1693])) = v5827
+	*(*int64)(unsafe.Add(mBase, _consts[1692])) = v5827
 	v5830 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561616, 0, 8)))
 	if v5825 < v5830 {
 		goto L1001
@@ -10475,7 +10475,7 @@ L1007:
 	}
 L1008:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1694])) = v5827
+	*(*int64)(unsafe.Add(mBase, _consts[1693])) = v5827
 	goto L1001
 L1009:
 	;
@@ -10588,7 +10588,7 @@ L1027:
 	v6026 = int32(27561512)
 	v6028 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561512, 0, 8)))
 	v6030 = v6028 + int64(1)
-	*(*int64)(unsafe.Add(mBase, _consts[1695])) = v6030
+	*(*int64)(unsafe.Add(mBase, _consts[1694])) = v6030
 	v6033 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27561520, 0, 8)))
 	if v6028 < v6033 {
 		goto L1026
@@ -10597,7 +10597,7 @@ L1027:
 	}
 L1028:
 	;
-	*(*int64)(unsafe.Add(mBase, _consts[1696])) = v6030
+	*(*int64)(unsafe.Add(mBase, _consts[1695])) = v6030
 	goto L1026
 L1029:
 	;
@@ -11341,7 +11341,7 @@ L1153:
 	}
 L1154:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5404))+1428)) = int32(8598442)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5404))+1428)) = int32(8598424)
 	F__Z15log_write_up_toybPK19completion_callback(m, v6598, v6603&int32(1), int32(0))
 	mBase = m.M
 	v6645 = m.ExcPending
@@ -11393,7 +11393,7 @@ L1159:
 	goto L1157
 L1160:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5438))+8)) = int32(12565)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5438))+8)) = int32(12566)
 	F__Z15log_write_up_toybPK19completion_callback(m, v6598, v6603&int32(1), v5438+int32(8))
 	mBase = m.M
 	v6637 = m.ExcPending
@@ -11408,7 +11408,7 @@ L1161:
 	goto L1152
 L1162:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5404))+1428)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5404))+1428)) = int32(8953178)
 	goto L1152
 L1163:
 	;
@@ -11499,7 +11499,7 @@ L1179:
 	goto L1180
 L1180:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 	mBase = m.M
 	v6840 = m.ExcPending
 	if v6840 != 0 {
@@ -11778,7 +11778,7 @@ L1223:
 	goto L2
 L1224:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8537425), int32(8701507), int32(1466))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8537407), int32(8701489), int32(1466))
 	mBase = m.M
 	v7466 = m.ExcPending
 	if v7466 != 0 {
@@ -11993,7 +11993,7 @@ L1260:
 	goto L1227
 L1261:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872949), int32(8702712), int32(4719))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8872931), int32(8702694), int32(4719))
 	mBase = m.M
 	v7421 = m.ExcPending
 	if v7421 != 0 {
@@ -12004,7 +12004,7 @@ L1261:
 	}
 L1262:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870923), int32(8702712), int32(4684))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8870905), int32(8702694), int32(4684))
 	mBase = m.M
 	v7416 = m.ExcPending
 	if v7416 != 0 {

@@ -725,7 +725,7 @@ func F__ZL8wrap_tvcP3THDP13st_select_lexS2_(m *base.Module, l0 int32, l1 int32, 
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v556))+8)) = uint16(v572)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556))+4)) = v572
 					v583 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16260496)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16260512)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v556)), 16, 4))) = int32(6)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v556)), 28, 4))) = v574
 					base.Simd_p_v128_store(m, v556, int32(32), v573, v573__h)
@@ -759,7 +759,7 @@ func F__ZL8wrap_tvcP3THDP13st_select_lexS2_(m *base.Module, l0 int32, l1 int32, 
 					}
 					v625 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v556)), 80, 4))) = v625
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16261360)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16261376)
 					v629 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v556))+68)))
 					v631 = v629 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v556))+68)) = uint16(v631)
@@ -780,8 +780,8 @@ func F__ZL8wrap_tvcP3THDP13st_select_lexS2_(m *base.Module, l0 int32, l1 int32, 
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v556))+128)) = v644
 					v650 = *(*int64)(unsafe.Add(mBase, _consts[705]))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v556)), 172, 4))) = v625
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556))+148)) = int32(16266812)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16265924)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556))+148)) = int32(16266828)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v556)))) = int32(16265940)
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v556))+52)) = v650
 					base.Simd_p_v128_store(m, v556, int32(152), v573, v573__h)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v556))+168)) = uint8(v625)

@@ -532,10 +532,10 @@ func F_wolfSSL_d2i_PUBKEY(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												base.MemoryFill(m, v217, v228, int32(168))
 												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 100, 4))) = int32(3)
 												*(*int32)(unsafe.Add(mBase, uint64(uint32(v217))+68)) = int32(7)
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v217))+64)) = int32(15940126)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v217))+64)) = int32(15940142)
 												v237 = int32(6)
 												*(*uint8)(unsafe.Add(mBase, uint64(uint32(v217))+80)) = uint8(v237)
-												v242 = F_GetASN_Items(m, int32(15942208), v217, v237, int32(1), v177, v210, l2)
+												v242 = F_GetASN_Items(m, int32(15942224), v217, v237, int32(1), v177, v210, l2)
 												mBase = m.M
 												if v242 == v228 {
 													v263 = v217 + int32(140)
@@ -572,7 +572,7 @@ func F_wolfSSL_d2i_PUBKEY(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 												} else {
 													base.MemoryFill(m, v217, int32(0), int32(224))
 													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v217)), 128, 4))) = int32(3)
-													v257 = F_GetASN_Items(m, int32(15942176), v217, int32(8), int32(1), v177, v210, l2)
+													v257 = F_GetASN_Items(m, int32(15942192), v217, int32(8), int32(1), v177, v210, l2)
 													mBase = m.M
 													if v257 != 0 {
 														v288 = int32(-140)

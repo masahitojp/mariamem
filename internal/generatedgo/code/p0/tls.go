@@ -330,7 +330,7 @@ L20:
 	goto L3
 L21:
 	;
-	v87 = int32(15921632)
+	v87 = int32(15921648)
 	goto L25
 L22:
 	;
@@ -349,7 +349,7 @@ L22:
 L23:
 	;
 	if v128-v130 == int32(0) {
-		v197 = int32(15921648)
+		v197 = int32(15921664)
 		goto L22
 	} else {
 		goto L38
@@ -441,7 +441,7 @@ L37:
 	goto L33
 L38:
 	;
-	v142 = int32(15921664)
+	v142 = int32(15921680)
 	goto L41
 L39:
 	;
@@ -538,7 +538,7 @@ L53:
 	goto L49
 L54:
 	;
-	v197 = int32(15921680)
+	v197 = int32(15921696)
 	goto L22
 L55:
 	;
@@ -1074,7 +1074,7 @@ func F_MakeTlsMasterSecret(m *base.Module, l0 int32) int32 {
 			v96 = int32(48)
 			v97 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 4, 4)))
 			v98 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 8, 4)))
-			v99 = int32(15921728)
+			v99 = int32(15921744)
 			v100 = int32(22)
 			v101 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+224))
 			v102 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+494)))
@@ -1169,7 +1169,7 @@ func F_MakeTlsMasterSecret(m *base.Module, l0 int32) int32 {
 		v185 = int32(48)
 		base.Simd_p_fx30(m, v160, v15)
 		v192 = v160 + int32(165)
-		v194 = int32(15921710)
+		v194 = int32(15921726)
 		v195 = int32(13)
 		v196 = int32(64)
 		v198 = m.G0
@@ -1225,7 +1225,7 @@ func F_MakeTlsMasterSecret(m *base.Module, l0 int32) int32 {
 		v273 = (v235 + (v236 + v237)) << (uint(int32(1)) % 32)
 		v275 = v241 + int32(165)
 		v276 = int32(48)
-		v277 = int32(15921696)
+		v277 = int32(15921712)
 		v278 = int32(13)
 		v280 = v15 + v260
 		v281 = int32(64)

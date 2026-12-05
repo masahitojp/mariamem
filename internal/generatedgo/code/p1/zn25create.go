@@ -69,7 +69,7 @@ func F__ZN25Create_func_decode_oracle13create_nativeEP3THDPK25st_mysql_const_lex
 					if v35 != 0 {
 						return int32(0)
 					} else {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16245844)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v34)), 0, 4))) = int32(16245860)
 						v39 = v34
 						m.G0 = v7 + int32(16)
 						return v39

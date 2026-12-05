@@ -1002,7 +1002,7 @@ func F_wc_ecc_set_curve(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 								v80 = v27
 							} else {
 								v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29<<(uint(int32(2))%32)+int32(18537752))), 0, 4)))
-								v45 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(15956560))), 0, 1))))
+								v45 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v29+int32(15956576))), 0, 1))))
 								v70 = v42
 								v71 = v45
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v70
@@ -1866,7 +1866,7 @@ func F_wc_ecc_verify_hash(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 									*(*uint8)(unsafe.Add(mBase, uint64(uint32(v188))+68)) = uint8(v198)
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v188))+80)) = v75
 									v208 = int32(0)
-									v211 = F_GetASN_Items(m, int32(15942152), v188+int32(16), int32(3), v208, l0, v188+int32(12), l1)
+									v211 = F_GetASN_Items(m, int32(15942168), v188+int32(16), int32(3), v208, l0, v188+int32(12), l1)
 									mBase = m.M
 									if v211 == v208 {
 										v214 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v188))+12))

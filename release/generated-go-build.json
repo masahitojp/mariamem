@@ -1,13 +1,13 @@
 {
-  "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af",
-  "compiled_guest_source_scope": "MariaDB 12.3.4 B1 native-wire guest, existing WASIX owners, prepared UCA and lexer, bundled PCRE2 10.49",
-  "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
+  "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d",
+  "compiled_guest_source_scope": "MariaDB 12.3.4 B1 native-wire guest, existing WASIX owners, prepared UCA and lexer, bundled PCRE2 10.49; native-wire LOCAL INFILE, default OFF (#308); abandoned-response peer retirement (#308)",
+  "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
   "prepared_source": {
     "guest_input": {
       "candidate": "MariaDB 12.3.4",
       "native_glue_manifest": {
         "file": "guest/native/manifest.json",
-        "sha256": "c0c73b8d04aa8ad5da1e164ea2c4a13a25f82273b8cc1b48d2d5fde4b6cf04ea"
+        "sha256": "40ad0248aab7029c023e8a806ea6ef76fc95e95e733a12334492e9251dba1898"
       },
       "native_wire_patch": {
         "after_sha256": {
@@ -16,14 +16,18 @@
           "libmysqld/lib_sql.cc": "ea64e9ff4679548aa9646b1c4b994ac679497a504ab5fb0020968ead1b1a81e1",
           "sql-common/client.c": "92c3aae9f9cdf0abcf51715b0ecaaa7933145b6b2e81204eccc2c476b8ba8db0",
           "sql/item.h": "ef13c953f79d0c4ff91e5fcab3fe17547da267816b460745fd3c5c737699798e",
+          "sql/mf_iocache.cc": "582d09649b5fbe137b28d852c57d7cfc46495c098ced13337f99ab158599ce07",
           "sql/net_serv.cc": "6d4a978071fc513ec1bf7ec6a5c00cea10036d15e7991ad54c0b8bacf3354688",
           "sql/protocol.cc": "6a3e3c3ddac56f5bd0130c39715848ff542fa205261c153f3f17791950aff703",
           "sql/protocol.h": "645dbddad7f501c5b6d2da172af6dc46809b3030f56799ac6995d2972d1470c7",
+          "sql/slave.cc": "b8d066e18d1285b02d0be5641fee7b4866a696c4868fbc19413bb87d8fc19871",
           "sql/sql_acl.cc": "2cf39bbaa3110bb8fcb03b4f1c8189426ee378e770b9bca4e6a0d2e3dbd1d90d",
           "sql/sql_class.cc": "302d323abb352e0c06c7716fde2a8290cca84f17498a5ed32637ff45dae41c29",
           "sql/sql_class.h": "37210dd9282996df9867bfc50e4b944cc71f767a7cf9294f5c4acf1b66cb9a9c",
+          "sql/sql_load.cc": "dcea41201ec7cf35eab505860da039631c02f8928232bc89413472486dcf2601",
           "sql/sql_parse.cc": "8d275aa4d409b88c6b3e3a1bb10d0a78598835f6f64c5837863b51b9d60087a6",
           "sql/sql_prepare.cc": "3e82cea9ace580bfb2955ab60c4e4e9a0c2e770bb6fadde14fab7b1f50192f3c",
+          "sql/sys_vars.cc": "ef1d950f7b4b28d9a778c4c582308bfce736cd54c1716f37eaeb268331e43354",
           "wasm/CMakeLists.txt": "2020eddc8244dbfe4063270603efd52e4a901f7a3540492006552e93c8b9c81a",
           "wasm/lite4mariadb.c": "a06c09664ea82092976aba09286de2eb05de167cf347f114e3434d3812662d2d"
         },
@@ -33,19 +37,23 @@
           "libmysqld/lib_sql.cc": "dff0da5b9344ce2e0f13520910261b4161313368ee1834abb38b6d140c464bd2",
           "sql-common/client.c": "40d26fe8713eaa276c8b095ec055034eea4f31162c49e2feb9b7254ec0bdf3a6",
           "sql/item.h": "7aac2fc8d163c0136805b0bace13e6d3bf5374bb464eef8e69f04bcc7f635d51",
+          "sql/mf_iocache.cc": "cb69aef97062eb70a2f4237be85a4b6275a571cced6828a24e5a7ab26e86253a",
           "sql/net_serv.cc": "bf59e5a85fb151e6bd5334d0b16db5bcaf024a9c3348c68a4586237793cbed01",
           "sql/protocol.cc": "84f3e4a71fc6a44caf3af80a8a0d9b155ce43e9466a55daafc5744c422aa5242",
           "sql/protocol.h": "8640f0b6ee5b9014492c40556dbf324f96f00f43b6fc55ea28baabd5a9705689",
+          "sql/slave.cc": "f85a851737f58f08d8ac05dc0382ba9855bf151255f6d08b3625ef10dc8aa0e3",
           "sql/sql_acl.cc": "80afd927373cb7f81e8a562cca9e3e70c910edf216df0a06cd425b124b9e4878",
           "sql/sql_class.cc": "0038b0d70ce28772fb6e51bc51d21a6c354f78695b459f8192fc2481aff4da1a",
           "sql/sql_class.h": "7f0b51e55a5e5fe459c246d193f48f3ca2f08f1f5680e2963f579b582174f9f6",
+          "sql/sql_load.cc": "961727f2702a2c6a5b2fd8594e8f7ab33ec7a56b3d17252b42e8c3ea233417bb",
           "sql/sql_parse.cc": "e8e4d1906ac13235f413a5550591e41761e69f5b317307182679e9b8499476d8",
           "sql/sql_prepare.cc": "1838ecbfc909040ad19816382799096a1574806058e2091ba0abebf40a2f3ea2",
+          "sql/sys_vars.cc": "82dfe3717c65b5bc18fd85bb0dd861226dc3cd1203856989e396391db18cfe68",
           "wasm/CMakeLists.txt": "35404ae73df8957fc1604d0a0e7fb55e4005cb7f2176bf6996a3cf511f2f75c9",
           "wasm/lite4mariadb.c": "d2b1a3c65b1f6a0b46de37221507b80150626c58eaa61d6033038ace46c40df9"
         },
         "file": "guest/patches/12.3.4-native-wire.patch",
-        "sha256": "caf8b97c7307d0c5e01b6d7801ff978b9b518d79f9d78b8a0e17c27fbe473d49"
+        "sha256": "a4c6ebce65068d7b0a86b8f5270d42dedf728a5742bf35f1be81a999d4b3443f"
       },
       "patches": [
         {
@@ -188,16 +196,20 @@
       "plugin/auth_mysql_sha2/ssl_stuff.c": "8621b8bbb5cab82eb32b736938fcfebf66a09a4acd388bcca5be8c2962ff0d02",
       "sql-common/client.c": "92c3aae9f9cdf0abcf51715b0ecaaa7933145b6b2e81204eccc2c476b8ba8db0",
       "sql/item.h": "ef13c953f79d0c4ff91e5fcab3fe17547da267816b460745fd3c5c737699798e",
+      "sql/mf_iocache.cc": "582d09649b5fbe137b28d852c57d7cfc46495c098ced13337f99ab158599ce07",
       "sql/mysqld.cc": "4b9ea579a3d794ec32188127dbea145e44c06708eb9a2af9cdc53c9a2d1a9d1f",
       "sql/net_serv.cc": "6d4a978071fc513ec1bf7ec6a5c00cea10036d15e7991ad54c0b8bacf3354688",
       "sql/protocol.cc": "6a3e3c3ddac56f5bd0130c39715848ff542fa205261c153f3f17791950aff703",
       "sql/protocol.h": "645dbddad7f501c5b6d2da172af6dc46809b3030f56799ac6995d2972d1470c7",
+      "sql/slave.cc": "b8d066e18d1285b02d0be5641fee7b4866a696c4868fbc19413bb87d8fc19871",
       "sql/sql_acl.cc": "2cf39bbaa3110bb8fcb03b4f1c8189426ee378e770b9bca4e6a0d2e3dbd1d90d",
       "sql/sql_class.cc": "302d323abb352e0c06c7716fde2a8290cca84f17498a5ed32637ff45dae41c29",
       "sql/sql_class.h": "37210dd9282996df9867bfc50e4b944cc71f767a7cf9294f5c4acf1b66cb9a9c",
+      "sql/sql_load.cc": "dcea41201ec7cf35eab505860da039631c02f8928232bc89413472486dcf2601",
       "sql/sql_parse.cc": "8d275aa4d409b88c6b3e3a1bb10d0a78598835f6f64c5837863b51b9d60087a6",
       "sql/sql_plugin.cc": "d7d6f309948bd6eb68e71101254ecb91d5c55c074058d445262d63b44ec2abfe",
       "sql/sql_prepare.cc": "3e82cea9ace580bfb2955ab60c4e4e9a0c2e770bb6fadde14fab7b1f50192f3c",
+      "sql/sys_vars.cc": "ef1d950f7b4b28d9a778c4c582308bfce736cd54c1716f37eaeb268331e43354",
       "storage/innobase/buf/buf0buf.cc": "1139ad604c6ccf60e36d5220058544af78c9d38244075fe7f06be1ea441a2a04",
       "storage/innobase/dict/dict0dict.cc": "68abba5af765e4eac441a72883fc010641501a3215ff74431a771a2b0c6bf4cc",
       "storage/innobase/fil/fil0fil.cc": "1ff966339d53442f9f45ea29e34ef3df49e773536965e059cd97f0ce1b64ed4e",
@@ -212,7 +224,7 @@
       "strings/mariamem_uca_prepared.h": "ce55cdcc72e0c0545e4f736d711b420fb3be07c72511e6ff4b142ad767b39274",
       "wasm/CMakeLists.txt": "1305f9c23111a7b5d27399ca336f7853fea94d6cd2c9c76856da51415360894f",
       "wasm/init_diagnostics.inc": "a5f40a3a6f45cbf9a9138c7e2792f371b786f8dda8a55bc081c8116d26dc8b5d",
-      "wasm/issue65_control.cc": "89424e128a8fc92e9386cfa86027bbbdff5541d858967dfb840706a858cc0223",
+      "wasm/issue65_control.cc": "077c504c0894ff1d00577da46ea6eefebb239123ef453a4e92a9f029d6cbb128",
       "wasm/issue65_deadline.h": "d4066db5e82b0a68f476dfe6a3551aeb59d38816793e1b0860051cb4264e465f",
       "wasm/lite4mariadb.c": "a06c09664ea82092976aba09286de2eb05de167cf347f114e3434d3812662d2d",
       "wasm/mariamem_test_auth_keypair.h": "9abcb667518beb1902e68e8eb660d27a4b4c10f126113dcfc49206c843825c44",
@@ -237,7 +249,7 @@
       },
       "wasm/issue65_control.cc": {
         "file": "guest/native/wasm/issue65_control.cc",
-        "sha256": "89424e128a8fc92e9386cfa86027bbbdff5541d858967dfb840706a858cc0223"
+        "sha256": "077c504c0894ff1d00577da46ea6eefebb239123ef453a4e92a9f029d6cbb128"
       },
       "wasm/issue65_deadline.h": {
         "file": "guest/native/wasm/issue65_deadline.h",
@@ -251,14 +263,18 @@
         "libmysqld/lib_sql.cc": "ea64e9ff4679548aa9646b1c4b994ac679497a504ab5fb0020968ead1b1a81e1",
         "sql-common/client.c": "92c3aae9f9cdf0abcf51715b0ecaaa7933145b6b2e81204eccc2c476b8ba8db0",
         "sql/item.h": "ef13c953f79d0c4ff91e5fcab3fe17547da267816b460745fd3c5c737699798e",
+        "sql/mf_iocache.cc": "582d09649b5fbe137b28d852c57d7cfc46495c098ced13337f99ab158599ce07",
         "sql/net_serv.cc": "6d4a978071fc513ec1bf7ec6a5c00cea10036d15e7991ad54c0b8bacf3354688",
         "sql/protocol.cc": "6a3e3c3ddac56f5bd0130c39715848ff542fa205261c153f3f17791950aff703",
         "sql/protocol.h": "645dbddad7f501c5b6d2da172af6dc46809b3030f56799ac6995d2972d1470c7",
+        "sql/slave.cc": "b8d066e18d1285b02d0be5641fee7b4866a696c4868fbc19413bb87d8fc19871",
         "sql/sql_acl.cc": "2cf39bbaa3110bb8fcb03b4f1c8189426ee378e770b9bca4e6a0d2e3dbd1d90d",
         "sql/sql_class.cc": "302d323abb352e0c06c7716fde2a8290cca84f17498a5ed32637ff45dae41c29",
         "sql/sql_class.h": "37210dd9282996df9867bfc50e4b944cc71f767a7cf9294f5c4acf1b66cb9a9c",
+        "sql/sql_load.cc": "dcea41201ec7cf35eab505860da039631c02f8928232bc89413472486dcf2601",
         "sql/sql_parse.cc": "8d275aa4d409b88c6b3e3a1bb10d0a78598835f6f64c5837863b51b9d60087a6",
         "sql/sql_prepare.cc": "3e82cea9ace580bfb2955ab60c4e4e9a0c2e770bb6fadde14fab7b1f50192f3c",
+        "sql/sys_vars.cc": "ef1d950f7b4b28d9a778c4c582308bfce736cd54c1716f37eaeb268331e43354",
         "wasm/CMakeLists.txt": "2020eddc8244dbfe4063270603efd52e4a901f7a3540492006552e93c8b9c81a",
         "wasm/lite4mariadb.c": "a06c09664ea82092976aba09286de2eb05de167cf347f114e3434d3812662d2d"
       },
@@ -268,24 +284,28 @@
         "libmysqld/lib_sql.cc": "dff0da5b9344ce2e0f13520910261b4161313368ee1834abb38b6d140c464bd2",
         "sql-common/client.c": "40d26fe8713eaa276c8b095ec055034eea4f31162c49e2feb9b7254ec0bdf3a6",
         "sql/item.h": "7aac2fc8d163c0136805b0bace13e6d3bf5374bb464eef8e69f04bcc7f635d51",
+        "sql/mf_iocache.cc": "cb69aef97062eb70a2f4237be85a4b6275a571cced6828a24e5a7ab26e86253a",
         "sql/net_serv.cc": "bf59e5a85fb151e6bd5334d0b16db5bcaf024a9c3348c68a4586237793cbed01",
         "sql/protocol.cc": "84f3e4a71fc6a44caf3af80a8a0d9b155ce43e9466a55daafc5744c422aa5242",
         "sql/protocol.h": "8640f0b6ee5b9014492c40556dbf324f96f00f43b6fc55ea28baabd5a9705689",
+        "sql/slave.cc": "f85a851737f58f08d8ac05dc0382ba9855bf151255f6d08b3625ef10dc8aa0e3",
         "sql/sql_acl.cc": "80afd927373cb7f81e8a562cca9e3e70c910edf216df0a06cd425b124b9e4878",
         "sql/sql_class.cc": "0038b0d70ce28772fb6e51bc51d21a6c354f78695b459f8192fc2481aff4da1a",
         "sql/sql_class.h": "7f0b51e55a5e5fe459c246d193f48f3ca2f08f1f5680e2963f579b582174f9f6",
+        "sql/sql_load.cc": "961727f2702a2c6a5b2fd8594e8f7ab33ec7a56b3d17252b42e8c3ea233417bb",
         "sql/sql_parse.cc": "e8e4d1906ac13235f413a5550591e41761e69f5b317307182679e9b8499476d8",
         "sql/sql_prepare.cc": "1838ecbfc909040ad19816382799096a1574806058e2091ba0abebf40a2f3ea2",
+        "sql/sys_vars.cc": "82dfe3717c65b5bc18fd85bb0dd861226dc3cd1203856989e396391db18cfe68",
         "wasm/CMakeLists.txt": "35404ae73df8957fc1604d0a0e7fb55e4005cb7f2176bf6996a3cf511f2f75c9",
         "wasm/lite4mariadb.c": "d2b1a3c65b1f6a0b46de37221507b80150626c58eaa61d6033038ace46c40df9"
       },
       "file": "guest/patches/12.3.4-native-wire.patch",
-      "sha256": "caf8b97c7307d0c5e01b6d7801ff978b9b518d79f9d78b8a0e17c27fbe473d49"
+      "sha256": "a4c6ebce65068d7b0a86b8f5270d42dedf728a5742bf35f1be81a999d4b3443f"
     },
     "overlays": {
       "init_diagnostics.h": "873e0a7be2aeeab948cdfbeba5cf3bc5f4463ead87216663285d67d76c9da5ea",
       "init_diagnostics.inc": "a5f40a3a6f45cbf9a9138c7e2792f371b786f8dda8a55bc081c8116d26dc8b5d",
-      "input.json": "453a4d2f1ecd99de3726986af8eb6949b52e3c8c02488a66765a8fc440b6d961",
+      "input.json": "2032fd712f51de63be3bebf188e107a0d38721ad1587dde559915781388e1ca2",
       "prepared_api.inc": "1016496a2f431cb648bb13501996b960c1300b5b20a4501c371d8754a3c97e45",
       "prepared_auth_keys.inc": "3a7ffe8899bdc4f45243e35347155221cd1373d6856fa9d6bcdf2be7e26df4af",
       "prepared_source_patch.json": "59ae2e658478cfe03a67587f74b51103ba9917b1a0f295b2bb7d230dd6c736e9",
@@ -497,18 +517,23 @@
       "wasixcc": "wasixcc 0.4.7"
     }
   },
-  "source_commit": "383cc3183232faa3c2707b2920f1efc4c085c27a",
-  "guest_size": 21991721,
-  "linked_guest_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
+  "source_commit": "41e55b6636cbb70029750af0b456015f7caa52b3",
+  "guest_size": 21992311,
+  "linked_guest_sha256": "41e55f1ede2e4d6e00ab12762ab78e9bfb2120b7ffa74635fda4c846c3da3fa9",
   "repetitions": [
     {
-      "guest_sha256": "97d4fa8eb081ab2dc7d6671d1ad54742f9783142fa29514c964bc0d1d0b9ccaf",
-      "linked_sha256": "a917224d5c130c186af6a9c0a131089ee4cbdf876b3749594a73323d7db87f03",
-      "symbol_map_sha256": "149e569abbcb101f44495ec508b54c629c44eba79a51262957b86d22b9e248af"
+      "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
+      "linked_sha256": "41e55f1ede2e4d6e00ab12762ab78e9bfb2120b7ffa74635fda4c846c3da3fa9",
+      "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d"
+    },
+    {
+      "guest_sha256": "d4eb1205742a8238a4f273e222a556b95bfce3cc9d4bcec5230aa3d85910fede",
+      "linked_sha256": "41e55f1ede2e4d6e00ab12762ab78e9bfb2120b7ffa74635fda4c846c3da3fa9",
+      "symbol_map_sha256": "8349ce5ad1475403039ce3c9ad18b65649e2445448830eb2bdbc697a146e815d"
     }
   ],
   "completed": true,
-  "full_guest_regeneration": "PASS: two fresh Linux arm64 source builds produced identical linked and optimized WASM. Both-OS CI qualification pending.",
+  "full_guest_regeneration": "PASS: two independent Linux arm64 source builds produced identical linked and optimized WASM and symbol map. Exact final-candidate CI qualification pending.",
   "ci_evidence": null,
   "previous_canonical_evidence": {
     "guest_sha256": "7a98604b367501326f2895d7e9896a7be8c01f1539e9df48d974ae19c661c0c4",
@@ -527,10 +552,10 @@
     }
   },
   "incoming_guest_origin": {
-    "source_commit": "619aa7f6f9bcfd2771a6b91e4a6c555437ff8526",
+    "source_commit": "41e55b6636cbb70029750af0b456015f7caa52b3",
     "contract": "generated-go-v1",
     "independent_source_builds": 2,
-    "use": "Local canonical source bootstrap for #256 event-driven control threads in issue65_control.cc."
+    "use": "Local canonical source bootstrap for #308 peer retirement."
   },
   "previous_12_3_3_ci_evidence": {
     "run_id": 43569024494,
@@ -545,11 +570,11 @@
   },
   "local_generated_go_replay": {
     "result": "PASS",
-    "generated_and_owned_files": 136,
-    "inventory_sha256": "4a59264b514296f989ba14e8133ab3ddb3fa8c5e0933cd5cf2e7e7e904873172",
-    "generated_provenance_sha256": "31ab8c100c28ef2b144a93e90f6e77b27980b6d4924b187159566d5a0d06c892",
-    "second_converter_manifest_sha256": "e16d886fa09e1671ae17626ab3023b1d2d6d488556d5bc1c6441ae6832a7e324",
-    "regeneration_receipt_sha256": "31cd81300d0cfacf81dbc3e27faa2f1f7ea3bf40573bea6939bc62d1feb5a0a0",
+    "generated_and_owned_files": 4036,
+    "inventory_sha256": "952bff780e93e9479b7b4727dc100fbf510ca53684d2fa469ab51a06e05312ba",
+    "generated_provenance_sha256": "4f639942e07eeb752312a920549bbb7529e9784b3d4d55a99c375be15c2247e7",
+    "second_converter_manifest_sha256": "d43b4de01badf0ec0faf06e05a683936f35b1fc32904c0ac0b4e397d49b64f02",
+    "regeneration_receipt_sha256": "a96ffe6a0cdbd2f6351f388775a387747b867ec167a5b5fe3c34fc081b03fe69",
     "memory32_cases": 2472,
     "memory32_expected_traps": 1693
   }

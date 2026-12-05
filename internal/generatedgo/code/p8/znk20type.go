@@ -586,7 +586,7 @@ func F__ZNK20Type_handler_varchar16make_table_fieldEP11st_mem_rootPK25st_mysql_c
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v22
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v20
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16040584)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16040600)
 			v42 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 24, 8))) = v42
 			base.Simd_p_v128_store(m, v10, int32(40), v33, v33__h)
@@ -605,10 +605,10 @@ func F__ZNK20Type_handler_varchar16make_table_fieldEP11st_mem_rootPK25st_mysql_c
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+104)) = int64(4607182418800017408)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v10))+100)) = uint16(v30)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+36)) = v30
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8953159)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = int32(8953178)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 140, 8))) = int64(1095216660481)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+136)) = int32(18521900)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16041176)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16041192)
 			v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 8, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+144)) = v81
 			v83 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v32))))
@@ -625,7 +625,7 @@ func F__ZNK20Type_handler_varchar16make_table_fieldEP11st_mem_rootPK25st_mysql_c
 				v96 = int32(2)
 			}
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 148, 4))) = v96
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16056460)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16056476)
 			v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 612, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(l5))+612)) = v100 + int32(1)
 		} else {

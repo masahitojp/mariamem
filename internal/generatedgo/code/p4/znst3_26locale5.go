@@ -6182,7 +6182,7 @@ L216:
 	goto L217
 L217:
 	;
-	v1056 = F___newlocale(m, int32(8796641))
+	v1056 = F___newlocale(m, int32(8796623))
 	mBase = m.M
 	v1057 = m.ExcPending
 	if v1057 != 0 {
@@ -6276,7 +6276,7 @@ L227:
 	goto L228
 L228:
 	;
-	v1100 = F___newlocale(m, int32(8796641))
+	v1100 = F___newlocale(m, int32(8796623))
 	mBase = m.M
 	v1101 = m.ExcPending
 	if v1101 != 0 {

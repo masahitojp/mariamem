@@ -1015,7 +1015,7 @@ func F__ma_check_print_error(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	v17 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+2812)))
 	if v17&int32(32) == int32(0) {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 12, 4))) = l2
-		F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006016), l1, l2)
+		F__ZL19_ma_check_print_msgP22st_handler_check_paramPK25st_mysql_const_lex_stringPKcPv(m, l0, int32(16006032), l1, l2)
 		mBase = m.M
 		v25 = m.ExcPending
 		if v25 != 0 {
@@ -8472,7 +8472,7 @@ func F__ma_set_fatal_error_with_share(m *base.Module, l0 int32, l1 int32) {
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 4, 4))) = v50
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = l1
-		F_my_printf_error(m, l1, int32(8905763), int32(2112), v9)
+		F_my_printf_error(m, l1, int32(8905745), int32(2112), v9)
 		mBase = m.M
 		v56 = m.ExcPending
 		if v56 != 0 {
@@ -10351,7 +10351,7 @@ L95:
 	}
 L96:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(8684807)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(8684789)
 	F_my_printf_error(m, int32(168), int32(8515297), int32(0), v16+int32(16))
 	mBase = m.M
 	v461 = m.ExcPending
@@ -10409,7 +10409,7 @@ L104:
 	}
 L105:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(8684702)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(8684684)
 	F_my_printf_error(m, int32(168), int32(8515297), int32(0), v16)
 	mBase = m.M
 	v500 = m.ExcPending

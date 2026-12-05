@@ -25,7 +25,7 @@ func F__ZN8Datafile5closeEv(m *base.Module, l0 int32) {
 			return
 		} else {
 			if v6 == int32(0) {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705155), int32(156))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8705137), int32(156))
 				mBase = m.M
 				v16 = m.ExcPending
 				if v16 != 0 {

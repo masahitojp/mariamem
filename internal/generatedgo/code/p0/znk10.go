@@ -52,7 +52,7 @@ func F__ZNK10__cxxabiv117__class_type_info9can_catchEPKNS_16__shim_type_infoERPv
 		m.G0 = v9 + int32(80)
 		return v76
 	} else {
-		v18 = F___dynamic_cast(m, l1, int32(8959668), int32(8959716), int32(0))
+		v18 = F___dynamic_cast(m, l1, int32(8959684), int32(8959732), int32(0))
 		mBase = m.M
 		v21 = m.ExcPending
 		if v21 != 0 {
@@ -65,9 +65,9 @@ func F__ZNK10__cxxabiv117__class_type_info9can_catchEPKNS_16__shim_type_infoERPv
 			} else {
 				v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 				if v24 == int32(0) {
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(8800568)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(8800550)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = int32(487)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8538774)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = int32(8538756)
 					F___abort_message(m, int32(8516888), v9)
 					mBase = m.M
 					v90 = m.ExcPending

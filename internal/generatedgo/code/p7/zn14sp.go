@@ -183,7 +183,7 @@ L17:
 	;
 	v50 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v32))))
 	v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v32)), 4, 4)))
-	base.MemoryCopy(m, v50+v51, int32(8921877), int32(7))
+	base.MemoryCopy(m, v50+v51, int32(8921859), int32(7))
 	goto L19
 L19:
 	;
@@ -328,7 +328,7 @@ func F__ZN14sp_instr_error5printEP6String(m *base.Module, l0 int32, l1 int32) {
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+v6+int32(14))), 0, 1))) = uint8(v17)
 			v24 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))))
 			v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 4, 4)))
-			base.MemoryCopy(m, v24+v25, int32(8919637), int32(7))
+			base.MemoryCopy(m, v24+v25, int32(8919619), int32(7))
 			v28 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4)) = v28 + int32(6)
 			v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 36, 4)))

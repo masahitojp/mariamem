@@ -64,7 +64,7 @@ func F__ZN4ItemC2EP3THD(m *base.Module, l0 int32, l1 int32) int32 {
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = uint16(v3)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = v3
 	v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(6)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v5
 	v21, v21__h = 0x0, 0x0

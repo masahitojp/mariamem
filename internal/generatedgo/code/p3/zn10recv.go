@@ -435,12 +435,12 @@ L13:
 	goto L12
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1143])) = v48
+	*(*int32)(unsafe.Add(mBase, _consts[1139])) = v48
 	v71 = v48
 	goto L9
 L15:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1143])) = int32(18739420)
+	*(*int32)(unsafe.Add(mBase, _consts[1139])) = int32(18739420)
 	goto L1
 L16:
 	;
@@ -512,7 +512,7 @@ L27:
 	goto L15
 L28:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1143])) = v95
+	*(*int32)(unsafe.Add(mBase, _consts[1139])) = v95
 	F__ZN11page_recv_t6recs_t5clearEv(m, v71+int32(28))
 	mBase = m.M
 	v105 = m.ExcPending
@@ -630,7 +630,7 @@ L50:
 	goto L49
 L51:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1146])) = v138
+	*(*int32)(unsafe.Add(mBase, _consts[1142])) = v138
 	goto L53
 L52:
 	;
@@ -639,7 +639,7 @@ L53:
 	;
 	v148 = int32(18739424)
 	v150 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739424, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[1147])) = v150 - int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[1143])) = v150 - int32(1)
 	v155 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18739420, 0, 4)))
 	v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v71))))
 	if v162 != 0 {
@@ -1822,7 +1822,7 @@ func F__ZN10recv_sys_t14set_corrupt_fsEv(m *base.Module) {
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27744904, 0, 4)))
 	if v3 == int32(0) {
 		v6 = m.G0
-		F__Z21sql_print_informationPKcz(m, int32(8836152), int32(0))
+		F__Z21sql_print_informationPKcz(m, int32(8836134), int32(0))
 		mBase = m.M
 		v10 = m.ExcPending
 		if v10 != 0 {

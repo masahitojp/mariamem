@@ -312,7 +312,7 @@ func F__ZN9Field_numC2EPhjS0_hN5Field5utypeEPK25st_mysql_const_lex_stringtbb(m *
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int64(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = l3
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16040584)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16040600)
 	v20 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l6)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 8))) = v20
 	base.Simd_p_v128_store(m, l0, int32(40), v11, v11__h)
@@ -331,11 +331,11 @@ func F__ZN9Field_numC2EPhjS0_hN5Field5utypeEPK25st_mysql_const_lex_stringtbb(m *
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int64(4607182418800017408)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = uint16(v12)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v12
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(8953178)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 139, 1))) = uint8(v10)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+138)) = uint8(v9)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+136)) = uint16(v8)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16039992)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16040008)
 	if v9|v10 != 0 {
 		if v9 != 0 {
 			v61 = v41 | int32(64)

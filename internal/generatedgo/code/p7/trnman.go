@@ -274,7 +274,7 @@ L17:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v39)), 32, 4))) = int32(0)
 	v51 = int32(19001072)
 	v53 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001072, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[214])) = v53 + int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[212])) = v53 + int32(1)
 	v63 = m.G0
 	v65 = v63 - int32(32)
 	v66 = int32(16)
@@ -319,7 +319,7 @@ L23:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90)), 108, 2))) = uint16(v106)
 	v108 = F___pthread_mutex_unlock(m, v104)
 	mBase = m.M
-	v110 = *(*int32)(unsafe.Add(mBase, _consts[213]))
+	v110 = *(*int32)(unsafe.Add(mBase, _consts[211]))
 	v113 = v110
 	goto L26
 L24:
@@ -342,10 +342,10 @@ L25:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v138)), 44, 4))) = v90
 	v141 = int32(19001064)
 	v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19001064, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[218])) = v143 + int32(1)
-	*(*int64)(unsafe.Add(mBase, _consts[216])) = v135
-	*(*int32)(unsafe.Add(mBase, _consts[217])) = v90
-	v153 = *(*int32)(unsafe.Add(mBase, _consts[215]))
+	*(*int32)(unsafe.Add(mBase, _consts[216])) = v143 + int32(1)
+	*(*int64)(unsafe.Add(mBase, _consts[214])) = v135
+	*(*int32)(unsafe.Add(mBase, _consts[215])) = v90
+	v153 = *(*int32)(unsafe.Add(mBase, _consts[213]))
 	v154 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 64, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18545144, 0, 8))) = v154
 	v157 = F___pthread_mutex_unlock(m, int32(19001208))
@@ -396,7 +396,7 @@ L31:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v90))+104)) = v165
 	v180 = F___pthread_mutex_lock(m, v90+int32(8))
 	mBase = m.M
-	v182 = *(*int64)(unsafe.Add(mBase, _consts[216]))
+	v182 = *(*int64)(unsafe.Add(mBase, _consts[214]))
 	v188 = base.I64_rem_u_s((v182+base.I64_extend_i32_u(v90))*int64(312089), int64(65535))
 	v193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 19000612, 0, 4)))
 	v194 = base.I32_wrap_i64(v188) + int32(1)
@@ -456,7 +456,7 @@ L37:
 	}
 L38:
 	;
-	v213 = *(*int32)(unsafe.Add(mBase, _consts[220]))
+	v213 = *(*int32)(unsafe.Add(mBase, _consts[218]))
 	v214 = v213
 	v215 = v213
 	goto L37

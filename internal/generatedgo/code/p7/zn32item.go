@@ -42,7 +42,7 @@ func F__ZN32Item_func_concat_operator_oracle5printEP6String15enum_query_type(m *
 	v7 = v5 - int32(16)
 	m.G0 = v7
 	if l2&int32(8192) != 0 {
-		v13 = F__ZN6String6appendEPKcm(m, l1, int32(8642177), int32(22))
+		v13 = F__ZN6String6appendEPKcm(m, l1, int32(8642159), int32(22))
 		mBase = m.M
 		v14 = m.ExcPending
 		if v14 != 0 {

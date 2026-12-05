@@ -43,7 +43,7 @@ func F_DecodeKeyUsage(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(2)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+28)) = v7 + int32(4)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+24)) = v7 + int32(10)
-	v37 = F_GetASN_Items(m, int32(15940814), v7+int32(16), int32(1), v4, l0, v7+int32(12), l1)
+	v37 = F_GetASN_Items(m, int32(15940830), v7+int32(16), int32(1), v4, l0, v7+int32(12), l1)
 	mBase = m.M
 	if v37 != 0 {
 	} else {

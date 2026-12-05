@@ -558,7 +558,7 @@ L47:
 	v179 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+180)) = v179 + int32(1)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+24)) = int32(12331)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+24)) = int32(12332)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = l0
 	goto L48
 L48:
@@ -913,8 +913,8 @@ L96:
 	v312 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 180, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = v309
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v311 + v312
-	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-	v319 = F_fprintf(m, v317, int32(8931572), v13)
+	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+	v319 = F_fprintf(m, v317, int32(8931554), v13)
 	mBase = m.M
 	v320 = m.ExcPending
 	if v320 != 0 {
@@ -969,7 +969,7 @@ func F__ZN5tpool19thread_pool_generic12create_timerEPFvPvES1_(m *base.Module, l0
 		v18 = int32(0)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 12, 4))) = v18
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+8)) = v8
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = int32(12335)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+4)) = int32(12336)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v16)))) = int32(16858200)
 		base.MemoryFill(m, v8+int32(76), v18, int32(84))
 		*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 168, 8))) = int64(0)
@@ -988,7 +988,7 @@ func F__ZN5tpool19thread_pool_generic12create_timerEPFvPvES1_(m *base.Module, l0
 		base.Simd_p_v128_store(m, v43, int32(16), v45, v45__h)
 		base.Simd_p_v128_store(m, v43, int32(0), v45, v45__h)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43)), 44, 4))) = v8
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+40)) = int32(12337)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v43))+40)) = int32(12338)
 		v55 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, uint64(uint32(v43))+32)) = uint8(v55)
 		return v8

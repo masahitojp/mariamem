@@ -114,7 +114,7 @@ L3:
 	;
 	v140 = int32(0)
 	v142 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
-	v145 = F__Z21create_partition_namePcmPKcS1_jb(m, l2, l3, int32(8953159), v142, v140, int32(1))
+	v145 = F__Z21create_partition_namePcmPKcS1_jb(m, l2, l3, int32(8953178), v142, v140, int32(1))
 	mBase = m.M
 	v146 = m.ExcPending
 	if v146 != 0 {
@@ -191,7 +191,7 @@ L11:
 	v87 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30)), 56, 8)))
 	v89 = int64(32)
 	v92 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l1))))
-	v99 = *(*int32)(unsafe.Add(mBase, _consts[672]))
+	v99 = *(*int32)(unsafe.Add(mBase, _consts[671]))
 	v100 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v99)), 4, 4)))
 	v101 = m.T0[v100].(func(*base.Module, int32, int32, int32, int32, int32, int32) int32)(m, int32(18485312), base.I32_wrap_i64(v87), base.I32_wrap_i64(int64(base.Ui64(v87)>>(uint(v89)%64))), base.I32_wrap_i64(v92), base.I32_wrap_i64(int64(base.Ui64(v92)>>(uint(v89)%64))), int32(0))
 	mBase = m.M
@@ -235,7 +235,7 @@ L16:
 L17:
 	;
 	v72 = int32(0)
-	v75 = F__Z24create_subpartition_namePcmPKcRK19Lex_ident_partitionS4_j(m, l2, l3, int32(8953159), v30+int32(56), l1, v72)
+	v75 = F__Z24create_subpartition_namePcmPKcRK19Lex_ident_partitionS4_j(m, l2, l3, int32(8953178), v30+int32(56), l1, v72)
 	mBase = m.M
 	v76 = m.ExcPending
 	if v76 != 0 {

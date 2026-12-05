@@ -24,7 +24,7 @@ func F_AllocDer(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 		return int32(-173)
 	} else {
 		if base.Ui32(l2) <= base.Ui32(int32(42)) {
-			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(15943156))), 0, 1))))
+			v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2+int32(15943172))), 0, 1))))
 			v18 = v17
 		} else {
 			v18 = int32(3)

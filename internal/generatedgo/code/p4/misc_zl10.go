@@ -94,7 +94,7 @@ func F__ZL10MYSQLerrorP3THDPKc(m *base.Module, l0 int32, l1 int32) {
 	v9 = m.G0
 	v11 = v9 - int32(544)
 	m.G0 = v11
-	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8522885, 0, 1))))
+	v16 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8522867, 0, 1))))
 	v17 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
 	if v17 == int32(0) {
 		v40 = v16
@@ -142,7 +142,7 @@ L5:
 L6:
 	;
 	v25 = l1 + int32(1)
-	v26 = int32(8522886)
+	v26 = int32(8522868)
 	goto L7
 L7:
 	;
@@ -175,7 +175,7 @@ L10:
 	goto L8
 L11:
 	;
-	v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8520539, 0, 1))))
+	v48 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8520521, 0, 1))))
 	v49 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1)))))
 	if v49 == int32(0) {
 		v72 = v48
@@ -206,7 +206,7 @@ L14:
 L15:
 	;
 	v57 = l1 + int32(1)
-	v58 = int32(8520540)
+	v58 = int32(8520522)
 	goto L16
 L16:
 	;
@@ -266,7 +266,7 @@ L24:
 	goto L26
 L25:
 	;
-	v94 = int32(8953159)
+	v94 = int32(8953178)
 	goto L26
 L26:
 	;
@@ -279,7 +279,7 @@ L26:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 540, 4))) = v96
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+536)) = v95
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+532)) = v94
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(16060348)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = int32(16060364)
 	v107 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83)), 256, 4)))
 	v109 = F__Z8err_convPcjPKcjPK15charset_info_st(m, v98, v100, v94, v95, v96)
 	mBase = m.M

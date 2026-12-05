@@ -100,7 +100,7 @@ func F_wolfSSL_ERR_lib_error_string(m *base.Module, l0 int32) int32 {
 	if v18 == int32(11) {
 		v21 = int32(8487621)
 	} else {
-		v21 = int32(8953159)
+		v21 = int32(8953178)
 	}
 	if v18 == int32(9) {
 		v24 = int32(8487769)

@@ -291,7 +291,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20))
 				v79 = base.B2i32(v30 == v74) | base.B2i32(v76 != int32(0))
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = uint8(v79)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v49, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744430), v49, v30, v47)
 				mBase = m.M
 				v87 = m.ExcPending
 				if v87 != 0 {
@@ -342,7 +342,7 @@ func F__ZN12Field_string7val_intEv(m *base.Module, l0 int32) int64 {
 				v76 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20))
 				v79 = base.B2i32(v30 == v74) | base.B2i32(v76 != int32(0))
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = uint8(v79)
-				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v49, v30, v47)
+				F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744430), v49, v30, v47)
 				mBase = m.M
 				v87 = m.ExcPending
 				if v87 != 0 {

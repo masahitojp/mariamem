@@ -31,7 +31,7 @@ func F___tl_unlock(m *base.Module) {
 	_ = v14
 	v3 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18892096, 0, 4)))
 	if v3 != 0 {
-		*(*int32)(unsafe.Add(mBase, _consts[29])) = v3 - int32(1)
+		*(*int32)(unsafe.Add(mBase, _consts[27])) = v3 - int32(1)
 		return
 	} else {
 		v8 = base.AtomicFence(m)
@@ -238,7 +238,7 @@ func F___tm_to_secs(m *base.Module, l0 int32) int64 {
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 0, 4))) = v132
 		v156 = v79*int64(31536000) + base.I64_extend_i32_s(v130*int32(24)+(base.I32_wrap_i64(v84>>(uint(int64(63))%64))+base.I32_wrap_i64(v81))*int32(97)+v131-v132)*int64(86400) + int64(946771200)
 	}
-	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43<<(uint(int32(2))%32)+int32(15921824))), 0, 4)))
+	v161 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v43<<(uint(int32(2))%32)+int32(15921840))), 0, 4)))
 	v164 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4)))
 	if v164 != 0 {
 		v165 = v161 + int32(86400)
@@ -473,7 +473,7 @@ L9:
 	base.Simd_p_fx106(m, v133, v11)
 	v152 = F___pthread_cond_timedwait(m, int32(27396732), int32(27396704), v11)
 	mBase = m.M
-	v154 = int32(*(*uint8)(unsafe.Add(mBase, _consts[395])))
+	v154 = int32(*(*uint8)(unsafe.Add(mBase, _consts[389])))
 	if v154 != 0 {
 		goto L6
 	} else {
@@ -544,7 +544,7 @@ L18:
 	}
 L19:
 	;
-	v126 = *(*int32)(unsafe.Add(mBase, _consts[396]))
+	v126 = *(*int32)(unsafe.Add(mBase, _consts[390]))
 	v127 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v126)), 4, 4)))
 	v128 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127)), 0, 8)))
 	if v55 < v128 {
@@ -645,7 +645,7 @@ L31:
 	v186 = int32(18968600)
 	v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18968600, 0, 4)))
 	v190 = v188 - int32(1)
-	*(*int32)(unsafe.Add(mBase, _consts[397])) = v190
+	*(*int32)(unsafe.Add(mBase, _consts[391])) = v190
 	if v190 == int32(0) {
 		goto L32
 	} else {

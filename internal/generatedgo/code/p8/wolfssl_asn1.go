@@ -162,7 +162,7 @@ func F_wolfSSL_ASN1_OBJECT_dup(m *base.Module, l0 int32) int32 {
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v22
 				v24 = int32(16)
 				v28 = int32(32)
-				base.Simd_p_fx998(m, l0, v8)
+				base.Simd_p_fx997(m, l0, v8)
 				v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+48)) = v32
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 52, 4)))

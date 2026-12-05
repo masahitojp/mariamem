@@ -64,7 +64,7 @@ func F_hp_free(m *base.Module, l0 int32) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 0, 4))) = v17
 		} else {
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[1255])) = v16
+		*(*int32)(unsafe.Add(mBase, _consts[1251])) = v16
 		v22 = int32(18968632)
 		v23 = F___pthread_mutex_lock(m, v22)
 		mBase = m.M
@@ -72,7 +72,7 @@ func F_hp_free(m *base.Module, l0 int32) {
 		v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999864, 0, 4)))
 		v27 = F_list_delete(m, v26, l0+int32(200))
 		mBase = m.M
-		*(*int32)(unsafe.Add(mBase, _consts[1250])) = v27
+		*(*int32)(unsafe.Add(mBase, _consts[1246])) = v27
 		v30 = F___pthread_mutex_unlock(m, v22)
 		mBase = m.M
 		v33 = F_pthread_mutex_destroy(m, l0+int32(212))

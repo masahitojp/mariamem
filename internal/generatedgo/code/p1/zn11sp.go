@@ -114,8 +114,8 @@ L13:
 	goto L5
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8953159)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8772771)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8953178)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8772753)
 	F_my_error(m, int32(1308), int32(0), v7)
 	mBase = m.M
 	v48 = m.ExcPending
@@ -204,7 +204,7 @@ func F__ZN11sp_expr_lex26sp_continue_when_statementEP3THDPK25st_mysql_const_lex_
 			} else {
 				v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v18
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772771)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772753)
 				F_my_error(m, int32(1308), int32(0), v8)
 				mBase = m.M
 				v25 = m.ExcPending
@@ -219,7 +219,7 @@ func F__ZN11sp_expr_lex26sp_continue_when_statementEP3THDPK25st_mysql_const_lex_
 		} else {
 			v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 4, 4))) = v18
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772771)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(8772753)
 			F_my_error(m, int32(1308), int32(0), v8)
 			mBase = m.M
 			v25 = m.ExcPending

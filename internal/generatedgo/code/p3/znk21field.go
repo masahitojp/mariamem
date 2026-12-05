@@ -51,17 +51,17 @@ func F__ZNK21Field_timestamp_hires8sql_typeER6String(m *base.Module, l0 int32, l
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16951992, 0, 4)))
 	v30 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 16951996, 0, 4)))
 	if v30 != 0 {
-		v31 = int32(8827213)
+		v31 = int32(8827195)
 	} else {
-		v31 = int32(8953159)
+		v31 = int32(8953178)
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(24))), 0, 4))) = v31
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(20))), 0, 4))) = v24
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13+int32(16))), 0, 4))) = v30
 	if v30 != 0 {
-		v41 = int32(8930950)
+		v41 = int32(8930932)
 	} else {
-		v41 = int32(8953159)
+		v41 = int32(8953178)
 	}
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 12, 4))) = v41
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = v17

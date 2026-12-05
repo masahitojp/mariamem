@@ -367,11 +367,11 @@ L34:
 	}
 L35:
 	;
-	v128 = int32(8865231)
+	v128 = int32(8865213)
 	goto L23
 L36:
 	;
-	v128 = int32(8827213)
+	v128 = int32(8827195)
 	goto L23
 L37:
 	;
@@ -422,7 +422,7 @@ L42:
 	goto L18
 L43:
 	;
-	v175 = F__ZN6String6appendEPKcm(m, l1, int32(8827213), int32(3))
+	v175 = F__ZN6String6appendEPKcm(m, l1, int32(8827195), int32(3))
 	mBase = m.M
 	v176 = m.ExcPending
 	if v176 != 0 {
@@ -1153,7 +1153,7 @@ func F__Z21ha_delete_table_forceP3THDPKcPK25st_mysql_const_lex_stringS5_(m *base
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+32)) = l2
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+28)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+24)) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(16073648)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(16073664)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int64(0)
 	v24 = v8 + int32(12)
 	v26 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10680, 4)))

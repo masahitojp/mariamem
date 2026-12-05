@@ -1345,7 +1345,7 @@ L13:
 	goto L10
 L14:
 	;
-	v40 = int32(8596089)
+	v40 = int32(8596071)
 	if v38 == int32(0) {
 		v139 = v40
 		goto L3
@@ -1444,7 +1444,7 @@ L30:
 L31:
 	;
 	v107 = int32(0)
-	v108 = int32(8596016)
+	v108 = int32(8595998)
 	goto L22
 L32:
 	;
@@ -1518,7 +1518,7 @@ L41:
 L42:
 	;
 	v107 = int32(0)
-	v108 = int32(8845261)
+	v108 = int32(8845243)
 	goto L22
 L43:
 	;
@@ -3240,7 +3240,7 @@ L27:
 	goto L29
 L28:
 	;
-	v79 = int32(8826922)
+	v79 = int32(8826904)
 	goto L29
 L29:
 	;
@@ -4949,7 +4949,7 @@ func F__Z19rtr_node_ptr_deleteP9btr_cur_tP5mtr_t(m *base.Module, l0 int32, l1 in
 				return
 			}
 		} else {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733189), int32(8705476), int32(1851))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8733171), int32(8705458), int32(1851))
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {
@@ -5655,7 +5655,7 @@ L1:
 	}
 L2:
 	;
-	v47 = int32(8953159)
+	v47 = int32(8953178)
 	F__Z20init_tmp_table_shareP3THDP11TABLE_SHAREPKcjS4_S4_b(m, l0, v24+int32(1560), v47, int32(0), v47, v47, int32(1))
 	mBase = m.M
 	v53 = m.ExcPending
@@ -6126,7 +6126,7 @@ L59:
 	v222 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v221)), 0, 4)))
 	v225 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v222)), 0, 4)))
 	v226 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v225)), 48, 4)))
-	v227 = m.T0[v226].(func(*base.Module, int32, int32, int32, int32) int32)(m, v222, int32(8609852), int32(3), v36)
+	v227 = m.T0[v226].(func(*base.Module, int32, int32, int32, int32) int32)(m, v222, int32(8609834), int32(3), v36)
 	mBase = m.M
 	v228 = m.ExcPending
 	if v228 != 0 {
@@ -6212,7 +6212,7 @@ L64:
 L65:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 2412, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+2408)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+2408)) = int32(8953178)
 	F__ZL19store_variable_typeP3THDRK16Spvar_definitionRK16Lex_ident_columnP5TABLEP11TABLE_SHAREPK15charset_info_stS8_j(m, l0, v206+int32(88), v24+int32(2408), v24+int32(848), v24+int32(1560), v36, l1, int32(6))
 	mBase = m.M
 	v282 = m.ExcPending
@@ -6403,7 +6403,7 @@ L93:
 	goto L95
 L94:
 	;
-	v393 = int32(8953159)
+	v393 = int32(8953178)
 	goto L95
 L95:
 	;
@@ -6432,7 +6432,7 @@ L99:
 	v400 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v399)), 0, 4)))
 	v403 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v400)), 0, 4)))
 	v404 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v403)), 48, 4)))
-	v405 = m.T0[v404].(func(*base.Module, int32, int32, int32, int32) int32)(m, v400, int32(8609852), int32(3), v36)
+	v405 = m.T0[v404].(func(*base.Module, int32, int32, int32, int32) int32)(m, v400, int32(8609834), int32(3), v36)
 	mBase = m.M
 	v406 = m.ExcPending
 	if v406 != 0 {

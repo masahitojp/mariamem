@@ -1423,8 +1423,8 @@ func F_mysql_read_default_options(m *base.Module, l0 int32, l1 int32, l2 int32) 
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1064, 4))) = v11
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1056)) = v4
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1052)) = l2
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1048)) = int32(8708025)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1044)) = int32(8527319)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1048)) = int32(8708007)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1044)) = int32(8527301)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1040)) = v11
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+1060)) = v9 + int32(1064)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 1068, 4))) = int32(1)
@@ -1470,7 +1470,7 @@ L4:
 	}
 L5:
 	;
-	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+	v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 	v49 = v40
 	v50 = v36 + int32(4)
 	goto L6
@@ -2566,7 +2566,7 @@ L167:
 L168:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v78
-	v523 = F_fprintf(m, v46, int32(8935568), v9)
+	v523 = F_fprintf(m, v46, int32(8935587), v9)
 	mBase = m.M
 	v524 = m.ExcPending
 	if v524 != 0 {

@@ -42,7 +42,7 @@ func F__ZN14Item_aes_crypt25check_vcol_func_processorEPv(m *base.Module, l0 int3
 			return int32(0)
 		} else {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
-			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8896016), l1, int32(4))
+			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8895998), l1, int32(4))
 			mBase = m.M
 			v24 = m.ExcPending
 			if v24 != 0 {
@@ -1540,7 +1540,7 @@ func F__ZN14Item_cache_str8val_realEv(m *base.Module, l0 int32) float64 {
 							return float64(0)
 						} else {
 							*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = v36
-							v39 = int32(8780385)
+							v39 = int32(8780367)
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v39
 							v41 = int32(257)
 							*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 46, 2))) = uint16(v41)
@@ -1592,7 +1592,7 @@ func F__ZN14Item_cache_str8val_realEv(m *base.Module, l0 int32) float64 {
 					return float64(0)
 				} else {
 					*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 8))) = v36
-					v39 = int32(8780385)
+					v39 = int32(8780367)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 32, 4))) = v39
 					v41 = int32(257)
 					*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 46, 2))) = uint16(v41)
@@ -1661,7 +1661,7 @@ func F__ZN14Item_case_expr5printEP6String15enum_query_type(m *base.Module, l0 in
 			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+4))
 			v18 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+v7+int32(21))), 0, 1))) = uint8(v18)
-			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8800450), int32(10))
+			v22 = F__ZN6String6appendEPKcm(m, l1, int32(8800432), int32(10))
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {
@@ -1909,7 +1909,7 @@ func F__ZN14Item_func_caseD2Ev(m *base.Module, l0 int32) int32 {
 	var v37 int32
 	_ = v37
 	v3 = m.G0
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16242892)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16242908)
 	v6 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 160, 1))))
 	if v6 == int32(1) {
 		v9 = int32(0)
@@ -1932,7 +1932,7 @@ func F__ZN14Item_func_caseD2Ev(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 			v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 			if v24 == int32(1) {
 				v27 = int32(0)
@@ -1962,7 +1962,7 @@ func F__ZN14Item_func_caseD2Ev(m *base.Module, l0 int32) int32 {
 			}
 		}
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v24 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+48)))
 		if v24 == int32(1) {
 			v27 = int32(0)
@@ -2145,9 +2145,9 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 							if base.Ui64(v11^int64(-1)) < base.Ui64(v19) {
 								v101 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+10)))
 								if v101 != 0 {
-									v102 = int32(8793246)
+									v102 = int32(8793228)
 								} else {
-									v102 = int32(8726022)
+									v102 = int32(8726004)
 								}
 								F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v102)
 								mBase = m.M
@@ -2167,7 +2167,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										v112 = v74
 										return v112
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 										mBase = m.M
 										v83 = m.ExcPending
 										if v83 != 0 {
@@ -2192,7 +2192,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										}
 										return v93
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 										mBase = m.M
 										v97 = m.ExcPending
 										if v97 != 0 {
@@ -2213,7 +2213,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 									v112 = v74
 									return v112
 								} else {
-									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 									mBase = m.M
 									v83 = m.ExcPending
 									if v83 != 0 {
@@ -2238,7 +2238,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 									}
 									return v93
 								} else {
-									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 									mBase = m.M
 									v97 = m.ExcPending
 									if v97 != 0 {
@@ -2256,9 +2256,9 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 								if base.Ui64(v11^int64(-1)) < base.Ui64(v19) {
 									v101 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+10)))
 									if v101 != 0 {
-										v102 = int32(8793246)
+										v102 = int32(8793228)
 									} else {
-										v102 = int32(8726022)
+										v102 = int32(8726004)
 									}
 									F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v102)
 									mBase = m.M
@@ -2278,7 +2278,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 											v112 = v74
 											return v112
 										} else {
-											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 											mBase = m.M
 											v83 = m.ExcPending
 											if v83 != 0 {
@@ -2303,7 +2303,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 											}
 											return v93
 										} else {
-											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 											mBase = m.M
 											v97 = m.ExcPending
 											if v97 != 0 {
@@ -2324,7 +2324,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										v112 = v74
 										return v112
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 										mBase = m.M
 										v83 = m.ExcPending
 										if v83 != 0 {
@@ -2349,7 +2349,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										}
 										return v93
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 										mBase = m.M
 										v97 = m.ExcPending
 										if v97 != 0 {
@@ -2371,7 +2371,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										v112 = v74
 										return v112
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 										mBase = m.M
 										v83 = m.ExcPending
 										if v83 != 0 {
@@ -2396,7 +2396,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 										}
 										return v93
 									} else {
-										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 										mBase = m.M
 										v97 = m.ExcPending
 										if v97 != 0 {
@@ -2418,7 +2418,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 											v112 = v74
 											return v112
 										} else {
-											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 											mBase = m.M
 											v83 = m.ExcPending
 											if v83 != 0 {
@@ -2443,7 +2443,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 											}
 											return v93
 										} else {
-											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+											F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 											mBase = m.M
 											v97 = m.ExcPending
 											if v97 != 0 {
@@ -2458,9 +2458,9 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 									if v11 < int64(-9223372036854775807-1)-v19 {
 										v101 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+10)))
 										if v101 != 0 {
-											v102 = int32(8793246)
+											v102 = int32(8793228)
 										} else {
-											v102 = int32(8726022)
+											v102 = int32(8726004)
 										}
 										F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, v102)
 										mBase = m.M
@@ -2480,7 +2480,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 												v112 = v74
 												return v112
 											} else {
-												F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793246))
+												F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8793228))
 												mBase = m.M
 												v83 = m.ExcPending
 												if v83 != 0 {
@@ -2505,7 +2505,7 @@ func F__ZN14Item_func_plus6int_opEv(m *base.Module, l0 int32) int64 {
 												}
 												return v93
 											} else {
-												F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726022))
+												F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8726004))
 												mBase = m.M
 												v97 = m.ExcPending
 												if v97 != 0 {
@@ -2825,7 +2825,7 @@ func F__ZN14Item_func_sha218fix_length_and_decEP3THD(m *base.Module, l0 int32, l
 							v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 2516, 4)))
 							v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
 							v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 2332, 4)))
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8817088)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8817070)
 							F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v49, int32(1), int32(1583), v52, v8)
 							mBase = m.M
 							v58 = m.ExcPending
@@ -2910,7 +2910,7 @@ func F__ZN14Item_func_sha218fix_length_and_decEP3THD(m *base.Module, l0 int32, l
 								v50 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v49)), 2516, 4)))
 								v51 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 0, 4)))
 								v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 2332, 4)))
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8817088)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = int32(8817070)
 								F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, v49, int32(1), int32(1583), v52, v8)
 								mBase = m.M
 								v58 = m.ExcPending
@@ -3016,7 +3016,7 @@ func F__ZN14Item_func_week25check_vcol_func_processorEPv(m *base.Module, l0 int3
 			return int32(0)
 		} else {
 			v20 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 8, 4)))
-			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8896016), l1, int32(4))
+			v23 = F__Z25mark_unsupported_functionPKcS0_Pvj(m, v20, int32(8895998), l1, int32(4))
 			mBase = m.M
 			v24 = m.ExcPending
 			if v24 != 0 {

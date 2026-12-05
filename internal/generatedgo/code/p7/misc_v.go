@@ -338,7 +338,7 @@ L28:
 	v90 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	v91 = v90 + v71
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = v91
-	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83<<(uint(int32(2))%32))), 15991632, 4)))
+	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v83<<(uint(int32(2))%32))), 15991648, 4)))
 	if v95 == int32(16) {
 		v64 = v91
 		goto L16
@@ -352,7 +352,7 @@ L29:
 L30:
 	;
 	v110 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
-	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110*int32(60)+v99<<(uint(int32(2))%32)+int32(15992144))), 0, 4)))
+	v118 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v110*int32(60)+v99<<(uint(int32(2))%32)+int32(15992160))), 0, 4)))
 	v119 = m.T0[v118].(func(*base.Module, int32) int32)(m, l0)
 	mBase = m.M
 	v120 = m.ExcPending

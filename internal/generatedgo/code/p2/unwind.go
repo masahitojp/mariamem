@@ -41,8 +41,8 @@ func F__Unwind_GetLanguageSpecificData(m *base.Module, l0 int32) int32 {
 		if v9 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = v8
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = l0
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-			v18 = F_fprintf(m, v16, int32(8931226), v6)
+			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+			v18 = F_fprintf(m, v16, int32(8931208), v6)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {
@@ -95,8 +95,8 @@ func F__Unwind_RaiseException(m *base.Module, l0 int32) int32 {
 	} else {
 		if v8 != 0 {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = l0
-			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-			v16 = F_fprintf(m, v14, int32(8951387), v6)
+			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+			v16 = F_fprintf(m, v14, int32(8951406), v6)
 			mBase = m.M
 			v17 = m.ExcPending
 			if v17 != 0 {
@@ -157,8 +157,8 @@ func F__Unwind_SetGR(m *base.Module, l0 int32, l1 int32, l2 int32) {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = l2
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = l1
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = l0
-			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-			v18 = F_fprintf(m, v16, int32(8951070), v8)
+			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+			v18 = F_fprintf(m, v16, int32(8951089), v8)
 			mBase = m.M
 			v19 = m.ExcPending
 			if v19 != 0 {

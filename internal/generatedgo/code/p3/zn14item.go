@@ -1853,7 +1853,7 @@ func F__ZN14Item_sum_field25check_vcol_func_processorEPv(m *base.Module, l0 int3
 		if v3 != 0 {
 			v11 = v3
 		} else {
-			v11 = int32(8953159)
+			v11 = int32(8953178)
 		}
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4))) = v11
 	} else {

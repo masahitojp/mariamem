@@ -1940,7 +1940,7 @@ L80:
 	v231 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v230)), 0, 8)))
 	v232 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v203)), 10648, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v230)))) = v231 + (v223 - v232)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v203))+uint64(_consts[649]))) = int32(0)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v203))+uint64(_consts[648]))) = int32(0)
 	goto L82
 L81:
 	;

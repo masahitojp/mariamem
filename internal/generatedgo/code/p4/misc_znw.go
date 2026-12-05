@@ -149,11 +149,11 @@ L19:
 	goto L11
 L20:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = int32(8961908)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 0, 4))) = int32(8961924)
 	goto L21
 L21:
 	;
-	F___cxa_throw(m, v38, int32(8962076), int32(53))
+	F___cxa_throw(m, v38, int32(8962092), int32(53))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {

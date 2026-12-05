@@ -199,7 +199,7 @@ func F__ZN26sp_instr_set_trigger_field21on_after_expr_parsingEP3THD(m *base.Modu
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+8)) = uint16(v35)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = v35
 			v46 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18521912, 0, 4)))
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16260496)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16260512)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(6)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 28, 4))) = v37
 			base.Simd_p_v128_store(m, v13, int32(32), v36, v36__h)
@@ -233,20 +233,20 @@ func F__ZN26sp_instr_set_trigger_field21on_after_expr_parsingEP3THD(m *base.Modu
 			}
 			v88 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 80, 4))) = v88
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16261360)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16261376)
 			v92 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+68)))
 			v94 = v92 & int32(65531)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+68)) = uint16(v94)
-			v96 = *(*int64)(unsafe.Add(mBase, _consts[623]))
+			v96 = *(*int64)(unsafe.Add(mBase, _consts[622]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 84, 8))) = v96
-			v98 = *(*int64)(unsafe.Add(mBase, _consts[623]))
+			v98 = *(*int64)(unsafe.Add(mBase, _consts[622]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 92, 8))) = v98
 			v100 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 8)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 108, 4))) = v29
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+100)) = v100
-			v103 = *(*int64)(unsafe.Add(mBase, _consts[623]))
+			v103 = *(*int64)(unsafe.Add(mBase, _consts[622]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 112, 8))) = v103
-			v105 = *(*int64)(unsafe.Add(mBase, _consts[623]))
+			v105 = *(*int64)(unsafe.Add(mBase, _consts[622]))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 120, 8))) = v105
 			v107 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v33))))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 144, 4))) = int32(131071)
@@ -254,8 +254,8 @@ func F__ZN26sp_instr_set_trigger_field21on_after_expr_parsingEP3THD(m *base.Modu
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+128)) = v107
 			v113 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v33))))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 172, 4))) = v88
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+148)) = int32(16266812)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16265924)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+148)) = int32(16266828)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16265940)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+52)) = v113
 			base.Simd_p_v128_store(m, v13, int32(152), v36, v36__h)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v13))+168)) = uint8(v88)
@@ -274,9 +274,9 @@ func F__ZN26sp_instr_set_trigger_field21on_after_expr_parsingEP3THD(m *base.Modu
 			v138 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+70)))
 			v140 = v138 | int32(4)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v13))+70)) = uint16(v140)
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 176, 4))) = int32(16302036)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+148)) = int32(16301996)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16301100)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 176, 4))) = int32(16302052)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+148)) = int32(16302012)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16301116)
 			v148, v148__h = 0x0, 0x0
 			base.Simd_p_v128_store(m, v13, int32(180), v148, v148__h)
 			v151 = int64(4)

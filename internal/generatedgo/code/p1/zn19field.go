@@ -17,7 +17,7 @@ func F__ZN19Field_sys_refcursor14make_new_fieldEP11st_mem_rootP5TABLEb(m *base.M
 	v5 = m.G0
 	v7 = v5 - int32(16)
 	m.G0 = v7
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8782234)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 4, 4))) = int32(8782216)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8519893)
 	F_my_error(m, int32(4079), int32(0), v7)
 	mBase = m.M

@@ -295,7 +295,7 @@ func F__ZN23Item_func_dyncol_create5printEP6String15enum_query_type(m *base.Modu
 	v5 = m.G0
 	v7 = v5 - int32(16)
 	m.G0 = v7
-	v11 = F__ZN6String6appendEPKcm(m, l1, int32(8897406), int32(14))
+	v11 = F__ZN6String6appendEPKcm(m, l1, int32(8897388), int32(14))
 	mBase = m.M
 	v12 = m.ExcPending
 	if v12 != 0 {
@@ -552,7 +552,7 @@ func F__ZN23Item_func_regexp_substrD2Ev(m *base.Module, l0 int32) int32 {
 	if v11 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260496)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(16260512)
 		v14 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 48, 1))))
 		if v14 == int32(1) {
 			v17 = int32(0)

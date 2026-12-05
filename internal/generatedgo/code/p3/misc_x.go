@@ -60,8 +60,8 @@ func F_X509PrintSerial_ex(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32
 	v13 = v11 - int32(144)
 	m.G0 = v13
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 48, 4))) = l4
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))) = int32(8953159)
-	v24 = F_snprintf(m, v13-int32(-64), int32(80), int32(8808654), v13+int32(48))
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 52, 4))) = int32(8953178)
+	v24 = F_snprintf(m, v13-int32(-64), int32(80), int32(8808636), v13+int32(48))
 	mBase = m.M
 	v25 = m.ExcPending
 	if v25 != 0 {
@@ -119,7 +119,7 @@ L7:
 	}
 L8:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+20)) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+20)) = int32(8953178)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+16)) = l4 + int32(4)
 	v47 = F_snprintf(m, v13-int32(-64), int32(80), int32(8505394), v13+int32(16))
 	mBase = m.M
@@ -137,7 +137,7 @@ L10:
 	v89 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+36)) = v89
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+32)) = base.I32_extend8_s(v89)
-	v99 = F_snprintf(m, v13-int32(-64), int32(80), int32(8951058), v13+int32(32))
+	v99 = F_snprintf(m, v13-int32(-64), int32(80), int32(8951077), v13+int32(32))
 	mBase = m.M
 	v100 = m.ExcPending
 	if v100 != 0 {
@@ -161,11 +161,11 @@ L12:
 	}
 L13:
 	;
-	v53 = int32(8809481)
+	v53 = int32(8809463)
 	goto L15
 L14:
 	;
-	v53 = int32(8953159)
+	v53 = int32(8953178)
 	goto L15
 L15:
 	;
@@ -190,7 +190,7 @@ L18:
 	goto L20
 L19:
 	;
-	v72 = int32(8953108)
+	v72 = int32(8953127)
 	goto L20
 L20:
 	;

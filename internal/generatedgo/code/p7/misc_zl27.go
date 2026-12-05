@@ -24,7 +24,7 @@ func F__ZL27check_session_only_variableP7sys_varP3THDP7set_var(m *base.Module, l
 	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 12, 4)))
 	if v8 == int32(2) {
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4)))
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(8753880)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 4, 4))) = int32(8753862)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(v6)))) = v11
 		F_my_error(m, int32(1238), int32(0), v6)
 		mBase = m.M
@@ -184,7 +184,7 @@ func F__ZL27fts_query_index_fetch_nodesPvS_(m *base.Module, l0 int32, l1 int32) 
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8813837), int32(8704886), int32(3417))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8813819), int32(8704868), int32(3417))
 	mBase = m.M
 	v269 = m.ExcPending
 	if v269 != 0 {
@@ -194,7 +194,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759360), int32(8704886), int32(3370))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8759342), int32(8704868), int32(3370))
 	mBase = m.M
 	v251 = m.ExcPending
 	if v251 != 0 {
@@ -204,7 +204,7 @@ L2:
 	}
 L3:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824984), int32(8704886), int32(3354))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824966), int32(8704868), int32(3354))
 	mBase = m.M
 	v246 = m.ExcPending
 	if v246 != 0 {
@@ -214,7 +214,7 @@ L3:
 	}
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724166), int32(8704886), int32(3331))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8724148), int32(8704868), int32(3331))
 	mBase = m.M
 	v241 = m.ExcPending
 	if v241 != 0 {
@@ -237,7 +237,7 @@ L6:
 	goto L7
 L7:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756735), int32(8704886), int32(3445))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8756717), int32(8704868), int32(3445))
 	mBase = m.M
 	v236 = m.ExcPending
 	if v236 != 0 {
@@ -383,7 +383,7 @@ L24:
 	goto L23
 L25:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704886), int32(3410))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704868), int32(3410))
 	mBase = m.M
 	v190 = m.ExcPending
 	if v190 != 0 {
@@ -894,7 +894,7 @@ L20:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v78
 	v80 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v64))+12))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v80
-	v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[442])))
+	v82 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[440])))
 	v84 = v82
 	goto L17
 L21:
@@ -972,7 +972,7 @@ L31:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v125
 	v127 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+12))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v127
-	v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[442])))
+	v129 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[440])))
 	v131 = v129
 	goto L28
 L32:
@@ -1871,7 +1871,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 		if v13 == int32(0) {
 			v23 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v23)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+28))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+24)) = v27
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = v27
@@ -1881,7 +1881,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 36, 4)))
 				if v43 != 0 {
 					v94 = v42
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 					if v94 != 0 {
 						F__ZN11Json_writer10end_objectEv(m, v94)
 						mBase = m.M
@@ -1910,13 +1910,13 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 				} else {
 					v44 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = uint8(v44)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259480)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259496)
 					v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v40))+28))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v48
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v48
 					if v48 == v44 {
 						v94 = v42
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 						if v94 != 0 {
 							F__ZN11Json_writer10end_objectEv(m, v94)
 							mBase = m.M
@@ -1943,7 +1943,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 							return
 						}
 					} else {
-						v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577901))
+						v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577883))
 						mBase = m.M
 						v55 = m.ExcPending
 						if v55 != 0 {
@@ -1985,7 +1985,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 								}
 								return
 							} else {
-								v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8630001))
+								v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8629983))
 								mBase = m.M
 								v60 = m.ExcPending
 								if v60 != 0 {
@@ -2057,7 +2057,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 										}
 										return
 									} else {
-										v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530069))
+										v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530051))
 										mBase = m.M
 										v65 = m.ExcPending
 										if v65 != 0 {
@@ -2147,7 +2147,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 													}
 												} else {
 													v94 = v42
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 													if v94 != 0 {
 														F__ZN11Json_writer10end_objectEv(m, v94)
 														mBase = m.M
@@ -2189,12 +2189,12 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 				if v33 != 0 {
 					return
 				} else {
-					v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[756])))
+					v34 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[754])))
 					v35 = v34
 					v37 = v27
 					if v35 == int32(0) {
 						v94 = v37
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 						if v94 != 0 {
 							F__ZN11Json_writer10end_objectEv(m, v94)
 							mBase = m.M
@@ -2226,7 +2226,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 						v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 36, 4)))
 						if v43 != 0 {
 							v94 = v42
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 							if v94 != 0 {
 								F__ZN11Json_writer10end_objectEv(m, v94)
 								mBase = m.M
@@ -2255,13 +2255,13 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 						} else {
 							v44 = int32(0)
 							*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = uint8(v44)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259480)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259496)
 							v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v40))+28))
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v48
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v48
 							if v48 == v44 {
 								v94 = v42
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 								if v94 != 0 {
 									F__ZN11Json_writer10end_objectEv(m, v94)
 									mBase = m.M
@@ -2288,7 +2288,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 									return
 								}
 							} else {
-								v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577901))
+								v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577883))
 								mBase = m.M
 								v55 = m.ExcPending
 								if v55 != 0 {
@@ -2330,7 +2330,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 										}
 										return
 									} else {
-										v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8630001))
+										v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8629983))
 										mBase = m.M
 										v60 = m.ExcPending
 										if v60 != 0 {
@@ -2402,7 +2402,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 												}
 												return
 											} else {
-												v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530069))
+												v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530051))
 												mBase = m.M
 												v65 = m.ExcPending
 												if v65 != 0 {
@@ -2492,7 +2492,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 															}
 														} else {
 															v94 = v42
-															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+															*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 															if v94 != 0 {
 																F__ZN11Json_writer10end_objectEv(m, v94)
 																mBase = m.M
@@ -2534,12 +2534,12 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 			v16 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v16)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = int64(0)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 			v35 = v12
 			v37 = v16
 			if v35 == int32(0) {
 				v94 = v37
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 				if v94 != 0 {
 					F__ZN11Json_writer10end_objectEv(m, v94)
 					mBase = m.M
@@ -2571,7 +2571,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 				v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 36, 4)))
 				if v43 != 0 {
 					v94 = v42
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 					if v94 != 0 {
 						F__ZN11Json_writer10end_objectEv(m, v94)
 						mBase = m.M
@@ -2600,13 +2600,13 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 				} else {
 					v44 = int32(0)
 					*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = uint8(v44)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259480)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259496)
 					v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v40))+28))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v48
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v48
 					if v48 == v44 {
 						v94 = v42
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 						if v94 != 0 {
 							F__ZN11Json_writer10end_objectEv(m, v94)
 							mBase = m.M
@@ -2633,7 +2633,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 							return
 						}
 					} else {
-						v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577901))
+						v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577883))
 						mBase = m.M
 						v55 = m.ExcPending
 						if v55 != 0 {
@@ -2675,7 +2675,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 								}
 								return
 							} else {
-								v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8630001))
+								v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8629983))
 								mBase = m.M
 								v60 = m.ExcPending
 								if v60 != 0 {
@@ -2747,7 +2747,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 										}
 										return
 									} else {
-										v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530069))
+										v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530051))
 										mBase = m.M
 										v65 = m.ExcPending
 										if v65 != 0 {
@@ -2837,7 +2837,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 													}
 												} else {
 													v94 = v42
-													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+													*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 													if v94 != 0 {
 														F__ZN11Json_writer10end_objectEv(m, v94)
 														mBase = m.M
@@ -2878,12 +2878,12 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 		v16 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 28, 1))) = uint8(v16)
 		*(*int64)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = int64(0)
-		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+		*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 		v35 = v12
 		v37 = v16
 		if v35 == int32(0) {
 			v94 = v37
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 			if v94 != 0 {
 				F__ZN11Json_writer10end_objectEv(m, v94)
 				mBase = m.M
@@ -2915,7 +2915,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v40)), 36, 4)))
 			if v43 != 0 {
 				v94 = v42
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 				if v94 != 0 {
 					F__ZN11Json_writer10end_objectEv(m, v94)
 					mBase = m.M
@@ -2944,13 +2944,13 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 			} else {
 				v44 = int32(0)
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v10))+12)) = uint8(v44)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259480)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16259496)
 				v48 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v40))+28))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+8)) = v48
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+4)) = v48
 				if v48 == v44 {
 					v94 = v42
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 					if v94 != 0 {
 						F__ZN11Json_writer10end_objectEv(m, v94)
 						mBase = m.M
@@ -2977,7 +2977,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 						return
 					}
 				} else {
-					v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577901))
+					v54 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8577883))
 					mBase = m.M
 					v55 = m.ExcPending
 					if v55 != 0 {
@@ -3019,7 +3019,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 							}
 							return
 						} else {
-							v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8630001))
+							v59 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8629983))
 							mBase = m.M
 							v60 = m.ExcPending
 							if v60 != 0 {
@@ -3091,7 +3091,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 									}
 									return
 								} else {
-									v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530069))
+									v64 = F__ZN11Json_writer10add_memberEPKc(m, v48, int32(8530051))
 									mBase = m.M
 									v65 = m.ExcPending
 									if v65 != 0 {
@@ -3181,7 +3181,7 @@ func F__ZL27trace_upper_removal_rewriteP3THDP4ItemS2_(m *base.Module, l0 int32, 
 												}
 											} else {
 												v94 = v42
-												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259480)
+												*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(16259496)
 												if v94 != 0 {
 													F__ZN11Json_writer10end_objectEv(m, v94)
 													mBase = m.M
@@ -3309,7 +3309,7 @@ func F__ZL27write_log_convert_partitionP18st_lock_param_type(m *base.Module, l0 
 	v20 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4)))
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 8, 4)))
-	v25 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v10+int32(16), int32(512), v21, v22, int32(8953159), int32(0))
+	v25 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v10+int32(16), int32(512), v21, v22, int32(8953178), int32(0))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -3328,7 +3328,7 @@ func F__ZL27write_log_convert_partitionP18st_lock_param_type(m *base.Module, l0 
 			v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36))
 			v42 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 44, 4)))
 			v43 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 52, 4)))
-			v46 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v10+int32(1072), int32(512), v42, v43, int32(8953159), int32(0))
+			v46 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v10+int32(1072), int32(512), v42, v43, int32(8953178), int32(0))
 			mBase = m.M
 			v47 = m.ExcPending
 			if v47 != 0 {

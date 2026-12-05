@@ -4274,7 +4274,7 @@ func F_mi_log(m *base.Module, l0 int32) {
 		if v10 == int32(0) {
 			v14 = F_getpid(m)
 			mBase = m.M
-			*(*int32)(unsafe.Add(mBase, _consts[169])) = v14
+			*(*int32)(unsafe.Add(mBase, _consts[167])) = v14
 		} else {
 		}
 		v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544300, 0, 4)))
@@ -4283,7 +4283,7 @@ func F_mi_log(m *base.Module, l0 int32) {
 			return
 		} else {
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18544296, 0, 4)))
-			v26 = F_fn_format(m, v5, v22, int32(8953159), int32(8596553), int32(4))
+			v26 = F_fn_format(m, v5, v22, int32(8953178), int32(8596535), int32(4))
 			mBase = m.M
 			v27 = m.ExcPending
 			if v27 != 0 {
@@ -4296,7 +4296,7 @@ func F_mi_log(m *base.Module, l0 int32) {
 				if v32 != 0 {
 					return
 				} else {
-					*(*int32)(unsafe.Add(mBase, _consts[170])) = v31
+					*(*int32)(unsafe.Add(mBase, _consts[168])) = v31
 					if int32(0) <= v31 {
 					} else {
 						v36 = m.G1
@@ -4326,7 +4326,7 @@ func F_mi_log(m *base.Module, l0 int32) {
 					v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v51)), 0, 4)))
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, _consts[170])) = int32(-1)
+				*(*int32)(unsafe.Add(mBase, _consts[168])) = int32(-1)
 				m.G0 = v5 + int32(512)
 				return
 			}

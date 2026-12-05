@@ -793,7 +793,7 @@ L12:
 L13:
 	;
 	v33 = int32(1)
-	v36 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(v33)%32))), 8973216, 2))))
+	v36 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v30<<(uint(v33)%32))), 8973232, 2))))
 	v110 = v36
 	v112 = v33
 	goto L12
@@ -925,7 +925,7 @@ L31:
 L32:
 	;
 	v130 = int32(1)
-	v133 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127<<(uint(v130)%32))), 8973216, 2))))
+	v133 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v127<<(uint(v130)%32))), 8973232, 2))))
 	v207 = v133
 	v209 = v130
 	goto L31

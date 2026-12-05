@@ -54,7 +54,7 @@ func F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t(m *base.Module, l0 int3
 		*(*uint16)(unsafe.Add(mBase, uint64(uint32(l0))+48)) = uint16(v9)
 		v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741900, 0, 4)))
 		if v12 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8824017), int32(8594867), int32(333))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8823999), int32(8594849), int32(333))
 			mBase = m.M
 			v70 = m.ExcPending
 			if v70 != 0 {
@@ -86,8 +86,8 @@ func F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t(m *base.Module, l0 int3
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 4, 4))) = v29
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v17)))) = int64(0)
 			v33 = int32(18741900)
-			v35 = *(*int32)(unsafe.Add(mBase, _consts[1366]))
-			*(*int32)(unsafe.Add(mBase, _consts[1366])) = v35 - int32(1)
+			v35 = *(*int32)(unsafe.Add(mBase, _consts[1367]))
+			*(*int32)(unsafe.Add(mBase, _consts[1367])) = v35 - int32(1)
 			v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741928, 0, 4)))
 			v41 = l0 + v40
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 4, 4))) = int32(0)
@@ -97,15 +97,15 @@ func F__ZN10dict_sys_t16prevent_evictionEP12dict_table_t(m *base.Module, l0 int3
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v45+v40)), 4, 4))) = l0
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, _consts[1370])) = l0
+			*(*int32)(unsafe.Add(mBase, _consts[1371])) = l0
 			v52 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741920, 0, 4)))
 			if v52 == int32(0) {
-				*(*int32)(unsafe.Add(mBase, _consts[1371])) = l0
+				*(*int32)(unsafe.Add(mBase, _consts[1372])) = l0
 			} else {
 			}
 			v57 = int32(18741916)
 			v59 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741916, 0, 4)))
-			*(*int32)(unsafe.Add(mBase, _consts[1372])) = v59 + int32(1)
+			*(*int32)(unsafe.Add(mBase, _consts[1373])) = v59 + int32(1)
 			return
 		}
 	} else {

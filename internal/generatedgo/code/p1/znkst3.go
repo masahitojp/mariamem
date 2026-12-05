@@ -868,7 +868,7 @@ func F__ZNKSt3__212ctype_bynameIwE8do_widenEc(m *base.Module, l0 int32, l1 int32
 		} else {
 			v16 = v8
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[536])) = v16
+		*(*int32)(unsafe.Add(mBase, _consts[537])) = v16
 	} else {
 	}
 	v18 = int32(-1)
@@ -902,14 +902,14 @@ func F__ZNKSt3__212ctype_bynameIwE8do_widenEc(m *base.Module, l0 int32, l1 int32
 		v41 = v27
 	}
 	if v23 != 0 {
-		v47 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+		v47 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 		if v23 != 0 {
 			if v23 == int32(-1) {
 				v52 = int32(18772168)
 			} else {
 				v52 = v23
 			}
-			*(*int32)(unsafe.Add(mBase, _consts[536])) = v52
+			*(*int32)(unsafe.Add(mBase, _consts[537])) = v52
 		} else {
 		}
 	} else {
@@ -963,7 +963,7 @@ func F__ZNKSt3__212ctype_bynameIwE9do_narrowEwc(m *base.Module, l0 int32, l1 int
 		} else {
 			v18 = v10
 		}
-		*(*int32)(unsafe.Add(mBase, _consts[536])) = v18
+		*(*int32)(unsafe.Add(mBase, _consts[537])) = v18
 	} else {
 	}
 	v20 = int32(-1)
@@ -996,14 +996,14 @@ func F__ZNKSt3__212ctype_bynameIwE9do_narrowEwc(m *base.Module, l0 int32, l1 int
 		v41 = l1
 	}
 	if v25 != 0 {
-		v47 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+		v47 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 		if v25 != 0 {
 			if v25 == int32(-1) {
 				v52 = int32(18772168)
 			} else {
 				v52 = v25
 			}
-			*(*int32)(unsafe.Add(mBase, _consts[536])) = v52
+			*(*int32)(unsafe.Add(mBase, _consts[537])) = v52
 		} else {
 		}
 	} else {
@@ -2096,7 +2096,7 @@ func F__ZNKSt3__215time_get_bynameIcNS_19istreambuf_iteratorIcNS_11char_traitsIc
 	return l0 + int32(532)
 }
 func F__ZNKSt3__217bad_function_call4whatEv(m *base.Module, l0 int32) int32 {
-	return int32(8575803)
+	return int32(8575785)
 }
 func F__ZNKSt3__217moneypunct_bynameIcLb0EE11do_groupingEv(m *base.Module, l0 int32, l1 int32) {
 	mBase := m.M
@@ -2209,15 +2209,15 @@ func F__ZNKSt3__219__iostream_category7messageEi(m *base.Module, l0 int32, l1 in
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 8))) = int64(-9223371865056083933)
 			v14 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 35, 1))) = uint8(v14)
-			v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520246, 0, 8)))
+			v17 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520228, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v9)))) = v17
-			v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520254, 0, 8)))
+			v22 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520236, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(8))), 0, 8))) = v22
-			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520262, 0, 8)))
+			v27 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520244, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(16))), 0, 8))) = v27
-			v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520270, 0, 8)))
+			v32 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8520252, 0, 8)))
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(24))), 0, 8))) = v32
-			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8520277, 0, 4)))
+			v37 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8520259, 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9+int32(31))), 0, 4))) = v37
 			return
 		}
@@ -3436,7 +3436,7 @@ L13:
 	goto L14
 L14:
 	;
-	v31 = F___newlocale(m, int32(8796641))
+	v31 = F___newlocale(m, int32(8796623))
 	mBase = m.M
 	v32 = m.ExcPending
 	if v32 != 0 {
@@ -5166,7 +5166,7 @@ L18:
 	goto L19
 L19:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v97
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v97
 	goto L16
 L20:
 	;
@@ -5538,7 +5538,7 @@ L82:
 	}
 L83:
 	;
-	v291 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v291 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 	if v104 != 0 {
 		goto L87
 	} else {
@@ -5573,7 +5573,7 @@ L91:
 	goto L92
 L92:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v296
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v296
 	goto L89
 L93:
 	;
@@ -5625,7 +5625,7 @@ L104:
 	;
 	v330 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v314)), 0, 4)))
 	v331 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
-	v334 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v334 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 	if v331 != 0 {
 		goto L107
 	} else {
@@ -5667,7 +5667,7 @@ L111:
 	goto L112
 L112:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v339
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v339
 	goto L109
 L113:
 	;
@@ -5855,7 +5855,7 @@ L147:
 	}
 L148:
 	;
-	v446 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v446 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 	if v346 != 0 {
 		goto L152
 	} else {
@@ -5890,7 +5890,7 @@ L156:
 	goto L157
 L157:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v451
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v451
 	goto L154
 L158:
 	;
@@ -5964,7 +5964,7 @@ L172:
 L173:
 	;
 	v498 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))
-	v501 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v501 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 	if v498 != 0 {
 		goto L175
 	} else {
@@ -6002,7 +6002,7 @@ L179:
 	goto L180
 L180:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v506
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v506
 	goto L177
 L181:
 	;
@@ -6073,7 +6073,7 @@ L215:
 	}
 L216:
 	;
-	v617 = *(*int32)(unsafe.Add(mBase, _consts[536]))
+	v617 = *(*int32)(unsafe.Add(mBase, _consts[537]))
 	if v513 != 0 {
 		goto L220
 	} else {
@@ -6108,7 +6108,7 @@ L224:
 	goto L225
 L225:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[536])) = v622
+	*(*int32)(unsafe.Add(mBase, _consts[537])) = v622
 	goto L222
 L226:
 	;
@@ -8006,7 +8006,7 @@ func F__ZNKSt3__27num_putIwNS_19ostreambuf_iteratorIwNS_11char_traitsIwEEEEE6do_
 	_ = v7
 	var v10 int32
 	_ = v10
-	v7 = F__ZNKSt3__27num_putIwNS_19ostreambuf_iteratorIwNS_11char_traitsIwEEEEE23__do_put_floating_pointB8ne200100IdEES4_S4_RNS_8ios_baseEwT_PKc(m, l0, l1, l2, l3, l4, int32(8953159))
+	v7 = F__ZNKSt3__27num_putIwNS_19ostreambuf_iteratorIwNS_11char_traitsIwEEEEE23__do_put_floating_pointB8ne200100IdEES4_S4_RNS_8ios_baseEwT_PKc(m, l0, l1, l2, l3, l4, int32(8953178))
 	v10 = m.ExcPending
 	if v10 != 0 {
 		return int32(0)

@@ -58,7 +58,7 @@ func F__ZNK24Type_handler_assoc_array18get_or_create_itemEP3THDP10Item_fieldRK25
 		m.G0 = v8 + int32(32)
 		return v46
 	} else {
-		v15 = F___dynamic_cast(m, l2, int32(16280060), int32(16888808), int32(0))
+		v15 = F___dynamic_cast(m, l2, int32(16280076), int32(16888808), int32(0))
 		mBase = m.M
 		v18 = m.ExcPending
 		if v18 != 0 {
@@ -676,7 +676,7 @@ func F__ZNK24Type_handler_blob_common17make_schema_fieldEP11st_mem_rootP5TABLERK
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+12)) = int64(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+8)) = v27
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+4)) = v26
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16040584)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16040600)
 				v65 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10+int32(24))), 0, 8)))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 24, 8))) = v65
 				base.Simd_p_v128_store(m, v15, int32(40), v56, v56__h)
@@ -694,7 +694,7 @@ func F__ZNK24Type_handler_blob_common17make_schema_fieldEP11st_mem_rootP5TABLERK
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+104)) = int64(4607182418800017408)
 				*(*uint16)(unsafe.Add(mBase, uint64(uint32(v15))+100)) = uint16(v51)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+36)) = v51
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+32)) = int32(8953159)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+32)) = int32(8953178)
 				v98 = int32(4)
 				if base.Ui32(v98) <= base.Ui32(v31) {
 					v101 = v98
@@ -705,7 +705,7 @@ func F__ZNK24Type_handler_blob_common17make_schema_fieldEP11st_mem_rootP5TABLERK
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+92)) = base.I32_wrap_i64(int64(-1)<<(uint(base.I64_extend_i32_u(v101<<(uint(v102)%32)))%64)) ^ int32(-1)
 				v110 = int32(18521900)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 136, 4))) = v110
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041176)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041192)
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 140, 8))) = int64(1095216660481)
 				v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 8, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+144)) = v116
@@ -715,7 +715,7 @@ func F__ZNK24Type_handler_blob_common17make_schema_fieldEP11st_mem_rootP5TABLERK
 				v121 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v120)), 12, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 152, 4))) = v110
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15))+148)) = v31
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041772)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(16041788)
 				base.Simd_p_v128_store(m, v15, int32(156), v56, v56__h)
 				v129 = int32(0)
 				*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 172, 2))) = uint16(v129)
@@ -1829,7 +1829,7 @@ L39:
 	goto L40
 L40:
 	;
-	v128 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123<<(uint(int32(3))%32)+int32(16007296))), 8, 8)))
+	v128 = *(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v123<<(uint(int32(3))%32)+int32(16007312))), 8, 8)))
 	*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 40, 8))) = base.F64_div(float64(5), v128)
 	if (v107^int32(1))&base.B2i32(v106 != int32(3363)) != 0 {
 		goto L35

@@ -40,7 +40,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 		v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 96, 4)))
 		v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 104, 4)))
 		if l2 != v21+v22 {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8493816), int32(8704502), int32(237))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8493816), int32(8704484), int32(237))
 			mBase = m.M
 			v51 = m.ExcPending
 			if v51 != 0 {
@@ -58,7 +58,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 				return int32(0)
 			} else {
 				if v28 == int32(0) {
-					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660084), int32(8704502), int32(239))
+					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8660066), int32(8704484), int32(239))
 					mBase = m.M
 					v56 = m.ExcPending
 					if v56 != 0 {
@@ -81,7 +81,7 @@ func F__ZN20fsp_binlog_page_fifo11create_pageEyj(m *base.Module, l0 int32, l1 in
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821179), int32(8704502), int32(234))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8821161), int32(8704484), int32(234))
 		mBase = m.M
 		v46 = m.ExcPending
 		if v46 != 0 {

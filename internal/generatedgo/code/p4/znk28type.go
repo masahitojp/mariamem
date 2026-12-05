@@ -52,7 +52,7 @@ func F__ZNK28Type_handler_datetime_common16print_item_valueEP3THDP4ItemP6String(
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v7))+20)) = int64(115964116992)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+16)) = v5 + int32(-30)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(9)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(8747764)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(8747746)
 	v28 = F__ZNK12Type_handler25print_item_value_temporalEP3THDP4ItemP6StringRK4NameS5_(m, l2, l3, v5+int32(-60), v5+int32(-52))
 	mBase = m.M
 	v29 = m.ExcPending

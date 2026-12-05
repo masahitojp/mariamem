@@ -1227,7 +1227,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(32)
-	F__Z15sql_print_errorPKcz(m, int32(8868723), v13)
+	F__Z15sql_print_errorPKcz(m, int32(8868705), v13)
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {

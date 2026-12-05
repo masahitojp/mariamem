@@ -548,7 +548,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8881084), int32(8704221), int32(1613))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8881066), int32(8704203), int32(1613))
 	mBase = m.M
 	v21 = m.ExcPending
 	if v21 != 0 {
@@ -686,7 +686,7 @@ L24:
 L25:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 16, 4))) = l0
-	F__Z17sql_print_warningPKcz(m, int32(8673706), v11+int32(16))
+	F__Z17sql_print_warningPKcz(m, int32(8673688), v11+int32(16))
 	mBase = m.M
 	v95 = m.ExcPending
 	if v95 != 0 {
@@ -973,7 +973,7 @@ L62:
 		goto L66
 	case 2:
 		v294 = int32(13)
-		v300 = int32(8571922)
+		v300 = int32(8571904)
 		goto L65
 	}
 L63:
@@ -1728,7 +1728,7 @@ L18:
 	}
 L19:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8454260), int32(8704221), int32(480))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8454260), int32(8704203), int32(480))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {

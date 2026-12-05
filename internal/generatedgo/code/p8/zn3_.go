@@ -41,7 +41,7 @@ func F__ZN3_x24_58__invokeEPcPjS0_jii(m *base.Module, l0 int32, l1 int32, l2 int
 			m.G0 = v9 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8559897)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4))) = int32(8559879)
 			F_my_error(m, int32(4185), int32(2112), v9)
 			mBase = m.M
 			v29 = m.ExcPending
@@ -49,7 +49,7 @@ func F__ZN3_x24_58__invokeEPcPjS0_jii(m *base.Module, l0 int32, l1 int32, l2 int
 				return int32(0)
 			} else {
 				v44 = int64(0)
-				*(*int64)(unsafe.Add(mBase, _consts[1300])) = v44
+				*(*int64)(unsafe.Add(mBase, _consts[1299])) = v44
 				m.G0 = v9 + int32(32)
 				return int32(-1)
 			}
@@ -61,16 +61,16 @@ func F__ZN3_x24_58__invokeEPcPjS0_jii(m *base.Module, l0 int32, l1 int32, l2 int
 			m.G0 = v9 + int32(32)
 			return int32(-1)
 		} else {
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(8559897)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 16, 4))) = int32(8559879)
 			F_my_error(m, int32(4185), int32(2112), v9+int32(16))
 			mBase = m.M
 			v42 = m.ExcPending
 			if v42 != 0 {
 				return int32(0)
 			} else {
-				v43 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+uint64(_consts[692])))
+				v43 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v15))+uint64(_consts[691])))
 				v44 = v43
-				*(*int64)(unsafe.Add(mBase, _consts[1300])) = v44
+				*(*int64)(unsafe.Add(mBase, _consts[1299])) = v44
 				m.G0 = v9 + int32(32)
 				return int32(-1)
 			}

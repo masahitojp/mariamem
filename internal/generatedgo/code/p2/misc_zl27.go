@@ -317,7 +317,7 @@ func F__ZL27fts_create_in_mem_aux_tablePKcPK12dict_table_tm(m *base.Module, l0 i
 func F__ZL27i_s_innodb_buffer_page_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12605)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12606)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18749648)
 	return int32(0)
 }
@@ -386,7 +386,7 @@ func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Modu
 	m.G0 = v17
 	if base.Ui32(int32(19)) < base.Ui32(l5) {
 		if base.Ui32(int32(3074)) <= base.Ui32(l8) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609064), int32(8704266), int32(115))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8609046), int32(8704248), int32(115))
 			mBase = m.M
 			v96 = m.ExcPending
 			if v96 != 0 {
@@ -483,7 +483,7 @@ func F__ZL27row_sel_sec_rec_is_for_blobmmmmPKhmS0_mmP12dict_table_t(m *base.Modu
 			}
 		}
 	} else {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771086), int32(8704266), int32(113))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8771068), int32(8704248), int32(113))
 		mBase = m.M
 		v91 = m.ExcPending
 		if v91 != 0 {

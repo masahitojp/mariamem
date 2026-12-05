@@ -142,7 +142,7 @@ func F__ZN11fil_space_t10reopen_allEv(m *base.Module) {
 	m.G0 = v8
 	v10 = int32(18741652)
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741652, 0, 4)))
-	*(*int32)(unsafe.Add(mBase, _consts[1267])) = v12 + int32(1)
+	*(*int32)(unsafe.Add(mBase, _consts[1268])) = v12 + int32(1)
 	v17 = int32(18741656)
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741656, 0, 4)))
 	if v18 != v17 {
@@ -160,12 +160,12 @@ L2:
 	goto L3
 L3:
 	;
-	*(*int32)(unsafe.Add(mBase, _consts[1267])) = v230
+	*(*int32)(unsafe.Add(mBase, _consts[1268])) = v230
 	m.G0 = v8 + int32(16)
 	return
 L4:
 	;
-	v222 = *(*int32)(unsafe.Add(mBase, _consts[1267]))
+	v222 = *(*int32)(unsafe.Add(mBase, _consts[1268]))
 	v230 = v222 - int32(1)
 	goto L3
 L5:
@@ -178,7 +178,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8879175), int32(8704221), int32(1391))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8879157), int32(8704203), int32(1391))
 	mBase = m.M
 	v220 = m.ExcPending
 	if v220 != 0 {
@@ -506,7 +506,7 @@ L52:
 	}
 L53:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8704221), int32(1398))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8465871), int32(8704203), int32(1398))
 	mBase = m.M
 	v187 = m.ExcPending
 	if v187 != 0 {

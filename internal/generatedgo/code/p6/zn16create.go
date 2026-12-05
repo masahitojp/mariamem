@@ -839,12 +839,12 @@ L18:
 L19:
 	;
 	v119 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+28))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = int32(8573974)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 128, 4))) = int32(8573956)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 132, 4))) = v119
 	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398368, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 136, 4))) = v124
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v28)), 140, 4))) = v116
-	v133 = F_snprintf(m, v28+int32(160), int32(512), int32(8589255), v28+int32(128))
+	v133 = F_snprintf(m, v28+int32(160), int32(512), int32(8589237), v28+int32(128))
 	mBase = m.M
 	v136 = m.ExcPending
 	if v136 != 0 {
@@ -879,7 +879,7 @@ L24:
 	goto L18
 L25:
 	;
-	v184 = F_fn_format(m, v149, v149, v181, int32(8953159), int32(6))
+	v184 = F_fn_format(m, v149, v149, v181, int32(8953178), int32(6))
 	mBase = m.M
 	v185 = m.ExcPending
 	if v185 != 0 {
@@ -1484,7 +1484,7 @@ L100:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v771)), 656, 4))) = l1 + int32(12)
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(v771))+596)) = uint8(v788)
 	v796 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v28))+672))
-	F__Z20init_tmp_table_shareP3THDP11TABLE_SHAREPKcjS4_S4_b(m, l1, v789, int32(8953159), v772, int32(8866211), v796, v782)
+	F__Z20init_tmp_table_shareP3THDP11TABLE_SHAREPKcjS4_S4_b(m, l1, v789, int32(8953178), v772, int32(8866193), v796, v782)
 	mBase = m.M
 	v799 = m.ExcPending
 	if v799 != 0 {

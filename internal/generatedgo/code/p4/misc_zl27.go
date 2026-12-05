@@ -223,7 +223,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 		v21 = int32(0)
 	}
 	if v21 != 0 {
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895117), int32(8701809), int32(1018))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895099), int32(8701791), int32(1018))
 		mBase = m.M
 		v102 = m.ExcPending
 		if v102 != 0 {
@@ -236,7 +236,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 	} else {
 		v23 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(156), 4)))))
 		if v23 != 0 {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895117), int32(8701809), int32(1018))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895099), int32(8701791), int32(1018))
 			mBase = m.M
 			v102 = m.ExcPending
 			if v102 != 0 {
@@ -249,7 +249,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 		} else {
 			v25 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(32), 4)))))
 			if v25 != 0 {
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895117), int32(8701809), int32(1018))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895099), int32(8701791), int32(1018))
 				mBase = m.M
 				v102 = m.ExcPending
 				if v102 != 0 {
@@ -297,7 +297,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 						if v159 == v155 {
 							v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 							if v162 == int32(0) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 								mBase = m.M
 								v305 = m.ExcPending
 								if v305 != 0 {
@@ -310,7 +310,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 							} else {
 								v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 								if v166&int32(7) == int32(0) {
-									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 									mBase = m.M
 									v310 = m.ExcPending
 									if v310 != 0 {
@@ -458,7 +458,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 							if l2 != 0 {
 								v55 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(16), 8)))))
 								if v55 != int64(0) {
-									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894724), int32(8701809), int32(1032))
+									F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894706), int32(8701791), int32(1032))
 									mBase = m.M
 									v107 = m.ExcPending
 									if v107 != 0 {
@@ -491,7 +491,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 										if v159 == v155 {
 											v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 											if v162 == int32(0) {
-												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 												mBase = m.M
 												v305 = m.ExcPending
 												if v305 != 0 {
@@ -504,7 +504,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 											} else {
 												v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 												if v166&int32(7) == int32(0) {
-													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 													mBase = m.M
 													v310 = m.ExcPending
 													if v310 != 0 {
@@ -663,7 +663,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												if v159 == v155 {
 													v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 													if v162 == int32(0) {
-														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 														mBase = m.M
 														v305 = m.ExcPending
 														if v305 != 0 {
@@ -676,7 +676,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													} else {
 														v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 														if v166&int32(7) == int32(0) {
-															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 															mBase = m.M
 															v310 = m.ExcPending
 															if v310 != 0 {
@@ -817,7 +817,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												if v123 != 0 {
 													return int32(0)
 												} else {
-													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808352)
+													*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808334)
 													v128 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v122, v12+int32(140))
 													mBase = m.M
 													v129 = m.ExcPending
@@ -845,7 +845,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 														if v312 != 0 {
 															return int32(0)
 														} else {
-															v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+															v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 															v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 															F__Z12ut_print_bufP8_IO_FILEPKvm(m, v314, v43, v316)
 															mBase = m.M
@@ -876,7 +876,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																	}
 																	return int32(0)
 																} else {
-																	F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808878))
+																	F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808860))
 																	mBase = m.M
 																	v326 = m.ExcPending
 																	if v326 != 0 {
@@ -924,7 +924,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																				if v350 != 0 {
 																					return int32(0)
 																				} else {
-																					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701809), int32(1071))
+																					F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701791), int32(1071))
 																					mBase = m.M
 																					v355 = m.ExcPending
 																					if v355 != 0 {
@@ -969,7 +969,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 														if v159 == v155 {
 															v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 															if v162 == int32(0) {
-																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 																mBase = m.M
 																v305 = m.ExcPending
 																if v305 != 0 {
@@ -982,7 +982,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 															} else {
 																v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 																if v166&int32(7) == int32(0) {
-																	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+																	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 																	mBase = m.M
 																	v310 = m.ExcPending
 																	if v310 != 0 {
@@ -1123,7 +1123,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 														if v123 != 0 {
 															return int32(0)
 														} else {
-															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808352)
+															*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808334)
 															v128 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v122, v12+int32(140))
 															mBase = m.M
 															v129 = m.ExcPending
@@ -1151,7 +1151,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																if v312 != 0 {
 																	return int32(0)
 																} else {
-																	v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+																	v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 																	v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 																	F__Z12ut_print_bufP8_IO_FILEPKvm(m, v314, v43, v316)
 																	mBase = m.M
@@ -1182,7 +1182,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																			}
 																			return int32(0)
 																		} else {
-																			F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808878))
+																			F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808860))
 																			mBase = m.M
 																			v326 = m.ExcPending
 																			if v326 != 0 {
@@ -1230,7 +1230,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																						if v350 != 0 {
 																							return int32(0)
 																						} else {
-																							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701809), int32(1071))
+																							F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701791), int32(1071))
 																							mBase = m.M
 																							v355 = m.ExcPending
 																							if v355 != 0 {
@@ -1271,7 +1271,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													if v159 == v155 {
 														v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 														if v162 == int32(0) {
-															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 															mBase = m.M
 															v305 = m.ExcPending
 															if v305 != 0 {
@@ -1284,7 +1284,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 														} else {
 															v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 															if v166&int32(7) == int32(0) {
-																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 																mBase = m.M
 																v310 = m.ExcPending
 																if v310 != 0 {
@@ -1454,7 +1454,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												if v159 == v155 {
 													v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 													if v162 == int32(0) {
-														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 														mBase = m.M
 														v305 = m.ExcPending
 														if v305 != 0 {
@@ -1467,7 +1467,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													} else {
 														v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 														if v166&int32(7) == int32(0) {
-															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 															mBase = m.M
 															v310 = m.ExcPending
 															if v310 != 0 {
@@ -1627,7 +1627,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 									if v159 == v155 {
 										v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 										if v162 == int32(0) {
-											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 											mBase = m.M
 											v305 = m.ExcPending
 											if v305 != 0 {
@@ -1640,7 +1640,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 										} else {
 											v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 											if v166&int32(7) == int32(0) {
-												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+												F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 												mBase = m.M
 												v310 = m.ExcPending
 												if v310 != 0 {
@@ -1799,7 +1799,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 											if v159 == v155 {
 												v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 												if v162 == int32(0) {
-													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 													mBase = m.M
 													v305 = m.ExcPending
 													if v305 != 0 {
@@ -1812,7 +1812,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												} else {
 													v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 													if v166&int32(7) == int32(0) {
-														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 														mBase = m.M
 														v310 = m.ExcPending
 														if v310 != 0 {
@@ -1953,7 +1953,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 											if v123 != 0 {
 												return int32(0)
 											} else {
-												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808352)
+												*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808334)
 												v128 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v122, v12+int32(140))
 												mBase = m.M
 												v129 = m.ExcPending
@@ -1981,7 +1981,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													if v312 != 0 {
 														return int32(0)
 													} else {
-														v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+														v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 														v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 														F__Z12ut_print_bufP8_IO_FILEPKvm(m, v314, v43, v316)
 														mBase = m.M
@@ -2012,7 +2012,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																}
 																return int32(0)
 															} else {
-																F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808878))
+																F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808860))
 																mBase = m.M
 																v326 = m.ExcPending
 																if v326 != 0 {
@@ -2060,7 +2060,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																			if v350 != 0 {
 																				return int32(0)
 																			} else {
-																				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701809), int32(1071))
+																				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701791), int32(1071))
 																				mBase = m.M
 																				v355 = m.ExcPending
 																				if v355 != 0 {
@@ -2105,7 +2105,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													if v159 == v155 {
 														v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 														if v162 == int32(0) {
-															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 															mBase = m.M
 															v305 = m.ExcPending
 															if v305 != 0 {
@@ -2118,7 +2118,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 														} else {
 															v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 															if v166&int32(7) == int32(0) {
-																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+																F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 																mBase = m.M
 																v310 = m.ExcPending
 																if v310 != 0 {
@@ -2259,7 +2259,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													if v123 != 0 {
 														return int32(0)
 													} else {
-														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808352)
+														*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 140, 4))) = int32(8808334)
 														v128 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v122, v12+int32(140))
 														mBase = m.M
 														v129 = m.ExcPending
@@ -2287,7 +2287,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 															if v312 != 0 {
 																return int32(0)
 															} else {
-																v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
+																v314 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
 																v316 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621280, 0, 4)))
 																F__Z12ut_print_bufP8_IO_FILEPKvm(m, v314, v43, v316)
 																mBase = m.M
@@ -2318,7 +2318,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																		}
 																		return int32(0)
 																	} else {
-																		F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808878))
+																		F__ZN2ib6loggerlsILm15EEERS0_RAT__Kc(m, v322, int32(8808860))
 																		mBase = m.M
 																		v326 = m.ExcPending
 																		if v326 != 0 {
@@ -2366,7 +2366,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 																					if v350 != 0 {
 																						return int32(0)
 																					} else {
-																						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701809), int32(1071))
+																						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8701791), int32(1071))
 																						mBase = m.M
 																						v355 = m.ExcPending
 																						if v355 != 0 {
@@ -2407,7 +2407,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												if v159 == v155 {
 													v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 													if v162 == int32(0) {
-														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 														mBase = m.M
 														v305 = m.ExcPending
 														if v305 != 0 {
@@ -2420,7 +2420,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 													} else {
 														v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 														if v166&int32(7) == int32(0) {
-															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+															F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 															mBase = m.M
 															v310 = m.ExcPending
 															if v310 != 0 {
@@ -2590,7 +2590,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 											if v159 == v155 {
 												v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 												if v162 == int32(0) {
-													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+													F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 													mBase = m.M
 													v305 = m.ExcPending
 													if v305 != 0 {
@@ -2603,7 +2603,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 												} else {
 													v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 													if v166&int32(7) == int32(0) {
-														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+														F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 														mBase = m.M
 														v310 = m.ExcPending
 														if v310 != 0 {
@@ -2743,7 +2743,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 						} else {
 							v95 = int64(atomic.LoadUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, l0, int32(16), 8)))))
 							if v95 != int64(0) {
-								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894732), int32(8701809), int32(1074))
+								F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8894714), int32(8701791), int32(1074))
 								mBase = m.M
 								v112 = m.ExcPending
 								if v112 != 0 {
@@ -2774,7 +2774,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 								if v159 == v155 {
 									v162 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+172))
 									if v162 == int32(0) {
-										F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709771), int32(8701809), int32(1084))
+										F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8709753), int32(8701791), int32(1084))
 										mBase = m.M
 										v305 = m.ExcPending
 										if v305 != 0 {
@@ -2787,7 +2787,7 @@ func F__ZL27buf_LRU_block_remove_hashedP10buf_page_t9page_id_tRN10buf_pool_t10ha
 									} else {
 										v166 = base.AtomicLoad32_16u(m, l0, int32(178))
 										if v166&int32(7) == int32(0) {
-											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895065), int32(8701809), int32(1085))
+											F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8895047), int32(8701791), int32(1085))
 											mBase = m.M
 											v310 = m.ExcPending
 											if v310 != 0 {
@@ -3573,7 +3573,7 @@ L2:
 	;
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v20)), 0, 4))) = v27
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v20)
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v20)
 	mBase = m.M
 	v35 = m.ExcPending
 	if v35 != 0 {
@@ -3707,7 +3707,7 @@ L20:
 	}
 L21:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8616798), int32(8703020), int32(3833))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8616780), int32(8703002), int32(3833))
 	mBase = m.M
 	v380 = m.ExcPending
 	if v380 != 0 {
@@ -5871,7 +5871,7 @@ L84:
 	goto L85
 L85:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8853762), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8853744), int32(0))
 	mBase = m.M
 	v345 = m.ExcPending
 	if v345 != 0 {
@@ -6632,7 +6632,7 @@ L12:
 L13:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 12, 4))) = int32(11)
-	F__Z15sql_print_errorPKcz(m, int32(8668005), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8667987), int32(0))
 	mBase = m.M
 	v101 = m.ExcPending
 	if v101 != 0 {

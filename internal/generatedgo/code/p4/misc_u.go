@@ -969,7 +969,7 @@ L16:
 	goto L15
 L17:
 	;
-	v88 = F_fopen(m, int32(8660191), int32(8660004))
+	v88 = F_fopen(m, int32(8660173), int32(8659986))
 	mBase = m.M
 	v89 = m.ExcPending
 	if v89 != 0 {
@@ -1862,7 +1862,7 @@ L153:
 	goto L152
 L154:
 	;
-	v743 = F___fdopen(m, v721, int32(8537406))
+	v743 = F___fdopen(m, v721, int32(8537388))
 	mBase = m.M
 	v744 = m.ExcPending
 	if v744 != 0 {
@@ -1904,7 +1904,7 @@ L159:
 	}
 L160:
 	;
-	v753 = F_connect(m, v721, int32(13680294), int32(24))
+	v753 = F_connect(m, v721, int32(13680310), int32(24))
 	mBase = m.M
 	if v753 < int32(0) {
 		goto L161

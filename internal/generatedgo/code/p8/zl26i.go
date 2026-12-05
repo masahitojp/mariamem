@@ -8,7 +8,7 @@ import (
 func F__ZL26i_s_fts_being_deleted_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12596)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12597)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18747472)
 	return int32(0)
 }
@@ -333,7 +333,7 @@ L2:
 	;
 	v21 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 16, 4))) = v21
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v15+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v15+int32(16))
 	mBase = m.M
 	v31 = m.ExcPending
 	if v31 != 0 {
@@ -597,7 +597,7 @@ L44:
 L45:
 	;
 	v178 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v179 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v179 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v180 = int32(1)
 	v184 = v179 & int32(2147483647)
 	if v184 != v180 {
@@ -676,7 +676,7 @@ L61:
 L62:
 	;
 	v217 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v218 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v218 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v219 = int32(1)
 	v223 = v218 & int32(2147483647)
 	if v223 != v219 {
@@ -1460,7 +1460,7 @@ L2:
 	;
 	v18 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = v18
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v12+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v12+int32(16))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -1617,7 +1617,7 @@ L26:
 	goto L27
 L27:
 	;
-	v124 = *(*int32)(unsafe.Add(mBase, _consts[1414]))
+	v124 = *(*int32)(unsafe.Add(mBase, _consts[1413]))
 	v125 = F__Z21dict_startscan_systemP10btr_pcur_tP5mtr_tP12dict_table_t(m, v12+int32(760), v56, v124)
 	mBase = m.M
 	v126 = m.ExcPending
@@ -1741,7 +1741,7 @@ L44:
 L45:
 	;
 	v159 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v160 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v160 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v161 = int32(1)
 	v165 = v160 & int32(2147483647)
 	if v165 != v161 {
@@ -1820,7 +1820,7 @@ L61:
 L62:
 	;
 	v198 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741824, 4, 4)))
-	v199 = *(*int32)(unsafe.Add(mBase, _consts[1421]))
+	v199 = *(*int32)(unsafe.Add(mBase, _consts[1420]))
 	v200 = int32(1)
 	v204 = v199 & int32(2147483647)
 	if v204 != v200 {

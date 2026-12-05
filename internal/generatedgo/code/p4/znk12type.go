@@ -395,7 +395,7 @@ func F__ZNK12Type_handler22print_item_value_csstrEP3THDP4ItemP6String(m *base.Mo
 									return int32(0)
 								}
 							} else {
-								v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912735), int32(10))
+								v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912717), int32(10))
 								mBase = m.M
 								v76 = m.ExcPending
 								if v76 != 0 {
@@ -673,7 +673,7 @@ func F__ZNK12Type_handler22print_item_value_csstrEP3THDP4ItemP6String(m *base.Mo
 								return int32(0)
 							}
 						} else {
-							v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912735), int32(10))
+							v75 = F__ZN6String6appendEPKcm(m, v10+int32(4), int32(8912717), int32(10))
 							mBase = m.M
 							v76 = m.ExcPending
 							if v76 != 0 {

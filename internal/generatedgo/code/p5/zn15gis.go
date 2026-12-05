@@ -344,9 +344,9 @@ L12:
 L13:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = v61
-	v67 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8674282, 0, 2))))
+	v67 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, 8674264, 0, 2))))
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v61)), 24, 2))) = uint16(v67)
-	v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674274, 0, 8)))
+	v70 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 8674256, 0, 8)))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v61))+16)) = v70
 	v73 = int32(0)
 	base.Simd_p_fx763(m, v61)

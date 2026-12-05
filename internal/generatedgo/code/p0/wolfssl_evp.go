@@ -526,92 +526,92 @@ func F_wolfSSL_EVP_CIPHER_flags(m *base.Module, l0 int32) int32 {
 		if l0 == int32(0) {
 			v98 = int32(0)
 		} else {
-			v9 = F_strcmp(m, l0, int32(15929477))
+			v9 = F_strcmp(m, l0, int32(15929493))
 			mBase = m.M
 			if v9 == int32(0) {
 				v98 = int32(10)
 			} else {
-				v14 = F_strcmp(m, l0, int32(15929485))
+				v14 = F_strcmp(m, l0, int32(15929501))
 				mBase = m.M
 				if v14 == int32(0) {
 					v98 = int32(12)
 				} else {
-					v19 = F_strcmp(m, l0, int32(15921872))
+					v19 = F_strcmp(m, l0, int32(15921888))
 					mBase = m.M
 					if v19 == int32(0) {
 						v98 = int32(11)
 					} else {
-						v24 = F_strcmp(m, l0, int32(15921880))
+						v24 = F_strcmp(m, l0, int32(15921896))
 						mBase = m.M
 						if v24 == int32(0) {
 							v98 = int32(13)
 						} else {
-							v29 = F_strcmp(m, l0, int32(15929441))
+							v29 = F_strcmp(m, l0, int32(15929457))
 							mBase = m.M
 							if v29 == int32(0) {
 								v98 = int32(1)
 							} else {
-								v34 = F_strcmp(m, l0, int32(15929453))
+								v34 = F_strcmp(m, l0, int32(15929469))
 								mBase = m.M
 								if v34 == int32(0) {
 									v98 = int32(2)
 								} else {
-									v39 = F_strcmp(m, l0, int32(15929465))
+									v39 = F_strcmp(m, l0, int32(15929481))
 									mBase = m.M
 									if v39 == int32(0) {
 										v98 = int32(3)
 									} else {
-										v44 = F_strcmp(m, l0, int32(15921893))
+										v44 = F_strcmp(m, l0, int32(15921909))
 										mBase = m.M
 										if v44 == int32(0) {
 											v98 = int32(21)
 										} else {
-											v49 = F_strcmp(m, l0, int32(15921905))
+											v49 = F_strcmp(m, l0, int32(15921921))
 											mBase = m.M
 											if v49 == int32(0) {
 												v98 = int32(22)
 											} else {
-												v54 = F_strcmp(m, l0, int32(15921917))
+												v54 = F_strcmp(m, l0, int32(15921933))
 												mBase = m.M
 												if v54 == int32(0) {
 													v98 = int32(23)
 												} else {
-													v59 = F_strcmp(m, l0, int32(15921929))
+													v59 = F_strcmp(m, l0, int32(15921945))
 													mBase = m.M
 													if v59 == int32(0) {
 														v98 = int32(4)
 													} else {
-														v64 = F_strcmp(m, l0, int32(15921941))
+														v64 = F_strcmp(m, l0, int32(15921957))
 														mBase = m.M
 														if v64 == int32(0) {
 															v98 = int32(5)
 														} else {
-															v69 = F_strcmp(m, l0, int32(15921953))
+															v69 = F_strcmp(m, l0, int32(15921969))
 															mBase = m.M
 															if v69 == int32(0) {
 																v98 = int32(6)
 															} else {
-																v74 = F_strcmp(m, l0, int32(15921965))
+																v74 = F_strcmp(m, l0, int32(15921981))
 																mBase = m.M
 																if v74 == int32(0) {
 																	v98 = int32(7)
 																} else {
-																	v79 = F_strcmp(m, l0, int32(15921977))
+																	v79 = F_strcmp(m, l0, int32(15921993))
 																	mBase = m.M
 																	if v79 == int32(0) {
 																		v98 = int32(8)
 																	} else {
-																		v84 = F_strcmp(m, l0, int32(15921989))
+																		v84 = F_strcmp(m, l0, int32(15922005))
 																		mBase = m.M
 																		if v84 == int32(0) {
 																			v98 = int32(9)
 																		} else {
-																			v89 = F_strcmp(m, l0, int32(15922016))
+																			v89 = F_strcmp(m, l0, int32(15922032))
 																			mBase = m.M
 																			if v89 == int32(0) {
 																				v98 = int32(38)
 																			} else {
-																				v96 = F_strcmp(m, l0, int32(15922034))
+																				v96 = F_strcmp(m, l0, int32(15922050))
 																				mBase = m.M
 																				if v96 != 0 {
 																					v97 = int32(0)
@@ -641,7 +641,7 @@ func F_wolfSSL_EVP_CIPHER_flags(m *base.Module, l0 int32) int32 {
 		if base.Ui32(int32(37)) < base.Ui32(v100) {
 			v107 = v2
 		} else {
-			v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100+int32(15930256))), 0, 1))))
+			v105 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v100+int32(15930272))), 0, 1))))
 			v107 = v105
 		}
 	}
@@ -1817,11 +1817,11 @@ func F_wolfSSL_EVP_PKEY_up_ref(m *base.Module, l0 int32) int32 {
 	}
 }
 func F_wolfSSL_EVP_aes_128_cbc(m *base.Module) int32 {
-	return int32(15929441)
+	return int32(15929457)
 }
 func F_wolfSSL_EVP_sha512_2(m *base.Module) int32 {
 	var v2 int32
 	_ = v2
-	v2 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814979))
+	v2 = F_wolfSSL_EVP_get_digestbyname(m, int32(8814961))
 	return v2
 }

@@ -739,7 +739,7 @@ L25:
 	v157 = base.I32_div_s(v155, v156)
 	v158 = int32(-36)
 	v160 = int32(2)
-	v163 = int32(16037232)
+	v163 = int32(16037248)
 	v165 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v157*v158+v155<<(uint(v160)%32)+v163)), 0, 4)))
 	v167 = base.I32_div_u_s(v143, v156)
 	v179 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v167*v158+v143<<(uint(v160)%32)+v163)), 0, 4)))

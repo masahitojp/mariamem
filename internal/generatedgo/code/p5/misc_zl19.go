@@ -2134,7 +2134,7 @@ L139:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+8)) = v651
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26))+4)) = v620
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v26)))) = v655
-	F__Z15sql_print_errorPKcz(m, int32(8830738), v26)
+	F__Z15sql_print_errorPKcz(m, int32(8830720), v26)
 	mBase = m.M
 	v661 = m.ExcPending
 	if v661 != 0 {
@@ -2820,7 +2820,7 @@ func F__ZL19fts_init_get_doc_idPvS_(m *base.Module, l0 int32, l1 int32) int32 {
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8725701), int32(8702712), int32(5273))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8725683), int32(8702694), int32(5273))
 	mBase = m.M
 	v148 = m.ExcPending
 	if v148 != 0 {
@@ -3343,7 +3343,7 @@ L14:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v16
 	v89 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27614412, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v89
-	v95 = F_snprintf(m, v12+int32(752), int32(4000), int32(8708725), v12)
+	v95 = F_snprintf(m, v12+int32(752), int32(4000), int32(8708707), v12)
 	mBase = m.M
 	v96 = m.ExcPending
 	if v96 != 0 {
@@ -3430,7 +3430,7 @@ L23:
 	}
 L24:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477218), int32(8704502), int32(1837))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8477218), int32(8704484), int32(1837))
 	mBase = m.M
 	v144 = m.ExcPending
 	if v144 != 0 {
@@ -6154,7 +6154,7 @@ L160:
 	v643 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = v640
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = v643
-	F__Z15sql_print_errorPKcz(m, int32(8841443), v15)
+	F__Z15sql_print_errorPKcz(m, int32(8841425), v15)
 	mBase = m.M
 	v648 = m.ExcPending
 	if v648 != 0 {
@@ -8261,8 +8261,8 @@ L183:
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v842)), 436, 2))) = uint16(v915)
 	base.Simd_p_v128_store(m, v842, int32(420), v923, v923__h)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v842)), 440, 4))) = int32(-1)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v842))+128)) = int32(16230468)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v842)))) = int32(16229556)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v842))+128)) = int32(16230484)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v842)))) = int32(16229572)
 	v1036 = v842
 	goto L163
 L184:
@@ -8336,8 +8336,8 @@ L187:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v941)), 416, 4))) = v1016
 	*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v941)), 436, 2))) = uint16(v1014)
 	base.Simd_p_v128_store(m, v941, int32(420), v1022, v1022__h)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v941))+128)) = int32(16231428)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v941)))) = int32(16230516)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v941))+128)) = int32(16231444)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v941)))) = int32(16230532)
 	v1036 = v941
 	goto L163
 L188:

@@ -455,7 +455,7 @@ L33:
 	v93 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v92)), 96, 4))) = v93
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92))+80)) = v93
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92)))) = int32(16279172)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v92)))) = int32(16279188)
 	v99 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v92))+68)))
 	v101 = v99 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v92))+68)) = uint16(v101)
@@ -860,7 +860,7 @@ func F__ZN22Create_func_convert_tz12create_3_argEP3THDP4ItemS3_S3_(m *base.Modul
 			v22 = int32(0)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v21)), 96, 4))) = v22
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21))+80)) = v22
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16279172)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v21)))) = int32(16279188)
 			v28 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v21))+68)))
 			v30 = v28 & int32(65531)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v21))+68)) = uint16(v30)

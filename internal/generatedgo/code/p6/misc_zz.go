@@ -72,7 +72,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 	v19 = F_internal_str2dec(m, l1, l0, v8+int32(12))
 	mBase = m.M
 	if v19&int32(31) != 0 {
-		v24 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8953159), int32(8763149))
+		v24 = F__Z25decimal_operation_resultsiPKcS0_(m, v19, int32(8953178), int32(8763131))
 		mBase = m.M
 		v25 = m.ExcPending
 		if v25 != 0 {
@@ -90,7 +90,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 				v47 = base.I32_div_u_s(v30, v46)
 				v50 = v30 - v47*v46
 				if v50&int32(65535) != 0 {
-					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+					v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 4))) = v57 - int32(1)
 					v63 = v41 + int32(4)
 				} else {
@@ -172,7 +172,7 @@ func F__ZZN16Master_info_file22Heartbeat_period_value12from_decimalERjRK12st_dec
 			v47 = base.I32_div_u_s(v30, v46)
 			v50 = v30 - v47*v46
 			if v50&int32(65535) != 0 {
-				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+				v57 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 0, 4))) = v57 - int32(1)
 				v63 = v41 + int32(4)
 			} else {

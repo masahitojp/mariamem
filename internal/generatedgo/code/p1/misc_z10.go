@@ -192,7 +192,7 @@ L5:
 	}
 L6:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825743), int32(8702624), int32(233))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8825725), int32(8702606), int32(233))
 	mBase = m.M
 	v209 = m.ExcPending
 	if v209 != 0 {
@@ -1070,14 +1070,14 @@ func F__Z10tc_recordsv(m *base.Module) int32 {
 			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27751908, 0, 4)))
 			v16 = F___pthread_mutex_lock(m, v14+v9)
 			mBase = m.M
-			v18 = *(*int32)(unsafe.Add(mBase, _consts[319]))
+			v18 = *(*int32)(unsafe.Add(mBase, _consts[320]))
 			v19 = v18 + v9
 			v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19+int32(36))), 0, 4)))
 			v23 = F___pthread_mutex_unlock(m, v19)
 			mBase = m.M
 			v26 = v8 + v22
 			v28 = v10 + int32(1)
-			v30 = *(*int32)(unsafe.Add(mBase, _consts[1601]))
+			v30 = *(*int32)(unsafe.Add(mBase, _consts[1602]))
 			if base.Ui32(v28) < base.Ui32(v30) {
 				v8 = v26
 				v9 = v9 - int32(-64)
@@ -1195,7 +1195,7 @@ func F__Z10wrap_identP3THDPP4Item(m *base.Module, l0 int32, l1 int32) {
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v33
 				v35 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+12))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = v35
-				v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[245])))
+				v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[246])))
 				v39 = v37
 			}
 		}

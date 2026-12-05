@@ -319,7 +319,7 @@ func F__ZNSt3__217__libcpp_sscanf_lEPKcP15__locale_structS1_z(m *base.Module, l0
 		v24 = v21
 	}
 	v26 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12))
-	v27 = F_vsscanf(m, l0, int32(8541495), v26)
+	v27 = F_vsscanf(m, l0, int32(8541477), v26)
 	mBase = m.M
 	v30 = m.ExcPending
 	if v30 != 0 {

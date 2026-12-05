@@ -1369,7 +1369,7 @@ L9:
 L10:
 	;
 	v150 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 18549364, 0, 8)))
-	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[239]))) = base.I64_rotl(v150, int64(32))
+	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[240]))) = base.I64_rotl(v150, int64(32))
 	v154 = int32(0)
 	if l0 == v154 {
 		goto L44
@@ -1464,7 +1464,7 @@ L23:
 	v94 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v89))))
 	v95 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 344, 4)))
 	v96 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v94)), 352, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = int32(8782262)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8)) = int32(8782244)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = v96
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v95
 	F_my_error(m, int32(1347), int32(0), v11)
@@ -1611,8 +1611,8 @@ L45:
 L46:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v161)), 7168, 4))) = int32(0)
-	v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v161))+uint64(_consts[239])))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v161))+uint64(_consts[239]))) = v154
+	v164 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v161))+uint64(_consts[240])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v161))+uint64(_consts[240]))) = v154
 	goto L43
 }
 func F__Z11update_hashP14user_var_entrybPvmPK12Type_handlerPK15charset_info_st(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {

@@ -792,7 +792,7 @@ func F__ZL16yy_create_bufferP8_IO_FILEi(m *base.Module, l0 int32) int32 {
 					}
 					F_dlfree(m, v7)
 					mBase = m.M
-					F__ZL14yy_fatal_errorPKc(m, int32(8894680))
+					F__ZL14yy_fatal_errorPKc(m, int32(8894662))
 					mBase = m.M
 					v88 = m.ExcPending
 					if v88 != 0 {
@@ -852,7 +852,7 @@ func F__ZL16yy_create_bufferP8_IO_FILEi(m *base.Module, l0 int32) int32 {
 				}
 			}
 		} else {
-			F__ZL14yy_fatal_errorPKc(m, int32(8894680))
+			F__ZL14yy_fatal_errorPKc(m, int32(8894662))
 			mBase = m.M
 			v73 = m.ExcPending
 			if v73 != 0 {

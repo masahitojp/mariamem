@@ -1187,7 +1187,7 @@ func F__Z27row_mysql_read_true_varcharPmPKhm(m *base.Module, l0 int32, l1 int32,
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = v15
 		return l1 + l2
 	default:
-		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820553), int32(8704083), int32(154))
+		F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8820535), int32(8704065), int32(154))
 		mBase = m.M
 		v13 = m.ExcPending
 		if v13 != 0 {
@@ -1580,7 +1580,7 @@ L24:
 	;
 	v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 224, 4)))
 	v73 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 8, 4)))
-	v74 = int32(8953159)
+	v74 = int32(8953178)
 	v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v72)), 28, 4)))
 	if int32(0) <= v76 {
 		goto L27

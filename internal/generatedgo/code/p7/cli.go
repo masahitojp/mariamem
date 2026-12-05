@@ -747,7 +747,7 @@ L65:
 	goto L66
 L66:
 	;
-	v303 = F_my_net_write(m, l0, int32(8953159), int32(0))
+	v303 = F_my_net_write(m, l0, int32(8953178), int32(0))
 	mBase = m.M
 	v304 = m.ExcPending
 	if v304 != 0 {
@@ -757,7 +757,7 @@ L66:
 	}
 L67:
 	;
-	v246 = F_my_net_write(m, l0, int32(8953159), int32(0))
+	v246 = F_my_net_write(m, l0, int32(8953178), int32(0))
 	mBase = m.M
 	v247 = m.ExcPending
 	if v247 != 0 {

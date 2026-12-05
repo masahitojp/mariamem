@@ -155,7 +155,7 @@ L7:
 	return int32(0)
 L8:
 	;
-	v31 = F__ZN6String6appendEPKcm(m, l1, int32(8930938), int32(2))
+	v31 = F__ZN6String6appendEPKcm(m, l1, int32(8930920), int32(2))
 	mBase = m.M
 	v32 = m.ExcPending
 	if v32 != 0 {
@@ -1017,7 +1017,7 @@ L22:
 	}
 L23:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8632319), int32(8702357), int32(2736))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8632301), int32(8702339), int32(2736))
 	mBase = m.M
 	v689 = m.ExcPending
 	if v689 != 0 {
@@ -1027,7 +1027,7 @@ L23:
 	}
 L24:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8676013), int32(8574850), int32(130))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8675995), int32(8574832), int32(130))
 	mBase = m.M
 	v684 = m.ExcPending
 	if v684 != 0 {
@@ -1622,7 +1622,7 @@ L113:
 	goto L21
 L114:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8702357), int32(2765))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8702339), int32(2765))
 	mBase = m.M
 	v676 = m.ExcPending
 	if v676 != 0 {
@@ -2467,7 +2467,7 @@ L242:
 	goto L241
 L243:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 140, 4))) = int32(8845705)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 140, 4))) = int32(8845687)
 	goto L244
 L244:
 	;
@@ -2778,7 +2778,7 @@ L26:
 L27:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 0, 4))) = v8 + int32(528)
-	F__Z17sql_print_warningPKcz(m, int32(8949346), v8)
+	F__Z17sql_print_warningPKcz(m, int32(8949365), v8)
 	mBase = m.M
 	v92 = m.ExcPending
 	if v92 != 0 {
@@ -2843,9 +2843,9 @@ func F__ZL21option_error_reporter8loglevelPKcz(m *base.Module, l0 int32, l1 int3
 			} else {
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = int32(2000)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+4)) = int32(27459136)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8742351)
-				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-				v33 = F_fprintf(m, v31, int32(8939610), v7)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(8742333)
+				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+				v33 = F_fprintf(m, v31, int32(8939629), v7)
 				mBase = m.M
 				v34 = m.ExcPending
 				if v34 != 0 {

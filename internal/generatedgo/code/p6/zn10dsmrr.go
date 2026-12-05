@@ -530,7 +530,7 @@ func F__ZN10DsMrr_impl10dsmrr_initEP7handlerP15st_range_seq_ifPvjjP17st_handler_
 	m.G0 = v22
 	v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 	v25 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 32, 4)))
-	v26 = int32(15078)
+	v26 = int32(15079)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 336, 4))) = v26
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+188)) = uint8(v8)
 	v33 = base.B2i32(l5&int32(4) == v8)
@@ -1001,8 +1001,8 @@ L53:
 	}
 L54:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+332)) = int32(15079)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+336)) = int32(15080)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+332)) = int32(15080)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+336)) = int32(15081)
 	goto L21
 L55:
 	;
@@ -1632,15 +1632,15 @@ func F__ZN10DsMrr_impl18dsmrr_explain_infoEjPcm(m *base.Module, l0 int32, l1 int
 	} else {
 		v8 = int32(1536)
 		if l0&v8 == v8 {
-			v20 = int32(8570444)
+			v20 = int32(8570426)
 		} else {
 			if l0&int32(512) != 0 {
-				v20 = int32(8570427)
+				v20 = int32(8570409)
 			} else {
 				if l0&int32(1024) != 0 {
-					v19 = int32(8570456)
+					v19 = int32(8570438)
 				} else {
-					v19 = int32(8953159)
+					v19 = int32(8953178)
 				}
 				v20 = v19
 			}

@@ -62,7 +62,7 @@ func F__Z19alter_stats_rebuildP12dict_table_tP5trx_tb(m *base.Module, l0 int32, 
 				} else {
 					if l2 != 0 {
 						v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
-						v27 = F_strstr(m, v25, int32(8573973))
+						v27 = F_strstr(m, v25, int32(8573955))
 						mBase = m.M
 						if v27 == int32(0) {
 							m.G0 = v8 + int32(16)
@@ -204,7 +204,7 @@ func F__Z19alter_stats_rebuildP12dict_table_tP5trx_tb(m *base.Module, l0 int32, 
 		} else {
 			if l2 != 0 {
 				v25 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
-				v27 = F_strstr(m, v25, int32(8573973))
+				v27 = F_strstr(m, v25, int32(8573955))
 				mBase = m.M
 				if v27 == int32(0) {
 					m.G0 = v8 + int32(16)
@@ -5266,7 +5266,7 @@ func F__Z19fix_delay_key_writeP7sys_varP3THD13enum_var_type(m *base.Module, l0 i
 	case 0:
 		v9 = int32(27397956)
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397956, 0, 4)))
-		*(*int32)(unsafe.Add(mBase, _consts[980])) = v11 & int32(-9)
+		*(*int32)(unsafe.Add(mBase, _consts[981])) = v11 & int32(-9)
 		v16 = int32(0)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999641, 0, 1))) = uint8(v16)
 		v37 = int32(0)
@@ -5275,14 +5275,14 @@ func F__Z19fix_delay_key_writeP7sys_varP3THD13enum_var_type(m *base.Module, l0 i
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999641, 0, 1))) = uint8(v19)
 		v21 = int32(27397956)
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397956, 0, 4)))
-		*(*int32)(unsafe.Add(mBase, _consts[980])) = v23 & int32(-9)
+		*(*int32)(unsafe.Add(mBase, _consts[981])) = v23 & int32(-9)
 		v37 = int32(1)
 	case 2:
 		v28 = int32(1)
 		*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999641, 0, 1))) = uint8(v28)
 		v30 = int32(27397956)
 		v32 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27397956, 0, 4)))
-		*(*int32)(unsafe.Add(mBase, _consts[980])) = v32 | int32(8)
+		*(*int32)(unsafe.Add(mBase, _consts[981])) = v32 | int32(8)
 		v37 = int32(1)
 	default:
 		v8 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 18999641, 0, 1))))
@@ -5665,7 +5665,7 @@ L13:
 	}
 L14:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8672387), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8672369), int32(0))
 	mBase = m.M
 	v169 = m.ExcPending
 	if v169 != 0 {
@@ -5699,7 +5699,7 @@ L17:
 	}
 L18:
 	;
-	v88 = *(*int32)(unsafe.Add(mBase, _consts[1110]))
+	v88 = *(*int32)(unsafe.Add(mBase, _consts[1111]))
 	v89 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 192, 1))))
 	if v89&int32(16) == int32(0) {
 		goto L19
@@ -5849,7 +5849,7 @@ L42:
 	goto L39
 L43:
 	;
-	F__Z15sql_print_errorPKcz(m, int32(8534233), int32(0))
+	F__Z15sql_print_errorPKcz(m, int32(8534215), int32(0))
 	mBase = m.M
 	v158 = m.ExcPending
 	if v158 != 0 {
@@ -5932,14 +5932,14 @@ func F__Z19make_tmp_table_nameP3THDP19st_mysql_lex_stringPKc(m *base.Module, l0 
 	v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))))
 	v15 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 10332, 4)))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[927]))) = v15 + int32(1)
-	v19 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[678])))
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[928]))) = v15 + int32(1)
+	v19 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[679])))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(24))), 0, 4))) = v15
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11+int32(16))), 0, 8))) = v19
 	v27 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398368, 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 8, 4))) = v27
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = l2
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8573974)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = int32(8573956)
 	v33 = F_my_snprintf(m, v14, v13, int32(8421948), v11)
 	mBase = m.M
 	v34 = m.ExcPending
@@ -6704,7 +6704,7 @@ L7:
 	goto L8
 L8:
 	;
-	F_my_qsort(m, v14, int32(0), int32(4), int32(10913))
+	F_my_qsort(m, v14, int32(0), int32(4), int32(10914))
 	mBase = m.M
 	v182 = m.ExcPending
 	if v182 != 0 {
@@ -6765,7 +6765,7 @@ L16:
 L17:
 	;
 	v122 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+8))
-	F_my_qsort(m, v14, v122, int32(4), int32(10913))
+	F_my_qsort(m, v14, v122, int32(4), int32(10914))
 	mBase = m.M
 	v126 = m.ExcPending
 	if v126 != 0 {

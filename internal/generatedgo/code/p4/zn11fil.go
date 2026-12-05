@@ -495,7 +495,7 @@ L30:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+36)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+32)) = v14
-	F__Z15sql_print_errorPKcz(m, int32(8831590), v11+int32(32))
+	F__Z15sql_print_errorPKcz(m, int32(8831572), v11+int32(32))
 	mBase = m.M
 	v99 = m.ExcPending
 	if v99 != 0 {
@@ -613,7 +613,7 @@ L43:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+16)) = v14
-	F__Z15sql_print_errorPKcz(m, int32(8831665), v11+int32(16))
+	F__Z15sql_print_errorPKcz(m, int32(8831647), v11+int32(16))
 	mBase = m.M
 	v143 = m.ExcPending
 	if v143 != 0 {
@@ -647,7 +647,7 @@ L48:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+4)) = l1
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11)))) = v14
-	F__Z15sql_print_errorPKcz(m, int32(8832974), v11)
+	F__Z15sql_print_errorPKcz(m, int32(8832956), v11)
 	mBase = m.M
 	v161 = m.ExcPending
 	if v161 != 0 {

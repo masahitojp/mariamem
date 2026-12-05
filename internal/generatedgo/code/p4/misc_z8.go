@@ -892,7 +892,7 @@ L24:
 	}
 L25:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8920597)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8920579)
 	v49 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v43, v16+int32(156))
 	mBase = m.M
 	v50 = m.ExcPending
@@ -1740,7 +1740,7 @@ L169:
 	goto L159
 L170:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8920328)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 156, 4))) = int32(8920310)
 	v563 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v557, v16+int32(156))
 	mBase = m.M
 	v564 = m.ExcPending
@@ -1955,7 +1955,7 @@ func F__Z8eval_cmpP11func_node_t(m *base.Module, l0 int32) int32 {
 	} else {
 		v60 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14+int32(112))), 0, 4)))
 		if v60 == int32(0) {
-			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8815269), int32(8704335), int32(137))
+			F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8815251), int32(8704317), int32(137))
 			mBase = m.M
 			v144 = m.ExcPending
 			if v144 != 0 {
@@ -2022,7 +2022,7 @@ func F__Z8eval_cmpP11func_node_t(m *base.Module, l0 int32) int32 {
 					return int32(0)
 				} else {
 					if v82 == int32(0) {
-						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8502186), int32(8594962), int32(262))
+						F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8502186), int32(8594944), int32(262))
 						mBase = m.M
 						v149 = m.ExcPending
 						if v149 != 0 {
@@ -2077,7 +2077,7 @@ func F__Z8eval_cmpP11func_node_t(m *base.Module, l0 int32) int32 {
 					}
 				}
 			default:
-				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704335), int32(155))
+				F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(0), int32(8704317), int32(155))
 				mBase = m.M
 				v100 = m.ExcPending
 				if v100 != 0 {
@@ -6268,7 +6268,7 @@ L310:
 	goto L142
 L311:
 	;
-	v2009 = F_open_cached_file(m, v43+int32(296), v2005, int32(8718604), int32(65536), int32(2097168))
+	v2009 = F_open_cached_file(m, v43+int32(296), v2005, int32(8718586), int32(65536), int32(2097168))
 	mBase = m.M
 	v2010 = m.ExcPending
 	if v2010 != 0 {
@@ -8117,7 +8117,7 @@ L559:
 	}
 L560:
 	;
-	v3297 = F_open_cached_file(m, v795, v3293, int32(8718604), int32(65536), int32(2097168))
+	v3297 = F_open_cached_file(m, v795, v3293, int32(8718586), int32(65536), int32(2097168))
 	mBase = m.M
 	v3298 = m.ExcPending
 	if v3298 != 0 {
@@ -8678,7 +8678,7 @@ L641:
 	;
 	v3569 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[379])))
 	if v3569 == int32(6) {
-		v3575 = int32(8792753)
+		v3575 = int32(8792735)
 		goto L638
 	} else {
 		goto L642

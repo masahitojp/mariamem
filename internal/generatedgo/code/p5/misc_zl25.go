@@ -172,7 +172,7 @@ func F__ZL25dict_foreign_error_reportP8_IO_FILEP14dict_foreign_tPKc(m *base.Modu
 			return
 		} else {
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 0, 4))) = v20
-			v31 = F_fprintf(m, l0, int32(8946979), v23)
+			v31 = F_fprintf(m, l0, int32(8946998), v23)
 			mBase = m.M
 			v32 = m.ExcPending
 			if v32 != 0 {
@@ -239,7 +239,7 @@ func F__ZL25dict_foreign_error_reportP8_IO_FILEP14dict_foreign_tPKc(m *base.Modu
 					}
 					return
 				} else {
-					v41 = F_fwrite(m, int32(8946907), int32(13), int32(1), l0)
+					v41 = F_fwrite(m, int32(8946926), int32(13), int32(1), l0)
 					mBase = m.M
 					v42 = m.ExcPending
 					if v42 != 0 {
@@ -388,7 +388,7 @@ func F__ZL25dict_foreign_error_reportP8_IO_FILEP14dict_foreign_tPKc(m *base.Modu
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v66
 										v69 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18756540, 0, 4)))
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+4)) = v69
-										v72 = F_fprintf(m, l0, int32(8936315), v12)
+										v72 = F_fprintf(m, l0, int32(8936334), v12)
 										mBase = m.M
 										v73 = m.ExcPending
 										if v73 != 0 {
@@ -782,7 +782,7 @@ L2:
 	;
 	v22 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 36, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 16, 4))) = v22
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682909), v16+int32(16))
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l0, int32(1), int32(1012), int32(8682891), v16+int32(16))
 	mBase = m.M
 	v32 = m.ExcPending
 	if v32 != 0 {
@@ -3478,7 +3478,7 @@ L4:
 L5:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l2))+16)) = int32(0)
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8707559), int32(8704550), int32(2831))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8707541), int32(8704532), int32(2831))
 	mBase = m.M
 	v61 = m.ExcPending
 	if v61 != 0 {
@@ -3630,7 +3630,7 @@ L23:
 	}
 L24:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814674), int32(8704550), int32(635))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814656), int32(8704532), int32(635))
 	mBase = m.M
 	v118 = m.ExcPending
 	if v118 != 0 {
@@ -3652,7 +3652,7 @@ L26:
 	goto L27
 L27:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814724), int32(8704550), int32(633))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8814706), int32(8704532), int32(633))
 	mBase = m.M
 	v113 = m.ExcPending
 	if v113 != 0 {
@@ -4021,7 +4021,7 @@ L76:
 	goto L77
 L77:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8519490), int32(8704550), int32(378))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8519490), int32(8704532), int32(378))
 	mBase = m.M
 	v516 = m.ExcPending
 	if v516 != 0 {
@@ -4483,7 +4483,7 @@ L139:
 	goto L136
 L140:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8487119), int32(8704550), int32(442))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8487119), int32(8704532), int32(442))
 	mBase = m.M
 	v1250 = m.ExcPending
 	if v1250 != 0 {
@@ -4493,7 +4493,7 @@ L140:
 	}
 L141:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8519490), int32(8704550), int32(437))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8519490), int32(8704532), int32(437))
 	mBase = m.M
 	v1245 = m.ExcPending
 	if v1245 != 0 {

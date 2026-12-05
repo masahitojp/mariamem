@@ -56,7 +56,7 @@ func F__ZNSt3__212ctype_bynameIcED1Ev(m *base.Module, l0 int32) int32 {
 	_ = v45
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(16503336)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4)))
-	if base.B2i32(v6 != int32(0))&base.B2i32(v6 != int32(8962632))&base.B2i32(v6 != int32(8962656))&base.B2i32(v6 != int32(27464304))&base.B2i32(v6 != int32(27464328)) != 0 {
+	if base.B2i32(v6 != int32(0))&base.B2i32(v6 != int32(8962648))&base.B2i32(v6 != int32(8962672))&base.B2i32(v6 != int32(27464304))&base.B2i32(v6 != int32(27464328)) != 0 {
 		F_dlfree(m, v6)
 		mBase = m.M
 	} else {
@@ -185,7 +185,7 @@ func F__ZNSt3__212ctype_bynameIwEC2EPKcm(m *base.Module, l0 int32, l1 int32, l2 
 				}
 				return int32(0)
 			} else {
-				F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_(m, v7+int32(20), int32(8920067), v19)
+				F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_(m, v7+int32(20), int32(8920049), v19)
 				mBase = m.M
 				v25 = m.ExcPending
 				if v25 != 0 {

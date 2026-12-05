@@ -325,19 +325,19 @@ func F__ZL4initPv(m *base.Module, l0 int32) int32 {
 	_ = v12
 	var v16 int32
 	_ = v16
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = int32(12847)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276)) = int32(12848)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12849)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12850)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 284, 4))) = int32(12848)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+276)) = int32(12849)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12850)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12851)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27749832, 0, 4))) = l0
-	v12 = int32(12851)
+	v12 = int32(12852)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = v12
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = v12
-	v16 = int32(12852)
+	v16 = int32(12853)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = v16
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = v16
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+260)) = int32(12853)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+260)) = int32(12854)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v16
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152)) = int32(12854)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+152)) = int32(12855)
 	return int32(0)
 }

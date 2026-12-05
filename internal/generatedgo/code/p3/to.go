@@ -105,7 +105,7 @@ func F_ToTraditionalInline(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 			v36 = int32(1)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v16))+84)) = uint8(v36)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+68)) = v16 + int32(31)
-			v48 = F_GetASN_Items(m, int32(15940496), v28, int32(9), v36, l0, v16+int32(24), l2)
+			v48 = F_GetASN_Items(m, int32(15940512), v28, int32(9), v36, l0, v16+int32(24), l2)
 			mBase = m.M
 			v51 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v16))+31)))
 			if base.Ui32(v36) < base.Ui32(v51) {

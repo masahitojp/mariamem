@@ -1003,7 +1003,7 @@ L116:
 	}
 L117:
 	;
-	v429 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v418+int32(15921604))), 0, 1))))
+	v429 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v418+int32(15921620))), 0, 1))))
 	v430 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+396))
 	if v429 != v430&int32(-4) {
 		v483 = v260
@@ -1146,7 +1146,7 @@ L136:
 	v581 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+144))
 	v582 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+508)))
 	base.Simd_p_fx28(m, v578, v570)
-	v611 = F_wc_PRF_TLS(m, v570, (v572+(v573+v574))<<(uint(int32(1))%32), v578+int32(165), int32(48), int32(15921696), int32(13), v570+v576, int32(64), v579, v582, v581, v580)
+	v611 = F_wc_PRF_TLS(m, v570, (v572+(v573+v574))<<(uint(int32(1))%32), v578+int32(165), int32(48), int32(15921712), int32(13), v570+v576, int32(64), v579, v582, v581, v580)
 	mBase = m.M
 	if v611 == v559 {
 		goto L140

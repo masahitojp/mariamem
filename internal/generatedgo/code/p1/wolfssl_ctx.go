@@ -1741,7 +1741,7 @@ func F_wolfSSL_CTX_check_private_key(m *base.Module, l0 int32) int32 {
 	m.G0 = v7
 	if l0 == int32(0) {
 		v80 = int32(0)
-		F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706933), v80)
+		F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706915), v80)
 		mBase = m.M
 		v87 = m.ExcPending
 		if v87 != 0 {
@@ -1755,7 +1755,7 @@ func F_wolfSSL_CTX_check_private_key(m *base.Module, l0 int32) int32 {
 		v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 88, 4)))
 		if v11 == int32(0) {
 			v80 = int32(0)
-			F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706933), v80)
+			F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706915), v80)
 			mBase = m.M
 			v87 = m.ExcPending
 			if v87 != 0 {
@@ -1769,7 +1769,7 @@ func F_wolfSSL_CTX_check_private_key(m *base.Module, l0 int32) int32 {
 			v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+52))
 			if v14 == int32(0) {
 				v80 = int32(0)
-				F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706933), v80)
+				F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706915), v80)
 				mBase = m.M
 				v87 = m.ExcPending
 				if v87 != 0 {
@@ -1827,7 +1827,7 @@ func F_wolfSSL_CTX_check_private_key(m *base.Module, l0 int32) int32 {
 							return int32(0)
 						} else {
 							v80 = int32(0)
-							F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706933), v80)
+							F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706915), v80)
 							mBase = m.M
 							v87 = m.ExcPending
 							if v87 != 0 {
@@ -1859,7 +1859,7 @@ func F_wolfSSL_CTX_check_private_key(m *base.Module, l0 int32) int32 {
 									return v88
 								} else {
 									v80 = int32(0)
-									F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706933), v80)
+									F_WOLFSSL_ERROR_LINE(m, int32(-166), int32(8415983), int32(429), int32(8706915), v80)
 									mBase = m.M
 									v87 = m.ExcPending
 									if v87 != 0 {
@@ -2236,7 +2236,7 @@ L12:
 	v49 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 1, 1))))
 	v50 = F_GetCipherNameInternal(m, v48, v49)
 	mBase = m.M
-	v53 = F_strcmp(m, v50, int32(8632405))
+	v53 = F_strcmp(m, v50, int32(8632387))
 	mBase = m.M
 	if v53 == v46 {
 		goto L15
@@ -2414,7 +2414,7 @@ L38:
 	goto L30
 L39:
 	;
-	v124 = F_strstr(m, v50, int32(8799195))
+	v124 = F_strstr(m, v50, int32(8799177))
 	mBase = m.M
 	if v124 == int32(0) {
 		goto L38

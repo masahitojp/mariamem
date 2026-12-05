@@ -242,7 +242,7 @@ func F__ZN10Field_blob7val_intEv(m *base.Module, l0 int32) int64 {
 			v67 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20))
 			v70 = base.B2i32(v16 == v65) | base.B2i32(v67 != int32(0))
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v11))+24)) = uint8(v70)
-			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744448), v31, v16, v46)
+			F__ZNK12Value_source26Converter_string_to_number25check_edom_and_truncationEP3THDNS_11Warn_filterEPKcPK15charset_info_stS5_m(m, v11+int32(16), v26, v11+int32(14), int32(8744430), v31, v16, v46)
 			mBase = m.M
 			v78 = m.ExcPending
 			if v78 != 0 {
@@ -330,7 +330,7 @@ func F__ZN10Field_long4sendEP8Protocol(m *base.Module, l0 int32, l1 int32) int32
 				return v30
 			}
 		} else {
-			v12 = F___dynamic_cast(m, l1, int32(16009956), int32(16010112), int32(0))
+			v12 = F___dynamic_cast(m, l1, int32(16009972), int32(16010128), int32(0))
 			mBase = m.M
 			v15 = m.ExcPending
 			if v15 != 0 {
@@ -520,8 +520,8 @@ func F__ZN10Field_real20get_equal_const_itemEP3THDRKN12Value_source7ContextEP4It
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+12)) = int32(18522012)
 									*(*float64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 88, 8))) = v33
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+84)) = int32(0)
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+80)) = int32(16271500)
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = int32(16270624)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+80)) = int32(16271516)
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v50)))) = int32(16270640)
 									*(*uint16)(unsafe.Add(mBase, uint64(uint32(v50))+8)) = uint16(v49)
 									v65 = v50
 									return v65
@@ -910,7 +910,7 @@ L11:
 L12:
 	;
 	*(*float64)(unsafe.Add(mBase, uint64(uint32(v12)))) = v17
-	v45 = F_snprintf(m, v12+int32(48), int32(766), int32(8608971), v12)
+	v45 = F_snprintf(m, v12+int32(48), int32(766), int32(8608953), v12)
 	mBase = m.M
 	v46 = m.ExcPending
 	if v46 != 0 {
@@ -927,7 +927,7 @@ L14:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 813, 1))) = uint8(v51)
 	*(*float64)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v17
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v36
-	v61 = F_snprintf(m, v12+int32(48), int32(765), int32(8610300), v12+int32(16))
+	v61 = F_snprintf(m, v12+int32(48), int32(765), int32(8610282), v12+int32(16))
 	mBase = m.M
 	v62 = m.ExcPending
 	if v62 != 0 {

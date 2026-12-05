@@ -1308,7 +1308,7 @@ L94:
 	goto L95
 L95:
 	;
-	p3.F__Z15sql_print_errorPKcz(m, int32(8830372), v15-int32(-64))
+	p3.F__Z15sql_print_errorPKcz(m, int32(8830354), v15-int32(-64))
 	mBase = m.M
 	v606 = m.ExcPending
 	if v606 != 0 {
@@ -1866,7 +1866,7 @@ L173:
 	goto L174
 L174:
 	;
-	p3.F__Z15sql_print_errorPKcz(m, int32(8830372), v15+int32(16))
+	p3.F__Z15sql_print_errorPKcz(m, int32(8830354), v15+int32(16))
 	mBase = m.M
 	v1181 = m.ExcPending
 	if v1181 != 0 {

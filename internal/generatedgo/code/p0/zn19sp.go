@@ -43,7 +43,7 @@ func F__ZN19sp_instr_agg_cfetch5printEP6String(m *base.Module, l0 int32, l1 int3
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12+v5+int32(19))), 0, 1))) = uint8(v16)
 			v23 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))))
 			v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 4, 4)))
-			base.MemoryCopy(m, v23+v24, int32(8592723), int32(11))
+			base.MemoryCopy(m, v23+v24, int32(8592705), int32(11))
 			v27 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+4))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+4)) = v27 + int32(10)
 		} else {
@@ -94,7 +94,7 @@ func F__ZN19sp_instr_agg_cfetch7executeEP3THDPj(m *base.Module, l0 int32, l1 int
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 		v10 = int32(1)
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v9 + v10
-		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[723])))
+		v13 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[717])))
 		v14 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24))
 		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 8, 4))) = v14 + v10
 		return int32(0)
@@ -107,7 +107,7 @@ func F__ZN19sp_instr_agg_cfetch7executeEP3THDPj(m *base.Module, l0 int32, l1 int
 		} else {
 			v27 = int32(0)
 			*(*uint8)(unsafe.Add(mBase, uint64(uint32(v5))+5)) = uint8(v27)
-			v29 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[729]))))
+			v29 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[723]))))
 			if v29&int32(128) != 0 {
 				v33 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+2516))
 				v34 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v33)), 0, 4)))
@@ -118,7 +118,7 @@ func F__ZN19sp_instr_agg_cfetch7executeEP3THDPj(m *base.Module, l0 int32, l1 int
 				if v40 != 0 {
 					return int32(0)
 				} else {
-					v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[723])))
+					v41 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+uint64(_consts[717])))
 					v42 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41)), 6, 1))) = uint8(v42)
 					return int32(-1)

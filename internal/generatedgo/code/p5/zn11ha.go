@@ -60,7 +60,7 @@ func F__ZN11ha_innobase17get_error_messageEiP6String(m *base.Module, l0 int32, l
 		if l1 == int32(192) {
 			v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v16
-			v22 = F__ZN13Binary_string4copyEPKcm(m, l2+int32(4), int32(8845064), int32(186))
+			v22 = F__ZN13Binary_string4copyEPKcm(m, l2+int32(4), int32(8845046), int32(186))
 			mBase = m.M
 			v23 = m.ExcPending
 			if v23 != 0 {
@@ -726,7 +726,7 @@ L70:
 	;
 	v226 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+1580))
 	v227 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v226)), 12, 4)))
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 1428, 4))) = int32(8953159)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v227)), 1428, 4))) = int32(8953178)
 	return int32(0)
 L72:
 	;
@@ -1073,7 +1073,7 @@ func F__ZN11ha_sequence5cloneEPKcP11st_mem_root(m *base.Module, l0 int32, l1 int
 			base.MemoryFill(m, v10+int32(432), v26, int32(632))
 			base.Simd_p_v128_store(m, v10, int32(1224), v6, v6__h)
 			*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 1248, 1))) = uint8(v26)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16071944)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10)))) = int32(16071960)
 			v113 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v24)), 752, 4)))
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+1244)) = v113
 			v115 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 396, 4)))

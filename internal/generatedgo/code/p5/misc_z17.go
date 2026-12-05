@@ -41,7 +41,7 @@ func F__Z17append_table_nameP3THDP6StringRK25st_mysql_const_lex_stringS5_(m *bas
 	} else {
 		v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l3)), 4, 4)))
 		if v9 != 0 {
-			v12 = F__ZN6String6appendEPKcm(m, l1, int32(8800462), int32(1))
+			v12 = F__ZN6String6appendEPKcm(m, l1, int32(8800444), int32(1))
 			mBase = m.M
 			v13 = m.ExcPending
 			if v13 != 0 {
@@ -2568,7 +2568,7 @@ func F__Z17row_prebuilt_freeP14row_prebuilt_t(m *base.Module, l0 int32) {
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8749673), int32(8704083), int32(969))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8749655), int32(8704065), int32(969))
 	mBase = m.M
 	v253 = m.ExcPending
 	if v253 != 0 {
@@ -2578,7 +2578,7 @@ L1:
 	}
 L2:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715688), int32(8704083), int32(973))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8715670), int32(8704065), int32(973))
 	mBase = m.M
 	v246 = m.ExcPending
 	if v246 != 0 {
@@ -2588,7 +2588,7 @@ L2:
 	}
 L3:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8749636), int32(8704083), int32(977))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8749618), int32(8704065), int32(977))
 	mBase = m.M
 	v240 = m.ExcPending
 	if v240 != 0 {
@@ -2598,7 +2598,7 @@ L3:
 	}
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790756), int32(8704083), int32(933))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790738), int32(8704065), int32(933))
 	mBase = m.M
 	v234 = m.ExcPending
 	if v234 != 0 {
@@ -2619,7 +2619,7 @@ L6:
 	goto L7
 L7:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790712), int32(8704083), int32(932))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8790694), int32(8704065), int32(932))
 	mBase = m.M
 	v229 = m.ExcPending
 	if v229 != 0 {

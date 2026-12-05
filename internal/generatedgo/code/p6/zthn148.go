@@ -98,7 +98,7 @@ func F__ZThn148_N10Item_fieldD1Ev(m *base.Module, l0 int32) int32 {
 	var v29 int32
 	_ = v29
 	v6 = l0 - int32(148)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16260496)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16260512)
 	v10 = l0 - int32(100)
 	v11 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 0, 1))))
 	if v11 == int32(1) {

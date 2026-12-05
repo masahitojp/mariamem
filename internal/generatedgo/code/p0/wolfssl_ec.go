@@ -85,7 +85,7 @@ L8:
 L9:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v4)))) = int32(-1)
-	v25 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16<<(uint(int32(1))%32)+int32(15930360))), 0, 2))))
+	v25 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16<<(uint(int32(1))%32)+int32(15930376))), 0, 2))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v4))+4)) = v25
 	v33 = l0
 	goto L8
@@ -821,11 +821,11 @@ func F_wolfSSL_EC_KEY_generate_key(m *base.Module, l0 int32) int32 {
 								v39 = int32(0)
 							}
 							if v39 == int32(0) {
-								v43 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+								v43 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 								if v43 != 0 {
 									v53 = F___pthread_mutex_unlock(m, int32(18998020))
 									mBase = m.M
-									v56 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+									v56 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 									if v56 == int32(0) {
 										v122 = v2
 										m.G0 = v9 + int32(16)
@@ -968,11 +968,11 @@ func F_wolfSSL_EC_KEY_generate_key(m *base.Module, l0 int32) int32 {
 									} else {
 										if v45 != 0 {
 										} else {
-											*(*int32)(unsafe.Add(mBase, _consts[108])) = int32(1)
+											*(*int32)(unsafe.Add(mBase, _consts[106])) = int32(1)
 										}
 										v53 = F___pthread_mutex_unlock(m, int32(18998020))
 										mBase = m.M
-										v56 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+										v56 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 										if v56 == int32(0) {
 											v122 = v2
 											m.G0 = v9 + int32(16)
@@ -1109,7 +1109,7 @@ func F_wolfSSL_EC_KEY_generate_key(m *base.Module, l0 int32) int32 {
 									}
 								}
 							} else {
-								v56 = *(*int32)(unsafe.Add(mBase, _consts[108]))
+								v56 = *(*int32)(unsafe.Add(mBase, _consts[106]))
 								if v56 == int32(0) {
 									v122 = v2
 									m.G0 = v9 + int32(16)
@@ -2502,7 +2502,7 @@ L136:
 	}
 L137:
 	;
-	v385 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[118])))
+	v385 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[116])))
 	v386 = int32(-170)
 	if v364 == int32(0) {
 		v423 = v386
@@ -2615,7 +2615,7 @@ L149:
 	goto L139
 L150:
 	;
-	v424 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[118])))
+	v424 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+uint64(_consts[116])))
 	v425 = F_ecc_map(m, v185, v12, v424)
 	mBase = m.M
 	v426 = m.ExcPending

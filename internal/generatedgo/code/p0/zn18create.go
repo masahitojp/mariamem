@@ -502,7 +502,7 @@ func F__ZN18Create_func_format13create_nativeEP3THDPK25st_mysql_const_lex_string
 					v102 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 96, 4))) = v102
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101))+80)) = v102
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101)))) = int32(16279188)
 					v108 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v101))+68)))
 					v110 = v108 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v101))+68)) = uint16(v110)
@@ -910,7 +910,7 @@ func F__ZN18Create_func_locate13create_nativeEP3THDPK25st_mysql_const_lex_string
 					v102 = int32(0)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101)), 96, 4))) = v102
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101))+80)) = v102
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101)))) = int32(16279172)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v101)))) = int32(16279188)
 					v108 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v101))+68)))
 					v110 = v108 & int32(65531)
 					*(*uint16)(unsafe.Add(mBase, uint64(uint32(v101))+68)) = uint16(v110)

@@ -740,7 +740,7 @@ L1:
 	return
 L2:
 	;
-	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8897337), int32(5))
+	v27 = F__ZN6String6appendEPKcm(m, l1, int32(8897319), int32(5))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -1726,7 +1726,7 @@ func F__ZNK10Field_geom8is_equalERK17Column_definition(m *base.Module, l0 int32,
 func F__ZNK10Field_null8sql_typeER6String(m *base.Module, l0 int32, l1 int32) {
 	var v6 int32
 	_ = v6
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8575189), int32(4))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8575171), int32(4))
 	v6 = m.ExcPending
 	if v6 != 0 {
 		return

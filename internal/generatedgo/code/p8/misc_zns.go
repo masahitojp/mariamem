@@ -12,7 +12,7 @@ func F__ZNSt11logic_errorC2ERKS_(m *base.Module, l0 int32, l1 int32) int32 {
 	_ = v5
 	var v11 int32
 	_ = v11
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963400)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8963416)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 4, 4))) = v5
 	v11 = base.AtomicRmwAdd32(m, v5-int32(4), int32(0), int32(1))
@@ -76,7 +76,7 @@ func F__ZNSt16nested_exceptionC2Ev(m *base.Module, l0 int32) int32 {
 	_ = v4
 	var v7 int32
 	_ = v7
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965164)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4))) = int32(8965180)
 	v4 = F___cxa_current_primary_exception(m)
 	mBase = m.M
 	v7 = m.ExcPending

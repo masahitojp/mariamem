@@ -1284,7 +1284,7 @@ func F__ZL15print_key_valueP6StringPK16st_key_part_infoPKhj(m *base.Module, l0 i
 	v7 = m.G0
 	v9 = v7 - int32(160)
 	m.G0 = v9
-	v13 = F__ZN6String6appendEPKcm(m, l0, int32(8897850), int32(1))
+	v13 = F__ZN6String6appendEPKcm(m, l0, int32(8897832), int32(1))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -1340,7 +1340,7 @@ L6:
 	}
 L7:
 	;
-	v50 = F__ZN6String6appendEPKcm(m, l0, int32(8897159), int32(1))
+	v50 = F__ZN6String6appendEPKcm(m, l0, int32(8897141), int32(1))
 	mBase = m.M
 	v51 = m.ExcPending
 	if v51 != 0 {
@@ -1377,7 +1377,7 @@ L11:
 	}
 L12:
 	;
-	v44 = F__ZN6String6appendEPKcm(m, l0, int32(8864757), int32(1))
+	v44 = F__ZN6String6appendEPKcm(m, l0, int32(8864739), int32(1))
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {
@@ -1507,8 +1507,8 @@ func F__ZL15read_rand_seed1P3THD(m *base.Module, l0 int32) int64 {
 func F__ZL15user_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14938)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14939)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18767904)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14939)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14940)
 	return int32(0)
 }

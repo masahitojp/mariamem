@@ -909,7 +909,7 @@ L63:
 	;
 	v240 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v171))))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12)))) = v240
-	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, int32(1), int32(1088), int32(8609610), v12)
+	F__Z19push_warning_printfP3THDN21Sql_state_errno_level18enum_warning_levelEjPKcz(m, l1, int32(1), int32(1088), int32(8609592), v12)
 	mBase = m.M
 	v246 = m.ExcPending
 	if v246 != 0 {
@@ -1048,7 +1048,7 @@ L80:
 	goto L70
 L81:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 908, 4))) = int32(8925236)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 908, 4))) = int32(8925218)
 	goto L82
 L82:
 	;
@@ -1090,7 +1090,7 @@ L85:
 	}
 L86:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+908)) = int32(8589664)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+908)) = int32(8589646)
 	v354 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v348, v12+int32(908))
 	mBase = m.M
 	v355 = m.ExcPending

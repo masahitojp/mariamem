@@ -229,12 +229,12 @@ func F__ZL10lock_grantP9ib_lock_t(m *base.Module, l0 int32) {
 					}
 					v70 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587776, 0, 4)))
 					if v31 == v70 {
-						*(*int32)(unsafe.Add(mBase, _consts[1089])) = v63
+						*(*int32)(unsafe.Add(mBase, _consts[1085])) = v63
 					} else {
 					}
 					v74 = int32(27587784)
 					v76 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27587784, 0, 4)))
-					*(*int32)(unsafe.Add(mBase, _consts[1090])) = v76 - int32(1)
+					*(*int32)(unsafe.Add(mBase, _consts[1086])) = v76 - int32(1)
 					F__ZNSt3__213__tree_removeB8ne200100IPNS_16__tree_node_baseIPvEEEEvT_S5_(m, v18, v31)
 					mBase = m.M
 					F___wrap_free(m, v31)

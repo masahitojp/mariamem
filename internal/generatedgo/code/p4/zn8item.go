@@ -1226,7 +1226,7 @@ func F__ZN8Item_rowC2EP3THDR4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 
 	v5 = m.G0
 	v6 = F__ZN4ItemC2EP3THD(m, l0, l1)
 	mBase = m.M
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16256544)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 0, 4))) = int32(16256560)
 	v9 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 68, 2))))
 	v11 = v9 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v6))+68)) = uint16(v11)
@@ -1607,7 +1607,7 @@ func F__ZN8Item_sumC2EP3THDR4ListI4ItemE(m *base.Module, l0 int32, l1 int32, l2 
 	v7 = F__ZN4ItemC2EP3THD(m, l0, l1)
 	mBase = m.M
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v7)), 80, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16279172)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v7)))) = int32(16279188)
 	v12 = int32(*(*uint16)(unsafe.Add(mBase, uint64(uint32(v7))+68)))
 	v14 = v12 & int32(65531)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v7))+68)) = uint16(v14)

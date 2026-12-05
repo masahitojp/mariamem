@@ -474,12 +474,12 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4))) = v60
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+uint64(_consts[909]))) = v58
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+uint64(_consts[903]))) = v58
 			if l2 != 0 {
 				v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 				v65 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 10460, 1))))
 				v66 = int32(0)
-				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v64))+uint64(_consts[728]))) = uint8(v66)
+				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v64))+uint64(_consts[722]))) = uint8(v66)
 				v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 				v70 = v12 + int32(40)
 				v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 10680, 4)))
@@ -487,7 +487,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = v72
 				} else {
 				}
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+uint64(_consts[909]))) = v70
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+uint64(_consts[903]))) = v70
 				v76 = v65
 			} else {
 				v76 = int32(0)
@@ -555,7 +555,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 							v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 							v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 10680, 4)))
 							v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[909]))) = v135
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[903]))) = v135
 							if l2 != 0 {
 								v137 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 								v139 = v76 & int32(1)
@@ -563,7 +563,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 								v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 								v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v141)), 10680, 4)))
 								v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 4, 4)))
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[909]))) = v143
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[903]))) = v143
 							} else {
 							}
 							v145 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+56))
@@ -601,7 +601,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 						v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 						v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 10680, 4)))
 						v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 4, 4)))
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[909]))) = v135
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[903]))) = v135
 						if l2 != 0 {
 							v137 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 							v139 = v76 & int32(1)
@@ -609,7 +609,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 							v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 							v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v141)), 10680, 4)))
 							v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 4, 4)))
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[909]))) = v143
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[903]))) = v143
 						} else {
 						}
 						v145 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+56))
@@ -649,12 +649,12 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v58)), 4, 4))) = v60
 					} else {
 					}
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+uint64(_consts[909]))) = v58
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v56))+uint64(_consts[903]))) = v58
 					if l2 != 0 {
 						v64 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 						v65 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v64)), 10460, 1))))
 						v66 = int32(0)
-						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v64))+uint64(_consts[728]))) = uint8(v66)
+						*(*uint8)(unsafe.Add(mBase, uint64(uint32(v64))+uint64(_consts[722]))) = uint8(v66)
 						v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 						v70 = v12 + int32(40)
 						v72 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 10680, 4)))
@@ -662,7 +662,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = v72
 						} else {
 						}
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+uint64(_consts[909]))) = v70
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+uint64(_consts[903]))) = v70
 						v76 = v65
 					} else {
 						v76 = int32(0)
@@ -730,7 +730,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 									v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 									v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 10680, 4)))
 									v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 4, 4)))
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[909]))) = v135
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[903]))) = v135
 									if l2 != 0 {
 										v137 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 										v139 = v76 & int32(1)
@@ -738,7 +738,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 										v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 										v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v141)), 10680, 4)))
 										v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 4, 4)))
-										*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[909]))) = v143
+										*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[903]))) = v143
 									} else {
 									}
 									v145 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+56))
@@ -776,7 +776,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 								v133 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 								v134 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v133)), 10680, 4)))
 								v135 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v134)), 4, 4)))
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[909]))) = v135
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v133))+uint64(_consts[903]))) = v135
 								if l2 != 0 {
 									v137 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 									v139 = v76 & int32(1)
@@ -784,7 +784,7 @@ func F__ZN5TABLE20update_virtual_fieldEP5Fieldb(m *base.Module, l0 int32, l1 int
 									v141 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32))
 									v142 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v141)), 10680, 4)))
 									v143 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v142)), 4, 4)))
-									*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[909]))) = v143
+									*(*int32)(unsafe.Add(mBase, uint64(uint32(v141))+uint64(_consts[903]))) = v143
 								} else {
 								}
 								v145 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+56))
@@ -2897,7 +2897,7 @@ func F__ZN5log_t13resize_renameEv(m *base.Module) int32 {
 	v7 = m.G0
 	v9 = v7 - int32(48)
 	m.G0 = v9
-	F__Z17get_log_file_pathPKc(m, v9+int32(36), int32(8819868))
+	F__Z17get_log_file_pathPKc(m, v9+int32(36), int32(8819850))
 	mBase = m.M
 	v15 = m.ExcPending
 	if v15 != 0 {
@@ -3037,7 +3037,7 @@ func F__ZN5log_t13resize_renameEv(m *base.Module) int32 {
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+8)) = v43
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = v56
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = v48
-					F__Z15sql_print_errorPKcz(m, int32(8883316), v9)
+					F__Z15sql_print_errorPKcz(m, int32(8883298), v9)
 					mBase = m.M
 					v68 = m.ExcPending
 					if v68 != 0 {

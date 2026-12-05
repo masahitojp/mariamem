@@ -124,38 +124,38 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 		if v26 != 0 {
 			return int32(0)
 		} else {
-			F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637216), v12+int32(352))
+			F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637198), v12+int32(352))
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {
 				return int32(0)
 			} else {
-				F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637301), v12+int32(144))
+				F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637283), v12+int32(144))
 				mBase = m.M
 				v36 = m.ExcPending
 				if v36 != 0 {
 					return int32(0)
 				} else {
 					v38 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12))
-					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637060), v38)
+					F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637042), v38)
 					mBase = m.M
 					v40 = m.ExcPending
 					if v40 != 0 {
 						return int32(0)
 					} else {
-						F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v25, int32(8622137), base.I32_wrap_i64(l1))
+						F__Z26pars_info_add_int4_literalP11pars_info_tPKcm(m, v25, int32(8622119), base.I32_wrap_i64(l1))
 						mBase = m.M
 						v44 = m.ExcPending
 						if v44 != 0 {
 							return int32(0)
 						} else {
-							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637104), l2)
+							F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8637086), l2)
 							mBase = m.M
 							v47 = m.ExcPending
 							if v47 != 0 {
 								return int32(0)
 							} else {
-								F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v25, int32(8616718), l3)
+								F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v25, int32(8616700), l3)
 								mBase = m.M
 								v50 = m.ExcPending
 								if v50 != 0 {
@@ -163,19 +163,19 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 								} else {
 									if l4 != 0 {
 										v52 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 8)))
-										F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v25, int32(8611506), v52)
+										F__Z25pars_info_add_ull_literalP11pars_info_tPKcy(m, v25, int32(8611488), v52)
 										mBase = m.M
 										v54 = m.ExcPending
 										if v54 != 0 {
 											return int32(0)
 										} else {
-											F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8547880), l5)
+											F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8547862), l5)
 											mBase = m.M
 											v64 = m.ExcPending
 											if v64 != 0 {
 												return int32(0)
 											} else {
-												v66 = F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t(m, v25, int32(8806109), l6)
+												v66 = F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t(m, v25, int32(8806091), l6)
 												mBase = m.M
 												v67 = m.ExcPending
 												if v67 != 0 {
@@ -206,7 +206,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																if v84 != 0 {
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = int32(8923771)
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = int32(8923753)
 																	v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v12+int32(556))
 																	mBase = m.M
 																	v90 = m.ExcPending
@@ -250,7 +250,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																			}
 																			return int32(0)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8917708)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8917690)
 																			v100 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v94, v12+int32(556))
 																			mBase = m.M
 																			v101 = m.ExcPending
@@ -293,7 +293,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																					}
 																					return int32(0)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8913849)
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8913831)
 																					v110 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v104, v12+int32(556))
 																					mBase = m.M
 																					v111 = m.ExcPending
@@ -336,7 +336,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																							}
 																							return int32(0)
 																						} else {
-																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8929853)
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8929835)
 																							v120 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v114, v12+int32(556))
 																							mBase = m.M
 																							v121 = m.ExcPending
@@ -405,19 +405,19 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 										}
 									} else {
 										v56 = int32(0)
-										F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m, v25, int32(8611506), v56, int32(-1), int32(3), v56)
+										F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m, v25, int32(8611488), v56, int32(-1), int32(3), v56)
 										mBase = m.M
 										v61 = m.ExcPending
 										if v61 != 0 {
 											return int32(0)
 										} else {
-											F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8547880), l5)
+											F__Z25pars_info_add_str_literalP11pars_info_tPKcS2_(m, v25, int32(8547862), l5)
 											mBase = m.M
 											v64 = m.ExcPending
 											if v64 != 0 {
 												return int32(0)
 											} else {
-												v66 = F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t(m, v25, int32(8806109), l6)
+												v66 = F__ZL19dict_stats_exec_sqlP11pars_info_tPKcP5trx_t(m, v25, int32(8806091), l6)
 												mBase = m.M
 												v67 = m.ExcPending
 												if v67 != 0 {
@@ -448,7 +448,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																if v84 != 0 {
 																	return int32(0)
 																} else {
-																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = int32(8923771)
+																	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 556, 4))) = int32(8923753)
 																	v89 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v83, v12+int32(556))
 																	mBase = m.M
 																	v90 = m.ExcPending
@@ -492,7 +492,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																			}
 																			return int32(0)
 																		} else {
-																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8917708)
+																			*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8917690)
 																			v100 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v94, v12+int32(556))
 																			mBase = m.M
 																			v101 = m.ExcPending
@@ -535,7 +535,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																					}
 																					return int32(0)
 																				} else {
-																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8913849)
+																					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8913831)
 																					v110 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v104, v12+int32(556))
 																					mBase = m.M
 																					v111 = m.ExcPending
@@ -578,7 +578,7 @@ func F__Z26dict_stats_save_index_statP12dict_index_txPKcyPyS2_P5trx_t(m *base.Mo
 																							}
 																							return int32(0)
 																						} else {
-																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8929853)
+																							*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+556)) = int32(8929835)
 																							v120 = F__ZN2ib6loggerlsIPhEERS0_RKT_(m, v114, v12+int32(556))
 																							mBase = m.M
 																							v121 = m.ExcPending
@@ -943,7 +943,7 @@ L20:
 L21:
 	;
 	v129 = int32(1099)
-	v133 = int32(8953159)
+	v133 = int32(8953178)
 	v136 = F__ZN11MDL_context13is_lock_ownerEN7MDL_key18enum_mdl_namespaceEPKcS3_13enum_mdl_type(m, l0+int32(296), int32(0), v133, v133, int32(10))
 	mBase = m.M
 	v139 = m.ExcPending

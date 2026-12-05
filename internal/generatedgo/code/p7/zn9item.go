@@ -257,9 +257,9 @@ L15:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v46))+12)) = int32(18522012)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v46)))) = int32(16363304)
 	*(*uint16)(unsafe.Add(mBase, uint64(uint32(v46))+70)) = uint16(v66)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 128, 4))) = int32(16227604)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v46)), 128, 4))) = int32(16227620)
 	v76 = int64(*(*uint32)(unsafe.Add(mBase, base.MemoryEA(m, 18522100, 0, 4))))
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v46)))) = int32(16226704)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v46)))) = int32(16226720)
 	v81 = v76 * int64(21)
 	if base.I32_wrap_i64(int64(base.Ui64(v81)>>(uint(int64(32))%64))) != 0 {
 		goto L16

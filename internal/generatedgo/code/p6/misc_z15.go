@@ -117,7 +117,7 @@ func F__Z15flst_write_addrRK11buf_block_tPhjtP5mtr_t(m *base.Module, l0 int32, l
 	}
 L1:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8798467), int32(8701986), int32(44))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8798449), int32(8701968), int32(44))
 	mBase = m.M
 	v191 = m.ExcPending
 	if v191 != 0 {
@@ -138,7 +138,7 @@ L3:
 	goto L4
 L4:
 	;
-	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8798422), int32(8701986), int32(43))
+	F__Z23ut_dbg_assertion_failedPKcS0_j(m, int32(8798404), int32(8701968), int32(43))
 	mBase = m.M
 	v186 = m.ExcPending
 	if v186 != 0 {
@@ -2110,7 +2110,7 @@ func F__Z15ib_foreign_warnP5trx_t7dberr_tPKcS3_z(m *base.Module, l0 int32, l1 in
 						} else {
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = l1
 							v48 = *(*int32)(unsafe.Add(mBase, _consts[1842]))
-							v50 = F_fprintf(m, v48, int32(8946979), v9)
+							v50 = F_fprintf(m, v48, int32(8946998), v9)
 							mBase = m.M
 							v51 = m.ExcPending
 							if v51 != 0 {
@@ -2223,7 +2223,7 @@ func F__Z15ib_foreign_warnP5trx_t7dberr_tPKcS3_z(m *base.Module, l0 int32, l1 in
 								} else {
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = l1
 									v48 = *(*int32)(unsafe.Add(mBase, _consts[1842]))
-									v50 = F_fprintf(m, v48, int32(8946979), v9)
+									v50 = F_fprintf(m, v48, int32(8946998), v9)
 									mBase = m.M
 									v51 = m.ExcPending
 									if v51 != 0 {
@@ -2337,7 +2337,7 @@ func F__Z15ib_foreign_warnP5trx_t7dberr_tPKcS3_z(m *base.Module, l0 int32, l1 in
 									} else {
 										*(*int32)(unsafe.Add(mBase, uint64(uint32(v9)))) = l1
 										v48 = *(*int32)(unsafe.Add(mBase, _consts[1842]))
-										v50 = F_fprintf(m, v48, int32(8946979), v9)
+										v50 = F_fprintf(m, v48, int32(8946998), v9)
 										mBase = m.M
 										v51 = m.ExcPending
 										if v51 != 0 {

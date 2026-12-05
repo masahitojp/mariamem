@@ -119,7 +119,7 @@ func F_ToTraditional(m *base.Module, l0 int32, l1 int32) int32 {
 				v44 = int32(1)
 				*(*uint8)(unsafe.Add(mBase, uint64(uint32(v24))+84)) = uint8(v44)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v24))+68)) = v24 + int32(31)
-				v56 = F_GetASN_Items(m, int32(15940496), v36, int32(9), v44, l0, v24+int32(24), l1)
+				v56 = F_GetASN_Items(m, int32(15940512), v36, int32(9), v44, l0, v24+int32(24), l1)
 				mBase = m.M
 				v59 = int32(*(*uint8)(unsafe.Add(mBase, uint64(uint32(v24))+31)))
 				if base.Ui32(v44) < base.Ui32(v59) {
@@ -586,13 +586,13 @@ func F_add_to_class(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 					} else {
 						v181 = int32(1)
 						v187 = v179
-						v191 = v179<<(uint(v181)%32) + int32(16123664)
+						v191 = v179<<(uint(v181)%32) + int32(16123680)
 						for {
 							v198 = base.I32_div_s(v187, int32(128))
-							v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198<<(uint(int32(1))%32)+int32(16106256))), 0, 2))))
+							v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198<<(uint(int32(1))%32)+int32(16106272))), 0, 2))))
 							v204 = int32(8)
 							v210 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191+(v203<<(uint(v204)%32)-v198<<(uint(v204)%32)))), 0, 2))))
-							v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210*int32(12)+int32(16087488))), 4, 4)))
+							v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210*int32(12)+int32(16087504))), 4, 4)))
 							v216 = v187 + v215
 							if base.Ui32(v216) <= base.Ui32(int32(255)) {
 								v221 = v16 + int32(base.Ui32(v216)>>(uint(int32(3))%32))
@@ -679,13 +679,13 @@ func F_add_to_class(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 i
 						} else {
 							v181 = int32(1)
 							v187 = v179
-							v191 = v179<<(uint(v181)%32) + int32(16123664)
+							v191 = v179<<(uint(v181)%32) + int32(16123680)
 							for {
 								v198 = base.I32_div_s(v187, int32(128))
-								v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198<<(uint(int32(1))%32)+int32(16106256))), 0, 2))))
+								v203 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198<<(uint(int32(1))%32)+int32(16106272))), 0, 2))))
 								v204 = int32(8)
 								v210 = int32(*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v191+(v203<<(uint(v204)%32)-v198<<(uint(v204)%32)))), 0, 2))))
-								v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210*int32(12)+int32(16087488))), 4, 4)))
+								v215 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210*int32(12)+int32(16087504))), 4, 4)))
 								v216 = v187 + v215
 								if base.Ui32(v216) <= base.Ui32(int32(255)) {
 									v221 = v16 + int32(base.Ui32(v216)>>(uint(int32(3))%32))

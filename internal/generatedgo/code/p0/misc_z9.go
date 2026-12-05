@@ -82,11 +82,11 @@ func F__Z9get_fieldP11st_mem_rootP5Field(m *base.Module, l0 int32, l1 int32) int
 func F__Z9heap_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(12962)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12963)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(12963)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12964)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12964)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12965)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12965)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12966)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(4)
 	return int32(0)
 }
@@ -353,11 +353,11 @@ func F__Z9rec_printRNSt3__213basic_ostreamIcNS_11char_traitsIcEEEEPKhmPKt(m *bas
 	}
 L1:
 	;
-	v19 = int32(8785598)
+	v19 = int32(8785580)
 	goto L3
 L2:
 	;
-	v19 = int32(8785590)
+	v19 = int32(8785572)
 	goto L3
 L3:
 	;
@@ -389,7 +389,7 @@ L7:
 	return
 L8:
 	;
-	v27 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, v23, int32(8801733), int32(11))
+	v27 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, v23, int32(8801715), int32(11))
 	mBase = m.M
 	v28 = m.ExcPending
 	if v28 != 0 {
@@ -409,7 +409,7 @@ L9:
 	}
 L10:
 	;
-	v33 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, v29, int32(8930938), int32(2))
+	v33 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, v29, int32(8930920), int32(2))
 	mBase = m.M
 	v34 = m.ExcPending
 	if v34 != 0 {
@@ -492,7 +492,7 @@ L19:
 	goto L20
 L20:
 	;
-	v58 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8728568), int32(7))
+	v58 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8728550), int32(7))
 	mBase = m.M
 	v59 = m.ExcPending
 	if v59 != 0 {
@@ -502,7 +502,7 @@ L20:
 	}
 L21:
 	;
-	v54 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8761110), int32(4))
+	v54 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8761092), int32(4))
 	mBase = m.M
 	v55 = m.ExcPending
 	if v55 != 0 {
@@ -697,7 +697,7 @@ L43:
 	}
 L44:
 	;
-	v165 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8761110), int32(4))
+	v165 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8761092), int32(4))
 	mBase = m.M
 	v166 = m.ExcPending
 	if v166 != 0 {
@@ -714,7 +714,7 @@ L45:
 	}
 L46:
 	;
-	v159 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8728568), int32(7))
+	v159 = F__ZNSt3__224__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(m, l0, int32(8728550), int32(7))
 	mBase = m.M
 	v160 = m.ExcPending
 	if v160 != 0 {
@@ -1019,7 +1019,7 @@ L12:
 	;
 	v33 = F___pthread_mutex_lock(m, int32(27751920))
 	mBase = m.M
-	v35 = *(*int32)(unsafe.Add(mBase, _consts[1571]))
+	v35 = *(*int32)(unsafe.Add(mBase, _consts[1567]))
 	if v35 != 0 {
 		v10 = v35
 		goto L6
@@ -1115,7 +1115,7 @@ L28:
 L29:
 	;
 	v72 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(27752064), int32(0), 4)))))
-	v74 = *(*int32)(unsafe.Add(mBase, _consts[1573]))
+	v74 = *(*int32)(unsafe.Add(mBase, _consts[1569]))
 	if base.Ui32(v74) < base.Ui32(v72) {
 		goto L22
 	} else {

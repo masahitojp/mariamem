@@ -210,7 +210,7 @@ L8:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27459740, 0, 8))) = int64(0)
 	v67 = int32(1)
-	*(*uint8)(unsafe.Add(mBase, _consts[383])) = uint8(v67)
+	*(*uint8)(unsafe.Add(mBase, _consts[384])) = uint8(v67)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459748, 0, 4))) = int32(0)
 	v73 = F___pthread_mutex_lock(m, int32(27459672))
 	mBase = m.M
@@ -232,7 +232,7 @@ L11:
 	;
 	v183 = F___pthread_mutex_unlock(m, int32(27459672))
 	mBase = m.M
-	v185 = F_getenv(m, int32(8735227))
+	v185 = F_getenv(m, int32(8735209))
 	mBase = m.M
 	v186 = m.ExcPending
 	if v186 != 0 {
@@ -301,14 +301,14 @@ L16:
 	}
 L17:
 	;
-	v133 = int32(8631455)
+	v133 = int32(8631437)
 	goto L16
 L18:
 	;
 	goto L19
 L19:
 	;
-	v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93<<(uint(int32(2))%32)+int32(16020564))), 0, 4)))
+	v101 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93<<(uint(int32(2))%32)+int32(16020580))), 0, 4)))
 	v102 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v77)), 4, 4)))
 	if base.Ui32(int32(255)) < base.Ui32(v101^v102) {
 		goto L20
@@ -317,7 +317,7 @@ L19:
 	}
 L20:
 	;
-	v133 = int32(8659941)
+	v133 = int32(8659923)
 	goto L16
 L21:
 	;
@@ -1211,7 +1211,7 @@ func F_mysql_server_end(m *base.Module) {
 								return
 							} else {
 								v18 = int32(0)
-								*(*int32)(unsafe.Add(mBase, _consts[370])) = v18
+								*(*int32)(unsafe.Add(mBase, _consts[371])) = v18
 								F__ZL8clean_upbb(m, v18)
 								mBase = m.M
 								v22 = m.ExcPending
@@ -1287,7 +1287,7 @@ func F_mysql_server_end(m *base.Module) {
 									v90 = F_pthread_cond_destroy(m, int32(27397696))
 									mBase = m.M
 									v92 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, _consts[369])) = uint8(v92)
+									*(*uint8)(unsafe.Add(mBase, _consts[370])) = uint8(v92)
 									v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459105, 0, 1))))
 									if v95 == int32(0) {
 										F_my_end(m, int32(0))
@@ -1297,14 +1297,14 @@ func F_mysql_server_end(m *base.Module) {
 											return
 										} else {
 											v102 = int32(0)
-											*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-											*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+											*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+											*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 											return
 										}
 									} else {
 										v102 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-										*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+										*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+										*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 										return
 									}
 								}
@@ -1319,14 +1319,14 @@ func F_mysql_server_end(m *base.Module) {
 									return
 								} else {
 									v102 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-									*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+									*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+									*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 									return
 								}
 							} else {
 								v102 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-								*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+								*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+								*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 								return
 							}
 						}
@@ -1342,7 +1342,7 @@ func F_mysql_server_end(m *base.Module) {
 							return
 						} else {
 							v18 = int32(0)
-							*(*int32)(unsafe.Add(mBase, _consts[370])) = v18
+							*(*int32)(unsafe.Add(mBase, _consts[371])) = v18
 							F__ZL8clean_upbb(m, v18)
 							mBase = m.M
 							v22 = m.ExcPending
@@ -1418,7 +1418,7 @@ func F_mysql_server_end(m *base.Module) {
 								v90 = F_pthread_cond_destroy(m, int32(27397696))
 								mBase = m.M
 								v92 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, _consts[369])) = uint8(v92)
+								*(*uint8)(unsafe.Add(mBase, _consts[370])) = uint8(v92)
 								v95 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27459105, 0, 1))))
 								if v95 == int32(0) {
 									F_my_end(m, int32(0))
@@ -1428,14 +1428,14 @@ func F_mysql_server_end(m *base.Module) {
 										return
 									} else {
 										v102 = int32(0)
-										*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-										*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+										*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+										*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 										return
 									}
 								} else {
 									v102 = int32(0)
-									*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-									*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+									*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+									*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 									return
 								}
 							}
@@ -1450,14 +1450,14 @@ func F_mysql_server_end(m *base.Module) {
 								return
 							} else {
 								v102 = int32(0)
-								*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-								*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+								*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+								*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 								return
 							}
 						} else {
 							v102 = int32(0)
-							*(*uint8)(unsafe.Add(mBase, _consts[367])) = uint8(v102)
-							*(*uint8)(unsafe.Add(mBase, _consts[371])) = uint8(v102)
+							*(*uint8)(unsafe.Add(mBase, _consts[368])) = uint8(v102)
+							*(*uint8)(unsafe.Add(mBase, _consts[372])) = uint8(v102)
 							return
 						}
 					}

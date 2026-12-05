@@ -582,7 +582,7 @@ L25:
 	;
 	v97 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+44))
 	v98 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60))
-	v101 = F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m, l0, v97, v98, int32(8865624), int32(1))
+	v101 = F__ZL12nametestfuncP11my_xpath_stiP4ItemPKcj(m, l0, v97, v98, int32(8865606), int32(1))
 	mBase = m.M
 	v102 = m.ExcPending
 	if v102 != 0 {

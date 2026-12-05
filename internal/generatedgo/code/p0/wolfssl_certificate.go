@@ -258,7 +258,7 @@ L24:
 	return int32(0)
 L25:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[110]))) = v68
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+uint64(_consts[108]))) = v68
 	return v68
 L26:
 	;

@@ -1285,7 +1285,7 @@ L21:
 	v202 = v89 - v91
 	v203 = v202 + v92
 	v205 = base.I32_rem_u_s(v179, int32(9))
-	v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v205<<(uint(int32(2))%32))), 16037152, 4)))
+	v208 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v205<<(uint(int32(2))%32))), 16037168, 4)))
 	if v183 < v208 {
 		goto L29
 	} else {
@@ -1335,7 +1335,7 @@ L28:
 L29:
 	;
 	v213 = base.I32_div_u_s(v179, int32(9))
-	v224 = v179<<(uint(int32(2))%32) - v213*int32(36) + int32(16037148)
+	v224 = v179<<(uint(int32(2))%32) - v213*int32(36) + int32(16037164)
 	v225 = v178
 	goto L32
 L30:
@@ -1372,7 +1372,7 @@ L34:
 L35:
 	;
 	v415 = base.I32_rem_u_s(v389, int32(9))
-	v418 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v415<<(uint(int32(2))%32))), 16037152, 4)))
+	v418 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v415<<(uint(int32(2))%32))), 16037168, 4)))
 	if v393 < v418 {
 		goto L48
 	} else {
@@ -1460,7 +1460,7 @@ L47:
 L48:
 	;
 	v423 = base.I32_div_u_s(v389, int32(9))
-	v434 = v389<<(uint(int32(2))%32) - v423*int32(36) + int32(16037148)
+	v434 = v389<<(uint(int32(2))%32) - v423*int32(36) + int32(16037164)
 	v439 = v394
 	goto L51
 L49:
@@ -2484,7 +2484,7 @@ L209:
 	goto L208
 L210:
 	;
-	v1350 = F__Z25decimal_operation_resultsiPKcS0_(m, v1345, int32(8953159), int32(8763149))
+	v1350 = F__Z25decimal_operation_resultsiPKcS0_(m, v1345, int32(8953178), int32(8763131))
 	mBase = m.M
 	v1351 = m.ExcPending
 	if v1351 != 0 {
@@ -2552,7 +2552,7 @@ L221:
 	}
 L222:
 	;
-	v1385 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1378&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+	v1385 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1378&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1369)), 0, 4))) = v1385 - int32(1)
 	v1391 = v1369 + int32(4)
 	goto L224
@@ -4107,7 +4107,7 @@ L143:
 	goto L142
 L144:
 	;
-	v853 = F__Z25decimal_operation_resultsiPKcS0_(m, v832, int32(8953159), int32(8763149))
+	v853 = F__Z25decimal_operation_resultsiPKcS0_(m, v832, int32(8953178), int32(8763131))
 	mBase = m.M
 	v854 = m.ExcPending
 	if v854 != 0 {
@@ -4171,7 +4171,7 @@ L155:
 	}
 L156:
 	;
-	v888 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v881&int32(65535)<<(uint(int32(2))%32))), 16037152, 4)))
+	v888 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v881&int32(65535)<<(uint(int32(2))%32))), 16037168, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v872)), 0, 4))) = v888 - int32(1)
 	v894 = v872 + int32(4)
 	goto L158
@@ -4262,7 +4262,7 @@ L173:
 	goto L151
 L191:
 	;
-	F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8763149))
+	F__ZN9Item_func22raise_numeric_overflowEPKc(m, l0, int32(8763131))
 	mBase = m.M
 	v1059 = m.ExcPending
 	if v1059 != 0 {
@@ -5030,7 +5030,7 @@ func F__ZN13Item_proc_int11val_decimalEP10my_decimal(m *base.Module, l0 int32, l
 			v535 = v534
 		}
 		if v535&int32(30) != 0 {
-			v540 = F__Z25decimal_operation_resultsiPKcS0_(m, v535, int32(8953159), int32(8763149))
+			v540 = F__Z25decimal_operation_resultsiPKcS0_(m, v535, int32(8953178), int32(8763131))
 			mBase = m.M
 			v543 = m.ExcPending
 			if v543 != 0 {

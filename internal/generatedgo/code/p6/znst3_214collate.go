@@ -106,7 +106,7 @@ func F__ZNSt3__214collate_bynameIwEC2EPKcm(m *base.Module, l0 int32, l1 int32, l
 				}
 				return int32(0)
 			} else {
-				F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_(m, v7+int32(20), int32(8920186), v19)
+				F__ZNSt3__2plB8ne200100IcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_OS9_(m, v7+int32(20), int32(8920168), v19)
 				mBase = m.M
 				v25 = m.ExcPending
 				if v25 != 0 {

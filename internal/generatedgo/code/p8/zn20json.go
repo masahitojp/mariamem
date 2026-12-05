@@ -184,7 +184,7 @@ L3:
 	goto L4
 L4:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8680101)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 16, 4))) = int32(8680083)
 	F_my_error(m, int32(4193), int32(0), v12+int32(16))
 	mBase = m.M
 	v119 = m.ExcPending
@@ -251,7 +251,7 @@ L13:
 	}
 L14:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8680101)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8680083)
 	F_my_error(m, int32(4193), int32(0), v12)
 	mBase = m.M
 	v44 = m.ExcPending

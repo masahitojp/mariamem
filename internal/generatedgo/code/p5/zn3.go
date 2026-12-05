@@ -283,7 +283,7 @@ func F__ZN3LEXC2Ev(m *base.Module, l0 int32) int32 {
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3088, 4))) = l0 + int32(3084)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3100, 4))) = l0 + int32(3096)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3108, 4))) = v296
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3416, 4))) = int32(8777533)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3416, 4))) = int32(8777515)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3420, 4))) = int32(11)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+3068)) = v315
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+3080)) = v315
@@ -300,7 +300,7 @@ func F__ZN3LEXC2Ev(m *base.Module, l0 int32) int32 {
 	*(*uint8)(unsafe.Add(mBase, uint64(uint32(l0))+3500)) = uint8(v296)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+3492)) = v315
 	base.Simd_p_v128_store(m, l0, int32(3476), v2, v2__h)
-	v442 = int32(16010140)
+	v442 = int32(16010156)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 3940, 4))) = v442
 	v444 = int32(10858)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+3936)) = v444

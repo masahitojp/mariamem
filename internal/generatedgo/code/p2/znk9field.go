@@ -186,7 +186,7 @@ func F__ZNK9Field_row23sql_type_for_sp_returnsER6String(m *base.Module, l0 int32
 	v7 = m.G0
 	v9 = v7 - int32(96)
 	m.G0 = v9
-	F__ZN6String9set_asciiEPKcm(m, l1, int32(8897166), int32(4))
+	F__ZN6String9set_asciiEPKcm(m, l1, int32(8897148), int32(4))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {

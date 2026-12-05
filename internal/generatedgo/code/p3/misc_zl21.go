@@ -238,7 +238,7 @@ func F__ZL21mysql_drop_partitionsP18st_lock_param_type(m *base.Module, l0 int32)
 	v9 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 32, 4)))
 	v10 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 4)))
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4)))
-	v14 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v6, int32(512), v10, v11, int32(8953159), int32(0))
+	v14 = F__Z20build_table_filenamePcmPKcS1_S1_j(m, v6, int32(512), v10, v11, int32(8953178), int32(0))
 	mBase = m.M
 	v17 = m.ExcPending
 	if v17 != 0 {

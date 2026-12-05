@@ -425,9 +425,9 @@ func F__ZN7Manager15captureCompleteERK5Frame(m *base.Module, l0 int32, l1 int32)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80)) = v38 | int32(-2147483648)
 					if v32 != 0 {
 						if v26 != 0 {
-							v48 = int32(8683119)
+							v48 = int32(8683101)
 						} else {
-							v48 = int32(8674617)
+							v48 = int32(8674599)
 						}
 						base.MemoryCopy(m, v39, v48, v32)
 					} else {
@@ -1180,9 +1180,9 @@ func F__ZN7Manager15captureCompleteERK5Frame(m *base.Module, l0 int32, l1 int32)
 				if v28 != int32(2) {
 					v134 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 592, 8)))
 					if v134 != v18 {
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8562871)
-						v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954320, 0, 4)))
-						v141 = F_fprintf(m, v139, int32(8935197), v12)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v12)), 0, 4))) = int32(8562853)
+						v139 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 8954336, 0, 4)))
+						v141 = F_fprintf(m, v139, int32(8935216), v12)
 						mBase = m.M
 						v142 = m.ExcPending
 						if v142 != 0 {
@@ -2325,9 +2325,9 @@ func F__ZN7Manager15captureCompleteERK5Frame(m *base.Module, l0 int32, l1 int32)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+80)) = v38 | int32(-2147483648)
 						if v32 != 0 {
 							if v26 != 0 {
-								v48 = int32(8683119)
+								v48 = int32(8683101)
 							} else {
-								v48 = int32(8674617)
+								v48 = int32(8674599)
 							}
 							base.MemoryCopy(m, v39, v48, v32)
 						} else {

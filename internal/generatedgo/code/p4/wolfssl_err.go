@@ -53,5 +53,5 @@ func F_wolfSSL_ERR_GET_REASON(m *base.Module, l0 int32) int32 {
 	return v19
 }
 func F_wolfSSL_ERR_func_error_string(m *base.Module, l0 int32) int32 {
-	return int32(8953159)
+	return int32(8953178)
 }

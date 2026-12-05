@@ -190,7 +190,7 @@ func F__ZN18st_select_lex_unit23set_direct_union_resultEP13select_result(m *base
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+96)) = int32(1)
 			*(*uint16)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v55)), 113, 2))) = uint16(v30)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v55))+109)) = uint16(v30)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642672)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642654)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 176, 4))) = int32(0)
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v19))+168)) = int64(0)
 			v77, v77__h = 0x0, 0x1ffffffff
@@ -204,7 +204,7 @@ func F__ZN18st_select_lex_unit23set_direct_union_resultEP13select_result(m *base
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+96)) = int32(1)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v55))+113)) = uint16(v80)
 			*(*uint16)(unsafe.Add(mBase, uint64(uint32(v55))+109)) = uint16(v80)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642672)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v55))+28)) = int32(8642654)
 			v100 = int64(0)
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 216, 8))) = v100
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v19))+192)) = v100

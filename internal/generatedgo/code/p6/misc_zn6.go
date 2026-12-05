@@ -1239,7 +1239,7 @@ func F__ZN6UniqueC2EPFiPvPKvS2_ES0_jmj(m *base.Module, l0 int32, l1 int32, l2 in
 				mBase = m.M
 				v101 = v89
 			}
-			v105 = F_open_cached_file(m, l0+int32(40), v101, int32(8718604), int32(65536), int32(2097168))
+			v105 = F_open_cached_file(m, l0+int32(40), v101, int32(8718586), int32(65536), int32(2097168))
 			mBase = m.M
 			v106 = m.ExcPending
 			if v106 != 0 {

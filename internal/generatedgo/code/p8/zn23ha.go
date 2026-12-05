@@ -196,7 +196,7 @@ L4:
 	goto L5
 L5:
 	;
-	v25 = int32(8863674)
+	v25 = int32(8863656)
 	goto L9
 L6:
 	;
@@ -313,7 +313,7 @@ L22:
 L23:
 	;
 	v81 = l2 + v76 - int32(4)
-	v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708741, 0, 1))))
+	v85 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 8708723, 0, 1))))
 	v86 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v81)), 0, 1))))
 	if v86 == int32(0) {
 		v109 = v85
@@ -344,7 +344,7 @@ L26:
 L27:
 	;
 	v94 = v81 + int32(1)
-	v95 = int32(8708742)
+	v95 = int32(8708724)
 	goto L28
 L28:
 	;
@@ -422,8 +422,8 @@ L38:
 	goto L1
 L39:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = int32(8597688)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(8732641)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v15)), 4, 4))) = int32(8597670)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v15)))) = int32(8732623)
 	F_my_error(m, int32(1220), int32(0), v15)
 	mBase = m.M
 	v155 = m.ExcPending
@@ -495,7 +495,7 @@ L49:
 	}
 L50:
 	;
-	v184 = *(*int32)(unsafe.Add(mBase, _consts[1488]))
+	v184 = *(*int32)(unsafe.Add(mBase, _consts[1487]))
 	v187 = base.I32_wrap_i64(v176) & (v184 - int32(1))
 	v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v172)), 64, 4)))
 	if v188 == int32(0) {
@@ -535,9 +535,9 @@ L54:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v172))+28)) = v198
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v172))+20)) = int64(0)
 	v207 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v172))+40))
-	v210 = *(*int32)(unsafe.Add(mBase, _consts[1488]))
+	v210 = *(*int32)(unsafe.Add(mBase, _consts[1487]))
 	v216 = int64(*(*uint32)(unsafe.Add(mBase, uint64(uint32(v172))+16)))
-	v218 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1489])))
+	v218 = int64(*(*uint32)(unsafe.Add(mBase, _consts[1488])))
 	if v216 == int64(base.Ui64(v207)>>(uint(v218)%64)) {
 		goto L57
 	} else {
@@ -642,7 +642,7 @@ L71:
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = v275
 	v277 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+60))
 	v278 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+56))
-	v280 = *(*int32)(unsafe.Add(mBase, _consts[1489]))
+	v280 = *(*int32)(unsafe.Add(mBase, _consts[1488]))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = base.I64_extend_i32_u(v277 + v278<<(uint(v280)%32))
 	v287 = v267
 	goto L1
