@@ -8,6 +8,18 @@ each test an independent database from that initial state.
 
 Version documented here: Python `0.7.1` / Go `v0.7.1` ([release notes](release/NOTES-v0.7.1.md)).
 
+> **Testing for production MySQL?** mariamem uses MariaDB's default `sql_mode`.
+> It omits `ONLY_FULL_GROUP_BY`, which MySQL 8.0 enables by default. A query
+> such as `SELECT name FROM users GROUP BY country` can pass here but fail in
+> production: if `country` is not a unique key, the query does not specify
+> which user's name to return for each country.
+>
+> Check `SELECT @@SESSION.sql_mode` on a production application connection.
+> On `main` (not in v0.7.1), you can set the supported modes at startup in
+> [Go](docs/go.md#startup-sql_mode) or [Python/pytest](docs/python-reference.md#startup-sql_mode).
+> Matching modes catches some differences; it does not make MariaDB behave
+> exactly like MySQL. See [SQL mode limits](docs/compatibility.md#startup-sql_mode-limits).
+
 ## Installation
 
 Release CI runs the Go backend on macOS (arm64), Linux (x86_64 and arm64),
