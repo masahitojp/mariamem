@@ -1897,10 +1897,10 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209+int32(36))), 0, 4))) = v211
 							v216 = v209 + v210
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12399)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12400)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 12, 4))) = v11
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12400)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12402)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+140)) = v216
 						v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
 						v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228+int32(24))), 0, 4)))
@@ -1923,9 +1923,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 									*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 									v259 = v249 + v250
 								}
-								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-								*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+								*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 								*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 								v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2062,9 +2062,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 							v251 = v236
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 							v259 = v249 + v250
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 							v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2202,10 +2202,10 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 					v211 = v197
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209+int32(36))), 0, 4))) = v211
 					v216 = v209 + v210
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12399)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12400)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 12, 4))) = v11
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12400)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12402)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+140)) = v216
 					v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
 					v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228+int32(24))), 0, 4)))
@@ -2228,9 +2228,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 								v259 = v249 + v250
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 							v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2367,9 +2367,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 						v251 = v236
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 						v259 = v249 + v250
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 						v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2592,10 +2592,10 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209+int32(36))), 0, 4))) = v211
 						v216 = v209 + v210
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12399)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12400)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 12, 4))) = v11
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12400)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12402)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+140)) = v216
 					v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
 					v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228+int32(24))), 0, 4)))
@@ -2618,9 +2618,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 								v259 = v249 + v250
 							}
-							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+							*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 							*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 							v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2757,9 +2757,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 						v251 = v236
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 						v259 = v249 + v250
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 						v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -2897,10 +2897,10 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 				v211 = v197
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209+int32(36))), 0, 4))) = v211
 				v216 = v209 + v210
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12399)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 4, 4))) = int32(12400)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v216)), 12, 4))) = v11
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12400)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v216))+8)) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v216)))) = int32(12402)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+140)) = v216
 				v228 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
 				v231 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v228+int32(24))), 0, 4)))
@@ -2923,9 +2923,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 							v259 = v249 + v250
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 						v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))
@@ -3062,9 +3062,9 @@ func F__Z16fts_cache_createP12dict_table_t(m *base.Module, l0 int32) int32 {
 					v251 = v236
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v249+int32(36))), 0, 4))) = v251
 					v259 = v249 + v250
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12400)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12401)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12399)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 8, 4))) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v259)))) = int32(12402)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v259))+4)) = int32(12400)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+136)) = v259
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v259)), 12, 4))) = int32(0)
 					v269 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+8))

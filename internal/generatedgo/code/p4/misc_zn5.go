@@ -2056,10 +2056,10 @@ func F__ZN5fts_tC2EPK12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32,
 				v43 = v38
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(36))), 0, 4))) = v42
 				v47 = v41 + v43
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = int32(12399)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = int32(12400)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 12, 4))) = l2
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+8)) = int32(12400)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+8)) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(12402)
 				v55 = int32(4)
 				v57 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v47, v55, v55)
 				mBase = m.M
@@ -2084,10 +2084,10 @@ func F__ZN5fts_tC2EPK12dict_table_tP16mem_block_info_t(m *base.Module, l0 int32,
 			v43 = v27
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v41+int32(36))), 0, 4))) = v42
 			v47 = v41 + v43
-			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = int32(12399)
+			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 4, 4))) = int32(12400)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v47)), 12, 4))) = l2
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+8)) = int32(12400)
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(12401)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v47))+8)) = int32(12401)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v47)))) = int32(12402)
 			v55 = int32(4)
 			v57 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v47, v55, v55)
 			mBase = m.M
@@ -2852,7 +2852,7 @@ func F__ZN5tpool13simulated_aio9submit_ioEPNS_5aiocbE(m *base.Module, l0 int32, 
 	_ = v13
 	var v17 int32
 	_ = v17
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4))) = int32(12512)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 48, 4))) = int32(12513)
 	v5 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+28))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 56, 4))) = v5
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+52)) = l1

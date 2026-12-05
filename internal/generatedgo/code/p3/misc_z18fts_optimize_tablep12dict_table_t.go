@@ -2431,10 +2431,10 @@ L12:
 	goto L11
 L13:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 4, 4))) = int32(12388)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 4, 4))) = int32(12389)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v125)), 12, 4))) = v52
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v125))+8)) = int32(12389)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v125)))) = int32(12390)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v125))+8)) = int32(12390)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v125)))) = int32(12391)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v93)), 4, 4))) = v125
 	v136 = F__Z18fts_doc_ids_createv(m)
 	mBase = m.M
@@ -2888,7 +2888,7 @@ L82:
 	}
 L83:
 	;
-	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v330, int32(8699204), int32(12411), v322+int32(808))
+	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v330, int32(8699204), int32(12412), v322+int32(808))
 	mBase = m.M
 	v337 = m.ExcPending
 	if v337 != 0 {
@@ -3904,10 +3904,10 @@ L197:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v987+int32(36))), 0, 4))) = v988
 	v992 = v986 + v987
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v992)), 4, 4))) = int32(12388)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v992)), 4, 4))) = int32(12389)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v992)), 12, 4))) = v894
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v992))+8)) = int32(12389)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v992)))) = int32(12390)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v992))+8)) = int32(12390)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v992)))) = int32(12391)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v927))+16)) = v992
 	v1003 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v992, int32(4), int32(128))
 	mBase = m.M
@@ -3999,7 +3999,7 @@ L206:
 L207:
 	;
 	v1130 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v761))+120))
-	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v1126, int32(8699204), int32(12391), v1130)
+	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v1126, int32(8699204), int32(12392), v1130)
 	mBase = m.M
 	v1132 = m.ExcPending
 	if v1132 != 0 {
@@ -5019,7 +5019,7 @@ L334:
 	goto L337
 L335:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v760))+4)) = int32(12392)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v760))+4)) = int32(12393)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v760)))) = v761
 	v1743 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v761))+112))
 	if v1743 != 0 {

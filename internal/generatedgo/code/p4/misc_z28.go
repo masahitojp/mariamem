@@ -2148,10 +2148,10 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 						if v56 != 0 {
 							v58 = v56
 						} else {
-							v58 = int32(16406)
+							v58 = int32(16407)
 						}
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
-						v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
+						v64, v64__h = base.Simd_p_fx690(m, 0x401900004018, 0x2b5900002b58, v54, v54__h, 0x0, 0x0)
 						v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+8))
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
 						*(*int32)(unsafe.Add(mBase, _consts[1635])) = v49
@@ -2183,10 +2183,10 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 								if v56 != 0 {
 									v58 = v56
 								} else {
-									v58 = int32(16406)
+									v58 = int32(16407)
 								}
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
-								v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
+								v64, v64__h = base.Simd_p_fx690(m, 0x401900004018, 0x2b5900002b58, v54, v54__h, 0x0, 0x0)
 								v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+8))
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
 								*(*int32)(unsafe.Add(mBase, _consts[1635])) = v49
@@ -2237,10 +2237,10 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 					if v56 != 0 {
 						v58 = v56
 					} else {
-						v58 = int32(16406)
+						v58 = int32(16407)
 					}
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
-					v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
+					v64, v64__h = base.Simd_p_fx690(m, 0x401900004018, 0x2b5900002b58, v54, v54__h, 0x0, 0x0)
 					v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+8))
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
 					*(*int32)(unsafe.Add(mBase, _consts[1635])) = v49
@@ -2272,10 +2272,10 @@ func F__Z28initialize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 							if v56 != 0 {
 								v58 = v56
 							} else {
-								v58 = int32(16406)
+								v58 = int32(16407)
 							}
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752104, 0, 4))) = v58
-							v64, v64__h = base.Simd_p_fx690(m, 0x401800004017, 0x2b5800002b57, v54, v54__h, 0x0, 0x0)
+							v64, v64__h = base.Simd_p_fx690(m, 0x401900004018, 0x2b5900002b58, v54, v54__h, 0x0, 0x0)
 							v68 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v52))+8))
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = v68
 							*(*int32)(unsafe.Add(mBase, _consts[1635])) = v49

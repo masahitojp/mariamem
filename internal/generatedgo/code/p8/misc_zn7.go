@@ -2338,7 +2338,7 @@ func F__ZN7Trigger20change_on_table_nameEPv(m *base.Module, l0 int32, l1 int32) 
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+600)) = v31 + int32(596)
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 556, 4))) = v36
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+552)) = v37
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+548)) = int32(11643)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+548)) = int32(11644)
 			v98 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+548))
 			*(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v98
 			v100 = int32(1)

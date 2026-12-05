@@ -411,7 +411,7 @@ L45:
 	;
 	v122 = *(*int32)(unsafe.Add(mBase, _consts[860]))
 	v124 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27479536, 0, 4)))
-	F_my_qsort(m, v122, v117, v124, int32(11498))
+	F_my_qsort(m, v122, v117, v124, int32(11499))
 	mBase = m.M
 	v127 = m.ExcPending
 	if v127 != 0 {
@@ -3460,9 +3460,9 @@ func F__Z15fsp_binlog_initv(m *base.Module) int32 {
 	*(*int32)(unsafe.Add(mBase, _consts[1209])) = int32(1177)
 	*(*int32)(unsafe.Add(mBase, _consts[1210])) = v191
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589608, 116, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589692, 0, 4))) = int32(12469)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589684, 0, 4))) = int32(12470)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589680, 0, 4))) = int32(12471)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589692, 0, 4))) = int32(12470)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589684, 0, 4))) = int32(12471)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589680, 0, 4))) = int32(12472)
 	v250 = int64(-1)
 	v251 = int32(0)
 	atomic.StoreUint64((*uint64)(unsafe.Add(mBase, base.AtomicEA(m, int32(27589728), int32(0), 8))), uint64(v250))
@@ -12275,7 +12275,7 @@ L298:
 L299:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v1227)), 72, 4))) = l2
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1227))+68)) = int32(11707)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1227))+68)) = int32(11708)
 	v1246 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v1227))+16))
 	if v1246 != 0 {
 		v1227 = v1246

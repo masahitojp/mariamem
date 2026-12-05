@@ -1605,7 +1605,7 @@ L7:
 L8:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v35)), 828, 4))) = int32(16875240)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+824)) = int32(12463)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+824)) = int32(12464)
 	v51, v51__h = 0x0, 0x0
 	v52 = int32(72)
 	base.Simd_p_v128_store(m, v35, v52, v51, v51__h)
@@ -1688,7 +1688,7 @@ L18:
 L19:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+812)) = int32(16875300)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+808)) = int32(12464)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+808)) = int32(12465)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v35))+800)) = v35 + int32(72)
 	v84 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18741880, 0, 4)))
 	v87 = F__ZL31scan_system_tablespace_metadataP12dict_table_tNSt3__28functionIF7dberr_tyN3st_4spanIKcEEEEE(m, v84, v35+int32(800))
@@ -2329,7 +2329,7 @@ L127:
 	v552 = v550 - int32(48)
 	m.G0 = v552
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v552)), 44, 4))) = int32(16875360)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v552))+40)) = int32(12462)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v552))+40)) = int32(12463)
 	v559 = *(*int32)(unsafe.Add(mBase, _consts[14295]))
 	v562 = F__ZL31scan_system_tablespace_metadataP12dict_table_tNSt3__28functionIF7dberr_tyN3st_4spanIKcEEEEE(m, v559, v552+int32(32))
 	mBase = m.M

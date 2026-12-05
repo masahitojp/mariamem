@@ -205,7 +205,7 @@ func F__Z27fil_space_create_crypt_data16fil_encryption_tj(m *base.Module, l0 int
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(108))), 0, 8))) = v40
 				v44 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v31))))
 				*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6+int32(116))), 0, 8))) = v44
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+88)) = int32(12465)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v6))+88)) = int32(12466)
 				if l0 != int32(2) {
 					v54 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27589024, 0, 4)))
 					if v54|l0 != 0 {

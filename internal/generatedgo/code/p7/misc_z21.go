@@ -4284,9 +4284,9 @@ func F__Z21xa_recover_get_fieldsP3THDP4ListI4ItemEPPFcPvS5_E(m *base.Module, l0 
 							v176 = v174 & int32(512)
 							if l2 != 0 {
 								if v176 != 0 {
-									v179 = int32(16663)
-								} else {
 									v179 = int32(16664)
+								} else {
+									v179 = int32(16665)
 								}
 								*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 0, 4))) = v179
 							} else {

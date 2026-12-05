@@ -784,7 +784,7 @@ func F__Z20fts_config_get_valueP5trx_tP11fts_table_tPKcP12fts_string_t(m *base.M
 				}
 			}
 		} else {
-			F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v13, int32(8699204), int32(12387), l3)
+			F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v13, int32(8699204), int32(12388), l3)
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {

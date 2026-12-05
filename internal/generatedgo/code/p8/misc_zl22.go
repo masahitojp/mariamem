@@ -2463,7 +2463,7 @@ func F__ZL22fts_read_synced_doc_idPK12dict_table_tPyP5trx_t(m *base.Module, l0 i
 		if v30 != 0 {
 			return int32(0)
 		} else {
-			F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v29, int32(8699204), int32(12410), l1)
+			F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v29, int32(8699204), int32(12411), l1)
 			mBase = m.M
 			v34 = m.ExcPending
 			if v34 != 0 {
@@ -7870,7 +7870,7 @@ func F__ZL22i_s_cmp_per_index_fillP3THDP10TABLE_LISTP4Item(m *base.Module, l0 in
 func F__ZL22innodb_sys_tables_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12607)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12608)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18751552)
 	return int32(0)
 }

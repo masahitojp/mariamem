@@ -4802,7 +4802,7 @@ L26:
 func F__ZL24i_s_fts_index_table_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12598)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12599)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18747664)
 	return int32(0)
 }

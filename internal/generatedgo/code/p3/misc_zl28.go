@@ -743,7 +743,7 @@ func F__ZL28start_binlog_prealloc_threadv(m *base.Module) {
 	v5 = v3 - int32(16)
 	m.G0 = v5
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, 27614612, 0, 1))) = uint8(v1)
-	v13 = F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_(m, v5+int32(12), int32(12473))
+	v13 = F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvrefIT_ES0_EE5valueEiE4typeELi0EEEOS5_DpOT0_(m, v5+int32(12), int32(12474))
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {

@@ -1650,7 +1650,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 		return int32(0)
 	} else {
 		v19 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18673076), int32(0), 4)))))
-		v25 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(4), v19+int32(32), int32(12567), v7+int32(144))
+		v25 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(4), v19+int32(32), int32(12568), v7+int32(144))
 		mBase = m.M
 		v26 = m.ExcPending
 		if v26 != 0 {
@@ -1683,7 +1683,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 			}
 			return int32(0)
 		} else {
-			v30 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v13, int32(12566), v25)
+			v30 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v13, int32(12567), v25)
 			mBase = m.M
 			v31 = m.ExcPending
 			if v31 != 0 {
@@ -1836,7 +1836,7 @@ func F__Z21trx_recover_for_mysqlP5xid_tj(m *base.Module, l0 int32, l1 int32) int
 										if v107 != 0 {
 											return int32(0)
 										} else {
-											v110 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v106, int32(12568), int32(0))
+											v110 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v106, int32(12569), int32(0))
 											mBase = m.M
 											v111 = m.ExcPending
 											if v111 != 0 {

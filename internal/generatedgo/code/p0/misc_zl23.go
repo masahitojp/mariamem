@@ -8271,14 +8271,14 @@ L61:
 func F__ZL23innodb_sys_foreign_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12613)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12614)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18753632)
 	return int32(0)
 }
 func F__ZL23innodb_sys_virtual_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12611)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12612)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18753184)
 	return int32(0)
 }

@@ -2224,7 +2224,7 @@ func F__ZN22Sql_cmd_optimize_table7executeEP3THD(m *base.Module, l0 int32, l1 in
 	} else {
 		v31 = int32(1)
 		v32 = int32(0)
-		v39 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v12, v10+int32(3168), int32(16825216), int32(13), v31, v32, v32, v32, int32(10922), v32, v32, v31)
+		v39 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v12, v10+int32(3168), int32(16825216), int32(13), v31, v32, v32, v32, int32(10923), v32, v32, v31)
 		mBase = m.M
 		v40 = m.ExcPending
 		if v40 != 0 {

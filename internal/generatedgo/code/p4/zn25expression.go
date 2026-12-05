@@ -438,7 +438,7 @@ func F__ZN25Expression_cache_tmptable4initEv(m *base.Module, l0 int32) {
 								v118 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+228))
 								v119 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v118)), 8, 4)))
 								v120 = int32(1)
-								v126 = F__ZN5TABLE11add_tmp_keyEjjPFjPhES0_b(m, v116, int32(0), v119-v120, int32(15222), v9+int32(8), v120)
+								v126 = F__ZN5TABLE11add_tmp_keyEjjPFjPhES0_b(m, v116, int32(0), v119-v120, int32(15223), v9+int32(8), v120)
 								mBase = m.M
 								v127 = m.ExcPending
 								if v127 != 0 {

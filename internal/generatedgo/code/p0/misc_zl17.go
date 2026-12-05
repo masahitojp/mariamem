@@ -8,9 +8,9 @@ import (
 func F__ZL17client_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14932)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14933)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18766016)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14933)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14934)
 	return int32(0)
 }
 func F__ZL17cmp_ror_scan_infoPKvS0_(m *base.Module, l0 int32, l1 int32) int32 {

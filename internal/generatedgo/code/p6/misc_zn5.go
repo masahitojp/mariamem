@@ -2917,8 +2917,8 @@ L5:
 	v15 = m.G0
 	v17 = v15 - int32(16)
 	m.G0 = v17
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(12333)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = int32(12334)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v13)), 16, 4))) = int32(12334)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13))+12)) = int32(12335)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v13))+4)) = int64(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v13)))) = int32(16858304)
 	goto L9
@@ -3540,7 +3540,7 @@ L83:
 	v503 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v501)), 12, 4))) = v503
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v501))+8)) = v494
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v501))+4)) = int32(12335)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v501))+4)) = int32(12336)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v501)))) = int32(16858200)
 	base.MemoryFill(m, v494+int32(76), v503, int32(84))
 	goto L86
@@ -3562,7 +3562,7 @@ L86:
 	;
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v494)), 168, 8))) = int64(0)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v494))+164)) = v13
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v494))+160)) = int32(12336)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v494))+160)) = int32(12337)
 	v519, v519__h = 0x0, 0x0
 	base.Simd_p_v128_store(m, v494, int32(176), v519, v519__h)
 	v522 = int32(0)

@@ -11282,7 +11282,7 @@ func F__ZL33get_partition_id_linear_key_nosubP14partition_infoPjPx(m *base.Modul
 func F__ZL33i_s_innodb_buffer_pool_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12604)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12605)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18748224)
 	return int32(0)
 }
@@ -11862,7 +11862,7 @@ L7:
 	v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 340, 4)))
 	v32 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+96))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 32, 4))) = l0
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10975)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10976)
 	if v32 != 0 {
 		goto L8
 	} else {
@@ -11870,11 +11870,11 @@ L7:
 	}
 L8:
 	;
-	v38 = int32(10977)
+	v38 = int32(10978)
 	goto L10
 L9:
 	;
-	v38 = int32(10978)
+	v38 = int32(10979)
 	goto L10
 L10:
 	;
@@ -11900,11 +11900,11 @@ L12:
 	}
 L13:
 	;
-	v54 = int32(10979)
+	v54 = int32(10980)
 	goto L15
 L14:
 	;
-	v54 = int32(10980)
+	v54 = int32(10981)
 	goto L15
 L15:
 	;

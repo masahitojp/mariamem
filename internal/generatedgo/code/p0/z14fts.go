@@ -423,7 +423,7 @@ L31:
 	}
 L32:
 	;
-	v77 = F__Z23fts_doc_fetch_by_doc_idP13fts_get_doc_tyP12dict_index_tmPFmPvS3_ES3_(m, int32(0), v64, v71, int32(2), int32(12404), l0)
+	v77 = F__Z23fts_doc_fetch_by_doc_idP13fts_get_doc_tyP12dict_index_tmPFmPvS3_ES3_(m, int32(0), v64, v71, int32(2), int32(12405), l0)
 	mBase = m.M
 	v78 = m.ExcPending
 	if v78 != 0 {
@@ -476,7 +476,7 @@ L39:
 	v115 = v112 + v113*v103
 	v116 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v115)), 0, 4)))
 	v117 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v116)), 0, 4)))
-	v120 = F__Z23fts_doc_fetch_by_doc_idP13fts_get_doc_tyP12dict_index_tmPFmPvS3_ES3_(m, int32(0), v111, v117, int32(2), int32(12405), v115)
+	v120 = F__Z23fts_doc_fetch_by_doc_idP13fts_get_doc_tyP12dict_index_tmPFmPvS3_ES3_(m, int32(0), v111, v117, int32(2), int32(12406), v115)
 	mBase = m.M
 	v121 = m.ExcPending
 	if v121 != 0 {

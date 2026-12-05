@@ -1057,7 +1057,7 @@ L98:
 func F__ZL28i_s_cmp_per_index_reset_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12590)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12591)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18745616)
 	return int32(0)
 }
@@ -1449,7 +1449,7 @@ L48:
 func F__ZL28innodb_sys_foreign_cols_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12614)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12615)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18753936)
 	return int32(0)
 }

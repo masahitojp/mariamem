@@ -205,8 +205,8 @@ L14:
 L15:
 	;
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+356)) = v21
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = int32(12406)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(12407)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+20)) = int32(12407)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+16)) = int32(12408)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+48)) = int32(0)
 	v29 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v10))+32)) = v29

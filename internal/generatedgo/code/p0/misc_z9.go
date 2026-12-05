@@ -82,11 +82,11 @@ func F__Z9get_fieldP11st_mem_rootP5Field(m *base.Module, l0 int32, l1 int32) int
 func F__Z9heap_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(12962)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12963)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(12963)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(12964)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(6)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12964)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12965)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(12965)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+116)) = int32(12966)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(4)
 	return int32(0)
 }

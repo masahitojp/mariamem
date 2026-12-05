@@ -140,7 +140,7 @@ func F__Z22init_global_user_statsv(m *base.Module) {
 	_ = v13
 	v1 = int32(0)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398228, 0, 4)))
-	v12 = F_my_hash_init2(m, v1, int32(27501328), v1, int32(18485312), v6, v1, v1, int32(11813), int32(663), v1)
+	v12 = F_my_hash_init2(m, v1, int32(27501328), v1, int32(18485312), v6, v1, v1, int32(11814), int32(663), v1)
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {

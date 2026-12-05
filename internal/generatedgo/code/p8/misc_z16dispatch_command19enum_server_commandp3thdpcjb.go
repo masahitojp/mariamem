@@ -8704,7 +8704,7 @@ L797:
 	}
 L798:
 	;
-	v3205 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11614), int32(0))
+	v3205 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11615), int32(0))
 	mBase = m.M
 	v3206 = m.ExcPending
 	if v3206 != 0 {
@@ -9182,7 +9182,7 @@ L854:
 L855:
 	;
 	v3509 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v3114))+1764))
-	F_my_qsort(m, v3509, v3508, int32(528), int32(11615))
+	F_my_qsort(m, v3509, v3508, int32(528), int32(11616))
 	mBase = m.M
 	v3513 = m.ExcPending
 	if v3513 != 0 {

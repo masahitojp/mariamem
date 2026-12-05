@@ -2167,9 +2167,9 @@ L35:
 func F__ZL16table_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14936)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14937)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18767376)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14937)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14938)
 	return int32(0)
 }
 func F__ZL16xid_cache_deleteP3THDRP17XID_cache_element(m *base.Module, l0 int32, l1 int32) {

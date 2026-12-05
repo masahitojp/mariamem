@@ -377,11 +377,11 @@ L10:
 	}
 L11:
 	;
-	v71 = int32(11789)
+	v71 = int32(11790)
 	goto L13
 L12:
 	;
-	v71 = int32(11790)
+	v71 = int32(11791)
 	goto L13
 L13:
 	;
@@ -578,7 +578,7 @@ L36:
 L37:
 	;
 	v141 = int32(0)
-	v148 = F_init_queue(m, v23+int32(148), v126, v141, v141, int32(11791), v23+int32(184), v141, v141)
+	v148 = F_init_queue(m, v23+int32(148), v126, v141, v141, int32(11792), v23+int32(184), v141, v141)
 	mBase = m.M
 	v149 = m.ExcPending
 	if v149 != 0 {

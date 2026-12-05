@@ -1589,8 +1589,8 @@ func F__ZN4ShowL28plugin_init_geometry_columnsEPv(m *base.Module, l0 int32) int3
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = int32(786432)
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+28)) = int64(8589934593)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(13680)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(11505)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+24)) = int32(13681)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(11506)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18763872)
 	return int32(0)
 }

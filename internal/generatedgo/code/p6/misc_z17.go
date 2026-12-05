@@ -8268,8 +8268,8 @@ L153:
 	;
 	v668 = base.AtomicLoad32_16u(m, l0, int32(178))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 44, 4))) = v538
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+40)) = int32(12525)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+36)) = int32(12526)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+40)) = int32(12526)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+36)) = int32(12527)
 	v677 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27621284, 0, 4)))
 	v680 = F_deflateInit2_(m, v35+int32(-60), l2, v677, int32(9), int32(0))
 	mBase = m.M

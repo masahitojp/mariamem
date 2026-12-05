@@ -115,11 +115,18 @@ Host paths such as `/var/lib/mysql-files/data.csv` are outside that filesystem,
 even when the file exists on the machine running the tests. A missing directory
 can produce error 1290 mentioning `--secure-file-priv`.
 
-Client-file transfer with `LOAD DATA LOCAL INFILE` is outside the supported
-import profile. For tests that read a host CSV, parse the CSV in the test client
-and insert the rows using parameterized `INSERT` statements instead. If the
-load statement is shared with production code, replace the data-loading step
-in the test fixture.
+On current-source native-wire builds with MariaDB 12.3.4, direct TCP clients
+can use [MariaDB's standard `LOAD DATA LOCAL INFILE`](https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile#load-data-local-infile).
+mariamem starts with `local_infile` off. Use the server's standard `SET GLOBAL
+local_infile` setting and the client's file permission controls. A Fork starts
+with the default off; it does not inherit a runtime enable from the source DB.
+This does not change non-`LOCAL` file access.
+
+The maintained direct TCP check uses go-sql-driver/mysql with an explicitly
+registered test file. This does not cover [connection routing](connection-routing.md)
+or other guest series, and it does not establish a maximum supported CSV size.
+If the connection path or driver cannot authorize the transfer, read the CSV
+in the test client and use parameterized `INSERT` statements for fixture setup.
 
 <a id="wire-scope-for-current-source-builds"></a>
 
@@ -136,8 +143,10 @@ is not an acceptance result for every client path.
 
 A command that MariaDB recognizes is not necessarily supported by mariamem's
 local test endpoint. In particular, alternative authentication,
-session reset (`COM_RESET_CONNECTION`), user changes, administrative commands,
-and binlog/replication streaming are not promised by this local test profile.
+session reset (`COM_RESET_CONNECTION`), user changes, administrative wire
+commands and binlog/replication streaming are not promised by this local test
+profile. `SET GLOBAL local_infile` is verified SQL for the specific CSV flow
+above, not a guarantee for other administrative operations.
 [Packet and pipelining limits](mysql-protocol.md) still apply; native wire does
 not remove the input-size limit or guarantee arbitrary packet continuation.
 See [CSV files and LOAD DATA](#csv-files-and-load-data) for the import scope.

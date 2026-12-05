@@ -2656,7 +2656,7 @@ L212:
 	}
 L213:
 	;
-	v1041 = m.T0[int32(13016)].(func(*base.Module, int32, int32) int32)(m, l0, v867)
+	v1041 = m.T0[int32(13017)].(func(*base.Module, int32, int32) int32)(m, l0, v867)
 	mBase = m.M
 	v1042 = m.ExcPending
 	if v1042 != 0 {

@@ -14376,7 +14376,7 @@ L11:
 L12:
 	;
 	v36 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18673076), int32(0), 4)))))
-	v42 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v13+int32(28), v36+int32(32), int32(12380), v13+int32(16))
+	v42 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v13+int32(28), v36+int32(32), int32(12381), v13+int32(16))
 	mBase = m.M
 	v43 = m.ExcPending
 	if v43 != 0 {
@@ -14389,7 +14389,7 @@ L13:
 	goto L14
 L14:
 	;
-	v46 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v30, int32(12381), v42)
+	v46 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v30, int32(12382), v42)
 	mBase = m.M
 	v47 = m.ExcPending
 	if v47 != 0 {

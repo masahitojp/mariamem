@@ -1507,8 +1507,8 @@ func F__ZL15read_rand_seed1P3THD(m *base.Module, l0 int32) int64 {
 func F__ZL15user_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14938)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14939)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18767904)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14939)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14940)
 	return int32(0)
 }

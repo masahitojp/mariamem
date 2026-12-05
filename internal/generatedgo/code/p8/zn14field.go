@@ -131,7 +131,7 @@ func F__ZN14Field_longlong5storeEd(m *base.Module, l0 int32, l1 float64) int32 {
 	}
 }
 func F__ZN14field_longlong12collect_enumEv(m *base.Module, l0 int32) int32 {
-	return int32(11278)
+	return int32(11279)
 }
 func F__ZN14field_longlong12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 int64) {
 	mBase := m.M

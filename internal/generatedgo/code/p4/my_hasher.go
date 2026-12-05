@@ -60,10 +60,10 @@ func F_my_hasher_xxh3(m *base.Module, l0 int32) {
 	v2 = int32(0)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = v2
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(11804)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int32(11796)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(11805)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(11806)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 24, 4))) = int32(11805)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+20)) = int32(11797)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(11806)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(11807)
 	v18 = F___wrap_malloc(m, int32(640))
 	mBase = m.M
 	v19 = m.ExcPending

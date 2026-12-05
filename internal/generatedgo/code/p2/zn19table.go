@@ -1322,7 +1322,7 @@ func F__ZN19Table_triggers_list17change_table_nameEP3THDP20TRIGGER_RENAME_PARAMP
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+36)) = l4
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = v23
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v23
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(11645)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(11646)
 				v34 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+20))
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v34
 				v40 = F__ZN19Table_triggers_list16for_all_triggersEM7TriggerFbPvES1_(m, v22, v12+int32(8), v12+int32(28))
@@ -1343,7 +1343,7 @@ func F__ZN19Table_triggers_list17change_table_nameEP3THDP20TRIGGER_RENAME_PARAMP
 						v48 = int32(0)
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+32)) = v48
 						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = v48
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(11645)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(11646)
 						v54 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+20))
 						*(*int64)(unsafe.Add(mBase, uint64(uint32(v12)))) = v54
 						v58 = F__ZN19Table_triggers_list16for_all_triggersEM7TriggerFbPvES1_(m, v44, v12, v12+int32(28))

@@ -2330,7 +2330,7 @@ L16:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 92, 4))) = v57
 	v60 = F___pthread_mutex_unlock(m, int32(27478212))
 	mBase = m.M
-	v64 = m.T0[int32(11495)].(func(*base.Module, int32, int32, int32) int32)(m, l0, v10+int32(12), l2)
+	v64 = m.T0[int32(11496)].(func(*base.Module, int32, int32, int32) int32)(m, l0, v10+int32(12), l2)
 	mBase = m.M
 	v65 = m.ExcPending
 	if v65 != 0 {
@@ -2453,7 +2453,7 @@ L34:
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v10)), 92, 4))) = v131
 	v134 = F___pthread_mutex_unlock(m, int32(27478212))
 	mBase = m.M
-	v138 = m.T0[int32(11495)].(func(*base.Module, int32, int32, int32) int32)(m, l0, v10+int32(12), l2)
+	v138 = m.T0[int32(11496)].(func(*base.Module, int32, int32, int32) int32)(m, l0, v10+int32(12), l2)
 	mBase = m.M
 	v139 = m.ExcPending
 	if v139 != 0 {

@@ -5318,7 +5318,7 @@ func F__ZN4ShowL20spatial_ref_sys_fillEP3THDP10TABLE_LISTP4Item(m *base.Module, 
 func F__ZN4ShowL27plugin_init_spatial_ref_sysEPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(13679)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(13680)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18763664)
 	return int32(0)
 }

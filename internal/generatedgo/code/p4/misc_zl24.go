@@ -5665,8 +5665,8 @@ L56:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+52)) = v297
 	v308 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v187))+16))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+48)) = v308
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+36)) = int32(12582)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+32)) = int32(12407)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+36)) = int32(12583)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+32)) = int32(12408)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v189))+44)) = v189 + int32(68)
 	v317 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v298)), 8, 4)))
 	if v317 != 0 {
@@ -7319,10 +7319,10 @@ L23:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v148+int32(36))), 0, 4))) = v149
 	v153 = v147 + v148
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 4, 4))) = int32(12599)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 4, 4))) = int32(12600)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v153)), 12, 4))) = v115
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v153))+8)) = int32(12600)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v153)))) = int32(12601)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v153))+8)) = int32(12601)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v153)))) = int32(12602)
 	v164 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v153, int32(20), int32(256))
 	mBase = m.M
 	v165 = m.ExcPending
@@ -7435,7 +7435,7 @@ L32:
 L33:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v209)), 828, 4))) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v209))+824)) = int32(12602)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v209))+824)) = int32(12603)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v209))+820)) = v213
 	v245 = F__Z10trx_createv(m)
 	mBase = m.M
@@ -7448,7 +7448,7 @@ L33:
 L34:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v245)), 1428, 4))) = int32(8498098)
-	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v238, int32(8699204), int32(12602), v209+int32(820))
+	F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v238, int32(8699204), int32(12603), v209+int32(820))
 	mBase = m.M
 	v254 = m.ExcPending
 	if v254 != 0 {

@@ -11393,7 +11393,7 @@ L1159:
 	goto L1157
 L1160:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5438))+8)) = int32(12565)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v5438))+8)) = int32(12566)
 	F__Z15log_write_up_toybPK19completion_callback(m, v6598, v6603&int32(1), v5438+int32(8))
 	mBase = m.M
 	v6637 = m.ExcPending

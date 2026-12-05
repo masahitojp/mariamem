@@ -4925,11 +4925,11 @@ L45:
 	}
 L46:
 	;
-	v155 = int32(10981)
+	v155 = int32(10982)
 	goto L48
 L47:
 	;
-	v155 = int32(10982)
+	v155 = int32(10983)
 	goto L48
 L48:
 	;
@@ -5257,13 +5257,13 @@ L2:
 L3:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 0, 4))) = int32(9632)
-	v35 = int32(10974)
+	v35 = int32(10975)
 	goto L1
 L4:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l8)), 32, 4))) = l0
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10975)
-	v35 = int32(10976)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l8)))) = int32(10976)
+	v35 = int32(10977)
 	goto L1
 L5:
 	;

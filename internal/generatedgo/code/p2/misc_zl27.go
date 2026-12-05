@@ -317,7 +317,7 @@ func F__ZL27fts_create_in_mem_aux_tablePKcPK12dict_table_tm(m *base.Module, l0 i
 func F__ZL27i_s_innodb_buffer_page_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12605)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12606)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18749648)
 	return int32(0)
 }

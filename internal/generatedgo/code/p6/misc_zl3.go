@@ -5857,7 +5857,7 @@ func F__ZL31btr_cur_need_opposite_intentionRK10buf_page_tb15btr_intention_tmmPKh
 func F__ZL31i_s_innodb_buffer_page_lru_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12606)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12607)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18750544)
 	return int32(0)
 }

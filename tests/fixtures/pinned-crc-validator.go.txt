@@ -1,4 +1,4 @@
-func Fn18166(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn18167(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
 	_ = mBase
 	var v13 int32
@@ -1388,7 +1388,7 @@ L108:
 	m.G0 = v695
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v695)), 12, 4))) = v686
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v695))+8)) = l1
-	v701 = Fn18165(m, v695+int32(8))
+	v701 = Fn18166(m, v695+int32(8))
 	mBase = m.M
 	if v701 != 0 {
 		goto L114
@@ -1540,7 +1540,7 @@ L130:
 	goto L125
 L131:
 	;
-	v1068 = Fn16662(m, l1)
+	v1068 = Fn16663(m, l1)
 	mBase = m.M
 	v1069 = m.ExcPending
 	if v1069 != 0 {
@@ -1558,7 +1558,7 @@ L132:
 	}
 L133:
 	;
-	v810 = Fn16662(m, l1)
+	v810 = Fn16663(m, l1)
 	mBase = m.M
 	v811 = m.ExcPending
 	if v811 != 0 {
@@ -1745,10 +1745,10 @@ L157:
 	}
 L158:
 	;
-	v1057 = Fn16663(m, l1+int32(4), int32(22))
+	v1057 = Fn16664(m, l1+int32(4), int32(22))
 	mBase = m.M
 	v1061 = *(*int32)(unsafe.Add(mBase, _consts[968]))
-	v1064 = Fn16663(m, l1+int32(38), v1061-int32(46))
+	v1064 = Fn16664(m, l1+int32(38), v1061-int32(46))
 	mBase = m.M
 	goto L159
 L159:

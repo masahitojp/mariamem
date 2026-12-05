@@ -967,7 +967,7 @@ func F__ZNSt3__28ios_base4InitC2Ev(m *base.Module, l0 int32) int32 {
 																						v449 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v441))))
 																						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v449+v438)), 72, 4))) = v436
 																						m.G0 = v24 + int32(16)
-																						F___cxa_atexit(m, int32(12440))
+																						F___cxa_atexit(m, int32(12441))
 																						mBase = m.M
 																						v472 = m.ExcPending
 																						if v472 != 0 {

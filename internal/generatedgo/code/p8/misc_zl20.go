@@ -2124,7 +2124,7 @@ L141:
 func F__ZL20i_s_fts_deleted_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12595)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12596)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18747472)
 	return int32(0)
 }
@@ -3966,11 +3966,11 @@ L173:
 	}
 L174:
 	;
-	v506 = int32(12697)
+	v506 = int32(12698)
 	goto L176
 L175:
 	;
-	v506 = int32(12698)
+	v506 = int32(12699)
 	goto L176
 L176:
 	;

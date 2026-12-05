@@ -79,14 +79,14 @@ func F__ZL19fix_host_cache_sizeP7sys_varP3THD13enum_var_type(m *base.Module, l0 
 func F__ZL19i_s_fts_config_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12603)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12604)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18748048)
 	return int32(0)
 }
 func F__ZL19innodb_metrics_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12593)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12594)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18746544)
 	return int32(0)
 }

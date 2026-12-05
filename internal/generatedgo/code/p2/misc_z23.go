@@ -951,7 +951,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 					} else {
 						v23 = v21
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1428, 4))) = int32(8501047)
-						F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12393), l2)
+						F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12394), l2)
 						mBase = m.M
 						v29 = m.ExcPending
 						if v29 != 0 {
@@ -1031,7 +1031,7 @@ func F__Z23fts_table_fetch_doc_idsP5trx_tP11fts_table_tP13fts_doc_ids_t(m *base.
 				} else {
 					v23 = l0
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v23)), 1428, 4))) = int32(8501047)
-					F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12393), l2)
+					F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v11, int32(8699204), int32(12394), l2)
 					mBase = m.M
 					v29 = m.ExcPending
 					if v29 != 0 {
@@ -2109,7 +2109,7 @@ func F__Z23init_global_table_statsv(m *base.Module) {
 	v1 = int32(0)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398228, 0, 4)))
-	v13 = F_my_hash_init2(m, v1, int32(27501456), v1, v5, v7, v1, v1, int32(11814), int32(663), v1)
+	v13 = F_my_hash_init2(m, v1, int32(27501456), v1, v5, v7, v1, v1, int32(11815), int32(663), v1)
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {
@@ -2358,7 +2358,7 @@ L26:
 	}
 L27:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+20)) = int32(11508)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+20)) = int32(11509)
 	goto L20
 L28:
 	;

@@ -3066,7 +3066,7 @@ func F__ZN19Table_triggers_list29change_table_name_in_triggersEP3THDPK25st_mysql
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+540)) = l1
 	v16 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 1880, 8)))
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+20)) = int32(0)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int32(11644)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = int32(11645)
 	v21 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+16))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+8)) = v21
 	v27 = F__ZN19Table_triggers_list16for_all_triggersEM7TriggerFbPvES1_(m, l0, v12+int32(8), v12+int32(540))

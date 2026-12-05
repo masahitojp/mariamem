@@ -2784,7 +2784,7 @@ L46:
 	;
 	v183 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 56, 4)))
 	v184 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v38)), 60, 4)))
-	F_my_qsort(m, v183, v184, int32(4), int32(11387))
+	F_my_qsort(m, v183, v184, int32(4), int32(11388))
 	mBase = m.M
 	v188 = m.ExcPending
 	if v188 != 0 {
@@ -6172,7 +6172,7 @@ L73:
 	v188 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27414908, 0, 4)))
 	v191 = int32(0)
 	v193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406104, 0, 4)))
-	v200 = F_my_hash_init2(m, v188, v17-int32(-64), v191, v193, int32(16), v191, v191, int32(16981), v191, int32(1))
+	v200 = F_my_hash_init2(m, v188, v17-int32(-64), v191, v193, int32(16), v191, v191, int32(16982), v191, int32(1))
 	mBase = m.M
 	v201 = m.ExcPending
 	if v201 != 0 {

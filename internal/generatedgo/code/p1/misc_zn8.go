@@ -7626,7 +7626,7 @@ func F__ZN8feedbackL4initEPv(m *base.Module, l0 int32) int32 {
 	v19 = v17 + int32(-64)
 	m.G0 = v19
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v2
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(12909)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = int32(12910)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18761600)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27750348, 0, 4))) = l0
 	v30 = int32(27749836)
@@ -8455,7 +8455,7 @@ L113:
 	goto L115
 L114:
 	;
-	v679 = F___wrap_pthread_create(m, int32(27750368), v498+int32(28), int32(12910), int32(0))
+	v679 = F___wrap_pthread_create(m, int32(27750368), v498+int32(28), int32(12911), int32(0))
 	mBase = m.M
 	v680 = m.ExcPending
 	if v680 != 0 {

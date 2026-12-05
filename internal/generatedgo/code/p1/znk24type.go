@@ -316,7 +316,7 @@ func F__ZNK24Type_handler_assoc_array25make_table_field_from_defEP11TABLE_SHAREP
 			*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v14)), 488, 8))) = int64(0)
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v14)))) = int32(16886100)
 			v108 = int32(0)
-			F_init_tree(m, v14+int32(148), v108, v108, int32(44), int32(13069), int32(13070), v108, int32(327680))
+			F_init_tree(m, v14+int32(148), v108, v108, int32(44), int32(13070), int32(13071), v108, int32(327680))
 			mBase = m.M
 			v116 = m.ExcPending
 			if v116 != 0 {

@@ -12770,7 +12770,7 @@ L14:
 	v42 = v40 + int32(488)
 	v43 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42)), 0, 1))) = uint8(v43)
-	v48 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v48 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v49 = m.ExcPending
 	if v49 != 0 {
@@ -12794,7 +12794,7 @@ L16:
 	v54 = m.G1
 	v57 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v54+int32(488))), 0, 1))) = uint8(v57)
-	v62 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v62 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v63 = m.ExcPending
 	if v63 != 0 {
@@ -12877,7 +12877,7 @@ L28:
 	v90 = m.G1
 	v93 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v90+int32(488))), 0, 1))) = uint8(v93)
-	v98 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v98 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v99 = m.ExcPending
 	if v99 != 0 {
@@ -12975,7 +12975,7 @@ L41:
 	v114 = m.G1
 	v117 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v114+int32(488))), 0, 1))) = uint8(v117)
-	v122 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v122 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v123 = m.ExcPending
 	if v123 != 0 {
@@ -13146,7 +13146,7 @@ L65:
 	v185 = v183 + int32(488)
 	v186 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v185)), 0, 1))) = uint8(v186)
-	v191 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v191 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v192 = m.ExcPending
 	if v192 != 0 {
@@ -13180,7 +13180,7 @@ L69:
 	v200 = v198 + int32(488)
 	v201 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v200)), 0, 1))) = uint8(v201)
-	v206 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v206 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v207 = m.ExcPending
 	if v207 != 0 {
@@ -13204,7 +13204,7 @@ L71:
 	v210 = m.G1
 	v213 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v210+int32(488))), 0, 1))) = uint8(v213)
-	v218 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v218 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v219 = m.ExcPending
 	if v219 != 0 {
@@ -13243,7 +13243,7 @@ L75:
 	v236 = m.G1
 	v239 = int32(1)
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v236+int32(488))), 0, 1))) = uint8(v239)
-	v244 = F___cxa_thread_atexit(m, int32(12554), int32(0), int32(8388608))
+	v244 = F___cxa_thread_atexit(m, int32(12555), int32(0), int32(8388608))
 	mBase = m.M
 	v245 = m.ExcPending
 	if v245 != 0 {
@@ -16853,7 +16853,7 @@ func F__ZN19Sql_cmd_check_table7executeEP3THD(m *base.Module, l0 int32, l1 int32
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 132, 4)))
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 324, 4)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v6)), 504, 8))) = int64(677395519)
-	v21 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v6, v4+int32(3168), int32(16825208), int32(6), v3, v3, int32(32), v3, int32(10920), v3, int32(10921), v3)
+	v21 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v6, v4+int32(3168), int32(16825208), int32(6), v3, v3, int32(32), v3, int32(10921), v3, int32(10922), v3)
 	mBase = m.M
 	v24 = m.ExcPending
 	if v24 != 0 {

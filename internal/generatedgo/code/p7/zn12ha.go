@@ -2181,7 +2181,7 @@ L56:
 	goto L50
 L57:
 	;
-	v302 = m.T0[int32(13017)].(func(*base.Module, int32) int32)(m, v269)
+	v302 = m.T0[int32(13018)].(func(*base.Module, int32) int32)(m, v269)
 	mBase = m.M
 	v303 = m.ExcPending
 	if v303 != 0 {

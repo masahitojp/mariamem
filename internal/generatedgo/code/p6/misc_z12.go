@@ -1064,7 +1064,7 @@ func F__Z12fill_pluginsP3THDP10TABLE_LISTP4Item(m *base.Module, l0 int32, l1 int
 	var v11 int32
 	_ = v11
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-	v8 = F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_(m, l0, int32(11495), int32(-1), int32(-2), v7)
+	v8 = F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_(m, l0, int32(11496), int32(-1), int32(-2), v7)
 	mBase = m.M
 	v11 = m.ExcPending
 	if v11 != 0 {

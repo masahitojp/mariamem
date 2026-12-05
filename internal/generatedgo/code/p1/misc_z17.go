@@ -860,7 +860,7 @@ L4:
 	v54 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 8)))
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 0, 8))) = v54
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(0)
-	v61 = F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_(m, l0, int32(11502), int32(4), int32(8), v9)
+	v61 = F__Z24plugin_foreach_with_maskP3THDPFcS0_P13st_plugin_intPvEijS3_(m, l0, int32(11503), int32(4), int32(8), v9)
 	mBase = m.M
 	v62 = m.ExcPending
 	if v62 != 0 {
@@ -2934,10 +2934,10 @@ L26:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v96+int32(36))), 0, 4))) = v98
 	v102 = v96 + v97
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 4, 4))) = int32(12419)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 4, 4))) = int32(12420)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v102)), 12, 4))) = v77
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102))+8)) = int32(12420)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102)))) = int32(12421)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102))+8)) = int32(12421)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v102)))) = int32(12422)
 	v110 = int32(8)
 	v112 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v102, v110, v110)
 	mBase = m.M

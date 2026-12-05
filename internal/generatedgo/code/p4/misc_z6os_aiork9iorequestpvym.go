@@ -195,9 +195,9 @@ func F__Z6os_aioRK9IORequestPvym(m *base.Module, l0 int32, l1 int32, l2 int64, l
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 16, 4))) = l1
 			*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v37)), 28, 4))) = v36 + int32(112)
 			if v12 != 0 {
-				v45 = int32(12520)
-			} else {
 				v45 = int32(12521)
+			} else {
+				v45 = int32(12522)
 			}
 			*(*int32)(unsafe.Add(mBase, uint64(uint32(v37))+24)) = v45
 			v47 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8))

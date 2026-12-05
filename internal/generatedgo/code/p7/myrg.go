@@ -72,7 +72,7 @@ func F__myrg_init_queue(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		v24 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 84, 4)))
 		if v24 == int32(0) {
 			v27 = int32(0)
-			v32 = F_init_queue(m, v9, v23, v27, v14, int32(13015), v22, v27, v27)
+			v32 = F_init_queue(m, v9, v23, v27, v14, int32(13016), v22, v27, v27)
 			mBase = m.M
 			v35 = m.ExcPending
 			if v35 != 0 {
@@ -89,7 +89,7 @@ func F__myrg_init_queue(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 				}
 			}
 		} else {
-			v46 = F_reinit_queue(m, v9, v23, v14, int32(13015), v22)
+			v46 = F_reinit_queue(m, v9, v23, v14, int32(13016), v22)
 			mBase = m.M
 			v47 = m.ExcPending
 			if v47 != 0 {

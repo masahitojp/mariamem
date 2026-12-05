@@ -257,9 +257,9 @@ func F__ZN6Unique5flushEv(m *base.Module, l0 int32) int32 {
 	v40 = l0 + int32(200)
 	v43 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+552))
 	if v43 != 0 {
-		v44 = int32(11789)
-	} else {
 		v44 = int32(11790)
+	} else {
+		v44 = int32(11791)
 	}
 	v45 = F_tree_walk(m, v40, v44, l0)
 	mBase = m.M

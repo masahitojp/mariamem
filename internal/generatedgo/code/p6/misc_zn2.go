@@ -946,7 +946,7 @@ func F__ZN21Sql_cmd_analyze_table7executeEP3THD(m *base.Module, l0 int32, l1 int
 				v19 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v18)), 324, 4)))
 				v24 = int32(1)
 				v25 = int32(0)
-				v32 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v19, v17+int32(3168), int32(16825200), int32(6), v24, v25, v25, v25, int32(10918), v25, v25, v24)
+				v32 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v19, v17+int32(3168), int32(16825200), int32(6), v24, v25, v25, v25, int32(10919), v25, v25, v24)
 				mBase = m.M
 				v33 = m.ExcPending
 				if v33 != 0 {
@@ -5072,7 +5072,7 @@ L31:
 	;
 	v136 = v125 + v126
 	v137 = base.I32_div_u_s(v130, v136)
-	F_my_qsort2(m, v134, v137, v136, int32(15077), v127)
+	F_my_qsort2(m, v134, v137, v136, int32(15078), v127)
 	mBase = m.M
 	v140 = m.ExcPending
 	if v140 != 0 {

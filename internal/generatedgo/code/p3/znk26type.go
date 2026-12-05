@@ -70,7 +70,7 @@ func F__ZNK26Type_handler_string_result14make_in_vectorEP3THDPK12Item_func_inj(m
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = l3
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = l3
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = v20
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(15291)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(15292)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(24)
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v26
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 112, 4))) = v8 + int32(28)

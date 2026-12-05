@@ -915,7 +915,7 @@ func F__Z23init_global_index_statsv(m *base.Module) {
 	v1 = int32(0)
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
 	v7 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398228, 0, 4)))
-	v13 = F_my_hash_init2(m, v1, int32(27501520), v1, v5, v7, v1, v1, int32(11815), int32(663), v1)
+	v13 = F_my_hash_init2(m, v1, int32(27501520), v1, v5, v7, v1, v1, int32(11816), int32(663), v1)
 	mBase = m.M
 	v14 = m.ExcPending
 	if v14 != 0 {

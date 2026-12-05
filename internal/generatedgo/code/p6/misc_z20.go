@@ -4419,15 +4419,15 @@ L46:
 func F__Z20one_thread_schedulerP19scheduler_functionsP14Atomic_counterIjE(m *base.Module, l0 int32) {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999860, 0, 4))) = int32(11817)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999856, 0, 4))) = int32(11816)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919020, 0, 4))) = int32(11819)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919016, 0, 4))) = int32(11818)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4))) = int32(11821)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4))) = int32(11820)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999860, 0, 4))) = int32(11818)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18999856, 0, 4))) = int32(11817)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919020, 0, 4))) = int32(11820)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 18919016, 0, 4))) = int32(11819)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459084, 0, 4))) = int32(11822)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27459080, 0, 4))) = int32(11821)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 4))) = int32(27398228)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0)))) = int32(1)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(11822)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(11823)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+4)) = int32(27414656)
 	return
 }

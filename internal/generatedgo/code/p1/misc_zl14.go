@@ -138,7 +138,7 @@ func F__ZL14join_read_lastP13st_join_table(m *base.Module, l0 int32) int32 {
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 0, 4)))
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 472, 4))) = v2
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = v5
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = int32(11416)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 112, 4))) = int32(11417)
 	v11 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v5))+4))
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v11)), 404, 4)))
 	if v12 == v2 {
@@ -266,10 +266,10 @@ func F__ZL14join_read_lastP13st_join_table(m *base.Module, l0 int32) int32 {
 func F__ZL14myisammrg_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(13018)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(13019)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 120, 4))) = int32(13019)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+104)) = int32(13020)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(10)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(13020)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 152, 4))) = int32(13021)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = int32(18763304)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(256)
 	return int32(0)

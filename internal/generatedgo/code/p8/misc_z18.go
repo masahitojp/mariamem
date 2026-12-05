@@ -6186,8 +6186,8 @@ func F__Z18page_zip_set_allocPvP16mem_block_info_t(m *base.Module, l0 int32, l1 
 	mBase := m.M
 	_ = mBase
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 40, 4))) = l1
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = int32(12525)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(12526)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+36)) = int32(12526)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+32)) = int32(12527)
 	return
 }
 func F__Z18page_zip_write_recP11buf_block_tPKhPK12dict_index_tPKtmP5mtr_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) {

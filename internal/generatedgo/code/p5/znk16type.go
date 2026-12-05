@@ -998,7 +998,7 @@ func F__ZNK16Type_handler_fbtI4UUIDILb0EE20Type_collection_uuidE9Field_fbt16get_
 									if v31 == int32(0) {
 										return int32(1967)
 									} else {
-										return int32(14252)
+										return int32(14253)
 									}
 								}
 							}
@@ -1058,7 +1058,7 @@ func F__ZNK16Type_handler_fbtI4UUIDILb1EE20Type_collection_uuidE14make_in_vector
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 24, 4))) = l3
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = l3
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int32(0)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(14253)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(14254)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(16)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v22
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8)))) = int32(16940876)

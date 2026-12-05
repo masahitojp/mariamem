@@ -5092,7 +5092,7 @@ L17:
 	}
 L18:
 	;
-	v177 = int32(10918)
+	v177 = int32(10919)
 	v179 = int32(0)
 	v185 = l10 & int32(1)
 	v189 = base.B2i32(l10 == v179) | base.B2i32(v185|l9 == v179)
@@ -5135,13 +5135,13 @@ L22:
 	v268 = l0 + int32(296)
 	v273 = v100
 	v274 = l7 ^ int32(-1)
-	v275 = v189 & base.B2i32(l9 == int32(10919))
+	v275 = v189 & base.B2i32(l9 == int32(10920))
 	v276 = v198
 	v277 = v80 + int32(4168)
 	v278 = v14
 	v280 = base.B2i32(l9 != v177) | base.B2i32(l10 != v179)
 	v281 = v185
-	v282 = base.B2i32(l9 == int32(10920)) & v189
+	v282 = base.B2i32(l9 == int32(10921)) & v189
 	v283 = base.B2i32(v198 == v179)
 	v284 = v205
 	v285 = l10 >> (uint(int32(1)) % 32)
@@ -9512,7 +9512,7 @@ L531:
 	;
 	v3293 = v3219 + int32(12)
 	v3294 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v3293)), 0, 4)))
-	v3296 = F__ZN6UniqueC2EPFiPvPKvS2_ES0_jmj(m, v3278, int32(11576), v3293, v3294, v3168, int32(1))
+	v3296 = F__ZN6UniqueC2EPFiPvPKvS2_ES0_jmj(m, v3278, int32(11577), v3293, v3294, v3168, int32(1))
 	mBase = m.M
 	v3297 = m.ExcPending
 	if v3297 != 0 {
@@ -10192,7 +10192,7 @@ L626:
 	v4193 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4187)), 8, 4)))
 	v4194 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4187))+4))
 	v4195 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4194)), 12, 4)))
-	v4199 = F__ZN6Unique4walkEP5TABLEPFiPvjS2_ES2_(m, v4193, v4195, int32(11578), v4055+v4191)
+	v4199 = F__ZN6Unique4walkEP5TABLEPFiPvjS2_ES2_(m, v4193, v4195, int32(11579), v4055+v4191)
 	mBase = m.M
 	v4200 = m.ExcPending
 	if v4200 != 0 {
@@ -10335,7 +10335,7 @@ L643:
 	v4160 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4149))+8))
 	v4161 = *(*int32)(unsafe.Add(mBase, uint64(uint32(v4149))+4))
 	v4162 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4161)), 12, 4)))
-	v4164 = F__ZN6Unique4walkEP5TABLEPFiPvjS2_ES2_(m, v4160, v4162, int32(11577), v4158)
+	v4164 = F__ZN6Unique4walkEP5TABLEPFiPvjS2_ES2_(m, v4160, v4162, int32(11578), v4158)
 	mBase = m.M
 	v4165 = m.ExcPending
 	if v4165 != 0 {

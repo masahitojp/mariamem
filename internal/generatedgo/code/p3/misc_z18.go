@@ -2850,10 +2850,10 @@ func F__Z18fts_doc_ids_createv(m *base.Module) int32 {
 							*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78+int32(36))), 0, 4))) = v80
 							v88 = v78 + v79
 						}
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12399)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12400)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 12, 4))) = v9
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12400)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12401)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12402)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4))) = v88
 						v99 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v88, int32(8), int32(32))
 						mBase = m.M
@@ -2871,10 +2871,10 @@ func F__Z18fts_doc_ids_createv(m *base.Module) int32 {
 					v80 = v65
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78+int32(36))), 0, 4))) = v80
 					v88 = v78 + v79
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12399)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12400)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 12, 4))) = v9
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12400)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12402)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4))) = v88
 					v99 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v88, int32(8), int32(32))
 					mBase = m.M
@@ -2914,10 +2914,10 @@ func F__Z18fts_doc_ids_createv(m *base.Module) int32 {
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78+int32(36))), 0, 4))) = v80
 						v88 = v78 + v79
 					}
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12399)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12400)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 12, 4))) = v9
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12400)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12401)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12402)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4))) = v88
 					v99 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v88, int32(8), int32(32))
 					mBase = m.M
@@ -2935,10 +2935,10 @@ func F__Z18fts_doc_ids_createv(m *base.Module) int32 {
 				v80 = v65
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v78+int32(36))), 0, 4))) = v80
 				v88 = v78 + v79
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12399)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 4, 4))) = int32(12400)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v88)), 12, 4))) = v9
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12400)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v88))+8)) = int32(12401)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v88)))) = int32(12402)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v56)), 4, 4))) = v88
 				v99 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v88, int32(8), int32(32))
 				mBase = m.M

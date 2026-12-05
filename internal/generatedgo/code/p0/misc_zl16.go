@@ -3716,9 +3716,9 @@ func F__ZL16fix_thd_mem_rootP7sys_varP3THD13enum_var_type(m *base.Module, l0 int
 func F__ZL16index_stats_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14934)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(14935)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18767136)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14935)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(14936)
 	return int32(0)
 }
 func F__ZL16maria_hton_panicP10handlerton17ha_panic_function(m *base.Module, l0 int32, l1 int32) int32 {

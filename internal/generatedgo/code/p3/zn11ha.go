@@ -437,7 +437,7 @@ func F__ZN11ha_innobase15statistics_initEP12dict_table_tb(m *base.Module, l0 int
 														if v88 != 0 {
 															return int32(0)
 														} else {
-															F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v77, int32(8540337), int32(12426), l1)
+															F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v77, int32(8540337), int32(12427), l1)
 															mBase = m.M
 															v92 = m.ExcPending
 															if v92 != 0 {
@@ -446,7 +446,7 @@ func F__ZN11ha_innobase15statistics_initEP12dict_table_tb(m *base.Module, l0 int
 																v93 = int32(0)
 																*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v50)), 444, 1))) = uint8(v93)
 																*(*int32)(unsafe.Add(mBase, uint64(uint32(v50))+440)) = l1
-																F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v77, int32(8540314), int32(12427), v50+int32(440))
+																F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v77, int32(8540314), int32(12428), v50+int32(440))
 																mBase = m.M
 																v101 = m.ExcPending
 																if v101 != 0 {
@@ -3938,7 +3938,7 @@ func F__ZN11ha_innobase26register_query_cache_tableEP3THDPKcjPPFcS1_S3_jPyES4_(m
 	var v14 int32
 	_ = v14
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l5)), 0, 8))) = int64(0)
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = int32(12647)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l4)), 0, 4))) = int32(12648)
 	v11 = F__ZL41innobase_query_caching_of_table_permittedP3THDPKcjPy(m, l1, l2, l3, l5)
 	mBase = m.M
 	v14 = m.ExcPending

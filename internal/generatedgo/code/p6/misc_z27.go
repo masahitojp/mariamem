@@ -15,7 +15,7 @@ func F__Z27fill_optimizer_costs_tablesP3THDP10TABLE_LISTP4Item(m *base.Module, l
 	var v9 int32
 	_ = v9
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-	v6 = F_process_optimizer_costs(m, int32(11507), v5)
+	v6 = F_process_optimizer_costs(m, int32(11508), v5)
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {

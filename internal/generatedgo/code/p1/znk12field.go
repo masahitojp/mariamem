@@ -167,12 +167,12 @@ func F__ZNK12Field_vector13get_copy_funcEPK5Field(m *base.Module, l0 int32, l1 i
 			v13 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 92, 4)))
 			v14 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 92, 4)))
 			if v13 != v14 {
-				return int32(16342)
+				return int32(16343)
 			} else {
 				v16 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 148, 4)))
 				v17 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
 				if v16 != v17 {
-					return int32(16342)
+					return int32(16343)
 				} else {
 					return int32(2972)
 				}

@@ -600,13 +600,13 @@ func F__ZL14tina_init_funcPv(m *base.Module, l0 int32) int32 {
 	*(*int64)(unsafe.Add(mBase, base.MemoryEA(m, 27750392, 0, 8))) = v31
 	v36 = int32(0)
 	v40 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27406116, 0, 4)))
-	v47 = F_my_hash_init2(m, v36, int32(27750404), v36, v40, int32(32), v36, v36, int32(12920), v36, v36)
+	v47 = F_my_hash_init2(m, v36, int32(27750404), v36, v40, int32(32), v36, v36, int32(12921), v36, v36)
 	mBase = m.M
 	v50 = m.ExcPending
 	if v50 != 0 {
 		return int32(0)
 	} else {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(12921)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 104, 4))) = int32(12922)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+84)) = int32(17)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+100)) = int32(18763024)
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(388)

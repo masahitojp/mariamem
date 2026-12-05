@@ -788,7 +788,7 @@ L4:
 	*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v25+v22)), 0, 1))) = uint8(v202)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v14))+364)) = v25
 	v205 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 4, 4)))
-	v212 = F__Z14rbt_search_cmpPK8ib_rbt_tP14ib_rbt_bound_tPKvPFiS5_S5_EPFiS5_S5_S5_E(m, v205, v14+int32(376), v14+int32(364), v202, int32(12581))
+	v212 = F__Z14rbt_search_cmpPK8ib_rbt_tP14ib_rbt_bound_tPKvPFiS5_S5_EPFiS5_S5_S5_E(m, v205, v14+int32(376), v14+int32(364), v202, int32(12582))
 	mBase = m.M
 	v213 = m.ExcPending
 	if v213 != 0 {
@@ -1619,7 +1619,7 @@ func F__ZL23fts_query_add_word_freqP11fts_query_tPK12fts_string_t(m *base.Module
 					*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = int64(0)
 					v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v62
-					v66 = F__Z10rbt_createmPFiPKvS0_E(m, int32(16), int32(12409))
+					v66 = F__Z10rbt_createmPFiPKvS0_E(m, int32(16), int32(12410))
 					mBase = m.M
 					v67 = m.ExcPending
 					if v67 != 0 {
@@ -1661,7 +1661,7 @@ func F__ZL23fts_query_add_word_freqP11fts_query_tPK12fts_string_t(m *base.Module
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(v12))+24)) = int64(0)
 				v62 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 8, 4)))
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v12))+16)) = v62
-				v66 = F__Z10rbt_createmPFiPKvS0_E(m, int32(16), int32(12409))
+				v66 = F__Z10rbt_createmPFiPKvS0_E(m, int32(16), int32(12410))
 				mBase = m.M
 				v67 = m.ExcPending
 				if v67 != 0 {

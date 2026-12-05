@@ -315,7 +315,7 @@ func F__ZN15Field_varstring8val_realEv(m *base.Module, l0 int32) float64 {
 	}
 }
 func F__ZN15field_ulonglong12collect_enumEv(m *base.Module, l0 int32) int32 {
-	return int32(11279)
+	return int32(11280)
 }
 func F__ZN15field_ulonglong3addEv(m *base.Module, l0 int32) {
 	mBase := m.M

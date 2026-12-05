@@ -795,6 +795,62 @@ func F__my_b_cache_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 		}
 	}
 }
+func F__my_b_net_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	mBase := m.M
+	_ = mBase
+	var v5 int32
+	_ = v5
+	var v8 int32
+	_ = v8
+	var v9 int64
+	_ = v9
+	var v17 int32
+	_ = v17
+	var v20 int32
+	_ = v20
+	var v31 int32
+	_ = v31
+	var v35 int32
+	_ = v35
+	var v37 int32
+	_ = v37
+	var v39 int64
+	_ = v39
+	v5 = m.G1
+	v8 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5+int32(372))), 0, 4)))
+	v9 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 8, 8)))
+	if v9 == int64(0) {
+		return int32(1)
+	} else {
+		v17 = F_my_net_read_packet(m, v8+int32(576), int32(0))
+		mBase = m.M
+		v20 = m.ExcPending
+		if v20 != 0 {
+			return int32(0)
+		} else {
+			switch v17 + int32(1) {
+			case 0:
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 136, 4))) = int32(-1)
+				return int32(1)
+			case 1:
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int64(0)
+				return int32(1)
+			default:
+				v31 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 592, 4)))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = v31
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 20, 4))) = v31 + v17
+				v35 = int32(*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 0, 1))))
+				*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 0, 1))) = uint8(v35)
+				v37 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16))
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 28, 4))) = v37
+				v39 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))))
+				*(*int64)(unsafe.Add(mBase, uint64(uint32(l0)))) = v39 + base.I64_extend_i32_u(v17)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+16)) = v37 + int32(1)
+				return int32(0)
+			}
+		}
+	}
+}
 func F__my_b_read(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	mBase := m.M
 	_ = mBase

@@ -170,7 +170,7 @@ func F__ZN20Sql_cmd_repair_table7executeEP3THD(m *base.Module, l0 int32, l1 int3
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v5)), 324, 4)))
 	v11 = int32(1)
 	v12 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v4)), 3172, 4)))
-	v23 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v6, v4+int32(3168), int32(16825224), int32(13), v11, base.B2i32(v12&int32(9) != v3), int32(32), int32(10923), int32(10919), v3, int32(10924), v11)
+	v23 = F__ZL17mysql_admin_tableP3THDP10TABLE_LISTP15st_ha_check_optPK25st_mysql_const_lex_string13thr_lock_typebbjPFiS0_S2_S4_EM7handlerFiS0_S4_ESA_b(m, l1, v6, v4+int32(3168), int32(16825224), int32(13), v11, base.B2i32(v12&int32(9) != v3), int32(32), int32(10924), int32(10920), v3, int32(10925), v11)
 	mBase = m.M
 	v26 = m.ExcPending
 	if v26 != 0 {
@@ -2213,7 +2213,7 @@ L130:
 	v615 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64))
 	v617 = v615 + int32(1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+64)) = v617
-	F_qsort(m, l0, v617, int32(8), int32(15290))
+	F_qsort(m, l0, v617, int32(8), int32(15291))
 	mBase = m.M
 	v622 = m.ExcPending
 	if v622 != 0 {

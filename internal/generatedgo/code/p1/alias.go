@@ -3236,6 +3236,9 @@ func F_my_net_write(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 //go:linkname F_net_write_command github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_net_write_command
 func F_net_write_command(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
+//go:linkname F_my_net_read_packet github.com/masahitojp/mariamem/internal/generatedgo/code/p7.F_my_net_read_packet
+func F_my_net_read_packet(m *base.Module, l0 int32, l1 int32) int32
+
 //go:linkname F__ZL12my_real_readP6st_netPmc github.com/masahitojp/mariamem/internal/generatedgo/code/p4.F__ZL12my_real_readP6st_netPmc
 func F__ZL12my_real_readP6st_netPmc(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 

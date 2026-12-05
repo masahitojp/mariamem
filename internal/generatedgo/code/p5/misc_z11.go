@@ -705,7 +705,7 @@ L2:
 	v41 = *(*int64)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l2)), 72, 8)))
 	v42 = *(*int64)(unsafe.Add(mBase, uint64(uint32(l0))+88))
 	v55 = v41 & (v42 ^ int64(-1))
-	v56 = int32(11411)
+	v56 = int32(11412)
 	goto L1
 L3:
 	;
@@ -720,11 +720,11 @@ L4:
 	}
 L5:
 	;
-	v54 = int32(11412)
+	v54 = int32(11413)
 	goto L7
 L6:
 	;
-	v54 = int32(11413)
+	v54 = int32(11414)
 	goto L7
 L7:
 	;

@@ -3152,7 +3152,7 @@ func F__ZN22Item_func_vec_distance18fix_length_and_decEP3THD(m *base.Module, l0 
 	v11 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 132, 4)))
 	switch v11 {
 	case 0:
-		v158 = int32(11619)
+		v158 = int32(11620)
 		goto L3
 	case 1:
 		goto L4
@@ -3182,7 +3182,7 @@ L3:
 	goto L2
 L4:
 	;
-	v158 = int32(11620)
+	v158 = int32(11621)
 	goto L3
 L5:
 	;

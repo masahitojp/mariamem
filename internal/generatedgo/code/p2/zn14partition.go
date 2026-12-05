@@ -1101,7 +1101,7 @@ L91:
 L92:
 	;
 	v315 = int32(0)
-	v320 = F_my_hash_init2(m, v304, v301, v304, int32(18485312), v307*v313, v315, v315, int32(11807), v315, int32(1))
+	v320 = F_my_hash_init2(m, v304, v301, v304, int32(18485312), v307*v313, v315, v315, int32(11808), v315, int32(1))
 	mBase = m.M
 	v321 = m.ExcPending
 	if v321 != 0 {

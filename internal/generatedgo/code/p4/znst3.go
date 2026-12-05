@@ -4467,7 +4467,7 @@ func F__ZNSt3__26threadC2IRFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvref
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v37)))) = v13
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = v37
-				v46 = F___wrap_pthread_create(m, l0, int32(0), int32(12467), v37)
+				v46 = F___wrap_pthread_create(m, l0, int32(0), int32(12468), v37)
 				mBase = m.M
 				v47 = m.ExcPending
 				if v47 != 0 {

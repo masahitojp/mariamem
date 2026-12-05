@@ -4028,9 +4028,9 @@ L119:
 func F__ZL19user_variables_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12913)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12914)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18762464)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(12914)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+12)) = int32(12915)
 	return int32(0)
 }
 func F__ZL19xdes_get_descriptorPK11fil_space_tjP5mtr_tP7dberr_tPP11buf_block_t(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {

@@ -1204,7 +1204,7 @@ func F__Z24init_global_client_statsv(m *base.Module) {
 	_ = v13
 	v1 = int32(0)
 	v6 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27398228, 0, 4)))
-	v12 = F_my_hash_init2(m, v1, int32(27501392), v1, int32(18485312), v6, v1, v1, int32(11813), int32(663), v1)
+	v12 = F_my_hash_init2(m, v1, int32(27501392), v1, int32(18485312), v6, v1, v1, int32(11814), int32(663), v1)
 	mBase = m.M
 	v13 = m.ExcPending
 	if v13 != 0 {
@@ -2359,7 +2359,7 @@ func F__Z24trx_roll_report_progressv(m *base.Module) {
 			return
 		} else {
 			v54 = int32(atomic.LoadUint32((*uint32)(unsafe.Add(mBase, base.AtomicEA(m, int32(18673076), int32(0), 4)))))
-			v60 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(12), v54+int32(32), int32(12383), v7+int32(152))
+			v60 = F__ZN13rw_trx_hash_t24eliminate_duplicates_argI27trx_roll_count_callback_argEC2EmPFcP21rw_trx_hash_element_tPS1_ES5_(m, v7+int32(12), v54+int32(32), int32(12384), v7+int32(152))
 			mBase = m.M
 			v61 = m.ExcPending
 			if v61 != 0 {
@@ -2392,7 +2392,7 @@ func F__Z24trx_roll_report_progressv(m *base.Module) {
 				}
 				return
 			} else {
-				v65 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v48, int32(12382), v60)
+				v65 = F__ZN13rw_trx_hash_t7iterateEP5trx_tPFcPvS2_ES2_(m, int32(18672960), v48, int32(12383), v60)
 				mBase = m.M
 				v66 = m.ExcPending
 				if v66 != 0 {

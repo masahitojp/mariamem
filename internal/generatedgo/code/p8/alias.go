@@ -3347,6 +3347,9 @@ func F__ZNK10my_decimal11to_longlongEb(m *base.Module, l0 int32, l1 int32) int64
 //go:linkname F__ZN10my_decimalC2EP5Field github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F__ZN10my_decimalC2EP5Field
 func F__ZN10my_decimalC2EP5Field(m *base.Module, l0 int32, l1 int32) int32
 
+//go:linkname F_net_write_command github.com/masahitojp/mariamem/internal/generatedgo/code/p6.F_net_write_command
+func F_net_write_command(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
 //go:linkname F__ZN9Sql_allocnwEm github.com/masahitojp/mariamem/internal/generatedgo/code/p7.F__ZN9Sql_allocnwEm
 func F__ZN9Sql_allocnwEm(m *base.Module, l0 int32) int32
 

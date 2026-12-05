@@ -949,7 +949,7 @@ func F__ZL15fts_query_unionP11fts_query_tP12fts_string_t(m *base.Module, l0 int3
 			if v33 != 0 {
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(12578)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v9)), 8, 4))) = int32(12579)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v9))+4)) = l0
 				v41 = F__Z21fts_index_fetch_nodesP5trx_tPP10que_fork_tP11fts_table_tPK12fts_string_tP11fts_fetch_t(m, v11, v9, l0+int32(56), l1, v9+int32(4))
 				mBase = m.M
@@ -1784,7 +1784,7 @@ L52:
 	goto L50
 L53:
 	;
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+8)) = int32(12565)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v111))+8)) = int32(12566)
 	F__Z15log_write_up_toybPK19completion_callback(m, v113, v117&int32(1), v111+int32(8))
 	mBase = m.M
 	v153 = m.ExcPending

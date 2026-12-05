@@ -4345,7 +4345,7 @@ func F__ZN19Table_triggers_list17save_trigger_fileEP3THDPK25st_mysql_const_lex_s
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+600)) = l0 + int32(596)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 8, 4))) = v10
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 20, 4))) = v5
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int32(11643)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = int32(11644)
 	v72 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v8))+16))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v8)))) = v72
 	v77 = F__ZN19Table_triggers_list16for_all_triggersEM7TriggerFbPvES1_(m, l0, v8, v8+int32(8))

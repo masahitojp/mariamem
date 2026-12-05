@@ -1410,7 +1410,7 @@ L5:
 	goto L6
 L6:
 	;
-	v44 = m.T0[int32(11392)].(func(*base.Module, int32, int32, int32) int32)(m, v38, v37, l1)
+	v44 = m.T0[int32(11393)].(func(*base.Module, int32, int32, int32) int32)(m, v38, v37, l1)
 	mBase = m.M
 	v45 = m.ExcPending
 	if v45 != 0 {

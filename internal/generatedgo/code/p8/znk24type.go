@@ -437,7 +437,7 @@ func F__ZNK24Type_handler_assoc_array18create_item_methodEP3THDN12Type_handler20
 										} else {
 											v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 12, 4)))
 											*(*int32)(unsafe.Add(mBase, uint64(uint32(v185))+152)) = v200
-											F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, v185, int32(13071), int32(0), int32(1))
+											F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, v185, int32(13072), int32(0), int32(1))
 											mBase = m.M
 											v206 = m.ExcPending
 											if v206 != 0 {
@@ -538,7 +538,7 @@ func F__ZNK24Type_handler_assoc_array18create_item_methodEP3THDN12Type_handler20
 								} else {
 									v200 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v198)), 12, 4)))
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v185))+152)) = v200
-									F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, v185, int32(13071), int32(0), int32(1))
+									F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, v185, int32(13072), int32(0), int32(1))
 									mBase = m.M
 									v206 = m.ExcPending
 									if v206 != 0 {
@@ -1640,7 +1640,7 @@ func F__ZNK24Type_handler_assoc_array19create_item_functorEP3THDRK13Lex_ident_sy
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v134)))) = int32(16278104)
 									v386 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 4)))
 									v387 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v386)), 428, 4)))
-									m.T0[v387].(func(*base.Module, int32, int32, int32, int32))(m, v97, int32(13071), int32(0), int32(1))
+									m.T0[v387].(func(*base.Module, int32, int32, int32, int32))(m, v97, int32(13072), int32(0), int32(1))
 									mBase = m.M
 									v389 = m.ExcPending
 									if v389 != 0 {
@@ -1770,7 +1770,7 @@ func F__ZNK24Type_handler_assoc_array19create_item_functorEP3THDRK13Lex_ident_sy
 									*(*int32)(unsafe.Add(mBase, uint64(uint32(v143))+128)) = int32(16886768)
 									v251 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v97)), 0, 4)))
 									v252 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v251)), 428, 4)))
-									m.T0[v252].(func(*base.Module, int32, int32, int32, int32))(m, v97, int32(13071), int32(0), int32(1))
+									m.T0[v252].(func(*base.Module, int32, int32, int32, int32))(m, v97, int32(13072), int32(0), int32(1))
 									mBase = m.M
 									v254 = m.ExcPending
 									if v254 != 0 {

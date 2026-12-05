@@ -8708,11 +8708,11 @@ func F__ZNSt3__26threadC2IRDoFvvEJETnNS_9enable_ifIXntsr7is_sameIu14__remove_cvr
 				}
 				return int32(0)
 			} else {
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4))) = int32(12522)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v36)), 4, 4))) = int32(12523)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v36)))) = v12
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+12)) = int32(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v7))+8)) = v36
-				v46 = F___wrap_pthread_create(m, l0, int32(0), int32(12523), v36)
+				v46 = F___wrap_pthread_create(m, l0, int32(0), int32(12524), v36)
 				mBase = m.M
 				v47 = m.ExcPending
 				if v47 != 0 {

@@ -291,7 +291,7 @@ func F__Z18rbt_create_arg_cmpmPFiPKvS0_S0_EPv(m *base.Module, l0 int32, l1 int32
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v31)), 12, 4))) = v21
 					*(*int32)(unsafe.Add(mBase, uint64(uint32(v31))+4)) = v21
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v16)), 24, 4))) = l1
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(12398)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v16))+16)) = int32(12399)
 					return v16
 				}
 			}

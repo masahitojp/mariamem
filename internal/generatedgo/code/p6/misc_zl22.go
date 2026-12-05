@@ -4888,7 +4888,7 @@ func F__ZL22get_partition_id_rangeP14partition_infoPjPx(m *base.Module, l0 int32
 func F__ZL22i_s_cmp_per_index_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12589)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12590)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18745616)
 	return int32(0)
 }
@@ -7549,7 +7549,7 @@ L248:
 func F__ZL22innodb_lock_waits_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12586)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12587)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18744976)
 	return int32(0)
 }

@@ -3579,7 +3579,7 @@ func F__ZN4JOIN20add_sorting_to_tableEP13st_join_tableP8st_order(m *base.Module,
 					v64 = int32(1)
 					*(*uint8)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v63)), 31, 1))) = uint8(v64)
 					v66 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+740))
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 40, 4))) = int32(11422)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66)), 40, 4))) = int32(11423)
 				}
 			}
 			v69 = *(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+16))
@@ -3587,7 +3587,7 @@ func F__ZN4JOIN20add_sorting_to_tableEP13st_join_tableP8st_order(m *base.Module,
 				*(*int64)(unsafe.Add(mBase, uint64(uint32(l1))+16)) = int64(0)
 			} else {
 			}
-			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = int32(11397)
+			*(*int32)(unsafe.Add(mBase, uint64(uint32(l1))+96)) = int32(11398)
 			return base.B2i32(v11 == int32(0))
 		}
 	}

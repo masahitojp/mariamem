@@ -3056,8 +3056,8 @@ L60:
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+680)) = v387
 	v389 = *(*int64)(unsafe.Add(mBase, uint64(uint32(v41))+120))
 	*(*int64)(unsafe.Add(mBase, uint64(uint32(v41))+684)) = v389
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+668)) = int32(12413)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+664)) = int32(12407)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+668)) = int32(12414)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+664)) = int32(12408)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v41))+676)) = v41 + int32(4)
 	v398 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v334)), 8, 4)))
 	if v398 != 0 {

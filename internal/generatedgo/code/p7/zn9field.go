@@ -1670,7 +1670,7 @@ func F__ZN9Field_str11val_decimalEP10my_decimal(m *base.Module, l0 int32, l1 int
 	}
 }
 func F__ZN9field_str12collect_enumEv(m *base.Module, l0 int32) int32 {
-	return int32(11275)
+	return int32(11276)
 }
 func F__ZN9field_str12get_opt_typeEP6Stringy(m *base.Module, l0 int32, l1 int32, l2 int64) {
 	mBase := m.M

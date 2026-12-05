@@ -515,7 +515,7 @@ L18:
 L19:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27745964, 0, 4))) = v37
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42+int32(18891552))), 0, 4))) = int32(12553)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v42+int32(18891552))), 0, 4))) = int32(12554)
 	*(*int32)(unsafe.Add(mBase, _consts[53])) = v37
 	v60 = int32(0)
 	goto L16
@@ -549,7 +549,7 @@ L24:
 	goto L25
 L25:
 	;
-	F___cxa_atexit(m, int32(12552))
+	F___cxa_atexit(m, int32(12553))
 	mBase = m.M
 	v69 = m.ExcPending
 	if v69 != 0 {

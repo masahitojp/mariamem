@@ -6418,7 +6418,7 @@ func F__Z32row_import_update_discarded_flagP5trx_tyb(m *base.Module, l0 int32, l
 			if v25 != 0 {
 				return int32(0)
 			} else {
-				F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v14, int32(8699204), int32(12369), v7+int32(4))
+				F__Z23pars_info_bind_functionP11pars_info_tPKcPFmPvS3_ES3_(m, v14, int32(8699204), int32(12370), v7+int32(4))
 				mBase = m.M
 				v31 = m.ExcPending
 				if v31 != 0 {

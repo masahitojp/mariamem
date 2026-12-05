@@ -904,5 +904,5 @@ func F__ZN10Field_tiny6unpackEPhPKhS2_j(m *base.Module, l0 int32, l1 int32, l2 i
 	}
 }
 func F__ZN10field_real12collect_enumEv(m *base.Module, l0 int32) int32 {
-	return int32(11277)
+	return int32(11278)
 }

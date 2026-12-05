@@ -5355,7 +5355,7 @@ L91:
 L92:
 	;
 	v321 = int32(0)
-	F_init_tree(m, v273+int32(36), v321, v321, int32(24), int32(11269), int32(11270), v321, int32(65536))
+	F_init_tree(m, v273+int32(36), v321, v321, int32(24), int32(11270), int32(11271), v321, int32(65536))
 	mBase = m.M
 	v329 = m.ExcPending
 	if v329 != 0 {
@@ -5516,7 +5516,7 @@ L111:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v350)), 724, 4))) = v432
 	v436 = int32(0)
-	F_init_tree(m, v350+int32(36), v436, v436, v432, int32(11271), v436, v350+int32(724), int32(65536))
+	F_init_tree(m, v350+int32(36), v436, v436, v432, int32(11272), v436, v350+int32(724), int32(65536))
 	mBase = m.M
 	v444 = m.ExcPending
 	if v444 != 0 {
@@ -5603,7 +5603,7 @@ L122:
 L123:
 	;
 	v489 = int32(0)
-	F_init_tree(m, v457+int32(36), v489, v489, int32(8), int32(11272), v489, v489, int32(65536))
+	F_init_tree(m, v457+int32(36), v489, v489, int32(8), int32(11273), v489, v489, int32(65536))
 	mBase = m.M
 	v497 = m.ExcPending
 	if v497 != 0 {
@@ -5703,7 +5703,7 @@ L136:
 L137:
 	;
 	v541 = int32(0)
-	F_init_tree(m, v511+int32(36), v541, v541, int32(8), int32(11273), v541, v541, int32(65536))
+	F_init_tree(m, v511+int32(36), v541, v541, int32(8), int32(11274), v541, v541, int32(65536))
 	mBase = m.M
 	v549 = m.ExcPending
 	if v549 != 0 {
@@ -5761,7 +5761,7 @@ L144:
 L145:
 	;
 	v579 = int32(0)
-	F_init_tree(m, v260+int32(36), v579, v579, int32(8), int32(11274), v579, v579, int32(65536))
+	F_init_tree(m, v260+int32(36), v579, v579, int32(8), int32(11275), v579, v579, int32(65536))
 	mBase = m.M
 	v587 = m.ExcPending
 	if v587 != 0 {

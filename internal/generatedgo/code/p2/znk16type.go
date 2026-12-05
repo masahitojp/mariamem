@@ -3291,7 +3291,7 @@ func F__ZNK16Type_handler_fbtI5Inet420Type_collection_inetE14make_in_vectorEP3TH
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+20)) = l3
 				v26 = int32(0)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+16)) = v26
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(13729)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+12)) = int32(13730)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+8)) = int32(4)
 				*(*int32)(unsafe.Add(mBase, uint64(uint32(v8))+4)) = v22
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v8)), 28, 4))) = v26
@@ -5167,7 +5167,7 @@ func F__ZNK16Type_handler_fbtI5Inet420Type_collection_inetE9Field_fbt16get_copy_
 									if v31 == int32(0) {
 										return int32(1967)
 									} else {
-										return int32(13730)
+										return int32(13731)
 									}
 								}
 							}

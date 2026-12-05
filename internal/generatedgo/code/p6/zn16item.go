@@ -2833,7 +2833,7 @@ func F__ZN16Item_method_funcI14Item_long_funcE11init_methodERK13Lex_ident_sysRK1
 	} else {
 		v23 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v19)), 12, 4)))
 		*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+148)) = v23
-		F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, l0, int32(13071), int32(0), int32(1))
+		F__ZN9Item_func13traverse_condEPFvPK4ItemPvES3_NS0_14traverse_orderE(m, l0, int32(13072), int32(0), int32(1))
 		mBase = m.M
 		v29 = m.ExcPending
 		if v29 != 0 {

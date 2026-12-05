@@ -9,7 +9,7 @@ import (
 func F__ZN5mtr_t15finisher_updateEv(m *base.Module) {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618984, 0, 4))) = int32(12524)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27618984, 0, 4))) = int32(12525)
 	return
 }
 func F__ZN5mtr_t8do_writeEv(m *base.Module, l0 int32, l1 int32) {

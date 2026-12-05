@@ -1972,10 +1972,10 @@ L25:
 	;
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v101+int32(36))), 0, 4))) = v103
 	v107 = v101 + v102
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 4, 4))) = int32(12419)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 4, 4))) = int32(12420)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v107)), 12, 4))) = v82
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v107))+8)) = int32(12420)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v107)))) = int32(12421)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v107))+8)) = int32(12421)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v107)))) = int32(12422)
 	v117 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v107, int32(12), int32(8))
 	mBase = m.M
 	v118 = m.ExcPending

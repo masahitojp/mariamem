@@ -1870,7 +1870,7 @@ func F__Z21fill_key_cache_tablesP3THDP10TABLE_LISTP4Item(m *base.Module, l0 int3
 	var v9 int32
 	_ = v9
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 148, 4)))
-	v6 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11506), v5)
+	v6 = F__Z18process_key_cachesPFiPKcP12st_key_cachePvES3_(m, int32(11507), v5)
 	mBase = m.M
 	v9 = m.ExcPending
 	if v9 != 0 {

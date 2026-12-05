@@ -41,7 +41,7 @@ func F__ZL18get_sys_var_lengthPKvPmc(m *base.Module, l0 int32, l1 int32, l2 int3
 func F__ZL18i_s_cmp_reset_initPv(m *base.Module, l0 int32) int32 {
 	mBase := m.M
 	_ = mBase
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12588)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l0)), 16, 4))) = int32(12589)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(l0))+8)) = int32(18745232)
 	return int32(0)
 }

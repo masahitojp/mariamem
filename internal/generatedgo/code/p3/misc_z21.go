@@ -7383,7 +7383,7 @@ L369:
 	goto L356
 L370:
 	;
-	v1992 = int32(11417)
+	v1992 = int32(11418)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1852))+112)) = v1992
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v1852))+116)) = v1991
 	v1996 = v1992
@@ -8091,10 +8091,10 @@ func F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m *base.Module, l0 int32
 						v66 = v57
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66+int32(36))), 0, 4))) = v64
 						v70 = v65 + v66
-						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12419)
+						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12420)
 						*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4))) = v45
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12420)
-						*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12421)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12421)
+						*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12422)
 						v80 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v70, int32(24), int32(8))
 						mBase = m.M
 						v81 = m.ExcPending
@@ -8144,10 +8144,10 @@ func F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m *base.Module, l0 int32
 					v66 = v46
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66+int32(36))), 0, 4))) = v64
 					v70 = v65 + v66
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12419)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12420)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4))) = v45
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12420)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12421)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12421)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12422)
 					v80 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v70, int32(24), int32(8))
 					mBase = m.M
 					v81 = m.ExcPending
@@ -8259,10 +8259,10 @@ func F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m *base.Module, l0 int32
 					v66 = v57
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66+int32(36))), 0, 4))) = v64
 					v70 = v65 + v66
-					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12419)
+					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12420)
 					*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4))) = v45
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12420)
-					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12421)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12421)
+					*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12422)
 					v80 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v70, int32(24), int32(8))
 					mBase = m.M
 					v81 = m.ExcPending
@@ -8312,10 +8312,10 @@ func F__Z21pars_info_add_literalP11pars_info_tPKcPKvmmm(m *base.Module, l0 int32
 				v66 = v46
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v66+int32(36))), 0, 4))) = v64
 				v70 = v65 + v66
-				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12419)
+				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 4, 4))) = int32(12420)
 				*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v70)), 12, 4))) = v45
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12420)
-				*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12421)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v70))+8)) = int32(12421)
+				*(*int32)(unsafe.Add(mBase, uint64(uint32(v70)))) = int32(12422)
 				v80 = F__Z16ib_vector_createP10ib_alloc_tmm(m, v70, int32(24), int32(8))
 				mBase = m.M
 				v81 = m.ExcPending

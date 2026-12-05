@@ -64,9 +64,9 @@ func F__Z26finalize_encryption_pluginPv(m *base.Module, l0 int32) int32 {
 	v5 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752108, 0, 4)))
 	v6 = base.B2i32(v5 != l0)
 	if v6 == v2 {
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752088, 0, 4))) = int32(16409)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = int32(16410)
-		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = int32(16411)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752088, 0, 4))) = int32(16410)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752080, 0, 4))) = int32(16411)
+		*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, 27752084, 0, 4))) = int32(16412)
 	} else {
 	}
 	if l0 == int32(0) {

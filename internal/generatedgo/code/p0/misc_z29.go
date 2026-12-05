@@ -987,10 +987,10 @@ L6:
 	goto L1
 L7:
 	;
-	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 4, 4))) = int32(12399)
+	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 4, 4))) = int32(12400)
 	*(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(v68)), 12, 4))) = v16
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+8)) = int32(12400)
-	*(*int32)(unsafe.Add(mBase, uint64(uint32(v68)))) = int32(12401)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v68))+8)) = int32(12401)
+	*(*int32)(unsafe.Add(mBase, uint64(uint32(v68)))) = int32(12402)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+20)) = int32(1)
 	*(*int32)(unsafe.Add(mBase, uint64(uint32(v11))+28)) = v68
 	v81 = *(*int32)(unsafe.Add(mBase, base.MemoryEA(m, uint64(uint32(l1)), 24, 4)))
