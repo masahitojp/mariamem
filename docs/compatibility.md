@@ -134,7 +134,7 @@ compression mode. The [native-wire handshake probe](https://github.com/masahitoj
 also observed `CLIENT_DEPRECATE_EOF` in the server greeting. An advertised flag
 is not an acceptance result for every client path.
 
-The [v0.6.0 wire contract](decisions/v060-wire-contract.md) records the old
+The [v0.6.0 wire contract](decisions/go-wire-contract-v0.6.0.md) records the old
 Go wire scope, not a capability list for native wire. Do not infer support
 from upstream dispatch alone. In particular, alternative authentication,
 session reset (`COM_RESET_CONNECTION`), user changes, administrative commands,

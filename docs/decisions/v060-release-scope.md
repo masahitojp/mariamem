@@ -28,7 +28,7 @@ defects remain required; no0.6.1 implementation or publication promise follows.
 
 ## Wire completion interpretation,2026-10-31
 
-[The canonical wire decision](v060-wire-contract.md) fixes the adopted English
+[The canonical wire decision](go-wire-contract-v0.6.0.md) fixes the adopted English
 criterion, exact command/bit set and OUT dispositions, named exceptions,
 UNVERIFIED captures and bounded reopening trigger. Release CI remains an
 exact-candidate reacceptance gate; its success is not new wire-coverage evidence.
