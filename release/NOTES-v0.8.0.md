@@ -40,9 +40,14 @@ The default Go module and Python `mariamem` package continue to run MariaDB
 - Keep using `github.com/masahitojp/mariamem` and its `mariamemtest` subpackage.
   The root module ZIP no longer includes generated guest source; Go fetches the
   selected guest as a versioned dependency ([#288](https://github.com/masahitojp/mariamem/pull/288)).
-  This release does **not** publish the Go `mariadb12/` tag or a separate Python
-  distribution. The first fixed-series Go release is a separate step after the
-  public Go proxy serves the guest-free root ZIP as `@latest` ([#290](https://github.com/masahitojp/mariamem/issues/290)).
+- To stay on MariaDB 12, use `github.com/masahitojp/mariamem/mariadb12`.
+  The [release plan](go-series/v0.8.0.json) pairs the root `v0.8.0` and
+  `mariadb12/v0.8.0` tags at the same source commit. The fixed tag follows
+  only after the root's public checks pass and the Go proxy serves the
+  guest-free root ZIP at `@latest`. Once the fixed tag is published, install its
+  test helper with `go get github.com/masahitojp/mariamem/mariadb12/mariamemtest@v0.8.0`.
+  [#290](https://github.com/masahitojp/mariamem/issues/290) tracks first publication.
+  This pair does not include a fixed-series Python distribution.
 
 ## Internal changes
 
