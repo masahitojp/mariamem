@@ -20,7 +20,9 @@ def test_registered_input_and_order():
     assert set(value['patches'][2]['after_sha256']) == {'sql/sql_prepare.cc','libmysqld/libmysql.c','libmysqld/lib_sql.cc'}
     assert set(value['patches'][3]['after_sha256']) == {'mysys/my_largepage.c','include/my_sys.h','storage/innobase/buf/buf0buf.cc'}
     assert value['native_wire_patch']['file'] == 'guest/patches/12.3.4-native-wire.patch'
-    assert len(value['native_wire_patch']['after_sha256']) == 15
+    native_files = set(value['native_wire_patch']['after_sha256'])
+    assert len(native_files) == 19
+    assert {'sql/mf_iocache.cc', 'sql/slave.cc', 'sql/sql_load.cc', 'sql/sys_vars.cc'} <= native_files
     assert value['native_glue_manifest']['file'] == 'guest/native/manifest.json'
 
 
