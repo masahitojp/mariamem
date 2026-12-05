@@ -143,7 +143,7 @@ internal mechanisms.
 
 ## Startup `sql_mode`
 
-This option is on `main`; the published v0.7.1 Go module has no `Options.SQLMode` field.
+`Options.SQLMode` is available starting in v0.8.0. The v0.7.1 Go module has no such field.
 
 `Options.SQLMode` (`*string`) configures `@@GLOBAL.sql_mode` before the database
 accepts client connections:

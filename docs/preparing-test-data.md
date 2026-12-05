@@ -123,11 +123,11 @@ for engine ownership, early guards and supported driver entries.
 
 ## Seed from a client-side CSV
 
-**Published v0.7.1:** read the CSV with a CSV parser in your preparation callback
+**On v0.7.1:** read the CSV with a CSV parser in your preparation callback
 and insert the rows using parameterized `INSERT` statements. Use this approach
 also if your driver or connection path cannot restrict which files may be sent.
 
-**On `main` (not v0.7.1):** with a direct TCP connection to the preparation DB,
+**Starting in v0.8.0:** with a direct TCP connection to the preparation DB,
 you can keep your existing `LOAD DATA LOCAL INFILE` statement and client-side
 path. This is separate from both `import_dump` and application connection routing.
 
