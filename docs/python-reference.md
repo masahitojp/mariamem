@@ -240,6 +240,9 @@ quote/escape/dialect-changing modes (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`,
 
 ## Startup server options
 
+The `server_options` startup option is available on `main` after v0.8.0 (not in
+mariamem 0.8.0 or earlier wheels).
+
 `Database(..., server_options=None)` and `mariamem.start(..., server_options=None)`
 accept an allowlisted `Mapping[str, str]` of per-instance MariaDB startup
 options (currently `"innodb_snapshot_isolation"`: `"ON"` or `"OFF"`). `None`

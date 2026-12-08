@@ -305,6 +305,8 @@ inheritance and rejected modes.
 
 ## Startup server options
 
+This option is available on `main` after v0.8.0 (not in v0.8.0 or earlier).
+
 Set `Options.ServerOptions` when a suite needs allowlisted per-instance MariaDB
 startup settings, such as disabling `innodb_snapshot_isolation` for MySQL-style
 `REPEATABLE READ` concurrent updates:

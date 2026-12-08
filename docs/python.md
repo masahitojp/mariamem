@@ -493,6 +493,8 @@ inheritance and rejected modes.
 
 ### Startup server options
 
+This option is available on `main` after v0.8.0 (not in mariamem 0.8.0 or earlier).
+
 Pass `server_options={"innodb_snapshot_isolation": "OFF"}` to
 `mariamem.start(...)`, `mariamem.Database(...)`, or via the pytest
 `mariamem_options` fixture when an existing MySQL test suite needs MySQL-style

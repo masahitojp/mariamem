@@ -167,6 +167,9 @@ cleanup is still pending.
 
 ## Startup server options
 
+`Options.ServerOptions` is available on `main` after v0.8.0 (not in v0.8.0 or
+earlier Go modules).
+
 `Options.ServerOptions` (`map[string]string`) accepts allowlisted per-instance
 MariaDB startup options written to `etc/my.cnf` before guest startup (currently
 `innodb_snapshot_isolation`: `"ON"` or `"OFF"`). Keys are case-insensitive and
