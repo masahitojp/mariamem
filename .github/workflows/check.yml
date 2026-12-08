@@ -58,7 +58,7 @@ jobs:
         shell: bash
         env:
           # SHA-256 of v1.8.0 asset 828719873, downloaded via the public release URL.
-          TLC_SHA256: 05d7411488abe0abaa2a9f6c8cbb2a1cfa5003e25775b3b8e4c80999bb32f63e
+          TLC_SHA256: 28db9aefb82351b746c3d87cfab58a9c82ae704ebcc9ee7544b79e68462d6f1b
         run: |
           jar="$RUNNER_TEMP/tla2tools.jar"
           curl --fail --silent --show-error --location --max-time 45 \
