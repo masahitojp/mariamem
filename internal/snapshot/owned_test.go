@@ -3,8 +3,12 @@
 package snapshot
 
 import (
+	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"runtime"
 	"strings"
@@ -211,5 +215,156 @@ func TestInheritedFailureClosesTransferredFD(t *testing.T) {
 	var st syscall.Stat_t
 	if e = syscall.Fstat(fd, &st); e != syscall.EBADF {
 		t.Fatalf("transferred FD leaked: %v", e)
+	}
+}
+
+func TestManifestValidationBoundaries(t *testing.T) {
+	emptySum := sha256.Sum256(nil)
+	emptyHash := hex.EncodeToString(emptySum[:])
+	zero := int64(0)
+
+	base := func(entries map[string]Entry) Manifest {
+		return Manifest{
+			Format:  "mariamem-cold-snapshot",
+			Version: 1,
+			Storage: "memory",
+			WASM:    testOwnedBuild,
+			Entries: entries,
+		}
+	}
+
+	// owned.go:79 — 0-byte regular file (*e.Bytes == 0) must be accepted.
+	if err := checkManifest(base(map[string]Entry{
+		".":     {Kind: "directory"},
+		"empty": {Kind: "file", Bytes: &zero, SHA256: emptyHash},
+	}), testOwnedBuild); err != nil {
+		t.Fatalf("0-byte file manifest rejected: %v", err)
+	}
+
+	// owned.go:70 — ".." has path.Dir("..") == "." (present in Entries), so only entry name validation rejects it.
+	if err := checkManifest(base(map[string]Entry{
+		".":  {Kind: "directory"},
+		"..": {Kind: "directory"},
+	}), testOwnedBuild); err == nil {
+		t.Fatal("expected error for '..' entry")
+	}
+
+	// owned.go:85 — valid file path whose parent directory is missing must be rejected.
+	if err := checkManifest(base(map[string]Entry{
+		".":        {Kind: "directory"},
+		"sub/file": {Kind: "file", Bytes: &zero, SHA256: emptyHash},
+	}), testOwnedBuild); err == nil {
+		t.Fatal("expected error for entry with missing parent directory")
+	}
+}
+
+func TestOwnedImportDirectoryEntryHasNegativeFD(t *testing.T) {
+	root := externalTemplate(t)
+	o, err := Import(root, testOwnedBuild)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer o.Close()
+
+	entries, release, err := o.Acquire(testOwnedBuild)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer release()
+
+	sawDir := false
+	for _, entry := range entries {
+		if entry.Directory {
+			sawDir = true
+			if entry.FD != -1 {
+				t.Fatalf("directory entry %q has FD=%d, want -1", entry.Name, entry.FD)
+			}
+		}
+	}
+	if !sawDir {
+		t.Fatal("expected at least one directory entry")
+	}
+}
+
+func TestReceiveInheritedAcceptsFD3Boundary(t *testing.T) {
+	if os.Getenv("MARIAMEM_TEST_INHERITED_FD3") == "1" {
+		raw := os.Getenv("MARIAMEM_TEST_INHERITED_MANIFEST")
+		var m Manifest
+		if err := json.Unmarshal([]byte(raw), &m); err != nil {
+			t.Fatal(err)
+		}
+		o, err := ReceiveInherited(Handoff{
+			Manifest: m,
+			Files:    []Descriptor{{Name: "seed", FD: 3}},
+		}, testOwnedBuild)
+		if err != nil {
+			t.Fatalf("ReceiveInherited with FD=3 failed: %v", err)
+		}
+		if err := o.Close(); err != nil {
+			t.Fatal(err)
+		}
+		return
+	}
+
+	root := externalTemplate(t)
+	o, err := Import(root, testOwnedBuild)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer o.Close()
+
+	var seedFile *os.File
+	entries, release, err := o.Acquire(testOwnedBuild)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, x := range entries {
+		if !x.Directory {
+			dupFD, dupErr := syscall.Dup(x.FD)
+			if dupErr != nil {
+				release()
+				t.Fatal(dupErr)
+			}
+			seedFile = os.NewFile(uintptr(dupFD), x.Name)
+			break
+		}
+	}
+	release()
+	if seedFile == nil {
+		t.Fatal("missing seed file")
+	}
+	defer seedFile.Close()
+
+	rawManifest, err := json.Marshal(o.manifest)
+	if err != nil {
+		t.Fatal(err)
+	}
+	cmd := exec.Command(os.Args[0], "-test.run=^TestReceiveInheritedAcceptsFD3Boundary$")
+	cmd.ExtraFiles = []*os.File{seedFile} // Guaranteed FD 3 in child process on Unix.
+	cmd.Env = append(os.Environ(),
+		"MARIAMEM_TEST_INHERITED_FD3=1",
+		"MARIAMEM_TEST_INHERITED_MANIFEST="+string(rawManifest),
+	)
+	if out, err := cmd.CombinedOutput(); err != nil {
+		t.Fatalf("FD 3 child helper failed: %v\n%s", err, out)
+	}
+}
+
+func TestInventoryDigestErrorPropagates(t *testing.T) {
+	if os.Geteuid() == 0 {
+		t.Skip("root can read chmod 0000 files")
+	}
+	dir := t.TempDir()
+	unreadable := filepath.Join(dir, "secret")
+	if err := os.WriteFile(unreadable, []byte("data"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.Chmod(unreadable, 0o000); err != nil {
+		t.Fatal(err)
+	}
+	defer os.Chmod(unreadable, 0o600)
+
+	if _, err := inventory(context.Background(), dir); err == nil {
+		t.Fatal("expected digest error for unreadable file")
 	}
 }
