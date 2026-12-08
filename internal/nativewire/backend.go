@@ -16,6 +16,7 @@ import (
 	"github.com/masahitojp/mariamem/internal/diagnostic"
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/prepared"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 )
 
 // Execution is one runtime invocation. Runner must return promptly, report
@@ -29,6 +30,7 @@ type Execution struct {
 	Restore         []prepared.Entry
 	GuestTiming     bool
 	BindGuestTiming func(func() []byte)
+	ServerOptions   map[string]string
 	Epoch           uint64
 	Capture         *prepared.Capture
 	Approval        <-chan error
@@ -48,7 +50,8 @@ type Config struct {
 	// its existing bounded helper; core never imports the legacy packet decoder.
 	RejectCapacity func(net.Conn)
 	// SQLMode, when non-nil, configures @@GLOBAL.sql_mode before serving clients.
-	SQLMode *string
+	SQLMode       *string
+	ServerOptions map[string]string
 }
 
 // Backend owns one native instance, not a baseline, fork pool or Live generation.
@@ -201,8 +204,9 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 		Input:       r.guestIn,
 		Output:      r.guestOut,
 		Stderr:      tail,
-		Restore:     cfg.Restore,
-		GuestTiming: cfg.GuestTiming,
+		Restore:       cfg.Restore,
+		GuestTiming:   cfg.GuestTiming,
+		ServerOptions: serveropt.Clone(cfg.ServerOptions),
 		BindGuestTiming: func(fn func() []byte) {
 			if fn != nil {
 				r.readGuestTiming.Store(&fn)

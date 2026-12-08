@@ -1,4 +1,5 @@
 """Disposable independent MariaDB instances and process-local prepared baselines."""
+from collections.abc import Mapping
 import math
 from pathlib import Path
 import re
@@ -78,10 +79,24 @@ def _validate_sql_mode(raw):
     return ",".join(tokens)
 
 
+def _copy_server_options(value):
+    if value is None:
+        return None
+    if not isinstance(value, Mapping):
+        raise ValueError("server_options must be a mapping of str to str")
+    copied = {}
+    for key, val in value.items():
+        if not isinstance(key, str) or not isinstance(val, str):
+            raise ValueError("server_options keys and values must be str")
+        copied[key] = val
+    return copied or None
+
+
 class Database:
     def __init__(self, *, host_binary=None, runtime=None, module=None, log_path=None,
                  wasmer_dir=None, query_timeout=30, startup_timeout=120,
-                 shutdown_timeout=30, snapshot=None, fork_timeout=None, sql_mode=None):
+                 shutdown_timeout=30, snapshot=None, fork_timeout=None, sql_mode=None,
+                 server_options=None):
         if wasmer_dir is not None:
             raise ValueError("wasmer_dir is retired; generated-Go requires no Wasmer cache")
         for v in (query_timeout, startup_timeout, shutdown_timeout):
@@ -91,9 +106,13 @@ class Database:
             raise TypeError("snapshot must be a live Snapshot handle; saved snapshots are no longer supported")
         if snapshot is not None and sql_mode is not None:
             raise ValueError("sql_mode cannot be set when starting from a Snapshot")
+        if snapshot is not None and server_options is not None:
+            raise ValueError("server_options cannot be overridden on fork")
         if sql_mode is not None and not isinstance(sql_mode, str):
             raise TypeError("sql_mode must be a str or None")
         canonical_sql_mode = None if sql_mode is None else _validate_sql_mode(sql_mode)
+        effective_server_options = (_copy_server_options(server_options) if snapshot is None
+                                    else _copy_server_options(getattr(snapshot, "_server_options", None)))
         from ._forklimit import wait_nanoseconds
         wait_nanoseconds(fork_timeout)
         if snapshot is None and fork_timeout is not None:
@@ -106,6 +125,7 @@ class Database:
         self._options = dict(host_binary=resolved["host_binary"], query_timeout=query_timeout,
                              startup_timeout=startup_timeout, shutdown_timeout=shutdown_timeout)
         self._sql_mode = snapshot._sql_mode if snapshot is not None else canonical_sql_mode
+        self._server_options = effective_server_options
         self._shutdown_timeout = shutdown_timeout
         self._lock = threading.RLock()
         self._closed = False
@@ -130,6 +150,10 @@ class Database:
                 session.release()
                 raise HostError("Host lacks sql-mode-v1; use the matching new host binary/wheel",
                                 code="unsupported", stage="start_options", closed=False)
+            if effective_server_options is not None and "server-options-v1" not in session.capabilities:
+                session.release()
+                raise HostError("Host lacks server-options-v1; use the matching new host binary/wheel",
+                                code="unsupported", stage="startup_options", closed=False)
         else:
             # Only copy immutable input and retain under the parent lock.
             # Capacity/transfer waits and releases must not exclude Close.
@@ -158,6 +182,9 @@ class Database:
                         if snapshot._sql_mode is not None and "sql-mode-v1" not in session.capabilities:
                             raise HostError("Host lacks sql-mode-v1; use the matching new host binary/wheel",
                                             code="unsupported", stage="start_options", closed=False)
+                        if effective_server_options is not None and "server-options-v1" not in session.capabilities:
+                            raise HostError("Target host lacks server-options-v1; use the matching new host binary/wheel",
+                                            code="unsupported", stage="startup_options", closed=False)
                         transfer = source_session.root / ("handoff-" + uuid.uuid4().hex)
                         from ._handoff import RemoteLease
                         self._remote = RemoteLease(snapshot, source_session, source_handle, reservation, transfer, session)
@@ -195,6 +222,8 @@ class Database:
                     fields["transfer_path"] = str(transfer)
                 if self._sql_mode is not None:
                     fields["sql_mode"] = self._sql_mode
+                if effective_server_options is not None:
+                    fields["server_options"] = dict(effective_server_options)
                 target_request_started = True
                 reply = session.request("start", response_timeout=startup_timeout+_STARTUP_REPLY_MARGIN,
                                         _cleanup=None if self._remote is None else self._remote.late_start, **fields)
@@ -342,7 +371,8 @@ class Database:
             closed = reply.get("closed", not keep_database)
             baseline = None
             try:
-                baseline = Snapshot._from_host(self._session, reply["snapshot"], self._options, reply["max_forks"])
+                baseline = Snapshot._from_host(self._session, reply["snapshot"], self._options, reply["max_forks"],
+                                               server_options=self._server_options)
                 baseline._sql_mode = self._sql_mode
                 if closed and self._remote is not None:
                     self._remote.finish(reply)

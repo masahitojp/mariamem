@@ -44,8 +44,11 @@ delegates normal SQL to Django's MySQL backend after acquisition.
 
 `test_name` must start with `test_` and contain only letters, digits or underscores.
 The optional `options` mapping passes ordinary `mariamem.start()` options, such as
-`host_binary`, to the SDK. Do not share this configuration with another active
-runner. A completed run can acquire a fresh lineage on a subsequent invocation.
+`host_binary` or `server_options` (for example,
+`{"innodb_snapshot_isolation": "OFF"}`), to the SDK; `server_options` are
+inherited across migrations and every per-class/per-test Fork. Do not share this
+configuration with another active runner. A completed run can acquire a fresh
+lineage on a subsequent invocation.
 
 Since 0.6.1, separate declaration settings control Fork capacity and waiting:
 

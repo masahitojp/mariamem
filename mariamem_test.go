@@ -11,6 +11,7 @@ import (
 	"net"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strconv"
 	"strings"
 	"sync"
@@ -384,7 +385,7 @@ func TestSnapshotOwnership(t *testing.T) {
 		t.Fatal("not owned heap")
 	}
 	release()
-	if snap.opts != db.opts {
+	if !reflect.DeepEqual(snap.opts, db.opts) {
 		t.Fatal("options changed")
 	}
 	if e = db.Close(); e != nil || f.closes != 0 {

@@ -10,6 +10,7 @@ import (
 	generated "github.com/masahitojp/mariamem/internal/generatedgo/code"
 	"github.com/masahitojp/mariamem/internal/generatedgo/code/base"
 	"github.com/masahitojp/mariamem/internal/prepared"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 )
 
 var libraryMode sync.Once
@@ -92,7 +93,7 @@ func runInstance(in io.Reader, out, stderr io.Writer, transfer string, restore [
 		if err = fs.MkdirAll("etc", 0755); err != nil {
 			return
 		}
-		if err = fs.WriteFile("etc/my.cnf", []byte("[server]\ninnodb-buffer-pool-load-at-startup=OFF\n[embedded]\ninnodb-buffer-pool-load-at-startup=OFF\n"), 0644); err != nil {
+		if err = fs.WriteFile("etc/my.cnf", serveropt.RenderMyCnf(nil), 0644); err != nil {
 			return
 		}
 		w := base.NewWASI(base.WASIConfig{

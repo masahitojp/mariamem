@@ -173,7 +173,7 @@ current OpenSSL3 CI environment does not cover this OpenSSL4 combination. See
 
 | Fixture | Scope | Responsibility |
 |---|---|---|
-| `mariamem_options` | session | Start options; default `{}` |
+| `mariamem_options` | session | Start options (for example, `sql_mode`, `server_options`); default `{}` |
 | `mariamem_server` | session | Preparation DB; consumed by successful Snapshot |
 | `mariamem_prepare` | session | None, preparation callback or `PrepareCommand` |
 | `mariamem_max_forks` | session | Child databases per worker's Snapshot; `None` selects [automatic sizing](fork-capacity.md#how-automatic-sizing-works) |
@@ -237,6 +237,26 @@ quote/escape/dialect-changing modes (`ANSI_QUOTES`, `NO_BACKSLASH_ESCAPES`,
 `POSTGRESQL`, `MSSQL`, `DB2`, `MAXDB`) raise
 `HostError(code="invalid_options", stage="sql_mode")`. Hosts without
 `sql-mode-v1` raise `HostError(code="unsupported", stage="start_options", closed=False)`.
+
+## Startup server options
+
+`Database(..., server_options=None)` and `mariamem.start(..., server_options=None)`
+accept an allowlisted `Mapping[str, str]` of per-instance MariaDB startup
+options (currently `"innodb_snapshot_isolation"`: `"ON"` or `"OFF"`). `None`
+and `{}` keep MariaDB's defaults. For pytest suites, return
+`{"server_options": {"innodb_snapshot_isolation": "OFF"}}` from the
+`mariamem_options` fixture.
+
+`Snapshot` (consuming and `keep_database=True`), `fork()`, `live()`,
+`live.reset()`, multi-generation re-snapshots, and cross-binary handoff forks
+inherit the `server_options` selected at `start()`. Passing `server_options`
+when forking a `Snapshot` raises `ValueError`. Non-mapping inputs or non-`str`
+keys/values raise `ValueError`. Unsupported keys, duplicate normalized keys, or
+invalid values raise `HostError(code="invalid_options", stage="startup_options", closed=False)`
+before starting the guest. Hosts without `server-options-v1` raise
+`HostError(code="unsupported", stage="startup_options", closed=False)`. See
+[compatibility](compatibility.md#startup-server-options-innodb_snapshot_isolation)
+for `innodb_snapshot_isolation` details.
 
 ## Process-local initialization image
 

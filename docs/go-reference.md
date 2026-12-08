@@ -165,6 +165,24 @@ and composite modes expanding to them such as `ANSI`, `POSTGRESQL`, `MSSQL`,
 `Closed` is `false` when no cleanup remains pending and `true` if shutdown
 cleanup is still pending.
 
+## Startup server options
+
+`Options.ServerOptions` (`map[string]string`) accepts allowlisted per-instance
+MariaDB startup options written to `etc/my.cnf` before guest startup (currently
+`innodb_snapshot_isolation`: `"ON"` or `"OFF"`). Keys are case-insensitive and
+normalize `-` to `_`; unknown keys, duplicate normalized keys, control
+characters, and invalid values are rejected before guest startup with
+`HostError{Code: "invalid_options", Stage: "startup_options", Closed: false}`.
+Omitted or empty `ServerOptions` preserves MariaDB's defaults.
+
+The map is defensively cloned at `Start` and inherited unchanged across
+`Snapshot` (consuming and `KeepDatabase`), `Fork`, `Live`, `Live.Reset`, and
+multi-generation re-snapshots. Both the root `mariamem` package and
+`mariadb12` expose this field. Adding `ServerOptions` changes the field count
+and comparability of `Options`; use keyed struct literals in external Go code.
+See [compatibility](compatibility.md#startup-server-options-innodb_snapshot_isolation)
+for `innodb_snapshot_isolation` details.
+
 ## Process-local initialization image
 
 

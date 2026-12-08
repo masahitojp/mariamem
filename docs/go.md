@@ -303,6 +303,24 @@ default). `mariamemtest.Options.DatabaseOptions.SQLMode` uses the same setting.
 See [startup `sql_mode` reference](go-reference.md#startup-sql_mode) for
 inheritance and rejected modes.
 
+## Startup server options
+
+Set `Options.ServerOptions` when a suite needs allowlisted per-instance MariaDB
+startup settings, such as disabling `innodb_snapshot_isolation` for MySQL-style
+`REPEATABLE READ` concurrent updates:
+
+```go
+db, err := mariamem.Start(ctx, mariamem.Options{
+    ServerOptions: map[string]string{
+        "innodb_snapshot_isolation": "OFF",
+    },
+})
+```
+
+`mariamemtest.Options.DatabaseOptions.ServerOptions` uses the same setting. See
+[startup server options reference](go-reference.md#startup-server-options) and
+[compatibility](compatibility.md#startup-server-options-innodb_snapshot_isolation).
+
 ## Fixed MariaDB series source
 
 The root Go package follows the latest supported MariaDB LTS and currently

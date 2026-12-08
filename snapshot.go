@@ -8,6 +8,7 @@ import (
 
 	"github.com/masahitojp/mariamem/internal/forklimit"
 	"github.com/masahitojp/mariamem/internal/host"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 	stored "github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
 )
@@ -109,6 +110,7 @@ func (db *Database) Snapshot(ctx context.Context, opts SnapshotOptions) (*Snapsh
 		db.snapDone = snapDone
 		server := db.server
 		optsCopy := db.opts
+		optsCopy.ServerOptions = serveropt.Clone(optsCopy.ServerOptions)
 		db.mu.Unlock()
 
 		backing, e := keeper.SnapshotKeep(ctx)
@@ -126,6 +128,7 @@ func (db *Database) Snapshot(ctx context.Context, opts SnapshotOptions) (*Snapsh
 	db.snapDone = snapDone
 	server := db.server
 	optsCopy := db.opts
+	optsCopy.ServerOptions = serveropt.Clone(optsCopy.ServerOptions)
 	db.mu.Unlock()
 
 	backing, consumed, e := server.SnapshotHeap(ctx, opts.Rollback)

@@ -13,6 +13,7 @@ import (
 	"io"
 	"os"
 	"os/signal"
+	"strings"
 	"syscall"
 	"time"
 
@@ -21,8 +22,31 @@ import (
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/host"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 )
+
+type serverOptionFlag map[string]string
+
+func (f *serverOptionFlag) String() string { return "" }
+func (f *serverOptionFlag) Set(raw string) error {
+	k, v, ok := strings.Cut(raw, "=")
+	if !ok {
+		return fmt.Errorf("expected key=value, got %q", raw)
+	}
+	normKey, err := serveropt.NormalizeKey(k)
+	if err != nil {
+		return err
+	}
+	if *f == nil {
+		*f = map[string]string{}
+	}
+	if _, exists := (*f)[normKey]; exists {
+		return fmt.Errorf("duplicate server option %q", normKey)
+	}
+	(*f)[normKey] = v
+	return nil
+}
 
 type request struct {
 	ID          json.RawMessage `json:"id"`
@@ -53,18 +77,27 @@ func runArgs(args []string, stdout io.Writer) error {
 	startupTimeout := fs.Duration("startup-timeout", 120*time.Second, "startup timeout")
 	shutdownTimeout := fs.Duration("shutdown-timeout", 30*time.Second, "shutdown timeout")
 	sqlModeFlag := fs.String("sql-mode", "", "initial GLOBAL sql_mode")
+	var rawServerOptions serverOptionFlag
+	fs.Var(&rawServerOptions, "server-option", "allowlisted per-instance MariaDB server option as key=value (repeatable)")
 	if err := fs.Parse(args); err != nil {
 		return err
 	}
 	sqlModeSet := false
+	serverOptionSet := false
 	fs.Visit(func(f *flag.Flag) {
-		if f.Name == "sql-mode" {
+		switch f.Name {
+		case "sql-mode":
 			sqlModeSet = true
+		case "server-option":
+			serverOptionSet = true
 		}
 	})
 	if *shared {
 		if sqlModeSet {
 			return errors.New("--sql-mode cannot be combined with --shared")
+		}
+		if serverOptionSet {
+			return errors.New("--server-option cannot be combined with --shared")
 		}
 		ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 		defer stop()
@@ -74,10 +107,17 @@ func runArgs(args []string, stdout io.Writer) error {
 		if sqlModeSet {
 			return errors.New("--sql-mode cannot be combined with --snapshot-info")
 		}
+		if serverOptionSet {
+			return errors.New("--server-option cannot be combined with --snapshot-info")
+		}
 		return json.NewEncoder(stdout).Encode(map[string]any{"wasm_sha256": binding.GuestSHA256, "snapshot_version": 1})
 	}
 	if *queryTimeout <= 0 || *startupTimeout <= 0 || *shutdownTimeout <= 0 {
 		return errors.New("timeouts must be positive")
+	}
+	srvOpts, err := serveropt.Normalize(rawServerOptions)
+	if err != nil {
+		return diagnostic.Wrap("invalid_options", "startup_options", err)
 	}
 	signals, stopSignals := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stopSignals()
@@ -86,7 +126,6 @@ func runArgs(args []string, stdout io.Writer) error {
 	ctx, cancel := context.WithTimeout(owner, *startupTimeout)
 	defer cancel()
 	var backing *snapshot.Owned
-	var err error
 	if *preparedFD >= 0 {
 		if *restore != "" || *preparedFD < 3 {
 			return errors.New("invalid owned handoff")
@@ -112,7 +151,7 @@ func runArgs(args []string, stdout io.Writer) error {
 		v := *sqlModeFlag
 		sqlMode = &v
 	}
-	s, err := startStandaloneHost(ctx, backing, *queryTimeout, os.Stderr, host.StartOptions{SQLMode: sqlMode})
+	s, err := startStandaloneHost(ctx, backing, *queryTimeout, os.Stderr, host.StartOptions{SQLMode: sqlMode, ServerOptions: srvOpts})
 	if err != nil {
 		err = disposal.After(err, backing.Close)
 	} else {
