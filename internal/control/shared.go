@@ -28,23 +28,23 @@ import (
 )
 
 type Request struct {
-	MaxForks        json.RawMessage `json:"max_forks,omitempty"`
-	ForkTimeout     json.RawMessage `json:"fork_timeout,omitempty"`
-	Reservation     json.RawMessage `json:"reservation,omitempty"`
-	Cleanup         json.RawMessage `json:"cleanup,omitempty"`
-	OwnedLog        json.RawMessage `json:"owned_log,omitempty"`
-	SQLMode         json.RawMessage `json:"sql_mode,omitempty"`
-	TransferPath    string          `json:"transfer_path"`
-	ID              uint64          `json:"id"`
-	Op              string          `json:"op"`
-	Handle          uint64          `json:"handle"`
-	Target          uint64          `json:"target"`
-	Rollback        bool            `json:"rollback"`
-	KeepDatabase    bool            `json:"keep_database,omitempty"`
-	Timeout         string          `json:"timeout"`
-	DrainTimeout    string          `json:"drain_timeout"`
-	QueryTimeout    string          `json:"query_timeout"`
-	StartupTimeout  string          `json:"startup_timeout"`
+	MaxForks        json.RawMessage   `json:"max_forks,omitempty"`
+	ForkTimeout     json.RawMessage   `json:"fork_timeout,omitempty"`
+	Reservation     json.RawMessage   `json:"reservation,omitempty"`
+	Cleanup         json.RawMessage   `json:"cleanup,omitempty"`
+	OwnedLog        json.RawMessage   `json:"owned_log,omitempty"`
+	SQLMode         json.RawMessage   `json:"sql_mode,omitempty"`
+	TransferPath    string            `json:"transfer_path"`
+	ID              uint64            `json:"id"`
+	Op              string            `json:"op"`
+	Handle          uint64            `json:"handle"`
+	Target          uint64            `json:"target"`
+	Rollback        bool              `json:"rollback"`
+	KeepDatabase    bool              `json:"keep_database,omitempty"`
+	Timeout         string            `json:"timeout"`
+	DrainTimeout    string            `json:"drain_timeout"`
+	QueryTimeout    string            `json:"query_timeout"`
+	StartupTimeout  string            `json:"startup_timeout"`
 	ShutdownTimeout string            `json:"shutdown_timeout"`
 	LogPath         string            `json:"log_path"`
 	ServerOptions   map[string]string `json:"server_options,omitempty"`

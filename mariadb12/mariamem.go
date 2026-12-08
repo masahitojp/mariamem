@@ -46,9 +46,9 @@ import (
 
 // Options configures a database instance. Zero timeouts use documented defaults.
 type Options struct {
-	NativeDir       string        // Deprecated: legacy-only; a nonempty value is rejected.
-	StartupTimeout  time.Duration // Zero defaults to 120 seconds.
-	ShutdownTimeout time.Duration // Zero defaults to 30 seconds.
+	NativeDir       string            // Deprecated: legacy-only; a nonempty value is rejected.
+	StartupTimeout  time.Duration     // Zero defaults to 120 seconds.
+	ShutdownTimeout time.Duration     // Zero defaults to 30 seconds.
 	QueryTimeout    time.Duration     // Zero defaults to 30 seconds; expiry invalidates this instance.
 	SQLMode         *string           // Nil preserves MariaDB's default; "" clears all modes.
 	ServerOptions   map[string]string // Allowlisted per-instance MariaDB options (for example, "innodb_snapshot_isolation": "OFF").

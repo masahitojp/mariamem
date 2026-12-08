@@ -201,9 +201,9 @@ func Start(ctx context.Context, cfg Config) (*Backend, error) {
 	tail := &stderrTail{active: true, wrapped: cfg.Stderr}
 	r.startTail = tail
 	complete := cfg.Runner(Execution{
-		Input:       r.guestIn,
-		Output:      r.guestOut,
-		Stderr:      tail,
+		Input:         r.guestIn,
+		Output:        r.guestOut,
+		Stderr:        tail,
 		Restore:       cfg.Restore,
 		GuestTiming:   cfg.GuestTiming,
 		ServerOptions: serveropt.Clone(cfg.ServerOptions),
