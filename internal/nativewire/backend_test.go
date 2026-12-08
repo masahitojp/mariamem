@@ -576,3 +576,82 @@ func TestBackendStartupPreservesCompletedRuntimeCause(t *testing.T) {
 		}
 	}
 }
+
+func TestBackendStatePhaseResetsCmdAckedAndCreditIdempotency(t *testing.T) {
+	f := newFake()
+	b, _ := startFake(t, f)
+	defer b.Close(context.Background())
+
+	c, err := b.DialContext(context.Background())
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	openFrame := nextOpen(t, f)
+	if _, err := b.rpc(frame{kind: 7}); err != nil {
+		t.Fatal(err)
+	}
+
+	sid := key{openFrame.slot, openFrame.generation}
+
+	// backend.go:655 — idle/receiving/handshake must reset cmdAcked to false; other phases preserve it.
+	for _, tc := range []struct {
+		phase     string
+		wantAcked bool
+	}{
+		{"idle", false},
+		{"receiving", false},
+		{"handshake", false},
+		{"executing", true},
+		{"sending", true},
+	} {
+		b.mu.Lock()
+		b.sessions[sid].cmdAcked = true
+		b.mu.Unlock()
+
+		if !b.receiveFrame(frame{kind: kindState, epoch: b.epoch, slot: openFrame.slot, generation: openFrame.generation, body: []byte(tc.phase)}) {
+			t.Fatalf("receiveFrame(kindState=%q) returned false", tc.phase)
+		}
+		b.mu.Lock()
+		gotAcked := b.sessions[sid].cmdAcked
+		b.mu.Unlock()
+		if gotAcked != tc.wantAcked {
+			t.Fatalf("phase %q: cmdAcked=%v, want %v", tc.phase, gotAcked, tc.wantAcked)
+		}
+	}
+
+	// backend.go:705 — idempotent kindCredit (f.value == s.consumed) must succeed; regressed credit must fail.
+	b.mu.Lock()
+	s := b.sessions[sid]
+	b.mu.Unlock()
+	s.mu.Lock()
+	s.sent = 20
+	s.consumed = 10
+	s.mu.Unlock()
+
+	if !b.receiveFrame(frame{kind: kindCredit, epoch: b.epoch, slot: openFrame.slot, generation: openFrame.generation, value: 10}) {
+		t.Fatal("idempotent kindCredit (value == consumed) must be accepted")
+	}
+	if b.Failure() != nil {
+		t.Fatalf("idempotent kindCredit unexpectedly failed backend: %v", b.Failure())
+	}
+	if b.receiveFrame(frame{kind: kindCredit, epoch: b.epoch, slot: openFrame.slot, generation: openFrame.generation, value: 9}) {
+		t.Fatal("regressed kindCredit (value < consumed) must fail")
+	}
+	if b.Failure() == nil {
+		t.Fatal("expected failure on regressed kindCredit")
+	}
+}
+
+func TestBackendDeadlineInjectedPoisonWrapsDeadlineExceeded(t *testing.T) {
+	f := newFake()
+	b, _ := startFake(t, f)
+	defer b.Close(context.Background())
+
+	if b.receiveFrame(frame{kind: kindPoison, epoch: b.epoch, body: []byte("deadline_injected")}) {
+		t.Fatal("kindPoison must return false")
+	}
+	if !errors.Is(b.Failure(), context.DeadlineExceeded) {
+		t.Fatalf("expected deadline_injected poison to wrap context.DeadlineExceeded, got %v", b.Failure())
+	}
+}

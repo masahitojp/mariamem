@@ -5,6 +5,7 @@ import (
 	"context"
 	"encoding/binary"
 	"errors"
+	"net"
 	"strings"
 	"sync"
 	"testing"
@@ -26,6 +27,10 @@ func TestValidateSQLMode(t *testing.T) {
 			"ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"},
 		{"TRADITIONAL", "TRADITIONAL"},
 		{"MYSQL323,MYSQL40", "MYSQL323,MYSQL40"},
+		// sqlmode.go:44 — exact maxSQLModeBytes boundary accepted.
+		{strings.Repeat("A", maxSQLModeBytes), strings.Repeat("A", maxSQLModeBytes)},
+		// sqlmode.go:74, :79 — exact ASCII boundary characters A/Z/a/z/0/9/_.
+		{"A,Z,a,z,A09_Zz", "A,Z,A,Z,A09_ZZ"},
 	}
 	for _, tc := range valid {
 		got, err := ValidateSQLMode(tc.in)
@@ -61,6 +66,13 @@ func TestValidateSQLMode(t *testing.T) {
 		"MAXDB",
 		"STRICT_TRANS_TABLES,ANSI",
 		strings.Repeat("A", maxSQLModeBytes+1),
+		// sqlmode.go:74, :79 — characters immediately outside ASCII identifier ranges.
+		"@",
+		"[",
+		"`",
+		"{",
+		"A/",
+		"A:",
 	}
 	for _, raw := range invalid {
 		if got, err := ValidateSQLMode(raw); err == nil {
@@ -91,6 +103,75 @@ func TestDecodeLenEncString(t *testing.T) {
 	if _, err := decodeLenEncString([]byte{0xfb}); err == nil {
 		t.Fatal("expected NULL error")
 	}
+	// sqlmode.go:108, :115, :119 — truncation boundaries for 1-byte and 2-byte lenenc.
+	if _, err := decodeLenEncString([]byte{5, 'a', 'b', 'c', 'd'}); err == nil {
+		t.Fatal("expected truncated 1-byte lenenc error")
+	}
+	if _, err := decodeLenEncString([]byte{0xfc, 0x01}); err == nil {
+		t.Fatal("expected truncated 2-byte lenenc header error (len==2)")
+	}
+	if _, err := decodeLenEncString([]byte{0xfc, 0x02, 0x00, 'a'}); err == nil {
+		t.Fatal("expected truncated 2-byte lenenc body error")
+	}
+}
+
+func TestPrivateQueryScalarErrAndEOFBoundaries(t *testing.T) {
+	// sqlmode.go:165 — 0xff ERR during column phase.
+	t.Run("err_in_columns", func(t *testing.T) {
+		client, server := net.Pipe()
+		defer client.Close()
+		defer server.Close()
+		go func() {
+			_, _ = privateReadPkt(server)
+			_, _ = server.Write(mysqlPacket(1, []byte{0x01}))
+			_, _ = server.Write(mysqlPacket(2, append([]byte{0xff, 0x09, 0x00}, []byte("scalar col err")...)))
+		}()
+		_, err := privateQueryScalar(context.Background(), client, "SELECT @@sql_mode")
+		var myErr *privateMySQLError
+		if !errors.As(err, &myErr) || myErr.errno != 9 {
+			t.Fatalf("expected ERR in column phase, got %v", err)
+		}
+	})
+
+	// sqlmode.go:180 — 0xff ERR during row phase.
+	t.Run("err_in_rows", func(t *testing.T) {
+		client, server := net.Pipe()
+		defer client.Close()
+		defer server.Close()
+		go func() {
+			_, _ = privateReadPkt(server)
+			_, _ = server.Write(mysqlPacket(1, []byte{0x01}))
+			_, _ = server.Write(mysqlPacket(2, []byte{0xfe, 0x00, 0x00, 0x02, 0x00}))
+			_, _ = server.Write(mysqlPacket(3, append([]byte{0xff, 0x0a, 0x00}, []byte("scalar row err")...)))
+		}()
+		_, err := privateQueryScalar(context.Background(), client, "SELECT @@sql_mode")
+		var myErr *privateMySQLError
+		if !errors.As(err, &myErr) || myErr.errno != 10 {
+			t.Fatalf("expected ERR in row phase, got %v", err)
+		}
+	})
+
+	// sqlmode.go:168, :183 — 9-byte 0xfe packet in column phase is not EOF; row phase drains cleanly.
+	t.Run("nine_byte_0xfe_not_eof", func(t *testing.T) {
+		client, server := net.Pipe()
+		defer client.Close()
+		defer server.Close()
+		nineByteFE := []byte{0xfe, 1, 2, 3, 4, 5, 6, 7, 8}
+		eof5 := []byte{0xfe, 0x00, 0x00, 0x02, 0x00}
+		go func() {
+			_, _ = privateReadPkt(server)
+			_, _ = server.Write(mysqlPacket(1, []byte{0x01}))
+			_, _ = server.Write(mysqlPacket(2, nineByteFE))
+			_, _ = server.Write(mysqlPacket(3, eof5))
+			_, _ = server.Write(mysqlPacket(4, append([]byte{2}, []byte("OK")...)))
+			_, _ = server.Write(mysqlPacket(5, nineByteFE)) // extra 9-byte 0xfe packet after first row
+			_, _ = server.Write(mysqlPacket(6, eof5))
+		}()
+		got, err := privateQueryScalar(context.Background(), client, "SELECT @@sql_mode")
+		if err != nil || got != "OK" {
+			t.Fatalf("privateQueryScalar: got (%q, %v), want (\"OK\", nil)", got, err)
+		}
+	})
 }
 
 func mysqlPacket(seq byte, payload []byte) []byte {

@@ -216,3 +216,91 @@ func TestConcurrentIdentityAllocation(t *testing.T) {
 		seen[n] = true
 	}
 }
+
+func TestOwnerBoundariesAndRetirementStates(t *testing.T) {
+	o := New(1)
+
+	// owner.go:66 — forged lease with Slot == Capacity must fail identity check without panic.
+	outOfRange := &Lease{token: Token{Epoch: 1, Slot: Capacity, Generation: 1}}
+	if _, err := o.NativeRetiredLocked(outOfRange); !errors.Is(err, ErrIdentity) {
+		t.Fatalf("expected ErrIdentity for Slot==Capacity, got %v", err)
+	}
+	if _, err := o.RelayDoneLocked(outOfRange, Reader); !errors.Is(err, ErrState) {
+		t.Fatalf("expected ErrState for Slot==Capacity relay done, got %v", err)
+	}
+
+	// owner.go:150 — NativeRetiredLocked rejects reserved/opening, accepts active/retiring/uncertain.
+	reservedLease := lease(t, o)
+	if _, err := o.NativeRetiredLocked(reservedLease); !errors.Is(err, ErrState) {
+		t.Fatalf("expected ErrState for reserved lease, got %v", err)
+	}
+	if err := o.BeginOpenLocked(reservedLease); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := o.NativeRetiredLocked(reservedLease); !errors.Is(err, ErrState) {
+		t.Fatalf("expected ErrState for opening lease, got %v", err)
+	}
+	if err := o.OpenedLocked(reservedLease, reservedLease.token); err != nil {
+		t.Fatal(err)
+	}
+	if released, err := o.NativeRetiredLocked(reservedLease); released || err != nil {
+		t.Fatalf("active->retiring: released=%v err=%v", released, err)
+	}
+	// Idempotent call while already retiring must succeed.
+	if released, err := o.NativeRetiredLocked(reservedLease); released || err != nil {
+		t.Fatalf("retiring->retiring: released=%v err=%v", released, err)
+	}
+
+	// Uncertain lease accepts NativeRetiredLocked without releasing the slot (use separate owner since uncertain stops acceptance).
+	oUncertain := New(2)
+	uncertainLease := lease(t, oUncertain)
+	if err := oUncertain.BeginOpenLocked(uncertainLease); err != nil {
+		t.Fatal(err)
+	}
+	oUncertain.UncertainLocked(uncertainLease)
+	if released, err := oUncertain.NativeRetiredLocked(uncertainLease); released || err != nil {
+		t.Fatalf("uncertain NativeRetiredLocked: released=%v err=%v", released, err)
+	}
+	if _, err := oUncertain.RelayDoneLocked(uncertainLease, Reader); err != nil {
+		t.Fatal(err)
+	}
+	if released, err := oUncertain.RelayDoneLocked(uncertainLease, Writer); released || err != nil {
+		t.Fatalf("uncertain lease must not release before disposal: released=%v err=%v", released, err)
+	}
+
+	// owner.go:167, :171 — StaleLocked boundary checks.
+	tok := reservedLease.token
+	if o.StaleLocked(Token{Epoch: 1, Slot: Capacity, Generation: 1}) {
+		t.Fatal("Slot==Capacity must not be stale")
+	}
+	if o.StaleLocked(Token{Epoch: 1, Slot: tok.Slot, Generation: 0}) {
+		t.Fatal("Generation==0 must not be stale")
+	}
+	if o.StaleLocked(tok) {
+		t.Fatal("live current token must not be stale")
+	}
+	if o.StaleLocked(Token{Epoch: 1, Slot: tok.Slot, Generation: tok.Generation + 1}) {
+		t.Fatal("future generation must not be stale")
+	}
+	// Release reservedLease so slots[tok.Slot] == nil -> token becomes stale.
+	if _, err := o.RelayDoneLocked(reservedLease, Reader); err != nil {
+		t.Fatal(err)
+	}
+	if released, err := o.RelayDoneLocked(reservedLease, Writer); !released || err != nil {
+		t.Fatalf("expected release on Writer done: released=%v err=%v", released, err)
+	}
+	if !o.StaleLocked(tok) {
+		t.Fatal("released token must be reported stale")
+	}
+	// Re-occupy the same slot with a newer generation: old token stays stale, new token is not.
+	reused := lease(t, o)
+	if reused.token.Slot != tok.Slot || reused.token.Generation != tok.Generation+1 {
+		t.Fatalf("expected slot reuse with next generation, got %+v vs %+v", reused.token, tok)
+	}
+	if !o.StaleLocked(tok) {
+		t.Fatal("superseded token on occupied slot must be stale")
+	}
+	if o.StaleLocked(reused.token) {
+		t.Fatal("current reused token must not be stale")
+	}
+}
