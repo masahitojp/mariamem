@@ -371,9 +371,9 @@ class Database:
             closed = reply.get("closed", not keep_database)
             baseline = None
             try:
-                baseline = Snapshot._from_host(self._session, reply["snapshot"], self._options, reply["max_forks"],
-                                               server_options=self._server_options)
+                baseline = Snapshot._from_host(self._session, reply["snapshot"], self._options, reply["max_forks"])
                 baseline._sql_mode = self._sql_mode
+                baseline._server_options = dict(self._server_options) if self._server_options is not None else None
                 if closed and self._remote is not None:
                     self._remote.finish(reply)
             except BaseException:
