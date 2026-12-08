@@ -130,3 +130,12 @@ commands using the preparation DSN still use TCP. The ownership, MaxForks,
 connection retirement and teardown rules above are unchanged. See the
 [Go connection guide](go.md#same-process-connections) for low-level
 connector configuration and error behavior.
+
+## Startup server options
+
+Pass `DatabaseOptions: mariamem.Options{ServerOptions: ...}` in
+`mariamemtest.Options` to apply allowlisted per-instance MariaDB startup
+settings (such as `innodb_snapshot_isolation: "OFF"`) consistently across
+`Prepare` and every test Fork. See
+[startup server options](go-reference.md#startup-server-options) and
+[compatibility](compatibility.md#startup-server-options-innodb_snapshot_isolation).

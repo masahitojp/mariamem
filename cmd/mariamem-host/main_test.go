@@ -35,6 +35,66 @@ func TestSQLModeFlagDisallowedWithSharedAndSnapshotInfo(t *testing.T) {
 	}
 }
 
+func TestServerOptionFlagDisallowedWithSharedAndSnapshotInfo(t *testing.T) {
+	for _, flagArg := range []string{"--shared", "--snapshot-info"} {
+		t.Run(flagArg, func(t *testing.T) {
+			var out bytes.Buffer
+			err := runArgs([]string{flagArg, "--server-option=innodb_snapshot_isolation=OFF"}, &out)
+			if err == nil {
+				t.Fatalf("expected error combining %s with --server-option", flagArg)
+			}
+			if !strings.Contains(err.Error(), "--server-option cannot be combined") {
+				t.Fatalf("unexpected error: %v", err)
+			}
+		})
+	}
+}
+
+func TestServerOptionFlagValidationAndForwarding(t *testing.T) {
+	t.Run("rejects_malformed_duplicate_and_invalid", func(t *testing.T) {
+		cases := []struct {
+			name string
+			args []string
+			sub  string
+		}{
+			{"missing_equals", []string{"--server-option=innodb_snapshot_isolation"}, "expected key=value"},
+			{"duplicate_normalized", []string{"--server-option=innodb_snapshot_isolation=ON", "--server-option=innodb-snapshot-isolation=OFF"}, "duplicate"},
+			{"unsupported_key", []string{"--server-option=max_connections=32"}, "unsupported"},
+			{"bad_value", []string{"--server-option=innodb_snapshot_isolation=0"}, "ON or OFF"},
+		}
+		for _, tc := range cases {
+			t.Run(tc.name, func(t *testing.T) {
+				var out bytes.Buffer
+				err := runArgs(tc.args, &out)
+				if err == nil || !strings.Contains(err.Error(), tc.sub) {
+					t.Fatalf("runArgs(%v) err=%v, want substring %q", tc.args, err, tc.sub)
+				}
+			})
+		}
+	})
+
+	t.Run("forwards_normalized_options_to_standalone_host", func(t *testing.T) {
+		orig := startStandaloneHost
+		defer func() { startStandaloneHost = orig }()
+
+		var got map[string]string
+		sentinel := errors.New("stop after capture")
+		startStandaloneHost = func(_ context.Context, _ *snapshot.Owned, _ time.Duration, _ io.Writer, opts host.StartOptions) (host.Service, error) {
+			got = opts.ServerOptions
+			return nil, sentinel
+		}
+
+		var out bytes.Buffer
+		err := runArgs([]string{"--server-option=InnoDB-Snapshot-Isolation=off"}, &out)
+		if !errors.Is(err, sentinel) {
+			t.Fatalf("err=%v, want sentinel", err)
+		}
+		if len(got) != 1 || got["innodb_snapshot_isolation"] != "OFF" {
+			t.Fatalf("forwarded ServerOptions=%v, want {innodb_snapshot_isolation: OFF}", got)
+		}
+	})
+}
+
 func TestStandaloneSnapshotSQLModeFailureDoesNotBlockOnBackingClose(t *testing.T) {
 	root := t.TempDir()
 	dataDir := filepath.Join(root, "data")

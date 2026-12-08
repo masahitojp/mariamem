@@ -15,6 +15,7 @@ import (
 	"github.com/masahitojp/mariamem/internal/disposal"
 	"github.com/masahitojp/mariamem/internal/nativewire"
 	"github.com/masahitojp/mariamem/internal/prepared"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 	"github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
 )
@@ -29,7 +30,8 @@ func (e *Rejected) Error() string { return e.Message }
 
 // StartOptions configures host startup beyond the legacy positional parameters.
 type StartOptions struct {
-	SQLMode *string
+	SQLMode       *string
+	ServerOptions map[string]string
 }
 
 // Native connects one opaque native core to the existing owner service. It owns
@@ -70,7 +72,7 @@ func startNative(ctx context.Context, restore *snapshot.Owned, timeout time.Dura
 			return nil, e
 		}
 	}
-	b, e := nativewire.Start(ctx, nativewire.Config{Runner: runner, Build: build, Restore: entries, GuestTiming: timing.Enabled(ctx), QueryTimeout: timeout, Stderr: stderr, RejectCapacity: RejectCapacity, SQLMode: opts.SQLMode})
+	b, e := nativewire.Start(ctx, nativewire.Config{Runner: runner, Build: build, Restore: entries, GuestTiming: timing.Enabled(ctx), QueryTimeout: timeout, Stderr: stderr, RejectCapacity: RejectCapacity, SQLMode: opts.SQLMode, ServerOptions: serveropt.Clone(opts.ServerOptions)})
 	if e != nil {
 		return nil, disposal.After(e, func() error { release(); return nil })
 	}

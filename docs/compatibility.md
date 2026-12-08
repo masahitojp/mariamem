@@ -9,7 +9,11 @@ mariamem runs MariaDB and speaks a bounded MySQL client protocol. A driver
 connecting successfully does not imply MySQL 8 SQL or migration parity. For
 engine-level differences, start with the [official MariaDB compatibility guide](https://mariadb.com/docs/server/editions-and-compatibility/comparisons-with-other-databases/mariadb-vs-mysql-compatibility).
 For example, [MariaDB's `JSON` type](https://mariadb.com/docs/server/reference/data-types/string-data-types/json)
-is an alias for `LONGTEXT COLLATE utf8mb4_bin`, not MySQL's binary JSON type.
+is an alias for `LONGTEXT COLLATE utf8mb4_bin`, not MySQL's binary JSON type,
+and MariaDB 11.6.2+ enables `innodb_snapshot_isolation=ON` by default (causing
+`ERROR 1020` on `REPEATABLE READ` concurrent updates; see
+[Startup server options](#startup-server-options-innodb_snapshot_isolation) for
+the per-instance opt-in switch).
 If a test requires MySQL-specific behavior, run it against MySQL itself.
 
 The Umami migration and a follow-up SQL probe showed the following:
@@ -106,6 +110,33 @@ because they conflict with client driver escaping (such as Go `DSN()`
 `interpolateParams=true`) and unsupported dialect scopes. Manual
 `SET GLOBAL sql_mode` statements issued during a session are not persisted in
 snapshots.
+
+### Startup server options (`innodb_snapshot_isolation`)
+
+Startup `ServerOptions` / `server_options` configuration is available on `main`
+after v0.8.0 (not in v0.8.0 or earlier releases).
+
+MariaDB 11.6.2+ enables `innodb_snapshot_isolation=ON` by default. Under
+`REPEATABLE READ`, updating or locking a row that another transaction committed
+after the current transaction created its read view fails with
+`ERROR 1020 (HY000): Record has changed since last read in table ...`. MySQL
+has no such variable and allows the update against the latest committed row
+(`OFF` equivalent).
+
+To opt in to MySQL-like behavior per instance without changing mariamem's
+MariaDB-faithful default, pass `innodb_snapshot_isolation` via allowlisted
+startup server options:
+
+- Go: `mariamem.Start(ctx, mariamem.Options{ServerOptions: map[string]string{"innodb_snapshot_isolation": "OFF"}})`
+- Python: `mariamem.start(server_options={"innodb_snapshot_isolation": "OFF"})`
+- Standalone CLI (`mariamem-host`): `--server-option innodb_snapshot_isolation=OFF`
+
+Startup `ServerOptions` / `server_options` are applied before guest startup via
+per-instance `etc/my.cnf` and inherited across `Snapshot` (consuming and
+`KeepDatabase`), `Fork`, `Live`, and `Live.Reset`. Manual
+`SET GLOBAL innodb_snapshot_isolation = OFF` statements issued during a session
+are not persisted across `Snapshot` → `Fork` and raise `ERROR 1193` on native
+MySQL servers.
 
 ### CSV files and LOAD DATA
 

@@ -112,7 +112,7 @@ def integration(host=None):
     env["PYTHONPATH"] = str(ROOT / "python")
     # v0.4 keeps handwritten/runtime race coverage. Full generated guest races
     # are a documented shared-memory-model limitation, not a release gate.
-    run(["go", "test", "-race", "-p", "1", "./internal/artifacts", "./internal/generatedgo/code/base",
+    run(["go", "test", "-race", "-p", "1", "./internal/artifacts", "./internal/serveropt", "./internal/generatedgo/code/base",
          "./internal/generatedgo", "./internal/generatedgo/image", "./internal/generatedgo/imagelayout", "./internal/nativewire", "./internal/host",
          "./internal/snapshot", "./internal/live", "./internal/control", "./internal/prepared", "./mariamemtest", ".", "-count=1"], env=env)
     command = ["go", "test"]
@@ -141,7 +141,7 @@ def integration(host=None):
         run([sys.executable, "-m", "pytest", timeout_test,
              "tests/test_python_multiclient.py", "tests/test_python_wire.py",
              "tests/test_owned_snapshot.py", "tests/test_routine_runtime.py",
-             "tests/test_text_multi_runtime.py", "-q"], env=env)
+             "tests/test_text_multi_runtime.py", "tests/test_python_server_options.py", "-q"], env=env)
         run([sys.executable, "tests/snapshots.py"], env=env)
         run([sys.executable, "scripts/check_prepared_consumers.py", "--host", host,
              "--output", Path(temporary)/"prepared-consumers"], env=env)

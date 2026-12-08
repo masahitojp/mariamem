@@ -8,7 +8,7 @@ class Snapshot:
         raise TypeError("Create a Snapshot with Database.snapshot(); saved snapshots are no longer supported")
 
     @classmethod
-    def _from_host(cls, session, handle, options, max_forks):
+    def _from_host(cls, session, handle, options, max_forks, *, server_options=None):
         from ._forklimit import capacity
         capacity(max_forks)
         self = cls.__new__(cls)
@@ -17,6 +17,7 @@ class Snapshot:
         self._handle = handle
         self._options = options.copy()
         self._sql_mode = None
+        self._server_options = dict(server_options) if server_options is not None else None
         self._closed = False
         self._close_done = threading.Event()
         self._close_error = None
@@ -37,6 +38,8 @@ class Snapshot:
             raise TypeError("Snapshot.fork uses timeout; fork_timeout belongs to Database(snapshot=...)")
         if "sql_mode" in options:
             raise ValueError("sql_mode cannot be set when starting from a Snapshot")
+        if "server_options" in options:
+            raise ValueError("server_options cannot be overridden on fork")
         return Database(**{**self._options, **options, "snapshot": self, "fork_timeout": timeout})
 
     def _reserve(self, session, handle, timeout):

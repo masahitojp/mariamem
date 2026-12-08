@@ -491,6 +491,17 @@ suite needs stricter MySQL 8.0 or more permissive MySQL 5.6 rules. See the
 [startup `sql_mode` reference](python-reference.md#startup-sql_mode) for
 inheritance and rejected modes.
 
+### Startup server options
+
+This option is available on `main` after v0.8.0 (not in mariamem 0.8.0 or earlier).
+
+Pass `server_options={"innodb_snapshot_isolation": "OFF"}` to
+`mariamem.start(...)`, `mariamem.Database(...)`, or via the pytest
+`mariamem_options` fixture when an existing MySQL test suite needs MySQL-style
+`REPEATABLE READ` concurrent updates. See the
+[startup server options reference](python-reference.md#startup-server-options)
+and [compatibility](compatibility.md#startup-server-options-innodb_snapshot_isolation).
+
 ### Process-local initialization image (v0.7.0)
 
 The initial memory image is reused within the process. See the

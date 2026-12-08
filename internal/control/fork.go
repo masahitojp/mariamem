@@ -261,6 +261,9 @@ func (m *manager) fork(ctx context.Context, r Request) (map[string]any, error) {
 	if trimmed := strings.TrimSpace(string(r.SQLMode)); trimmed != "" && trimmed != "null" {
 		return invalid("fork_options", errors.New("sql_mode cannot be set on fork"))
 	}
+	if r.ServerOptions != nil {
+		return invalid("fork_options", errors.New("server_options cannot be overridden on fork"))
+	}
 	var a *reservation
 	var err error
 	waitctx := ctx

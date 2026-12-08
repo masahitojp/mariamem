@@ -121,6 +121,12 @@ return the run URL, candidate SHA, and operation, then stop. Do not poll, wait, 
 report elapsed build time. Re-enter only for a human status request, requested
 failure/NOT READY diagnosis, or an unexpected engineering decision.
 
+For open PR Development checks (`check.yml`), do not poll CI from inside the
+agent loop; use the local event-driven one-shot watcher
+`scripts/resume_after_ci.py` (see `docs/resume-after-ci.md`) to report a
+specific PR run and head SHA back on completion. This watcher is only for PR
+checks and does not replace Release CI handoff.
+
 For an explicitly versioned release request, use the repository-local
 `.agents/skills/release/SKILL.md` (`$release vX.Y.Z-alpha.N`). It prepares and
 submits the existing workflow; it never chooses the release version.

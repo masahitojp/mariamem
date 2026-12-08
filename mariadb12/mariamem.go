@@ -39,17 +39,19 @@ import (
 	"github.com/masahitojp/mariamem/internal/forklimit"
 	"github.com/masahitojp/mariamem/internal/host"
 	"github.com/masahitojp/mariamem/internal/nativewire"
+	"github.com/masahitojp/mariamem/internal/serveropt"
 	stored "github.com/masahitojp/mariamem/internal/snapshot"
 	"github.com/masahitojp/mariamem/internal/timing"
 )
 
 // Options configures a database instance. Zero timeouts use documented defaults.
 type Options struct {
-	NativeDir       string        // Deprecated: legacy-only; a nonempty value is rejected.
-	StartupTimeout  time.Duration // Zero defaults to 120 seconds.
-	ShutdownTimeout time.Duration // Zero defaults to 30 seconds.
-	QueryTimeout    time.Duration // Zero defaults to 30 seconds; expiry invalidates this instance.
-	SQLMode         *string       // Nil preserves MariaDB's default; "" clears all modes.
+	NativeDir       string            // Deprecated: legacy-only; a nonempty value is rejected.
+	StartupTimeout  time.Duration     // Zero defaults to 120 seconds.
+	ShutdownTimeout time.Duration     // Zero defaults to 30 seconds.
+	QueryTimeout    time.Duration     // Zero defaults to 30 seconds; expiry invalidates this instance.
+	SQLMode         *string           // Nil preserves MariaDB's default; "" clears all modes.
+	ServerOptions   map[string]string // Allowlisted per-instance MariaDB options (for example, "innodb_snapshot_isolation": "OFF").
 }
 
 // SQLMode returns a fresh string pointer for Options.SQLMode.
@@ -71,6 +73,11 @@ func (o Options) defaults() (Options, error) {
 		v := *o.SQLMode
 		o.SQLMode = &v
 	}
+	norm, err := serveropt.Normalize(o.ServerOptions)
+	if err != nil {
+		return o, &HostError{Code: "invalid_options", Stage: "startup_options", Closed: false, Err: err}
+	}
+	o.ServerOptions = norm
 	return o, nil
 }
 
@@ -147,7 +154,7 @@ func startLeased(ctx context.Context, opts Options, restore *stored.Owned, lease
 	startup, cancel := context.WithTimeout(ctx, opts.StartupTimeout)
 	defer cancel()
 	timing.Mark(ctx, "host_starting")
-	s, err := startGeneratedHost(startup, restore, opts.QueryTimeout, &db.logs, host.StartOptions{SQLMode: opts.SQLMode})
+	s, err := startGeneratedHost(startup, restore, opts.QueryTimeout, &db.logs, host.StartOptions{SQLMode: opts.SQLMode, ServerOptions: opts.ServerOptions})
 	if err != nil {
 		closed := !(isSQLModeInvalid(err) && !cleanupPending(err))
 		return nil, hostError(err, "start", closed)

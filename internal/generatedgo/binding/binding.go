@@ -30,6 +30,7 @@ func startWithOptions(ctx context.Context, restore *snapshot.Owned, timeout time
 			Approval:        x.Approval,
 			OnStopped:       x.Stopped,
 			BindGuestTiming: x.BindGuestTiming,
+			ServerOptions:   x.ServerOptions,
 		})
 	}, opts)
 }
