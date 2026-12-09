@@ -8,8 +8,8 @@ use (
 	./mariadb12
 )
 
-replace github.com/masahitojp/mariamem/internal v0.1.0 => ./internal
+replace github.com/masahitojp/mariamem/internal v0.1.1 => ./internal
 
-replace github.com/masahitojp/mariamem/internal/control v0.1.0 => ./internal/control
+replace github.com/masahitojp/mariamem/internal/control v0.1.1 => ./internal/control
 
-replace github.com/masahitojp/mariamem/internal/generatedgo v0.1.0 => ./internal/generatedgo
+replace github.com/masahitojp/mariamem/internal/generatedgo v0.1.1 => ./internal/generatedgo
