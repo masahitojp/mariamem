@@ -1,6 +1,6 @@
 # Go usage
 
-This guide targets `v0.8.0`. See [installation](../README.md#go) for Go requirements.
+This guide targets `v0.8.1`. See [installation](../README.md#go) for Go requirements.
 Start with the [README test](../README.md#go), then prepare schema and seed
 once with `mariamemtest` as shown below.
 
@@ -207,14 +207,14 @@ not SQL/wire work, and adds no compatibility or performance guarantee.
 Install the published module and optional release audit files with:
 
 ```sh
-go get github.com/masahitojp/mariamem@v0.8.0
-gh release download v0.8.0 --repo masahitojp/mariamem \
-  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.0-corresponding-source.tar.gz'
+go get github.com/masahitojp/mariamem@v0.8.1
+gh release download v0.8.1 --repo masahitojp/mariamem \
+  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.1-corresponding-source.tar.gz'
 ```
 
 Runtime details belong in [architecture](architecture.md).
 See [local verification](development.md#local-verification) for scoped
-development checks and [release notes](../release/NOTES-v0.8.0.md).
+development checks and [release notes](../release/NOTES-v0.8.1.md).
 The full generated guest is not
 Go race-detector clean; focused checks do not establish general race cleanliness.
 
@@ -305,7 +305,7 @@ inheritance and rejected modes.
 
 ## Startup server options
 
-This option is available on `main` after v0.8.0 (not in v0.8.0 or earlier).
+This option requires v0.8.1 or later.
 
 Set `Options.ServerOptions` when a suite needs allowlisted per-instance MariaDB
 startup settings, such as disabling `innodb_snapshot_isolation` for MySQL-style
@@ -331,11 +331,10 @@ comes from a versioned dependency. The root import and `mariamemtest` path
 are unchanged.
 
 The `github.com/masahitojp/mariamem/mariadb12` module and its `mariamemtest`
-subpackage are the fixed-series paths for MariaDB 12. The first fixed tag,
-`mariadb12/v0.8.0`, is paired with the root `v0.8.0` release, but published
-only after the root passes its public checks. Once that fixed tag exists, use
-`go get github.com/masahitojp/mariamem/mariadb12/mariamemtest@v0.8.0`.
-See [#290](https://github.com/masahitojp/mariamem/issues/290) for publication status.
+subpackage are the fixed-series paths for MariaDB 12. The fixed tag,
+`mariadb12/v0.8.1`, is paired with the root `v0.8.1` release and published
+only after the root passes its public checks. Once published, use
+`go get github.com/masahitojp/mariamem/mariadb12/mariamemtest@v0.8.1`.
 
 For repository changes, edit the root API and test helper sources and run
 `python scripts/generate_go_series.py --series 12` with the project's Go

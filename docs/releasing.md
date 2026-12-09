@@ -2,7 +2,7 @@
 
 Use this procedure for the next human-selected release candidate. Preparing a
 candidate neither qualifies it nor authorizes publication. This tree targets
-`v0.8.0` (Python `0.8.0`); see its [release notes](../release/NOTES-v0.8.0.md).
+`v0.8.1` (Python `0.8.1`); see its [release notes](../release/NOTES-v0.8.1.md).
 For what has actually shipped, see [Releases](https://github.com/masahitojp/mariamem/releases)
 and [release evidence by version](history/README.md#published-release-evidence).
 A normal release requires one human request authorizing one exact final-version SHA.

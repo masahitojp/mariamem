@@ -7,7 +7,7 @@ Connect with an ordinary MySQL driver and commit normally. Prepare schema and
 seed data once, then give each test its own database: a commit in one test does
 not change the starting data for the next.
 
-Version documented here: Python `0.8.0` / Go `v0.8.0` ([release notes](release/NOTES-v0.8.0.md)).
+Version documented here: Python `0.8.1` / Go `v0.8.1` ([release notes](release/NOTES-v0.8.1.md)).
 
 ## Before using mariamem
 
@@ -50,7 +50,7 @@ source .venv/bin/activate
 Install from PyPI (macOS, Linux, or Windows):
 
 ```sh
-python -m pip install 'mariamem[test]==0.8.0'
+python -m pip install 'mariamem[test]==0.8.1'
 ```
 
 For library use without pytest tools, omit the `[test]` extra.
@@ -76,9 +76,9 @@ See the [pytest fixture guide](docs/python.md#pytest-fixtures) for other fixture
 <summary>Alternative to PyPI: Ubuntu 24.04 x86_64 wheel from GitHub Releases</summary>
 
 ```sh
-gh release download v0.8.0 --repo masahitojp/mariamem \
-  --pattern 'mariamem-0.8.0-py3-none-linux_x86_64.whl'
-python -m pip install './mariamem-0.8.0-py3-none-linux_x86_64.whl[test]'
+gh release download v0.8.1 --repo masahitojp/mariamem \
+  --pattern 'mariamem-0.8.1-py3-none-linux_x86_64.whl'
+python -m pip install './mariamem-0.8.1-py3-none-linux_x86_64.whl[test]'
 ```
 
 </details>
@@ -91,7 +91,7 @@ In a new directory:
 
 ```sh
 go mod init example.com/mariamem-test
-go get github.com/masahitojp/mariamem@v0.8.0
+go get github.com/masahitojp/mariamem@v0.8.1
 go get github.com/go-sql-driver/mysql
 ```
 
@@ -172,12 +172,12 @@ including failure paths that require a fresh lineage.
 <summary>Release audit files</summary>
 
 ```sh
-gh release download v0.8.0 --repo masahitojp/mariamem \
-  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.0-corresponding-source.tar.gz'
+gh release download v0.8.1 --repo masahitojp/mariamem \
+  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.1-corresponding-source.tar.gz'
 ```
 
 For a manual wheel audit, match the platform-specific asset, such as
-`mariamem-0.8.0-py3-none-macosx_15_0_arm64.whl`, against `SHA256SUMS`.
+`mariamem-0.8.1-py3-none-macosx_15_0_arm64.whl`, against `SHA256SUMS`.
 
 Build/forward-compatibility pins and historical results are in
 [Go compatibility](docs/go-compatibility.md).

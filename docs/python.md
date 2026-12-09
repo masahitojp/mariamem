@@ -1,6 +1,6 @@
 # Python usage
 
-Use mariamem `0.8.0` on a [supported platform](../README.md#installation).
+Use mariamem `0.8.1` on a [supported platform](../README.md#installation).
 Python 3.11+ is required. Use the [installation commands](../README.md#python)
 for your host. Prebuilt wheels for macOS arm64, Linux x86_64/aarch64, and
 Windows x86_64/arm64 are distributed through PyPI; the Ubuntu 24.04 x86_64
@@ -314,7 +314,7 @@ allows metadata, or retained through the cause chain for read-only exceptions;
 source/baseline/test teardown still attempts remaining finalizers.
 Explicitly overriding a supplied fixture transfers that boundary's ownership to
 your implementation, including admission and cleanup. See the
-[release notes](../release/NOTES-v0.8.0.md).
+[release notes](../release/NOTES-v0.8.1.md).
 
 ## Share preparation, isolate mutations
 
@@ -493,7 +493,7 @@ inheritance and rejected modes.
 
 ### Startup server options
 
-This option is available on `main` after v0.8.0 (not in mariamem 0.8.0 or earlier).
+This option requires mariamem 0.8.1 or later.
 
 Pass `server_options={"innodb_snapshot_isolation": "OFF"}` to
 `mariamem.start(...)`, `mariamem.Database(...)`, or via the pytest
