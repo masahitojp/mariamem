@@ -608,3 +608,244 @@ def test_mysqldb_hook_conflict_and_sqlalchemy_mysqldb_adapter(monkeypatch):
             monkeypatch.setattr(cls, "__init__", installed)
     finally:
         engine.dispose()
+
+
+@pytest.mark.parametrize("bad_args", [
+    ("", 3306, "app"),
+    (123, 3306, "app"),
+    ("127.0.0.1", True, "app"),
+    ("127.0.0.1", False, "app"),
+    ("127.0.0.1", 0, "app"),
+    ("127.0.0.1", 65536, "app"),
+    ("127.0.0.1", -1, "app"),
+    ("127.0.0.1", 3306.0, "app"),
+    ("127.0.0.1", 3306, ""),
+    ("127.0.0.1", 3306, None),
+])
+def test_profile_validation_boundaries(bad_args):
+    with pytest.raises(ValueError):
+        routing.Profile(*bad_args)
+    assert routing.Profile("127.0.0.1", 1, "app").port == 1
+    assert routing.Profile("127.0.0.1", 65535, "app").port == 65535
+
+
+def test_routing_error_diagnostics_and_attach_cleanup():
+    lease = routing._Lease("app", DB("child-7"))
+    assert lease.profile == "app"
+    assert lease.child_id == "child-7"
+    assert isinstance(lease.generation, str) and len(lease.generation) == 32
+
+    err = routing.RoutingError("custom_code", "fix it", profile="app", lease=lease, driver="pymysql")
+    assert str(err) == "custom_code: fix it"
+    assert err.diagnostics == {
+        "code": "custom_code",
+        "stage": "connection_binding",
+        "action": "fix it",
+        "profile": "app",
+        "child": "child-7",
+        "generation": lease.generation,
+        "driver": "pymysql",
+    }
+    bare = routing.RoutingError("bare_code", "act")
+    assert bare.diagnostics["child"] is None and bare.diagnostics["generation"] is None
+
+    primary = ValueError("primary")
+    c1 = routing.RoutingError("cleanup_failed", "retry")
+    c2 = RuntimeError("secondary")
+    routing._attach_cleanup(primary, c1)
+    routing._attach_cleanup(primary, c2)
+    assert primary.cleanup_errors == (c1, c2)
+    notes = getattr(primary, "__notes__", ())
+    assert any("cleanup_failed" in n for n in notes)
+    assert any("RuntimeError" in n for n in notes)
+
+
+@pytest.mark.parametrize("profiles,drivers,timeout,exc_type", [
+    ({}, ("pymysql",), 1, ValueError),
+    ({"a": PROFILE, "b": PROFILE}, ("pymysql",), 1, ValueError),
+    ({"": PROFILE}, ("pymysql",), 1, ValueError),
+    ({1: PROFILE}, ("pymysql",), 1, ValueError),
+    ({"app": "not-a-profile"}, ("pymysql",), 1, TypeError),
+    ({"app": PROFILE}, ("pymysql",), 0, ValueError),
+    ({"app": PROFILE}, ("pymysql",), -0.5, ValueError),
+    ({"app": PROFILE}, ("pymysql",), float("inf"), ValueError),
+    ({"app": PROFILE}, ("pymysql",), float("nan"), ValueError),
+    ({"app": PROFILE}, ("pymysql",), "5", ValueError),
+    ({"app": PROFILE}, (), 1, ValueError),
+    ({"app": PROFILE}, ("pymysql", "pymysql"), 1, ValueError),
+])
+def test_router_init_validation_and_immutability(profiles, drivers, timeout, exc_type):
+    with pytest.raises(exc_type):
+        routing.Router(profiles, drivers, timeout)
+    r = routing.Router({"app": PROFILE}, ("pymysql",), 1.5)
+    assert r.cleanup_timeout == 1.5
+    assert r.drivers == ("pymysql",)
+    with pytest.raises(TypeError):
+        r.profiles["extra"] = PROFILE
+
+
+def test_schema_bytes_and_match_defaults(routes):
+    routes._schema(b"app")
+    with pytest.raises(routing.RoutingError) as invalid_utf8:
+        routes._schema(b"\xff\xfe")
+    assert invalid_utf8.value.code == "schema_mismatch"
+
+    local = routing.Router({"app": routing.Profile("localhost", 3306, "app")}, ("pymysql",), 1)
+    assert local._match("", None, "app") is True
+    assert local._match(None, 0, b"app") is True
+    assert local._match("127.0.0.1", 3306, "app") is False
+    assert local._match("localhost", 3307, "app") is False
+
+
+def test_connect_held_connection_and_closer_failure_semantics(routes):
+    shared = Connection()
+    with routes.bind("app", DB("A")):
+        connect(routes, shared)
+        with routes.bind("app", DB("B")) as lease_b:
+            with pytest.raises(routing.RoutingError) as held:
+                connect(routes, shared)
+            assert held.value.code == "held_connection"
+            assert held.value.diagnostics["driver"] == "unit"
+            assert held.value.diagnostics["child"] == "B"
+            assert lease_b.routed == 0
+            # Dial fails + closer succeeds -> resource removed from lease.resources
+            ok_conn = Connection()
+            with pytest.raises(RuntimeError, match="dial_ok_close"):
+                routes._connect(ok_conn, lambda info: (_ for _ in ()).throw(RuntimeError("dial_ok_close")), ok_conn.close, "unit")
+            assert ok_conn.closed
+            assert id(ok_conn) not in lease_b.resources
+
+            # Dial fails + closer fails -> cleanup error attached and resource retained for drain
+            bad_conn = Connection()
+            close_attempts = {"n": 0}
+
+            def flaky_close():
+                close_attempts["n"] += 1
+                if close_attempts["n"] == 1:
+                    raise OSError("close_boom")
+                bad_conn.close()
+
+            with pytest.raises(RuntimeError, match="dial_bad_close") as dial_err:
+                routes._connect(bad_conn, lambda info: (_ for _ in ()).throw(RuntimeError("dial_bad_close")), flaky_close, "unit")
+            assert len(dial_err.value.cleanup_errors) == 1
+            assert isinstance(dial_err.value.cleanup_errors[0], OSError)
+            assert id(bad_conn) in lease_b.resources
+            # Satisfy unused warning suppression by routing one healthy connection on lease_b
+            connect(routes)
+        assert bad_conn.closed and close_attempts["n"] == 2
+
+
+def test_drain_cleanup_failed_and_close_retry(routes):
+    flaky = Connection()
+    calls = {"n": 0}
+
+    def close_once_fail():
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise RuntimeError("close_failed_once")
+        flaky.close()
+
+    with pytest.raises(routing.RoutingError) as drain_err:
+        with routes.bind("app", DB("A")) as lease:
+            routes._connect(flaky, lambda info: None, close_once_fail, "unit")
+    assert drain_err.value.code == "cleanup_failed"
+    assert isinstance(drain_err.value.__cause__, RuntimeError)
+    assert id(flaky) in lease.resources
+
+    # Retry via routes.close() drains the failed lease and succeeds.
+    routes.close()
+    assert flaky.closed and calls["n"] == 2
+    assert not lease.resources
+
+
+def test_bind_unknown_profile_closed_target_and_closed_registry(routes):
+    with pytest.raises(routing.RoutingError) as unknown:
+        with routes.bind("other", DB()):
+            pass
+    assert unknown.value.code == "unknown_profile"
+
+    closed_db = DB()
+    closed_db.closed = True
+    with pytest.raises(routing.RoutingError) as closed_target:
+        with routes.bind("app", closed_db):
+            pass
+    assert closed_target.value.code == "closed_target"
+
+    routes.close()
+    with pytest.raises(routing.RoutingError) as closed_reg:
+        with routes.bind("app", DB()):
+            pass
+    assert closed_reg.value.code == "closed_registry"
+
+
+def test_register_engine_and_create_engine_boundaries(routes, monkeypatch):
+    from sqlalchemy import create_engine
+    import sqlalchemy
+
+    engine = create_engine("mysql+pymysql://original@127.0.0.1:3307/app")
+    try:
+        with pytest.raises(routing.RoutingError) as no_own:
+            routes.register_engine(engine, profile="app", ownership="application")
+        assert no_own.value.code == "ownership_required"
+
+        with pytest.raises(routing.RoutingError) as bad_prof:
+            routes.register_engine(engine, profile="unknown", ownership="test")
+        assert bad_prof.value.code == "unknown_profile"
+
+        # Idempotent re-registration returns the same engine
+        assert routes.register_engine(engine, profile="app", ownership="test") is engine
+        assert routes.register_engine(engine, profile="app", ownership="test") is engine
+    finally:
+        engine.dispose()
+
+    # create_engine disposes the newly created engine when register_engine fails
+    disposed = {"called": False}
+    real_create = sqlalchemy.create_engine
+
+    def tracked_create(url, **opts):
+        eng = real_create(url, **opts)
+        orig_dispose = eng.dispose
+
+        def spy_dispose():
+            disposed["called"] = True
+            return orig_dispose()
+
+        eng.dispose = spy_dispose
+        return eng
+
+    monkeypatch.setattr(sqlalchemy, "create_engine", tracked_create)
+    with pytest.raises(routing.RoutingError) as create_err:
+        routes.create_engine("mysql+pymysql://original@127.0.0.1:3307/app", profile="unknown")
+    assert create_err.value.code == "unknown_profile"
+    assert disposed["called"] is True
+
+
+def test_install_conflict_close_idempotency_and_context_exit_cleanup(monkeypatch):
+    reg = routing.install(profiles={"app": PROFILE}, cleanup_timeout=.05)
+    try:
+        with pytest.raises(routing.RoutingError) as dup:
+            routing.install(profiles={"app": PROFILE})
+        assert dup.value.code == "already_installed"
+    finally:
+        reg.close()
+        # Second close() is idempotent
+        reg.close()
+
+    with pytest.raises(routing.RoutingError) as closed_enter:
+        with reg:
+            pass
+    assert closed_enter.value.code == "closed_registry"
+
+    # __exit__ attaches close() failure onto primary exception instead of masking it
+    reg2 = routing.install(profiles={"app": PROFILE}, cleanup_timeout=.05)
+    installed_connect = pymysql.connections.Connection.connect
+    try:
+        with pytest.raises(ValueError, match="body_failure") as body_err:
+            with reg2:
+                monkeypatch.setattr(pymysql.connections.Connection, "connect", lambda self, *a, **k: None)
+                raise ValueError("body_failure")
+        assert len(body_err.value.cleanup_errors) == 1
+        assert body_err.value.cleanup_errors[0].code == "hook_conflict"
+    finally:
+        monkeypatch.setattr(pymysql.connections.Connection, "connect", installed_connect)
+        reg2.close()
