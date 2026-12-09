@@ -1,6 +1,6 @@
 # Go usage
 
-This guide targets `v0.8.0`. See [installation](../README.md#go) for Go requirements.
+This guide targets `v0.8.1`. See [installation](../README.md#go) for Go requirements.
 Start with the [README test](../README.md#go), then prepare schema and seed
 once with `mariamemtest` as shown below.
 
@@ -207,14 +207,14 @@ not SQL/wire work, and adds no compatibility or performance guarantee.
 Install the published module and optional release audit files with:
 
 ```sh
-go get github.com/masahitojp/mariamem@v0.8.0
-gh release download v0.8.0 --repo masahitojp/mariamem \
-  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.0-corresponding-source.tar.gz'
+go get github.com/masahitojp/mariamem@v0.8.1
+gh release download v0.8.1 --repo masahitojp/mariamem \
+  --pattern 'SHA256SUMS' --pattern 'mariamem-0.8.1-corresponding-source.tar.gz'
 ```
 
 Runtime details belong in [architecture](architecture.md).
 See [local verification](development.md#local-verification) for scoped
-development checks and [release notes](../release/NOTES-v0.8.0.md).
+development checks and [release notes](../release/NOTES-v0.8.1.md).
 The full generated guest is not
 Go race-detector clean; focused checks do not establish general race cleanliness.
 
@@ -305,7 +305,7 @@ inheritance and rejected modes.
 
 ## Startup server options
 
-This option is available on `main` after v0.8.0 (not in v0.8.0 or earlier).
+This option requires v0.8.1 or later.
 
 Set `Options.ServerOptions` when a suite needs allowlisted per-instance MariaDB
 startup settings, such as disabling `innodb_snapshot_isolation` for MySQL-style

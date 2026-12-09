@@ -167,7 +167,7 @@ cleanup is still pending.
 
 ## Startup server options
 
-`Options.ServerOptions` is available on `main` after v0.8.0 (not in v0.8.0 or
+`Options.ServerOptions` is available starting in v0.8.1 (not in v0.8.0 or
 earlier Go modules).
 
 `Options.ServerOptions` (`map[string]string`) accepts allowlisted per-instance

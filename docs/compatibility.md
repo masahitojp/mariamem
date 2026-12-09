@@ -113,8 +113,8 @@ snapshots.
 
 ### Startup server options (`innodb_snapshot_isolation`)
 
-Startup `ServerOptions` / `server_options` configuration is available on `main`
-after v0.8.0 (not in v0.8.0 or earlier releases).
+Startup `ServerOptions` / `server_options` configuration requires v0.8.1 or later
+(not available in v0.8.0 or earlier releases).
 
 MariaDB 11.6.2+ enables `innodb_snapshot_isolation=ON` by default. Under
 `REPEATABLE READ`, updating or locking a row that another transaction committed
