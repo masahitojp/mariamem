@@ -146,7 +146,7 @@ even when the file exists on the machine running the tests. A missing directory
 can produce error 1290 mentioning `--secure-file-priv`.
 
 [MariaDB's `LOAD DATA LOCAL INFILE`](https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile#load-data-local-infile)
-instead reads a file on the client. Direct TCP supports this in v0.8.0 with the
+instead reads a file on the client. Direct TCP supports this starting in v0.8.0 with the
 MariaDB 12.3.4 guest, **not in v0.7.1**. See [Seed from a client-side CSV](preparing-test-data.md#seed-from-a-client-side-csv)
 for the per-DB opt-in, client permissions and the v0.7.1 alternative.
 

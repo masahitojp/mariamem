@@ -331,11 +331,10 @@ comes from a versioned dependency. The root import and `mariamemtest` path
 are unchanged.
 
 The `github.com/masahitojp/mariamem/mariadb12` module and its `mariamemtest`
-subpackage are the fixed-series paths for MariaDB 12. The first fixed tag,
-`mariadb12/v0.8.0`, is paired with the root `v0.8.0` release, but published
-only after the root passes its public checks. Once that fixed tag exists, use
-`go get github.com/masahitojp/mariamem/mariadb12/mariamemtest@v0.8.0`.
-See [#290](https://github.com/masahitojp/mariamem/issues/290) for publication status.
+subpackage are the fixed-series paths for MariaDB 12. The fixed tag,
+`mariadb12/v0.8.1`, is paired with the root `v0.8.1` release and published
+only after the root passes its public checks. Once published, use
+`go get github.com/masahitojp/mariamem/mariadb12/mariamemtest@v0.8.1`.
 
 For repository changes, edit the root API and test helper sources and run
 `python scripts/generate_go_series.py --series 12` with the project's Go
