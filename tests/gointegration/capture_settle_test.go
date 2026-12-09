@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/go-sql-driver/mysql"
+	"github.com/go-sql-driver/mysql"
 	"github.com/masahitojp/mariamem"
 	"github.com/masahitojp/mariamem/internal/generatedgo"
 	"github.com/masahitojp/mariamem/internal/host"
@@ -570,9 +570,24 @@ func TestSnapshotActualGuestBusyMultiResultStalledWriteAndTransactionActive(t *t
 			t.Fatal(err)
 		}
 
-		// go-sql-driver/mysql reads row packets lazily in rows.Next(); leaving a
-		// 4 MiB result set unread fills the loopback buffer and stalls host Write.
-		reader, err := sql.Open("mysql", db.DSN())
+		// go-sql-driver/mysql reads row packets lazily in rows.Next(). On Linux
+		// loopback, TCP auto-tuning can absorb 4 MiB without stalling host Write;
+		// setting an explicit SO_RCVBUF disables Linux rcvbuf auto-tuning and
+		// pairing it with a 16 MiB unread result set deterministically stalls Write.
+		const dialNet = "mariamem-stalled-rcvbuf"
+		mysql.RegisterDialContext(dialNet, func(ctx context.Context, addr string) (net.Conn, error) {
+			var d net.Dialer
+			c, err := d.DialContext(ctx, "tcp", addr)
+			if err != nil {
+				return nil, err
+			}
+			if tc, ok := c.(*net.TCPConn); ok {
+				_ = tc.SetReadBuffer(65536)
+			}
+			return c, nil
+		})
+		readerDSN := strings.Replace(db.DSN(), "@tcp(", "@"+dialNet+"(", 1)
+		reader, err := sql.Open("mysql", readerDSN)
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -596,7 +611,7 @@ func TestSnapshotActualGuestBusyMultiResultStalledWriteAndTransactionActive(t *t
 		}
 		defer peer.Close()
 
-		rows, err := conn.QueryContext(ctx, "SELECT id, body FROM big_stalled")
+		rows, err := conn.QueryContext(ctx, "SELECT a.id, a.body FROM big_stalled a CROSS JOIN (SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4) b")
 		if err != nil {
 			t.Fatal(err)
 		}
