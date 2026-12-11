@@ -186,18 +186,30 @@ def test_narrow_checks_do_not_build_guest_or_consume_release_receipts(monkeypatc
         assert 'MARIAMEM_TEST_HOST' not in kw['env']
 
 
-@pytest.mark.parametrize('path, selected', [
-    ('tests/formal/snapshot/SharedTransport.tla', True),
-    ('internal/nativewire/capture.go', True),
-    ('guest/native/wasm/issue65_control.cc', True),
-    ('snapshot.go', True),
-    ('tests/gointegration/capture_settle_test.go', True),
-    ('README.md', False),
-    ('unrelated.go', False),
+@pytest.mark.parametrize('paths, protocol, admission', [
+    (['tests/formal/snapshot/SharedTransport.tla'], True, False),
+    (['internal/nativewire/capture.go'], True, False),
+    (['guest/native/wasm/issue65_control.cc'], True, False),
+    (['tests/gointegration/capture_settle_test.go'], True, False),
+    (['tests/formal/snapshot-admission/SnapshotAdmission.tla'], False, True),
+    (['tests/formal/snapshot-admission/check.sh'], False, True),
+    (['mariamem.go'], False, True),
+    (['mariamem_test.go'], False, True),
+    (['snapshot.go'], True, True),
+    (['scripts/development_scope.py'], True, True),
+    (['.github/workflows/check.yml'], True, True),
+    (['internal/nativewire/capture.go', 'mariamem.go'], True, True),
+    ([], True, True),
+    (['README.md', 'unrelated.go'], False, False),
 ])
-def test_snapshot_model_selection(path, selected):
-    assert scope.select([path])['snapshot_model'] is selected
-    assert scope.select([], fallback='unknown diff')['snapshot_model']
+def test_snapshot_model_selection(paths, protocol, admission):
+    result = scope.select(paths)
+    assert (result['snapshot_model'], result['snapshot_admission_model']) == (protocol, admission)
+
+
+def test_unknown_diff_selects_both_snapshot_suites():
+    result = scope.select(['README.md'], fallback='unknown diff')
+    assert result['snapshot_model'] and result['snapshot_admission_model']
 
 
 def test_workflow_has_no_external_runtime_receipt_dependency():
@@ -208,9 +220,17 @@ def test_workflow_has_no_external_runtime_receipt_dependency():
     assert 'fetch-depth: 0' in text
     assert "if: steps.diff.outputs.integration == 'true'" in text
     assert "check --scope '${{ steps.diff.outputs.check_scope }}'" in text
-    assert "if: steps.diff.outputs.snapshot_model == 'true'" in text
-    assert 'sha256sum --check' in text
-    assert 'sh tests/formal/snapshot/check.sh' in text
+
+
+def test_workflow_selects_snapshot_suites_for_tlc():
+    from workflow_model import load, step_named
+    step = step_named(load(ROOT / '.github/workflows/check.yml'), 'Check selected Snapshot models with TLC')
+    assert step['if'] == "steps.diff.outputs.snapshot_model == 'true' || steps.diff.outputs.snapshot_admission_model == 'true'"
+    assert step['env']['CHECK_PROTOCOL'] == '${{ steps.diff.outputs.snapshot_model }}'
+    assert step['env']['CHECK_ADMISSION'] == '${{ steps.diff.outputs.snapshot_admission_model }}'
+    assert 'sha256sum --check' in step['run']
+    assert 'sh tests/formal/snapshot/check.sh' in step['run']
+    assert 'sh tests/formal/snapshot-admission/check.sh' in step['run']
 
 
 def test_source_guarantees_run_before_compilation_exactly_once(monkeypatch):
