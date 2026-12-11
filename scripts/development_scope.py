@@ -288,6 +288,9 @@ def select(paths, *, fallback=None, root=ROOT, verified_deletions=frozenset()):
         path in V047_RETAINED_DOCS or (path.startswith(V047_EVIDENCE_PREFIX) and path in verified_deletions)
         for path in paths
     )
+    both_snapshot_models = bool(fallback or not paths or any(path in {
+        '.github/workflows/check.yml', 'scripts/development_scope.py', 'snapshot.go',
+    } for path in paths))
     return {'version': 1, 'check_scope': 'full' if full else ('python' if 'python' in scopes else 'docs'),
             # Linux ABI/OS acceptance accompanies full runtime changes and direct
             # packaging changes; #172/#253 keep python/README.md on the sdist/Twine check.
@@ -297,11 +300,12 @@ def select(paths, *, fallback=None, root=ROOT, verified_deletions=frozenset()):
                 'scripts/wheel_metadata.py', 'scripts/pypi_smoke.py', 'scripts/development_scope.py',
                 'tests/test_linux_distribution.py'} for path in paths),
             'integration': full,
-            'snapshot_model': bool(fallback or not paths or any(
+            'snapshot_model': both_snapshot_models or any(
                 path.startswith(('tests/formal/snapshot/', 'internal/nativewire/', 'guest/native/'))
-                or path in {'.github/workflows/check.yml', 'scripts/development_scope.py',
-                            'snapshot.go', 'tests/gointegration/capture_settle_test.go'}
-                for path in paths)),
+                or path == 'tests/gointegration/capture_settle_test.go' for path in paths),
+            'snapshot_admission_model': both_snapshot_models or any(
+                path.startswith('tests/formal/snapshot-admission/')
+                or path in {'mariamem.go', 'mariamem_test.go'} for path in paths),
             'check_release_notes': check_release_notes,
             'check_python_readme': check_python_readme,
             'check_v047_evidence': check_v047_evidence,
@@ -353,7 +357,8 @@ def main():
             output.write('check_scope=' + result['check_scope'] + '\n')
             output.write('linux_wheel=' + str(result['linux_wheel']).lower() + '\n')
             output.write('integration=' + str(result['integration']).lower() + '\n')
-            output.write('snapshot_model=' + str(result['snapshot_model']).lower() + '\n')
+            for key in ('snapshot_model', 'snapshot_admission_model'):
+                output.write(f'{key}={str(result[key]).lower()}\n')
             output.write('check_release_notes=' + str(result['check_release_notes']).lower() + '\n')
             output.write('check_python_readme=' + str(result['check_python_readme']).lower() + '\n')
             output.write('check_v047_evidence=' + str(result['check_v047_evidence']).lower() + '\n')

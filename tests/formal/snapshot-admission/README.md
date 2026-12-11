@@ -14,7 +14,13 @@ With `Design = "MutexHeld"`, TLC finds a counter-example violating `CanceledWait
 
 ## Run
 
-Use the [official TLC v1.8.0 jar](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0) with Java 11 or later. The tested jar SHA-256 is `67f9575c3b9ef7a0787b1bded34812862ffe79d711298e5a75b1a77720b19928`.
+Use Java 11 or later and the TLC jar pinned in [Development checks](../../../.github/workflows/check.yml).
+PR CI selects this suite for changes to the admission model, `snapshot.go`,
+`mariamem.go` (Close), `mariamem_test.go`, the workflow or its path selector.
+An unknown or empty diff selects both Snapshot suites. The Go regression tests
+`TestSnapshotFollowerCancelsWhileLeaderInFlight` and
+`TestSnapshotKeepFollowerCancelsWhileLeaderInFlight` exercise the corresponding
+implementation behavior; TLC checks the bounded model, not the Go code.
 
 ```sh
 sh tests/formal/snapshot-admission/check.sh /absolute/path/to/tla2tools.jar

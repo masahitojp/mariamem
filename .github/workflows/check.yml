@@ -52,11 +52,13 @@ jobs:
       - if: steps.diff.outputs.check_scope != 'docs'
         run: python -m pip install -r tests/routing_acceptance/unit-requirements.txt
       - run: python scripts/verify.py check --scope '${{ steps.diff.outputs.check_scope }}' --profile daily
-      - name: Check Snapshot protocol models with TLC
-        if: steps.diff.outputs.snapshot_model == 'true'
+      - name: Check selected Snapshot models with TLC
+        if: steps.diff.outputs.snapshot_model == 'true' || steps.diff.outputs.snapshot_admission_model == 'true'
         timeout-minutes: 2
         shell: bash
         env:
+          CHECK_PROTOCOL: ${{ steps.diff.outputs.snapshot_model }}
+          CHECK_ADMISSION: ${{ steps.diff.outputs.snapshot_admission_model }}
           # SHA-256 of v1.8.0 asset 863770869, downloaded via the public release URL.
           TLC_SHA256: f2f243b0a8207e164e7291ef14d0c1fae7be9c7ff00f3b613a72fc407ac4e22a
         run: |
@@ -64,7 +66,12 @@ jobs:
           curl --fail --silent --show-error --location --max-time 45 \
             -o "$jar" https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar
           printf '%s  %s\n' "$TLC_SHA256" "$jar" | sha256sum --check
-          sh tests/formal/snapshot/check.sh "$jar"
+          if [[ "$CHECK_PROTOCOL" == true ]]; then
+            sh tests/formal/snapshot/check.sh "$jar"
+          fi
+          if [[ "$CHECK_ADMISSION" == true ]]; then
+            sh tests/formal/snapshot-admission/check.sh "$jar"
+          fi
       - name: Check current release notes heading
         if: steps.diff.outputs.check_release_notes == 'true'
         run: python scripts/check_development_docs.py --release-notes
