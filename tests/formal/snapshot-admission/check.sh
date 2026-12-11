@@ -7,7 +7,7 @@ trap 'rm -rf "$scratch"' EXIT
 cp SnapshotAdmission.tla "$scratch/"
 cd "$scratch"
 
-for design in MutexHeld SnapSlot; do
+for design in MutexHeld SnapSlot UncheckedKeepWake; do
     cat > SnapshotAdmission.cfg <<CONFIG
 SPECIFICATION Spec
 CONSTANT Design = "$design"
@@ -17,7 +17,7 @@ INVARIANT SingleOwner
 INVARIANT CanceledNeverOwns
 INVARIANT BusyPreservesOpenDB
 INVARIANT NoCloseDuringBackendCapture
-PROPERTY CanceledWaiterProgress
+PROPERTIES CanceledWaiterProgress NoReadmissionAfterClose KeepCloseProgress
 CHECK_DEADLOCK FALSE
 CONFIG
     status=0
@@ -27,6 +27,9 @@ CONFIG
     if [ "$design" = MutexHeld ]; then
         [ "$status" -ne 0 ]
         grep -Fq 'Temporal property CanceledWaiterProgress was violated.' "$design.log"
+    elif [ "$design" = UncheckedKeepWake ]; then
+        [ "$status" -ne 0 ]
+        grep -Fq 'Action property NoReadmissionAfterClose is violated.' "$design.log"
     else
         [ "$status" -eq 0 ]
         grep -Fq 'Model checking completed. No error has been found.' "$design.log"
