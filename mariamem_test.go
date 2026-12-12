@@ -18,6 +18,7 @@ import (
 	"sync/atomic"
 	"syscall"
 	"testing"
+	"testing/synctest"
 	"time"
 
 	"github.com/masahitojp/mariamem/internal/diagnostic"
@@ -1091,6 +1092,73 @@ func TestSnapshotKeepFollowerCancelsWhileLeaderInFlight(t *testing.T) {
 	if got := calls.Load(); got != 1 {
 		t.Fatalf("total SnapshotKeep calls = %d, want 1", got)
 	}
+}
+
+// Close is accepted while a successful Keep is still in the backend and a
+// second caller is waiting. Leaving the DB unconsumed must not reopen admission.
+func TestSnapshotKeepCloseRejectsWaitingFollower(t *testing.T) {
+	synctest.Test(t, func(t *testing.T) {
+		f := &fakeBackend{}
+		db := testDB(t, f)
+		backing := goodBacking(t)
+		defer backing.Close()
+		release := make(chan struct{})
+		captures := 0
+		db.server = fakeKeepBackend{f, func() (*stored.Owned, error) {
+			captures++
+			if captures != 1 {
+				return nil, errors.New("unexpected follower capture")
+			}
+			<-release
+			return backing, nil
+		}}
+		opts := SnapshotOptions{KeepDatabase: true, MaxForks: 1}
+		leader := make(chan error, 1)
+		go func() {
+			s, err := db.Snapshot(context.Background(), opts)
+			if err == nil {
+				if s == nil {
+					err = errors.New("Keep returned no snapshot")
+				} else {
+					err = s.Close()
+				}
+			}
+			leader <- err
+		}()
+		synctest.Wait() // Leading Keep is blocked on release.
+		wait := &capacityWaitContext{Context: context.Background(), waiting: make(chan struct{})}
+		follower := make(chan error, 1)
+		go func() {
+			s, err := db.Snapshot(wait, opts)
+			if s != nil {
+				_ = s.Close()
+				t.Error("waiting follower received a snapshot")
+			}
+			follower <- err
+		}()
+		synctest.Wait()
+		select {
+		case <-wait.waiting: // Follower reached the snapDone/ctx.Done select.
+		default:
+			t.Error("follower did not reach the admission wait before Close")
+		}
+		closed := make(chan error, 1)
+		go func() { closed <- db.Close() }()
+		synctest.Wait()
+		if db.closing == nil || f.closes != 0 || captures != 1 {
+			t.Errorf("before Keep release: Close accepted=%v, closes=%d, captures=%d", db.closing != nil, f.closes, captures)
+		}
+		close(release)
+		if err := <-leader; err != nil {
+			t.Errorf("leading Keep: %v", err)
+		}
+		if err := <-follower; !errors.Is(err, ErrClosed) {
+			t.Errorf("waiting follower: got %v, want ErrClosed", err)
+		}
+		if err := <-closed; err != nil || f.closes != 1 || captures != 1 {
+			t.Errorf("after Keep release: Close=%v, closes=%d, captures=%d", err, f.closes, captures)
+		}
+	})
 }
 
 func TestSnapshotWaitingFollowerProceedsAfterLeaderBusy(t *testing.T) {

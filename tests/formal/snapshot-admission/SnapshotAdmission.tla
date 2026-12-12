@@ -17,6 +17,7 @@ EXTENDS Naturals, FiniteSets
 CONSTANTS Design
 
 Callers == {1, 2}
+UsesSlot == Design \in {"SnapSlot", "UncheckedKeepWake"}
 
 VARIABLES
   dbState,        \* "open" | "consumed" | "closed"
@@ -25,7 +26,7 @@ VARIABLES
   snapInFlight,   \* 0 (none) or caller id in Callers
   backendActive,  \* 0 (none) or caller id currently inside backend SnapshotHeap/Keep
   owner,          \* 0 (none) or caller id that acquired snapshot ownership (consumed)
-  pc,             \* [Callers -> {"idle", "waiting", "in_backend", "done_ok", "done_busy", "done_canceled", "done_closed"}]
+  pc,             \* done_ok consumes the DB; done_keep leaves it open
   ctxCanceled     \* [Callers -> BOOLEAN]
 
 vars == <<dbState, closing, closePending, snapInFlight, backendActive, owner, pc, ctxCanceled>>
@@ -37,7 +38,7 @@ TypeOK ==
   /\ snapInFlight \in {0} \cup Callers
   /\ backendActive \in {0} \cup Callers
   /\ owner \in {0} \cup Callers
-  /\ pc \in [Callers -> {"idle", "waiting", "in_backend", "done_ok", "done_busy", "done_canceled", "done_closed"}]
+  /\ pc \in [Callers -> {"idle", "waiting", "in_backend", "done_ok", "done_keep", "done_busy", "done_canceled", "done_closed"}]
   /\ ctxCanceled \in [Callers -> BOOLEAN]
 
 Init ==
@@ -71,10 +72,10 @@ StartOrEnter(c) ==
          /\ pc' = [pc EXCEPT ![c] = "in_backend"]
          /\ UNCHANGED <<dbState, closing, closePending, owner, ctxCanceled>>
      ELSE
-       IF Design = "SnapSlot" /\ (dbState # "open" \/ closePending) THEN
+       IF UsesSlot /\ (dbState # "open" \/ closePending) THEN
          /\ pc' = [pc EXCEPT ![c] = "done_closed"]
          /\ UNCHANGED <<dbState, closing, closePending, snapInFlight, backendActive, owner, ctxCanceled>>
-       ELSE IF Design = "SnapSlot" /\ ctxCanceled[c] THEN
+       ELSE IF UsesSlot /\ ctxCanceled[c] THEN
          /\ pc' = [pc EXCEPT ![c] = "done_canceled"]
          /\ UNCHANGED <<dbState, closing, closePending, snapInFlight, backendActive, owner, ctxCanceled>>
        ELSE
@@ -82,16 +83,20 @@ StartOrEnter(c) ==
          /\ UNCHANGED <<dbState, closing, closePending, snapInFlight, backendActive, owner, ctxCanceled>>
 
 WaitCancel(c) ==
-  /\ Design = "SnapSlot"
+  /\ UsesSlot
   /\ pc[c] = "waiting"
   /\ ctxCanceled[c]
   /\ pc' = [pc EXCEPT ![c] = "done_canceled"]
   /\ UNCHANGED <<dbState, closing, closePending, snapInFlight, backendActive, owner, ctxCanceled>>
 
+\* Negative control: after a successful Keep, treating open as admissible
+\* without re-checking a pending Close lets a waiter claim the released slot.
+SkipKeepCloseCheck == Design = "UncheckedKeepWake" /\ (\E k \in Callers : pc[k] = "done_keep")
+
 WaitWake(c) ==
   /\ pc[c] = "waiting"
   /\ snapInFlight = 0
-  /\ IF dbState # "open" \/ closePending THEN
+  /\ IF dbState # "open" \/ (closePending /\ ~SkipKeepCloseCheck) THEN
        /\ pc' = [pc EXCEPT ![c] = "done_closed"]
        /\ UNCHANGED <<dbState, closing, closePending, snapInFlight, backendActive, owner, ctxCanceled>>
      ELSE IF ctxCanceled[c] THEN
@@ -114,13 +119,13 @@ BackendFinishConsume(c) ==
   /\ pc' = [pc EXCEPT ![c] = "done_ok"]
   /\ UNCHANGED <<closing, closePending, ctxCanceled>>
 
-BackendFinishBusy(c) ==
+BackendFinishPreserve(c, result) ==
   /\ pc[c] = "in_backend"
   /\ backendActive = c
   /\ snapInFlight = c
   /\ snapInFlight' = 0
   /\ backendActive' = 0
-  /\ pc' = [pc EXCEPT ![c] = "done_busy"]
+  /\ pc' = [pc EXCEPT ![c] = result]
   /\ UNCHANGED <<dbState, closing, closePending, owner, ctxCanceled>>
 
 RequestClose ==
@@ -152,13 +157,12 @@ Next ==
   \/ \E c \in Callers : WaitCancel(c)
   \/ \E c \in Callers : WaitWake(c)
   \/ \E c \in Callers : BackendFinishConsume(c)
-  \/ \E c \in Callers : BackendFinishBusy(c)
+  \/ \E c \in Callers, result \in {"done_busy", "done_keep"} : BackendFinishPreserve(c, result)
   \/ RequestClose
   \/ CompleteDeferredClose
 
-\* Weak fairness on WaitCancel only (NOT on BackendFinish*, modeling a stalled leader).
-Fairness ==
-  \A c \in Callers : WF_vars(WaitCancel(c))
+\* No fairness on a backend finish: a leading capture may stall forever.
+Fairness == \A c \in Callers : WF_vars(WaitCancel(c))
 
 Spec == Init /\ [][Next]_vars /\ Fairness
 
@@ -177,6 +181,17 @@ BusyPreservesOpenDB ==
 
 NoCloseDuringBackendCapture ==
   (backendActive # 0) => ~closing
+
+\* closePending can coexist with the original capture but not a NEW one.
+NoReadmissionAfterClose == [][(closePending /\ snapInFlight = 0) => snapInFlight' = 0]_vars
+
+\* Only this progress claim assumes the enabled host wake and deferred Close
+\* eventually run. The existing cancellation claim needs neither assumption.
+KeepCloseProgress ==
+  (WF_vars(CompleteDeferredClose) /\ (\A c \in Callers : WF_vars(WaitWake(c)))) =>
+    (\A k, w \in Callers :
+      (pc[k] = "done_keep" /\ closePending /\ pc[w] = "waiting") ~>
+        (dbState = "closed" /\ pc[w] \in {"done_closed", "done_canceled"}))
 
 CanceledWaiterProgress ==
   \A c \in Callers :
